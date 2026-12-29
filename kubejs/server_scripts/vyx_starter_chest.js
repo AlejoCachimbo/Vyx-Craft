@@ -20,27 +20,27 @@ const VYX_STARTER_UPGRADES = [
 const VYX_STARTER_GOODIES = [
   // Row 1 (Slots 0-11): Core Questbook, Navigation, Waystones & Rations
   [0,  'ftbquests:book', 1],
-  [1,  'fieldguide:field_guide', 1],
-  [2,  'naturescompass:naturescompass', 1],
-  [3,  'explorerscompass:explorerscompass', 1],
-  [4,  'waystones:warp_stone', 1],
-  [5,  'waystones:waystone', 2],
-  [6,  'minecraft:spyglass', 1],
-  [7,  'minecraft:lantern', 8],
-  [8,  'minecraft:torch', 32],
-  [9,  'farmersdelight:steak_and_potatoes', 8],
-  [10, 'farmersdelight:apple_cider', 4],
-  [11, 'minecraft:oak_boat', 1],
+  [1,  'naturescompass:naturescompass', 1],
+  [2,  'explorerscompass:explorerscompass', 1],
+  [3,  'waystones:warp_stone', 1],
+  [4,  'waystones:waystone', 2],
+  [5,  'minecraft:spyglass', 1],
+  [6,  'minecraft:lantern', 8],
+  [7,  'minecraft:torch', 32],
+  [8,  'farmersdelight:steak_and_potatoes', 8],
+  [9,  'farmersdelight:apple_cider', 4],
+  [10, 'minecraft:oak_boat', 1],
+  [11, 'minecraft:compass', 1],
 
-  // Row 2 (Slots 12-19): Starter Frontier Tools & Engineering Utilities
+  // Row 2 (Slots 12-19): Starter Frontier Tools, Blueprints & Engineering Utilities
   [12, 'minecraft:stone_pickaxe', 1],
   [13, 'minecraft:stone_axe', 1],
   [14, 'minecraft:stone_shovel', 1],
   [15, 'farmersdelight:flint_knife', 1],
-  [16, 'create:wrench', 1],
-  [17, 'create:goggles', 1],
-  [18, 'minecraft:bundle', 1],
-  [19, 'minecraft:compass', 1],
+  [16, 'silentgear:blueprint_package', 1],
+  [17, 'create:wrench', 1],
+  [18, 'create:goggles', 1],
+  [19, 'minecraft:bundle', 1],
 
   // Row 3 (Slots 24-35): Arcane, Occult & RPG Guide Library
   [24, 'patchouli:guide_book[patchouli:book="apotheosis:apoth_chronicle"]', 1],
@@ -56,11 +56,35 @@ const VYX_STARTER_GOODIES = [
   [34, 'eternal_starlight:book', 1],
   [35, 'parcool:parcool_guide', 1],
 
-  // Row 4 (Slots 36-39): Tech & Gear Guide Library
+  // Row 4 (Slots 36-40): Tech & Gear Guide Library
   [36, 'ae2:guide', 1],
   [37, 'powah:book', 1],
   [38, 'draconicevolution:info_tablet', 1],
   [39, 'silentgear:guide_book', 1],
+  [40, 'silentgear:material_book', 1],
+]
+
+// Any loose starter book / starter package auto-granted by mods on first join
+// is already neatly packed inside the Sovereign Pack, so sweep loose duplicates from the hotbar once.
+const VYX_DUPLICATE_STARTER_IDS = [
+  'ftbquests:book',
+  'patchouli:guide_book',
+  'ars_nouveau:worn_notebook',
+  'occultism:dictionary_of_spirits',
+  'malum:encyclopedia_arcana',
+  'evilcraft:origins_of_darkness',
+  'thaumaturge:runed_tablet',
+  'iceandfire:bestiary',
+  'aether:book_of_lore',
+  'eternal_starlight:book',
+  'parcool:parcool_guide',
+  'ae2:guide',
+  'powah:book',
+  'draconicevolution:info_tablet',
+  'silentgear:guide_book',
+  'silentgear:material_book',
+  'silentgear:blueprint_package',
+  'fieldguide:field_guide',
 ]
 
 function vyxBuildStarterBackpack(baseStack) {
@@ -117,6 +141,18 @@ function vyxBuildStarterBackpack(baseStack) {
   }
 }
 
+function vyxSweepDuplicateStarterBooks(player) {
+  try {
+    let inv = player.inventory
+    for (let id of VYX_DUPLICATE_STARTER_IDS) {
+      inv.clear(id)
+    }
+    player.sendInventoryUpdate()
+  } catch (e) {
+    console.warn('[Vyx-Craft Starter Pack] Duplicate book sweep warning: ' + e)
+  }
+}
+
 PlayerEvents.loggedIn(event => {
   const player = event.player
   if (!player || player.stages.has('vyx_sovereign_pack')) return
@@ -124,7 +160,17 @@ PlayerEvents.loggedIn(event => {
   const base = Item.of('sophisticatedbackpacks:netherite_backpack')
   const pack = vyxBuildStarterBackpack(base)
   player.stages.add('vyx_sovereign_pack')
+
+  // Sweep any loose starter books given immediately, then sweep once more 10 ticks later
+  // (after other mods' first-join/advancement book handlers finish firing), then hand out the pack cleanly.
+  vyxSweepDuplicateStarterBooks(player)
   player.give(pack)
+  event.server.scheduleInTicks(10, () => {
+    if (player && player.isAlive()) {
+      vyxSweepDuplicateStarterBooks(player)
+    }
+  })
+
   player.tell(
     Text.of('✦ You received the ').gray()
       .append(Text.of('Vyx-Craft Sovereign Pack').gold().bold())

@@ -25,6 +25,10 @@ file = "config/apotheosis/enchantments.cfg"
 hash = "53d6a29d2c1e8dc313d25ba0d7f241486be11bd0ac88aa9da5888a547997c896"
 
 [[files]]
+file = "config/ars_nouveau-common.toml"
+hash = "b1a7e267eac38e5dab7a225798f854333eb45a405e1caee6e895af1cc51b006f"
+
+[[files]]
 file = "config/bettercombat/fallback_compatibility.json"
 hash = "f4407b4f46858cb47454e6f938364e9473c5837f3c1fae99c8809b65632afd65"
 
@@ -1561,6 +1565,10 @@ file = "config/servercore/config.yml"
 hash = "2fc91aa793690be95f828768b596b517a047b5482266fee210a2f8e8130a16f3"
 
 [[files]]
+file = "config/silentgear-common.toml"
+hash = "36c94511610f762d3c221add9bfcd398e8b8960ab9fb8cbafa6970a641fa5acf"
+
+[[files]]
 file = "config/simplytooltips/config.toml"
 hash = "8d841088fcf91c96c3c4bff112f604961129c55687906fa0e8fd3968cc45002a"
 
@@ -1722,7 +1730,7 @@ hash = "2589aee6c13f5e6306d3aaceaf29e294ea5cd0a9db7ab1ebbabd9a93cacf9ed9"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_starter_chest.js"
-hash = "09a6645721712659c5cda2d65b568f293c72485f837fad4567538d1feebbffb0"
+hash = "3e85bf2ea0fd2a03564c448355791d7cf685cf832a16682b0330c774b56daad8"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_synergies.js"
