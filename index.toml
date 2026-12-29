@@ -5,6 +5,10 @@ file = "config/AdvancedBackups.properties"
 hash = "28ba093f61d65cd602e5dfaacde03ce72de88720f04ec82e56cb9ea02fc9b60a"
 
 [[files]]
+file = "config/DistantHorizons.toml"
+hash = "32bc14c25b2f29ebac040369423d114c52a49515c76f82ab46649cc6cde872a2"
+
+[[files]]
 file = "config/almostunified/duplicates.json"
 hash = "ec7a1d33fed4f0033370787834f3f5686e9eaf547e9e440ae3d19cea8f650fd8"
 
@@ -58,7 +62,7 @@ hash = "0f02edc450de4173f95a0d6c293b77aae3fb7a21944920a3632e902c3ef01669"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
-hash = "53da2b9bdea373f612fd10c0c8b31dd4dd55627f35886fdec4eb31b99ca24d3f"
+hash = "24719b387ce71698c2683d7981ca83b4589b77ea09ccadfdfc01f9544f5d324c"
 
 [[files]]
 file = "config/fancymenu/options.txt"
@@ -174,7 +178,7 @@ hash = "deafd6246cdfba6e198d71531c3183cee4542b5b25577d3debd9b1dcf2cd3ea8"
 
 [[files]]
 file = "config/iris.properties"
-hash = "d6b5fda7adfe2827e022dfe4748937accf8b56b4a65bc7961f02d13a6f1260b1"
+hash = "c4f79e5a4c81bd9af7410c7bf2d0513daca637c352688d8835b3550c5943fad5"
 
 [[files]]
 file = "config/irons_spellbooks_spell_config/irons_spellbooks/abyssal_shroud.json"
@@ -1543,6 +1547,10 @@ hash = "38038adf6c4edee11839c808a43a216a4ea362001a5200ef1dd6450811339048"
 [[files]]
 file = "config/simplytooltips/config.toml"
 hash = "8d841088fcf91c96c3c4bff112f604961129c55687906fa0e8fd3968cc45002a"
+
+[[files]]
+file = "config/sound_physics_remastered/soundphysics.properties"
+hash = "02e0b4e8d12ca2b0e1f12779948e302b48d5d4c4c98f55ce3da07851d1744fea"
 
 [[files]]
 file = "config/sparsestructures.json5"
@@ -3037,7 +3045,7 @@ hash = "78eaaab64c057b38a58f910a63c89c117fa3ac26bf55a7582e0cf97451dc9923"
 
 [[files]]
 file = "shaderpacks/Eclipse-Shader-Unstable.zip.txt"
-hash = "08cb31b920fc5d3b244bf4221097c592af4f91bc80feab82e25f24e26527ab0f"
+hash = "ed0f8f4279366e9440ceb66dc379e00806e9294196182de722aace94cfb88f5d"
 
 [[files]]
 file = "shaderpacks/complementary-unbound.pw.toml"

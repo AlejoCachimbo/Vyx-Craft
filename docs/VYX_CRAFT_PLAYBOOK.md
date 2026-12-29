@@ -11,12 +11,11 @@
 ### Client Setup (Prism Launcher)
 1. Import **`Vyx-Craft-0.1.0.mrpack`** into Prism Launcher (`Add Instance → Import`).
 2. **Java:** Java 21 (Temurin or Zulu recommended).
-3. **Client RAM:** `6144–8192 MiB` (`6–8 GB` — preset reference in [`prism/client-ram.cfg`](../prism/client-ram.cfg)). Do not exceed 10 GB on clients unless using very high render distance.
-4. **PBR Shaders & Pixlli Textures (Pre-Tuned):** Includes **Pixlli `V58` [3D Foliage] (128x LabPBR/POM)** plus the companion resource pack **`Vyx-Craft-Pixlli-Complete.zip`** (17,617 additional modded + missing vanilla 1.21.1 LabPBR 1.3 textures across 97 namespaces, zero overlap with Pixlli V58 — enable both in *Options → Resource Packs*) and 5 Iris shaders (**Complementary Unbound `r5.10.1`** performance baseline, **Photon `v1.4`**, **Solas `V3.10`**, **Rethinking Voxels `r0.1-beta9`**, and **Eclipse Shader `Unstable`**) with LabPBR/POM presets ready to go:
-   - Real-Time Shadows set to `Low` + `Very Smooth` filtering at `7 chunks` (sharp, smooth shadows at +30–40% FPS over High).
-   - `Entity Shadows: OFF`, `Advanced Color Tracing: OFF`, `World-Space Reflections: OFF`, `Rain Puddles: OFF`, `Night Nebulae: OFF` (huge FPS savings in MineColonies towns, mob farms, and boss raids).
-   - Keeps **Medium Water Reflections (Half-Res)**, **Low Light Shafts (Godrays)**, **Medium Unbound Clouds**, **Glowing Vanilla + Modded Ores**, **Full Special Portal Effects**, **Unbound Aurora**, **Subtle Bloom**, and **FXAA**.
-   - Press **`K`** in-game anytime to toggle shaders on or off.
+3. **Client RAM & GC:** `6144–10240 MiB` (`8–10 GB`) with Java 21 **Generational ZGC** (`-XX:+UseZGC -XX:+ZGenerational`, preset in [`prism/client-ram.cfg`](../prism/client-ram.cfg)) to prevent Distant Horizons GC pauses.
+4. **Default Shader, Distant Horizons & Pixlli PBR (Pre-Tuned):**
+   - **Default Shader:** **Eclipse Shader `Unstable`** pre-configured on **Balanced (Medium)** + **3D Shader Grass ON** (Medium density/quality, `32.5` range) + **LabPBR 1.3 / POM** + **Distant Horizons** fading/AO/SSR (entity shadows disabled for FPS, player shadow kept). Alternate shaders (**Complementary Unbound `r5.10.1`**, **Photon `v1.4`**, **Solas `V3.10`**, **Rethinking Voxels `r0.1-beta9`**) are included — press **`K`** to toggle or **`O`** to switch.
+   - **Moderate Distant Horizons (`config/DistantHorizons.toml`):** Active by default at **`128`-chunk radius**, `MEDIUM` horizontal/vertical quality, **`SURFACE_ONLY`** background generation capped at **2 low-priority threads (`threadPriority = 2`, `50%` duty cycle)**, with non-terrain pocket/orbit dimensions ignored and DH clouds/SSAO handed off to Eclipse so your CPU never pegs at 100%.
+   - **PBR Resource Packs:** Includes **Pixlli `V58` [3D Foliage] (128x LabPBR/POM)** plus **`Vyx-Craft-Pixlli-Complete.zip`** (17,617 additional modded + missing vanilla 1.21.1 LabPBR 1.3 textures across 97 namespaces, zero overlap — enable both in *Options → Resource Packs*).
 5. **Custom Start Screen:** FancyMenu v3 displays pack version, RAM/shader tips, and multiplayer features cleanly on the title screen with Realms clutter hidden.
 
 ### Dedicated Server Setup

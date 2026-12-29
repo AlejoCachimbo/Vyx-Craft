@@ -4,8 +4,8 @@
 
 ## Recommended RAM, Java & Shaders
 - **Java:** **Java 21** (required for both client and server)
-- **Client (Prism Launcher):** **6–8 GB RAM** (`Min: 6144 MiB`, `Max: 8192 MiB`) — ready-to-paste settings & G1GC flags in [`prism/client-ram.cfg`](prism/client-ram.cfg)
-- **Shaders & PBR Textures:** Ships with **Pixlli V58 [3D Foliage] (128x LabPBR)** + **Vyx-Craft Pixlli Complete PBR (`resourcepacks/Vyx-Craft-Pixlli-Complete.zip`)** covering all missing 1.21.1 + modded LabPBR 1.3 textures across 97 namespaces + 5 shaders (**Complementary Unbound `r5.10.1`** tuned baseline, **Photon `v1.4`**, **Solas `V3.10`**, **Rethinking Voxels `r0.1-beta9`**, and **Eclipse Shader `Unstable`** — press **`K`** to toggle or **`O`** to switch shaders)
+- **Client (Prism Launcher):** **8–10 GB RAM** (`Min: 6144 MiB`, `Max: 10240 MiB`) with Java 21 **Generational ZGC** — ready-to-paste settings in [`prism/client-ram.cfg`](prism/client-ram.cfg)
+- **Shaders, Distant Horizons & PBR Textures:** Ships with **Eclipse Shader `Unstable`** (default, Balanced + Shader Grass + LabPBR/POM) + **Moderate Distant Horizons (`128` chunks, CPU-safe 2-thread / low-priority `SURFACE_ONLY`)** + **Pixlli V58 [3D Foliage] (128x LabPBR)** + **Vyx-Craft Pixlli Complete PBR (`resourcepacks/Vyx-Craft-Pixlli-Complete.zip`)** + 4 alternate shaders (**Complementary Unbound `r5.10.1`**, **Photon `v1.4`**, **Solas `V3.10`**, **Rethinking Voxels `r0.1-beta9`** — press **`K`** to toggle or **`O`** to switch shaders)
 - **Dedicated Server:** **10–12 GB RAM** (`-Xms10G -Xmx12G`, pre-configured in [`server/user_jvm_args.txt`](server/user_jvm_args.txt); `8G` minimum for 2–4 players, `14G–16G` for 10+)
 
 ## Quickstart
