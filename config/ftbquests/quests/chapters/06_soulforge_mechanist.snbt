@@ -1,0 +1,361 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "06_soulforge_mechanist"
+	group: "2D0C8FFE874543DE"
+	icon: { id: "occultism:iesnium_ingot" }
+	id: "34CA7467CB4FFE7F"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Dark Magic + Tech Hybrid: EvilCraft + Malum + Occultism + Forbidden & Arcanus piped straight into Create, Pipez, AE2, Oritech, Powah, HNN & Draconic."
+				"Industrialize the forbidden: 6x demon crushers feeding AE2, blood-fueled HNN matrices, and Eternal Stella unbreakable exo-suits."
+			]
+			icon: { id: "occultism:iesnium_ingot" }
+			id: "2C839EBEC3A8D08E"
+			rewards: [
+				{
+					id: "36B841503F6C008B"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "36E3CAB3DA63A76E"
+					item: { count: 1, id: "occultism:dictionary_of_spirits" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Choose or blend freely — zero hard mod locks"
+			tasks: [
+				{
+					id: "66C75687C6F2A017"
+					title: "Path of the Soulforge Mechanist"
+					type: "checkmark"
+				}
+			]
+			title: "Path of the Soulforge Mechanist"
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2C839EBEC3A8D08E"]
+			description: [
+				"Pipe Create belts and EvilCraft Blood Extractors alongside an Occultism Foliot Crusher (2x ore)."
+			]
+			icon: { id: "evilcraft:blood_infuser" }
+			id: "3BC408C75B275724"
+			rewards: [
+				{
+					id: "1566E193074D756F"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "Tier 1 — Frontier"
+			tasks: [
+				{
+					id: "22AF7A2AE7828689"
+					item: { count: 1, id: "evilcraft:blood_infuser" }
+					type: "item"
+				}
+			]
+			title: "Blood-Belted Foliot 2x"
+			x: -4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2C839EBEC3A8D08E"]
+			description: [
+				"Sort Malum Spirits and EvilCraft Dark Gems through Pipez into Sophisticated Storage."
+			]
+			icon: { id: "pipez:universal_pipe" }
+			id: "2516F603F46B8CAB"
+			rewards: [
+				{
+					id: "2C79790ACDF9FCEC"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "Tier 1 — Frontier"
+			tasks: [
+				{
+					id: "630BFFD919F2B311"
+					item: { count: 1, id: "pipez:universal_pipe" }
+					type: "item"
+				}
+			]
+			title: "Spirit Pipes & Storage"
+			x: -4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3BC408C75B275724"]
+			description: [
+				"Bridge Occultism Dimensional Storage and Djinni Crushers straight into an early AE2 + Powah grid."
+			]
+			icon: { id: "occultism:storage_controller" }
+			id: "10BEDA4FCD269DA0"
+			rewards: [
+				{
+					id: "3907A4D25D55035C"
+					type: "xp"
+					xp: 200
+				}
+			]
+			subtitle: "Tier 2 — Sky & Fire"
+			tasks: [
+				{
+					id: "3380C152FB1DB68F"
+					item: { count: 1, id: "occultism:storage_controller" }
+					type: "item"
+				}
+			]
+			title: "Djinni 3x -> AE2 Storage Bus"
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2516F603F46B8CAB"]
+			description: [
+				"Combine Malum Soul-Stained Steel, Create Brass, and a Tier 1-2 Hephaestus Forge."
+			]
+			icon: { id: "malum:soul_stained_steel_ingot" }
+			id: "4BFA1F036FEEDCE9"
+			rewards: [
+				{
+					id: "3F548865FA47E4DB"
+					type: "xp"
+					xp: 200
+				}
+			]
+			subtitle: "Tier 2 — Sky & Fire"
+			tasks: [
+				{
+					id: "447B0438A54BF49F"
+					item: { count: 1, id: "malum:soul_stained_steel_ingot" }
+					type: "item"
+				}
+			]
+			title: "Soul-Stained Brass & Forge"
+			x: -2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["10BEDA4FCD269DA0"]
+			description: [
+				"Pipe Occultism Dimensional Mineshafts via Tesseract into Oritech multiblocks and HNN Simulation Chambers."
+			]
+			icon: { id: "hostilenetworks:sim_chamber" }
+			id: "71F50092165B9E89"
+			rewards: [
+				{
+					id: "735B2AE3D849D7AA"
+					type: "xp"
+					xp: 350
+				}
+			]
+			subtitle: "Tier 3 — Under-Realms"
+			tasks: [
+				{
+					id: "60F688885FED4AE4"
+					item: { count: 1, id: "hostilenetworks:sim_chamber" }
+					type: "item"
+				}
+			]
+			title: "Mineshafts -> Oritech & HNN"
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["4BFA1F036FEEDCE9"]
+			description: [
+				"Infuse your Oritech Exo-Armor with a Forbidden & Arcanus Eternal Stella so it can NEVER break!"
+			]
+			icon: { id: "forbidden_arcanus:eternal_stella" }
+			id: "7FE5A361A71774D1"
+			rewards: [
+				{
+					id: "739AE0D143E8C78D"
+					type: "xp"
+					xp: 350
+				}
+			]
+			subtitle: "Tier 3 — Under-Realms"
+			tasks: [
+				{
+					id: "605A29C395A02850"
+					item: { count: 1, id: "forbidden_arcanus:eternal_stella" }
+					type: "item"
+				}
+			]
+			title: "Eternal Stella Exo-Rig"
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["71F50092165B9E89"]
+			description: [
+				"Scale to Marid 6x Crushers feeding Oritech Nuclear/Particle Accelerators over AE2 Quantum Bridges."
+			]
+			icon: { id: "oritech:plutonium_pellet" }
+			id: "520B38A0C1DF825A"
+			rewards: [
+				{
+					id: "1815AD961723DE7B"
+					type: "xp"
+					xp: 500
+				}
+			]
+			subtitle: "Tier 4 — Abyss & Void"
+			tasks: [
+				{
+					id: "16FE24D16ABDE747"
+					item: { count: 1, id: "oritech:plutonium_pellet" }
+					type: "item"
+				}
+			]
+			title: "Marid 6x -> Oritech Nuclear"
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7FE5A361A71774D1"]
+			description: [
+				"Max out Hephaestus Forge Tier 5 alongside Powah Nitro & Ender Cells."
+			]
+			icon: { id: "forbidden_arcanus:hephaestus_forge_tier_5" }
+			id: "23B64A0F1EDD7B44"
+			rewards: [
+				{
+					id: "4253CC3BCAEC7DD8"
+					type: "xp"
+					xp: 500
+				}
+			]
+			subtitle: "Tier 4 — Abyss & Void"
+			tasks: [
+				{
+					id: "78562E195BBCBE31"
+					item: { count: 1, id: "forbidden_arcanus:hephaestus_forge_tier_5" }
+					type: "item"
+				}
+			]
+			title: "Hephaestus T5 & Powah Nitro"
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["520B38A0C1DF825A"]
+			description: [
+				"Refine Stellaris off-world ores 6x in Marid crushers and autocraft Fusion components."
+			]
+			icon: { id: "stellaris:neptunium_ingot" }
+			id: "214979FB1D119C25"
+			rewards: [
+				{
+					id: "4484729811F061F2"
+					type: "xp"
+					xp: 800
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Tier 5 — Orbit & Chaos"
+			tasks: [
+				{
+					id: "470C7670A52B6C54"
+					item: { count: 1, id: "stellaris:neptunium_ingot" }
+					type: "item"
+				}
+			]
+			title: "Orbital Dark Industry"
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["23B64A0F1EDD7B44"]
+			description: [
+				"Power Draconic Fusion & Energy Cores with dark-industrial throughput and slay the Chaos Guardian."
+			]
+			icon: { id: "draconicevolution:chaotic_core" }
+			id: "51505B2F5BE4E9C8"
+			rewards: [
+				{
+					id: "1BE9AD95EE788A76"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Tier 5 — Endgame Pinnacle"
+			tasks: [
+				{
+					id: "7B93E11974A39704"
+					item: { count: 1, id: "draconicevolution:chaotic_core" }
+					type: "item"
+				}
+			]
+			title: "Soul-Fueled Chaotic Reactor"
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["10BEDA4FCD269DA0"]
+			description: [
+				"Check EMI: EvilCraft Condensed Blood + Malum Wicked Spirit crafts 4x HNN Prediction Matrices!"
+			]
+			icon: { id: "hostilenetworks:prediction_matrix" }
+			id: "7996B108DFA2376E"
+			rewards: [
+				{
+					id: "68481A2D0B2AC970"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			subtitle: "Optional Cross-Mod Accelerator"
+			tasks: [
+				{
+					id: "2E911949292B3A06"
+					title: "Blood + Spirits -> 4x HNN Matrices"
+					type: "checkmark"
+				}
+			]
+			title: "Blood + Spirits -> 4x HNN Matrices"
+			x: -1.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["7FE5A361A71774D1"]
+			description: [
+				"Combine Dark T3 (Iesnium/Malignant/Afrit) with Tech T2 to forge 2x Oritech Machine Core 4 directly!"
+			]
+			icon: { id: "oritech:machine_core_4" }
+			id: "77D6A7EC4304A784"
+			rewards: [
+				{
+					id: "15FC2C9BF760F546"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "diamond"
+			subtitle: "Optional Cross-Mod Accelerator"
+			tasks: [
+				{
+					id: "57379AEDE2D08B75"
+					title: "Dark T3 + Tech T2 -> 2x Oritech Core 4"
+					type: "checkmark"
+				}
+			]
+			title: "Dark T3 + Tech T2 -> 2x Oritech Core 4"
+			x: 1.0d
+			y: 2.5d
+		}
+	]
+	title: "Soulforge Mechanist"
+}

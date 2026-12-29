@@ -1,0 +1,356 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "01_industrial_artificer"
+	group: "106BA078BF784388"
+	icon: { id: "create:precision_mechanism" }
+	id: "74A1D923E374603A"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Pure Energy & Mechanical Tech: Create -> Powah & AE2 -> Oritech & HNN -> Stellaris -> Draconic Evolution."
+				"Every early machine stays useful — Create feeds plates/mechanisms into AE2, Oritech, and Rockets, while Sophisticated Storage plugs straight into AE2."
+			]
+			icon: { id: "create:precision_mechanism" }
+			id: "74DDB85DAB81FBB5"
+			rewards: [
+				{
+					id: "2B6A472C5A866703"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Choose or blend freely — zero hard mod locks"
+			tasks: [
+				{
+					id: "6C58623DA2702F45"
+					title: "Path of the Industrial Artificer"
+					type: "checkmark"
+				}
+			]
+			title: "Path of the Industrial Artificer"
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["74DDB85DAB81FBB5"]
+			description: [
+				"Build kinetic Waterwheel/Windmill lines and stamp Precision Mechanisms."
+			]
+			icon: { id: "create:precision_mechanism" }
+			id: "4AA084D71215653A"
+			rewards: [
+				{
+					id: "5E57D8D0E5AAE191"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "Tier 1 — Frontier"
+			tasks: [
+				{
+					id: "58A31101170B0849"
+					item: { count: 1, id: "create:precision_mechanism" }
+					type: "item"
+				}
+			]
+			title: "Create Brass & Mechanisms"
+			x: -4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["74DDB85DAB81FBB5"]
+			description: [
+				"Set up an upgradeable Storage Controller and Pipez network (later indexed by AE2!)."
+			]
+			icon: { id: "sophisticatedstorage:controller" }
+			id: "176C0C6ACD97EC37"
+			rewards: [
+				{
+					id: "33216A5C06C370F6"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "Tier 1 — Frontier"
+			tasks: [
+				{
+					id: "1224E3A5124DD0F0"
+					item: { count: 1, id: "sophisticatedstorage:controller" }
+					type: "item"
+				}
+			]
+			title: "Sophisticated Storage & Pipez"
+			x: -4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["4AA084D71215653A"]
+			description: [
+				"Start compact power generation and wireless charging via Powah Player Transmitters."
+			]
+			icon: { id: "powah:steel_energized" }
+			id: "1F3332150457AFAE"
+			rewards: [
+				{
+					id: "54D5FC5B6B80CA7F"
+					type: "xp"
+					xp: 200
+				}
+			]
+			subtitle: "Tier 2 — Sky & Fire"
+			tasks: [
+				{
+					id: "4D91C2F21F593F89"
+					item: { count: 1, id: "powah:steel_energized" }
+					type: "item"
+				}
+			]
+			title: "Powah! Energized Steel"
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["176C0C6ACD97EC37"]
+			description: [
+				"Bridge your Sophisticated Storage into an AE2 ME Network with Storage Buses."
+			]
+			icon: { id: "ae2:controller" }
+			id: "153D9802A1BA6FF1"
+			rewards: [
+				{
+					id: "13B9239794B9D6E5"
+					type: "xp"
+					xp: 200
+				}
+			]
+			subtitle: "Tier 2 — Sky & Fire"
+			tasks: [
+				{
+					id: "6228338733D1D96F"
+					item: { count: 1, id: "ae2:controller" }
+					type: "item"
+				}
+			]
+			title: "AE2 ME Controller"
+			x: -2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1F3332150457AFAE"]
+			description: [
+				"Unlock Oritech multiblock foundries, Oil Refineries, and Enderic Laser quarries."
+			]
+			icon: { id: "oritech:machine_core_2" }
+			id: "65502F96BEDD097F"
+			rewards: [
+				{
+					id: "40B29407A21750A2"
+					type: "xp"
+					xp: 350
+				}
+			]
+			subtitle: "Tier 3 — Under-Realms"
+			tasks: [
+				{
+					id: "5C3B269D17CB3553"
+					item: { count: 1, id: "oritech:machine_core_2" }
+					type: "item"
+				}
+			]
+			title: "Oritech Industrial Core"
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["153D9802A1BA6FF1"]
+			description: [
+				"Deploy lag-free HNN Simulation Chambers and cross-dimension Tesseracts."
+			]
+			icon: { id: "tesseract:tesseract" }
+			id: "1802C3DD506A76EA"
+			rewards: [
+				{
+					id: "1D5332092C71B50F"
+					type: "xp"
+					xp: 350
+				}
+			]
+			subtitle: "Tier 3 — Under-Realms"
+			tasks: [
+				{
+					id: "190061D54DE6D0B9"
+					item: { count: 1, id: "tesseract:tesseract" }
+					type: "item"
+				}
+			]
+			title: "Hostile Neural Networks & Tesseract"
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["65502F96BEDD097F"]
+			description: [
+				"Scale into Plutonium/Nuclear power, Powah Nitro, and AE2 Quantum Bridges."
+			]
+			icon: { id: "ae2:quantum_entangled_singularity" }
+			id: "22BECB47872BA0CE"
+			rewards: [
+				{
+					id: "6FDAECDEB14A8964"
+					type: "xp"
+					xp: 500
+				}
+			]
+			subtitle: "Tier 4 — Abyss & Void"
+			tasks: [
+				{
+					id: "2BC62E5F1D88DAFB"
+					item: { count: 1, id: "ae2:quantum_entangled_singularity" }
+					type: "item"
+				}
+			]
+			title: "Oritech Nuclear & AE2 Quantum"
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1802C3DD506A76EA"]
+			description: [
+				"Craft an endgame Oritech Exo-Suit charged wirelessly by Powah Nitro."
+			]
+			icon: { id: "oritech:exo_chestplate" }
+			id: "37810211DABD2B03"
+			rewards: [
+				{
+					id: "25B223873D8273B9"
+					type: "xp"
+					xp: 500
+				}
+			]
+			subtitle: "Tier 4 — Abyss & Void"
+			tasks: [
+				{
+					id: "3F262452BCEF1178"
+					item: { count: 1, id: "oritech:exo_chestplate" }
+					type: "item"
+				}
+			]
+			title: "Oritech Promethium Exo-Suit"
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["22BECB47872BA0CE"]
+			description: [
+				"Automate Stellaris Rocket Engines and colonize Moon, Mars, Venus, and Mercury."
+			]
+			icon: { id: "stellaris:rocket_engine" }
+			id: "1AD94298BDF0104D"
+			rewards: [
+				{
+					id: "754DF859D5099A8A"
+					type: "xp"
+					xp: 800
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Tier 5 — Orbit & Chaos"
+			tasks: [
+				{
+					id: "5ADE1FFA59F380C3"
+					item: { count: 1, id: "stellaris:rocket_engine" }
+					type: "item"
+				}
+			]
+			title: "Stellaris Orbital Rockets"
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["37810211DABD2B03"]
+			description: [
+				"Master Wyvern -> Draconic -> Chaotic Fusion Crafting and build a Draconic Energy Core."
+			]
+			icon: { id: "draconicevolution:energy_core" }
+			id: "1B37EB0F2D157ACE"
+			rewards: [
+				{
+					id: "46A8138BB4E5E67D"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Tier 5 — Endgame Pinnacle"
+			tasks: [
+				{
+					id: "38C3A838046CFD29"
+					item: { count: 1, id: "draconicevolution:energy_core" }
+					type: "item"
+				}
+			]
+			title: "Draconic Energy Core & Fusion"
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1F3332150457AFAE"]
+			description: [
+				"Check EMI: Precision Mechanisms stamp 2x AE2 Processors, and Create Brass + Powah Energized Steel craft 2x Oritech Machine Cores!"
+			]
+			icon: { id: "ae2:engineering_processor" }
+			id: "7DE3CD15DD405C96"
+			rewards: [
+				{
+					id: "20D43E92924CAE81"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			subtitle: "Optional Cross-Mod Accelerator"
+			tasks: [
+				{
+					id: "1BB29838C2032F80"
+					title: "Create -> AE2 & Oritech 2x Shortcut"
+					type: "checkmark"
+				}
+			]
+			title: "Create -> AE2 & Oritech 2x Shortcut"
+			x: -1.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["1802C3DD506A76EA"]
+			description: [
+				"Combine Oritech, AE2, Powah Nitro, and Tier 4 realms for 2x Stellaris Rocket Engines and cheaper Fusion setups."
+			]
+			icon: { id: "powah:crystal_nitro" }
+			id: "12210BA7A144F172"
+			rewards: [
+				{
+					id: "41D7C27DF6E6AA05"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "diamond"
+			subtitle: "Optional Cross-Mod Accelerator"
+			tasks: [
+				{
+					id: "65545DFB026BE0EE"
+					title: "Full-Stack Rocket & Fusion Acceleration"
+					type: "checkmark"
+				}
+			]
+			title: "Full-Stack Rocket & Fusion Acceleration"
+			x: 1.0d
+			y: 2.5d
+		}
+	]
+	title: "Industrial Artificer"
+}

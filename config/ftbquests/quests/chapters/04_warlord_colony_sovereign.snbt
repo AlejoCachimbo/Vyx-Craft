@@ -1,0 +1,361 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "04_warlord_colony_sovereign"
+	group: "106BA078BF784388"
+	icon: { id: "simplyswords:netherite_greathammer" }
+	id: "1D3FF33DC86D1F1E"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Pure Bruiser, Martial & Colony: MineColonies + Farmer's Delight + Better Combat + Simply Swords + Silent Gear + Apotheosis + Boss Hunts."
+				"Conquer every dimension through steel, reach, custom alloy forging, and an autonomous Tier 5 stronghold."
+			]
+			icon: { id: "simplyswords:netherite_greathammer" }
+			id: "1612BCE4F6740362"
+			rewards: [
+				{
+					id: "6DD531C5D8C8DB12"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4E1F4D02FDC30E2D"
+					item: { count: 1, id: "silentgear:blueprint_package" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Choose or blend freely — zero hard mod locks"
+			tasks: [
+				{
+					id: "7DA446EC1FCF4F13"
+					title: "Path of the Warlord & Colony Sovereign"
+					type: "checkmark"
+				}
+			]
+			title: "Path of the Warlord & Colony Sovereign"
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1612BCE4F6740362"]
+			description: [
+				"Deploy a MineColonies Supply Camp/Ship, place your Town Hall, and start a Farmer's Delight kitchen."
+			]
+			icon: { id: "minecolonies:blockhuttownhall" }
+			id: "2A332AF62EBC23A4"
+			rewards: [
+				{
+					id: "2EE8D9AB28D0F48C"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "Tier 1 — Frontier"
+			tasks: [
+				{
+					id: "6FA75201D0FDED19"
+					item: { count: 1, id: "minecolonies:blockhuttownhall" }
+					type: "item"
+				}
+			]
+			title: "Found Your Stronghold"
+			x: -4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1612BCE4F6740362"]
+			description: [
+				"Craft a Simply Swords polearm/greathammer or custom Silent Gear weapon and start hunting Mowzie's & Born in Chaos."
+			]
+			icon: { id: "simplyswords:diamond_halberd" }
+			id: "12F45127C330DEA5"
+			rewards: [
+				{
+					id: "613535E626D62129"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "Tier 1 — Frontier"
+			tasks: [
+				{
+					id: "65A719EDAF3D2B87"
+					item: { count: 1, id: "simplyswords:diamond_halberd" }
+					type: "item"
+				}
+			]
+			title: "Better Combat & Silent Gear"
+			x: -4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2A332AF62EBC23A4"]
+			description: [
+				"Upgrade to University/Barracks/Smeltery, brew Farmer's Delight feasts, and hunt Stage 1-3 Dragons & Aquamirae."
+			]
+			icon: { id: "minecolonies:blockhutbarracks" }
+			id: "6E3DC9B6211C250E"
+			rewards: [
+				{
+					id: "38EBA2E898345BDE"
+					type: "xp"
+					xp: 200
+				}
+			]
+			subtitle: "Tier 2 — Sky & Fire"
+			tasks: [
+				{
+					id: "6DA7DB12C85BC1A7"
+					item: { count: 1, id: "minecolonies:blockhutbarracks" }
+					type: "item"
+				}
+			]
+			title: "Colony Tier 3 & Dragonbone"
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["12F45127C330DEA5"]
+			description: [
+				"Build a Salvaging & Reforging Table and forge Runic Simply Swords & Crimson Steel Silent Gear."
+			]
+			icon: { id: "apotheosis:reforging_table" }
+			id: "3CABE8B7E63032FA"
+			rewards: [
+				{
+					id: "41798EF34CB08A1E"
+					type: "xp"
+					xp: 200
+				}
+			]
+			subtitle: "Tier 2 — Sky & Fire"
+			tasks: [
+				{
+					id: "1265A27158BA7AEC"
+					item: { count: 1, id: "apotheosis:reforging_table" }
+					type: "item"
+				}
+			]
+			title: "Apotheosis Reforging & Runic Arms"
+			x: -2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["6E3DC9B6211C250E"]
+			description: [
+				"Forge Stage 4-5 Dragonsteel and defeat Cataclysm's mid-tier bosses for Ancient Metal & Mythic Gems."
+			]
+			icon: { id: "iceandfire:dragonsteel_fire_ingot" }
+			id: "279FB6A62AB3A8FB"
+			rewards: [
+				{
+					id: "43DFEC6AD5EBBA71"
+					type: "xp"
+					xp: 350
+				}
+			]
+			subtitle: "Tier 3 — Under-Realms"
+			tasks: [
+				{
+					id: "2A165672F6BD17FF"
+					item: { count: 1, id: "iceandfire:dragonsteel_fire_ingot" }
+					type: "item"
+				}
+			]
+			title: "Dragonsteel & Cataclysm Steel"
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3CABE8B7E63032FA"]
+			description: [
+				"Level up Relics skill trees and hunt/craft Simply Swords Unique weapons."
+			]
+			icon: { id: "relics:relic_experience_bottle" }
+			id: "58AAC0FA2A1A6C40"
+			rewards: [
+				{
+					id: "4180C09B9A2FBEAA"
+					type: "xp"
+					xp: 350
+				}
+			]
+			subtitle: "Tier 3 — Under-Realms"
+			tasks: [
+				{
+					id: "28BF3662AF2AFF0D"
+					item: { count: 1, id: "relics:relic_experience_bottle" }
+					type: "item"
+				}
+			]
+			title: "Relics & Unique Legendaries"
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["279FB6A62AB3A8FB"]
+			description: [
+				"Claim Ignitium/Cursium/Witherite from endgame Cataclysm raids and socket Perfect Apotheosis Gems."
+			]
+			icon: { id: "apotheosis:godforged_pearl" }
+			id: "58CDDD029843FC67"
+			rewards: [
+				{
+					id: "5FD53815BD11351A"
+					type: "xp"
+					xp: 500
+				}
+			]
+			subtitle: "Tier 4 — Abyss & Void"
+			tasks: [
+				{
+					id: "598B42DE69B366D9"
+					item: { count: 1, id: "apotheosis:godforged_pearl" }
+					type: "item"
+				}
+			]
+			title: "Godforged Mythic Arsenal"
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["58AAC0FA2A1A6C40"]
+			description: [
+				"Forge endgame Silent Gear Tyrian Steel tools/weapons backed by a maxed Tier 5 MineColony."
+			]
+			icon: { id: "silentgear:tyrian_steel_ingot" }
+			id: "78E3EFC59AA94514"
+			rewards: [
+				{
+					id: "4A82A12940629A4A"
+					type: "xp"
+					xp: 500
+				}
+			]
+			subtitle: "Tier 4 — Abyss & Void"
+			tasks: [
+				{
+					id: "6534DE414D54DB30"
+					item: { count: 1, id: "silentgear:tyrian_steel_ingot" }
+					type: "item"
+				}
+			]
+			title: "Tyrian Steel & T5 Stronghold"
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["58CDDD029843FC67"]
+			description: [
+				"Launch into Stellaris Space using Bruiser T4 catalysts and harvest Desh, Corronium, and Neptunium."
+			]
+			icon: { id: "stellaris:corronium_ingot" }
+			id: "74F373EC6DD2CF1C"
+			rewards: [
+				{
+					id: "1320B5CF41A3F50D"
+					type: "xp"
+					xp: 800
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Tier 5 — Orbit & Chaos"
+			tasks: [
+				{
+					id: "5E9FB15C15A6DCB8"
+					item: { count: 1, id: "stellaris:corronium_ingot" }
+					type: "item"
+				}
+			]
+			title: "Star-Lord's Crusade"
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["78E3EFC59AA94514"]
+			description: [
+				"Wield Perfect-Mythic Cataclysm, Dragonsteel, and Silent Gear loadouts to slay the Chaos Guardian."
+			]
+			icon: { id: "draconicevolution:chaos_shard" }
+			id: "5E1F35D17A11B2A9"
+			rewards: [
+				{
+					id: "383EEB7683E427F8"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Tier 5 — Endgame Pinnacle"
+			tasks: [
+				{
+					id: "2693E37901D1BB19"
+					item: { count: 1, id: "draconicevolution:chaos_shard" }
+					type: "item"
+				}
+			]
+			title: "Chaos Slayer Sovereign"
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["6E3DC9B6211C250E"]
+			description: [
+				"Check EMI: Any Bruiser T1/T2 boss trophy or alloy converts directly into 8x Gem Dust and 2x Sigils of Socketing!"
+			]
+			icon: { id: "apotheosis:sigil_of_socketing" }
+			id: "43539E217B572AB7"
+			rewards: [
+				{
+					id: "4D3B921C4228ED6F"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			subtitle: "Optional Cross-Mod Accelerator"
+			tasks: [
+				{
+					id: "5018B9051C718E40"
+					title: "Boss Trophies -> Apotheosis Socketing"
+					type: "checkmark"
+				}
+			]
+			title: "Boss Trophies -> Apotheosis Socketing"
+			x: -1.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["58AAC0FA2A1A6C40"]
+			description: [
+				"Combine Bruiser T2 alloys/boss drops with Deepslate & Diamond to craft Simply Swords Runic Tablets without pure RNG."
+			]
+			icon: { id: "simplyswords:runic_tablet" }
+			id: "2513910B678A63EB"
+			rewards: [
+				{
+					id: "7155CF8153025F63"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "diamond"
+			subtitle: "Optional Cross-Mod Accelerator"
+			tasks: [
+				{
+					id: "760C32C8C8514CB1"
+					title: "Deterministic Runic Tablets"
+					type: "checkmark"
+				}
+			]
+			title: "Deterministic Runic Tablets"
+			x: 1.0d
+			y: 2.5d
+		}
+	]
+	title: "Warlord & Colony Sovereign"
+}

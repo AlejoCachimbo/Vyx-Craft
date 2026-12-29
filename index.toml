@@ -1,12 +1,116 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/ftbquests/quests/chapter_groups.snbt"
+hash = "4f07a4db00554dafbee95a9b08afddaa00d13a23b79b2a752648e05116aa1787"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/00_main_campaign.snbt"
+hash = "32ba5d056a1c0373fb636736393ce298fbbda831d5f4a8735e2580acbb427339"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/00_welcome.snbt"
+hash = "138a3a3d59a48db9a86b469c9c54e52b5e5ecfece515e9dda3e5dca53e6b47d9"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/01_industrial_artificer.snbt"
+hash = "3953cdbbb7fceb9bf1d42903aad8422659c483f55df43834fcaa594bcf068052"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/02_grand_archmage.snbt"
+hash = "470b94c93de2af65c5e62675c44343adf233fb0f7a5e0044beccaab6305d0f92"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/03_dread_occultist.snbt"
+hash = "dc4053865a1aeee0f9efc11fb9b3644728d7f4fb1ed546f7782f9e0e1b51a3cc"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/04_warlord_colony_sovereign.snbt"
+hash = "634dbb56b2794d9b65381a56383f2069fc822c4be1da3915d1d8f2108e160e65"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/05_techno_arcanist.snbt"
+hash = "a81ad87e12d4c18b1e3a666bd803853565c65b02faa52dfdc00e694e0b108075"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/06_soulforge_mechanist.snbt"
+hash = "49a10f63a8c834165c01c2404be49718c7d6bb56a955ca949a13e3235e980eee"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/07_arcane_spellblade.snbt"
+hash = "4e8b96c22796a0683b15a62acf11fb7a9716974f010272cfcb27e19d26ccba64"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/08_sky_captain_expeditionist.snbt"
+hash = "994e1fefafc3057081a5a038e3d8d67e07d7cfb318b3e3fb38036eb19bc234ca"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/09_sanguine_cult_sovereign.snbt"
+hash = "ead55260bece84c926c2986f206b46ba883740041451584928bbebbae598799a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/10_mecha_warlord.snbt"
+hash = "d0e15ccd36eedbbec0e986ed1336da44936ea9cfaf4afcc4d8bcc95db9b0888b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/11_arcane_citadel_archon.snbt"
+hash = "5f7994b971724fb555ec7340a790577177dd75bf0eb81edf913717b4b3c7d10e"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/12_industrial_governor.snbt"
+hash = "96901e2c7ab9b76bb6cc718461f4868ab1be30e17bb370920bea753016861fb7"
+
+[[files]]
+file = "config/ftbquests/quests/data.snbt"
+hash = "50b19aa943a70dbaefa6ae0c9d804a20e803de1aedb66a4063885b6e58c56032"
+
+[[files]]
 file = "config/paxi/datapack_load_order.json"
 hash = "989372891791deff564230ff21704ad678b8ac5c81b1698a376b586d09900fde"
 
 [[files]]
 file = "config/paxi/datapacks/vyx_progression/pack.mcmeta"
 hash = "80b0018372aec33d7d33721730142dcaf9290a3c221d9af32efae2b28cd59329"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/tier_1_catalyst.png"
+hash = "73be71911685a5a180797b26e01c43a7d3e89e1fa0cf47a3b2a2cc29bd148b5c"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/tier_2_catalyst.png"
+hash = "2b0e5198d757f158de36c274ba96c43a489df1d63b8b1aa04ccafa9382b0b71f"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/tier_3_catalyst.png"
+hash = "66e1ee40227415ddbff9128ec47832d12793172e6bf89a5fd0d82888fe7b5df7"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/tier_4_catalyst.png"
+hash = "141302880c04a919bff8c6e868db4ecde3dc150c16f08782cf3136f3fc6a216d"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/tier_5_catalyst.png"
+hash = "f73e63f06233e3a88593f59e7367fa95584ef20d5220975251dfbdb5a0989b98"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/twilight_key.png"
+hash = "dc40bdf394be29bd7d9ca9dc5d1dc2e0d92e255fff646490f3f7c431772b4379"
+
+[[files]]
+file = "kubejs/server_scripts/vyx_dimension_gates.js"
+hash = "3ff31c38b9898714b779498d0613449c17a76561f08383a17aaa2f77a1b8803a"
+
+[[files]]
+file = "kubejs/server_scripts/vyx_synergies.js"
+hash = "b6b4c571df8878e4ecaa9b2650f70710031f612257cc27ee8dff6e0daae8ef6c"
+
+[[files]]
+file = "kubejs/server_scripts/vyx_tags.js"
+hash = "b2236e91a7958e5838b5a2abbcf6b025520af8f853552a9f4e71311ec919b0d7"
+
+[[files]]
+file = "kubejs/startup_scripts/vyx_items.js"
+hash = "6d9ec0be1e9685b292e3adafe9a1cd14405f37e876c9b5d0687e4d9e3be065df"
 
 [[files]]
 file = "mods/accessories-compat-layer.pw.toml"

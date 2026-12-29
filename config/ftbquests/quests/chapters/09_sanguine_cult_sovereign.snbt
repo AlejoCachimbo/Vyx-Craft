@@ -1,0 +1,361 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "09_sanguine_cult_sovereign"
+	group: "78676904DAAFAC8C"
+	icon: { id: "evilcraft:spiked_plate" }
+	id: "11BB09FB3E81F69F"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Occultist Colony: MineColonies + Farmer's Delight + EvilCraft + Malum + Occultism + Forbidden & Arcanus."
+				"Build a dark citadel whose farms, herds, guard towers, and incoming raids fuel Blood Extractors, Malum Spirits, Occultism 6x Crushers, and Hephaestus Blood Essence."
+			]
+			icon: { id: "evilcraft:spiked_plate" }
+			id: "57456AA4D8043647"
+			rewards: [
+				{
+					id: "47276C5FD6094C50"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "62C366AD6A6BA65A"
+					item: { count: 1, id: "occultism:dictionary_of_spirits" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Choose or blend freely — zero hard mod locks"
+			tasks: [
+				{
+					id: "60B59F76371CA1D9"
+					title: "Path of the Sanguine Cult Sovereign"
+					type: "checkmark"
+				}
+			]
+			title: "Path of the Sanguine Cult Sovereign"
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["57456AA4D8043647"]
+			description: [
+				"Establish a MineColonies Town Hall, Herders, and Guard Towers alongside EvilCraft Spiked Plates & Blood Extractors."
+			]
+			icon: { id: "evilcraft:spiked_plate" }
+			id: "4070A451AD0B7D7D"
+			rewards: [
+				{
+					id: "33B28CBF520F4633"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "Tier 1 — Frontier"
+			tasks: [
+				{
+					id: "633023895F3FEFC5"
+					item: { count: 1, id: "evilcraft:spiked_plate" }
+					type: "item"
+				}
+			]
+			title: "Found the Cult Citadel"
+			x: -4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["57456AA4D8043647"]
+			description: [
+				"Feed colony ore to an Occultism Foliot Crusher (2x) and harvest spirits at a Malum Spirit Altar."
+			]
+			icon: { id: "evilcraft:condensed_blood" }
+			id: "34F11313B5815F27"
+			rewards: [
+				{
+					id: "1C51A1AA6F9A9DE1"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "Tier 1 — Frontier"
+			tasks: [
+				{
+					id: "4AC93E4AE11DA00C"
+					item: { count: 1, id: "evilcraft:condensed_blood" }
+					type: "item"
+				}
+			]
+			title: "First Tithe & Foliot 2x"
+			x: -4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["4070A451AD0B7D7D"]
+			description: [
+				"Upgrade to Barracks + Warehouse; bleed colony raids into EvilCraft Spirit Furnaces & Hephaestus Forge T1-2."
+			]
+			icon: { id: "evilcraft:spirit_furnace" }
+			id: "3519A6D3E7B95601"
+			rewards: [
+				{
+					id: "5B66C515134D7AD2"
+					type: "xp"
+					xp: 200
+				}
+			]
+			subtitle: "Tier 2 — Sky & Fire"
+			tasks: [
+				{
+					id: "11FB9195F35FC868"
+					item: { count: 1, id: "evilcraft:spirit_furnace" }
+					type: "item"
+				}
+			]
+			title: "Barracks Kill-Chambers & Djinni"
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["34F11313B5815F27"]
+			description: [
+				"Equip yourself with Malum Soul-Stained Steel & Demon Familiars while Farmer's Delight feeds the cult."
+			]
+			icon: { id: "malum:soul_stained_steel_ingot" }
+			id: "2A2DF1DBF81A28F3"
+			rewards: [
+				{
+					id: "6065192CDC3CDE48"
+					type: "xp"
+					xp: 200
+				}
+			]
+			subtitle: "Tier 2 — Sky & Fire"
+			tasks: [
+				{
+					id: "5FF08626C35E13B0"
+					item: { count: 1, id: "malum:soul_stained_steel_ingot" }
+					type: "item"
+				}
+			]
+			title: "Soul-Stained Garrison"
+			x: -2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3519A6D3E7B95601"]
+			description: [
+				"Run Afrit 4x Crushers and Dimensional Mineshafts streaming Iesnium & ores into your Colony Warehouse."
+			]
+			icon: { id: "occultism:iesnium_ingot" }
+			id: "6FACDE23DD86A1D2"
+			rewards: [
+				{
+					id: "673EBA497C124BC8"
+					type: "xp"
+					xp: 350
+				}
+			]
+			subtitle: "Tier 3 — Under-Realms"
+			tasks: [
+				{
+					id: "7AF61F1F0DC6BA7C"
+					item: { count: 1, id: "occultism:iesnium_ingot" }
+					type: "item"
+				}
+			]
+			title: "Dimensional Mineshafts & Iesnium"
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2A2DF1DBF81A28F3"]
+			description: [
+				"Craft Eternal Stella in your Hephaestus Forge to render your Malignant/Draco Arcanus & Guard gear unbreakable."
+			]
+			icon: { id: "forbidden_arcanus:eternal_stella" }
+			id: "141565A95C328F4D"
+			rewards: [
+				{
+					id: "65667508D6F50321"
+					type: "xp"
+					xp: 350
+				}
+			]
+			subtitle: "Tier 3 — Under-Realms"
+			tasks: [
+				{
+					id: "589A40F4F2A66351"
+					item: { count: 1, id: "forbidden_arcanus:eternal_stella" }
+					type: "item"
+				}
+			]
+			title: "Unbreakable Cult Arsenal"
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["6FACDE23DD86A1D2"]
+			description: [
+				"Scale to Marid 6x Crushers, Hephaestus T5, and Warden/Otherside soul catalysis."
+			]
+			icon: { id: "occultism:marid_essence" }
+			id: "55337F3669719596"
+			rewards: [
+				{
+					id: "4E2FB82C105C070D"
+					type: "xp"
+					xp: 500
+				}
+			]
+			subtitle: "Tier 4 — Abyss & Void"
+			tasks: [
+				{
+					id: "62E7151A2956555D"
+					item: { count: 1, id: "occultism:marid_essence" }
+					type: "item"
+				}
+			]
+			title: "Marid 6x & Abyssal Dominion"
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["141565A95C328F4D"]
+			description: [
+				"Combine MineColonies Enchanter Ancient Tomes with Dark T4 catalysts for endgame blood/void crafting."
+			]
+			icon: { id: "minecolonies:ancienttome" }
+			id: "34735DD4E1826027"
+			rewards: [
+				{
+					id: "60D54CB174DACC43"
+					type: "xp"
+					xp: 500
+				}
+			]
+			subtitle: "Tier 4 — Abyss & Void"
+			tasks: [
+				{
+					id: "4BC8E10850A6E88F"
+					item: { count: 1, id: "minecolonies:ancienttome" }
+					type: "item"
+				}
+			]
+			title: "Dark Nether Star & Ancient Tomes"
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["55337F3669719596"]
+			description: [
+				"Use Dark/Colony catalysts to reach Stellaris planets and multiply Space metals 6x via Marid spirits."
+			]
+			icon: { id: "stellaris:desh_ingot" }
+			id: "3E1C406E30B411DA"
+			rewards: [
+				{
+					id: "11F53A94F10FDE97"
+					type: "xp"
+					xp: 800
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Tier 5 — Orbit & Chaos"
+			tasks: [
+				{
+					id: "16BFB46274019985"
+					item: { count: 1, id: "stellaris:desh_ingot" }
+					type: "item"
+				}
+			]
+			title: "Astral Blood Tithe"
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["34735DD4E1826027"]
+			description: [
+				"March on the Chaos Guardian with unbreakable Perfect-Mythic dark gear, Familiars, and cult banquets."
+			]
+			icon: { id: "draconicevolution:chaos_shard" }
+			id: "729D75C23348E570"
+			rewards: [
+				{
+					id: "439854D00E1BD692"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Tier 5 — Endgame Pinnacle"
+			tasks: [
+				{
+					id: "23A7D7E0442F4569"
+					item: { count: 1, id: "draconicevolution:chaos_shard" }
+					type: "item"
+				}
+			]
+			title: "Chaos Hegemony"
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3519A6D3E7B95601"]
+			description: [
+				"Check EMI: MineColonies Ancient Tomes + Dark T1 craft 4x Occultism Spirit Attuned Gems!"
+			]
+			icon: { id: "occultism:spirit_attuned_gem" }
+			id: "1156E2069206EE06"
+			rewards: [
+				{
+					id: "2E23DB792E680173"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			subtitle: "Optional Cross-Mod Accelerator"
+			tasks: [
+				{
+					id: "4842C429B6FBE370"
+					title: "Ancient Tomes -> 4x Spirit Attuned Gems"
+					type: "checkmark"
+				}
+			]
+			title: "Ancient Tomes -> 4x Spirit Attuned Gems"
+			x: -1.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["141565A95C328F4D"]
+			description: [
+				"Combine Occultism Iesnium + Malum Malignant Pewter + EvilCraft Dark Power Gem for reliable Eternal Stellas."
+			]
+			icon: { id: "evilcraft:dark_power_gem" }
+			id: "36C93783AA2E885C"
+			rewards: [
+				{
+					id: "5301953DD1F7662E"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "diamond"
+			subtitle: "Optional Cross-Mod Accelerator"
+			tasks: [
+				{
+					id: "7C2260C0264E4FE8"
+					title: "Dark Colony -> Deterministic Eternal Stella"
+					type: "checkmark"
+				}
+			]
+			title: "Dark Colony -> Deterministic Eternal Stella"
+			x: 1.0d
+			y: 2.5d
+		}
+	]
+	title: "Sanguine Cult Sovereign"
+}

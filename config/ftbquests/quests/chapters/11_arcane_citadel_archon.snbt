@@ -1,0 +1,361 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "11_arcane_citadel_archon"
+	group: "78676904DAAFAC8C"
+	icon: { id: "minecolonies:blockhutenchanter" }
+	id: "48BD2D7CEF4BC9EB"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Wizardry / Magic Colony: MineColonies (University, Enchanter, Alchemist, Barracks) + Ars Nouveau (Familiars & Spell Turrets) + Thaumaturge + Iron's Spells + Cataclysm: Spellbooks + Apotheosis."
+				"Raise a living wizard academy city defended by Guards and Spell Turrets while conquering all 8 realms."
+			]
+			icon: { id: "minecolonies:blockhutenchanter" }
+			id: "38B61996051039F3"
+			rewards: [
+				{
+					id: "4A8936901B0AF0D0"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "3FA02B83949ADE57"
+					item: { count: 1, id: "ars_nouveau:worn_notebook" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Choose or blend freely — zero hard mod locks"
+			tasks: [
+				{
+					id: "68987BEFA7785450"
+					title: "Path of the Arcane Citadel Archon"
+					type: "checkmark"
+				}
+			]
+			title: "Path of the Arcane Citadel Archon"
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["38B61996051039F3"]
+			description: [
+				"Deploy a MineColonies Town Hall + Farmer's Delight kitchen alongside Ars Imbuement and Starbuncles."
+			]
+			icon: { id: "minecolonies:blockhuttownhall" }
+			id: "19DAA5CB4BE1F706"
+			rewards: [
+				{
+					id: "35A13749C06472A2"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "Tier 1 — Frontier"
+			tasks: [
+				{
+					id: "3942F37A73986A3A"
+					item: { count: 1, id: "minecolonies:blockhuttownhall" }
+					type: "item"
+				}
+			]
+			title: "Found the Arcane Academy"
+			x: -4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["38B61996051039F3"]
+			description: [
+				"Place Ars Basic Spell Turrets on your Guard Towers and start Iron's Spells + Thaumaturge Crucible."
+			]
+			icon: { id: "ars_nouveau:basic_spell_turret" }
+			id: "1A8EF3BD8B1762E6"
+			rewards: [
+				{
+					id: "310035ED09B4959A"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "Tier 1 — Frontier"
+			tasks: [
+				{
+					id: "5471755C42E89392"
+					item: { count: 1, id: "ars_nouveau:basic_spell_turret" }
+					type: "item"
+				}
+			]
+			title: "Spell Turret Ramparts"
+			x: -4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["19DAA5CB4BE1F706"]
+			description: [
+				"Build the MineColonies University, Enchanter (Ancient Tomes!), and Alchemist alongside Drygmy shrines."
+			]
+			icon: { id: "minecolonies:blockhutenchanter" }
+			id: "1E5C17AC27334A01"
+			rewards: [
+				{
+					id: "44B13EA0957D6A29"
+					type: "xp"
+					xp: 200
+				}
+			]
+			subtitle: "Tier 2 — Sky & Fire"
+			tasks: [
+				{
+					id: "3AFC53AA8178CD23"
+					item: { count: 1, id: "minecolonies:blockhutenchanter" }
+					type: "item"
+				}
+			]
+			title: "University, Enchanter & Alchemist"
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1A8EF3BD8B1762E6"]
+			description: [
+				"Construct a Thaumaturge Infusion setup and Apothic Enchanting Library inside your academy."
+			]
+			icon: { id: "apothic_enchanting:library" }
+			id: "4C8FD14F77D17FF8"
+			rewards: [
+				{
+					id: "1C0EED9D6A2BD648"
+					type: "xp"
+					xp: 200
+				}
+			]
+			subtitle: "Tier 2 — Sky & Fire"
+			tasks: [
+				{
+					id: "38655207F749F8A4"
+					item: { count: 1, id: "apothic_enchanting:library" }
+					type: "item"
+				}
+			]
+			title: "Citadel Infusion & Bookshelves"
+			x: -2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1E5C17AC27334A01"]
+			description: [
+				"Upgrade to a Tier 4-5 Citadel, Ars Archmage Spell Book, Thaumaturge Void Metal, and Legendary Iron's Spells."
+			]
+			icon: { id: "ars_nouveau:archmage_spell_book" }
+			id: "5767A87EBBA79D3D"
+			rewards: [
+				{
+					id: "1CF8003FA689530E"
+					type: "xp"
+					xp: 350
+				}
+			]
+			subtitle: "Tier 3 — Under-Realms"
+			tasks: [
+				{
+					id: "5CB9D39A9C9EF322"
+					item: { count: 1, id: "ars_nouveau:archmage_spell_book" }
+					type: "item"
+				}
+			]
+			title: "Archmage Sanctum"
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["4C8FD14F77D17FF8"]
+			description: [
+				"Hunt Cataclysm bosses with colony feasts and Alchemist brews to unlock Cataclysm: Spellbooks."
+			]
+			icon: { id: "cataclysm_spellbooks:desert_spell_book" }
+			id: "6F28476CC5275ED1"
+			rewards: [
+				{
+					id: "5A443ADA8D27E902"
+					type: "xp"
+					xp: 350
+				}
+			]
+			subtitle: "Tier 3 — Under-Realms"
+			tasks: [
+				{
+					id: "7E24186A9B936381"
+					item: { count: 1, id: "cataclysm_spellbooks:desert_spell_book" }
+					type: "item"
+				}
+			]
+			title: "Cataclysm Grimoires"
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5767A87EBBA79D3D"]
+			description: [
+				"Combine Otherside Eldritch Manuscripts, Enderscape Nebulite, and maxed Citadel Enchanters."
+			]
+			icon: { id: "irons_spellbooks:eldritch_manuscript" }
+			id: "12C64BB9C41E395C"
+			rewards: [
+				{
+					id: "46438CF7877D997D"
+					type: "xp"
+					xp: 500
+				}
+			]
+			subtitle: "Tier 4 — Abyss & Void"
+			tasks: [
+				{
+					id: "3BBA9C44D0A9ACC4"
+					item: { count: 1, id: "irons_spellbooks:eldritch_manuscript" }
+					type: "item"
+				}
+			]
+			title: "Void Conclave & Eldritch Tomes"
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["6F28476CC5275ED1"]
+			description: [
+				"Reforge Mythic spell robes with Perfect Apotheosis Gems to rival endgame tech."
+			]
+			icon: { id: "apotheosis:godforged_pearl" }
+			id: "43191EF154BFA35E"
+			rewards: [
+				{
+					id: "2F14FBB41B152513"
+					type: "xp"
+					xp: 500
+				}
+			]
+			subtitle: "Tier 4 — Abyss & Void"
+			tasks: [
+				{
+					id: "56F2E2176A547206"
+					item: { count: 1, id: "apotheosis:godforged_pearl" }
+					type: "item"
+				}
+			]
+			title: "Perfect Spell-Ward Citadel"
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["12C64BB9C41E395C"]
+			description: [
+				"Plant Waystone observatories across Stellaris planets funded by your Tier 5 Citadel Warehouses."
+			]
+			icon: { id: "stellaris:desh_ingot" }
+			id: "339EA3D743B73ED8"
+			rewards: [
+				{
+					id: "477FB233C9A3A668"
+					type: "xp"
+					xp: 800
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Tier 5 — Orbit & Chaos"
+			tasks: [
+				{
+					id: "11E7EEE3918C859E"
+					item: { count: 1, id: "stellaris:desh_ingot" }
+					type: "item"
+				}
+			]
+			title: "Astral Observatories"
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["43191EF154BFA35E"]
+			description: [
+				"Lead your party against the Chaos Guardian backed by endless citadel banquets, brews, and endgame spellbooks."
+			]
+			icon: { id: "draconicevolution:chaos_shard" }
+			id: "1B4293316C59BEB2"
+			rewards: [
+				{
+					id: "7CBAE24D65007E19"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Tier 5 — Endgame Pinnacle"
+			tasks: [
+				{
+					id: "5C11FF06677D4CB4"
+					item: { count: 1, id: "draconicevolution:chaos_shard" }
+					type: "item"
+				}
+			]
+			title: "Grand Archon of Chaos"
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1E5C17AC27334A01"]
+			description: [
+				"Check EMI: MineColonies Ancient Tomes + Wizardry T1 craft 2x Iron's Spells Epic Ink directly!"
+			]
+			icon: { id: "irons_spellbooks:epic_ink" }
+			id: "25974339C846443C"
+			rewards: [
+				{
+					id: "29732EA2B5177282"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			subtitle: "Optional Cross-Mod Accelerator"
+			tasks: [
+				{
+					id: "49DD3D84B6B0D9A8"
+					title: "Ancient Tomes -> Deterministic Epic Ink"
+					type: "checkmark"
+				}
+			]
+			title: "Ancient Tomes -> Deterministic Epic Ink"
+			x: -1.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6F28476CC5275ED1"]
+			description: [
+				"Combine Ars + Thaumaturge for 2x Apothic Endshelves, 4x Arcane Essence, and 2x Upgrade Orbs."
+			]
+			icon: { id: "apothic_enchanting:endshelf" }
+			id: "36E45F323B9643FA"
+			rewards: [
+				{
+					id: "4FCB9FE6A8926E8D"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "diamond"
+			subtitle: "Optional Cross-Mod Accelerator"
+			tasks: [
+				{
+					id: "58B7905EA3B07087"
+					title: "Wizardry -> 2x Apothic Endshelf & Orbs"
+					type: "checkmark"
+				}
+			]
+			title: "Wizardry -> 2x Apothic Endshelf & Orbs"
+			x: 1.0d
+			y: 2.5d
+		}
+	]
+	title: "Arcane Citadel Archon"
+}

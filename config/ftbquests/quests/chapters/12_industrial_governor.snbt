@@ -1,0 +1,356 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "12_industrial_governor"
+	group: "78676904DAAFAC8C"
+	icon: { id: "minecolonies:blockhutwarehouse" }
+	id: "6F79BF7CFC89EF36"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Tech Colony: MineColonies (Warehouse, Couriers, Miners, Mechanic, Smeltery) + Create Trains + AE2 Warehouse Automation + Powah + Oritech + CC: Tweaked + Stellaris Spaceport."
+				"Govern an automated industrial metropolis that builds, mines, crafts, and launches into Space."
+			]
+			icon: { id: "minecolonies:blockhutwarehouse" }
+			id: "107553174B8BB96C"
+			rewards: [
+				{
+					id: "186ED47DF2B3C52B"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Choose or blend freely — zero hard mod locks"
+			tasks: [
+				{
+					id: "2C8C3F81ECDF18BA"
+					title: "Path of the Industrial Governor"
+					type: "checkmark"
+				}
+			]
+			title: "Path of the Industrial Governor"
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["107553174B8BB96C"]
+			description: [
+				"Deploy a MineColonies Town Hall & Warehouse supplied by Create waterwheels, Pipez, and Sophisticated Storage."
+			]
+			icon: { id: "minecolonies:blockhutwarehouse" }
+			id: "6D5F272B8CFDCBC4"
+			rewards: [
+				{
+					id: "6F9669AB1BA4A693"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "Tier 1 — Frontier"
+			tasks: [
+				{
+					id: "1119676DE0ED7B6A"
+					item: { count: 1, id: "minecolonies:blockhutwarehouse" }
+					type: "item"
+				}
+			]
+			title: "Frontier Company Town"
+			x: -4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["107553174B8BB96C"]
+			description: [
+				"Craft a Structurize Build Tool and Domum Ornamentum Architect's Cutter to scale city construction."
+			]
+			icon: { id: "domum_ornamentum:architectscutter" }
+			id: "61166234B84255A4"
+			rewards: [
+				{
+					id: "19C33375D6B444DC"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "Tier 1 — Frontier"
+			tasks: [
+				{
+					id: "52347A5E1AAED52B"
+					item: { count: 1, id: "domum_ornamentum:architectscutter" }
+					type: "item"
+				}
+			]
+			title: "Structurize & Domum Industry"
+			x: -4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["6D5F272B8CFDCBC4"]
+			description: [
+				"Build Create Trains hauling bulk materials into your Tier 3 Colony Warehouse & Smeltery."
+			]
+			icon: { id: "create:track" }
+			id: "33FA234C4D4FF610"
+			rewards: [
+				{
+					id: "79AFA409C779F935"
+					type: "xp"
+					xp: 200
+				}
+			]
+			subtitle: "Tier 2 — Sky & Fire"
+			tasks: [
+				{
+					id: "579DB4245C0045F5"
+					item: { count: 1, id: "create:track" }
+					type: "item"
+				}
+			]
+			title: "Create Freight Trains & Smeltery"
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["61166234B84255A4"]
+			description: [
+				"Attach AE2 Storage Buses & Pattern Providers to your Colony Warehouse powered by Powah."
+			]
+			icon: { id: "ae2:pattern_provider" }
+			id: "79F9270CA5D9A15D"
+			rewards: [
+				{
+					id: "714303BA6AF2CBF9"
+					type: "xp"
+					xp: 200
+				}
+			]
+			subtitle: "Tier 2 — Sky & Fire"
+			tasks: [
+				{
+					id: "4D8A5CCD97A71A88"
+					item: { count: 1, id: "ae2:pattern_provider" }
+					type: "item"
+				}
+			]
+			title: "AE2 Warehouse Bridge & Powah"
+			x: -2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["33FA234C4D4FF610"]
+			description: [
+				"Add Oritech multiblocks, Laser Quarries, Tesseract logistics, and CC: Tweaked Warehouse dashboards."
+			]
+			icon: { id: "computercraft:computer_normal" }
+			id: "6BF65A16625F76A1"
+			rewards: [
+				{
+					id: "4024FE8F80767F9B"
+					type: "xp"
+					xp: 350
+				}
+			]
+			subtitle: "Tier 3 — Under-Realms"
+			tasks: [
+				{
+					id: "4FD8990FCD9A21A1"
+					item: { count: 1, id: "computercraft:computer_normal" }
+					type: "item"
+				}
+			]
+			title: "Automated Civic Grid"
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["79F9270CA5D9A15D"]
+			description: [
+				"Feed Hostile Neural Networks and Blacksmith/Barracks auto-restock straight out of your AE2 network."
+			]
+			icon: { id: "hostilenetworks:loot_fabricator" }
+			id: "3726AD36D3A78F5D"
+			rewards: [
+				{
+					id: "4A29368D6D2FE054"
+					type: "xp"
+					xp: 350
+				}
+			]
+			subtitle: "Tier 3 — Under-Realms"
+			tasks: [
+				{
+					id: "6639D872F441AB20"
+					item: { count: 1, id: "hostilenetworks:loot_fabricator" }
+					type: "item"
+				}
+			]
+			title: "HNN & Auto-Resupplied Barracks"
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["6BF65A16625F76A1"]
+			description: [
+				"Link Otherside & End outposts directly to your Tier 5 Colony Warehouse via AE2 Quantum Bridges & Powah Nitro."
+			]
+			icon: { id: "powah:crystal_nitro" }
+			id: "2B68C6F63A4D6FDA"
+			rewards: [
+				{
+					id: "143699EFD989D9CA"
+					type: "xp"
+					xp: 500
+				}
+			]
+			subtitle: "Tier 4 — Abyss & Void"
+			tasks: [
+				{
+					id: "21A61A0684415C20"
+					item: { count: 1, id: "powah:crystal_nitro" }
+					type: "item"
+				}
+			]
+			title: "Interdimensional Conglomerate"
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3726AD36D3A78F5D"]
+			description: [
+				"Build a civic Oritech Nuclear Reactor monitored by CC: Tweaked to energize your entire metropolis."
+			]
+			icon: { id: "oritech:plutonium_pellet" }
+			id: "1FD423723321E58D"
+			rewards: [
+				{
+					id: "6B438BAFF114125B"
+					type: "xp"
+					xp: 500
+				}
+			]
+			subtitle: "Tier 4 — Abyss & Void"
+			tasks: [
+				{
+					id: "701C6E39EE75FC8A"
+					item: { count: 1, id: "oritech:plutonium_pellet" }
+					type: "item"
+				}
+			]
+			title: "Oritech Nuclear Power Plant"
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2B68C6F63A4D6FDA"]
+			description: [
+				"Construct a Stellaris Rocket Launch Pad & Rocket Station inside your city to colonize Moon, Mars, Venus & Mercury."
+			]
+			icon: { id: "stellaris:rocket_launch_pad" }
+			id: "23F1BF50A6EB7449"
+			rewards: [
+				{
+					id: "59E8D62EA25EA18B"
+					type: "xp"
+					xp: 800
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Tier 5 — Orbit & Chaos"
+			tasks: [
+				{
+					id: "3EE7E391990020DB"
+					item: { count: 1, id: "stellaris:rocket_launch_pad" }
+					type: "item"
+				}
+			]
+			title: "Colony Spaceport (Stellaris)"
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1FD423723321E58D"]
+			description: [
+				"Anchor your empire with a Draconic Energy Core and lead the final Chaos Guardian expedition."
+			]
+			icon: { id: "draconicevolution:energy_core" }
+			id: "26648F2304E33113"
+			rewards: [
+				{
+					id: "716458E783F564C7"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Tier 5 — Endgame Pinnacle"
+			tasks: [
+				{
+					id: "287919F7B2FF2D2F"
+					item: { count: 1, id: "draconicevolution:energy_core" }
+					type: "item"
+				}
+			]
+			title: "Draconic Metropolis Core"
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["33FA234C4D4FF610"]
+			description: [
+				"Check EMI: Create Brass Casing + Powah Energized Steel crafts 2x Oritech Machine Cores, and Precision Mechanisms stamp 2x AE2 Processors!"
+			]
+			icon: { id: "oritech:machine_core_2" }
+			id: "10FF295B1669419C"
+			rewards: [
+				{
+					id: "2A29A8EA65AC292F"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			subtitle: "Optional Cross-Mod Accelerator"
+			tasks: [
+				{
+					id: "3A23D22FF6197066"
+					title: "Create + Powah -> 2x Oritech Cores"
+					type: "checkmark"
+				}
+			]
+			title: "Create + Powah -> 2x Oritech Cores"
+			x: -1.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["3726AD36D3A78F5D"]
+			description: [
+				"Sophisticated + Pipez craft 2x AE2 Storage Buses, and Tech T4 + Realm T4 craft 2x Stellaris Rocket Engines!"
+			]
+			icon: { id: "ae2:storage_bus" }
+			id: "175E8991CD7EBF76"
+			rewards: [
+				{
+					id: "25D5A8EBA71D8598"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "diamond"
+			subtitle: "Optional Cross-Mod Accelerator"
+			tasks: [
+				{
+					id: "1B4F78D5C38C6071"
+					title: "Warehouse Bus & Rocket Shortcuts"
+					type: "checkmark"
+				}
+			]
+			title: "Warehouse Bus & Rocket Shortcuts"
+			x: 1.0d
+			y: 2.5d
+		}
+	]
+	title: "Industrial Governor"
+}

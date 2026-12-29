@@ -1,0 +1,361 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "05_techno_arcanist"
+	group: "2D0C8FFE874543DE"
+	icon: { id: "arseng:source_acceptor" }
+	id: "3744728E8F119292"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Wizardry + Tech Hybrid: Create + Create: Thaumaturgy + Ars Creo + Ars Nouveau + Thaumaturge + Ars Energistique + AE2 + Powah + Oritech + CC: Tweaked."
+				"Run brass factories on Starbuncles, store magic on ME drives, and fire Cataclysm spells from an exo-suit."
+			]
+			icon: { id: "arseng:source_acceptor" }
+			id: "4804BA397CCF978F"
+			rewards: [
+				{
+					id: "10BBA5BE9320D078"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "5B85862C31EEF868"
+					item: { count: 1, id: "ars_nouveau:worn_notebook" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Choose or blend freely — zero hard mod locks"
+			tasks: [
+				{
+					id: "380B7F0F79FEA8BD"
+					title: "Path of the Techno-Arcanist (Magitek)"
+					type: "checkmark"
+				}
+			]
+			title: "Path of the Techno-Arcanist (Magitek)"
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4804BA397CCF978F"]
+			description: [
+				"Power early Create shafts with an Ars Creo Starbuncle Wheel and start Thaumaturge alchemy."
+			]
+			icon: { id: "ars_creo:starbuncle_wheel" }
+			id: "1E38E58F7BE2E2BB"
+			rewards: [
+				{
+					id: "61B9E44BF5FA2623"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "Tier 1 — Frontier"
+			tasks: [
+				{
+					id: "5842E4897B35201F"
+					item: { count: 1, id: "ars_creo:starbuncle_wheel" }
+					type: "item"
+				}
+			]
+			title: "Starbuncle Clockwork (Ars Creo)"
+			x: -4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["4804BA397CCF978F"]
+			description: [
+				"Automate Source Gems & Crucible crafts while grabbing your first Iron's Spellbook."
+			]
+			icon: { id: "create:brass_casing" }
+			id: "79FB0402DC912BB3"
+			rewards: [
+				{
+					id: "51D9C5C2C10066E9"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "Tier 1 — Frontier"
+			tasks: [
+				{
+					id: "73821C72C5302EB7"
+					item: { count: 1, id: "create:brass_casing" }
+					type: "item"
+				}
+			]
+			title: "Arcane Brass & Iron's Spells"
+			x: -4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1E38E58F7BE2E2BB"]
+			description: [
+				"Run Powah wireless charging alongside Drygmy Containment Jar shrines and Thaumium crafting."
+			]
+			icon: { id: "powah:player_transmitter_hardened" }
+			id: "2D243C453757C9A9"
+			rewards: [
+				{
+					id: "11096BD3EB1098F1"
+					type: "xp"
+					xp: 200
+				}
+			]
+			subtitle: "Tier 2 — Sky & Fire"
+			tasks: [
+				{
+					id: "71EA160A878647B5"
+					item: { count: 1, id: "powah:player_transmitter_hardened" }
+					type: "item"
+				}
+			]
+			title: "Powah + Ars Drygmy Pipeline"
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["79FB0402DC912BB3"]
+			description: [
+				"Digitize Ars Source into AE2 ME Source Cells and autocraft Enchanting Apparatus recipes!"
+			]
+			icon: { id: "arseng:source_acceptor" }
+			id: "400DDBB545A7EF79"
+			rewards: [
+				{
+					id: "22AC06D33725985C"
+					type: "xp"
+					xp: 200
+				}
+			]
+			subtitle: "Tier 2 — Sky & Fire"
+			tasks: [
+				{
+					id: "1DCFFCE7C80036C5"
+					item: { count: 1, id: "arseng:source_acceptor" }
+					type: "item"
+				}
+			]
+			title: "Ars Energistique (ME Source)"
+			x: -2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2D243C453757C9A9"]
+			description: [
+				"Link Oritech multiblocks and Enderic Lasers with CC: Tweaked Lua controllers and Tesseract."
+			]
+			icon: { id: "computercraft:computer_advanced" }
+			id: "1E437EB8D3605F56"
+			rewards: [
+				{
+					id: "6AB567CE59744D73"
+					type: "xp"
+					xp: 350
+				}
+			]
+			subtitle: "Tier 3 — Under-Realms"
+			tasks: [
+				{
+					id: "635AC3E13A8CFA75"
+					item: { count: 1, id: "computercraft:computer_advanced" }
+					type: "item"
+				}
+			]
+			title: "Oritech + CC: Tweaked Grid"
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["400DDBB545A7EF79"]
+			description: [
+				"Wear an Oritech Exo-Suit charged by Powah while casting Archmage & Iron's Legendary spells."
+			]
+			icon: { id: "oritech:exo_chestplate" }
+			id: "436893309D7AF593"
+			rewards: [
+				{
+					id: "20EEEA2ABB9B8940"
+					type: "xp"
+					xp: 350
+				}
+			]
+			subtitle: "Tier 3 — Under-Realms"
+			tasks: [
+				{
+					id: "1B39CDF5F50D2B2A"
+					item: { count: 1, id: "oritech:exo_chestplate" }
+					type: "item"
+				}
+			]
+			title: "Magitek Exo-Caster"
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1E437EB8D3605F56"]
+			description: [
+				"Extend AE2 + ME Source across Otherside and The End with Quantum Singularities & Powah Nitro."
+			]
+			icon: { id: "ae2:quantum_entangled_singularity" }
+			id: "7F1B146910832464"
+			rewards: [
+				{
+					id: "19EBE3C411C42B51"
+					type: "xp"
+					xp: 500
+				}
+			]
+			subtitle: "Tier 4 — Abyss & Void"
+			tasks: [
+				{
+					id: "7FBAA6F73E44AEC6"
+					item: { count: 1, id: "ae2:quantum_entangled_singularity" }
+					type: "item"
+				}
+			]
+			title: "Quantum Arcane Bridge"
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["436893309D7AF593"]
+			description: [
+				"Forge Thaumaturge Void Metal & Cataclysm: Spellbooks powered by automated HNN & Drygmy farms."
+			]
+			icon: { id: "cataclysm_spellbooks:technomancy_upgrade_orb" }
+			id: "3C268A6BA75D1606"
+			rewards: [
+				{
+					id: "22E8FDD4EA0B30C7"
+					type: "xp"
+					xp: 500
+				}
+			]
+			subtitle: "Tier 4 — Abyss & Void"
+			tasks: [
+				{
+					id: "7C54CE4A418508AA"
+					item: { count: 1, id: "cataclysm_spellbooks:technomancy_upgrade_orb" }
+					type: "item"
+				}
+			]
+			title: "Void-Infused Cataclysm Magic"
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7F1B146910832464"]
+			description: [
+				"Launch Stellaris Rockets fueled by Oritech refineries, AE2 autocrafting, and Arcane catalysts."
+			]
+			icon: { id: "stellaris:rocket_engine" }
+			id: "64D5ECD32AEA5D87"
+			rewards: [
+				{
+					id: "4D4CC6D9804E73F0"
+					type: "xp"
+					xp: 800
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Tier 5 — Orbit & Chaos"
+			tasks: [
+				{
+					id: "1577AD8993CD29A1"
+					item: { count: 1, id: "stellaris:rocket_engine" }
+					type: "item"
+				}
+			]
+			title: "Magitek Starships"
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3C268A6BA75D1606"]
+			description: [
+				"Automate Draconic Fusion Crafting via AE2 + CC: Tweaked and pair Chaotic shields with Endgame Spells."
+			]
+			icon: { id: "draconicevolution:awakened_core" }
+			id: "4B51105F155E4684"
+			rewards: [
+				{
+					id: "4C005DD96A54C6EA"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Tier 5 — Endgame Pinnacle"
+			tasks: [
+				{
+					id: "26671D290CADAFD1"
+					item: { count: 1, id: "draconicevolution:awakened_core" }
+					type: "item"
+				}
+			]
+			title: "Astral Singularity Archon"
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2D243C453757C9A9"]
+			description: [
+				"Check EMI: Combine Wizardry T2 + Tech T2 for 2x Ars Energistique Source Acceptors and 2x AE2 Processors!"
+			]
+			icon: { id: "arseng:me_source_jar" }
+			id: "7C5FA2BA9B8002F9"
+			rewards: [
+				{
+					id: "4B9B414AD5FF9EF5"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			subtitle: "Optional Cross-Mod Accelerator"
+			tasks: [
+				{
+					id: "4832A9BB11DEF621"
+					title: "Magitek 2x Source Acceptor & Processors"
+					type: "checkmark"
+				}
+			]
+			title: "Magitek 2x Source Acceptor & Processors"
+			x: -1.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["436893309D7AF593"]
+			description: [
+				"Use Tech T4 + Tier 4 Catalysts + End/Otherside drops for 2x Stellaris Rocket Engines."
+			]
+			icon: { id: "stellaris:rocket_station" }
+			id: "1891755377CBC7D9"
+			rewards: [
+				{
+					id: "5654EE9CDB0AB001"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "diamond"
+			subtitle: "Optional Cross-Mod Accelerator"
+			tasks: [
+				{
+					id: "47465653C3ED286C"
+					title: "Arcane-Overclocked Rockets"
+					type: "checkmark"
+				}
+			]
+			title: "Arcane-Overclocked Rockets"
+			x: 1.0d
+			y: 2.5d
+		}
+	]
+	title: "Techno-Arcanist (Magitek)"
+}
