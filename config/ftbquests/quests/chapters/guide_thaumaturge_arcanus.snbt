@@ -981,8 +981,8 @@
 				{ type: "xp", xp: 410, id: "21DE6A77EA7E0711" }
 				{
 					type: "item"
-					item: { id: "thaumaturge:primordial_pearl_nodule", count: 1 }
-					count: 2
+					item: { id: "thaumaturge:primordial_pearl", count: 1 }
+					count: 1
 					id: "420CDD9327D47FC0"
 				}
 				{

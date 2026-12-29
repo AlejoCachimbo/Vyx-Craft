@@ -22,7 +22,8 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.4,
                 "deps": [],
-                "item": "apotheosis:book",
+                "item": "patchouli:guide_book",
+                "icon": "patchouli:guide_book",
                 "xp": 25,
                 "reward": "apotheosis:gem_dust*4 minecraft:experience_bottle*4",
                 "desc": [

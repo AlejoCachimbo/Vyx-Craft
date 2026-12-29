@@ -1277,9 +1277,9 @@
 		"Install the rewarded Pickup Upgrade inside the right-hand upgrade tab and configure its allow/block filter. Filtering ores, mob drops, and dungeon loot straight into your pack keeps your hotbar clear during hectic Better Combat skirmishes."
 	]
 	quest.25BC7C56019750AB.title: "Explorer's Field Guide"
-	quest.25BC7C56019750AB.quest_subtitle: "Catalog wildlife, monsters, and rare biomes as you roam"
+	quest.25BC7C56019750AB.quest_subtitle: "Scan wildlife, monsters, and bosses with a Spyglass"
 	quest.25BC7C56019750AB.quest_desc: [
-		"Craft the Field Guide from a book, leather, and paper (check JEI for the exact pattern), and pair it with a Field Guide Lens. Looking at creatures or points of interest through the lens records entries directly into your journal."
+		"Craft or pull out your Spyglass and look through it at wildlife, monsters, plants, and bosses to scan entries directly into your built-in Field Guide journal (press your Field Guide keybind to browse unlocked pages and loot drops)."
 		"Treat the Field Guide as your living bestiary across the Overworld and modded dimensions. Logging local fauna also sets you up for the Wildlife \\& Herds branch above, where pelts, companions, and lodge trophies await."
 	]
 	quest.45F138B20D79C205.title: "Combat Target Dummy"
@@ -1342,11 +1342,11 @@
 		"Craft a Cooking Pot from five iron ingots, two bricks, a water bucket, and a wooden shovel, then rest it directly atop your Campfire or a Farmer's Delight Stove. Combine meats, crops, and bowls to simmer hearty dishes."
 		"Nourishment and Comfort buffs from cooked meals keep natural health regeneration rolling between Better Combat combos and Combat Roll dodges. Pack bowls into your backpack's Feeding Upgrade so you never stall out mid-fight."
 	]
-	quest.2F9EE4B6DF1064F6.title: "Field Sleeping Bag"
+	quest.2F9EE4B6DF1064F6.title: "Field Sleeping Upgrade"
 	quest.2F9EE4B6DF1064F6.quest_subtitle: "Pass dangerous nights on the road without moving your home spawn"
 	quest.2F9EE4B6DF1064F6.quest_desc: [
-		"Craft a Sleeping Bag from wool and leather (check JEI for Sophisticated Backpacks' recipe) or slot the rewarded Sleeping Upgrade directly into your backpack so you can rest with a single click."
-		"Sleeping in a Sleeping Bag skips nightfall and resets phantom timers without overwriting your home bed respawn point. It is essential exploration camp gear when crossing unfamiliar biomes far from a Waystone."
+		"Craft a Sophisticated Backpacks Sleeping Upgrade (already pre-installed inside your starter Sovereign Pack!) and slot it into any backpack to deploy a portable bedroll with a single click."
+		"Using the Sleeping Upgrade skips nightfall and resets phantom timers without overwriting your home bed respawn point. It is essential exploration camp gear when crossing unfamiliar biomes far from a Waystone."
 	]
 	quest.5DAC77C47E80670C.title: "Naturalist's Capture Net"
 	quest.5DAC77C47E80670C.quest_subtitle: "Safely catch butterflies, snails, and small wildlife alive"
@@ -1456,11 +1456,11 @@
 		"Compact nine diamonds into a Diamond Block as a milestone tribute to your character's progression into Abyssal and Cosmic territory. By now your Pufferfish's Skills tree should be packed with high-tier passive multipliers."
 		"Remember that Skill Tree passives multiply directly with Jewelry rings, Apotheosis gems, Silent Gear traits, and Vyx-Craft's 5-tier weapon curve. Layering all four systems is how solo players cleanly defeat Tier 4–5 calamities."
 	]
-	quest.5FDD2C08BFBB46A6.title: "Totem of Void Undying"
+	quest.5FDD2C08BFBB46A6.title: "Totem of Dream \\& Void Failsafe"
 	quest.5FDD2C08BFBB46A6.quest_subtitle: "Ultimate survival failsafe for End, Aether, and Space raids"
 	quest.5FDD2C08BFBB46A6.quest_desc: [
-		"Craft a Totem of Void Undying from a Totem of Undying, Ender Pearls, and Chorus Fruit (check JEI), then slot it into your Curios Charm bay or carry it in your offhand."
-		"If a boss knockback or missed grapple sends you tumbling into the End void or off an Aether island, the Void Totem triggers automatically and teleports you safely upward with Slow Falling—protecting hours of custom gear in one heartbeat."
+		"Craft an L2Complements Totem of Dream (check EMI) and carry it in your Curios/Accessories Charm bay or offhand—upgradable later into the reusable Eternal Totem of Dream."
+		"If a boss slam or Void fall would kill you in the End, Aether, or Space, the Totem of Dream intercepts death and warps you safely home with full gear intact—an unmatched safety net alongside Corail Tombstone's void-safe graves and PlayerRevive."
 	]
 	quest.54B956BBEE79E876.title: "Relic Experience Infusions"
 	quest.54B956BBEE79E876.quest_subtitle: "Level, reroll, and master Relics abilities"
@@ -4315,11 +4315,11 @@
 		"Imbue Flaming Strike or Firebreath onto a Keeper Flamberge to turn every melee engagement into an inferno while benefiting from your 0.85x sword cooldown advantage."
 		"Step straight down from here to enter the Cataclysm: Spellbooks heavy weapon and battlemage armor wing!"
 	]
-	quest.19225A06F38D7A9B.title: "Decrepit Scythe \\& Obsidian Katana"
-	quest.19225A06F38D7A9B.quest_subtitle: "Reap souls with Blood scythes and razor-fast arcane katanas"
+	quest.19225A06F38D7A9B.title: "Decrepit Scythe \\& Spellbreaker"
+	quest.19225A06F38D7A9B.quest_subtitle: "Reap souls with Blood scythes and razor-fast arcane blades"
 	quest.19225A06F38D7A9B.quest_desc: [
 		"Defeat the Dead King in underground Catacombs (or forge Blood-infused steel) to wield the Decrepit Scythe, a sweeping Blood Spellblade weapon with built-in vampiric synergy."
-		"Craft an Obsidian Katana for swift Better Combat slashes paired with high innate Spell Power—Vyx-Craft ensures both weapons accept full vanilla and Apothic weapon enchantments cleanly."
+		"Forge the Spellbreaker for swift Better Combat slashes paired with high innate Spell Power—Vyx-Craft ensures both weapons accept full vanilla and Apothic weapon enchantments cleanly."
 		"Pair either weapon with Blood Upgrade Orbs and an Eternal Stella later to keep your favorite spellblade indestructible forever."
 	]
 	quest.197C68B4B55F9AC1.title: "Iron's Apothic Invaders \\& Caster Gems"

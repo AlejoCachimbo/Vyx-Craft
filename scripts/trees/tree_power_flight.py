@@ -38,7 +38,7 @@ TREES = [
                 "deps": ["ori_ores"],
                 "item": "oritech:machine_core_1",
                 "xp": 35,
-                "reward": "oritech:machine_plating*8 oritech:magnetic_coil*4",
+                "reward": "oritech:machine_plating_block*8 oritech:magnetic_coil*4",
                 "desc": [
                     "Craft Machine Plating and your first Machine Core 1 to anchor Oritech's industrial machines. In Vyx-Craft, Oritech stone inputs accept any block in the solid stone tag, including deepslate, andesite, holystone, and grimstone.",
                     "Most Oritech processors assemble as compact multiblocks around their base block. Check the holographic ghost preview when placing a machine so you leave enough clearance for Machine Cores and future Addons.",
@@ -554,7 +554,7 @@ TREES = [
                 "deps": ["ori_pulverizer"],
                 "item": "oritech:machine_extender",
                 "xp": 50,
-                "reward": "oritech:machine_extender*2 oritech:machine_plating*8",
+                "reward": "oritech:machine_extender*2 oritech:machine_plating_block*8",
                 "desc": [
                     "Every Oritech machine exposes designated addon ports highlighted when you hold an addon or Machine Extender. Place Machine Extenders on those ports to chain additional upgrade slots around tight factory corners.",
                     "Check each machine's tooltip for its maximum addon chain depth—higher Machine Core tiers let you attach more Extenders and stronger addons simultaneously.",

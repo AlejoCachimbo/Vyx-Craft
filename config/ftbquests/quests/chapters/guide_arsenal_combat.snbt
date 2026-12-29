@@ -681,7 +681,7 @@
 		}
 		{
 			id: "144C11AB38D9601E"
-			icon: { id: "simplybows:unique_bow" }
+			icon: { id: "simplybows:echo_bow" }
 			x: 17.5d
 			y: -2.5d
 			shape: "diamond"
@@ -689,7 +689,7 @@
 			tasks: [
 				{
 					type: "item"
-					item: { id: "simplybows:unique_bow", count: 1 }
+					item: { id: "simplybows:echo_bow", count: 1 }
 					count: 1
 					id: "2CC53D96B24EF25F"
 				}

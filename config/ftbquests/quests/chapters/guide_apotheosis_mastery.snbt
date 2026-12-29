@@ -21,7 +21,7 @@
 	quests: [
 		{
 			id: "36917625F891BE48"
-			icon: { id: "apotheosis:book" }
+			icon: { id: "patchouli:guide_book" }
 			x: 0.0d
 			y: 0.0d
 			shape: "hexagon"
@@ -29,7 +29,7 @@
 			tasks: [
 				{
 					type: "item"
-					item: { id: "apotheosis:book", count: 1 }
+					item: { id: "patchouli:guide_book", count: 1 }
 					count: 1
 					id: "3A5673792771DA0F"
 				}

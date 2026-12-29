@@ -76,7 +76,7 @@
 				{ type: "xp", xp: 35, id: "5BA1E9DBDC5B9392" }
 				{
 					type: "item"
-					item: { id: "oritech:machine_plating", count: 1 }
+					item: { id: "oritech:machine_plating_block", count: 1 }
 					count: 8
 					id: "552A0F6235DB295B"
 				}
@@ -1104,7 +1104,7 @@
 				}
 				{
 					type: "item"
-					item: { id: "oritech:machine_plating", count: 1 }
+					item: { id: "oritech:machine_plating_block", count: 1 }
 					count: 8
 					id: "18315D496E10C40C"
 				}

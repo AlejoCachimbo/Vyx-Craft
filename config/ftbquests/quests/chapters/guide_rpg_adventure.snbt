@@ -117,7 +117,7 @@
 		}
 		{
 			id: "25BC7C56019750AB"
-			icon: { id: "fieldguide:field_guide" }
+			icon: { id: "minecraft:spyglass" }
 			x: 7.5d
 			y: 0.0d
 			shape: "square"
@@ -125,7 +125,7 @@
 			tasks: [
 				{
 					type: "item"
-					item: { id: "fieldguide:field_guide", count: 1 }
+					item: { id: "minecraft:spyglass", count: 1 }
 					count: 1
 					id: "1B3C202CD68A43AF"
 				}
@@ -134,8 +134,8 @@
 				{ type: "xp", xp: 50, id: "4F5B342232771FE0" }
 				{
 					type: "item"
-					item: { id: "fieldguide:lens", count: 1 }
-					count: 1
+					item: { id: "minecraft:amethyst_shard", count: 1 }
+					count: 2
 					id: "145C0CD4E90EC510"
 				}
 				{
@@ -469,7 +469,7 @@
 		}
 		{
 			id: "2F9EE4B6DF1064F6"
-			icon: { id: "sophisticatedbackpacks:sleeping_bag" }
+			icon: { id: "sophisticatedbackpacks:sleeping_upgrade" }
 			x: 5.0d
 			y: -2.5d
 			shape: "circle"
@@ -477,7 +477,7 @@
 			tasks: [
 				{
 					type: "item"
-					item: { id: "sophisticatedbackpacks:sleeping_bag", count: 1 }
+					item: { id: "sophisticatedbackpacks:sleeping_upgrade", count: 1 }
 					count: 1
 					id: "5D53252C44C7A5C8"
 				}
@@ -486,7 +486,7 @@
 				{ type: "xp", xp: 45, id: "2299BA81DF3715E7" }
 				{
 					type: "item"
-					item: { id: "sophisticatedbackpacks:sleeping_upgrade", count: 1 }
+					item: { id: "sophisticatedbackpacks:upgrade_base", count: 1 }
 					count: 1
 					id: "2D39E1530939282F"
 				}
@@ -891,7 +891,7 @@
 		}
 		{
 			id: "52EED22CB6D87C3E"
-			icon: { id: "wildernature:tooting_bison_horn" }
+			icon: { id: "wildernature:bison_horn" }
 			x: 15.0d
 			y: -5.0d
 			shape: "diamond"
@@ -899,7 +899,7 @@
 			tasks: [
 				{
 					type: "item"
-					item: { id: "wildernature:tooting_bison_horn", count: 1 }
+					item: { id: "wildernature:bison_horn", count: 1 }
 					count: 1
 					id: "337216C0CF1DB3F1"
 				}
@@ -1083,7 +1083,7 @@
 		}
 		{
 			id: "5FDD2C08BFBB46A6"
-			icon: { id: "voidtotem:totem_of_void_undying" }
+			icon: { id: "l2complements:totem_of_dream" }
 			x: 20.0d
 			y: 2.5d
 			shape: "hexagon"
@@ -1091,7 +1091,7 @@
 			tasks: [
 				{
 					type: "item"
-					item: { id: "voidtotem:totem_of_void_undying", count: 1 }
+					item: { id: "l2complements:totem_of_dream", count: 1 }
 					count: 1
 					id: "7DCC810BE1673795"
 				}

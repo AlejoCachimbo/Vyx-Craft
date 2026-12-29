@@ -108,14 +108,14 @@
 				{ type: "xp", xp: 55, id: "29FDF3C5EDB70D17" }
 				{
 					type: "item"
-					item: { id: "irons_spellbooks:scroll_pouch", count: 1 }
-					count: 1
+					item: { id: "irons_spellbooks:arcane_essence", count: 1 }
+					count: 12
 					id: "12D7C44FB6030A20"
 				}
 				{
 					type: "item"
-					item: { id: "irons_spellbooks:arcane_essence", count: 1 }
-					count: 8
+					item: { id: "minecraft:leather", count: 1 }
+					count: 4
 					id: "2A06660F420903CC"
 				}
 			]
@@ -909,29 +909,23 @@
 			tasks: [
 				{
 					type: "item"
-					item: { id: "irons_spellbooks:affinity_ring_fire", count: 1 }
+					item: { id: "irons_spellbooks:affinity_ring", count: 1 }
 					count: 1
 					id: "199A1C9842623681"
-				}
-				{
-					type: "item"
-					item: { id: "irons_spellbooks:affinity_ring_ice", count: 1 }
-					count: 1
-					id: "63874AD9DA545068"
 				}
 			]
 			rewards: [
 				{ type: "xp", xp: 155, id: "5F27F8FAFD89B52E" }
 				{
 					type: "item"
-					item: { id: "irons_spellbooks:affinity_ring_lightning", count: 1 }
-					count: 1
+					item: { id: "irons_spellbooks:fire_rune", count: 1 }
+					count: 2
 					id: "4B96100270723E1D"
 				}
 				{
 					type: "item"
-					item: { id: "irons_spellbooks:affinity_ring_ender", count: 1 }
-					count: 1
+					item: { id: "irons_spellbooks:ice_rune", count: 1 }
+					count: 2
 					id: "1045F2151CFE46C8"
 				}
 			]
@@ -1197,7 +1191,7 @@
 				}
 				{
 					type: "item"
-					item: { id: "irons_spellbooks:affinity_ring_eldritch", count: 1 }
+					item: { id: "irons_spellbooks:affinity_ring", count: 1 }
 					count: 1
 					id: "29467B98972E364A"
 				}
@@ -1349,7 +1343,7 @@
 				}
 				{
 					type: "item"
-					item: { id: "irons_spellbooks:obsidian_katana", count: 1 }
+					item: { id: "irons_spellbooks:spellbreaker", count: 1 }
 					count: 1
 					id: "38279DDA84497B69"
 				}
@@ -1718,8 +1712,8 @@
 				{ type: "xp", xp: 370, id: "3C43ADCF11369400" }
 				{
 					type: "item"
-					item: { id: "cataclysm_spellbooks:affinity_ring_abyssal", count: 1 }
-					count: 1
+					item: { id: "cataclysm_spellbooks:abyssal_rune", count: 1 }
+					count: 2
 					id: "2D77E7C4D2269715"
 				}
 				{

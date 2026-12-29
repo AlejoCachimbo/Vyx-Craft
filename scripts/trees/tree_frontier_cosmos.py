@@ -1379,7 +1379,7 @@ TREES = [
                 "icon": "stellaris:upgrade_station",
                 "deps": ["st_heavy_casing"],
                 "xp": 175,
-                "reward": "stellaris:base_module_tier_1*2 stellaris:energy_module",
+                "reward": "stellaris:base_module_tier_1*2 stellaris:fuel_module",
                 "desc": [
                     "Build an Upgrade Station from Heavy Metal Ingots, Iron Plating Blocks, lapis, and a Tier 1 Base Module.",
                     "Place your Space Suit or Jet Suit pieces inside the Upgrade Station to snap in utility modules like Auto-Feeder, Fuel Storage, Oil Finder, and Jet thrusters.",

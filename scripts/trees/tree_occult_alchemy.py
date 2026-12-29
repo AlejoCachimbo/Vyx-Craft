@@ -1029,7 +1029,7 @@ TREES = [
                 "icon": "occultism:stable_wormhole",
                 "shape": "circle",
                 "xp": 180,
-                "reward": "occultism:wormhole_frame*2 minecraft:ender_eye*2",
+                "reward": "occultism:dimensional_matrix minecraft:ender_eye*2",
                 "desc": [
                     "Infuse a Wormhole Frame with a Foliot ritual to create a Stable Wormhole, Shift-right-click your Storage Actuator to link it, and place the Wormhole anywhere in the world—even in another dimension.",
                     "Pipes, hoppers, Foliot transporters, or an AE2 ME Storage Bus attached to a Stable Wormhole interact directly with your entire Dimensional Storage inventory.",
@@ -1878,7 +1878,7 @@ TREES = [
                 "shape": "octagon",
                 "size": 1.2,
                 "xp": 410,
-                "reward": "thaumaturge:primordial_pearl_nodule*2 thaumaturge:ingot_void*4",
+                "reward": "thaumaturge:primordial_pearl thaumaturge:ingot_void*4",
                 "desc": [
                     "Combine an Elemental Pickaxe, an Elemental Shovel, Void Metal, and a Primordial Pearl on your Runic Infusion Altar to forge the legendary Primal Crusher.",
                     "It mines stone and dirt alike in a sweeping 3x3 square, repairs itself like Void Metal, and comes naturally imbued with Refining and innate AoE excavation speed—making deep mining expeditions effortless.",

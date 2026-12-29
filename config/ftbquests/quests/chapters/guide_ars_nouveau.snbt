@@ -330,7 +330,7 @@
 				{ type: "xp", xp: 140, id: "6D67EF225650EE44" }
 				{
 					type: "item"
-					item: { id: "ars_nouveau:blaze_fiber", count: 1 }
+					item: { id: "ars_nouveau:magebloom_fiber", count: 1 }
 					count: 4
 					id: "7D3211BE068B54C6"
 				}
@@ -444,8 +444,8 @@
 				{ type: "xp", xp: 450, id: "3D826A94D7C5731F" }
 				{
 					type: "item"
-					item: { id: "ars_nouveau:end_fiber", count: 1 }
-					count: 4
+					item: { id: "ars_nouveau:magebloom_fiber", count: 1 }
+					count: 6
 					id: "3A9A9AA697BB946A"
 				}
 				{
@@ -1300,7 +1300,7 @@
 				{ type: "xp", xp: 155, id: "2D9AAB703AE3CBD1" }
 				{
 					type: "item"
-					item: { id: "ars_nouveau:blaze_fiber", count: 1 }
+					item: { id: "ars_nouveau:magebloom_fiber", count: 1 }
 					count: 8
 					id: "5641947F9B0D230C"
 				}
@@ -1344,7 +1344,7 @@
 				}
 				{
 					type: "item"
-					item: { id: "ars_nouveau:end_fiber", count: 1 }
+					item: { id: "ars_nouveau:magebloom_fiber", count: 1 }
 					count: 4
 					id: "2D965CD57A536F95"
 				}
@@ -1388,7 +1388,7 @@
 				{ type: "xp", xp: 230, id: "652F2BDE5E88EBF9" }
 				{
 					type: "item"
-					item: { id: "ars_nouveau:end_fiber", count: 1 }
+					item: { id: "ars_nouveau:magebloom_fiber", count: 1 }
 					count: 8
 					id: "18F31AA53EF469EC"
 				}

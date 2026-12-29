@@ -1094,7 +1094,7 @@
 				}
 				{
 					type: "item"
-					item: { id: "stellaris:energy_module", count: 1 }
+					item: { id: "stellaris:fuel_module", count: 1 }
 					count: 1
 					id: "7000E16DD3503E51"
 				}
