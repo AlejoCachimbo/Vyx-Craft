@@ -1,0 +1,257 @@
+{
+	id: "5FBCB93B0878A137"
+	filename: "guide_immersive_aircraft_flight"
+	group: ""
+	icon: { id: "immersive_aircraft:airship" }
+	autofocus_id: "70F8CF79E3567B83"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 12
+	quest_links: [
+		{
+			id: "442416B2B015EE8A"
+			linked_quest: "27A888C397DF9193"
+			x: 0.0d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "70F8CF79E3567B83"
+			icon: { id: "immersive_aircraft:hull" }
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "immersive_aircraft:hull", count: 1 }
+					count: 1
+					id: "557DBEE500F5747C"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 10, id: "6C958B415AD10976" }
+				{
+					type: "item"
+					item: { id: "minecraft:bread", count: 1 }
+					count: 2
+					id: "6467E7BFDBFE6211"
+				}
+			]
+			dependencies: [ "27A888C397DF9193" ]
+		}
+		{
+			id: "133CB9FC148689B0"
+			icon: { id: "immersive_aircraft:boiler" }
+			x: 2.5d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "immersive_aircraft:boiler", count: 1 }
+					count: 1
+					id: "15237E99AC21E117"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 10, id: "57BFAF1FABB8BB4B" }
+				{
+					type: "item"
+					item: { id: "minecraft:torch", count: 1 }
+					count: 6
+					id: "60E44234D2CAE8B8"
+				}
+			]
+			dependencies: [ "70F8CF79E3567B83" ]
+		}
+		{
+			id: "182817476F55A15A"
+			icon: { id: "immersive_aircraft:engine" }
+			x: 5.0d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "immersive_aircraft:engine", count: 1 }
+					count: 1
+					id: "5901987AA410AA54"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 10, id: "312A7AD649246401" }
+				{
+					type: "item"
+					item: { id: "minecraft:paper", count: 1 }
+					count: 4
+					id: "4FD77349DF6D6A35"
+				}
+			]
+			dependencies: [ "133CB9FC148689B0" ]
+		}
+		{
+			id: "1EC6F73C213DE6D2"
+			icon: { id: "immersive_aircraft:propeller" }
+			x: 7.5d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "immersive_aircraft:propeller", count: 1 }
+					count: 1
+					id: "1BA679606304CAE5"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 10, id: "5119A17BF152A3AC" }
+				{
+					type: "item"
+					item: { id: "minecraft:cooked_cod", count: 1 }
+					count: 2
+					id: "17FCBB6D6ABC3F8E"
+				}
+			]
+			dependencies: [ "182817476F55A15A" ]
+		}
+		{
+			id: "7CF29D6E9342F47D"
+			icon: { id: "immersive_aircraft:airship" }
+			x: 7.5d
+			y: 2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "immersive_aircraft:airship", count: 1 }
+					count: 1
+					id: "1C3FF4127E01E52F"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 15, id: "38DBBB62E4A5B272" }
+				{
+					type: "item"
+					item: { id: "minecraft:bread", count: 1 }
+					count: 2
+					id: "59511CAAAF98E4FD"
+				}
+			]
+			dependencies: [ "1EC6F73C213DE6D2" ]
+		}
+		{
+			id: "769E3A106CBF44BB"
+			icon: { id: "immersive_aircraft:quadrocopter" }
+			x: 5.0d
+			y: 2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "immersive_aircraft:quadrocopter", count: 1 }
+					count: 1
+					id: "464AEF467B2C70FD"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 15, id: "75CD8A543B6BB1A6" }
+				{
+					type: "item"
+					item: { id: "minecraft:torch", count: 1 }
+					count: 6
+					id: "6DC531E2244A5AA9"
+				}
+			]
+			dependencies: [ "7CF29D6E9342F47D" ]
+		}
+		{
+			id: "763CB947778C185D"
+			icon: { id: "immersive_aircraft:industrial_gears" }
+			x: 2.5d
+			y: 2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "immersive_aircraft:industrial_gears", count: 1 }
+					count: 1
+					id: "5A067D94CE7D44C5"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 15, id: "6C3A895638FCDD11" }
+				{
+					type: "item"
+					item: { id: "minecraft:paper", count: 1 }
+					count: 4
+					id: "725F9496D01E7484"
+				}
+			]
+			dependencies: [ "769E3A106CBF44BB" ]
+		}
+		{
+			id: "4B8E02FD8A3B3094"
+			icon: { id: "immersive_aircraft:hull_reinforcement" }
+			x: 0.0d
+			y: 2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "immersive_aircraft:hull_reinforcement", count: 1 }
+					count: 1
+					id: "6AE4600E83C0C129"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 15, id: "69B71FB8B4B79B37" }
+				{
+					type: "item"
+					item: { id: "minecraft:cooked_cod", count: 1 }
+					count: 2
+					id: "130D3374693E3A94"
+				}
+			]
+			dependencies: [ "763CB947778C185D" ]
+		}
+		{
+			id: "1C591940FB04DFE1"
+			icon: { id: "immersive_aircraft:warship" }
+			x: 0.0d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "immersive_aircraft:warship", count: 1 }
+					count: 1
+					id: "7215F496F74825E1"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 80, id: "1BEDC2DBB50F9A9D" }
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 4
+					id: "1C2C0E452B7F273B"
+				}
+			]
+			dependencies: [ "4B8E02FD8A3B3094" ]
+		}
+	]
+}

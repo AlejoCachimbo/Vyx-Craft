@@ -1,0 +1,205 @@
+"""Playable FTB quest guides for Create, AE2, and Powah with Oritech."""
+
+GUIDES = [
+    (
+        "create_production",
+        "Create Production",
+        "create:mechanical_crafter",
+        [
+            (
+                "First Water Power",
+                "create:large_water_wheel",
+                "Mix andesite with iron or zinc nuggets to craft Andesite Alloy, then turn alloy into shafts and cogwheels. Surround a shaft with planks for a Water Wheel, then ring that wheel with eight more planks to build a Large Water Wheel.",
+                "Place flowing water along one side so the current turns the wheel, since covering extra sides will not boost output. Large wheels spin slower than small ones but deliver far more stress capacity, and you can swap their wood look with planks.",
+            ),
+            (
+                "Pressing Plates",
+                "create:mechanical_press",
+                "Apply Andesite Alloy to a stripped log or wood block to make an Andesite Casing. Stack a shaft, that casing, and an iron block vertically to craft a Mechanical Press, then place it above a Depot or mechanical belt.",
+                "Drop iron, gold, or copper ingots beneath the head to stamp plates automatically. Your first golden sheets unlock the Engineer's Wrench for rotating blocks and Engineer's Goggles for reading speed and stress values on machines.",
+            ),
+            (
+                "Mixing and Prep",
+                "create:mechanical_mixer",
+                "Craft a Whisk from iron plates and Andesite Alloy, then combine a cogwheel, an Andesite Casing, and the Whisk for a Mechanical Mixer. Mount it above a Basin made from five Andesite Alloy and supply rotational force from the side.",
+                "A Mixer automates shapeless recipes plus Create mixes, including cheaper Andesite Alloy and cardboard Pulp from water with pulpifiable items. Use the filter slot on the Basin when two possible recipes conflict.",
+            ),
+            (
+                "Capturing Heat",
+                "create:empty_blaze_burner",
+                "Surround a block of netherrack with four iron plates to craft an Empty Blaze Burner. Carry it to a Nether fortress and right-click a live Blaze or a Blaze Spawner to capture a working Blaze Burner.",
+                "Set the filled burner directly beneath a Basin for heated mixing, or under fluid tanks to heat a steam boiler. Feed it coal, wood, or other flammable fuel regularly, or use a Deployer or Mechanical Arm later for hands-free fueling.",
+            ),
+            (
+                "Brass Alloying",
+                "create:brass_casing",
+                "Place a fueled Blaze Burner beneath your Basin and feed copper ingots and zinc ingots into the Mechanical Mixer. Heated mixing turns each pair into two Brass Ingots, and this pack keeps Create as the source for copper and brass.",
+                "Right-click a stripped log or wood block with a Brass Ingot to create a Brass Casing. Brass unlocks speed control, smart funnels, mechanical crafters, and deployers, so check that the burner is glowing if ingots refuse to blend.",
+            ),
+            (
+                "Clean Speed Control",
+                "create:rotation_speed_controller",
+                "Combine a Precision Mechanism above a Brass Casing to craft a Rotation Speed Controller. Make Precision Mechanisms through five loops of sequenced assembly on a golden sheet, keeping an eye out for random scrap returns.",
+                "Fit a large cogwheel onto the top of the controller and connect a shaft to the side, then scroll the side panel to pick exact RPM and direction. Check total load with a Stressometer so high speeds never stall your line.",
+            ),
+            (
+                "Large Grid Crafting",
+                "create:mechanical_crafter",
+                "Polish Rose Quartz with Sand Paper, place it over an iron plate for an Electron Tube, and combine that tube with a Brass Casing and a crafting table for three Mechanical Crafters. This pack also offers a three-tube recipe from charged certus, a source gem, iron plate, and redstone.",
+                "Arrange the crafter wall so every face arrow converges toward one exit pointing into a chest, and use the Wrench to adjust paths or merge rear inputs. Fill empty corner slots with Crafter Slot Covers, or pulse redstone to start partial recipes.",
+            ),
+            (
+                "Bulk Crushing Line",
+                "create:crushing_wheel",
+                "Build a five-by-five Mechanical Crafter wall to forge a pair of Crushing Wheels from Andesite Alloy, planks, and stone. Place the two wheels with a one-block gap between them and feed items into the top through chutes or belts.",
+                "Power the pair so both wheels spin inward toward the gap, pulling raw ore and rock down instead of tossing them away. Pair the crushed outputs below with Encased Fans blowing through water or lava to wash and smelt in bulk.",
+            ),
+            (
+                "Boiler Steam Power",
+                "create:steam_engine",
+                "Craft a Steam Engine from a golden plate, Andesite Alloy, and a copper block, then mount it against the side of a multiblock Fluid Tank boiler holding at least four tanks. Click the mounted engine with a shaft to create the kinetic output.",
+                "Pump steady water into the tank and place fueled Blaze Burners beneath the floor to climb power levels. Each power level supports one full-strength engine, so wear Engineer's Goggles to diagnose low water, heat, or tank size.",
+            ),
+            (
+                "Factory Logistics Hub",
+                "create:stock_ticker",
+                "Craft a Transmitter from copper plate, a lightning rod, and redstone, combine it over an Item Vault for a Stock Link, then wrap a Stock Link between glass and gold for a Stock Ticker. Right-click a Stock Link before placing the ticker to join its network.",
+                "Attach Packagers to vaults with matching Stock Links, and seat a mob or Blaze Burner in front of the ticker to act as your Stock Keeper. Use Chain Conveyors and Package Frogports to route addressed boxes between rooms and into future AE2 storage.",
+            ),
+        ],
+    ),
+    (
+        "ae2_storage_processing",
+        "AE2 Storage and Processing",
+        "ae2:crafting_terminal",
+        [
+            (
+                "Charge Quartz Early",
+                "ae2:charger",
+                "Shape iron and copper ingots into a Charger and craft a Wooden Crank from wooden rods and copper if you do not have FE power yet. Spin or power the Charger with Certus Quartz Crystals inside to produce Charged Certus Quartz.",
+                "Drop one Charged Certus Quartz Crystal, one Nether Quartz, and one redstone dust into a water block to transform them into two Fluix Crystals. Keep a small water basin beside the Charger because Fluix drives almost every AE2 component.",
+            ),
+            (
+                "Find a Meteorite",
+                "ae2:meteorite_compass",
+                "Place a vanilla compass inside your Charger to turn it into a Meteorite Compass. Follow its needle until you locate a sky stone crater, then mine down to the center chamber for the Mysterious Cube and certus quartz buds.",
+                "Break the Mysterious Cube to collect all four pressing plates for logic, calculation, engineering, and silicon circuits. Bring Silk Touch on a later trip if you want to haul budding certus blocks home for a renewable crystal farm.",
+            ),
+            (
+                "Stamp First Processors",
+                "ae2:inscriber",
+                "Craft an Inscriber from iron ingots, a copper ingot, and a piston. Load a press plate in the top slot to stamp gold, certus quartz, or diamond, then press Silicon made by smelting or blasting Certus Quartz Dust.",
+                "Sandwich each printed circuit with redstone dust and Printed Silicon to finish Logic, Calculation, and Engineering Processors. Once Create is running, you can also craft two processors at a time using a Precision Mechanism, redstone, and the matching gem or ingot.",
+            ),
+            (
+                "Power an Early Network",
+                "ae2:energy_acceptor",
+                "Craft Quartz Glass from quartz dust and glass, then surround a copper ingot with iron and Quartz Glass for an Energy Acceptor. Connect FE cables from Powah or Oritech to the acceptor to power your whole cable network.",
+                "Without an ME Controller, a single ad-hoc network still supports up to eight connected channel devices. Lay Fluix Smart Cable between parts while learning because its colored bands show how many channels are actively used.",
+            ),
+            (
+                "Digital Item Drives",
+                "ae2:drive",
+                "Build an ME Drive from iron ingots, an Engineering Processor, and Fluix Glass Cable. Connect it to your powered cable line so it can hold up to ten storage cells in one compact block.",
+                "Every AE2 cell tracks both total bytes and a hard cap of sixty-three unique item types. Keep massive single-item piles like cobblestone in outside chests rather than filling valuable drive slots, and add an ME Controller later when you pass eight channels.",
+            ),
+            (
+                "Craft a 4k Cell",
+                "ae2:item_storage_cell_4k",
+                "Start with three 1k storage components built from redstone, certus quartz, and a Logic Processor. Combine them with redstone, Quartz Glass, and a Calculation Processor for a 4k component, then place it into an Item Cell Housing.",
+                "Insert the finished cell into your ME Drive and watch its indicator LED. An orange light warns that item types are nearly full, while a red light means either bytes or types have hit capacity and overflow needs a fresh cell or external chest.",
+            ),
+            (
+                "One-Grid Crafting",
+                "ae2:crafting_terminal",
+                "Craft a Terminal from a Formation Core, Annihilation Core, illuminated panel, and Logic Processor, then combine it with a crafting table and a Calculation Processor for a Crafting Terminal. Mount the panel onto any connected cable face.",
+                "Right-click to search, pull, and craft items straight from digital storage without hopping between chests. Attach a Storage Bus to a Sophisticated Storage Controller using the pack's two-bus shortcut to view all existing chests inside the same terminal.",
+            ),
+            (
+                "Encode Auto Patterns",
+                "ae2:pattern_encoding_terminal",
+                "Combine your Crafting Terminal with an Engineering Processor to upgrade it into a Pattern Encoding Terminal. Switch between crafting mode for table recipes and processing mode for machines like furnaces, inscribers, or Oritech processors.",
+                "Place encoded blank patterns inside a Pattern Provider on the network. Surround crafting providers with Molecular Assemblers for table crafts, and point processing providers directly at the input side of the machine that finishes the recipe.",
+            ),
+            (
+                "Build a Crafting CPU",
+                "ae2:4k_crafting_storage",
+                "Craft a Crafting Unit from iron, Fluix Glass Cable, a Logic Processor, and a Calculation Processor, then combine it with a 4k cell component for 4k Crafting Storage. Place the block in a rectangular multiblock to form an active crafting CPU.",
+                "Add Crafting Co-Processing Units made from a Crafting Unit and an Engineering Processor so one CPU can drive multiple assemblers in parallel. Each simultaneous request needs its own separate CPU, so build two or three small units instead of one giant cube.",
+            ),
+            (
+                "Wireless and Quantum Link",
+                "ae2:wireless_access_point",
+                "Stack a Wireless Receiver, Calculation Processor, and Fluix Glass Cable to build a Wireless Access Point, then add Wireless Boosters to stretch range. Note that the receiver needs a Fluix Pearl, gated in this pack behind Enchanted Gravitite, a Tech T1 part, and a Tier 1 catalyst.",
+                "Link a wireless terminal inside the access point slot to craft across your base. When you want cross-dimension reach, build two Quantum Ring frames around Quantum Links and pair them with Quantum Entangled Singularities, gated behind Nebulite, Tech T3, Fluix Pearls, and a T3 boss trophy.",
+            ),
+        ],
+    ),
+    (
+        "powah_oritech_power",
+        "Powah and Oritech Power",
+        "powah:thermo_generator_basic",
+        [
+            (
+                "Powah Foundation Paste",
+                "powah:dielectric_paste",
+                "Combine coal, clay balls, and either a lava bucket for twenty-four paste or blaze powder for sixteen Dielectric Paste. Shape paste with iron bars into Dielectric Rods, then build Dielectric Casings, the Powah Wrench, and the Powah guidebook.",
+                "Craft Basic Energy Cables early once you have basic capacitors from iron, redstone blocks, and paste. Right-click cable ends with the Powah Wrench to switch pull, push, and disabled faces whenever power appears stuck inside a generator.",
+            ),
+            (
+                "Energize Powah Materials",
+                "powah:energizing_rod_basic",
+                "Upgrade a Starter Energizing Rod with a quartz block, Dielectric Casing, and basic capacitors to make a Basic Energizing Rod. Place an Energizing Orb near the center and set one or more rods within a nine-by-nine area around it.",
+                "Feed FE power directly into the rods instead of the orb itself. Use the orb to turn iron and gold into Energized Steel, blaze rods or four powder into Blazing Crystals, raw uraninite into refined Uraninite, and two blue ice into Dry Ice.",
+            ),
+            (
+                "Hands-Free Thermo Power",
+                "powah:thermo_generator_basic",
+                "Combine Blaze Powder, redstone, and a tiny capacitor into a Thermoelectric Plate, build the starter unit, then upgrade it into a Basic Thermo Generator with paste, iron, casing, and capacitors. Place it directly over a hot block or fluid.",
+                "Magma blocks, lava, and Blazing Crystal Blocks supply steadily stronger heat temperatures from bottom up. Pipe water into the generator as coolant so it creates quiet, continuous FE power for your orb, AE2 grid, and early Oritech machines.",
+            ),
+            (
+                "Wireless Gear Charging",
+                "powah:player_transmitter_basic",
+                "Craft an Aerial Pearl from paste, iron bars, and an ender pearl, then use it on a Zombie or Husk to obtain a Player Aerial Pearl. Build the starter transmitter with it, then upgrade to the Basic Player Transmitter.",
+                "Craft a Binding Card, right-click it in hand to bind it to yourself, and slot it into the powered transmitter to recharge inventory, armor, and offhand gear anywhere in the same dimension. Upgrade later toward hardened tiers when powering an Exo-Suit.",
+            ),
+            (
+                "First Oritech Power",
+                "oritech:basic_generator_block",
+                "Before building a foundry, craft Oritech Steel Ingots directly from two iron and two coal, and Electrum from two gold and two redstone. Combine nickel, copper, a furnace, and Magnetic Coils to build a Basic Generator.",
+                "Notice this pack removes Biosteel from the steel ingot tag, so keep real steel ready for crafting recipes. Feed coal or charcoal into the Basic Generator and connect Powah cables or Oritech energy pipes to move FE into your first machines.",
+            ),
+            (
+                "Oritech Ore Crushing",
+                "oritech:pulverizer_block",
+                "Craft Motors from steel, nickel, and Magnetic Coils, then combine iron, nickel, Motors, and either a copper block or Machine Plating to make a Pulverizer. Oritech plating accepts any solid stone tag block, including modded stones.",
+                "Feed raw ores and coal to produce dusts, and let the Pulverizer auto-combine small dusts back into whole ingots. Place Machine Speed Addon blocks beside it for throughput, and prepare Machine Core 2 using Brass Casing, Dielectric Casing, Core 1, and a T1 boss trophy when expanding addon extenders.",
+            ),
+            (
+                "High-Yield Alloying",
+                "oritech:foundry_block",
+                "Combine copper ingots, a Motor, Electrum Ingots, and a cauldron to craft a Foundry. Connect steady FE power and load two inputs at once for better alloy ratios than manual crafting tables.",
+                "Run iron with coal dust for efficient steel, diamond with nickel for Adamant Ingots, and platinum with netherite for Duratium Ingots. Keep coal dust flowing from the Pulverizer into the Foundry so alloy production stays automatic.",
+            ),
+            (
+                "Industrial Parts Line",
+                "oritech:assembler_block",
+                "Pair copper ingots, an Adamant Ingot, two vanilla Crafters, two Motors, and a blast furnace or plating to craft an Assembler. This machine builds higher-yield Motors, Coils, Processing Units, Flux Gates, and Enderic Lenses.",
+                "Add a Centrifuge alongside it to spin coal dust into Carbon Fibre Strands, biodiesel with sand into polymer resin for plastic sheets, or solid biofuel with water into raw biopolymer. You can also centrifuge AE2 Ender Dust or sculk to obtain Enderic Compound cleanly.",
+            ),
+            (
+                "Powah Uraninite Reactor",
+                "powah:reactor_basic",
+                "Energize raw uraninite or ore into refined Uraninite, craft four Starter Reactor blocks, then upgrade sets into Basic Reactor blocks using large basic capacitors and more Uraninite. Carry thirty-six blocks of the same tier in hand and click a clear three-by-four footprint to auto-assemble.",
+                "Feed Uraninite as fuel, add optional coal and redstone for extra efficiency, and supply water plus blue ice or Dry Ice as solid coolant. Powah reactors never explode, making them a forgiving power bridge into nuclear Oritech builds.",
+            ),
+            (
+                "Oritech Nuclear Power",
+                "oritech:reactor_controller",
+                "Place a Processing Unit on each side of a Reactor Wall to craft a Reactor Controller. Construct a variable-sized wall shell with identical interior vertical layers holding Reactor Rods, Heat Pipes, and Reactor Vents, plus fuel, absorber, and energy ports.",
+                "Insufficient cooling can trigger a catastrophic meltdown, so test cooling and a redstone cutoff port before loading Plutonium Pellets. As you push higher tiers, note that Ender Core, Niotic Crystal, Machine Core 4, and Machine Core 6 are all cross-mod gated across Twilight Forest, Eternal Starlight, Undergarden, and Enderscape.",
+            ),
+        ],
+    ),
+]

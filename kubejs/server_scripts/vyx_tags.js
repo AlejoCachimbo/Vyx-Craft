@@ -7,7 +7,7 @@ ServerEvents.tags('item', event => {
   event.add('twilightforest:portal/activator', 'vyx:twilight_key')
 
   // === BOSS REMEMBRANCE TAGS (Tiers 1-4) ===
-  // Any boss kill in a tier unlocks that tier's boss-gated progression without locking you to one encounter.
+  // Recipes consume a listed trophy. A boss's combat rating can differ from its trophy tier.
   event.add('vyx:boss_t1', [
     'mowziesmobs:wrought_helmet',
     'mowziesmobs:ice_crystal',
@@ -15,7 +15,7 @@ ServerEvents.tags('item', event => {
     'mobs_of_mythology:automaton_head',
     'bosses_of_mass_destruction:void_thorn',
     'graveyard:corruption',
-    'block_factorys_bosses:yeti_ice',
+    'block_factorys_bosses:ice_gauntlet',
     'twilightforest:lich_trophy',
   ])
   event.add('vyx:boss_t2', [
@@ -49,7 +49,7 @@ ServerEvents.tags('item', event => {
   // === TECH DOMAIN TAGS (any advanced Tech mod in the tier works) ===
   event.add('vyx:tech_t1', [
     'create:precision_mechanism',
-    'create:brass_ingot',
+    '#c:ingots/brass',
     'create:electron_tube',
     'powah:steel_energized',
     'ae2:logic_processor',
@@ -77,7 +77,6 @@ ServerEvents.tags('item', event => {
     'powah:crystal_niotic',
     'powah:ender_core',
     'hostilenetworks:prediction_matrix',
-    'tesseract:tesseract',
     'computercraft:wireless_modem_advanced',
   ])
   event.add('vyx:tech_t4', [
@@ -161,7 +160,7 @@ ServerEvents.tags('item', event => {
     'mowziesmobs:wrought_helmet',
     'born_in_chaos_v1:dark_metal_ingot',
     'born_in_chaos_v1:ethereal_spirit',
-    'mobs_of_mythology:bronze_ingot',
+    '#c:ingots/bronze',
   ])
   event.add('vyx:bruiser_t2', [
     'silentgear:crimson_steel_ingot',
@@ -248,7 +247,6 @@ ServerEvents.tags('item', event => {
     'stellaris:corronium_ingot',
     'stellaris:neptunium_ingot',
     'stellaris:plutonium_ingot',
-    'draconicevolution:draconium_ingot',
   ])
 
   // === CONVERGENCE TIER CATALYST TAGS ===

@@ -1,0 +1,45 @@
+{
+  "list": [
+    {
+      "attackScale": 1.0,
+      "blacklist": [],
+      "difficulty": {
+        "apply_chance": 1.0,
+        "base": 30,
+        "min": 70,
+        "scale": 0.0,
+        "suppression": 0.0,
+        "trait_chance": 1.0,
+        "variation": 0.0
+      },
+      "entities": "bosses_of_mass_destruction:gauntlet",
+      "healthScale": 0.75,
+      "items": [],
+      "maxLevel": 0,
+      "maxTraitCount": -1,
+      "minSpawnLevel": 0,
+      "presetTraitsOnly": false,
+      "specialConditions": [],
+      "traits": [
+        {
+          "cap": false,
+          "free": 2,
+          "min": 2,
+          "trait": "l2hostility:tank"
+        },
+        {
+          "cap": false,
+          "free": 2,
+          "min": 2,
+          "trait": "l2hostility:reflect"
+        },
+        {
+          "cap": false,
+          "free": 2,
+          "min": 2,
+          "trait": "l2hostility:soul_burner"
+        }
+      ]
+    }
+  ]
+}

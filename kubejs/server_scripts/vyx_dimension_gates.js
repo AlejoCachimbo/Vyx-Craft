@@ -218,7 +218,7 @@ ServerEvents.recipes(event => {
     'RBR',
     'SWS',
   ], {
-    S: 'stellaris:steel_ingot',
+    S: '#c:ingots/steel',
     C: '#vyx:tier_4_catalyst',
     R: '#vyx:realm_t4',
     B: '#vyx:boss_t4',

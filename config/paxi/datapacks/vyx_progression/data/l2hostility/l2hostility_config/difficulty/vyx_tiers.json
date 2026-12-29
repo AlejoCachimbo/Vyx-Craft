@@ -1,0 +1,115 @@
+{
+  "biomeMap": {},
+  "levelDefaultTraits": {},
+  "levelMap": {
+    "minecraft:overworld": {
+      "apply_chance": 1.0,
+      "base": 0,
+      "min": 0,
+      "scale": 0.85,
+      "suppression": 0.15,
+      "trait_chance": 0.85,
+      "variation": 4.0
+    },
+    "twilightforest:twilight_forest": {
+      "apply_chance": 1.0,
+      "base": 18,
+      "min": 12,
+      "scale": 1.0,
+      "suppression": 0.1,
+      "trait_chance": 0.9,
+      "variation": 6.0
+    },
+    "aether:the_aether": {
+      "apply_chance": 1.0,
+      "base": 18,
+      "min": 12,
+      "scale": 1.0,
+      "suppression": 0.1,
+      "trait_chance": 0.9,
+      "variation": 6.0
+    },
+    "minecraft:the_nether": {
+      "apply_chance": 1.0,
+      "base": 22,
+      "min": 15,
+      "scale": 1.05,
+      "suppression": 0.1,
+      "trait_chance": 0.95,
+      "variation": 8.0
+    },
+    "undergarden:undergarden": {
+      "apply_chance": 1.0,
+      "base": 45,
+      "min": 35,
+      "scale": 1.15,
+      "suppression": 0.05,
+      "trait_chance": 1.0,
+      "variation": 10.0
+    },
+    "eternal_starlight:starlight": {
+      "apply_chance": 1.0,
+      "base": 50,
+      "min": 40,
+      "scale": 1.15,
+      "suppression": 0.05,
+      "trait_chance": 1.0,
+      "variation": 10.0
+    },
+    "deeperdarker:otherside": {
+      "apply_chance": 1.0,
+      "base": 75,
+      "min": 60,
+      "scale": 1.25,
+      "suppression": 0.0,
+      "trait_chance": 1.0,
+      "variation": 12.0
+    },
+    "minecraft:the_end": {
+      "apply_chance": 1.0,
+      "base": 75,
+      "min": 60,
+      "scale": 1.25,
+      "suppression": 0.0,
+      "trait_chance": 1.0,
+      "variation": 12.0
+    },
+    "stellaris:moon": {
+      "apply_chance": 1.0,
+      "base": 105,
+      "min": 85,
+      "scale": 1.35,
+      "suppression": 0.0,
+      "trait_chance": 1.0,
+      "variation": 14.0
+    },
+    "stellaris:mars": {
+      "apply_chance": 1.0,
+      "base": 115,
+      "min": 95,
+      "scale": 1.35,
+      "suppression": 0.0,
+      "trait_chance": 1.0,
+      "variation": 14.0
+    },
+    "stellaris:venus": {
+      "apply_chance": 1.0,
+      "base": 125,
+      "min": 105,
+      "scale": 1.4,
+      "suppression": 0.0,
+      "trait_chance": 1.0,
+      "variation": 16.0
+    },
+    "stellaris:mercury": {
+      "apply_chance": 1.0,
+      "base": 130,
+      "min": 110,
+      "scale": 1.4,
+      "suppression": 0.0,
+      "trait_chance": 1.0,
+      "variation": 16.0
+    }
+  },
+  "structureDefaultTraits": {}
+}

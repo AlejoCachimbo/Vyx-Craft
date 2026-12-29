@@ -1,0 +1,257 @@
+{
+	id: "7E280D2227458986"
+	filename: "guide_ars_nouveau"
+	group: ""
+	icon: { id: "ars_nouveau:archmage_spell_book" }
+	autofocus_id: "1D57FC4512A75E9A"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 5
+	quest_links: [
+		{
+			id: "4C278BEFC6C1583C"
+			linked_quest: "27A888C397DF9193"
+			x: 0.0d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "1D57FC4512A75E9A"
+			icon: { id: "ars_nouveau:novice_spell_book" }
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "ars_nouveau:novice_spell_book", count: 1 }
+					count: 1
+					id: "121B1B2F4E009A71"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 10, id: "69BE187AD3B74400" }
+				{
+					type: "item"
+					item: { id: "minecraft:bread", count: 1 }
+					count: 2
+					id: "65AE535822465595"
+				}
+			]
+			dependencies: [ "27A888C397DF9193" ]
+		}
+		{
+			id: "234C13034B18CE3E"
+			icon: { id: "ars_nouveau:source_gem" }
+			x: 2.5d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "ars_nouveau:source_gem", count: 1 }
+					count: 1
+					id: "1ACE6D8DDC1144A7"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 10, id: "2F9DB6F05AAA8D04" }
+				{
+					type: "item"
+					item: { id: "minecraft:torch", count: 1 }
+					count: 6
+					id: "53BE386B09C8EBFD"
+				}
+			]
+			dependencies: [ "1D57FC4512A75E9A" ]
+		}
+		{
+			id: "1EBEFB3FAA0753A3"
+			icon: { id: "ars_nouveau:source_jar" }
+			x: 5.0d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "ars_nouveau:source_jar", count: 1 }
+					count: 1
+					id: "667159820163CB01"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 10, id: "2DBFC447C028ED62" }
+				{
+					type: "item"
+					item: { id: "minecraft:paper", count: 1 }
+					count: 4
+					id: "18EAD63A91BA2842"
+				}
+			]
+			dependencies: [ "234C13034B18CE3E" ]
+		}
+		{
+			id: "428ECB87B3201581"
+			icon: { id: "ars_nouveau:agronomic_sourcelink" }
+			x: 7.5d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "ars_nouveau:agronomic_sourcelink", count: 1 }
+					count: 1
+					id: "24BA0CAD1E61A538"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 10, id: "4960F91F8D999537" }
+				{
+					type: "item"
+					item: { id: "minecraft:cooked_cod", count: 1 }
+					count: 2
+					id: "5753668CDB589EEB"
+				}
+			]
+			dependencies: [ "1EBEFB3FAA0753A3" ]
+		}
+		{
+			id: "283A230C5FE1354A"
+			icon: { id: "ars_nouveau:enchanting_apparatus" }
+			x: 7.5d
+			y: 2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "ars_nouveau:enchanting_apparatus", count: 1 }
+					count: 1
+					id: "5BC07F5DBA555FF9"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 15, id: "40D8F557B6E816AE" }
+				{
+					type: "item"
+					item: { id: "minecraft:bread", count: 1 }
+					count: 2
+					id: "107C80F098B2DA51"
+				}
+			]
+			dependencies: [ "428ECB87B3201581" ]
+		}
+		{
+			id: "1C93C6977615B1D8"
+			icon: { id: "ars_nouveau:scribes_table" }
+			x: 5.0d
+			y: 2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "ars_nouveau:scribes_table", count: 1 }
+					count: 1
+					id: "546453FA3860BBAE"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 15, id: "67CFFD74D6C6DE17" }
+				{
+					type: "item"
+					item: { id: "minecraft:torch", count: 1 }
+					count: 6
+					id: "31ABE364A587173F"
+				}
+			]
+			dependencies: [ "283A230C5FE1354A" ]
+		}
+		{
+			id: "48BFA2CA6341CB30"
+			icon: { id: "ars_nouveau:apprentice_spell_book" }
+			x: 2.5d
+			y: 2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "ars_nouveau:apprentice_spell_book", count: 1 }
+					count: 1
+					id: "166BA53877B98A3B"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 15, id: "18E2D1FABC6D5FCF" }
+				{
+					type: "item"
+					item: { id: "minecraft:paper", count: 1 }
+					count: 4
+					id: "6ECA964856C15A2D"
+				}
+			]
+			dependencies: [ "1C93C6977615B1D8" ]
+		}
+		{
+			id: "3CF0FA7A756E5A74"
+			icon: { id: "ars_nouveau:starbuncle_charm" }
+			x: 0.0d
+			y: 2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "ars_nouveau:starbuncle_charm", count: 1 }
+					count: 1
+					id: "2C471621645F108E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 15, id: "1BC5D871AFAFA0DD" }
+				{
+					type: "item"
+					item: { id: "minecraft:cooked_cod", count: 1 }
+					count: 2
+					id: "2C27CB95E9DA4910"
+				}
+			]
+			dependencies: [ "48BFA2CA6341CB30" ]
+		}
+		{
+			id: "6C9B2C0C3362AA89"
+			icon: { id: "ars_nouveau:archmage_spell_book" }
+			x: 0.0d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "ars_nouveau:archmage_spell_book", count: 1 }
+					count: 1
+					id: "7822A3E62F3087A5"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 80, id: "56E898093072FA93" }
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 4
+					id: "73B042E53B9E1591"
+				}
+			]
+			dependencies: [ "3CF0FA7A756E5A74" ]
+		}
+	]
+}

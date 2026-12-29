@@ -1,0 +1,231 @@
+{
+	id: "2D0E6AEF29DB6F18"
+	filename: "guide_fusion"
+	group: ""
+	icon: { id: "draconicevolution:crafting_core" }
+	autofocus_id: "58533A4896A02623"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 14
+	quest_links: [
+		{
+			id: "5F556C6880D3DF5A"
+			linked_quest: "27A888C397DF9193"
+			x: 0.0d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "58533A4896A02623"
+			icon: { id: "draconicevolution:draconium_ingot" }
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "draconicevolution:draconium_ingot", count: 1 }
+					count: 1
+					id: "34E29547E57CC20E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 10, id: "7CACD6E93BA41C9D" }
+				{
+					type: "item"
+					item: { id: "minecraft:gold_ingot", count: 1 }
+					count: 2
+					id: "5015EDD74EB7DC08"
+				}
+			]
+			dependencies: [ "27A888C397DF9193" ]
+		}
+		{
+			id: "57D5BA3A912C808B"
+			icon: { id: "draconicevolution:draconium_core" }
+			x: 2.5d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "draconicevolution:draconium_core", count: 1 }
+					count: 1
+					id: "1A86FA1CDF28290E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 10, id: "2BD93F6A8962E875" }
+				{
+					type: "item"
+					item: { id: "minecraft:redstone", count: 1 }
+					count: 8
+					id: "23481B5F2DA6248A"
+				}
+			]
+			dependencies: [ "58533A4896A02623" ]
+		}
+		{
+			id: "6E80A4BD4E681B6F"
+			icon: { id: "draconicevolution:wyvern_core" }
+			x: 5.0d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "draconicevolution:wyvern_core", count: 1 }
+					count: 1
+					id: "654446E342781783"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 10, id: "2E66FA2E84E58F7F" }
+				{
+					type: "item"
+					item: { id: "minecraft:ender_pearl", count: 1 }
+					count: 2
+					id: "6322630429A03659"
+				}
+			]
+			dependencies: [ "57D5BA3A912C808B" ]
+		}
+		{
+			id: "4D608B987BA4CACE"
+			icon: { id: "draconicevolution:crafting_core" }
+			x: 7.5d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "draconicevolution:crafting_core", count: 1 }
+					count: 1
+					id: "4C0F14245FCEC534"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 10, id: "29A0FB256D845BBD" }
+				{
+					type: "item"
+					item: { id: "minecraft:gold_ingot", count: 1 }
+					count: 2
+					id: "79F2B776F3025F0C"
+				}
+			]
+			dependencies: [ "6E80A4BD4E681B6F" ]
+		}
+		{
+			id: "7AF10CACEA34C44F"
+			icon: { id: "draconicevolution:basic_crafting_injector" }
+			x: 7.5d
+			y: 2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "draconicevolution:basic_crafting_injector", count: 1 }
+					count: 1
+					id: "43B4EE85F712B44F"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 15, id: "38CF20E68C34E385" }
+				{
+					type: "item"
+					item: { id: "minecraft:redstone", count: 1 }
+					count: 8
+					id: "1D001907DCD9461B"
+				}
+			]
+			dependencies: [ "4D608B987BA4CACE" ]
+		}
+		{
+			id: "78B96B1965D7A17B"
+			icon: { id: "draconicevolution:wyvern_crafting_injector" }
+			x: 5.0d
+			y: 2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "draconicevolution:wyvern_crafting_injector", count: 1 }
+					count: 1
+					id: "2E93C329538141F9"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 15, id: "1A3EE7B399995A39" }
+				{
+					type: "item"
+					item: { id: "minecraft:ender_pearl", count: 1 }
+					count: 2
+					id: "60752D5ED658988C"
+				}
+			]
+			dependencies: [ "7AF10CACEA34C44F" ]
+		}
+		{
+			id: "66387D2ACBA03C8C"
+			icon: { id: "draconicevolution:awakened_draconium_block" }
+			x: 2.5d
+			y: 2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "draconicevolution:awakened_draconium_block", count: 1 }
+					count: 1
+					id: "21031AD4FC521E18"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 15, id: "1E40B18C40DE0433" }
+				{
+					type: "item"
+					item: { id: "minecraft:gold_ingot", count: 1 }
+					count: 2
+					id: "3C7766EF903B63B2"
+				}
+			]
+			dependencies: [ "78B96B1965D7A17B" ]
+		}
+		{
+			id: "41C75AF4370C8F7C"
+			icon: { id: "draconicevolution:awakened_crafting_injector" }
+			x: 0.0d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "draconicevolution:awakened_crafting_injector", count: 1 }
+					count: 1
+					id: "3AAFDD4637E35E1C"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 80, id: "11B24D9639072EBE" }
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 4
+					id: "4A25D022F8884C94"
+				}
+			]
+			dependencies: [ "66387D2ACBA03C8C" ]
+		}
+	]
+}

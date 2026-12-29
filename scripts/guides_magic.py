@@ -1,0 +1,248 @@
+"""Playable FTB quest guides for Ars Nouveau, Iron's Spells, Occultism, and Malum with EvilCraft."""
+
+GUIDES = [
+    (
+        "ars_nouveau",
+        "Ars Nouveau",
+        "ars_nouveau:archmage_spell_book",
+        [
+            (
+                "Novice Spell Book",
+                "ars_nouveau:novice_spell_book",
+                "Combine a book with an iron shovel, pickaxe, axe, and sword in any crafting grid. Craft a Tattered Tome too if you want the in-game manual alongside your spell slots.",
+                "Equip or hold the book and open it to build spells from unlocked glyphs. If you craft Pantomime or Linger later, remember this pack gives them unique inputs so check JEI before gathering glass or dragon breath.",
+            ),
+            (
+                "Source Gems",
+                "ars_nouveau:source_gem",
+                "Build an Imbuement Chamber from six Archwood Planks and two gold ingots, then place it on open floor space. Right-click a lapis lazuli or amethyst shard into the chamber to press a Source Gem.",
+                "The chamber runs slowly with no Source nearby and speeds up once a filled Source Jar sits within five blocks. Source Gems also appear in Tier 1 chests and combine with Thaumaturge Essentia Crystal for four Arcane Essence.",
+            ),
+            (
+                "Source Jar",
+                "ars_nouveau:source_jar",
+                "Shape six Archwood Slabs and two glass blocks into a Source Jar. Set it beside your Imbuement Chamber, sourcelinks, and crafting setup so every block shares one visible buffer.",
+                "The purple fill level tells you right away if a setup has stalled from lack of Source. When your workshop grows wider, link distant jars with a Source Relay and a Dominion Wand.",
+            ),
+            (
+                "Agronomic Sourcelink",
+                "ars_nouveau:agronomic_sourcelink",
+                "Craft an Agronomic Sourcelink from two Source Gems, two gold ingots, and one wheat. Place it next to farmland, Sourceberry Bushes, or Magebloom crops with a Source Jar nearby.",
+                "Each crop growth stage feeds steady Source straight into the closest jar without burning fuel. Keep chunks loaded around your farm or add a Volcanic Sourcelink if you want faster burst generation.",
+            ),
+            (
+                "Enchanting Apparatus",
+                "ars_nouveau:enchanting_apparatus",
+                "Craft Sourcestone from stone around a Source Gem, then build an Arcane Core, an Enchanting Apparatus, and at least four Arcane Pedestals. Place the Arcane Core directly under the Enchanting Apparatus and ring it with pedestals.",
+                "Put side ingredients on the pedestals and right-click the main reagent into the apparatus. Try wheat seeds with four Source Gems to make a Magebloom Seed for armor fiber and easy Source farming.",
+            ),
+            (
+                "Scribe's Table",
+                "ars_nouveau:scribes_table",
+                "Craft a Scribe's Table from three Archwood Slabs, two gold nuggets, and two Archwood Logs. Use it with your spell book to unlock new glyphs directly inside the mod progression.",
+                "Place the required materials around the table or toss them on when prompted, then spend experience levels to scribe the glyph. If a craft refuses to start, check your XP bar and confirm every side item matches JEI.",
+            ),
+            (
+                "Mage's Spell Book",
+                "ars_nouveau:apprentice_spell_book",
+                "Upgrade your Novice Spell Book in a crafting table with obsidian, three diamonds, two quartz blocks, and two blaze rods. The upgrade preserves every glyph you already unlocked.",
+                "This tier opens stronger spell forms, higher mana capacity, and mid-game automation recipes. Keep spare blaze rods handy if you plan to expand into Ritual Braziers or Iron's Spells upgrades.",
+            ),
+            (
+                "Starbuncle Logistics",
+                "ars_nouveau:starbuncle_charm",
+                "Look for wild Starbuncles in forests and toss gold nuggets near them until they drop Starbuncle Shards. Infuse one shard with four gold ingots on your Enchanting Apparatus to craft a Starbuncle Charm.",
+                "Use the charm to summon a runner, then link take and deposit chests with a Dominion Wand so it moves items automatically. Later, craft Drygmy Charms beside Containment Jars to farm mob and boss drops peacefully.",
+            ),
+            (
+                "Archmage Spell Book",
+                "ars_nouveau:archmage_spell_book",
+                "Craft a Ritual Brazier and a Tablet of Summon Wilden using a purple archwood log, three wilden drops, and a lapis block. Feed all three Wilden drop types into the lit brazier to summon the Wilden Chimera for a Wilden Tribute.",
+                "Combine your Mage's Spell Book with three ender pearls, two emeralds, a totem of undying, a nether star, and the Wilden Tribute. Save extra Wilden Tributes to pair with Void Metal and Epic Ink for two Legendary Ink.",
+            ),
+        ],
+    ),
+    (
+        "irons_spellbooks",
+        "Iron's Spells",
+        "irons_spellbooks:netherite_spell_book",
+        [
+            (
+                "Arcane Essence",
+                "irons_spellbooks:arcane_essence",
+                "Gather Arcane Essence from spellcasting mobs, wizard towers, Tier 1 chests, or Tier 1 boss drops. In this pack you can also craft four Arcane Essence from one Source Gem and one Thaumaturge Essentia Crystal.",
+                "Early Overworld chests never spawn Legendary Ink, Upgrade Orbs, or Eldritch Manuscripts. Plan to brew and craft your higher spell tiers rather than hunting village chests for shortcuts.",
+            ),
+            (
+                "Flimsy Journal",
+                "irons_spellbooks:copper_spell_book",
+                "Craft a Flimsy Journal from two copper ingots, one string, and four paper for five starting spell slots. Place it in your Curios spellbook slot so the spell wheel and cast key work.",
+                "A book sitting in your hotbar will not cast spells on the wheel. Upgrade to an Ironbound Tome with chains, leather, and paper once you want six slots.",
+            ),
+            (
+                "Inscription Table",
+                "irons_spellbooks:inscription_table",
+                "Build an Inscription Table with one book, three wooden slabs, and two wooden fences. Place your spellbook in the left slot and any found or crafted scrolls on the right to bind them.",
+                "You can swap spells freely whenever your tactics change between bosses and exploration. If a bound spell stays locked during a fight, verify your remaining mana and cooldown indicator.",
+            ),
+            (
+                "Alchemist Cauldron",
+                "irons_spellbooks:alchemist_cauldron",
+                "Craft an Alchemist Cauldron from a cauldron, three iron ingots, two Arcane Essence, and one Cinder Essence dropped by Ancient Knights. Place a campfire underneath so the basin stays heated.",
+                "Fill it with Common Ink and drop copper, iron, gold, or amethyst inside to brew upward toward Legendary Ink, then bottle the result with glass bottles. You can also cook mobs inside to collect Blood Vials.",
+            ),
+            (
+                "Scroll Forge",
+                "irons_spellbooks:scroll_forge",
+                "Craft a Scroll Forge using three polished deepslate and four crying obsidian. Load a spell school focus, paper, and ink matching the rarity tier you want to scribe.",
+                "The forge lets you pick exact utility or damage spells instead of relying on chest luck. Craft a Wayward Compass from Arcane Essence, iron ingots, and a soul lantern when hunting spellbook structures.",
+            ),
+            (
+                "Arcane Anvil",
+                "irons_spellbooks:arcane_anvil",
+                "Build an Arcane Anvil with three amethyst blocks, one diamond, two polished deepslate, and an anvil. Use it to merge two matching scrolls into a stronger level, imbue scrolls onto gear, or socket Upgrade Orbs.",
+                "Keep a Shriving Stone crafted from raw iron and amethyst nearby to clear unwanted upgrades off armor or staves. Combine higher scrolls carefully because every level jump raises mana cost.",
+            ),
+            (
+                "Arcane Ingot",
+                "irons_spellbooks:arcane_ingot",
+                "Surround an arcane ingot base with eight Arcane Essence, or use the pack recipe with a golden sheet, a Source Gem, one Arcane Essence, and two iron ingots for two ingots. Pair wool with eight Arcane Essence to make Arcane Cloth.",
+                "Arcane Ingots and Arcane Cloth carry you into stronger mage armor, weapons, and the Enchanted Spell Book tier. Check JEI for the joint recipe if you already produce brass and Source Gems.",
+            ),
+            (
+                "Upgrade Orb",
+                "irons_spellbooks:upgrade_orb",
+                "In this pack an Empty Upgrade Orb is gated behind Deep Aether Skyjade, three Tier 2 Wizardry items, an Aether Victory Medal, and a Blank Runestone. Loot Blank Runestones in Tier 2 chests or craft three from an Ancient Tome, Source Gem, Certus Quartz Crystal, and obsidian.",
+                "Surround an Empty Upgrade Orb with eight matching runes or phantom-membrane Cooldown Runes to specialize your armor at the Arcane Anvil. Extra Aether boss medals can also trade into bonus orbs through remembrance recipes.",
+            ),
+            (
+                "Ancient Codex",
+                "irons_spellbooks:netherite_spell_book",
+                "Craft the twelve-slot Ancient Codex with three Arcane Cloth, one netherite ingot, two Blood Vials, one Ruined Book from sculk cities, and one Bottle o' Lightning from a charged creeper. Bottle lightning by right-clicking a charged creeper with an empty glass bottle.",
+                "For Eldritch spells, craft an Eldritch Manuscript from four Reinforced Echo Shards, two paper, two Legendary Ink, and a Tier 3 boss trophy. Remember a Wilden Tribute with Void Metal and Epic Ink crafts two Legendary Ink.",
+            ),
+        ],
+    ),
+    (
+        "occultism",
+        "Occultism",
+        "occultism:dimensional_mineshaft",
+        [
+            (
+                "Dictionary of Spirits",
+                "occultism:dictionary_of_spirits",
+                "Break tall grass for Demon's Dream Seeds, then craft them with any book to receive the Dictionary of Spirits. Plant the seeds right away so you can harvest plenty of Demon's Dream Fruit.",
+                "Eat the fruit to trigger Third Eye vision when looking for hidden Otherstone and Otherworld Trees. Toss a fruit onto the ground and ignite it with flint and steel whenever you need purple Spiritfire.",
+            ),
+            (
+                "Otherstone Basics",
+                "occultism:otherstone",
+                "Throw andesite into Spiritfire to convert it into Otherstone without mining deep caves. Toss an oak sapling into Spiritfire for an Unstable Otherworld Sapling, then chop its logs under Third Eye vision and burn those logs in Spiritfire for Otherworld Ashes.",
+                "If a thrown item catches regular fire instead of converting, verify the flame is purple Spiritfire rather than orange fire. Stock a full stack of Otherstone before crafting bowls and chalk.",
+            ),
+            (
+                "White Chalk",
+                "occultism:chalk_white",
+                "Smelt Otherstone into Polished Otherstone, then smelt Polished Otherstone again into Burnt Otherstone. Arrange three Burnt Otherstone in the left column next to three Otherworld Ashes in the right column to craft Impure White Chalk.",
+                "This pack removed the mirrored white chalk recipe, so keep Burnt Otherstone on the left side. Purify the chalk in Spiritfire to unlock Foliot pentacles, and toss a diamond into Spiritfire for Spirit Attuned Gems.",
+            ),
+            (
+                "Yellow Chalk",
+                "occultism:chalk_gold",
+                "Combine Impure White Chalk with glowstone dust and two gold dust to craft Impure Yellow Chalk, then toss it into Spiritfire. Yellow Chalk opens Djinni summoning and crafting pentacles from your Dictionary of Spirits.",
+                "Toss black dye into Spiritfire for Purified Ink and keep plenty of candles ready before drawing wider circles. Preview every pentacle inside the Dictionary so chalk lines match down to the corner.",
+            ),
+            (
+                "Golden Ritual Bowl",
+                "occultism:golden_sacrificial_bowl",
+                "Craft Sacrificial Bowls from five Otherstone, then surround one bowl with eight gold ingots for a Golden Ritual Bowl. Place the golden bowl at the center of your Foliot pentacle with regular bowls nearby.",
+                "Put iron, gold, copper, and silver ingots on the outer bowls and activate the center with a bound Book of Binding Foliot to summon a Foliot Crusher. It doubles ores into dusts, and this pack keeps Occultism as your main silver refining route.",
+            ),
+            (
+                "Dimensional Storage",
+                "occultism:storage_controller",
+                "Summon a Djinni ritual for a Dimensional Crystal Matrix using quartz blocks and ender pearls, and run a Foliot ritual for the Storage Actuator Base with an Otherstone Pedestal, two copper, and gold. Place the Matrix directly on top of the Base.",
+                "Connect Stable Wormholes for remote drop points and craft a Storage Accessor for handheld wireless access anywhere nearby. If a ritual stalls, re-check every candle, skull, and chalk rune against the Dictionary ghost blocks.",
+            ),
+            (
+                "Iesnium Pickaxe",
+                "occultism:iesnium_pickaxe",
+                "Craft a Divination Rod from gold ingots, glass, and a Spirit Attuned Gem to track hidden Iesnium Ore in the Nether while under Third Eye vision. Bind an Infused Pickaxe via the Djinni ritual using a Spirit Attuned Pickaxe Head, silver, and sticks because ordinary picks cannot break Iesnium.",
+                "Smelt mined ore or raw metal into Iesnium Ingots, then craft your durable Iesnium Pickaxe. This pick lets you harvest more Iesnium cleanly and powers your first dimensional miner lamp.",
+            ),
+            (
+                "Dimensional Mineshaft",
+                "occultism:dimensional_mineshaft",
+                "Run the Djinni craft ritual with four Otherstone or Otherrock, a gold ingot, a block of Iesnium, and a Spirit Attuned Crystal made from four Spirit Attuned Gems. Set the finished Dimensional Mineshaft next to pipes or a Foliot transporter.",
+                "Bind a Miner Foliot lamp with an empty magic lamp, an Iesnium Pickaxe, iron, and gravel to start pulling passive ores out of the void. Keep storage space open underneath so mining never backs up.",
+            ),
+            (
+                "Marid Essence",
+                "occultism:marid_essence",
+                "First obtain Afrit Essence by defeating a summoned unbound Afrit or using the pack shortcut with Malum Infernal Spirit, Hallowed Gold, a Spirit Attuned Gem, and a blaze rod for two essence. In this pack Marid Essence is gated to four Soul Crystals, two Afrit Essence, two Tier 3 Dark Magic items, and a Warden Carapace.",
+                "Once you hold Marid Essence, build red chalk pentacles to bind top-tier Marid Crushers and miners for high-yield ore processing. Tie those outputs back into AE2 or your Dimensional Storage Actuator to feed late-game factories.",
+            ),
+        ],
+    ),
+    (
+        "malum_evilcraft",
+        "Malum and EvilCraft",
+        "malum:spirit_altar",
+        [
+            (
+                "Dark Gem Mining",
+                "evilcraft:dark_gem",
+                "Mine Dark Ore underground for Dark Gems and watch for bonus gems inside Tier 1 chests. Bring a pickaxe with Fortune and without Silk Touch whenever you need Crushed Dark Gem.",
+                "Dark Ore drops zero crushed gems when mined with an unenchanted or Silk Touch tool. Craft Origins of Darkness too if you want EvilCraft's full in-game reference manual.",
+            ),
+            (
+                "Blood Extractor",
+                "evilcraft:blood_extractor",
+                "Craft sixteen Dark Spikes by placing a Dark Gem above an iron ingot, then shape three Dark Spikes over a glass block and a Dark Gem into a Blood Extractor. Carry it while fighting mobs to gather liquid blood automatically.",
+                "For passive blood collection, place Spiked Plates crafted from three Dark Spikes over a heavy weighted pressure plate on a mob kill floor. Hold onto Condensed Blood for machines and cross-mod spirit recipes.",
+            ),
+            (
+                "Spirit Altar",
+                "malum:spirit_altar",
+                "Mine Soulstone Ore underground and smelt it into Refined Soulstone, then combine a book with Refined Soulstone for the Encyclopedia Arcana. Craft the Spirit Altar from four Runewood Planks, two gold ingots, and one Refined Soulstone.",
+                "Place Runewood Item Pedestals around the altar to hold side ingredients for Spirit Infusion. Set your main item directly on the altar top so floating spirit crystals stream into it automatically.",
+            ),
+            (
+                "Crude Scythe",
+                "malum:crude_scythe",
+                "Shape three iron ingots, two wooden sticks, and one Refined Soulstone into a Crude Scythe. Finish mobs with the scythe to split loose elemental spirits matching each creature.",
+                "Toss gunpowder and an Arcane Spirit onto your Spirit Altar to infuse Hex Ash. When you run short on Wicked Spirits, use the pack shortcut combining one Crushed Dark Gem, one Condensed Blood, and one Hex Ash for two Wicked Spirits.",
+            ),
+            (
+                "Dark Power Gem",
+                "evilcraft:dark_power_gem",
+                "This pack removed the Blood Infuser recipe for Dark Power Gems and requires a crafting table recipe instead. Combine four Twilight Forest Fiery Ingots, two Graveyard Corruption, two Tier 1 Dark Magic items, and one Dark Gem.",
+                "Every core EvilCraft machine consumes a Blood Infusion Core made from one Dark Power Gem surrounded by eight Hardened Blood Shards. Smelt dried Hardened Blood blocks into nine shards apiece before assembling your cores.",
+            ),
+            (
+                "Blood Infuser",
+                "evilcraft:blood_infuser",
+                "Surround a Blood Infusion Core with eight cobblestones to build a Blood Infuser, or surround one with eight planks for a Blood Chest that repairs gear with blood. Craft a Dark Tank from two Dark Gems, two iron ingots, and glass to buffer blood beside them.",
+                "Insert a Promise of Tenacity II when you are ready to run tier two infusions such as Dark Blood Bricks. Pipe blood directly from your mob setup so repairs and crafting never starve.",
+            ),
+            (
+                "Soul-Stained Steel",
+                "malum:soul_stained_steel_ingot",
+                "Infuse an iron ingot on the Spirit Altar with four Refined Soulstone on pedestals plus three Wicked, one Earthen, and one Arcane Spirit. Also infuse gold with four quartz, two Sacred, and one Arcane Spirit to make Hallowed Gold for Spirit Jars and Runic Workbenches.",
+                "Upgrade your Crude Scythe with Soul-Stained Steel for better spirit harvests and durability. Build a Spirit Crucible from a furnace, two Hex Ash, eight Tainted Rock, and eight Twisted Rock with eight Infernal and eight Aqueous Spirits for alchemy.",
+            ),
+            (
+                "Spirit Furnace",
+                "evilcraft:spirit_furnace",
+                "Craft a Vengeance Ring from iron and Crushed Dark Gems to see and aggro Vengeance Spirits after killing mobs, then trap one inside a Box of Eternal Closure made from Crushed Dark Gems, weakness potion, and an ender chest. Build a hollow cube of Dark Blood Bricks containing one Spirit Furnace block.",
+                "Pipe blood into the furnace and insert the filled Box of Eternal Closure to cook steady drops from the captured spirit. For swift travel, assemble an EvilCraft Broom from cap, rod, and brush parts made with materials like Crushed Dark Gems and undead planks.",
+            ),
+            (
+                "Malignant Pewter",
+                "malum:malignant_pewter_ingot",
+                "Locate an underground Weeping Well framed in Tainted Rock and toss Hex Ash inside to receive Void Salts ejected southward. In this pack Malignant Pewter requires four Reinforced Echo Shards, two Soul-Stained Steel Ingots, two Tier 2 Dark Magic items, and one Tier 2 Bruiser item.",
+                "Save Void Salts, Malignant Pewter, Dark Power Gems, and Occultism Iesnium to pursue endgame Eternal Stella crafts. If a Weeping Well recipe throws back your item unchanged, double-check the input item in JEI before tossing a full stack.",
+            ),
+        ],
+    ),
+]

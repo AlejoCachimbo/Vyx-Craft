@@ -1,6 +1,6 @@
 # Vyx-Craft — 12 Playstyles & Cross-Mod Synergy Guide
 
-**Design Guarantee:** All **12 playstyles** (4 pure lanes + 4 cross-discipline hybrids + 4 colony/combat hybrids) progress cleanly from **Tier 1 → Tier 5** across **Environment**, **Resource Gathering & Processing**, and **Combat**, with **zero hard mod locks** (skipping any mod just takes a bit longer) and **zero obsolescence** (early investments stay valuable through Tier 5). Each playstyle feeds its own themed catalyst into `#vyx:tier_1_catalyst` … `#vyx:tier_5_catalyst` for dimension unlocks and maps cleanly to an **FTB Quests** chapter.
+All 12 playstyles share [one quest map](VYX_CRAFT_PLAYBOOK.md#7-one-questbook-twelve-paths). Players can switch paths, work together on projects and claim their own rewards. Use these builds for inspiration. Check the in-game task list for exact objectives and EMI for current recipes.
 
 ---
 

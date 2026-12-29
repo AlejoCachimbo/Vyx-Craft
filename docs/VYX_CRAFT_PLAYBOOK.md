@@ -1,8 +1,8 @@
 # Vyx-Craft Master Playbook & Player Guide
 
-**Minecraft `1.21.1` · NeoForge `21.1.269` · 217 Mods · 12 Playstyles · 8 Branching Realms · 26+ Scaled Bosses**
+**Minecraft `1.21.1` · NeoForge `21.1.269` · 223 Mods · 327 quests · 15 tabs · 12 Playstyles · 8 Branching Realms · 26+ Scaled Bosses**
 
-Welcome to the official **Vyx-Craft** Master Playbook. Whether you're spinning up a fresh server with your party or plotting a brand-new replay route, this guide explains how every system interlocks—from RAM & shader tuning to branching dimensions, boss scaling, custom loot tables, intertwined cross-mod crafting, Better Combat weapon animations, and all 12 Playstyles.
+**How to win** — Open FTB Quests and check **Welcome to Vyx-Craft**. Either finish the space campaign and recover a Chaos Shard from the Chaos Guardian’s island or complete all 25 contracts on the Hunt Board. Check **Champions of Vyx-Craft** just below Welcome to collect your victory reward. You can keep playing after winning.
 
 ---
 
@@ -12,7 +12,7 @@ Welcome to the official **Vyx-Craft** Master Playbook. Whether you're spinning u
 1. Import **`Vyx-Craft-0.1.0.mrpack`** into Prism Launcher (`Add Instance → Import`).
 2. **Java:** Java 21 (Temurin or Zulu recommended).
 3. **Client RAM:** `6144–8192 MiB` (`6–8 GB` — preset reference in [`prism/client-ram.cfg`](../prism/client-ram.cfg)). Do not exceed 10 GB on clients unless using very high render distance.
-4. **Shaders Baseline (Pre-Tuned):** **Complementary Shaders – Unbound `r5.10.1`** ships pre-configured via [`config/iris.properties`](../config/iris.properties) and [`shaderpacks/ComplementaryUnbound_r5.10.1.zip.txt`](../shaderpacks/ComplementaryUnbound_r5.10.1.zip.txt) for **maximum visual quality at the lowest GPU cost**:
+4. **PBR Shaders & Pixlli Textures (Pre-Tuned):** Includes **Pixlli `V58` [3D Foliage] (128x LabPBR/POM)** in `resourcepacks/` plus 5 Iris shaders (**Complementary Unbound `r5.10.1`** performance baseline, **Photon `v1.4`**, **Solas `V3.10`**, **Rethinking Voxels `r0.1-beta9`**, and **Eclipse Shader `Unstable`**) with LabPBR/POM presets ready to go:
    - Real-Time Shadows set to `Low` + `Very Smooth` filtering at `7 chunks` (sharp, smooth shadows at +30–40% FPS over High).
    - `Entity Shadows: OFF`, `Advanced Color Tracing: OFF`, `World-Space Reflections: OFF`, `Rain Puddles: OFF`, `Night Nebulae: OFF` (huge FPS savings in MineColonies towns, mob farms, and boss raids).
    - Keeps **Medium Water Reflections (Half-Res)**, **Low Light Shafts (Godrays)**, **Medium Unbound Clouds**, **Glowing Vanilla + Modded Ores**, **Full Special Portal Effects**, **Unbound Aurora**, **Subtle Bloom**, and **FXAA**.
@@ -26,7 +26,7 @@ Welcome to the official **Vyx-Craft** Master Playbook. Whether you're spinning u
 
 ### Co-op Party & Base Protection Rules
 - **Map & Waypoints:** **Xaero's Minimap**, **Xaero's World Map**, and **XaeroPlus** handle minimap, fullscreen world mapping, cave mode, and cross-dimension boss/Waystone waypoints (FTB Chunks' built-in minimap HUD is pre-disabled in [`config/ftbchunks-client.snbt`](../config/ftbchunks-client.snbt) so there is zero HUD overlap while keeping FTB Chunks base claiming & force-loading active).
-- **FTB Teams:** Click the top-left inventory icon (or run `/ftbteams party create`) to form a Party. Party members share **Main Campaign** quest progress and **FTB Chunks** claims while choosing completely different **Playstyle Questbooks**.
+- **FTB Teams:** Click the top-left inventory icon (or run `/ftbteams party create`) to form a Party. Party members share quest progress across the entire map and can work on different paths. Each member claims their own rewards.
 - **Lootr:** Every dungeon, structure, and stronghold chest generates **private per-player loot**—nobody steals your party's early Relics, Spellbooks, or End Remastered Eyes.
 - **Smart Monsters, Zero Base Griefing:**
   - `Enhanced AI` makes monsters genuinely tactical, while [`kubejs/server_scripts/vyx_base_protection.js`](../kubejs/server_scripts/vyx_base_protection.js) blocks miner tunneling, Ravager wall-smashing, and creeper wall-breaching.
@@ -35,45 +35,16 @@ Welcome to the official **Vyx-Craft** Master Playbook. Whether you're spinning u
 
 ---
 
-## 2. Branching World Progression (Not Every Dimension Is Required!)
+## 2. Branching world progression
 
-Vyx-Craft uses a **Branching Diamond Progression** so every playthrough can follow a completely different route to **The End**, **Stellaris Space**, and the **Chaos Guardian**—while still gating major tier jumps behind **Boss Kills (`#vyx:boss_t1..t4`)** and giving **every single dimension mandatory mod progression lines**.
+1. Start at **Welcome to Vyx-Craft**. Visit the Nether, the Aether or the Twilight Forest. Only the Twilight Key takes a T1 trophy.
+2. Read **Choose your next realm** after any first visit. The Undergarden and Eternal Starlight open independently. You can reach the Otherside using a Warden drop or the backup recipe.
+3. To enter the End, collect **12 distinct End Remastered Eyes**. Eight types have extra crafting recipes. Find the rest while exploring. The book checks your arrival in the End, so any valid combination works.
+4. Visiting either the End or the Otherside opens the Rocket Station quest. The crafting recipe still needs a T4 trophy, realm materials and a catalyst.
+5. Reach the Moon and either visit Mars or make the Fusion Crafting Core. For help, open **Stellaris • First launch** or **Draconic Evolution • Fusion**. Both branches lead to the outer End. The Otherside route delays the End trip until the finale.
+6. Defeat the Chaos Guardian, mine the Chaos Crystal and escape the island. Hold a Chaos Shard to complete **The Chaos Guardian**. The book checks possession of the shard, so a teammate can bring it back. Return to **Champions of Vyx-Craft** on the Campaign Map.
 
-```
-                          [ TIER 1: OVERWORLD & ELDEN HUNTS ]
-                           Kill >= 1 Tier 1 Boss (#vyx:boss_t1)
-                                           |
-             +-----------------------------+-----------------------------+
-             v                             v                             v
-   [ TIER 2A: TWILIGHT ]          [ TIER 2B: NETHER ]         [ TIER 2C: AETHER + ]
-   (Powah Ender Core,            (Create Brass, Powah,         DEEP AETHER
-    EvilCraft Dark Power,         Iron's Cinder, Silent        (AE2 Fluix Pearl,
-    Waystones Shortcuts)          Crimson, BOMD/Cataclysm)      Iron's Upgrade Orbs,
-             |                             |                    Aircraft Hulls)
-             +--------------+--------------+--------------+--------------+
-                            | (Pick >= 1 T2 Realm + #vyx:boss_t2)
-             +--------------+--------------+--------------+
-             v                             v              v
-   [ TIER 3A: UNDERGARDEN ]      [ TIER 3B: OTHERSIDE ]  [ TIER 3C: ETERNAL STARLIGHT ]
-   (Oritech Core 4, HNN          (Eternal Stella,        (Powah Niotic, Thaumaturge
-    Matrices, Simply Swords       Marid 6x, Malum         Void Metal, Ars Energistique,
-    Runic Tablets)                Malignant, Eldritch)    Cataclysm Technomancy Orbs)
-             |                             |                             |
-             +-----------------------------+-----------------------------+
-                                           v
-                  [ TIER 4 CONVERGENCE: 12 UNIQUE END REMASTERED EYES ]
-                  (Any mix of Dungeon Loot Eyes + 8 Realm-Crafted Eyes)
-                                           |
-                                           v
-                        [ TIER 4: THE END + ENDERSCAPE ]
-                  (AE2 Quantum Singularity, Oritech Core 6, Tesseracts)
-                                           |
-                     (Requires #vyx:realm_t4 + #vyx:boss_t4 + T4 Catalyst)
-                                           v
-               [ TIER 5: STELLARIS SPACE -> DRACONIC EVOLUTION -> CHAOS ]
-                  (Desh/Heavy Metal -> Wyvern Core & Godforged Pearls
-                   -> Fusion Crafting -> Chaos Guardian Party Raid)
-```
+The Hunt Board offers an independent ending. You can skip the Moon, Mars and fusion if you complete all 25 contracts.
 
 ### Main Progression Gate Keys
 | Transition | Gate Item | Recipe Requirement |
@@ -82,7 +53,7 @@ Vyx-Craft uses a **Branching Diamond Progression** so every playthrough can foll
 | T2 → Undergarden *(Branch 3A)* | `undergarden:catalyst` | `#vyx:realm_t2` + `#vyx:boss_t2` + `#vyx:tier_2_catalyst` |
 | T2 → Eternal Starlight *(Branch 3C)* | `eternal_starlight:seeking_eye` | `#vyx:realm_t2` + `#vyx:boss_t2` + `#vyx:tier_2_catalyst` *(decoupled from Undergarden!)* |
 | T3 → The Otherside *(Branch 3B)* | `deeperdarker:heart_of_the_deep` | Drop from Warden **OR** craft with `#vyx:realm_t3` + `#vyx:boss_t3` + `#vyx:tier_3_catalyst` + Echo Shards |
-| T4 → The End | 12 Unique `endrem:*` Eyes | Dungeon/structure loot **OR** 8 deterministic realm/playstyle craftable Eyes |
+| T4 → The End | 12 Unique `endrem:*` Eyes | Mix loot and crafting. Eight types have extra recipes. |
 | T4 → Stellaris Space | `stellaris:rocket_station` | `#vyx:realm_t4` + `#vyx:boss_t4` + `#vyx:tier_4_catalyst` + Steel |
 | T5 → Draconic Evolution | `draconicevolution:wyvern_core` & `crafting_core` | `#vyx:realm_t5` (Space) + `#vyx:boss_t4` + `#vyx:tier_4_catalyst` |
 
@@ -94,7 +65,7 @@ Even though you can skip dimensions on your **Main Campaign** route, **every sin
 
 | Dimension | Key Materials & Boss Drops | Mods Requiring This Realm |
 |---|---|---|
-| **Overworld Bosses** | `wrought_helmet`, `automaton_head`, `void_thorn`, `corruption`, `yeti_ice`, `abyssal_amethyst`, `*_dragon_heart`, `shadow_orb` | **Oritech** (`machine_core_2`), **EvilCraft** (`dark_power_gem`), **Silent Gear** (Dragonsteel), **Apotheosis** Socketing, `#vyx:boss_t1..t3` Gates |
+| **Overworld Bosses** | `wrought_helmet`, `automaton_head`, `void_thorn`, `corruption`, `ice_gauntlet`, `abyssal_amethyst`, `*_dragon_heart`, `shadow_orb` | **Oritech** (`machine_core_2`), **EvilCraft** (`dark_power_gem`), **Silent Gear** (Dragonsteel), **Apotheosis** Socketing, `#vyx:boss_t1..t3` Gates |
 | **Twilight Forest** | `naga_scale`, `fiery_ingot`, `carminite`, `lich_trophy`, `hydra_trophy` | **Powah!** (`ender_core`), **EvilCraft** (`dark_power_gem`), **Waystones** (`warp_stone` 4×), **End Remastered** (`nether_eye` / `cursed_eye`) |
 | **Incendium Nether** | `blaze_rod`, `netherite_scrap`, `blazing_eye`, `underworld_arena_key`, `dragon_skull`, `ignitium_ingot` | **Create** (Blaze Burners / `sturdy_sheet`), **Powah!** (`crystal_blazing`), **Iron's Spells** (`cinder_essence`), **Silent Gear** (`crimson_steel`), **Cataclysm** (Ignis / Monstrosity) |
 | **Aether + Deep Aether** | `zanite_gemstone`, `enchanted_gravitite`, `victory_medal`, `deep_aether:skyjade`, `bio_crystal`, `medal_of_honor` | **AE2** (`fluix_pearl`), **Iron's Spellbooks** (`upgrade_orb`), **Immersive Aircraft** (`hull_reinforcement`), **End Remastered** (`exotic_eye`) |
@@ -132,11 +103,11 @@ All **26+ major bosses** are scaled cleanly by Danger Tier in [`kubejs/server_sc
 ### Boss Roster & Elden Remembrance Recipes
 | Tier | Bosses & Where to Find Them | Key Trophy / Tag | Prestige Remembrance Unlock (`vyx_remembrances.js`) |
 |---|---|---|---|
-| **T1** | **Ferrous Wroughtnaut** (Underground), **Umvuthi** (Savanna), **Bronze Automaton** *(Mobs of Mythology)*, **Void Blossom** *(BOMD Caves)*, **Yeti & Pirate Captain** *(Bosses' Rise)*, **Naga / Twilight Lich / Minoshroom**, **Aether Slider**, **Starlight Gatekeeper**, **Cloud Golem / Skeletosaurus / Dune Sentinel** | `#vyx:boss_t1` | Wrought Helmet → `4× Sigils`; Automaton Head → `3× Precision Mechanisms`; Void Thorn → `4× Source Gem Blocks`; Yeti Ice → `4× Crimson Steel`; Lich Trophy → `4× Warp Stones` |
+| **T1** | **Ferrous Wroughtnaut** (Underground), **Umvuthi** (Savanna), **Bronze Automaton** *(Mobs of Mythology)*, **Void Blossom** *(BOMD Caves)*, **Yeti & Pirate Captain** *(Bosses' Rise)*, **Naga / Twilight Lich / Minoshroom**, **Aether Slider**, **Starlight Gatekeeper**, **Cloud Golem / Skeletosaurus / Dune Sentinel** | `#vyx:boss_t1` | Wrought Helmet → `4× Sigils`; Automaton Head → `3× Precision Mechanisms`; Void Thorn → `4× Source Gem Blocks`; Yeti Ice → `4× Crimson Steel`; Lich Trophy → `1× Warp Stone` |
 | **T2** | **Frostmaw & Sculptor** *(Mowzie's)*, **Captain Cornelia** *(Aquamirae)*, **Night Lich** *(BOMD Cold Towers)*, **Corrupted Champion / Lich** *(The Graveyard)*, **Sandworm & Kraken** *(Bosses' Rise)*, **Lord Pumpkinhead & Krampus** *(Born in Chaos)*, **Hydra / Ur-Ghast / Alpha Yeti / Snow Queen**, **Valkyrie Queen & Sun Spirit**, **Eye of the Storm** *(Deep Aether Brass Dungeon)*, **Netherite Monstrosity**, **Legendary Monsters T2** | `#vyx:boss_t2` | Frostmaw Crystal → `8× Relic XP`; Cornelia Amethyst → `2× Apothic Seashelves`; Graveyard Corruption → `4× Soul-Stained Steel`; Ancient Anima → `4× Legendary Ink`; Hydra Trophy → `4× Powah Ender Cores`; Victory Medal / Medal of Honor → `2–3× Upgrade Orbs` |
-| **T3** | **Wither: Reincarnated** *(Overhauled multi-phase Wither)*, **Ice & Fire Fire/Ice/Lightning Dragons**, **Nether Gauntlet** *(BOMD)*, **Underworld Knight & Infernal Dragon** *(Bosses' Rise)*, **Dark Doppelganger**, **Forgotten Guardian** *(Undergarden)*, **Starlight Golem / Lunar Monstrosity / Permafrost**, **Ancient Remnant / Maledictus / The Leviathan / Scylla** *(Cataclysm)*, **Withered Abomination / Lava Eater / Shulker Mimic** | `#vyx:boss_t3` | Fire/Ice/Lightning Dragon Hearts → `3× Oritech Fluxite / Legendary Ink / Powah Niotic`; Infernal Dragon Skull → `3× Fire Dragonsteel`; Shadow Orb → `2× Eldritch Manuscripts`; Corrupted Soul + Withered Horn → `2× Runic Tablets` |
+| **T3** | **Wither: Reincarnated** *(Overhauled multi-phase Wither)*, **Ice & Fire Fire/Ice/Lightning Dragons**, **Nether Gauntlet** *(BOMD)*, **Underworld Knight & Infernal Dragon** *(Bosses' Rise)*, **Dark Doppelganger**, **Forgotten Guardian** *(Undergarden)*, **Starlight Golem / Lunar Monstrosity / Permafrost**, **Ancient Remnant / Maledictus / The Leviathan / Scylla** *(Cataclysm)*, **Withered Abomination / Lava Eater / Shulker Mimic** | `#vyx:boss_t3` | Fire and ice hearts make Fluxite and Legendary Ink. A lightning heart plus Aethersent and energized steel makes three Niotic Crystals.; Infernal Dragon Skull → `3× Fire Dragonsteel`; Shadow Orb + reinforced echo shard → `2× Eldritch Manuscripts`; Corrupted Soul + Withered Horn + Froststeel → `2× Runic Tablets` |
 | **T4** | **The Warden** *(Ancient Cities / Otherside)*, **Ender Dragon** *(YUNG's End Island)*, **Obsidilith** *(BOMD End Pillars)*, **The Harbinger** *(Cataclysm Ancient Factory)* | `#vyx:boss_t4` | Warden Carapace + Soul Crystal → `2× Echoing Sculkshelves`; Witherite + Void Core → `2× Wyvern Cores` |
-| **T5** | **Ignis** *(Nether Burning Arena)*, **Ender Guardian** *(End Ruined Citadel)*, **Chaos Guardian** *(End Chaos Island, 10,000 blocks)* | `vyx:tier_5_catalyst` / `chaos_shard` | Ignitium Ingot → `2× Godforged Pearls`; Chaos Shard → Ultimate Pack Finale |
+| **T5** | **Ignis** *(Nether Burning Arena)*, **Ender Guardian** *(End Ruined Citadel)*, **Chaos Guardian** *(End Chaos Island, 10,000 blocks)* | `vyx:tier_5_catalyst` / `chaos_shard` | Ignitium Ingot + Heavy Metal → `2× Godforged Pearls`; Chaos Shard → Ultimate Pack Finale |
 
 ---
 
@@ -162,7 +133,19 @@ Vyx-Craft balances **crunchy cross-mod recipes** ([`vyx_intertwined_recipes.js`]
   - `immersive_aircraft:hull_reinforcement` blends **Create Sturdy Sheet + Aether Zanite + Deep Aether Bio Crystal + `#vyx:colony_t1`**.
   - `simplyswords:runic_tablet` blends **Undergarden Froststeel + Apotheosis Sigil + `#vyx:bruiser_t2`**.
   - `apotheosis:godforged_pearl` blends **Stellaris Heavy Metal + `#vyx:boss_t4` + `#vyx:bruiser_t3`**.
-- **Avoiding one mod never soft-locks you:** Every cross-mod slot uses a tiered domain tag (`#vyx:*_t*`), so any sibling mod in that tier works—and combining sibling mods unlocks 2×–8× EMI shortcuts!
+### Shared materials and recipe changes
+
+- **Metals.** Almost Unified favors Create brass and copper nuggets, Occultism silver, Oritech steel and raw uranium, and Silent Gear bronze. Use either mod’s equivalent inputs in common tagged recipes. Stellaris and Oritech steel both work for the Rocket Station. Biosteel remains separate. Keep Draconium for the forge, since it no longer substitutes for space metal.
+- **Wood.** Mix Aether, Deep Aether, Graveyard and Wisewood boards with regular planks for supplies. A stonecutter swaps matching mangrove and scorched planks, logs, wood and stripped variants one for one. This preserves the choice of furniture style.
+- **Stone.** Try planetary cobble in a piston, lever or stone tool. Use solid stone variants in a repeater, computer or stonecutter. A stonecutter also exchanges the Cataclysm and Enderscape versions of polished End Stone.
+- **Tools and food.** A diagonal iron spear uses an iron ingot and two sticks. Add redstone beside the bottom stick for the Structurize build tool. Two large milk bottles side by side give feta. Stack them vertically for yogurt. Craft a Farmer’s Delight milk bottle alone to switch to Easy Mob Farm milk.
+- **Aether.** Two diagonal sky planks make Skyroot Sticks. Add a Skyroot Stick as a handle above a wooden bowl pattern for the Skyroot Bucket. Give a Skyroot Bed two stick legs. Put books in a vertical column between planks for the Skyroot Bookshelf.
+- **Building.** Put the honeycomb in the center column for a wood-specific beehive. A horizontal row gives a generic hive. Four End Stone blocks in a square make bricks. Three across with one below the center make polished End Stone. Runic Malum walls take runic blocks.
+- **Infernal Wings.** At a smithing table, leave the template slot empty. Put the Infernal Feather from the Hovering Inferno in the middle and the elytra on the right. Equip the result to finish the upgrade.
+- **Scribing.** Pantomime takes seven glass blocks and one Arcane Essence. Phantom Block takes eight glass blocks. Linger replaces one of Wall’s two blaze rods with a clock.
+- **Travel.** A Twilight Lich Trophy, ender pearl and amethyst shard make one Warp Stone. Four amethyst shards around a Powah Ender Core also make one. Warp Stones do not stack.
+
+Check EMI before spending a trophy. The batch Core 4 still takes a T2 trophy and a Forgotten Ingot. Both prediction matrix shortcuts take a T2 catalyst. A separate loot roll can still provide some crafted items.
 
 ### Tuned Magic & Tech Numerical Power Curves
 Beyond recipe & dimension gating, Vyx-Craft directly dials in numerical scaling so upgrading tiers feels dramatically stronger:
@@ -175,16 +158,55 @@ Beyond recipe & dimension gating, Vyx-Craft directly dials in numerical scaling 
 
 ## 6. Better Combat Universal Weapon Support
 
-Every melee weapon across all 214 mods works seamlessly with **Better Combat** combos, weapon reach, sweeping arcs, and dual-wielding via:
+Every melee weapon across all 223 mods (including **Simply Swords**, **Simply Swords: Cataclysm**, **Spartan Weaponry**, **L2 Weaponry**, and **Musket with Bayonet**) works seamlessly with **Better Combat** combos, weapon reach, sweeping arcs, and dual-wielding via:
 1. Native mod `weapon_attributes` (e.g., Simply Swords, Cataclysm, etc. preserved untouched).
 2. Our custom global Paxi datapack **[`config/paxi/datapacks/vyx_better_combat/`](../config/paxi/datapacks/vyx_better_combat/)** assigning curated Better Combat movesets (`sword`, `claymore`, `katana`, `cutlass`, `dagger`, `axe`, `heavy_axe`, `double_axe`, `hammer`, `mace`, `spear`, `halberd`, `glaive`, `lance`, `scythe`, `sickle`, `claw`, `fist`, `anchor`, `staff`, `battlestaff`, `wand`, `trident`) to every modded weapon that lacked native attributes (including all 7 new boss mods, Draconic Evolution, Ice & Fire, Oritech, EvilCraft, Malum, Forbidden & Arcanus, Mowzie's, Aquamirae, Born in Chaos, Legendary Monsters, Deep Aether, Undergarden, Eternal Starlight, and Deeper & Darker).
 3. Tuned **[`config/bettercombat/fallback_compatibility.json`](../config/bettercombat/fallback_compatibility.json)** ensuring custom-crafted Silent Gear blades, hammers, spears, katanas, scythes, and axes inherit full Better Combat combos automatically.
 
 ---
 
-## 7. All 12 Playstyles Quick-Pick Guide
+## 7. One questbook, twelve paths
 
-Open the **FTB Quests** book in-game—each playstyle has a dedicated 19-quest chapter with a bold **Central Focus Spine** (large hexagons) plus upper/lower exploration tracks so you can explore every supporting mod at your own pace.
+**Campaign Map** holds your milestones and all twelve paths. Start at **Welcome to Vyx-Craft** in the center. Follow the story to the right or use the shortcuts to the left to open your hunts. The links on the other tabs share the original quests and rewards.
+
+**Hunt Board** opens all 25 diamonds together when you check **The hunt board**. Do this before fighting the Warden or Ender Dragon so those kills count. The other 23 contracts check items you hold. Pick up the Skor Gauntlet, Brass Dungeon Key and Gauntlet of Guard before using them. Check **Master Hunter** after all five rows are complete.
+
+**Mod guides** contain 125 optional steps. A guide opens after Welcome. Start on its first hexagon and follow the arrows, reading the next step before placing or spending a target item. Each guide has its own progress. If you already built a machine, pick it back up when the step unlocks.
+
+| Learn | Guide tabs |
+|---|---|
+| Production and storage | Create Production, AE2 Storage and Processing, Powah and Oritech Power |
+| Spells and rituals | Ars Nouveau, Iron's Spells, Occultism, Malum and EvilCraft |
+| Gear and settlements | Enchanting, MineColonies Frontier, Silent Gear & Combat Prep, Immersive Aircraft Flight |
+| Space and fusion | Stellaris • First launch, Draconic Evolution • Fusion |
+
+**Enchanting** starts at a vanilla table. Follow the seven steps to the right for Apothic shelves, infusions and book storage. On the left, choose any of five independent workstations. Ars Nouveau applies chosen enchantments, MineColonies produces books, EvilCraft transfers enchantments with blood, Oritech uses a Stabilized Enchanter and Draconic Evolution extracts enchantments for XP. EMI Enchanting and Enchantment Descriptions help you look up effects.
+
+| Map area | First item | Paths from the center outward |
+|---|---|---|
+| Upper right | Iron ingot | Industrial Artificer, Industrial Governor, Sky-Captain |
+| Upper left | Book | Grand Archmage, Techno-Arcanist, Arcane Citadel Archon |
+| Lower left | Bone | Dread Occultist, Soulforge Mechanist, Sanguine Cult Sovereign |
+| Lower right | Shield | Warlord & Colony Sovereign, Mecha Warlord, Arcane Spellblade |
+
+Follow the **five hexagons** along any row. Circles show optional projects. You can work on any number of paths. Hold each target before placing or using it. Item checks leave it in your inventory.
+
+**Rewards.** Claim rewards individually, even on a team. The welcome quest gives bread and torches. Each path’s milestones pay 25, 55, 100, 170 and 300 XP points plus supplies for that path. The Sky-Captain earns leather, iron, fireworks, pearls and a lodestone. Each route awards a beacon and 1,000 XP. The shared victory quest pays a dragon head and 500 XP once per player, even if you finish both routes. The head can go on display or into a Draconic Endshelf.
+
+**Shared projects.** Diamonds between two rows open when both connected milestones are complete. Collect the full batch at once to earn two steak and potato meals, four experience bottles and 95 or 150 XP. Solo players can complete both paths. The recipes work at any time and the quest accepts items from any source.
+
+| Project | Combine | Batch |
+|---|---|---|
+| Warehouse sorters | Iron and brass plates, logic processor, glass | 8 Pipez item pipes |
+| Airmail | Create propeller, canvas, brass plate | 2 aircraft propellers |
+| Crystal electronics | Charged Certus Quartz, Source Gem, iron plate, redstone | 3 electron tubes |
+| Academy rune press | Ancient Tome, Source Gem, Certus Quartz, obsidian | 3 blank runes |
+| Spirit capacitors | Arcane Spirit, energized steel, diamond | 3 spirit-attuned gems |
+| The colony mint | Ancient Tome, condensed blood, Arcane Spirit, two gold ingots | 3 Hallowed Gold ingots |
+| Field workshop | Crimson Iron, brass plate, cogwheel | 2 industrial gears |
+| An arcane alloy | Gold sheet, Source Gem, arcane essence, two iron ingots | 2 arcane ingots |
+
+### Build ideas
 
 | # | Playstyle | Category | Core Mods | Endgame Win-Condition |
 |---|---|---|---|---|

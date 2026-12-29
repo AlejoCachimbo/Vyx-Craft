@@ -1,0 +1,335 @@
+{
+	id: "136AE849CDF3F834"
+	filename: "guide_enchanting"
+	group: ""
+	icon: { id: "apothic_enchanting:library" }
+	autofocus_id: "1DC9EAC06E1F9A80"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 9
+	quest_links: [
+		{
+			id: "370188DA28D2D71C"
+			linked_quest: "27A888C397DF9193"
+			x: 0.0d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "1DC9EAC06E1F9A80"
+			icon: { id: "minecraft:enchanting_table" }
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "minecraft:enchanting_table", count: 1 }
+					count: 1
+					id: "4CA3BDB98AF9F0DE"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 10, id: "682D914CF9BEA4A5" }
+				{
+					type: "item"
+					item: { id: "minecraft:lapis_lazuli", count: 1 }
+					count: 4
+					id: "5C81F4207565A0AF"
+				}
+			]
+			dependencies: [ "27A888C397DF9193" ]
+		}
+		{
+			id: "7E1214AD7F2F34FE"
+			icon: { id: "apothic_enchanting:scrap_tome" }
+			x: 2.5d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apothic_enchanting:scrap_tome", count: 1 }
+					count: 1
+					id: "43D4D8A9F1828D03"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 10, id: "64EA2801540C357F" }
+				{
+					type: "item"
+					item: { id: "minecraft:book", count: 1 }
+					count: 2
+					id: "75C6979D804542F1"
+				}
+			]
+			dependencies: [ "1DC9EAC06E1F9A80" ]
+		}
+		{
+			id: "6407EAB6ED4D8459"
+			icon: { id: "apothic_enchanting:hellshelf" }
+			x: 5.0d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apothic_enchanting:hellshelf", count: 1 }
+					count: 1
+					id: "27764D9B6FBF2792"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 10, id: "54D2B12038D72F08" }
+				{
+					type: "item"
+					item: { id: "minecraft:paper", count: 1 }
+					count: 6
+					id: "1A1EA3AD38ED2188"
+				}
+			]
+			dependencies: [ "7E1214AD7F2F34FE" ]
+		}
+		{
+			id: "62A8327B5FA1098B"
+			icon: { id: "apothic_enchanting:infused_hellshelf" }
+			x: 7.5d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apothic_enchanting:infused_hellshelf", count: 1 }
+					count: 1
+					id: "7C52143C4384F86A"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 10, id: "20E75FD20986E6C3" }
+				{
+					type: "item"
+					item: { id: "minecraft:lapis_lazuli", count: 1 }
+					count: 4
+					id: "3D461713FDDD3B23"
+				}
+			]
+			dependencies: [ "6407EAB6ED4D8459" ]
+		}
+		{
+			id: "18F3EE732ACE19FD"
+			icon: { id: "apothic_enchanting:deepshelf" }
+			x: 7.5d
+			y: 2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apothic_enchanting:deepshelf", count: 1 }
+					count: 1
+					id: "48C3C8B9E7ACF7F5"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 15, id: "1B90782FDBEF4616" }
+				{
+					type: "item"
+					item: { id: "minecraft:book", count: 1 }
+					count: 2
+					id: "5110583E66047B8C"
+				}
+			]
+			dependencies: [ "62A8327B5FA1098B" ]
+		}
+		{
+			id: "6164D5AFE01F5528"
+			icon: { id: "apothic_enchanting:endshelf" }
+			x: 5.0d
+			y: 2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apothic_enchanting:endshelf", count: 1 }
+					count: 1
+					id: "50295F90CB3F60B3"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 15, id: "378CAD9122B8B34F" }
+				{
+					type: "item"
+					item: { id: "minecraft:paper", count: 1 }
+					count: 6
+					id: "5B510AC8ECEB5911"
+				}
+			]
+			dependencies: [ "18F3EE732ACE19FD" ]
+		}
+		{
+			id: "198323E1B33B56F6"
+			icon: { id: "apothic_enchanting:library" }
+			x: 2.5d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apothic_enchanting:library", count: 1 }
+					count: 1
+					id: "26CAB5BA0B3CD45B"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 80, id: "4BAD0C94CD675797" }
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 4
+					id: "3AE8E6FFE04FA421"
+				}
+			]
+			dependencies: [ "6164D5AFE01F5528" ]
+		}
+		{
+			id: "3DDEC194801A9958"
+			icon: { id: "ars_nouveau:enchanting_apparatus" }
+			x: -2.5d
+			y: -5.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "ars_nouveau:enchanting_apparatus", count: 1 }
+					count: 1
+					id: "27EB3FAE89959E16"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 15, id: "4ED57E51A5C02F2D" }
+				{
+					type: "item"
+					item: { id: "minecraft:book", count: 1 }
+					count: 2
+					id: "3F79D55544E79257"
+				}
+			]
+			dependencies: [ "1DC9EAC06E1F9A80" ]
+		}
+		{
+			id: "5D3D5C1C0EC542C6"
+			icon: { id: "minecolonies:blockhutenchanter" }
+			x: -2.5d
+			y: -2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "minecolonies:blockhutenchanter", count: 1 }
+					count: 1
+					id: "1F633C7DF9E02AB3"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 20, id: "2605F19FFE9FF495" }
+				{
+					type: "item"
+					item: { id: "minecraft:paper", count: 1 }
+					count: 6
+					id: "61507B85F9ED6072"
+				}
+			]
+			dependencies: [ "1DC9EAC06E1F9A80" ]
+		}
+		{
+			id: "4E70E9C8476924C2"
+			icon: { id: "evilcraft:purifier" }
+			x: -2.5d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "evilcraft:purifier", count: 1 }
+					count: 1
+					id: "7EDFCC853509CB2B"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 20, id: "75A6DCDC9723EBC1" }
+				{
+					type: "item"
+					item: { id: "minecraft:lapis_lazuli", count: 1 }
+					count: 4
+					id: "7672D9783BC325BB"
+				}
+			]
+			dependencies: [ "1DC9EAC06E1F9A80" ]
+		}
+		{
+			id: "3D92B528AEFE9A1C"
+			icon: { id: "oritech:enchanter_block" }
+			x: -2.5d
+			y: 2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "oritech:enchanter_block", count: 1 }
+					count: 1
+					id: "3967A745C46A3299"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 20, id: "2EE9886DE6843AB5" }
+				{
+					type: "item"
+					item: { id: "minecraft:book", count: 1 }
+					count: 2
+					id: "428BD72ED3A7A9A6"
+				}
+			]
+			dependencies: [ "1DC9EAC06E1F9A80" ]
+		}
+		{
+			id: "2506B7E4C41B75E8"
+			icon: { id: "draconicevolution:disenchanter" }
+			x: -2.5d
+			y: 5.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "draconicevolution:disenchanter", count: 1 }
+					count: 1
+					id: "1DFF2586E46ACA3B"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 20, id: "2D4442188C8B54AB" }
+				{
+					type: "item"
+					item: { id: "minecraft:paper", count: 1 }
+					count: 6
+					id: "1B74CAC7719D5FCF"
+				}
+			]
+			dependencies: [ "1DC9EAC06E1F9A80" ]
+		}
+	]
+}

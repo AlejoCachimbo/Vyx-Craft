@@ -152,6 +152,7 @@ LootJS.modifiers(event => {
     .addLoot(LootEntry.of('deep_aether:skyjade').setCount([3, 6]))
 
   event.addEntityModifier('mobs_of_mythology:automaton')
+    .addLoot(LootEntry.of('mobs_of_mythology:automaton_head'))
     .addLoot(LootEntry.of('mobs_of_mythology:gear').setCount([2, 4]))
 
   // =========================================================================

@@ -1,0 +1,257 @@
+{
+	id: "21036BD3AFB8B8D2"
+	filename: "guide_occultism"
+	group: ""
+	icon: { id: "occultism:dimensional_mineshaft" }
+	autofocus_id: "7BF48319F3C8F5F5"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 7
+	quest_links: [
+		{
+			id: "50B99E0EC6F45CB5"
+			linked_quest: "27A888C397DF9193"
+			x: 0.0d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "7BF48319F3C8F5F5"
+			icon: { id: "occultism:dictionary_of_spirits" }
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "occultism:dictionary_of_spirits", count: 1 }
+					count: 1
+					id: "40264AAA8FEBFBDC"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 10, id: "75EC0908DDEB0C08" }
+				{
+					type: "item"
+					item: { id: "minecraft:bread", count: 1 }
+					count: 2
+					id: "3EE4305BB6262E36"
+				}
+			]
+			dependencies: [ "27A888C397DF9193" ]
+		}
+		{
+			id: "4428E19479662FEF"
+			icon: { id: "occultism:otherstone" }
+			x: 2.5d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "occultism:otherstone", count: 1 }
+					count: 1
+					id: "5CD69CBB262BEFD0"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 10, id: "5AAACFF71FA6E34D" }
+				{
+					type: "item"
+					item: { id: "minecraft:torch", count: 1 }
+					count: 6
+					id: "3299D9F47C1B9E85"
+				}
+			]
+			dependencies: [ "7BF48319F3C8F5F5" ]
+		}
+		{
+			id: "27B8AF86328CC1CC"
+			icon: { id: "occultism:chalk_white" }
+			x: 5.0d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "occultism:chalk_white", count: 1 }
+					count: 1
+					id: "197BE432D4CD9229"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 10, id: "51C9AC0E50F71ED5" }
+				{
+					type: "item"
+					item: { id: "minecraft:paper", count: 1 }
+					count: 4
+					id: "1B9C54F17A59C312"
+				}
+			]
+			dependencies: [ "4428E19479662FEF" ]
+		}
+		{
+			id: "28BFBCE5B86B3900"
+			icon: { id: "occultism:chalk_gold" }
+			x: 7.5d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "occultism:chalk_gold", count: 1 }
+					count: 1
+					id: "289D58D67DF4D627"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 10, id: "53600E9276D1DC21" }
+				{
+					type: "item"
+					item: { id: "minecraft:cooked_cod", count: 1 }
+					count: 2
+					id: "2D1E7B9D7113A3CC"
+				}
+			]
+			dependencies: [ "27B8AF86328CC1CC" ]
+		}
+		{
+			id: "1080682207E5F153"
+			icon: { id: "occultism:golden_sacrificial_bowl" }
+			x: 7.5d
+			y: 2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "occultism:golden_sacrificial_bowl", count: 1 }
+					count: 1
+					id: "1EE3913AA58D5DA7"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 15, id: "1C8F6E2D2FFACDE9" }
+				{
+					type: "item"
+					item: { id: "minecraft:bread", count: 1 }
+					count: 2
+					id: "186BF79665724254"
+				}
+			]
+			dependencies: [ "28BFBCE5B86B3900" ]
+		}
+		{
+			id: "2C77C8017ECA4E05"
+			icon: { id: "occultism:storage_controller" }
+			x: 5.0d
+			y: 2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "occultism:storage_controller", count: 1 }
+					count: 1
+					id: "26F4CFC278D147A4"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 15, id: "56B3FB33D15C1B71" }
+				{
+					type: "item"
+					item: { id: "minecraft:torch", count: 1 }
+					count: 6
+					id: "1EA7A99705ECCD97"
+				}
+			]
+			dependencies: [ "1080682207E5F153" ]
+		}
+		{
+			id: "30B858A1BD8A348F"
+			icon: { id: "occultism:iesnium_pickaxe" }
+			x: 2.5d
+			y: 2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "occultism:iesnium_pickaxe", count: 1 }
+					count: 1
+					id: "79AD3DB09F438418"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 15, id: "142994C31088ECA8" }
+				{
+					type: "item"
+					item: { id: "minecraft:paper", count: 1 }
+					count: 4
+					id: "76AB0FFD8E06F4A2"
+				}
+			]
+			dependencies: [ "2C77C8017ECA4E05" ]
+		}
+		{
+			id: "237A232C11CCA3A8"
+			icon: { id: "occultism:dimensional_mineshaft" }
+			x: 0.0d
+			y: 2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "occultism:dimensional_mineshaft", count: 1 }
+					count: 1
+					id: "39568FE167F334B9"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 15, id: "1B12AE21182B5EFD" }
+				{
+					type: "item"
+					item: { id: "minecraft:cooked_cod", count: 1 }
+					count: 2
+					id: "47E3A9FC8860B85B"
+				}
+			]
+			dependencies: [ "30B858A1BD8A348F" ]
+		}
+		{
+			id: "2BD24CCE1396C7FF"
+			icon: { id: "occultism:marid_essence" }
+			x: 0.0d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "occultism:marid_essence", count: 1 }
+					count: 1
+					id: "4482EDF98BF7817E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 80, id: "4809217464794CD2" }
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 4
+					id: "355E4ACD358A897F"
+				}
+			]
+			dependencies: [ "237A232C11CCA3A8" ]
+		}
+	]
+}

@@ -1,5 +1,5 @@
 // Vyx-Craft Cross-Mod Synergy Accelerators (All 12 Playstyles)
-// Every recipe below is an OPTIONAL 2x-4x yield or deterministic RNG bypass
+// These optional recipes support batch production and deterministic crafting
 // that rewards combining sibling mods while still honoring realm & boss gates.
 
 ServerEvents.recipes(event => {
@@ -48,12 +48,14 @@ ServerEvents.recipes(event => {
   // Any Tech T3 + Powah Ender Core + Enderscape Nebulite -> 2x Tesseract
   event.shaped('2x tesseract:tesseract', [
     'NTN',
-    'TET',
+    'AEC',
     'NTN',
   ], {
     N: 'enderscape:nebulite',
     T: '#vyx:tech_t3',
+    A: 'ae2:engineering_processor',
     E: 'powah:ender_core',
+    C: '#vyx:tier_3_catalyst',
   }).id('vyx:syn_tech_tesseract_2x')
 
   // AE2 + Oritech + Undergarden -> HNN Prediction Matrix 8x burst
@@ -61,6 +63,7 @@ ServerEvents.recipes(event => {
     'ae2:fluix_crystal',
     'oritech:biosteel_ingot',
     'undergarden:cloggrum_ingot',
+    '#vyx:tier_2_catalyst',
     'minecraft:glass_pane',
   ]).id('vyx:syn_ae2_oritech_hnn_matrix')
 
@@ -92,11 +95,12 @@ ServerEvents.recipes(event => {
   event.shaped('2x irons_spellbooks:upgrade_orb', [
     ' S ',
     'WRW',
-    ' S ',
+    ' M ',
   ], {
     S: 'deep_aether:skyjade',
     W: '#vyx:wizardry_t2',
     R: 'irons_spellbooks:blank_rune',
+    M: 'aether:victory_medal',
   }).id('vyx:syn_wizardry_upgrade_orb_2x')
 
   // Ars + Thaumaturge -> 2x Apothic Endshelf
@@ -122,11 +126,11 @@ ServerEvents.recipes(event => {
     'malum:hex_ash',
   ]).id('vyx:syn_evilcraft_malum_spirits')
 
-  // EvilCraft + Malum + Occultism + Otherside Echo -> 2x Eternal Stella shortcut
-  event.shaped('2x forbidden_arcanus:eternal_stella', [
+  // EvilCraft + Malum + Occultism + Otherside Echo -> alternate Eternal Stella recipe (max stack 1)
+  event.shaped('forbidden_arcanus:eternal_stella', [
     'IMI',
     'PDP',
-    'AEA',
+    'AEH',
   ], {
     I: 'occultism:iesnium_ingot',
     M: 'malum:malignant_pewter_ingot',
@@ -134,6 +138,7 @@ ServerEvents.recipes(event => {
     D: 'forbidden_arcanus:stellarite_piece',
     A: 'forbidden_arcanus:aureal_bottle',
     E: 'deeperdarker:reinforced_echo_shard',
+    H: 'deeperdarker:heart_of_the_deep',
   }).id('vyx:syn_dark_eternal_stella')
 
   // Malum + Occultism -> 2x Afrit Essence shortcut
@@ -148,25 +153,27 @@ ServerEvents.recipes(event => {
   // BRUISER & COLONY ACCELERATORS (Warlord / Spellblade / Sky-Captain / Colonies)
   // =========================================================================
 
-  // Boss Trophies / Bruiser T2 -> 2x Apotheosis Sigil of Socketing & 8x Gem Dust
+  // Silent Gear alloys (exclude the output from its own ingredients) -> 2x Apotheosis Sigil of Socketing & 8x Gem Dust
   event.shapeless('2x apotheosis:sigil_of_socketing', [
-    '#vyx:bruiser_t2',
+    'silentgear:crimson_steel_ingot',
     'apotheosis:gem_dust',
     'minecraft:amethyst_shard',
   ]).id('vyx:syn_bruiser_sigil_socketing')
 
   event.shapeless('8x apotheosis:gem_dust', [
-    '#vyx:bruiser_t1',
+    'silentgear:crimson_iron_ingot',
     'minecraft:amethyst_shard',
   ]).id('vyx:syn_bruiser_gem_dust')
 
   // Silent Gear + Undergarden Froststeel + Bruiser -> 2x Simply Swords Runic Tablet
   event.shaped('2x simplyswords:runic_tablet', [
-    'FAF',
+    'FSF',
     'ADA',
-    'FAF',
+    'FCF',
   ], {
     F: 'undergarden:froststeel_ingot',
+    S: 'apotheosis:sigil_of_socketing',
+    C: '#vyx:tier_2_catalyst',
     A: '#vyx:bruiser_t2',
     D: 'minecraft:diamond',
   }).id('vyx:syn_bruiser_runic_tablet')
@@ -203,11 +210,13 @@ ServerEvents.recipes(event => {
 
   // Soulforge Mechanist: Dark T3 + Tech T2 + Undergarden -> 2x Oritech Machine Core 4
   event.shaped('2x oritech:machine_core_4', [
-    ' D ',
+    ' B ',
     'TCT',
-    ' U ',
+    'FUD',
   ], {
     D: '#vyx:dark_t3',
+    F: 'undergarden:forgotten_ingot',
+    B: '#vyx:boss_t2',
     T: '#vyx:tech_t2',
     C: 'oritech:machine_core_2',
     U: 'undergarden:utherium_crystal',
@@ -218,6 +227,7 @@ ServerEvents.recipes(event => {
     'evilcraft:condensed_blood',
     'malum:wicked_spirit',
     'undergarden:cloggrum_ingot',
+    '#vyx:tier_2_catalyst',
     'minecraft:glass_pane',
   ]).id('vyx:syn_soulforge_hnn_matrix')
 
@@ -250,15 +260,15 @@ ServerEvents.recipes(event => {
     T: '#vyx:tech_t1',
   }).id('vyx:syn_skycaptain_hull_2x')
 
-  // Waystones + Powah -> 2x Warp Stone
-  event.shaped('2x waystones:warp_stone', [
-    ' E ',
-    'EAE',
-    ' E ',
+  // Warp Stones have a stack limit of one. Use one core per stone.
+  event.shaped('waystones:warp_stone', [
+    ' A ',
+    'AEA',
+    ' A ',
   ], {
     E: 'powah:ender_core',
     A: 'minecraft:amethyst_shard',
-  }).id('vyx:syn_powah_warp_stone_2x')
+  }).id('vyx:syn_powah_warp_stone')
 
   // Endgame Convergence (Any Tier 4 Tech + Realm + Catalyst -> 2x Stellaris Rocket Engine)
   event.shaped('2x stellaris:rocket_engine', [
@@ -266,7 +276,7 @@ ServerEvents.recipes(event => {
     'RCR',
     'S S',
   ], {
-    S: 'stellaris:steel_ingot',
+    S: '#c:ingots/steel',
     T: '#vyx:tech_t4',
     R: '#vyx:realm_t4',
     C: '#vyx:tier_4_catalyst',

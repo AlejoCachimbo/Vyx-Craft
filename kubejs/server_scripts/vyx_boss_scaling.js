@@ -1,15 +1,20 @@
 // Vyx-Craft 5-Tier Boss Difficulty Scaling (NeoForge 1.21.1 · KubeJS 7)
-// Philosophy: "Difficult but doable" — meaningful HP, damage, and armor bumps per tier
-// without turning fights into tedious bullet sponges. Persistent data flag prevents
-// double-scaling on chunk reload or server restart.
+// Tuned alongside Vyx-Craft's 5-tier weapon damage curve & L2Hostility rebalancing so
+// every tier feels dramatically stronger than the last, yet every boss is realistically
+// beatable with gear obtainable at that tier:
+//   - Tier 1 (Frontier):  1.15x HP · 1.10x DMG (Iron/Diamond/Early Modded: ~7-10 DMG)
+//   - Tier 2 (Contested): 1.55x HP · 1.30x DMG (Netherite/Twilight/Aether: ~11-16 DMG)
+//   - Tier 3 (Perilous):  2.15x HP · 1.55x DMG (Undergarden/Starlight/Oritech: ~16-23 DMG)
+//   - Tier 4 (Abyssal):   2.95x HP · 1.85x DMG (Otherside/Warden/Cataclysm: ~23-30 DMG)
+//   - Tier 5 (Cosmic):    3.85x HP · 2.20x DMG (Ignitium/Eternium/Draconic: ~32-48+ DMG)
 
-const VYX_TIER_1 = { hp: 1.20, dmg: 1.15, armorMult: 1.10, armorFloor: 2, armorCap: 10 }
-const VYX_TIER_2 = { hp: 1.35, dmg: 1.25, armorMult: 1.20, armorFloor: 3, armorCap: 14 }
-const VYX_TIER_3 = { hp: 1.55, dmg: 1.35, armorMult: 1.25, armorFloor: 4, armorCap: 18 }
-const VYX_TIER_3_SPECIAL = { hp: 1.30, dmg: 1.20, armorMult: 1.15, armorFloor: 3, armorCap: 16 }
-const VYX_TIER_4 = { hp: 1.85, dmg: 1.50, armorMult: 1.30, armorFloor: 5, armorCap: 22 }
-const VYX_TIER_5 = { hp: 2.10, dmg: 1.65, armorMult: 1.35, armorFloor: 6, armorCap: 26 }
-const VYX_CHAOS_OVERRIDE = { hp: 1.25, dmg: 1.20, armorMult: 1.10, armorFloor: 6, armorCap: 26 }
+const VYX_TIER_1 = { hp: 1.15, dmg: 1.10, armorMult: 1.05, armorFloor: 2, armorCap: 10 }
+const VYX_TIER_2 = { hp: 1.55, dmg: 1.30, armorMult: 1.18, armorFloor: 4, armorCap: 14 }
+const VYX_TIER_3 = { hp: 2.15, dmg: 1.55, armorMult: 1.25, armorFloor: 6, armorCap: 18 }
+const VYX_TIER_3_SPECIAL = { hp: 1.50, dmg: 1.30, armorMult: 1.15, armorFloor: 5, armorCap: 18 }
+const VYX_TIER_4 = { hp: 2.95, dmg: 1.85, armorMult: 1.32, armorFloor: 8, armorCap: 24 }
+const VYX_TIER_5 = { hp: 3.85, dmg: 2.20, armorMult: 1.40, armorFloor: 10, armorCap: 28 }
+const VYX_CHAOS_OVERRIDE = { hp: 1.45, dmg: 1.25, armorMult: 1.15, armorFloor: 10, armorCap: 28 }
 
 const VYX_BOSS_TIERS = {
   // === TIER 1: Frontier & Early Overworld/Twilight/Aether Bosses ===

@@ -1,15 +1,18 @@
-// Vyx-Craft 4-Tier Dungeon & Realm Difficulty Scaling (Non-Boss Hostile Mobs)
-// Makes dungeons genuinely different difficulty tiers!
-//   - Tier 1 (Frontier): Villages, Mineshafts, Small Dungeons, Shipwrecks, Camps -> 1.0x baseline
-//   - Tier 2 (Contested): Temples, Strongholds, Mansions, Crypts, Twilight/Nether/Aether, Mid Dungeons Arise -> 1.25x HP / 1.15x DMG / +2 Armor
-//   - Tier 3 (Perilous): Hard Dungeons Arise (Foundry/Keep Kayra/Heavenly/Aviary), Undergarden, Starlight, Bastions, Bosses' Rise -> 1.55x HP / 1.30x DMG / +4 Armor
-//   - Tier 4 (Abyssal): Ancient Cities, The Otherside, End Cities/Enderscape, Cataclysm Citadels -> 1.85x HP / 1.45x DMG / +6 Armor
+// Vyx-Craft 5-Tier Dungeon & Realm Difficulty Scaling (Non-Boss Hostile Mobs)
+// Pairs with Vyx-Craft's 5-tier weapon damage curve so monsters grow noticeably tougher
+// across progression zones while staying realistically clearable with on-tier gear:
+//   - Tier 1 (Frontier):  Villages, Mineshafts, Small Dungeons, Shipwrecks -> 1.00x baseline
+//   - Tier 2 (Contested): Temples, Strongholds, Mansions, Twilight/Nether/Aether, Mid Dungeons Arise -> 1.45x HP / 1.25x DMG / +3 Armor
+//   - Tier 3 (Perilous):  Hard Dungeons Arise, Undergarden, Starlight, Bastions, Bosses' Rise -> 2.00x HP / 1.50x DMG / +6 Armor
+//   - Tier 4 (Abyssal):   Ancient Cities, The Otherside, End Cities/Enderscape, Cataclysm Citadels -> 2.75x HP / 1.80x DMG / +9 Armor
+//   - Tier 5 (Cosmic):    Stellaris Space (Moon, Mars, Venus, Mercury) -> 3.60x HP / 2.15x DMG / +12 Armor
 // Skips bosses already scaled by vyx_boss_scaling.js and skips non-hostile mobs/villagers/colony citizens.
 
 const VYX_DUNGEON_TIERS = {
-  2: { hp: 1.25, dmg: 1.15, armorAdd: 2, armorCap: 12 },
-  3: { hp: 1.55, dmg: 1.30, armorAdd: 4, armorCap: 16 },
-  4: { hp: 1.85, dmg: 1.45, armorAdd: 6, armorCap: 20 },
+  2: { hp: 1.45, dmg: 1.25, armorAdd: 3, armorCap: 14 },
+  3: { hp: 2.00, dmg: 1.50, armorAdd: 6, armorCap: 18 },
+  4: { hp: 2.75, dmg: 1.80, armorAdd: 9, armorCap: 22 },
+  5: { hp: 3.60, dmg: 2.15, armorAdd: 12, armorCap: 26 },
 }
 
 const VYX_DIM_BASE_TIER = {
@@ -20,10 +23,10 @@ const VYX_DIM_BASE_TIER = {
   'eternal_starlight:starlight': 3,
   'deeperdarker:otherside': 4,
   'minecraft:the_end': 4,
-  'stellaris:moon': 4,
-  'stellaris:mars': 4,
-  'stellaris:venus': 4,
-  'stellaris:mercury': 4,
+  'stellaris:moon': 5,
+  'stellaris:mars': 5,
+  'stellaris:venus': 5,
+  'stellaris:mercury': 5,
 }
 
 const VYX_STRUCT_TIER_4 = [

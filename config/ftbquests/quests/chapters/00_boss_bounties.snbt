@@ -1,723 +1,772 @@
 {
-	default_hide_dependency_lines: false
-	default_quest_shape: "circle"
-	filename: "00_boss_bounties"
-	group: "29842BED3998B431"
-	icon: { id: "cataclysm:ignitium_ingot" }
 	id: "1635192A86F6D1EF"
-	order_index: 2
-	quest_links: [ ]
-	quests: [
+	filename: "00_boss_bounties"
+	group: ""
+	icon: { id: "minecraft:crossbow" }
+	autofocus_id: "465A21F857A49BE7"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 1
+	quest_links: [
 		{
-			description: [
-				"Every major boss in Vyx-Craft is scaled by Danger Tier (T1 1.20x HP -> T5 2.10x HP) and drops guaranteed Tier Catalysts, Apotheosis upgrades, Relic XP, Runic Tablets & Spell Ink!"
-				"Any boss kill in a tier satisfies that tier's #vyx:boss_t* progression gate — hunt the bosses you enjoy most."
-				"Check EMI for 20+ Prestige Remembrance recipes using boss trophies!"
-			]
-			icon: { id: "apotheosis:sigil_of_socketing" }
-			id: "465A21F857A49BE7"
-			rewards: [
-				{
-					id: "35DA4EDCE19E9422"
-					type: "xp"
-					xp: 50
-				}
-			]
+			id: "6A18DED544AC48B6"
+			linked_quest: "27A888C397DF9193"
+			x: -3.0d
+			y: -7.5d
 			shape: "hexagon"
 			size: 1.3d
-			subtitle: "26+ Scaled Bosses Across 5 Danger Tiers — Mark Lairs & Return Stronger!"
-			tasks: [
-				{
-					id: "1E96944A2594D346"
-					title: "Elden Ring-Style Scaled Boss Board"
-					type: "checkmark"
-				}
-			]
-			title: "Elden Ring-Style Scaled Boss Board"
-			x: -6.5d
-			y: 0.0d
+			hide_dependency_lines: true
 		}
 		{
-			dependencies: ["465A21F857A49BE7"]
-			description: [
-				"Strike its back after vertical axe slams! Remembrance: 4x Apotheosis Sigils of Socketing."
-			]
-			icon: { id: "mowziesmobs:wrought_helmet" }
-			id: "4C68071F1E3E25E9"
-			rewards: [
-				{
-					id: "1321EFDF6DA17F5F"
-					type: "xp"
-					xp: 250
-				}
-				{
-					id: "5DE0922C00345A42"
-					item: { count: 1, id: "apotheosis:sigil_of_socketing" }
-					type: "item"
-				}
-			]
-			shape: "diamond"
-			subtitle: "Underground Chambers (Mowzie's) · 1.20x HP"
-			tasks: [
-				{
-					id: "4FE4DE3DD4338AB5"
-					item: { count: 1, id: "mowziesmobs:wrought_helmet" }
-					type: "item"
-				}
-			]
-			title: "T1 Hunt: Ferrous Wroughtnaut"
-			x: -4.0d
-			y: -3.5d
-		}
-		{
-			dependencies: ["465A21F857A49BE7"]
-			description: [
-				"Mechanical colossus guarding Bronze & Gears. Remembrance: 3x Create Precision Mechanisms & Oritech Core 2 gate!"
-			]
-			icon: { id: "mobs_of_mythology:automaton_head" }
-			id: "24F2D57B4F0098B2"
-			rewards: [
-				{
-					id: "1C5A2234B6CC4B0D"
-					type: "xp"
-					xp: 250
-				}
-			]
-			shape: "diamond"
-			subtitle: "Overworld Ruins (Mobs of Mythology) · 1.20x HP"
-			tasks: [
-				{
-					id: "3AD57A0CE0BE449C"
-					item: { count: 1, id: "mobs_of_mythology:automaton_head" }
-					type: "item"
-				}
-			]
-			title: "T1 Hunt: Bronze Automaton"
-			x: -4.0d
-			y: -2.1d
-		}
-		{
-			dependencies: ["465A21F857A49BE7"]
-			description: [
-				"Follow Void Lilies underground to fight the subterranean Void Blossom! Remembrance: 4x Ars Source Gem Blocks."
-			]
-			icon: { id: "bosses_of_mass_destruction:void_thorn" }
-			id: "35E92CA1E359A382"
-			rewards: [
-				{
-					id: "33DEB738517816C2"
-					type: "xp"
-					xp: 250
-				}
-			]
-			shape: "diamond"
-			subtitle: "Deep Overworld Caves (BOMD) · 1.20x HP"
-			tasks: [
-				{
-					id: "19EEB11A44C7F212"
-					item: { count: 1, id: "bosses_of_mass_destruction:void_thorn" }
-					type: "item"
-				}
-			]
-			title: "T1 Hunt: Void Blossom"
-			x: -4.0d
-			y: -0.7d
-		}
-		{
-			dependencies: ["465A21F857A49BE7"]
-			description: [
-				"Hunt Bosses' Rise's wandering Yeti or Pirate Captain! Remembrance: 4x Silent Gear Crimson Steel."
-			]
-			icon: { id: "block_factorys_bosses:yeti_ice" }
-			id: "1D694AEA7E22B0FA"
-			rewards: [
-				{
-					id: "60B5A2211D5A8B7E"
-					type: "xp"
-					xp: 250
-				}
-			]
-			shape: "diamond"
-			subtitle: "Tundra / Seas (Bosses' Rise) · 1.20x HP"
-			tasks: [
-				{
-					id: "55581228F049F07C"
-					item: { count: 1, id: "block_factorys_bosses:yeti_ice" }
-					type: "item"
-				}
-			]
-			title: "T1 Hunt: Yeti & Pirate Captain"
-			x: -4.0d
-			y: 0.7d
-		}
-		{
-			dependencies: ["465A21F857A49BE7"]
-			description: [
-				"Defeat the Sunbird to claim the Sol Visage and satisfy #vyx:boss_t1."
-			]
-			icon: { id: "mowziesmobs:sol_visage" }
-			id: "35B60D715032FF35"
-			rewards: [
-				{
-					id: "5FD64DE1704C826D"
-					type: "xp"
-					xp: 250
-				}
-			]
-			shape: "diamond"
-			subtitle: "Savanna Groves (Mowzie's) · 1.20x HP"
-			tasks: [
-				{
-					id: "35897B10464F6CEC"
-					item: { count: 1, id: "mowziesmobs:sol_visage" }
-					type: "item"
-				}
-			]
-			title: "T1 Hunt: Umvuthi the Sunbird"
-			x: -4.0d
-			y: 2.1d
-		}
-		{
-			dependencies: ["465A21F857A49BE7"]
-			description: [
-				"Survive Nightmare Stalkers and Missioners for Dark Metal & Ethereal Spirits."
-			]
-			icon: { id: "born_in_chaos_v1:dark_metal_ingot" }
-			id: "4C13069CCC99ED45"
-			rewards: [
-				{
-					id: "74AFD33DFEB41BF4"
-					type: "xp"
-					xp: 200
-				}
-			]
-			shape: "diamond"
-			subtitle: "Overworld Nights · Dark Metal & Spirits"
-			tasks: [
-				{
-					id: "16C55EBFD9A5A601"
-					item: { count: 1, id: "born_in_chaos_v1:dark_metal_ingot" }
-					type: "item"
-				}
-			]
-			title: "T1 Hunt: Born in Chaos Nightmares"
-			x: -4.0d
-			y: 3.5d
-		}
-		{
-			dependencies: ["465A21F857A49BE7"]
-			description: [
-				"Summon The Graveyard's Lich with the 3 Bone Staff pieces & Blood Vial! Core for EvilCraft Dark Power Gems & 4x Soul-Stained Steel."
-			]
-			icon: { id: "graveyard:corruption" }
-			id: "68FCEB7CB60F6A4A"
-			rewards: [
-				{
-					id: "3B4A840A31C53CB6"
-					type: "xp"
-					xp: 350
-				}
-			]
-			shape: "diamond"
-			subtitle: "The Graveyard Lich Prison · 1.35x HP"
-			tasks: [
-				{
-					id: "264F12604271A65E"
-					item: { count: 1, id: "graveyard:corruption" }
-					type: "item"
-				}
-			]
-			title: "T2 Hunt: Corrupted Champion (Lich)"
-			x: -1.5d
-			y: -3.5d
-		}
-		{
-			dependencies: ["465A21F857A49BE7"]
-			description: [
-				"Follow Soul Stars to a Night Lich Tower! Drops Ancient Anima (Remembrance: 4x Iron's Legendary Ink)."
-			]
-			icon: { id: "bosses_of_mass_destruction:ancient_anima" }
-			id: "2A94B52B8901F9DC"
-			rewards: [
-				{
-					id: "375F74B752DF338D"
-					type: "xp"
-					xp: 400
-				}
-			]
-			shape: "diamond"
-			subtitle: "Cold Towers (BOMD) · 1.35x HP"
-			tasks: [
-				{
-					id: "13CD3D2706FDD5D7"
-					item: { count: 1, id: "bosses_of_mass_destruction:ancient_anima" }
-					type: "item"
-				}
-			]
-			title: "T2 Hunt: Night Lich"
-			x: -1.5d
-			y: -2.1d
-		}
-		{
-			dependencies: ["465A21F857A49BE7"]
-			description: [
-				"Conquer Deep Aether's Brass Dungeon for Medal of Honor & Skyjade! Remembrance: 3x Iron's Upgrade Orbs."
-			]
-			icon: { id: "deep_aether:medal_of_honor" }
-			id: "48BF93978AE8A301"
-			rewards: [
-				{
-					id: "2FBACA04D8E128AF"
-					type: "xp"
-					xp: 400
-				}
-			]
+			id: "30EABE52CD5C51CD"
+			linked_quest: "442C20FFBADBB96B"
+			x: 3.0d
+			y: 7.5d
 			shape: "hexagon"
-			subtitle: "Deep Aether Brass Dungeon · 1.35x HP"
-			tasks: [
-				{
-					id: "5156FB556D625D85"
-					item: { count: 1, id: "deep_aether:medal_of_honor" }
-					type: "item"
-				}
-			]
-			title: "T2 Hunt: Eye of the Storm"
-			x: -1.5d
-			y: -0.7d
-		}
-		{
-			dependencies: ["465A21F857A49BE7"]
-			description: [
-				"Blow the Shell Horn in a Ship Graveyard! Remembrance: 2x Apothic Seashelves."
-			]
-			icon: { id: "aquamirae:abyssal_amethyst" }
-			id: "1E45821C706EC84F"
-			rewards: [
-				{
-					id: "338BEEBE1F44A5F3"
-					type: "xp"
-					xp: 350
-				}
-			]
-			shape: "diamond"
-			subtitle: "Frozen Ocean Ship Graveyard (Aquamirae) · 1.35x HP"
-			tasks: [
-				{
-					id: "4CAE304FEC0684C5"
-					item: { count: 1, id: "aquamirae:abyssal_amethyst" }
-					type: "item"
-				}
-			]
-			title: "T2 Hunt: Captain Cornelia"
-			x: -1.5d
-			y: 0.7d
-		}
-		{
-			dependencies: ["465A21F857A49BE7"]
-			description: [
-				"Steal the Ice Crystal from a sleeping Frostmaw! Remembrance: 8x Relic Experience Bottles."
-			]
-			icon: { id: "mowziesmobs:ice_crystal" }
-			id: "46CAD850A0061332"
-			rewards: [
-				{
-					id: "49D47DA3F21D5A99"
-					type: "xp"
-					xp: 350
-				}
-				{
-					id: "2C2CFE5BF3588152"
-					item: { count: 1, id: "relics:relic_experience_bottle" }
-					type: "item"
-				}
-			]
-			shape: "diamond"
-			subtitle: "Snowy Biomes (Mowzie's) · 1.35x HP"
-			tasks: [
-				{
-					id: "18AF201C74A93A7E"
-					item: { count: 1, id: "mowziesmobs:ice_crystal" }
-					type: "item"
-				}
-			]
-			title: "T2 Hunt: Frostmaw"
-			x: -1.5d
-			y: 2.1d
-		}
-		{
-			dependencies: ["465A21F857A49BE7"]
-			description: [
-				"Slay Fire, Ice, or Lightning Dragons for Dragon Hearts! Remembrance: 3x Oritech Fluxite / Legendary Ink / Powah Niotic!"
-			]
-			icon: { id: "iceandfire:fire_dragon_heart" }
-			id: "58424DA74FCED1B8"
-			rewards: [
-				{
-					id: "5682453BE6020800"
-					type: "xp"
-					xp: 450
-				}
-				{
-					id: "726DF54A2F6750AF"
-					item: { count: 1, id: "iceandfire:bestiary" }
-					type: "item"
-				}
-			]
-			shape: "hexagon"
-			subtitle: "Overworld Roosts & Caves (>700 blocks) · 1.30x HP"
-			tasks: [
-				{
-					id: "298771544DC889B7"
-					item: { count: 1, id: "iceandfire:fire_dragon_heart" }
-					type: "item"
-				}
-			]
-			title: "T2-3 Hunt: Ice & Fire Dragons"
-			x: -1.5d
-			y: 3.5d
-		}
-		{
-			dependencies: ["68FCEB7CB60F6A4A", "2A94B52B8901F9DC", "1E45821C706EC84F", "48BF93978AE8A301"]
-			description: [
-				"Smash the Nether Gauntlet inside its Nether arena for Blazing Eyes (#vyx:boss_t2)."
-			]
-			icon: { id: "bosses_of_mass_destruction:blazing_eye" }
-			id: "3E005B3A39CB3440"
-			min_required_dependencies: 1
-			rewards: [
-				{
-					id: "7F254D71D2BDFE78"
-					type: "xp"
-					xp: 500
-				}
-			]
-			shape: "diamond"
-			subtitle: "Nether Arenas (BOMD) · 1.55x HP"
-			tasks: [
-				{
-					id: "2FAFE3F8698FB544"
-					item: { count: 1, id: "bosses_of_mass_destruction:blazing_eye" }
-					type: "item"
-				}
-			]
-			title: "T3 Hunt: Nether Gauntlet"
-			x: 1.0d
-			y: -3.5d
-		}
-		{
-			dependencies: ["68FCEB7CB60F6A4A", "2A94B52B8901F9DC", "58424DA74FCED1B8"]
-			description: [
-				"Challenge Bosses' Rise's Underworld Knight & Infernal Dragon! Remembrance: 3x Fire Dragonsteel Ingots."
-			]
-			icon: { id: "block_factorys_bosses:dragon_skull" }
-			id: "5C7CDDFBEFB17F13"
-			min_required_dependencies: 1
-			rewards: [
-				{
-					id: "2C6CFF45591B5221"
-					type: "xp"
-					xp: 550
-				}
-			]
-			shape: "hexagon"
-			subtitle: "Nether Arenas (Bosses' Rise) · 1.55x HP"
-			tasks: [
-				{
-					id: "4ADCC64FAC32F7EC"
-					item: { count: 1, id: "block_factorys_bosses:dragon_skull" }
-					type: "item"
-				}
-			]
-			title: "T3 Hunt: Underworld Knight & Infernal Dragon"
-			x: 1.0d
-			y: -2.1d
-		}
-		{
-			dependencies: ["2A94B52B8901F9DC", "1E45821C706EC84F", "46CAD850A0061332"]
-			description: [
-				"Duel your lethal shadow mirror for Shadow Orbs & Doppelganger Rings! Remembrance: 2x Eldritch Manuscripts."
-			]
-			icon: { id: "darkdoppelganger:shadow_orb" }
-			id: "23A0602014EF6DC5"
-			min_required_dependencies: 1
-			rewards: [
-				{
-					id: "327E08E8E12E047D"
-					type: "xp"
-					xp: 550
-				}
-			]
-			shape: "hexagon"
-			subtitle: "Overworld / Dark Sanctums · 1.55x HP"
-			tasks: [
-				{
-					id: "5BF15A471A5C1158"
-					item: { count: 1, id: "darkdoppelganger:shadow_orb" }
-					type: "item"
-				}
-			]
-			title: "T3 Hunt: Dark Doppelganger"
-			x: 1.0d
-			y: -0.7d
-		}
-		{
-			dependencies: ["4C68071F1E3E25E9", "24F2D57B4F0098B2"]
-			description: [
-				"Slay Withered Abomination / Lava Eater / Ancient Guardian. Remembrance: 2x Simply Swords Runic Tablets!"
-			]
-			icon: { id: "legendary_monsters:corrupted_soul" }
-			id: "3E8482F46AA5D500"
-			min_required_dependencies: 1
-			rewards: [
-				{
-					id: "1FDFE32EBB9FF056"
-					type: "xp"
-					xp: 500
-				}
-			]
-			shape: "diamond"
-			subtitle: "Overworld & Nether Arenas · 1.55x HP"
-			tasks: [
-				{
-					id: "7D011A8538B7D131"
-					item: { count: 1, id: "legendary_monsters:corrupted_soul" }
-					type: "item"
-				}
-			]
-			title: "T3 Hunt: Legendary Monsters"
-			x: 1.0d
-			y: 0.7d
-		}
-		{
-			dependencies: ["58424DA74FCED1B8", "48BF93978AE8A301"]
-			description: [
-				"Conquer Ancient Remnant & Maledictus for Ancient Metal & Cursium Ingots."
-			]
-			icon: { id: "cataclysm:ancient_metal_ingot" }
-			id: "2F90B79EF954308C"
-			min_required_dependencies: 1
-			rewards: [
-				{
-					id: "117A07C3BC9CBB1E"
-					type: "xp"
-					xp: 650
-				}
-			]
-			shape: "hexagon"
-			subtitle: "Cursed Pyramid / Frosted Prison · 1.55x HP"
-			tasks: [
-				{
-					id: "6267B7E2B197D9F7"
-					item: { count: 1, id: "cataclysm:ancient_metal_ingot" }
-					type: "item"
-				}
-			]
-			title: "T3 Raid: Cataclysm Remnant & Maledictus"
-			x: 1.0d
-			y: 2.1d
-		}
-		{
-			dependencies: ["1E45821C706EC84F", "1D694AEA7E22B0FA"]
-			description: [
-				"Offer an Abyssal Sacrifice in the Sunken City to defeat The Leviathan."
-			]
-			icon: { id: "cataclysm:abyssal_egg" }
-			id: "7F446461C9CA219C"
-			min_required_dependencies: 1
-			rewards: [
-				{
-					id: "5B11E6D2B6DDF07A"
-					type: "xp"
-					xp: 700
-				}
-			]
-			shape: "hexagon"
-			subtitle: "Sunken City (Deep Ocean) · 1.55x HP"
-			tasks: [
-				{
-					id: "19993CCFCDBE70C4"
-					item: { count: 1, id: "cataclysm:abyssal_egg" }
-					type: "item"
-				}
-			]
-			title: "T3 Raid: Cataclysm The Leviathan"
-			x: 1.0d
-			y: 3.5d
-		}
-		{
-			dependencies: ["3E005B3A39CB3440", "5C7CDDFBEFB17F13", "23A0602014EF6DC5"]
-			description: [
-				"Wither: Reincarnated transforms the vanilla Wither into a lethal multi-phase boss! Drops Nether Stars & Tier 3-4 Catalysts."
-			]
-			icon: { id: "minecraft:nether_star" }
-			id: "39224CCB0F73B167"
-			min_required_dependencies: 1
-			rewards: [
-				{
-					id: "10BB05CFD1262BC7"
-					type: "xp"
-					xp: 750
-				}
-			]
-			shape: "hexagon"
-			size: 1.1d
-			subtitle: "Overhauled Multi-Phase Wither · 1.30x HP + New AI"
-			tasks: [
-				{
-					id: "711053E21EF3A4F8"
-					item: { count: 1, id: "minecraft:nether_star" }
-					type: "item"
-				}
-			]
-			title: "T4 Raid: Wither: Reincarnated"
-			x: 3.5d
-			y: -3.0d
-		}
-		{
-			dependencies: ["3E005B3A39CB3440", "23A0602014EF6DC5", "3E8482F46AA5D500"]
-			description: [
-				"Shatter the Obsidilith's runes in The End for Obsidian Hearts & Godforged Pearls."
-			]
-			icon: { id: "bosses_of_mass_destruction:obsidian_heart" }
-			id: "5FC2CC825D9D5747"
-			min_required_dependencies: 1
-			rewards: [
-				{
-					id: "56B278FB8DFB1C5C"
-					type: "xp"
-					xp: 800
-				}
-			]
-			shape: "hexagon"
-			size: 1.1d
-			subtitle: "End Rune Pillars (BOMD) · 1.85x HP"
-			tasks: [
-				{
-					id: "12233F9361CC8CE3"
-					item: { count: 1, id: "bosses_of_mass_destruction:obsidian_heart" }
-					type: "item"
-				}
-			]
-			title: "T4 Raid: Obsidilith"
-			x: 3.5d
-			y: -1.5d
-		}
-		{
-			dependencies: ["2F90B79EF954308C", "5C7CDDFBEFB17F13"]
-			description: [
-				"Claim Witherite Ingots — unlocks Cataclysm Technomancy Orbs & 2x Wyvern Core Remembrance!"
-			]
-			icon: { id: "cataclysm:witherite_ingot" }
-			id: "58BBE387A8237228"
-			min_required_dependencies: 1
-			rewards: [
-				{
-					id: "1DCC1156EE696D5F"
-					type: "xp"
-					xp: 850
-				}
-			]
-			shape: "hexagon"
-			size: 1.2d
-			subtitle: "Ancient Factory · 1.85x HP"
-			tasks: [
-				{
-					id: "6A98F38543B07634"
-					item: { count: 1, id: "cataclysm:witherite_ingot" }
-					type: "item"
-				}
-			]
-			title: "T4 Raid: The Harbinger"
-			x: 3.5d
-			y: 0.0d
-		}
-		{
-			dependencies: ["2F90B79EF954308C", "7F446461C9CA219C"]
-			description: [
-				"Challenge Ignis for Ignitium Ingots! Remembrance: 2x Apotheosis Godforged Pearls."
-			]
-			icon: { id: "cataclysm:ignitium_ingot" }
-			id: "1B560F5C627EEA72"
-			min_required_dependencies: 1
-			rewards: [
-				{
-					id: "365CCBF3AB598811"
-					type: "xp"
-					xp: 950
-				}
-			]
-			shape: "hexagon"
-			size: 1.2d
-			subtitle: "Burning Arena (Nether) · 2.10x HP / 1.65x DMG"
-			tasks: [
-				{
-					id: "61442C9D962A06D1"
-					item: { count: 1, id: "cataclysm:ignitium_ingot" }
-					type: "item"
-				}
-			]
-			title: "T5 Apex Raid: Ignis"
-			x: 3.5d
-			y: 1.5d
-		}
-		{
-			dependencies: ["7F446461C9CA219C", "5FC2CC825D9D5747"]
-			description: [
-				"Conquer the Ruined Citadel for Void Cores (unlocks 2x Wyvern Core Remembrance)."
-			]
-			icon: { id: "cataclysm:void_core" }
-			id: "70DE25F5DB1D7213"
-			min_required_dependencies: 1
-			rewards: [
-				{
-					id: "5AE427C7D999FDE0"
-					type: "xp"
-					xp: 950
-				}
-			]
-			shape: "hexagon"
-			size: 1.2d
-			subtitle: "Ruined Citadel (The End) · 2.10x HP / 1.65x DMG"
-			tasks: [
-				{
-					id: "197D2382927AB8D2"
-					item: { count: 1, id: "cataclysm:void_core" }
-					type: "item"
-				}
-			]
-			title: "T5 Apex Raid: Ender Guardian"
-			x: 3.5d
-			y: 3.0d
-		}
-		{
-			dependencies: ["39224CCB0F73B167", "5FC2CC825D9D5747", "58BBE387A8237228", "1B560F5C627EEA72", "70DE25F5DB1D7213"]
-			description: [
-				"Defeat at least 2 Tier 4-5 Apex Bosses, assemble your party with maxed Apotheosis/Draconic/Cataclysm gear, and claim a Chaos Shard!"
-			]
-			icon: { id: "draconicevolution:chaos_shard" }
-			id: "79C0BDBA5F9145DD"
-			min_required_dependencies: 2
-			rewards: [
-				{
-					id: "1BCF5C2A39A6CFE1"
-					type: "xp"
-					xp: 2500
-				}
-			]
-			shape: "hexagon"
-			size: 1.5d
-			subtitle: "Chaos Island (10,000 blocks in The End) · 1.25x Shielded HP"
-			tasks: [
-				{
-					id: "6259932C1FEEFE4E"
-					item: { count: 1, id: "draconicevolution:chaos_shard" }
-					type: "item"
-				}
-			]
-			title: "T5 Ultimate Calamity: Chaos Guardian"
-			x: 6.0d
-			y: 0.0d
+			size: 1.3d
+			hide_dependency_lines: true
 		}
 	]
-	title: "Elden Hunts & Boss Remembrances"
+	quests: [
+		{
+			id: "465A21F857A49BE7"
+			icon: { id: "minecraft:crossbow" }
+			x: 0.0d
+			y: -7.5d
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [ { type: "checkmark", id: "1E96944A2594D346" } ]
+			rewards: [
+				{ type: "xp", xp: 5, id: "35DA4EDCE19E9422" }
+				{
+					type: "item"
+					item: { id: "minecraft:arrow", count: 1 }
+					count: 8
+					id: "1811BCE82AF2DF29"
+				}
+			]
+			dependencies: [ "27A888C397DF9193" ]
+		}
+		{
+			id: "4C68071F1E3E25E9"
+			icon: { id: "mowziesmobs:wrought_helmet" }
+			x: -5.0d
+			y: -5.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "mowziesmobs:wrought_helmet", count: 1 }
+					count: 1
+					id: "4FE4DE3DD4338AB5"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 50, id: "1321EFDF6DA17F5F" }
+				{
+					type: "item"
+					item: { id: "farmersdelight:chicken_sandwich", count: 1 }
+					count: 2
+					id: "5DE0922C00345A42"
+				}
+			]
+			hide_dependency_lines: true
+			dependencies: [ "465A21F857A49BE7" ]
+		}
+		{
+			id: "24F2D57B4F0098B2"
+			icon: { id: "mobs_of_mythology:automaton_head" }
+			x: -2.5d
+			y: -5.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "mobs_of_mythology:automaton_head", count: 1 }
+					count: 1
+					id: "3AD57A0CE0BE449C"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 50, id: "1C5A2234B6CC4B0D" }
+				{
+					type: "item"
+					item: { id: "farmersdelight:chicken_sandwich", count: 1 }
+					count: 2
+					id: "59FB90558E3B8A9F"
+				}
+			]
+			hide_dependency_lines: true
+			dependencies: [ "465A21F857A49BE7" ]
+		}
+		{
+			id: "35E92CA1E359A382"
+			icon: { id: "bosses_of_mass_destruction:void_thorn" }
+			x: 0.0d
+			y: -5.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "bosses_of_mass_destruction:void_thorn", count: 1 }
+					count: 1
+					id: "19EEB11A44C7F212"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 50, id: "33DEB738517816C2" }
+				{
+					type: "item"
+					item: { id: "farmersdelight:chicken_sandwich", count: 1 }
+					count: 2
+					id: "1C414FCBBB680651"
+				}
+			]
+			hide_dependency_lines: true
+			dependencies: [ "465A21F857A49BE7" ]
+		}
+		{
+			id: "44AFBB6CD879B18B"
+			icon: { id: "block_factorys_bosses:ice_gauntlet" }
+			x: 2.5d
+			y: -5.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "block_factorys_bosses:ice_gauntlet", count: 1 }
+					count: 1
+					id: "6CDFAA0CC099C76B"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 50, id: "355DBC11E0C126F7" }
+				{
+					type: "item"
+					item: { id: "farmersdelight:chicken_sandwich", count: 1 }
+					count: 2
+					id: "2E1B7F2933A14069"
+				}
+			]
+			hide_dependency_lines: true
+			dependencies: [ "465A21F857A49BE7" ]
+		}
+		{
+			id: "35B60D715032FF35"
+			icon: { id: "mowziesmobs:sol_visage" }
+			x: 5.0d
+			y: -5.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "mowziesmobs:sol_visage", count: 1 }
+					count: 1
+					id: "35897B10464F6CEC"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 50, id: "5FD64DE1704C826D" }
+				{
+					type: "item"
+					item: { id: "farmersdelight:chicken_sandwich", count: 1 }
+					count: 2
+					id: "1CD6A2EAC7F79D4B"
+				}
+			]
+			hide_dependency_lines: true
+			dependencies: [ "465A21F857A49BE7" ]
+		}
+		{
+			id: "4C13069CCC99ED45"
+			icon: { id: "born_in_chaos_v1:dark_metal_ingot" }
+			x: -5.0d
+			y: -2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "born_in_chaos_v1:dark_metal_ingot", count: 1 }
+					count: 1
+					id: "16C55EBFD9A5A601"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 50, id: "74AFD33DFEB41BF4" }
+				{
+					type: "item"
+					item: { id: "farmersdelight:chicken_sandwich", count: 1 }
+					count: 2
+					id: "4C0E6C772E74E76F"
+				}
+			]
+			hide_dependency_lines: true
+			dependencies: [ "465A21F857A49BE7" ]
+		}
+		{
+			id: "68FCEB7CB60F6A4A"
+			icon: { id: "graveyard:corruption" }
+			x: -2.5d
+			y: -2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "graveyard:corruption", count: 1 }
+					count: 1
+					id: "264F12604271A65E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 90, id: "3B4A840A31C53CB6" }
+				{
+					type: "item"
+					item: { id: "minecraft:golden_carrot", count: 1 }
+					count: 6
+					id: "7BD58B8B2DFE35AB"
+				}
+			]
+			hide_dependency_lines: true
+			dependencies: [ "465A21F857A49BE7" ]
+		}
+		{
+			id: "2A94B52B8901F9DC"
+			icon: { id: "bosses_of_mass_destruction:ancient_anima" }
+			x: 0.0d
+			y: -2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "bosses_of_mass_destruction:ancient_anima", count: 1 }
+					count: 1
+					id: "13CD3D2706FDD5D7"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 90, id: "375F74B752DF338D" }
+				{
+					type: "item"
+					item: { id: "minecraft:golden_carrot", count: 1 }
+					count: 6
+					id: "21CAF41542BE7DB9"
+				}
+			]
+			hide_dependency_lines: true
+			dependencies: [ "465A21F857A49BE7" ]
+		}
+		{
+			id: "21EBAB5EC205FB3B"
+			icon: { id: "deep_aether:brass_dungeon_key" }
+			x: 2.5d
+			y: -2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "deep_aether:brass_dungeon_key", count: 1 }
+					count: 1
+					id: "2FB60DD979C7B991"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 90, id: "764CD8154A1AE2FF" }
+				{
+					type: "item"
+					item: { id: "minecraft:golden_carrot", count: 1 }
+					count: 6
+					id: "341A8483F18DAD29"
+				}
+			]
+			hide_dependency_lines: true
+			dependencies: [ "465A21F857A49BE7" ]
+		}
+		{
+			id: "1E45821C706EC84F"
+			icon: { id: "aquamirae:abyssal_amethyst" }
+			x: 5.0d
+			y: -2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "aquamirae:abyssal_amethyst", count: 1 }
+					count: 1
+					id: "4CAE304FEC0684C5"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 90, id: "338BEEBE1F44A5F3" }
+				{
+					type: "item"
+					item: { id: "minecraft:golden_carrot", count: 1 }
+					count: 6
+					id: "39E956DC1B824D0D"
+				}
+			]
+			hide_dependency_lines: true
+			dependencies: [ "465A21F857A49BE7" ]
+		}
+		{
+			id: "46CAD850A0061332"
+			icon: { id: "mowziesmobs:ice_crystal" }
+			x: -5.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "mowziesmobs:ice_crystal", count: 1 }
+					count: 1
+					id: "18AF201C74A93A7E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 90, id: "49D47DA3F21D5A99" }
+				{
+					type: "item"
+					item: { id: "minecraft:golden_carrot", count: 1 }
+					count: 6
+					id: "2C2CFE5BF3588152"
+				}
+			]
+			hide_dependency_lines: true
+			dependencies: [ "465A21F857A49BE7" ]
+		}
+		{
+			id: "58424DA74FCED1B8"
+			icon: { id: "iceandfire:fire_dragon_heart" }
+			x: -2.5d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "iceandfire:fire_dragon_heart", count: 1 }
+					count: 1
+					id: "298771544DC889B7"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 145, id: "5682453BE6020800" }
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 8
+					id: "726DF54A2F6750AF"
+				}
+			]
+			hide_dependency_lines: true
+			dependencies: [ "465A21F857A49BE7" ]
+		}
+		{
+			id: "3E005B3A39CB3440"
+			icon: { id: "bosses_of_mass_destruction:blazing_eye" }
+			x: 0.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "bosses_of_mass_destruction:blazing_eye", count: 1 }
+					count: 1
+					id: "2FAFE3F8698FB544"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 145, id: "7F254D71D2BDFE78" }
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 8
+					id: "6CEF7799389EF246"
+				}
+			]
+			hide_dependency_lines: true
+			dependencies: [ "465A21F857A49BE7" ]
+		}
+		{
+			id: "5C7CDDFBEFB17F13"
+			icon: { id: "block_factorys_bosses:dragon_skull" }
+			x: 2.5d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "block_factorys_bosses:dragon_skull", count: 1 }
+					count: 1
+					id: "4ADCC64FAC32F7EC"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 145, id: "2C6CFF45591B5221" }
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 8
+					id: "79ECD6C6323D884A"
+				}
+			]
+			hide_dependency_lines: true
+			dependencies: [ "465A21F857A49BE7" ]
+		}
+		{
+			id: "23A0602014EF6DC5"
+			icon: { id: "darkdoppelganger:shadow_orb" }
+			x: 5.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "darkdoppelganger:shadow_orb", count: 1 }
+					count: 1
+					id: "5BF15A471A5C1158"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 145, id: "327E08E8E12E047D" }
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 8
+					id: "2229A8047B70B749"
+				}
+			]
+			hide_dependency_lines: true
+			dependencies: [ "465A21F857A49BE7" ]
+		}
+		{
+			id: "3E8482F46AA5D500"
+			icon: { id: "legendary_monsters:corrupted_soul" }
+			x: -5.0d
+			y: 2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "legendary_monsters:corrupted_soul", count: 1 }
+					count: 1
+					id: "7D011A8538B7D131"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 145, id: "1FDFE32EBB9FF056" }
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 8
+					id: "34BE16FF9FED8AEE"
+				}
+			]
+			hide_dependency_lines: true
+			dependencies: [ "465A21F857A49BE7" ]
+		}
+		{
+			id: "2F90B79EF954308C"
+			icon: { id: "cataclysm:ancient_metal_ingot" }
+			x: -2.5d
+			y: 2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "cataclysm:ancient_metal_ingot", count: 1 }
+					count: 1
+					id: "6267B7E2B197D9F7"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 145, id: "117A07C3BC9CBB1E" }
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 8
+					id: "41A14F0E6E889ED3"
+				}
+			]
+			hide_dependency_lines: true
+			dependencies: [ "465A21F857A49BE7" ]
+		}
+		{
+			id: "7F446461C9CA219C"
+			icon: { id: "cataclysm:abyssal_egg" }
+			x: 0.0d
+			y: 2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "cataclysm:abyssal_egg", count: 1 }
+					count: 1
+					id: "19993CCFCDBE70C4"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 145, id: "5B11E6D2B6DDF07A" }
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 8
+					id: "1659124E35B2928C"
+				}
+			]
+			hide_dependency_lines: true
+			dependencies: [ "465A21F857A49BE7" ]
+		}
+		{
+			id: "39224CCB0F73B167"
+			icon: { id: "minecraft:nether_star" }
+			x: 2.5d
+			y: 2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "minecraft:nether_star", count: 1 }
+					count: 1
+					id: "711053E21EF3A4F8"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 145, id: "10BB05CFD1262BC7" }
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 8
+					id: "227471DB6E6592C2"
+				}
+			]
+			hide_dependency_lines: true
+			dependencies: [ "465A21F857A49BE7" ]
+		}
+		{
+			id: "5FC2CC825D9D5747"
+			icon: { id: "bosses_of_mass_destruction:obsidian_heart" }
+			x: 5.0d
+			y: 2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "bosses_of_mass_destruction:obsidian_heart", count: 1 }
+					count: 1
+					id: "12233F9361CC8CE3"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 230, id: "56B278FB8DFB1C5C" }
+				{
+					type: "item"
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 2
+					id: "2003FBE387CEFE42"
+				}
+			]
+			hide_dependency_lines: true
+			dependencies: [ "465A21F857A49BE7" ]
+		}
+		{
+			id: "58BBE387A8237228"
+			icon: { id: "cataclysm:witherite_ingot" }
+			x: -5.0d
+			y: 5.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "cataclysm:witherite_ingot", count: 1 }
+					count: 1
+					id: "6A98F38543B07634"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 230, id: "1DCC1156EE696D5F" }
+				{
+					type: "item"
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 2
+					id: "7112558BFC15B2A0"
+				}
+			]
+			hide_dependency_lines: true
+			dependencies: [ "465A21F857A49BE7" ]
+		}
+		{
+			id: "1B560F5C627EEA72"
+			icon: { id: "cataclysm:ignitium_ingot" }
+			x: -2.5d
+			y: 5.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "cataclysm:ignitium_ingot", count: 1 }
+					count: 1
+					id: "61442C9D962A06D1"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 340, id: "365CCBF3AB598811" }
+				{
+					type: "item"
+					item: { id: "minecraft:diamond", count: 1 }
+					count: 3
+					id: "3395B1935147174E"
+				}
+			]
+			hide_dependency_lines: true
+			dependencies: [ "465A21F857A49BE7" ]
+		}
+		{
+			id: "48EE6078BD9E8445"
+			icon: { id: "cataclysm:gauntlet_of_guard" }
+			x: 0.0d
+			y: 5.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "cataclysm:gauntlet_of_guard", count: 1 }
+					count: 1
+					id: "7674CF478968650F"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 340, id: "3E8FF5DA97F9AE0D" }
+				{
+					type: "item"
+					item: { id: "minecraft:diamond", count: 1 }
+					count: 3
+					id: "75753C4BB758D401"
+				}
+			]
+			hide_dependency_lines: true
+			dependencies: [ "465A21F857A49BE7" ]
+		}
+		{
+			id: "1E173A1234D36A90"
+			icon: { id: "minecraft:sculk_shrieker" }
+			x: 2.5d
+			y: 5.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "kill"
+					entity: "minecraft:warden"
+					value: 1
+					id: "7A793F4788D4B1BF"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 230, id: "6094774F5810D5E6" }
+				{
+					type: "item"
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 2
+					id: "5531DFE79030996B"
+				}
+			]
+			hide_dependency_lines: true
+			dependencies: [ "465A21F857A49BE7" ]
+		}
+		{
+			id: "1C18111B1675A72E"
+			icon: { id: "minecraft:dragon_head" }
+			x: 5.0d
+			y: 5.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "kill"
+					entity: "minecraft:ender_dragon"
+					value: 1
+					id: "76E67AA3057BBC60"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 340, id: "263BC3052462D966" }
+				{
+					type: "item"
+					item: { id: "minecraft:diamond", count: 1 }
+					count: 3
+					id: "2A05146873DE8C6C"
+				}
+			]
+			hide_dependency_lines: true
+			dependencies: [ "465A21F857A49BE7" ]
+		}
+		{
+			id: "16BA679E6BC42452"
+			icon: { id: "minecraft:dragon_head" }
+			x: 0.0d
+			y: 7.5d
+			shape: "hexagon"
+			size: 1.6d
+			tasks: [ { type: "checkmark", id: "30FE6FE8E98494C2" } ]
+			rewards: [
+				{ type: "xp", xp: 1000, id: "40B76BB04BE47FD4" }
+				{
+					type: "item"
+					item: { id: "minecraft:beacon", count: 1 }
+					count: 1
+					id: "68FA27C8A01EF97B"
+				}
+			]
+			hide_dependency_lines: true
+			dependencies: [
+				"4C68071F1E3E25E9"
+				"24F2D57B4F0098B2"
+				"35E92CA1E359A382"
+				"44AFBB6CD879B18B"
+				"35B60D715032FF35"
+				"4C13069CCC99ED45"
+				"68FCEB7CB60F6A4A"
+				"2A94B52B8901F9DC"
+				"21EBAB5EC205FB3B"
+				"1E45821C706EC84F"
+				"46CAD850A0061332"
+				"58424DA74FCED1B8"
+				"3E005B3A39CB3440"
+				"5C7CDDFBEFB17F13"
+				"23A0602014EF6DC5"
+				"3E8482F46AA5D500"
+				"2F90B79EF954308C"
+				"7F446461C9CA219C"
+				"39224CCB0F73B167"
+				"5FC2CC825D9D5747"
+				"58BBE387A8237228"
+				"1B560F5C627EEA72"
+				"48EE6078BD9E8445"
+				"1E173A1234D36A90"
+				"1C18111B1675A72E"
+			]
+		}
+	]
 }

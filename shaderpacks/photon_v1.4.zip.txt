@@ -1,0 +1,9 @@
+# Vyx-Craft PBR + POM Preset for Photon Shader v1.4 (tuned for Pixlli V58 128x LabPBR)
+NORMAL_MAPPING=true
+SPECULAR_MAPPING=true
+POM=true
+POM_SAMPLES=32
+POM_DEPTH=0.20
+POM_SHADOW=true
+POM_SHADOW_SAMPLES=24
+POM_DISTANCE=32

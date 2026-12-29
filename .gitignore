@@ -2,6 +2,7 @@
 dist/
 *.mrpack
 *.zip
+!shaderpacks/*.zip
 
 # OS / editor noise
 .DS_Store

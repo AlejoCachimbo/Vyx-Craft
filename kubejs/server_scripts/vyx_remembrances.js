@@ -46,7 +46,7 @@ ServerEvents.recipes(event => {
 
   // 6. Bosses' Rise Yeti & Infernal Dragon -> Frost & Dragonsteel Forging Shortcuts
   event.shapeless('4x silentgear:crimson_steel_ingot', [
-    'block_factorys_bosses:yeti_ice',
+    'block_factorys_bosses:ice_gauntlet',
     'silentgear:crimson_iron_ingot',
     'minecraft:blaze_powder',
   ]).id('vyx:remembrance_yeti_crimson_steel')
@@ -60,6 +60,7 @@ ServerEvents.recipes(event => {
   // 7. Dark Doppelganger -> Eldritch & Occultism Surge
   event.shapeless('2x irons_spellbooks:eldritch_manuscript', [
     'darkdoppelganger:shadow_orb',
+    'deeperdarker:reinforced_echo_shard',
     'irons_spellbooks:legendary_ink',
     'minecraft:book',
   ]).id('vyx:remembrance_doppelganger_eldritch')
@@ -89,18 +90,20 @@ ServerEvents.recipes(event => {
 
   event.shapeless('3x powah:crystal_niotic', [
     'iceandfire:lightning_dragon_heart',
+    'eternal_starlight:aethersent_ingot',
     'powah:steel_energized',
   ]).id('vyx:remembrance_lightning_dragon_niotic')
 
   // 10. Legendary Monsters (Corrupted Soul / Withered Horn) -> 2x Simply Swords Runic Tablets
   event.shapeless('2x simplyswords:runic_tablet', [
     'legendary_monsters:corrupted_soul',
+    'undergarden:froststeel_ingot',
     'legendary_monsters:withered_horn',
     'minecraft:diamond',
   ]).id('vyx:remembrance_legendary_runic_2x')
 
   // 11. Twilight Lich & Hydra Trophies -> Prestige Waystone & Ender Core Pack
-  event.shapeless('4x waystones:warp_stone', [
+  event.shapeless('waystones:warp_stone', [
     'twilightforest:lich_trophy',
     'minecraft:ender_pearl',
     'minecraft:amethyst_shard',
@@ -115,6 +118,7 @@ ServerEvents.recipes(event => {
   // 12. Aether Valkyrie & Deep Aether Eye of the Storm -> Prestige Upgrade Orbs
   event.shapeless('2x irons_spellbooks:upgrade_orb', [
     'aether:victory_medal',
+    'deep_aether:skyjade',
     'aether:enchanted_gravitite',
     'irons_spellbooks:blank_rune',
   ]).id('vyx:remembrance_valkyrie_upgrade_orb')
@@ -128,6 +132,7 @@ ServerEvents.recipes(event => {
   // 13. Cataclysm Boss Remembrances -> Godforged Pearls & Endgame Fusion Accelerators
   event.shapeless('2x apotheosis:godforged_pearl', [
     'cataclysm:ignitium_ingot',
+    'stellaris:heavy_metal_ingot',
     'apotheosis:gem_dust',
     'minecraft:ender_pearl',
   ]).id('vyx:remembrance_ignis_godforged')
@@ -135,6 +140,7 @@ ServerEvents.recipes(event => {
   event.shapeless('2x draconicevolution:wyvern_core', [
     'cataclysm:void_core',
     'cataclysm:witherite_ingot',
+    '#vyx:tier_4_catalyst',
     'draconicevolution:draconium_core',
     '#vyx:realm_t5',
   ]).id('vyx:remembrance_cataclysm_wyvern_2x')

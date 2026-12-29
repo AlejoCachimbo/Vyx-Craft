@@ -132,12 +132,12 @@ ServerEvents.recipes(event => {
   event.remove({ output: 'forbidden_arcanus:eternal_stella', not: { id: /^vyx:/ } })
   event.shaped('forbidden_arcanus:eternal_stella', [
     'SDS',
-    'AHA',
+    'EHE',
     'SDS',
   ], {
     S: 'forbidden_arcanus:stellarite_piece',
     D: '#vyx:dark_t3',
-    A: 'forbidden_arcanus:aureal_bottle',
+    E: 'deeperdarker:reinforced_echo_shard',
     H: 'deeperdarker:heart_of_the_deep',
   }).id('vyx:intertwined_eternal_stella')
 
