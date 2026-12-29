@@ -1,6 +1,7 @@
 # Vyx-Craft Progression & Cross-Mod Interconnect Design
 
 **Target:** Minecraft `1.21.1` · NeoForge `21.1.269` · 191 Mods  
+**Playstyle Breakdown (12 Pure, Hybrid & Colony Lanes):** See [`docs/PLAYSTYLES.md`](./PLAYSTYLES.md)  
 **Core Pillars:**
 1. **Four Parallel Progression Lanes** — *Tech*, *Wizardry*, *Dark Magic*, and *Bruiser / Colony* — each offering competitive **resource gathering** and **combat** at every tier.
 2. **Synergy Accelerators, Never Hard Mod-Locks** — Avoiding *any* individual mod is never game-breaking. Mods remain playable standalone (just slower or pricier), while feeding sibling mods together unlocks **faster, cheaper, or higher-yield shortcut recipes**.
