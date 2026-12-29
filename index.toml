@@ -58,7 +58,7 @@ hash = "0f02edc450de4173f95a0d6c293b77aae3fb7a21944920a3632e902c3ef01669"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
-hash = "c050351c90b52d3e1d4d63f2e8b9351e9f14536c68b0b7aba0eac6a3b7c8253e"
+hash = "53da2b9bdea373f612fd10c0c8b31dd4dd55627f35886fdec4eb31b99ca24d3f"
 
 [[files]]
 file = "config/fancymenu/options.txt"
@@ -70,67 +70,91 @@ hash = "2b07a88dce546da0809b06a5f0c3db477f877ef9ed94f20193154fc96b2a5fd5"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
-hash = "445de927d3d0124579d4bb0e656e5cfb04eaf5d8ed7773a68525698a39f43384"
+hash = "8f2dcc5ffe7fbb1a2ec5a28da8d2ef32b09ae02da482506b9db844013788a8a8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/00_boss_bounties.snbt"
-hash = "59581bf12be01540249eb352aa824991890d0d0b815588acc2e1a956174d9cb9"
+hash = "17ff7a2d28305aab26906be39571b837ce6aa3a32d9533b5588a84e547e289a2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/00_main_campaign.snbt"
-hash = "533952cbe7231d1709b44053e53a35783f8e69bede0ca17f85a60ff2c7eb4733"
+hash = "0dcdd0d9ae1ec5fb2a242685db082a925db74f2c42f613d1effc7cc584ac66b7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_ae2_storage_processing.snbt"
-hash = "55fd1637d7dc083c7df1b8cb76ea90787185eb77fe08cfb802fdda57b091aedf"
+hash = "e3c8074494d1412fc3dd558ed6bbf4fb8b69088959e480e5969a6d432808a2c1"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guide_apotheosis_mastery.snbt"
+hash = "d29ceaaedeb05d667779fc8a79d496d35ddd1adc6ea39e820a7d9d3781bf5471"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_ars_nouveau.snbt"
-hash = "50929e93c595e5bbf2703d5a70a08dcdb6e8ffa4a02d53e037f5d06a3a08311a"
+hash = "d7bb74f908934564d1ec55a5faa5cf142a73440b4b29fbcf45bf41f16642329d"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guide_arsenal_combat.snbt"
+hash = "d855b62c924ee765ab36b4d834b79ff93b51cc494aec9792eabfdc9511c7d148"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_create_production.snbt"
-hash = "82d09f643ffef839c036b8a1ff4369df97d0b8b350b74403d468bea3a403e422"
+hash = "77132c8717ef88d2ce084e21060a96c9f77eda7f9e3ff1f38cc378b858038d38"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_enchanting.snbt"
-hash = "3a07e6302094df9ecb2130d4761514a4ba31fa38992788a5277cf89f8d8962a3"
+hash = "33b1e0ee53990066e6b168f3eafebc40dad08b05456a8ed763b6fc91ba9beda9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_fusion.snbt"
-hash = "556bdbbe82fd8dd37cf8d181e50fd54f599821200942701f82d5514d1c5b1c79"
+hash = "9947673ecee6f00bd9ad16037c9eaab2dae83182c424cb4722802f134ef079a4"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/guide_immersive_aircraft_flight.snbt"
-hash = "6977d96a2715396995cda31eb5bacf3739a536f78d10a1ea4fa00cb72441b4bb"
+file = "config/ftbquests/quests/chapters/guide_hnn_transport.snbt"
+hash = "916eeb7ea72456cdaa1b4a94058f343fae9476072f7bf79dfee7dcb846c44d60"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_irons_spellbooks.snbt"
-hash = "a13d9a6b4354b620fde38b759247d77a36fa6aa14d2cd784ccccdb9a6c70b55b"
+hash = "16e6fcd68d75e4b4722f15bb994eba735917e86d41345647595c69b903d1ff9a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_malum_evilcraft.snbt"
-hash = "53ac37ce24d2604eb1eb7b7be6bab68b83be11800eb072829255e30bfb495cdb"
+hash = "d1e1235887593e1d5879cb26b6f64138f41aca7223d2564c0767bc3dd3a89d57"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_minecolonies_frontier.snbt"
-hash = "85527b0afd106a91c4535c65e6d00c7062cf337c64340e1726119f7016656ac9"
+hash = "53935808cccee6d0c17acf219fe2d8c5dd69432a6efe53e5793314222d69753d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_occultism.snbt"
-hash = "cf9e481eda9b2cb92ef141b8975076aa4ce38a060160f3d3aff4a2f84d78f8a3"
+hash = "48bb73b7920fb85fd0fd6258b4d2c62253239dc432bfbdb1d87f85723bc9ee5c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_powah_oritech_power.snbt"
-hash = "2c8d6a4beac2027e761aac2a2d4eff67f28f332f982d4e6f60ad5d07d9356fe2"
+hash = "0964507e4aa9711c0d131eb407ba0c3bf33fc6d58127b00d65ebbe1abf95a981"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/guide_silent_gear_combat.snbt"
-hash = "3308642ac676f5e3ea45ac0205c0b59d870ac07d9b1de447a10e5a75dc108659"
+file = "config/ftbquests/quests/chapters/guide_realms_t2.snbt"
+hash = "2d875dc9056cc6fc0ed2637e3c2796a3c4deff3f253af7d1b7169c95bd14e0f8"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guide_realms_t3.snbt"
+hash = "a622e9d491275f51af9d917cd990ca3dec4276309ccf281efd889f6e34d1cef2"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guide_realms_t4.snbt"
+hash = "96eb78841d596f30f987a7e6920c2bfdf6eb2c54bc8238205a578e29836ad12a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guide_rpg_adventure.snbt"
+hash = "46456db60e0371c8bce330fc6e5a5a2f0fbd59d49dbc153609795bbfbfcacdd9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_stellaris.snbt"
-hash = "d460ad3a722ee6c2ecdeaa1c70e7486ca50156524983b3128b9174ee4c899551"
+hash = "842f023926eb40ca7d45b11fdebfd60f45203dc8509d729c58e1de8cf18a3c0c"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guide_thaumaturge_arcanus.snbt"
+hash = "33372a52f7d4e453fac092e8516d02ee5920201ea4d97d7ceff5d9463042a256"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -138,7 +162,7 @@ hash = "168e94a18516f450af8b6a946585858ee76388ad3adde14274a12b272db869ab"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "eaf9da039918ebd56c34e2beb75799fc96f88bcb1b1b5f0ebe7204051bb2471d"
+hash = "1c70ad7596bd4106c4cf48f1ec506d6bc428e5d6b9ca6473e85045404ef5f903"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -303,6 +327,10 @@ hash = "3a6940d32b732fd7a8957338f0c5090c72537b5340e2b9a190689fbb454dc376"
 [[files]]
 file = "config/lootr-common.toml"
 hash = "021851abbf55ed6addee3622cb1b309717b5b1d4f7b969e4975f5bdb534ec552"
+
+[[files]]
+file = "config/neat-client.toml"
+hash = "8b9909ecc287ba0a22368cb30a1831fa66c2079559c830f107ac0fe4f02c4b1c"
 
 [[files]]
 file = "config/oritech-common.toml"
@@ -1571,6 +1599,14 @@ hash = "a29ac134dad9112995132939abcf93071f3fd9b64007b67d233ac36ef71eded4"
 [[files]]
 file = "kubejs/assets/minecraft/models/block/leaves44.json"
 hash = "050ab245424c45db61d31c67e22e6bdc6e170434f14938b8f7877022cc6602d6"
+
+[[files]]
+file = "kubejs/assets/neat/textures/ui/health_bar_texture.png"
+hash = "add46ec0be880592da06899794e06b2477016ee1351bd61a0fa8a0112185f257"
+
+[[files]]
+file = "kubejs/assets/neat/textures/ui/health_bar_texture_s.png"
+hash = "7ccd9cbf5af1a1aedae5f9e094b023affb7bbc38bf4c78a8218c5a7e9e11c5a2"
 
 [[files]]
 file = "kubejs/assets/species/lang/en_us.json"

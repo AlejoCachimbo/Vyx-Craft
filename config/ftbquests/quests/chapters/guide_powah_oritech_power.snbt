@@ -1,18 +1,18 @@
 {
 	id: "4CD4816927373891"
 	filename: "guide_powah_oritech_power"
-	group: ""
-	icon: { id: "powah:thermo_generator_basic" }
-	autofocus_id: "7ABE57207E60C4E3"
+	group: "63F82C86E9599879"
+	icon: { id: "powah:reactor_nitro" }
+	autofocus_id: "25F639F59CBB68B6"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 4
+	order_index: 8
 	quest_links: [
 		{
 			id: "6494A650CA7B1273"
 			linked_quest: "27A888C397DF9193"
-			x: 0.0d
-			y: -2.5d
+			x: -3.0d
+			y: 0.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -20,264 +20,1586 @@
 	]
 	quests: [
 		{
-			id: "7ABE57207E60C4E3"
-			icon: { id: "powah:dielectric_paste" }
+			id: "25F639F59CBB68B6"
+			icon: { id: "oritech:raw_nickel" }
 			x: 0.0d
 			y: 0.0d
 			shape: "hexagon"
-			size: 1.0d
+			size: 1.35d
 			tasks: [
 				{
 					type: "item"
-					item: { id: "powah:dielectric_paste", count: 1 }
-					count: 1
-					id: "1A0C28FAF3421FAA"
+					item: { id: "oritech:raw_nickel", count: 1 }
+					count: 4
+					id: "797F998C40A6DC14"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:raw_silicon", count: 1 }
+					count: 4
+					id: "63F016D1A3BC84A9"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 10, id: "463C57F7E4679D23" }
+				{ type: "xp", xp: 25, id: "17B0F7E07149F8C0" }
 				{
 					type: "item"
-					item: { id: "minecraft:bread", count: 1 }
-					count: 2
-					id: "5633E04EBF03DB3F"
+					item: { id: "oritech:nickel_ingot", count: 1 }
+					count: 6
+					id: "5D008773F3E84EB0"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:silicon", count: 1 }
+					count: 4
+					id: "74745040A56CED65"
 				}
 			]
 			dependencies: [ "27A888C397DF9193" ]
 		}
 		{
-			id: "4F3D6C746FEEF917"
-			icon: { id: "powah:energizing_rod_basic" }
+			id: "5C31F1E4F81426A7"
+			icon: { id: "oritech:machine_core_1" }
 			x: 2.5d
 			y: 0.0d
-			shape: "circle"
+			shape: "square"
 			size: 1.0d
 			tasks: [
 				{
 					type: "item"
-					item: { id: "powah:energizing_rod_basic", count: 1 }
+					item: { id: "oritech:machine_core_1", count: 1 }
 					count: 1
-					id: "4FA7B708B7E318CF"
+					id: "1B5499DA08D13402"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 10, id: "4DF5E3768A2A61F3" }
+				{ type: "xp", xp: 35, id: "5BA1E9DBDC5B9392" }
 				{
 					type: "item"
-					item: { id: "minecraft:torch", count: 1 }
-					count: 6
-					id: "49270138459FAEAB"
+					item: { id: "oritech:machine_plating", count: 1 }
+					count: 8
+					id: "552A0F6235DB295B"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:magnetic_coil", count: 1 }
+					count: 4
+					id: "499EF5A1160EEBBF"
 				}
 			]
-			dependencies: [ "7ABE57207E60C4E3" ]
+			dependencies: [ "25F639F59CBB68B6" ]
 		}
 		{
-			id: "1C99937DE88DF81F"
-			icon: { id: "powah:thermo_generator_basic" }
+			id: "5F318BBDC886DACE"
+			icon: { id: "oritech:basic_generator_block" }
 			x: 5.0d
 			y: 0.0d
-			shape: "circle"
-			size: 1.0d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "powah:thermo_generator_basic", count: 1 }
-					count: 1
-					id: "6B4DB5F5E3435AA0"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 10, id: "5591F894988BE149" }
-				{
-					type: "item"
-					item: { id: "minecraft:paper", count: 1 }
-					count: 4
-					id: "741DBCB9521651A3"
-				}
-			]
-			dependencies: [ "4F3D6C746FEEF917" ]
-		}
-		{
-			id: "253FAA9081F42FDB"
-			icon: { id: "powah:player_transmitter_basic" }
-			x: 7.5d
-			y: 0.0d
-			shape: "circle"
-			size: 1.0d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "powah:player_transmitter_basic", count: 1 }
-					count: 1
-					id: "323744FA4151D123"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 10, id: "7CA8C278B60828C2" }
-				{
-					type: "item"
-					item: { id: "minecraft:cooked_cod", count: 1 }
-					count: 2
-					id: "6879603F1D2C3805"
-				}
-			]
-			dependencies: [ "1C99937DE88DF81F" ]
-		}
-		{
-			id: "21560DE3763519C2"
-			icon: { id: "oritech:basic_generator_block" }
-			x: 7.5d
-			y: 2.5d
-			shape: "circle"
+			shape: "gear"
 			size: 1.0d
 			tasks: [
 				{
 					type: "item"
 					item: { id: "oritech:basic_generator_block", count: 1 }
 					count: 1
-					id: "2D1204AB0DB2DD91"
+					id: "1B2B484C9B358C2A"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 15, id: "1E915AE2672296BB" }
+				{ type: "xp", xp: 45, id: "677BA76D06DEBCD0" }
 				{
 					type: "item"
-					item: { id: "minecraft:bread", count: 1 }
+					item: { id: "oritech:energy_pipe", count: 1 }
+					count: 12
+					id: "5D19CF514D78E42B"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:coal_block", count: 1 }
 					count: 2
-					id: "7887C34A74489FCB"
+					id: "7BC1AEEBC33F6AF2"
 				}
 			]
-			dependencies: [ "253FAA9081F42FDB" ]
+			dependencies: [ "5C31F1E4F81426A7" ]
 		}
 		{
-			id: "16781049D04D98D0"
+			id: "1AAE7204477ACAE9"
 			icon: { id: "oritech:pulverizer_block" }
-			x: 5.0d
-			y: 2.5d
-			shape: "circle"
+			x: 7.5d
+			y: 0.0d
+			shape: "gear"
 			size: 1.0d
 			tasks: [
 				{
 					type: "item"
 					item: { id: "oritech:pulverizer_block", count: 1 }
 					count: 1
-					id: "2455C762B6E5D4D8"
+					id: "1C5E1F76893D2693"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 15, id: "6F2DE2FCABB2D4A3" }
+				{ type: "xp", xp: 55, id: "3CE3E28EBD8599A2" }
 				{
 					type: "item"
-					item: { id: "minecraft:torch", count: 1 }
-					count: 6
-					id: "35AAFBF7B83BFBE6"
+					item: { id: "oritech:motor", count: 1 }
+					count: 2
+					id: "417329080083CB91"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:coal_dust", count: 1 }
+					count: 8
+					id: "4D5CA0A863BD5841"
 				}
 			]
-			dependencies: [ "21560DE3763519C2" ]
+			dependencies: [ "5F318BBDC886DACE" ]
 		}
 		{
-			id: "7E14DEB80A6013F4"
+			id: "78D5E81C4B7BACFA"
 			icon: { id: "oritech:foundry_block" }
-			x: 2.5d
-			y: 2.5d
-			shape: "circle"
+			x: 10.0d
+			y: 0.0d
+			shape: "gear"
 			size: 1.0d
 			tasks: [
 				{
 					type: "item"
 					item: { id: "oritech:foundry_block", count: 1 }
 					count: 1
-					id: "60F0F5CE3EEA54FC"
+					id: "530C95E275327169"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 15, id: "285E9299105D0926" }
+				{ type: "xp", xp: 65, id: "30B89658B00DE8D0" }
 				{
 					type: "item"
-					item: { id: "minecraft:paper", count: 1 }
-					count: 4
-					id: "7AA0B4772A235CC5"
+					item: { id: "oritech:steel_ingot", count: 1 }
+					count: 8
+					id: "76D76C7613AAF607"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:electrum_ingot", count: 1 }
+					count: 6
+					id: "14EDBE9493E978AB"
 				}
 			]
-			dependencies: [ "16781049D04D98D0" ]
+			dependencies: [ "1AAE7204477ACAE9" ]
 		}
 		{
-			id: "335E4AD45C09847B"
+			id: "176D7A117887A60C"
+			icon: { id: "oritech:machine_core_2" }
+			x: 12.5d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "oritech:machine_core_2", count: 1 }
+					count: 1
+					id: "34A3729D86B239B5"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 110, id: "501D0F34BAA25AFE" }
+				{
+					type: "item"
+					item: { id: "oritech:adamant_ingot", count: 1 }
+					count: 4
+					id: "7D90341CD86A82D9"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:biosteel_ingot", count: 1 }
+					count: 4
+					id: "35780627DC6C9546"
+				}
+			]
+			dependencies: [ "78D5E81C4B7BACFA" ]
+		}
+		{
+			id: "5036C1D0F8BA9BE5"
+			icon: { id: "oritech:centrifuge_block" }
+			x: 15.0d
+			y: 0.0d
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "oritech:centrifuge_block", count: 1 }
+					count: 1
+					id: "45F00CFEBB04F624"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 95, id: "70DE82F78BD3F1C8" }
+				{
+					type: "item"
+					item: { id: "oritech:carbon_fibre_strands", count: 1 }
+					count: 8
+					id: "56321B984B30B476"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:plastic_sheet", count: 1 }
+					count: 6
+					id: "283CBAF9A52F031E"
+				}
+			]
+			dependencies: [ "176D7A117887A60C" ]
+		}
+		{
+			id: "7EF9732B951CA39D"
 			icon: { id: "oritech:assembler_block" }
-			x: 0.0d
-			y: 2.5d
-			shape: "circle"
+			x: 17.5d
+			y: 0.0d
+			shape: "gear"
 			size: 1.0d
 			tasks: [
 				{
 					type: "item"
 					item: { id: "oritech:assembler_block", count: 1 }
 					count: 1
-					id: "5875737F0DDFA697"
+					id: "5368DD3A3BC42025"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 15, id: "50811810DFB62962" }
+				{ type: "xp", xp: 115, id: "680E570D7D080D80" }
 				{
 					type: "item"
-					item: { id: "minecraft:cooked_cod", count: 1 }
+					item: { id: "oritech:processing_unit", count: 1 }
 					count: 2
-					id: "4604678885B3AA49"
+					id: "7AEAD233332126A5"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:flux_gate", count: 1 }
+					count: 2
+					id: "5875C47FF8E09F87"
 				}
 			]
-			dependencies: [ "7E14DEB80A6013F4" ]
+			dependencies: [ "5036C1D0F8BA9BE5" ]
 		}
 		{
-			id: "1B9503D8BAE2FA5A"
-			icon: { id: "powah:reactor_basic" }
-			x: 0.0d
-			y: 5.0d
-			shape: "circle"
+			id: "5C7CDC2DB79D15DF"
+			icon: { id: "oritech:machine_core_4" }
+			x: 20.0d
+			y: 0.0d
+			shape: "diamond"
 			size: 1.0d
 			tasks: [
 				{
 					type: "item"
-					item: { id: "powah:reactor_basic", count: 1 }
+					item: { id: "oritech:machine_core_4", count: 1 }
 					count: 1
-					id: "772A412ED91E9168"
+					id: "10A15AB5E5E5F232"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 20, id: "34C436940DCC4ECF" }
+				{ type: "xp", xp: 180, id: "6D59B1761B079F16" }
 				{
 					type: "item"
-					item: { id: "minecraft:bread", count: 1 }
-					count: 2
-					id: "5C994E78C4C9D443"
+					item: { id: "oritech:duratium_ingot", count: 1 }
+					count: 4
+					id: "1AA37C2634BC0D8A"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:enderic_compound", count: 1 }
+					count: 6
+					id: "6613A27EB1C6BAD8"
 				}
 			]
-			dependencies: [ "335E4AD45C09847B" ]
+			dependencies: [ "7EF9732B951CA39D" ]
 		}
 		{
-			id: "26EB8F036DAC3518"
+			id: "62D13C932625C9DA"
+			icon: { id: "oritech:atomic_forge_block" }
+			x: 22.5d
+			y: 0.0d
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "oritech:atomic_forge_block", count: 1 }
+					count: 1
+					id: "35BB3DC38581F65D"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 210, id: "38E9A7E632D843CF" }
+				{
+					type: "item"
+					item: { id: "oritech:fluxite", count: 1 }
+					count: 4
+					id: "5D40E7DAF96EC058"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:energite_ingot", count: 1 }
+					count: 4
+					id: "30E89570487AFCBD"
+				}
+			]
+			dependencies: [ "5C7CDC2DB79D15DF" ]
+		}
+		{
+			id: "28851DD0F0780338"
+			icon: { id: "oritech:machine_core_6" }
+			x: 25.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "oritech:machine_core_6", count: 1 }
+					count: 1
+					id: "37BD7F6F571BAF2C"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 280, id: "3F0A1D2D54300DB9" }
+				{
+					type: "item"
+					item: { id: "oritech:prometheum_ingot", count: 1 }
+					count: 2
+					id: "7F3C9CE863FEA1DF"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:super_ai_chip", count: 1 }
+					count: 1
+					id: "40F3438DE20B48FA"
+				}
+			]
+			dependencies: [ "62D13C932625C9DA" ]
+		}
+		{
+			id: "6A2CBC1CAA327932"
+			icon: { id: "oritech:accelerator_controller" }
+			x: 27.5d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "oritech:accelerator_controller", count: 1 }
+					count: 1
+					id: "1D7A8CDD006D24E7"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:accelerator_ring", count: 1 }
+					count: 4
+					id: "23CC0E10DB9F7FEC"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 340, id: "6C9537A56B1AE4F8" }
+				{
+					type: "item"
+					item: { id: "oritech:plutonium_pellet", count: 1 }
+					count: 2
+					id: "3B23220035A98371"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:heisenberg_compensator", count: 1 }
+					count: 1
+					id: "7ADE07CDEE03758B"
+				}
+			]
+			dependencies: [ "28851DD0F0780338" ]
+		}
+		{
+			id: "334FE67C1D3B183D"
 			icon: { id: "oritech:reactor_controller" }
-			x: 2.5d
-			y: 5.0d
-			shape: "hexagon"
+			x: 30.0d
+			y: 0.0d
+			shape: "octagon"
 			size: 1.0d
 			tasks: [
 				{
 					type: "item"
 					item: { id: "oritech:reactor_controller", count: 1 }
 					count: 1
-					id: "33A53A483B01C034"
+					id: "1C79EA81A1B4FAC6"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:reactor_wall", count: 1 }
+					count: 8
+					id: "5B0443982F55E6D3"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 80, id: "1B7DA05D592987DC" }
+				{ type: "xp", xp: 450, id: "7B42321B48CF6D02" }
+				{
+					type: "item"
+					item: { id: "oritech:uranium_pellet", count: 1 }
+					count: 8
+					id: "31FC3BC720F141A1"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:reactor_vent", count: 1 }
+					count: 4
+					id: "71A4A8A505C311E5"
+				}
+			]
+			dependencies: [ "6A2CBC1CAA327932" ]
+		}
+		{
+			id: "4D3C764AF4EF6623"
+			icon: { id: "powah:dielectric_paste" }
+			x: 0.0d
+			y: -2.5d
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "powah:dielectric_paste", count: 1 }
+					count: 16
+					id: "56B81B5B06C8F45E"
+				}
+				{
+					type: "item"
+					item: { id: "powah:dielectric_casing", count: 1 }
+					count: 1
+					id: "14C9CA32DE4FB2ED"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 30, id: "28FF0879F0073E61" }
+				{
+					type: "item"
+					item: { id: "powah:dielectric_paste", count: 1 }
+					count: 16
+					id: "5966A68752DB29A9"
+				}
+				{
+					type: "item"
+					item: { id: "powah:wrench", count: 1 }
+					count: 1
+					id: "53411E7BB096A3C5"
+				}
+			]
+			dependencies: [ "25F639F59CBB68B6" ]
+		}
+		{
+			id: "2848BF9942B84532"
+			icon: { id: "powah:furnator_starter" }
+			x: 2.5d
+			y: -2.5d
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "powah:furnator_starter", count: 1 }
+					count: 1
+					id: "299479372BE76210"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 40, id: "2355D282B3ED57FF" }
+				{
+					type: "item"
+					item: { id: "powah:thermoelectric_plate", count: 1 }
+					count: 2
+					id: "1938EF0751ACEC64"
+				}
+				{
+					type: "item"
+					item: { id: "powah:capacitor_basic_tiny", count: 1 }
+					count: 4
+					id: "59F47B0CF71EDDCF"
+				}
+			]
+			dependencies: [ "4D3C764AF4EF6623" ]
+		}
+		{
+			id: "20546BE6EFE22693"
+			icon: { id: "powah:energizing_orb" }
+			x: 5.0d
+			y: -2.5d
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "powah:energizing_orb", count: 1 }
+					count: 1
+					id: "409860F0064E7700"
+				}
+				{
+					type: "item"
+					item: { id: "powah:energizing_rod_starter", count: 1 }
+					count: 1
+					id: "24C6E6A02E545FD2"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 55, id: "1EDD74D16B518F91" }
+				{
+					type: "item"
+					item: { id: "powah:energizing_rod_basic", count: 1 }
+					count: 2
+					id: "144B904F0EE1B2A8"
+				}
+				{
+					type: "item"
+					item: { id: "powah:dry_ice", count: 1 }
+					count: 4
+					id: "4369A3D21A50DE6B"
+				}
+			]
+			dependencies: [ "2848BF9942B84532" ]
+		}
+		{
+			id: "7846E7338E7829B7"
+			icon: { id: "powah:thermo_generator_basic" }
+			x: 7.5d
+			y: -2.5d
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "powah:thermo_generator_basic", count: 1 }
+					count: 1
+					id: "7ED0A3B02997B380"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 65, id: "3B3A3F8E1214A0C0" }
+				{
+					type: "item"
+					item: { id: "powah:capacitor_basic", count: 1 }
+					count: 4
+					id: "1FE2F498247B4CBC"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:lava_bucket", count: 1 }
+					count: 1
+					id: "328AFF45D89E41C2"
+				}
+			]
+			dependencies: [ "20546BE6EFE22693" ]
+		}
+		{
+			id: "2FDC1641182F8F5F"
+			icon: { id: "powah:steel_energized" }
+			x: 10.0d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "powah:steel_energized", count: 1 }
+					count: 4
+					id: "4DC2E3936E891C28"
+				}
+				{
+					type: "item"
+					item: { id: "powah:capacitor_hardened", count: 1 }
+					count: 2
+					id: "3196E156B72B6A0D"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 80, id: "4ABE565B8CCD5AAC" }
+				{
+					type: "item"
+					item: { id: "powah:energizing_rod_hardened", count: 1 }
+					count: 2
+					id: "1DCAECEB00675DB1"
+				}
+				{
+					type: "item"
+					item: { id: "powah:steel_energized", count: 1 }
+					count: 4
+					id: "417633EC6A878415"
+				}
+			]
+			dependencies: [ "7846E7338E7829B7" ]
+		}
+		{
+			id: "28E5EB2A3A786601"
+			icon: { id: "powah:crystal_blazing" }
+			x: 12.5d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "powah:crystal_blazing", count: 1 }
+					count: 4
+					id: "26F7CB7B04E5F9B4"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 100, id: "1726722785D10697" }
+				{
+					type: "item"
+					item: { id: "powah:blazing_crystal_block", count: 1 }
+					count: 1
+					id: "3FAB0E61D93B87D0"
+				}
+				{
+					type: "item"
+					item: { id: "powah:capacitor_blazing", count: 1 }
+					count: 2
+					id: "56E417D3BDC3EA0F"
+				}
+			]
+			dependencies: [ "2FDC1641182F8F5F" ]
+		}
+		{
+			id: "1263A6391C7B16DE"
+			icon: { id: "powah:reactor_blazing" }
+			x: 15.0d
+			y: -2.5d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "powah:reactor_blazing", count: 1 }
+					count: 4
+					id: "5C289C8B8E11ADAC"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 140, id: "6277B2821B84F60D" }
+				{
+					type: "item"
+					item: { id: "powah:uraninite", count: 1 }
+					count: 16
+					id: "69A32A2387B2D4A5"
+				}
+				{
+					type: "item"
+					item: { id: "powah:dry_ice", count: 1 }
+					count: 8
+					id: "508F87A8CD31AE4D"
+				}
+			]
+			dependencies: [ "28E5EB2A3A786601" ]
+		}
+		{
+			id: "38A8DC7698D57AA2"
+			icon: { id: "powah:crystal_niotic" }
+			x: 17.5d
+			y: -2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "powah:crystal_niotic", count: 1 }
+					count: 2
+					id: "2F933E40B1BE8B17"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 185, id: "496C36B37F6DA194" }
+				{
+					type: "item"
+					item: { id: "powah:capacitor_niotic", count: 1 }
+					count: 2
+					id: "793F50E05D25E489"
+				}
+				{
+					type: "item"
+					item: { id: "powah:energizing_rod_niotic", count: 1 }
+					count: 1
+					id: "745C47506F9DB1EA"
+				}
+			]
+			dependencies: [ "1263A6391C7B16DE" ]
+		}
+		{
+			id: "7096F27910B1F0DE"
+			icon: { id: "powah:reactor_niotic" }
+			x: 20.0d
+			y: -2.5d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "powah:reactor_niotic", count: 1 }
+					count: 4
+					id: "3F40675316FF6CAC"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 225, id: "757726B34C9B1783" }
+				{
+					type: "item"
+					item: { id: "powah:uraninite_block", count: 1 }
+					count: 2
+					id: "5B795A46AE6A387A"
+				}
+				{
+					type: "item"
+					item: { id: "powah:dry_ice", count: 1 }
+					count: 16
+					id: "41D3E92008541746"
+				}
+			]
+			dependencies: [ "38A8DC7698D57AA2" ]
+		}
+		{
+			id: "7B41B7AD7F40FAC2"
+			icon: { id: "powah:reactor_spirited" }
+			x: 22.5d
+			y: -2.5d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "powah:crystal_spirited", count: 1 }
+					count: 4
+					id: "7793E6DC131ADA3F"
+				}
+				{
+					type: "item"
+					item: { id: "powah:reactor_spirited", count: 1 }
+					count: 4
+					id: "4B888E0541BB31EB"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 290, id: "1E16AC2EFE253702" }
+				{
+					type: "item"
+					item: { id: "powah:capacitor_spirited", count: 1 }
+					count: 2
+					id: "738E34299385FFC2"
+				}
+				{
+					type: "item"
+					item: { id: "powah:energizing_rod_spirited", count: 1 }
+					count: 1
+					id: "62EF65713D4CE851"
+				}
+			]
+			dependencies: [ "7096F27910B1F0DE" ]
+		}
+		{
+			id: "1DFF8FDE7524B209"
+			icon: { id: "powah:crystal_nitro" }
+			x: 25.0d
+			y: -2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "powah:crystal_nitro", count: 1 }
+					count: 4
+					id: "2F0244C76FA866B1"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 360, id: "1566FF36B1E27819" }
+				{
+					type: "item"
+					item: { id: "powah:capacitor_nitro", count: 1 }
+					count: 2
+					id: "6C5B40011CB4DCDB"
+				}
+				{
+					type: "item"
+					item: { id: "powah:energizing_rod_nitro", count: 1 }
+					count: 1
+					id: "268FD103BBE9817B"
+				}
+			]
+			dependencies: [ "7B41B7AD7F40FAC2" ]
+		}
+		{
+			id: "616BF1467C44D21F"
+			icon: { id: "powah:reactor_nitro" }
+			x: 27.5d
+			y: -2.5d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "powah:reactor_nitro", count: 1 }
+					count: 4
+					id: "517037F4111C1136"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 480, id: "160FDBDF842E9D3D" }
+				{
+					type: "item"
+					item: { id: "powah:nitro_crystal_block", count: 1 }
+					count: 1
+					id: "77007EAC70491FF9"
+				}
+				{
+					type: "item"
+					item: { id: "powah:energy_cable_nitro", count: 1 }
+					count: 16
+					id: "61085AADDE11640F"
+				}
+			]
+			dependencies: [ "1DFF8FDE7524B209" ]
+		}
+		{
+			id: "7D281B78A376F19C"
+			icon: { id: "powah:energy_cable_basic" }
+			x: 5.0d
+			y: -5.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "powah:energy_cable_basic", count: 1 }
+					count: 12
+					id: "5EBDAE8F584605C9"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 40, id: "31C5251277C6C248" }
+				{
+					type: "item"
+					item: { id: "powah:energy_cable_hardened", count: 1 }
+					count: 12
+					id: "3CE6914C9B5427B3"
+				}
+			]
+			dependencies: [ "4D3C764AF4EF6623" ]
+		}
+		{
+			id: "77EF14ADCCA39599"
+			icon: { id: "powah:energy_cell_hardened" }
+			x: 7.5d
+			y: -5.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "powah:energy_cell_hardened", count: 1 }
+					count: 1
+					id: "2F908FFC8659CE8F"
+				}
+				{
+					type: "item"
+					item: { id: "powah:battery_hardened", count: 1 }
+					count: 1
+					id: "3FD49E5711F5669A"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 75, id: "6006A8C0188B2880" }
+				{
+					type: "item"
+					item: { id: "powah:energy_hopper_hardened", count: 1 }
+					count: 1
+					id: "176F0908A46BF589"
+				}
+				{
+					type: "item"
+					item: { id: "powah:steel_energized", count: 1 }
+					count: 4
+					id: "143A6B1848BA38B8"
+				}
+			]
+			dependencies: [ "7846E7338E7829B7", "7D281B78A376F19C" ]
+		}
+		{
+			id: "6F595E3367FAAFE0"
+			icon: { id: "powah:binding_card" }
+			x: 10.0d
+			y: -5.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "powah:binding_card", count: 1 }
+					count: 1
+					id: "69C6EF1D2F89691A"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 85, id: "512B9F0FAEDEAD8E" }
+				{
+					type: "item"
+					item: { id: "powah:aerial_pearl", count: 1 }
+					count: 2
+					id: "13AD497992039D39"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:ender_pearl", count: 1 }
+					count: 4
+					id: "2C3DC609847070A6"
+				}
+			]
+			dependencies: [ "77EF14ADCCA39599" ]
+		}
+		{
+			id: "3B67E46AE5B67D6C"
+			icon: { id: "powah:player_transmitter_hardened" }
+			x: 12.5d
+			y: -5.0d
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "powah:player_transmitter_hardened", count: 1 }
+					count: 1
+					id: "2D73ABEC3692FB1C"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 115, id: "2535218A3C6B178D" }
+				{
+					type: "item"
+					item: { id: "powah:binding_card_dim", count: 1 }
+					count: 1
+					id: "2C6C9EC45DACB9D5"
+				}
+			]
+			dependencies: [ "6F595E3367FAAFE0" ]
+		}
+		{
+			id: "2845882B643CC112"
+			icon: { id: "powah:ender_core" }
+			x: 15.0d
+			y: -5.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "powah:ender_core", count: 1 }
+					count: 1
+					id: "38157FD199A3EAEC"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 165, id: "469E794B36C15220" }
+				{
+					type: "item"
+					item: { id: "powah:ender_core", count: 1 }
+					count: 2
+					id: "455292678AE5B8FF"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:ender_eye", count: 1 }
+					count: 4
+					id: "50D5D83D9555F1D9"
+				}
+			]
+			dependencies: [ "28E5EB2A3A786601", "3B67E46AE5B67D6C" ]
+		}
+		{
+			id: "7119E40289D38B95"
+			icon: { id: "powah:ender_cell_blazing" }
+			x: 17.5d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "powah:ender_cell_blazing", count: 1 }
+					count: 1
+					id: "336985F193E7F26F"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 195, id: "1EAA1535F4919D28" }
+				{
+					type: "item"
+					item: { id: "powah:energy_cell_blazing", count: 1 }
+					count: 1
+					id: "20408869F0F1906A"
+				}
+				{
+					type: "item"
+					item: { id: "powah:ender_core", count: 1 }
+					count: 1
+					id: "3EEA6D8BE4FA9506"
+				}
+			]
+			dependencies: [ "2845882B643CC112" ]
+		}
+		{
+			id: "18F6989BB5DB300F"
+			icon: { id: "powah:ender_gate_niotic" }
+			x: 20.0d
+			y: -5.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "powah:ender_gate_niotic", count: 1 }
+					count: 1
+					id: "2B27F29E1CC848E8"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 240, id: "71E3AD7292C4B1D7" }
+				{
+					type: "item"
+					item: { id: "powah:ender_gate_blazing", count: 1 }
+					count: 2
+					id: "4F59C4DB1337476D"
+				}
+				{
+					type: "item"
+					item: { id: "powah:crystal_niotic", count: 1 }
+					count: 2
+					id: "3D21E4E96CB1C5A0"
+				}
+			]
+			dependencies: [ "7119E40289D38B95" ]
+		}
+		{
+			id: "347B763994B96D1A"
+			icon: { id: "oritech:machine_extender" }
+			x: 7.5d
+			y: 2.5d
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "oritech:machine_extender", count: 1 }
+					count: 1
+					id: "2D40B1C47307B2C4"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 50, id: "53C8922860A5D71E" }
+				{
+					type: "item"
+					item: { id: "oritech:machine_extender", count: 1 }
+					count: 2
+					id: "678530126309327E"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:machine_plating", count: 1 }
+					count: 8
+					id: "18315D496E10C40C"
+				}
+			]
+			dependencies: [ "1AAE7204477ACAE9" ]
+		}
+		{
+			id: "3E570836229B6CF4"
+			icon: { id: "oritech:machine_speed_addon" }
+			x: 10.0d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "oritech:machine_speed_addon", count: 1 }
+					count: 1
+					id: "13A693F05EA492A9"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:machine_efficiency_addon", count: 1 }
+					count: 1
+					id: "265C3D141777D661"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 75, id: "20924893AE9F808F" }
+				{
+					type: "item"
+					item: { id: "oritech:machine_capacitor_addon", count: 1 }
+					count: 1
+					id: "241218D730D635B3"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:electrum_ingot", count: 1 }
+					count: 6
+					id: "68825E6E28104482"
+				}
+			]
+			dependencies: [ "347B763994B96D1A" ]
+		}
+		{
+			id: "6158E4F7178A3530"
+			icon: { id: "oritech:machine_processing_addon" }
+			x: 12.5d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "oritech:machine_acceptor_addon", count: 1 }
+					count: 1
+					id: "4B8C606DD2F89971"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:machine_processing_addon", count: 1 }
+					count: 1
+					id: "553008A4ACAAE66E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 105, id: "5E1B89E8F40A2509" }
+				{
+					type: "item"
+					item: { id: "oritech:machine_yield_addon", count: 1 }
+					count: 1
+					id: "39FFAE6DAADCF021"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:item_pipe", count: 1 }
+					count: 12
+					id: "7F78F9328B82F024"
+				}
+			]
+			dependencies: [ "176D7A117887A60C", "3E570836229B6CF4" ]
+		}
+		{
+			id: "39D409111B2F3AD5"
+			icon: { id: "oritech:laser_arm_block" }
+			x: 15.0d
+			y: 2.5d
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "oritech:laser_arm_block", count: 1 }
+					count: 1
+					id: "63B09878CE27317C"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 135, id: "6B171E19F04FD44B" }
+				{
+					type: "item"
+					item: { id: "oritech:target_designator", count: 1 }
+					count: 1
+					id: "49246E9DCA97B560"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:enderic_lens", count: 1 }
+					count: 2
+					id: "74382725C9737856"
+				}
+			]
+			dependencies: [ "5036C1D0F8BA9BE5", "6158E4F7178A3530" ]
+		}
+		{
+			id: "2C59433F0939C22C"
+			icon: { id: "oritech:destroyer_block" }
+			x: 17.5d
+			y: 2.5d
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "oritech:destroyer_block", count: 1 }
+					count: 1
+					id: "27EB5B2CA5A97506"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:quarry_addon", count: 1 }
+					count: 1
+					id: "73CADA25DC75DECB"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 165, id: "4C9E3CC9FA2BD685" }
+				{
+					type: "item"
+					item: { id: "oritech:machine_frame_block", count: 1 }
+					count: 16
+					id: "6A0EB55A5DF52DCB"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:machine_silk_touch_addon", count: 1 }
+					count: 1
+					id: "18D866176D71CC91"
+				}
+			]
+			dependencies: [ "39D409111B2F3AD5" ]
+		}
+		{
+			id: "1AD80D344890D628"
+			icon: { id: "oritech:drone_port_block" }
+			x: 20.0d
+			y: 2.5d
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "oritech:drone_port_block", count: 1 }
+					count: 1
+					id: "38B5B4B1E8B506F8"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 190, id: "37B90BD5AB08F924" }
+				{
+					type: "item"
+					item: { id: "oritech:drone_port_block", count: 1 }
+					count: 1
+					id: "1C8F45F557115546"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:carbon_fibre_strands", count: 1 }
+					count: 8
+					id: "710F0028D2580502"
+				}
+			]
+			dependencies: [ "5C7CDC2DB79D15DF", "2C59433F0939C22C" ]
+		}
+		{
+			id: "2233E5467CFF0008"
+			icon: { id: "oritech:fragment_forge_block" }
+			x: 22.5d
+			y: 2.5d
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "oritech:fragment_forge_block", count: 1 }
+					count: 1
+					id: "5BB7D3F42A76DE6A"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 230, id: "36AF88802ABBA0C6" }
+				{
+					type: "item"
+					item: { id: "oritech:platinum_ingot", count: 1 }
+					count: 6
+					id: "571C4CBF50E890FA"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:uranium_pellet", count: 1 }
+					count: 4
+					id: "15DA68C782994DE8"
+				}
+			]
+			dependencies: [ "62D13C932625C9DA", "1AD80D344890D628" ]
+		}
+		{
+			id: "4ADF85AAC884C158"
+			icon: { id: "oritech:machine_ultimate_addon" }
+			x: 25.0d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "oritech:machine_ultimate_addon", count: 1 }
+					count: 1
+					id: "6573333E5A66CBF4"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:superconductor", count: 1 }
+					count: 4
+					id: "22A65D227F685D1E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 310, id: "18E23921C20BD3A7" }
+				{
+					type: "item"
+					item: { id: "oritech:superconductor", count: 1 }
+					count: 8
+					id: "24CA9B9F3FB98B93"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:fluxite", count: 1 }
+					count: 4
+					id: "5A8AE1B8197F2F1C"
+				}
+			]
+			dependencies: [ "28851DD0F0780338", "2233E5467CFF0008" ]
+		}
+		{
+			id: "6A9BCF650E9EA0EB"
+			icon: { id: "oritech:jetpack" }
+			x: 12.5d
+			y: 5.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "oritech:jetpack", count: 1 }
+					count: 1
+					id: "10A7B4FFB92EDFE9"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 110, id: "593A324A2439DFB5" }
+				{
+					type: "item"
+					item: { id: "oritech:hand_drill", count: 1 }
+					count: 1
+					id: "25BD8526E28A8BBA"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:charger_block", count: 1 }
+					count: 1
+					id: "48A7B0059987AA23"
+				}
+			]
+			dependencies: [ "176D7A117887A60C" ]
+		}
+		{
+			id: "18998E3A7A869C39"
+			icon: { id: "oritech:exo_helmet" }
+			x: 15.0d
+			y: 5.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "oritech:exo_helmet", count: 1 }
+					count: 1
+					id: "27936C0F7CFB287D"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:exo_boots", count: 1 }
+					count: 1
+					id: "54F49B2D9595E05A"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 145, id: "21B53E02E036E01C" }
+				{
+					type: "item"
+					item: { id: "oritech:reinforced_carbon_sheet", count: 1 }
+					count: 4
+					id: "236B9ED2E06FD85D"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:flux_gate", count: 1 }
+					count: 2
+					id: "14735112D473FB0B"
+				}
+			]
+			dependencies: [ "6A9BCF650E9EA0EB" ]
+		}
+		{
+			id: "15C67FC17E2D2BDA"
+			icon: { id: "oritech:exo_chestplate" }
+			x: 17.5d
+			y: 5.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "oritech:exo_chestplate", count: 1 }
+					count: 1
+					id: "1CAFEAC42F5A51F6"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:exo_leggings", count: 1 }
+					count: 1
+					id: "6D3BDECDCDFFEC4E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 175, id: "185AA6DC0EA57A43" }
+				{
+					type: "item"
+					item: { id: "oritech:duratium_ingot", count: 1 }
+					count: 4
+					id: "525A3D8250FEBCE5"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:advanced_battery", count: 1 }
+					count: 1
+					id: "7C66075BA49FB81A"
+				}
+			]
+			dependencies: [ "18998E3A7A869C39" ]
+		}
+		{
+			id: "6DB5277AFB8C83D3"
+			icon: { id: "oritech:exo_jetpack" }
+			x: 20.0d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "oritech:exo_jetpack", count: 1 }
+					count: 1
+					id: "78A138D3151EE723"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 215, id: "5DEDC42080585701" }
+				{
+					type: "item"
+					item: { id: "oritech:ion_thruster", count: 1 }
+					count: 2
+					id: "26B9AA30D0C1D924"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:phantom_membrane", count: 1 }
+					count: 6
+					id: "18CABBFF412DD44C"
+				}
+			]
+			dependencies: [ "15C67FC17E2D2BDA", "5C7CDC2DB79D15DF" ]
+		}
+		{
+			id: "6328A8C4344CF0C3"
+			icon: { id: "oritech:chainsaw" }
+			x: 22.5d
+			y: 5.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "oritech:chainsaw", count: 1 }
+					count: 1
+					id: "267039A7D504D0F7"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 235, id: "6044E6CD91E98E1B" }
+				{
+					type: "item"
+					item: { id: "oritech:energite_ingot", count: 1 }
+					count: 4
+					id: "5069BF99E07E1BD3"
+				}
 				{
 					type: "item"
 					item: { id: "minecraft:experience_bottle", count: 1 }
-					count: 4
-					id: "31AAACB011421B57"
+					count: 16
+					id: "4E997A768DB11BD2"
 				}
 			]
-			dependencies: [ "1B9503D8BAE2FA5A" ]
+			dependencies: [ "6DB5277AFB8C83D3" ]
+		}
+		{
+			id: "6747E8831BC2FDC7"
+			icon: { id: "oritech:electric_mace" }
+			x: 25.0d
+			y: 5.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "oritech:electric_mace", count: 1 }
+					count: 1
+					id: "2499361A80B3B854"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 265, id: "2882A2A7F2CE4048" }
+				{
+					type: "item"
+					item: { id: "oritech:portable_laser", count: 1 }
+					count: 1
+					id: "6F71DB53C10F2BF1"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:fluxite", count: 1 }
+					count: 2
+					id: "397FCC424210DAA1"
+				}
+			]
+			dependencies: [ "6328A8C4344CF0C3" ]
+		}
+		{
+			id: "52AA261793A97F75"
+			icon: { id: "oritech:promethium_pickaxe" }
+			x: 27.5d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "oritech:promethium_pickaxe", count: 1 }
+					count: 1
+					id: "3B5CE3D405C161F4"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:promethium_axe", count: 1 }
+					count: 1
+					id: "26BF8B4363A53F0F"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 350, id: "118C83986F140E20" }
+				{
+					type: "item"
+					item: { id: "oritech:prometheum_ingot", count: 1 }
+					count: 2
+					id: "2C2E35780072590A"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:nether_star", count: 1 }
+					count: 1
+					id: "2E422CD165594280"
+				}
+			]
+			dependencies: [ "6747E8831BC2FDC7", "28851DD0F0780338" ]
 		}
 	]
 }

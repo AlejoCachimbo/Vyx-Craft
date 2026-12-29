@@ -8,13 +8,40 @@ import sys
 sys.dont_write_bytecode = True
 from quest_paths import PATHS
 from hunt_notes import HUNTS as BOUNTIES
-from guides_engineering import GUIDES as ENGINEERING
-from guides_magic import GUIDES as MAGIC
-from guides_frontier import GUIDES as FRONTIER
-from guides_enchanting import GUIDES as ENCHANTING
-from guides_endgame import GUIDES as ENDGAME
+from trees.tree_rpg_arsenal import TREES as TREES_RPG_ARSENAL
+from trees.tree_apotheosis_enchanting import TREES as TREES_APOTH_ENCH
+from trees.tree_engineering_core import TREES as TREES_ENG_CORE
+from trees.tree_power_flight import TREES as TREES_POWER_FLIGHT
+from trees.tree_wizardry import TREES as TREES_WIZARDRY
+from trees.tree_occult_alchemy import TREES as TREES_OCCULT
+from trees.tree_realms import TREES as TREES_REALMS
+from trees.tree_frontier_cosmos import TREES as TREES_FRONTIER_COSMOS
 
-GUIDES = ENGINEERING + MAGIC + ENCHANTING + FRONTIER + ENDGAME
+# Ordered cleanly by chapter group
+ALL_TREES = (
+    TREES_RPG_ARSENAL
+    + TREES_APOTH_ENCH
+    + TREES_ENG_CORE
+    + TREES_POWER_FLIGHT
+    + TREES_WIZARDRY
+    + TREES_OCCULT
+    + TREES_REALMS
+    + TREES_FRONTIER_COSMOS
+)
+
+CHAPTER_GROUPS = [
+    ("core", "Campaign & Hunts"),
+    ("rpg", "RPG, Gear & Enchanting"),
+    ("engineering", "Engineering & Automation"),
+    ("magic", "Arcane & Occult Magic"),
+    ("realms", "Realms & Frontier"),
+    ("endgame", "Endgame & Cosmos"),
+]
+
+RETIRED_GUIDES = (
+    "guide_silent_gear_combat",
+    "guide_immersive_aircraft_flight",
+)
 
 ROOT = Path(__file__).resolve().parents[1]
 BOOK = ROOT / "config/ftbquests/quests"
@@ -279,38 +306,29 @@ def build():
             x, y, f"{left} {right}", f"{output}*{count}", 95 if stage == 1 else 150,
             "farmersdelight:steak_and_potatoes*2 experience_bottle*4", shape="diamond", size=1.3)
 
-    # Each workshop is independent of both victory routes. Only the welcome check is shared.
+    # Build all 19 massively expanded branching guide trees.
     groups = {HUNTS: ["intro", *BOUNTIES, "master_hunter"]}
     guide_titles = {}
-    for slug, title, _, steps in GUIDES:
+    for tree in ALL_TREES:
+        slug = tree["slug"]
+        title = tree["title"]
         group = "guide_" + slug
         groups[group] = []
-        prev = "welcome"
-        for i, (label, target, instruction, tip) in enumerate(steps):
-            key = group + "/" + target
-            row, col = divmod(i, 4)
-            if row % 2:
-                col = 3 - col
-            # Enchanting has one seven-step shelf route and five independent alternatives.
-            route_length = 7 if slug == "enchanting" else len(steps)
-            last = i == route_length - 1
-            subtitle = f"{title} • {i+1}/{route_length}"
-            if i >= route_length:
-                prev = groups[group][0]
-                col, row = -1, i - route_length - 2
-                subtitle = "Enchanting • Alternative workstation"
-            supplies = {
-                "enchanting": ("lapis_lazuli*4", "book*2", "paper*6"),
-                "stellaris": ("coal*4", "white_wool*3", "redstone*4"),
-                "fusion": ("gold_ingot*2", "redstone*8", "ender_pearl*2"),
-            }.get(slug, ("bread*2", "torch*6", "paper*4", "cooked_cod*2"))
-            reward = "experience_bottle*4" if last else supplies[i % len(supplies)]
-            add(key, label, subtitle, instruction + "|" + tip, col * 2.5, row * 2.5, prev,
-                target, 80 if last else 10 + 5 * (i // 4), reward,
-                section=group, shape="hexagon" if last or not i else "circle")
+        for q in tree["quests"]:
+            key = group + "/" + q["id"]
+            dep_keys = [group + "/" + d for d in q.get("deps", [])]
+            deps_str = " ".join(dep_keys) if dep_keys else "welcome"
+            shape = q.get("shape", "circle")
+            size = 1.35 if (shape == "hexagon" and not q.get("deps")) else (1.2 if shape == "hexagon" else 1.0)
+            note = "|".join(q["desc"])
+            add(key, q["title"], q["subtitle"], note, q["x"], q["y"], deps_str,
+                q["item"], q["xp"], q["reward"], section=group,
+                icon=q.get("icon"), shape=shape, size=size)
             groups[group].append(key)
-            guide_titles.setdefault(target, title)
-            prev = key
+            first_item = q["item"].split()[0].partition("*")[0]
+            if ":" not in first_item:
+                first_item = "minecraft:" + first_item
+            guide_titles.setdefault(first_item, title)
 
     for key, deps in refs.items():
         q = quests[key]
@@ -321,10 +339,18 @@ def build():
             if tabs:
                 lang["quest." + q["id"] + ".quest_desc"].append("For step-by-step instructions, see " + " and ".join(sorted(tabs)) + ".")
 
-    def chapter(filename, title, icon, keys, order):
+    group_ids = {}
+    chapter_groups_data = []
+    for gkey, gtitle in CHAPTER_GROUPS:
+        gid = uid("chapter_group:" + gkey)
+        group_ids[gkey] = gid
+        lang[f"chapter_group.{gid}.title"] = gtitle
+        chapter_groups_data.append({"id": gid, "title": gtitle})
+
+    def chapter(filename, title, icon, keys, order, group_key="core"):
         cid = uid("chapter:" + filename)
         lang[f"chapter.{cid}.title"] = title
-        return dict(id=cid, filename=filename, group="", icon={"id": icon},
+        return dict(id=cid, filename=filename, group=group_ids[group_key], icon={"id": icon},
                     autofocus_id=quests[keys[0]]["id"], default_quest_shape="circle",
                     default_hide_dependency_lines=False, order_index=order,
                     quest_links=[], quests=[quests[key] for key in keys])
@@ -335,17 +361,20 @@ def build():
 
     separate = {key for keys in groups.values() for key in keys}
     main = chapter(CAMPAIGN, "Campaign Map", "vyx:twilight_key",
-                   [k for k in quests if k not in separate], 0)
-    board = chapter(HUNTS, "Hunt Board", "minecraft:crossbow", groups[HUNTS], 1)
+                   [k for k in quests if k not in separate], 0, "core")
+    board = chapter(HUNTS, "Hunt Board", "minecraft:crossbow", groups[HUNTS], 1, "core")
     main["quest_links"] = [link("intro", -3.75, 0), link("master_hunter", -7, 0)]
     board["quest_links"] = [link("welcome", -3, -7.5), link("victory", 3, 7.5)]
     chapters = [main, board]
-    for order, (slug, title, icon, _) in enumerate(GUIDES, 2):
-        name = "guide_" + slug
-        guide = chapter(name, title, icon, groups[name], order)
-        guide["quest_links"] = [link("welcome", 0, -2.5, name + ":")]
+    # Order chapters grouped cleanly by CHAPTER_GROUPS order
+    group_order = {gk: idx for idx, (gk, _) in enumerate(CHAPTER_GROUPS)}
+    ordered_trees = sorted(ALL_TREES, key=lambda t: group_order[t["group"]])
+    for order, tree in enumerate(ordered_trees, 2):
+        name = "guide_" + tree["slug"]
+        guide = chapter(name, tree["title"], tree["icon"], groups[name], order, tree["group"])
+        guide["quest_links"] = [link("welcome", -3.0, 0.0, name + ":")]
         chapters.append(guide)
-    return chapters, lang
+    return chapters, lang, chapter_groups_data
 
 
 def snbt(value, depth=0):
@@ -366,7 +395,7 @@ def snbt(value, depth=0):
 
 
 def render():
-    chapters, lang = build()
+    chapters, lang, chapter_groups = build()
     data = dict(version=13, default_autoclaim_rewards="disabled", default_consume_items=False,
                 default_quest_disable_jei=False, default_quest_shape="circle", default_reward_team=False,
                 detection_delay=20, drop_book_on_death=False, drop_loot_crates=False, emergency_items_cooldown=300,
@@ -381,7 +410,7 @@ def render():
         js += [f"    '{item}'," for item in inputs.split()]
         js.append(f"  ]).id('vyx:joint_{a}_{b}')")
     return {BOOK / "data.snbt": snbt(data) + "\n",
-            BOOK / "chapter_groups.snbt": snbt({"chapter_groups": []}) + "\n",
+            BOOK / "chapter_groups.snbt": snbt({"chapter_groups": chapter_groups}) + "\n",
             **{BOOK / "chapters" / (c["filename"] + ".snbt"): snbt(c) + "\n" for c in chapters},
             BOOK / "lang/en_us.snbt": snbt(lang) + "\n",
             ROOT / "kubejs/server_scripts/vyx_joint_projects.js": "\n".join(js + ["})", ""])}
@@ -392,7 +421,7 @@ if __name__ == "__main__":
         file.parent.mkdir(exist_ok=True, parents=True)
         file.write_text(contents, encoding="utf-8")
     # Retire only the old pack-generated chapters. Leave local additions alone.
-    for name in [HOME, *(row[0] for row in PATHS.values())]:
+    for name in [HOME, *(row[0] for row in PATHS.values()), *RETIRED_GUIDES]:
         (BOOK / f"chapters/{name}.snbt").unlink(missing_ok=True)
-    chapters, _ = build()
-    print(f"Generated one book with {len(chapters)} tabs and {sum(len(c['quests']) for c in chapters)} quests.")
+    chapters, _, groups = build()
+    print(f"Generated one book with {len(chapters)} tabs across {len(groups)} groups and {sum(len(c['quests']) for c in chapters)} quests.")

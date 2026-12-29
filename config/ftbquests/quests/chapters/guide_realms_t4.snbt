@@ -1,0 +1,1463 @@
+{
+	id: "1CC01AB2BD53B50F"
+	filename: "guide_realms_t4"
+	group: "1A105E2CDCA4BF61"
+	icon: { id: "deeperdarker:heart_of_the_deep" }
+	autofocus_id: "24EB9AA50AE8CA92"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 17
+	quest_links: [
+		{
+			id: "7E2F5164EC63368F"
+			linked_quest: "27A888C397DF9193"
+			x: -3.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "24EB9AA50AE8CA92"
+			icon: { id: "minecraft:netherite_ingot" }
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "minecraft:netherite_ingot", count: 1 }
+					count: 1
+					id: "54B0D26671392E59"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 150, id: "15BC49FEEEDFB2C3" }
+				{
+					type: "item"
+					item: { id: "minecraft:netherite_upgrade_smithing_template", count: 1 }
+					count: 1
+					id: "2971D4E4DA845FDD"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 3
+					id: "433A7D8D31790668"
+				}
+			]
+			dependencies: [ "27A888C397DF9193" ]
+		}
+		{
+			id: "219EB0F77A285D5B"
+			icon: { id: "bosses_of_mass_destruction:blazing_eye" }
+			x: 2.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "bosses_of_mass_destruction:blazing_eye", count: 1 }
+					count: 1
+					id: "6E43A044C6EBF5A2"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 180, id: "53827419F43BB2D3" }
+				{
+					type: "item"
+					item: { id: "minecraft:blaze_rod", count: 1 }
+					count: 8
+					id: "6F81DD238FBC0E6C"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:fire_charge", count: 1 }
+					count: 8
+					id: "2D1D4F69DE4CCCB4"
+				}
+			]
+			dependencies: [ "24EB9AA50AE8CA92" ]
+		}
+		{
+			id: "45DE214C29897DD8"
+			icon: { id: "minecraft:nether_star" }
+			x: 5.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "minecraft:nether_star", count: 1 }
+					count: 1
+					id: "3294399AB8D45D85"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 260, id: "30C71DA12FF13453" }
+				{
+					type: "item"
+					item: { id: "minecraft:soul_lantern", count: 1 }
+					count: 4
+					id: "34C0815BACE907F5"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 4
+					id: "65EFF8D36C36B698"
+				}
+			]
+			dependencies: [ "219EB0F77A285D5B" ]
+		}
+		{
+			id: "6138568A57E74DFB"
+			icon: { id: "minecraft:echo_shard" }
+			x: 7.5d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "minecraft:echo_shard", count: 1 }
+					count: 1
+					id: "7BAB2973077DA8F4"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 160, id: "77A51B5659CC34E4" }
+				{
+					type: "item"
+					item: { id: "minecraft:white_wool", count: 1 }
+					count: 32
+					id: "6B3AC7A8B79F41F1"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:sculk_catalyst", count: 1 }
+					count: 2
+					id: "1C24EA761CC4D1C2"
+				}
+			]
+			dependencies: [ "45DE214C29897DD8" ]
+		}
+		{
+			id: "24519D8AA1CFF0B5"
+			icon: { id: "deeperdarker:heart_of_the_deep" }
+			x: 10.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "deeperdarker:heart_of_the_deep", count: 1 }
+					count: 1
+					id: "6BD7ABF76A85A017"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 300, id: "60BCD3A19524D4EE" }
+				{
+					type: "item"
+					item: { id: "deeperdarker:soul_crystal", count: 1 }
+					count: 4
+					id: "7FE652CEE5E2D8DD"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:enchanted_golden_apple", count: 1 }
+					count: 1
+					id: "74FC0E53F4420DDC"
+				}
+			]
+			dependencies: [ "6138568A57E74DFB" ]
+		}
+		{
+			id: "451CA89AD53A71D3"
+			icon: { id: "deeperdarker:reinforced_echo_shard" }
+			x: 12.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "deeperdarker:reinforced_echo_shard", count: 1 }
+					count: 1
+					id: "3C8368013E6068C2"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 230, id: "11FC8E395BF82230" }
+				{
+					type: "item"
+					item: { id: "minecraft:echo_shard", count: 1 }
+					count: 4
+					id: "5D6D74BCF14BF7F9"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 20
+					id: "1819DBBC0AF24EA4"
+				}
+			]
+			dependencies: [ "24519D8AA1CFF0B5" ]
+		}
+		{
+			id: "1EAFF2281271BA23"
+			icon: { id: "deeperdarker:warden_carapace" }
+			x: 15.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "deeperdarker:warden_carapace", count: 1 }
+					count: 1
+					id: "4D414328424911E9"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 260, id: "73E869A321F0B04B" }
+				{
+					type: "item"
+					item: { id: "deeperdarker:warden_upgrade_smithing_template", count: 1 }
+					count: 1
+					id: "10659A52ABE78C94"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:diamond", count: 1 }
+					count: 6
+					id: "12FB3CB168E2E3E0"
+				}
+			]
+			dependencies: [ "451CA89AD53A71D3" ]
+		}
+		{
+			id: "702F15C7A0ABF377"
+			icon: { id: "deeperdarker:resonarium_chestplate" }
+			x: 17.5d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "deeperdarker:resonarium_chestplate", count: 1 }
+					count: 1
+					id: "667E93E7FB463DBF"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 250, id: "66CE718E9F8D8279" }
+				{
+					type: "item"
+					item: { id: "deeperdarker:resonarium_plate", count: 1 }
+					count: 2
+					id: "62B16A2934E67853"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_dust", count: 1 }
+					count: 8
+					id: "6129EA3F84106601"
+				}
+			]
+			dependencies: [ "1EAFF2281271BA23" ]
+		}
+		{
+			id: "317C282F37BC65D3"
+			icon: { id: "minecraft:ender_eye" }
+			x: 20.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "minecraft:ender_eye", count: 1 }
+					count: 1
+					id: "1EB01CB9CE7F11FB"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 200, id: "1F50ADDA1A321845" }
+				{
+					type: "item"
+					item: { id: "minecraft:ender_pearl", count: 1 }
+					count: 12
+					id: "261F63156777AB82"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:glass_bottle", count: 1 }
+					count: 16
+					id: "5C78FAFCA07F51B0"
+				}
+			]
+			dependencies: [ "702F15C7A0ABF377" ]
+		}
+		{
+			id: "51BDD5BCA5A4BF98"
+			icon: { id: "minecraft:dragon_breath" }
+			x: 22.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "minecraft:dragon_breath", count: 1 }
+					count: 1
+					id: "716D9F610ABA9041"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 320, id: "15A52CB6FAF0ADEE" }
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 32
+					id: "7474AA8E137CB200"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 4
+					id: "3EB7CFB8E8E6C5E4"
+				}
+			]
+			dependencies: [ "317C282F37BC65D3" ]
+		}
+		{
+			id: "1F53FCD95ACD2D4F"
+			icon: { id: "minecraft:elytra" }
+			x: 25.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "minecraft:elytra", count: 1 }
+					count: 1
+					id: "56D9853C580CF99D"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 260, id: "3A2635A5DF91B824" }
+				{
+					type: "item"
+					item: { id: "minecraft:firework_rocket", count: 1 }
+					count: 64
+					id: "69A442A1FB9504F2"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:phantom_membrane", count: 1 }
+					count: 12
+					id: "560CB0BB4EF7C0EA"
+				}
+			]
+			dependencies: [ "51BDD5BCA5A4BF98" ]
+		}
+		{
+			id: "212963698ACBE0CC"
+			icon: { id: "enderscape:nebulite" }
+			x: 27.5d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "enderscape:nebulite", count: 1 }
+					count: 1
+					id: "360FD30526E07295"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 340, id: "5F79DCACE64E4748" }
+				{
+					type: "item"
+					item: { id: "enderscape:nebulite_shards", count: 1 }
+					count: 8
+					id: "16051FACB8FE5214"
+				}
+				{
+					type: "item"
+					item: { id: "enderscape:drift_jelly_bottle", count: 1 }
+					count: 4
+					id: "651848411496D396"
+				}
+			]
+			dependencies: [ "1F53FCD95ACD2D4F" ]
+		}
+		{
+			id: "7093ADC0D90A2921"
+			icon: { id: "enderscape:mirror" }
+			x: 27.5d
+			y: -2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "enderscape:mirror", count: 1 }
+					count: 1
+					id: "4C1C0D3575924227"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 260, id: "705D0D7615B80983" }
+				{
+					type: "item"
+					item: { id: "enderscape:nebulite", count: 1 }
+					count: 4
+					id: "1733BEB0F2CC93CD"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:lodestone", count: 1 }
+					count: 1
+					id: "1CBD2FC0772D2D60"
+				}
+			]
+			dependencies: [ "212963698ACBE0CC" ]
+		}
+		{
+			id: "12CE1132E9553DD8"
+			icon: { id: "iceandfire:bestiary" }
+			x: 2.5d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "iceandfire:bestiary", count: 1 }
+					count: 1
+					id: "2A541DD1C2763232"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 80, id: "3F9587B985264213" }
+				{
+					type: "item"
+					item: { id: "iceandfire:manuscript", count: 1 }
+					count: 12
+					id: "24110F51B6B78928"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:book", count: 1 }
+					count: 6
+					id: "26121143578D9F92"
+				}
+			]
+			dependencies: [ "24EB9AA50AE8CA92" ]
+		}
+		{
+			id: "17C63498F15FA5E6"
+			icon: { id: "iceandfire:dragonbone_sword" }
+			x: 5.0d
+			y: -2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "iceandfire:dragonbone_sword", count: 1 }
+					count: 1
+					id: "15C94A0A03FC6834"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 140, id: "2F19C93481A5D94B" }
+				{
+					type: "item"
+					item: { id: "iceandfire:dragonbone_arrow", count: 1 }
+					count: 32
+					id: "44F0C2F28104D7E7"
+				}
+				{
+					type: "item"
+					item: { id: "iceandfire:silver_ingot", count: 1 }
+					count: 8
+					id: "7E4C0ECCB2DC2F36"
+				}
+			]
+			dependencies: [ "12CE1132E9553DD8" ]
+		}
+		{
+			id: "7962B09C6EC6B01E"
+			icon: { id: "iceandfire:fire_dragon_heart" }
+			x: 7.5d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "iceandfire:fire_dragon_heart", count: 1 }
+					count: 1
+					id: "53BBC62F6C85EB25"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 240, id: "244D8988DB431AA0" }
+				{
+					type: "item"
+					item: { id: "iceandfire:fire_dragon_blood", count: 1 }
+					count: 4
+					id: "139B0AC2659DE2F2"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 3
+					id: "56E3D6C11A864819"
+				}
+			]
+			dependencies: [ "17C63498F15FA5E6" ]
+		}
+		{
+			id: "3BEF09D70FB37E48"
+			icon: { id: "iceandfire:ice_dragon_heart" }
+			x: 10.0d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "iceandfire:ice_dragon_heart", count: 1 }
+					count: 1
+					id: "45E30DB42BA99393"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 250, id: "7202F0771ABA2ABB" }
+				{
+					type: "item"
+					item: { id: "iceandfire:ice_dragon_blood", count: 1 }
+					count: 4
+					id: "234093C186E8B3FB"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:blue_ice", count: 1 }
+					count: 12
+					id: "20BE24F632AC03AE"
+				}
+			]
+			dependencies: [ "7962B09C6EC6B01E" ]
+		}
+		{
+			id: "48FAAA576E64DA7E"
+			icon: { id: "iceandfire:lightning_dragon_heart" }
+			x: 12.5d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "iceandfire:lightning_dragon_heart", count: 1 }
+					count: 1
+					id: "7AAD18146BE93F39"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 260, id: "41878F316824F1FF" }
+				{
+					type: "item"
+					item: { id: "iceandfire:lightning_dragon_blood", count: 1 }
+					count: 4
+					id: "60DCD1FCF4E6A63D"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:diamond", count: 1 }
+					count: 4
+					id: "4E3AC6692163D845"
+				}
+			]
+			dependencies: [ "3BEF09D70FB37E48" ]
+		}
+		{
+			id: "7F870F5CF2524BFA"
+			icon: { id: "iceandfire:dragonforge_fire_core" }
+			x: 15.0d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "iceandfire:dragonforge_fire_core", count: 1 }
+					count: 1
+					id: "6AE10D85799E4DA5"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 260, id: "4DD98FCE04770FA1" }
+				{
+					type: "item"
+					item: { id: "iceandfire:dragonforge_fire_brick", count: 1 }
+					count: 16
+					id: "493D03D1B32D37BA"
+				}
+				{
+					type: "item"
+					item: { id: "iceandfire:dragon_horn", count: 1 }
+					count: 1
+					id: "14BFBABF2E0B7B8C"
+				}
+			]
+			dependencies: [ "48FAAA576E64DA7E" ]
+		}
+		{
+			id: "519A4203C17C241C"
+			icon: { id: "iceandfire:dragonsteel_fire_ingot" }
+			x: 17.5d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "iceandfire:dragonsteel_fire_ingot", count: 1 }
+					count: 1
+					id: "3D7344AD282EBAF7"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 300, id: "4417B4478EDC4564" }
+				{
+					type: "item"
+					item: { id: "minecraft:iron_block", count: 1 }
+					count: 4
+					id: "6285207691DC0F18"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_dust", count: 1 }
+					count: 8
+					id: "6B84EC75BB65DF32"
+				}
+			]
+			dependencies: [ "7F870F5CF2524BFA" ]
+		}
+		{
+			id: "67F2DA245EEA5CD0"
+			icon: { id: "iceandfire:dragonsteel_fire_sword" }
+			x: 20.0d
+			y: -2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "iceandfire:dragonsteel_fire_sword", count: 1 }
+					count: 1
+					id: "6B42A0DA83575926"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 300, id: "2BC03B6A4D84317D" }
+				{
+					type: "item"
+					item: { id: "minecraft:diamond_block", count: 1 }
+					count: 2
+					id: "7F1D63590DA802AC"
+				}
+				{
+					type: "item"
+					item: { id: "relics:relic_experience_bottle", count: 1 }
+					count: 6
+					id: "77D858746BC3DC50"
+				}
+			]
+			dependencies: [ "519A4203C17C241C" ]
+		}
+		{
+			id: "5612C903F92F2459"
+			icon: { id: "mowziesmobs:wrought_helmet" }
+			x: 2.5d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "mowziesmobs:wrought_helmet", count: 1 }
+					count: 1
+					id: "640306C0F4C3F764"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 180, id: "152C196C0197A5D0" }
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_dust", count: 1 }
+					count: 6
+					id: "190E872BA6C93A15"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 2
+					id: "325C8BD0E1A647F8"
+				}
+			]
+			dependencies: [ "12CE1132E9553DD8" ]
+		}
+		{
+			id: "5D071C933C3072A3"
+			icon: { id: "aquamirae:abyssal_amethyst" }
+			x: 5.0d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "aquamirae:abyssal_amethyst", count: 1 }
+					count: 1
+					id: "4399750DFCCD28A7"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 200, id: "6E18B7B2FB393FC3" }
+				{
+					type: "item"
+					item: { id: "minecraft:prismarine_crystals", count: 1 }
+					count: 12
+					id: "196BB8A25F4D1CC7"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_carrot", count: 1 }
+					count: 12
+					id: "320E74F927402D6A"
+				}
+			]
+			dependencies: [ "5612C903F92F2459" ]
+		}
+		{
+			id: "4C8EAAFF3C0FFC59"
+			icon: { id: "born_in_chaos_v1:dark_metal_ingot" }
+			x: 7.5d
+			y: -5.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "born_in_chaos_v1:dark_metal_ingot", count: 1 }
+					count: 1
+					id: "3AE11F60E9D43CD8"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 170, id: "55CCD47EDA4B57B3" }
+				{
+					type: "item"
+					item: { id: "born_in_chaos_v1:ethereal_spirit", count: 1 }
+					count: 4
+					id: "153FED9FAED7C3EB"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:iron_block", count: 1 }
+					count: 2
+					id: "1EF000CE242B6BE8"
+				}
+			]
+			dependencies: [ "5D071C933C3072A3" ]
+		}
+		{
+			id: "7E471AFACDC4FAA4"
+			icon: { id: "block_factorys_bosses:ice_gauntlet" }
+			x: 10.0d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "block_factorys_bosses:ice_gauntlet", count: 1 }
+					count: 1
+					id: "4AC5ECF945EB6550"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 200, id: "206B6468D0B56695" }
+				{
+					type: "item"
+					item: { id: "minecraft:blaze_powder", count: 1 }
+					count: 8
+					id: "53E3C6D3E67EA950"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 2
+					id: "40EFB807EAEF112C"
+				}
+			]
+			dependencies: [ "4C8EAAFF3C0FFC59" ]
+		}
+		{
+			id: "273C2D9657DCF186"
+			icon: { id: "block_factorys_bosses:dragon_skull" }
+			x: 12.5d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "block_factorys_bosses:dragon_skull", count: 1 }
+					count: 1
+					id: "7040B00AB592F9AB"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 250, id: "26C54A5E280EF57D" }
+				{
+					type: "item"
+					item: { id: "minecraft:netherite_scrap", count: 1 }
+					count: 2
+					id: "61F6B6B3559A34F4"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:blaze_rod", count: 1 }
+					count: 6
+					id: "2548D69D1BFFE6BB"
+				}
+			]
+			dependencies: [ "7E471AFACDC4FAA4" ]
+		}
+		{
+			id: "4B0642F9307B5C5B"
+			icon: { id: "legendary_monsters:corrupted_soul" }
+			x: 15.0d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "legendary_monsters:corrupted_soul", count: 1 }
+					count: 1
+					id: "1DAFC75DD14138D9"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 260, id: "578B3ACE800470A4" }
+				{
+					type: "item"
+					item: { id: "minecraft:diamond", count: 1 }
+					count: 4
+					id: "3F9779FE02C3167C"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 20
+					id: "6B7DE999111871CC"
+				}
+			]
+			dependencies: [ "273C2D9657DCF186" ]
+		}
+		{
+			id: "5CCFB1909B767845"
+			icon: { id: "bosses_of_mass_destruction:ancient_anima" }
+			x: 17.5d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "bosses_of_mass_destruction:ancient_anima", count: 1 }
+					count: 1
+					id: "39F619029019FF8E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 270, id: "3E317F75F51E1BBD" }
+				{
+					type: "item"
+					item: { id: "minecraft:obsidian", count: 1 }
+					count: 16
+					id: "618E589633CE2E0C"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:ender_pearl", count: 1 }
+					count: 8
+					id: "48CD69941670A9E9"
+				}
+			]
+			dependencies: [ "4B0642F9307B5C5B" ]
+		}
+		{
+			id: "3C44BA7AE91DDDC9"
+			icon: { id: "darkdoppelganger:shadow_orb" }
+			x: 20.0d
+			y: -5.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "darkdoppelganger:shadow_orb", count: 1 }
+					count: 1
+					id: "13360B2FDC3F7E30"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 320, id: "7CA255A1CA4029E7" }
+				{
+					type: "item"
+					item: { id: "minecraft:crying_obsidian", count: 1 }
+					count: 12
+					id: "2A010FAE9023A44D"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:enchanted_golden_apple", count: 1 }
+					count: 1
+					id: "114E73157EE0F534"
+				}
+			]
+			dependencies: [ "5CCFB1909B767845" ]
+		}
+		{
+			id: "4B3C3FDD77557F2F"
+			icon: { id: "cataclysm:monstrous_eye" }
+			x: 2.5d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "cataclysm:monstrous_eye", count: 1 }
+					count: 1
+					id: "2DA6FCB3AAA44336"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 200, id: "159F992D4D7245E7" }
+				{
+					type: "item"
+					item: { id: "cataclysm:black_steel_ingot", count: 1 }
+					count: 4
+					id: "32D55D65F2F4F800"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:blaze_rod", count: 1 }
+					count: 6
+					id: "1C051AEF219E800A"
+				}
+			]
+			dependencies: [ "24EB9AA50AE8CA92" ]
+		}
+		{
+			id: "6FFFA11C3EBDD6EC"
+			icon: { id: "cataclysm:desert_eye" }
+			x: 5.0d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "cataclysm:desert_eye", count: 1 }
+					count: 1
+					id: "4CC511A7FA238F1F"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 220, id: "13EF231A6CD6F60F" }
+				{
+					type: "item"
+					item: { id: "cataclysm:ancient_metal_ingot", count: 1 }
+					count: 3
+					id: "59EB191657F322E4"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 3
+					id: "649D25B9029E5DBC"
+				}
+			]
+			dependencies: [ "4B3C3FDD77557F2F" ]
+		}
+		{
+			id: "1E0A503F2FD42181"
+			icon: { id: "cataclysm:cursed_eye" }
+			x: 7.5d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "cataclysm:cursed_eye", count: 1 }
+					count: 1
+					id: "556A4E3E2651C5FA"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 260, id: "3E1745236B226B9B" }
+				{
+					type: "item"
+					item: { id: "cataclysm:cursium_ingot", count: 1 }
+					count: 2
+					id: "4B902A27F96878B3"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:blue_ice", count: 1 }
+					count: 12
+					id: "437E4E869890312D"
+				}
+			]
+			dependencies: [ "6FFFA11C3EBDD6EC" ]
+		}
+		{
+			id: "7331DB651139A513"
+			icon: { id: "cataclysm:abyss_eye" }
+			x: 10.0d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "cataclysm:abyss_eye", count: 1 }
+					count: 1
+					id: "20DC267EEF165210"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 280, id: "543C261BD1BC88C0" }
+				{
+					type: "item"
+					item: { id: "minecraft:heart_of_the_sea", count: 1 }
+					count: 1
+					id: "77482A16A766017D"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:nautilus_shell", count: 1 }
+					count: 4
+					id: "75B4CEFFA10EDF7C"
+				}
+			]
+			dependencies: [ "1E0A503F2FD42181" ]
+		}
+		{
+			id: "2E74C4A3B824C871"
+			icon: { id: "cataclysm:storm_eye" }
+			x: 12.5d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "cataclysm:storm_eye", count: 1 }
+					count: 1
+					id: "47953A1A8B19692A"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 300, id: "1896946E657F4647" }
+				{
+					type: "item"
+					item: { id: "cataclysm:lacrima", count: 1 }
+					count: 4
+					id: "2305A2AEF05F0CFB"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 4
+					id: "4D7B46C3DA2825DB"
+				}
+			]
+			dependencies: [ "7331DB651139A513" ]
+		}
+		{
+			id: "5F6EBBE502530973"
+			icon: { id: "cataclysm:mech_eye" }
+			x: 15.0d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "cataclysm:mech_eye", count: 1 }
+					count: 1
+					id: "5B23E01EE77A574F"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 320, id: "4A0450716CDFCCBB" }
+				{
+					type: "item"
+					item: { id: "minecraft:redstone_block", count: 1 }
+					count: 6
+					id: "2DEAD58CA0DD46F0"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 24
+					id: "34220F9C249B0DC9"
+				}
+			]
+			dependencies: [ "2E74C4A3B824C871" ]
+		}
+		{
+			id: "34B52406976D48C4"
+			icon: { id: "cataclysm:flame_eye" }
+			x: 17.5d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "cataclysm:flame_eye", count: 1 }
+					count: 1
+					id: "2F2E93EFB430B524"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 360, id: "2276775D2DBC9B25" }
+				{
+					type: "item"
+					item: { id: "minecraft:enchanted_golden_apple", count: 1 }
+					count: 1
+					id: "6B8BD38C5146F1DB"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:blaze_rod", count: 1 }
+					count: 8
+					id: "24B00946727B54C9"
+				}
+			]
+			dependencies: [ "5F6EBBE502530973" ]
+		}
+		{
+			id: "7AB3FA829FA0BA37"
+			icon: { id: "cataclysm:void_eye" }
+			x: 20.0d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "cataclysm:void_eye", count: 1 }
+					count: 1
+					id: "7AA4B3CC10C9DC55"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 380, id: "323F4F9E70807BBE" }
+				{
+					type: "item"
+					item: { id: "minecraft:shulker_shell", count: 1 }
+					count: 4
+					id: "1493027BFF8A1213"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:ender_pearl", count: 1 }
+					count: 16
+					id: "30958229E72352A7"
+				}
+			]
+			dependencies: [ "34B52406976D48C4" ]
+		}
+		{
+			id: "59FEED791C5E9779"
+			icon: { id: "cataclysm:ignitium_ingot" }
+			x: 22.5d
+			y: 2.5d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "cataclysm:ignitium_ingot", count: 1 }
+					count: 1
+					id: "6133C4C6E1E72EC1"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 450, id: "3F7ED08E98C6D74B" }
+				{
+					type: "item"
+					item: { id: "minecraft:diamond_block", count: 1 }
+					count: 3
+					id: "33FB2025DD6F6F05"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:netherite_ingot", count: 1 }
+					count: 2
+					id: "2F318B277FE21A3F"
+				}
+			]
+			dependencies: [ "7AB3FA829FA0BA37" ]
+		}
+		{
+			id: "6FF3A1342BF89134"
+			icon: { id: "cataclysm:infernal_forge" }
+			x: 2.5d
+			y: 5.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "cataclysm:infernal_forge", count: 1 }
+					count: 1
+					id: "764BAF5824710368"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 210, id: "1C39B08D7CAC016F" }
+				{
+					type: "item"
+					item: { id: "minecraft:obsidian", count: 1 }
+					count: 16
+					id: "62BD2945BF7199DB"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:gold_block", count: 1 }
+					count: 2
+					id: "67C5801C4BFB6089"
+				}
+			]
+			dependencies: [ "4B3C3FDD77557F2F" ]
+		}
+		{
+			id: "2F2136E544CB0031"
+			icon: { id: "cataclysm:soul_render" }
+			x: 7.5d
+			y: 5.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "cataclysm:soul_render", count: 1 }
+					count: 1
+					id: "2267AB133D82771D"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 260, id: "5500D47DEA5E2E55" }
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_dust", count: 1 }
+					count: 8
+					id: "17070EA2304B0C47"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:diamond", count: 1 }
+					count: 4
+					id: "36F57BD1766A1244"
+				}
+			]
+			dependencies: [ "1E0A503F2FD42181" ]
+		}
+		{
+			id: "45287696E2F3A618"
+			icon: { id: "cataclysm:tidal_claws" }
+			x: 10.0d
+			y: 5.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "cataclysm:tidal_claws", count: 1 }
+					count: 1
+					id: "3F90BDE608B7BF25"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 270, id: "1D60412C5B06BACD" }
+				{
+					type: "item"
+					item: { id: "minecraft:prismarine_crystals", count: 1 }
+					count: 16
+					id: "1EA0FB8FE942AC92"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 20
+					id: "5F65AEA22634DA6C"
+				}
+			]
+			dependencies: [ "7331DB651139A513" ]
+		}
+		{
+			id: "12619AF8BEF2B7DD"
+			icon: { id: "cataclysm:ceraunus" }
+			x: 12.5d
+			y: 5.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "cataclysm:ceraunus", count: 1 }
+					count: 1
+					id: "38B102F6BE85BE03"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 290, id: "798AE72A65E1FD2B" }
+				{
+					type: "item"
+					item: { id: "minecraft:diamond", count: 1 }
+					count: 5
+					id: "7E94B90D06E30A75"
+				}
+				{
+					type: "item"
+					item: { id: "relics:relic_experience_bottle", count: 1 }
+					count: 6
+					id: "20095DBA0F8765D7"
+				}
+			]
+			dependencies: [ "2E74C4A3B824C871" ]
+		}
+		{
+			id: "158385A141E5B674"
+			icon: { id: "cataclysm:laser_gatling" }
+			x: 15.0d
+			y: 5.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "cataclysm:laser_gatling", count: 1 }
+					count: 1
+					id: "1918226A094A89A9"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 310, id: "1DB8ED21E7D2016B" }
+				{
+					type: "item"
+					item: { id: "cataclysm:witherite_ingot", count: 1 }
+					count: 2
+					id: "57B3C91937A8E88D"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:redstone_block", count: 1 }
+					count: 6
+					id: "6B14DC646F3C7C0E"
+				}
+			]
+			dependencies: [ "5F6EBBE502530973" ]
+		}
+		{
+			id: "7A4A25622120AA44"
+			icon: { id: "cataclysm:the_incinerator" }
+			x: 17.5d
+			y: 5.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "cataclysm:the_incinerator", count: 1 }
+					count: 1
+					id: "6F8D7A9815E3816D"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 350, id: "4229EC2D607426C8" }
+				{
+					type: "item"
+					item: { id: "cataclysm:ignitium_upgrade_smithing_template", count: 1 }
+					count: 1
+					id: "7F2FE39C72CC4D9A"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:gold_block", count: 1 }
+					count: 2
+					id: "3947E07ACFF4D57D"
+				}
+			]
+			dependencies: [ "34B52406976D48C4" ]
+		}
+		{
+			id: "61B11C03E4622BE7"
+			icon: { id: "cataclysm:gauntlet_of_guard" }
+			x: 20.0d
+			y: 5.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "cataclysm:gauntlet_of_guard", count: 1 }
+					count: 1
+					id: "2BE48B3A353C6859"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 370, id: "3692FD826E2A7E13" }
+				{
+					type: "item"
+					item: { id: "minecraft:netherite_ingot", count: 1 }
+					count: 2
+					id: "457BB6F72C2053F4"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_dust", count: 1 }
+					count: 10
+					id: "728479D6DBB88790"
+				}
+			]
+			dependencies: [ "7AB3FA829FA0BA37" ]
+		}
+	]
+}

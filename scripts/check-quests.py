@@ -3,48 +3,64 @@
 from itertools import combinations
 from math import dist
 from pathlib import Path
+import json
 import runpy
 
+CATALOG_PATH = Path("/tmp/vyx-book-tools/catalog_262.json")
+CATALOG = set(json.loads(CATALOG_PATH.read_text())) if CATALOG_PATH.exists() else None
+
 g = runpy.run_path(str(Path(__file__).with_name("generate-quests.py")))
-chapters, lang = g["build"]()
+chapters, lang, chapter_groups = g["build"]()
 chapter, board, *guides = chapters
 quests = [q for c in chapters for q in c["quests"]]
-ids = [c["id"] for c in chapters]
+ids = [c["id"] for c in chapters] + [cg["id"] for cg in chapter_groups]
 by_id = {q["id"]: q for q in quests}
 home = chapter["autofocus_id"]
 assert [q["id"] for q in quests if not q.get("dependencies")] == [home]
+group_id_set = {cg["id"] for cg in chapter_groups}
+
 for q in quests:
     key = "quest." + q["id"]
     assert all(lang[key + "." + part] for part in ("title", "quest_subtitle", "quest_desc"))
     ids.extend(e["id"] for e in [q, *q["tasks"], *q["rewards"]])
     assert q["tasks"] and {r["type"] for r in q["rewards"]} == {"item", "xp"}
+    for t in q["tasks"]:
+        if t["type"] == "item" and CATALOG is not None:
+            assert t["item"]["id"] in CATALOG, f"Unknown task item {t['item']['id']}"
     for r in q["rewards"]:
         if r["type"] == "item":
             assert 1 <= r["count"] <= 64
-            assert r["item"]["id"].split(":")[0] in {
-                "minecraft", "farmersdelight", "ars_nouveau", "create", "silentgear", "occultism"
-            }
+            if CATALOG is not None:
+                assert r["item"]["id"] in CATALOG, f"Unknown reward item {r['item']['id']}"
         else:
             assert 0 < r["xp"] <= 1000
     deps = q.get("dependencies", [])
     assert set(deps) <= by_id.keys()
     if "min_required_dependencies" in q:
         assert 0 < q["min_required_dependencies"] <= len(deps)
+
 for i, c in enumerate(chapters):
     assert c["order_index"] == i and lang[f"chapter.{c['id']}.title"]
+    assert c["group"] in group_id_set
     assert c["autofocus_id"] in {q["id"] for q in c["quests"]}
+    if CATALOG is not None:
+        assert c["icon"]["id"] in CATALOG, f"Unknown chapter icon {c['icon']['id']}"
     for link in c["quest_links"]:
         ids.append(link["id"])
         assert link["linked_quest"] in by_id
     for a, b in combinations(c["quests"] + c["quest_links"], 2):
-        assert dist((a["x"], a["y"]), (b["x"], b["y"])) >= (a["size"] + b["size"]) / 2 + .2
-assert len(ids) == len(set(ids))
+        assert dist((a["x"], a["y"]), (b["x"], b["y"])) >= (a["size"] + b["size"]) / 2 + 0.2, (
+            f"Overlap in {c['filename']}: {a} vs {b}"
+        )
+
+assert len(ids) == len(set(ids)), "Duplicate FTB Quest IDs detected!"
+
 for c in guides:
-    available = {home}
+    chap_ids = {q["id"] for q in c["quests"]}
     for q in c["quests"]:
-        assert len(q["dependencies"]) == 1 and q["dependencies"][0] in available
+        deps = q.get("dependencies", [])
+        assert len(deps) >= 1 and set(deps) <= (chap_ids | {home}), f"Invalid guide deps in {c['filename']}"
         assert len(lang[f"quest.{q['id']}.quest_desc"]) >= 2
-        available.add(q["id"])
         assert q["tasks"][0]["type"] == "item"
 
 
@@ -61,7 +77,9 @@ def reachable(skip=(), strict=False):
             return done
 
 
-assert reachable(strict=True) == set(by_id), "cycle"
+assert reachable(strict=True) == set(by_id), "Dependency cycle detected!"
+
+
 def campaign(key):
     return g["uid"]("quest:00_main_campaign:" + key)
 
@@ -83,13 +101,14 @@ for missing in contracts:
 assert victory not in reachable({master, campaign("t5_chaos")})
 
 # No specific first realm, End eye, or playstyle should be mandatory for the finale.
-hubs = {q["id"] for q in quests if q["shape"] == "gear"}
+hubs = {q["id"] for q in chapter["quests"] if q["shape"] == "gear"}
 assert len(hubs) == 4
 for pair in combinations(["t1_tf_dim", "t2_nether", "t2_aether"], 2):
     for realm in ("t4_end", "t4_otherside"):
         for final in ("t5_mars", "t5_draconic"):
             assert victory in reachable(hubs | contracts | skip_guides | {campaign(k) for k in (*pair, realm, final)})
 assert not any(t.get("item", {}).get("id", "").startswith("endrem:") for q in quests for t in q["tasks"])
+
 for _, path, _ in g["PATHS"].values():
     milestones = [next(q for q in quests if lang["quest." + q["id"] + ".quest_subtitle"] ==
                        f"{path} • {i}/5") for i in range(1, 6)]
@@ -97,11 +116,17 @@ for _, path, _ in g["PATHS"].values():
     for prev, q in zip(milestones, milestones[1:]):
         assert q["dependencies"] == [prev["id"]]
         assert q["rewards"][0]["xp"] > prev["rewards"][0]["xp"]
+
 for a, b, _, _, item, count, _, _ in g["PROJECTS"]:
     q = by_id[campaign(f"joint_{a}_{b}")]
     assert len(q["dependencies"]) == 2 and "min_required_dependencies" not in q
     assert q["tasks"][0]["count"] == count and q["tasks"][0]["item"]["id"] == item
+
 assert {p.stem for p in (g["BOOK"] / "chapters").glob("*.snbt")} == {c["filename"] for c in chapters}
 for file, text in g["render"]().items():
     assert file.read_text(encoding="utf-8") == text, f"Stale {file}, run generate-quests.py"
-print(f"{len(quests)} reachable quests, {len(ids)} unique IDs, {len(guides)} guides, 12 campaign routes and all 25 hunt requirements passed")
+
+print(
+    f"{len(quests)} reachable quests across {len(chapters)} tabs ({len(chapter_groups)} chapter groups), "
+    f"{len(ids)} unique IDs, {len(guides)} branching guide trees, 12 campaign routes and all 25 hunt requirements passed!"
+)

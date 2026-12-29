@@ -1,0 +1,1333 @@
+{
+	id: "5DFFF34FEDF397B6"
+	filename: "guide_apotheosis_mastery"
+	group: "145E2F7FE663A288"
+	icon: { id: "apotheosis:godforged_pearl" }
+	autofocus_id: "36917625F891BE48"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 4
+	quest_links: [
+		{
+			id: "4E6F9CA6E2941B30"
+			linked_quest: "27A888C397DF9193"
+			x: -3.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "36917625F891BE48"
+			icon: { id: "apotheosis:book" }
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apotheosis:book", count: 1 }
+					count: 1
+					id: "3A5673792771DA0F"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 25, id: "3779DBE76876C846" }
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_dust", count: 1 }
+					count: 4
+					id: "71B4F502BA29569D"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 4
+					id: "125C3CBB0901D78D"
+				}
+			]
+			dependencies: [ "27A888C397DF9193" ]
+		}
+		{
+			id: "539F307E34AFEC10"
+			icon: { id: "apotheosis:salvaging_table" }
+			x: 2.5d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apotheosis:salvaging_table", count: 1 }
+					count: 1
+					id: "75C921AF4A0E3E70"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 35, id: "65BA14CC96950A29" }
+				{
+					type: "item"
+					item: { id: "apotheosis:timeworn_fabric", count: 1 }
+					count: 4
+					id: "50E81E2A75988D52"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:lapis_lazuli", count: 1 }
+					count: 8
+					id: "2A0464168EA81CFC"
+				}
+			]
+			dependencies: [ "36917625F891BE48" ]
+		}
+		{
+			id: "57F009B11538582E"
+			icon: { id: "apotheosis:gem_dust" }
+			x: 5.0d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_dust", count: 1 }
+					count: 8
+					id: "25CC8CD43D3BB9CF"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 40, id: "44E3B1C6071BA410" }
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_dust", count: 1 }
+					count: 6
+					id: "75F26D2499ADEC20"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:amethyst_shard", count: 1 }
+					count: 8
+					id: "2733613483D9AE7A"
+				}
+			]
+			dependencies: [ "539F307E34AFEC10" ]
+		}
+		{
+			id: "31E15D46D9E54DAA"
+			icon: { id: "apotheosis:gem_fused_slate" }
+			x: 7.5d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_fused_slate", count: 1 }
+					count: 4
+					id: "5C78244282D7B1EC"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 45, id: "4B4E6A62DDFDD53C" }
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_fused_slate", count: 1 }
+					count: 4
+					id: "15BE0ACC869D8060"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:deepslate", count: 1 }
+					count: 16
+					id: "292FADF40FEB4689"
+				}
+			]
+			dependencies: [ "57F009B11538582E" ]
+		}
+		{
+			id: "34B01FB8621C89BF"
+			icon: { id: "apotheosis:simple_reforging_table" }
+			x: 10.0d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apotheosis:simple_reforging_table", count: 1 }
+					count: 1
+					id: "45C4AD4CDD581608"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 60, id: "1B0E2FF47A8E9214" }
+				{
+					type: "item"
+					item: { id: "apotheosis:luminous_crystal_shard", count: 1 }
+					count: 3
+					id: "2DD6BD5CD371A7DA"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 8
+					id: "1F9E6F5874544188"
+				}
+			]
+			dependencies: [ "57F009B11538582E" ]
+		}
+		{
+			id: "59FF65013E077AF6"
+			icon: { id: "apotheosis:sigil_of_rebirth" }
+			x: 12.5d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apotheosis:sigil_of_rebirth", count: 1 }
+					count: 2
+					id: "5830F32DE49C5DC2"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 75, id: "1511191F9E5BF084" }
+				{
+					type: "item"
+					item: { id: "apotheosis:sigil_of_rebirth", count: 1 }
+					count: 2
+					id: "12BC2381747F08AC"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:arcane_sands", count: 1 }
+					count: 2
+					id: "441C3A581365813D"
+				}
+			]
+			dependencies: [ "31E15D46D9E54DAA", "34B01FB8621C89BF" ]
+		}
+		{
+			id: "5A755F73DDB04B54"
+			icon: { id: "apotheosis:reforging_table" }
+			x: 15.0d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apotheosis:reforging_table", count: 1 }
+					count: 1
+					id: "30DCE9474199748C"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 110, id: "1527B25F533F3684" }
+				{
+					type: "item"
+					item: { id: "apotheosis:arcane_sands", count: 1 }
+					count: 4
+					id: "6B8606D84090CD79"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:sigil_of_rebirth", count: 1 }
+					count: 4
+					id: "3289A1233CF599CB"
+				}
+			]
+			dependencies: [ "59FF65013E077AF6" ]
+		}
+		{
+			id: "29CF4393343C4AB6"
+			icon: { id: "apotheosis:gem_cutting_table" }
+			x: 17.5d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_cutting_table", count: 1 }
+					count: 1
+					id: "21CD5A60943D3635"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 120, id: "4BA0CE2DECC9E06E" }
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_dust", count: 1 }
+					count: 12
+					id: "1D5DAF4EC079594D"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:arcane_sands", count: 1 }
+					count: 2
+					id: "2AA81E04F5B3CC48"
+				}
+			]
+			dependencies: [ "31E15D46D9E54DAA", "5A755F73DDB04B54" ]
+		}
+		{
+			id: "236103825BF49A25"
+			icon: { id: "apotheosis:sigil_of_socketing" }
+			x: 20.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apotheosis:sigil_of_socketing", count: 1 }
+					count: 2
+					id: "405A9BC372A06933"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 130, id: "48FE9F84F7539382" }
+				{
+					type: "item"
+					item: { id: "apotheosis:sigil_of_socketing", count: 1 }
+					count: 2
+					id: "7E3146F367147379"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_dust", count: 1 }
+					count: 8
+					id: "1AD9DD965A7CECA6"
+				}
+			]
+			dependencies: [ "29CF4393343C4AB6" ]
+		}
+		{
+			id: "723AC3DD671F4DFF"
+			icon: { id: "apotheosis:sigil_of_withdrawal" }
+			x: 22.5d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apotheosis:sigil_of_withdrawal", count: 1 }
+					count: 1
+					id: "4763787B68099FD8"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:sigil_of_unnaming", count: 1 }
+					count: 1
+					id: "2E8A12F34F508551"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 140, id: "1E08433CC3A61697" }
+				{
+					type: "item"
+					item: { id: "apotheosis:sigil_of_withdrawal", count: 1 }
+					count: 2
+					id: "63C0738DE9BDF200"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:sigil_of_unnaming", count: 1 }
+					count: 2
+					id: "677B52634CC3085D"
+				}
+			]
+			dependencies: [ "236103825BF49A25" ]
+		}
+		{
+			id: "447355001CF9648B"
+			icon: { id: "apotheosis:augmenting_table" }
+			x: 25.0d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apotheosis:augmenting_table", count: 1 }
+					count: 1
+					id: "3ACD1F6C28FCF768"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 200, id: "1FE3A0D412BA186B" }
+				{
+					type: "item"
+					item: { id: "apotheosis:sigil_of_enhancement", count: 1 }
+					count: 2
+					id: "6D88A4F346E03C9D"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 16
+					id: "71D692C412536CE2"
+				}
+			]
+			dependencies: [ "5A755F73DDB04B54", "723AC3DD671F4DFF" ]
+		}
+		{
+			id: "2B2D59E305BB6983"
+			icon: { id: "apotheosis:sigil_of_enhancement" }
+			x: 27.5d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apotheosis:sigil_of_enhancement", count: 1 }
+					count: 2
+					id: "10476A193AEB2947"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 240, id: "4C2D42FA79DDB1B5" }
+				{
+					type: "item"
+					item: { id: "apotheosis:sigil_of_enhancement", count: 1 }
+					count: 2
+					id: "6F0B28B64F4B341C"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:sigil_of_malice", count: 1 }
+					count: 1
+					id: "7521EA5047EA9C03"
+				}
+			]
+			dependencies: [ "447355001CF9648B" ]
+		}
+		{
+			id: "79488ECBB3F20AD2"
+			icon: { id: "apotheosis:godforged_pearl" }
+			x: 30.0d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apotheosis:godforged_pearl", count: 1 }
+					count: 1
+					id: "3389881D5E481CED"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 450, id: "4ABE49C3A97FBA21" }
+				{
+					type: "item"
+					item: { id: "apotheosis:godforged_pearl", count: 1 }
+					count: 2
+					id: "153B924CE48D7CB2"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:sigil_of_supremacy", count: 1 }
+					count: 1
+					id: "3F68DC77E81969AA"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:sigil_of_socketing", count: 1 }
+					count: 4
+					id: "47E6039AB39321D8"
+				}
+			]
+			dependencies: [ "2B2D59E305BB6983", "663C8CFE7FE875F0" ]
+		}
+		{
+			id: "25B2F1B2294135BB"
+			icon: { id: "apotheosis:timeworn_fabric" }
+			x: 2.5d
+			y: -2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apotheosis:timeworn_fabric", count: 1 }
+					count: 4
+					id: "46ECC68CB8A86334"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 30, id: "27C7B6E994BAF6D2" }
+				{
+					type: "item"
+					item: { id: "apotheosis:timeworn_fabric", count: 1 }
+					count: 6
+					id: "2C3DA083F06603E2"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:leather", count: 1 }
+					count: 8
+					id: "2D035EFA372BA4D8"
+				}
+			]
+			dependencies: [ "539F307E34AFEC10" ]
+		}
+		{
+			id: "210DDEF4028954A5"
+			icon: { id: "apotheosis:mysterious_scrap_metal" }
+			x: 5.0d
+			y: -2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apotheosis:mysterious_scrap_metal", count: 1 }
+					count: 4
+					id: "15A65CED0CC854AC"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 45, id: "6AB24F2B34731140" }
+				{
+					type: "item"
+					item: { id: "apotheosis:mysterious_scrap_metal", count: 1 }
+					count: 4
+					id: "7E6FAA013E3D33D2"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:iron_ingot", count: 1 }
+					count: 8
+					id: "63BD818678824E94"
+				}
+			]
+			dependencies: [ "25B2F1B2294135BB" ]
+		}
+		{
+			id: "770B09B36941F39C"
+			icon: { id: "apotheosis:luminous_crystal_shard" }
+			x: 7.5d
+			y: -2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apotheosis:luminous_crystal_shard", count: 1 }
+					count: 4
+					id: "3D9C5FCF243F22B2"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 65, id: "2765F745ABC4E84F" }
+				{
+					type: "item"
+					item: { id: "apotheosis:luminous_crystal_shard", count: 1 }
+					count: 4
+					id: "2BC20928412E1EFA"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:diamond", count: 1 }
+					count: 3
+					id: "1C999813E057EF64"
+				}
+			]
+			dependencies: [ "210DDEF4028954A5" ]
+		}
+		{
+			id: "1908E86559A7257F"
+			icon: { id: "apotheosis:arcane_sands" }
+			x: 10.0d
+			y: -2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apotheosis:arcane_sands", count: 1 }
+					count: 4
+					id: "4E35F513AA13EB1A"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 95, id: "247B200CE3E7ED15" }
+				{
+					type: "item"
+					item: { id: "apotheosis:arcane_sands", count: 1 }
+					count: 4
+					id: "1D396515DF2B5C81"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_dust", count: 1 }
+					count: 8
+					id: "6CEE069EE426A75E"
+				}
+			]
+			dependencies: [ "770B09B36941F39C" ]
+		}
+		{
+			id: "7CE857181D8B268F"
+			icon: { id: "apotheosis:gem" }
+			x: 15.0d
+			y: -2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apotheosis:gem", count: 1 }
+					count: 1
+					id: "7E787E89AF7C16A2"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 110, id: "5380EAA525AE5E3A" }
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_dust", count: 1 }
+					count: 10
+					id: "38EAB1C05ABED687"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 12
+					id: "64FBAD5C26CD7A02"
+				}
+			]
+			dependencies: [ "1908E86559A7257F" ]
+		}
+		{
+			id: "4D0E7C958273F854"
+			icon: { id: "apotheosis:gem_case" }
+			x: 17.5d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_case", count: 1 }
+					count: 1
+					id: "41B35E4C06396818"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 120, id: "668BE470490BC470" }
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_dust", count: 1 }
+					count: 12
+					id: "42D3BA96CA8F7D5F"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:ender_pearl", count: 1 }
+					count: 8
+					id: "375AE64FD376FF9C"
+				}
+			]
+			dependencies: [ "7CE857181D8B268F", "29CF4393343C4AB6" ]
+		}
+		{
+			id: "64C84B27B0C9CC6E"
+			icon: { id: "apotheosis:sigil_of_malice" }
+			x: 22.5d
+			y: -2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apotheosis:sigil_of_malice", count: 1 }
+					count: 1
+					id: "60C1AF820647387E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 210, id: "68A7266C55FEE7D1" }
+				{
+					type: "item"
+					item: { id: "apotheosis:sigil_of_malice", count: 1 }
+					count: 1
+					id: "54768CF2F5AF7F9F"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:sigil_of_enhancement", count: 1 }
+					count: 2
+					id: "1C639E6F424736F2"
+				}
+			]
+			dependencies: [ "4D0E7C958273F854", "447355001CF9648B" ]
+		}
+		{
+			id: "3783F9B8AB74D330"
+			icon: { id: "apotheosis:god_fused_pearl" }
+			x: 30.0d
+			y: -2.5d
+			shape: "pentagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apotheosis:god_fused_pearl", count: 1 }
+					count: 1
+					id: "100EA339DADE4446"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 400, id: "7340FBD66F42F94B" }
+				{
+					type: "item"
+					item: { id: "apotheosis:sigil_of_enhancement", count: 1 }
+					count: 4
+					id: "1BC0AFAD164BA354"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_dust", count: 1 }
+					count: 24
+					id: "372C7B3340827525"
+				}
+			]
+			dependencies: [ "79488ECBB3F20AD2", "64C84B27B0C9CC6E" ]
+		}
+		{
+			id: "5831D36C1FC2A40C"
+			icon: { id: "minecraft:iron_sword" }
+			x: 0.0d
+			y: -5.0d
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "minecraft:iron_sword", count: 1 }
+					count: 1
+					id: "486C7013B853C519"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 30, id: "4181E49789D71D01" }
+				{
+					type: "item"
+					item: { id: "apotheosis:timeworn_fabric", count: 1 }
+					count: 4
+					id: "45FFEBE336C3ACEF"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_carrot", count: 1 }
+					count: 8
+					id: "48713C9D61F3CF89"
+				}
+			]
+			dependencies: [ "36917625F891BE48" ]
+		}
+		{
+			id: "280CC43E23DE5144"
+			icon: { id: "apotheosis:iron_upgrade_smithing_template" }
+			x: 5.0d
+			y: -5.0d
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apotheosis:iron_upgrade_smithing_template", count: 1 }
+					count: 1
+					id: "79F084BC3E80D2A5"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 60, id: "2D2E6E2173ADAC2B" }
+				{
+					type: "item"
+					item: { id: "apotheosis:mysterious_scrap_metal", count: 1 }
+					count: 4
+					id: "19675F5F5043877E"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_dust", count: 1 }
+					count: 6
+					id: "56724DBF2E25668F"
+				}
+			]
+			dependencies: [ "5831D36C1FC2A40C", "210DDEF4028954A5" ]
+		}
+		{
+			id: "5A7434B613980FBE"
+			icon: { id: "apotheosis:diamond_upgrade_smithing_template" }
+			x: 10.0d
+			y: -5.0d
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apotheosis:diamond_upgrade_smithing_template", count: 1 }
+					count: 1
+					id: "7855456AF2EEB527"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 100, id: "30A83FFB7F6D29A2" }
+				{
+					type: "item"
+					item: { id: "apotheosis:luminous_crystal_shard", count: 1 }
+					count: 4
+					id: "3D3A6DDADDA3AA99"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:arcane_sands", count: 1 }
+					count: 2
+					id: "5AD3F19A2BACC6F5"
+				}
+			]
+			dependencies: [ "280CC43E23DE5144", "770B09B36941F39C" ]
+		}
+		{
+			id: "188227D592A5F7A5"
+			icon: { id: "apotheosis:boss_summoner" }
+			x: 15.0d
+			y: -5.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apotheosis:boss_summoner", count: 1 }
+					count: 1
+					id: "71849CA415FD836B"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 140, id: "3463D454E01786ED" }
+				{
+					type: "item"
+					item: { id: "apotheosis:boss_summoner", count: 1 }
+					count: 1
+					id: "704E3ADD4B122E20"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:arcane_sands", count: 1 }
+					count: 3
+					id: "4E161282FE18B69A"
+				}
+			]
+			dependencies: [ "5A7434B613980FBE" ]
+		}
+		{
+			id: "5293C8DE2359DB35"
+			icon: { id: "minecraft:netherite_ingot" }
+			x: 20.0d
+			y: -5.0d
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "minecraft:netherite_ingot", count: 1 }
+					count: 1
+					id: "6DABEFAC2758DFAC"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 200, id: "7CC2A0A971A98D91" }
+				{
+					type: "item"
+					item: { id: "apotheosis:arcane_sands", count: 1 }
+					count: 6
+					id: "72CFF5BFB18FC207"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:sigil_of_socketing", count: 1 }
+					count: 2
+					id: "206E9784BA0AB2B2"
+				}
+			]
+			dependencies: [ "188227D592A5F7A5", "1908E86559A7257F" ]
+		}
+		{
+			id: "663C8CFE7FE875F0"
+			icon: { id: "apotheosis:ender_gem_case" }
+			x: 25.0d
+			y: -5.0d
+			shape: "pentagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apotheosis:ender_gem_case", count: 1 }
+					count: 1
+					id: "66C73D0AFC1F1B5F"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 320, id: "1BFF7C22DA33A16C" }
+				{
+					type: "item"
+					item: { id: "apotheosis:godforged_pearl", count: 1 }
+					count: 1
+					id: "42CCA05FD2AB270B"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:sigil_of_enhancement", count: 1 }
+					count: 2
+					id: "4C173E84C2C56960"
+				}
+			]
+			dependencies: [ "5293C8DE2359DB35" ]
+		}
+		{
+			id: "4A688CE7DA6B1637"
+			icon: { id: "minecraft:spawner" }
+			x: 0.0d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "minecraft:spawner", count: 1 }
+					count: 1
+					id: "72611EEB7DD306B3"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 45, id: "614606787D27FBB0" }
+				{
+					type: "item"
+					item: { id: "apotheosis:spawner_chain", count: 1 }
+					count: 2
+					id: "37E456448EA0EBE7"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 6
+					id: "47B4B4035D16BD56"
+				}
+			]
+			dependencies: [ "36917625F891BE48" ]
+		}
+		{
+			id: "7ADF51AC9700984E"
+			icon: { id: "apotheosis:spawner_rune" }
+			x: 2.5d
+			y: 2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apotheosis:spawner_rune", count: 1 }
+					count: 1
+					id: "3178D389F2DBE5BF"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 60, id: "11A4ED812754C4BE" }
+				{
+					type: "item"
+					item: { id: "apotheosis:spawner_rune", count: 1 }
+					count: 2
+					id: "6D878AD39B20C91B"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:quartz", count: 1 }
+					count: 16
+					id: "6D82BDF1A261C153"
+				}
+			]
+			dependencies: [ "4A688CE7DA6B1637", "31E15D46D9E54DAA" ]
+		}
+		{
+			id: "48E0241EB37DC6BD"
+			icon: { id: "apotheosis:frontier_spawner_upgrade_rune" }
+			x: 5.0d
+			y: 2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apotheosis:frontier_spawner_upgrade_rune", count: 1 }
+					count: 1
+					id: "50C50364C5BFAD7D"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 75, id: "1BF45C5A0E9339FA" }
+				{
+					type: "item"
+					item: { id: "apotheosis:spawner_rune", count: 1 }
+					count: 2
+					id: "4AF962BE808E2AEA"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:clock", count: 1 }
+					count: 2
+					id: "79439E27C2A65988"
+				}
+			]
+			dependencies: [ "7ADF51AC9700984E" ]
+		}
+		{
+			id: "664FD00E138C3AB7"
+			icon: { id: "apotheosis:ascent_spawner_upgrade_rune" }
+			x: 7.5d
+			y: 2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apotheosis:ascent_spawner_upgrade_rune", count: 1 }
+					count: 1
+					id: "4E24BE4A761DD998"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 110, id: "21A3FDE30F5820C2" }
+				{
+					type: "item"
+					item: { id: "apotheosis:luminous_crystal_shard", count: 1 }
+					count: 3
+					id: "33A08E5943BE8F09"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:spawner_rune", count: 1 }
+					count: 2
+					id: "1AF490D52E6BB6C3"
+				}
+			]
+			dependencies: [ "48E0241EB37DC6BD" ]
+		}
+		{
+			id: "5F62A2AC1E07F9A6"
+			icon: { id: "apotheosis:ignore_light_spawner_rune" }
+			x: 10.0d
+			y: 2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apotheosis:ignore_light_spawner_rune", count: 1 }
+					count: 1
+					id: "1C194D31BB941E09"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:redstone_control_spawner_rune", count: 1 }
+					count: 1
+					id: "117AA86D0AE67462"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 95, id: "68F99A86C616BEA5" }
+				{
+					type: "item"
+					item: { id: "minecraft:soul_lantern", count: 1 }
+					count: 4
+					id: "52C6DBFE0E49BD24"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:comparator", count: 1 }
+					count: 4
+					id: "796C7D47CBE6BD11"
+				}
+			]
+			dependencies: [ "7ADF51AC9700984E" ]
+		}
+		{
+			id: "5687BFBE3A968FA0"
+			icon: { id: "apotheosis:infused_spawner_rune" }
+			x: 12.5d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apotheosis:infused_spawner_rune", count: 1 }
+					count: 1
+					id: "34F843D79F5A7616"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 140, id: "16A92B97002C3C3B" }
+				{
+					type: "item"
+					item: { id: "apotheosis:infused_spawner_rune", count: 1 }
+					count: 2
+					id: "7CAA6FF022F44702"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 12
+					id: "7A89DEEAA3C85011"
+				}
+			]
+			dependencies: [ "664FD00E138C3AB7", "5F62A2AC1E07F9A6" ]
+		}
+		{
+			id: "7E132A159E549B38"
+			icon: { id: "apotheosis:no_ai_spawner_rune" }
+			x: 15.0d
+			y: 2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apotheosis:no_ai_spawner_rune", count: 1 }
+					count: 1
+					id: "7EB61F74651F9410"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:ignore_players_spawner_rune", count: 1 }
+					count: 1
+					id: "61E201D75989D525"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 180, id: "10F45BB1EB79DAC1" }
+				{
+					type: "item"
+					item: { id: "minecraft:chorus_fruit", count: 1 }
+					count: 16
+					id: "35F4AB08EA9D44E1"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:infused_spawner_rune", count: 1 }
+					count: 1
+					id: "2586465A8FBD23E4"
+				}
+			]
+			dependencies: [ "5687BFBE3A968FA0" ]
+		}
+		{
+			id: "58B1A8A287BD59B4"
+			icon: { id: "apotheosis:ignore_conditions_spawner_rune" }
+			x: 17.5d
+			y: 2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apotheosis:ignore_conditions_spawner_rune", count: 1 }
+					count: 1
+					id: "7D2CCDCF0F001FE9"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:echoing_spawner_rune", count: 1 }
+					count: 1
+					id: "19B0162887587A02"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 210, id: "7958ED1C1D81C24A" }
+				{
+					type: "item"
+					item: { id: "minecraft:echo_shard", count: 1 }
+					count: 4
+					id: "199531D4EA7E2183"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:infused_spawner_rune", count: 1 }
+					count: 1
+					id: "548465FDEDA5D1DA"
+				}
+			]
+			dependencies: [ "7E132A159E549B38" ]
+		}
+		{
+			id: "44A57DB981EEC75E"
+			icon: { id: "l2hostility:hostility_detector" }
+			x: 5.0d
+			y: 5.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "l2hostility:hostility_detector", count: 1 }
+					count: 1
+					id: "331DB72F0EAAA4F3"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 65, id: "307E1508336B3CD3" }
+				{
+					type: "item"
+					item: { id: "l2hostility:detector_glasses", count: 1 }
+					count: 1
+					id: "336239637C53149C"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 3
+					id: "4AF3E1BF2C335B48"
+				}
+			]
+			dependencies: [ "4A688CE7DA6B1637" ]
+		}
+		{
+			id: "466896D2B62EAF08"
+			icon: { id: "l2hostility:hostility_orb" }
+			x: 10.0d
+			y: 5.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "l2hostility:hostility_orb", count: 1 }
+					count: 1
+					id: "576B11C13629DAA8"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 130, id: "6187569E6E3DB010" }
+				{
+					type: "item"
+					item: { id: "l2hostility:bottle_of_sanity", count: 1 }
+					count: 2
+					id: "1C4FE76BF90DDF0C"
+				}
+				{
+					type: "item"
+					item: { id: "l2hostility:bottle_of_curse", count: 1 }
+					count: 2
+					id: "1FB627EBE7E8BAB4"
+				}
+			]
+			dependencies: [ "44A57DB981EEC75E" ]
+		}
+		{
+			id: "20536095642F4A60"
+			icon: { id: "apotheosis:summit_spawner_upgrade_rune" }
+			x: 17.5d
+			y: 5.0d
+			shape: "pentagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apotheosis:summit_spawner_upgrade_rune", count: 1 }
+					count: 1
+					id: "34826960F251CC96"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 280, id: "1339A791F4CA002F" }
+				{
+					type: "item"
+					item: { id: "apotheosis:arcane_sands", count: 1 }
+					count: 4
+					id: "6E5C3CB74A421BF0"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:nether_star", count: 1 }
+					count: 1
+					id: "4959723BE5902F2E"
+				}
+			]
+			dependencies: [ "58B1A8A287BD59B4", "5293C8DE2359DB35" ]
+		}
+		{
+			id: "23610E6B78847D1D"
+			icon: { id: "l2complements:sculkium_ingot" }
+			x: 22.5d
+			y: 5.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "l2complements:sculkium_ingot", count: 1 }
+					count: 1
+					id: "54B7FC030D0DC1E9"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 260, id: "15809E80655F965C" }
+				{
+					type: "item"
+					item: { id: "l2complements:material_swap_smithing_template", count: 1 }
+					count: 1
+					id: "5235CA517D55B33E"
+				}
+				{
+					type: "item"
+					item: { id: "l2complements:totemic_gold_ingot", count: 1 }
+					count: 4
+					id: "1B4FB68FE3AEFAD8"
+				}
+			]
+			dependencies: [ "20536095642F4A60", "5A755F73DDB04B54" ]
+		}
+		{
+			id: "4AD6CEB56F1A8CA1"
+			icon: { id: "l2hostility:miracle_ingot" }
+			x: 27.5d
+			y: 5.0d
+			shape: "pentagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "l2hostility:miracle_ingot", count: 1 }
+					count: 1
+					id: "31B199AD6719C2BF"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 380, id: "6382DC967CA365F8" }
+				{
+					type: "item"
+					item: { id: "l2hostility:hostility_essence", count: 1 }
+					count: 8
+					id: "190A229B8D4850DE"
+				}
+				{
+					type: "item"
+					item: { id: "l2hostility:ring_of_healing", count: 1 }
+					count: 1
+					id: "672EB4CD81F9B462"
+				}
+			]
+			dependencies: [ "23610E6B78847D1D", "447355001CF9648B" ]
+		}
+	]
+}

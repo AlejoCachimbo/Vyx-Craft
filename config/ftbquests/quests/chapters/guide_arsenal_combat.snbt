@@ -1,0 +1,1507 @@
+{
+	id: "635A1BDA49AED820"
+	filename: "guide_arsenal_combat"
+	group: "145E2F7FE663A288"
+	icon: { id: "simplyswords:runic_claymore" }
+	autofocus_id: "51737374F936F86E"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 3
+	quest_links: [
+		{
+			id: "6A7054D92F84A0DF"
+			linked_quest: "27A888C397DF9193"
+			x: -3.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "51737374F936F86E"
+			icon: { id: "simplyswords:iron_longsword" }
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "simplyswords:iron_longsword", count: 1 }
+					count: 1
+					id: "4F2AAF7E97957EA7"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 25, id: "3FE7D73618B91970" }
+				{
+					type: "item"
+					item: { id: "minecraft:iron_ingot", count: 1 }
+					count: 8
+					id: "146B423ECD02651C"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_carrot", count: 1 }
+					count: 4
+					id: "1507153CC3DD80BA"
+				}
+			]
+			dependencies: [ "27A888C397DF9193" ]
+		}
+		{
+			id: "21AD5CABD2329C39"
+			icon: { id: "spartan_weaponry_unofficial:pole" }
+			x: 2.5d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "spartan_weaponry_unofficial:handle", count: 1 }
+					count: 1
+					id: "796BDB17D7C96BD2"
+				}
+				{
+					type: "item"
+					item: { id: "spartan_weaponry_unofficial:pole", count: 1 }
+					count: 1
+					id: "18745C2876BC4B49"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 35, id: "7503CB729144D408" }
+				{
+					type: "item"
+					item: { id: "spartan_weaponry_unofficial:handle", count: 1 }
+					count: 4
+					id: "70B3733FBD6F0676"
+				}
+				{
+					type: "item"
+					item: { id: "spartan_weaponry_unofficial:pole", count: 1 }
+					count: 4
+					id: "26DECF8BFBA11A35"
+				}
+			]
+			dependencies: [ "51737374F936F86E" ]
+		}
+		{
+			id: "2205A739BEDC1794"
+			icon: { id: "spartan_weaponry_unofficial:iron_halberd" }
+			x: 5.0d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "spartan_weaponry_unofficial:iron_halberd", count: 1 }
+					count: 1
+					id: "36CEA06BB2BB42D1"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 50, id: "603384F1A5DDE0E6" }
+				{
+					type: "item"
+					item: { id: "spartan_weaponry_unofficial:weapon_oil", count: 1 }
+					count: 2
+					id: "7D3EF9DFCA04BE5C"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:iron_ingot", count: 1 }
+					count: 6
+					id: "2F9DC966C862595E"
+				}
+			]
+			dependencies: [ "21AD5CABD2329C39" ]
+		}
+		{
+			id: "194546A8CAEA39E1"
+			icon: { id: "l2weaponry:iron_claw" }
+			x: 7.5d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "l2weaponry:iron_claw", count: 1 }
+					count: 1
+					id: "4D48A332564C52CD"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 65, id: "10FAF58CF23C2DBD" }
+				{
+					type: "item"
+					item: { id: "l2weaponry:reinforced_handle", count: 1 }
+					count: 4
+					id: "52CA50241CC49B83"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 8
+					id: "3443EF78384B9B2E"
+				}
+			]
+			dependencies: [ "2205A739BEDC1794" ]
+		}
+		{
+			id: "11F5762DE6554A9C"
+			icon: { id: "simplyswords:diamond_twinblade" }
+			x: 10.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "simplyswords:diamond_twinblade", count: 1 }
+					count: 1
+					id: "7A6AEF99EEA0B9B1"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 90, id: "1738BCA23549A517" }
+				{
+					type: "item"
+					item: { id: "minecraft:diamond", count: 1 }
+					count: 4
+					id: "58B8C1D6DFC57839"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:lapis_lazuli", count: 1 }
+					count: 12
+					id: "2C69E35D44F744B1"
+				}
+			]
+			dependencies: [ "194546A8CAEA39E1" ]
+		}
+		{
+			id: "28AF7EAF2AD3AE97"
+			icon: { id: "spartan_weaponry_unofficial:diamond_greatsword" }
+			x: 12.5d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "spartan_weaponry_unofficial:diamond_greatsword", count: 1 }
+					count: 1
+					id: "2A4B8BBFA20F3BF5"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 115, id: "5324E9283FEE87EB" }
+				{
+					type: "item"
+					item: { id: "spartan_weaponry_unofficial:diamond_warhammer", count: 1 }
+					count: 1
+					id: "18D0BB873AB64B14"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 12
+					id: "5F8EA09D8B7CBEC1"
+				}
+			]
+			dependencies: [ "11F5762DE6554A9C" ]
+		}
+		{
+			id: "3115F6C7CA029544"
+			icon: { id: "simplyswords:netherite_claymore" }
+			x: 15.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "simplyswords:netherite_claymore", count: 1 }
+					count: 1
+					id: "201BDA3E3B8FD6F6"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 150, id: "5B4A698368482761" }
+				{
+					type: "item"
+					item: { id: "minecraft:netherite_scrap", count: 1 }
+					count: 2
+					id: "3EEF43A61C590DC1"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 2
+					id: "2658AE9F6EB20F30"
+				}
+			]
+			dependencies: [ "28AF7EAF2AD3AE97" ]
+		}
+		{
+			id: "7131033E7CCEDAAF"
+			icon: { id: "simplyswords:runic_katana" }
+			x: 17.5d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "simplyswords:runic_katana", count: 1 }
+					count: 1
+					id: "261DF93D24572FF1"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 185, id: "6D81D1652921BE72" }
+				{
+					type: "item"
+					item: { id: "simplyswords:runic_tablet", count: 1 }
+					count: 2
+					id: "62693DA7CFE44B01"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:diamond", count: 1 }
+					count: 4
+					id: "123F6F70975B6722"
+				}
+			]
+			dependencies: [ "3115F6C7CA029544" ]
+		}
+		{
+			id: "3A421C03D958740D"
+			icon: { id: "simplycataclysm:black_steel_claymore" }
+			x: 20.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "simplycataclysm:black_steel_claymore", count: 1 }
+					count: 1
+					id: "66C78BA0EE2D7414"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 225, id: "345E9FC3224D3A11" }
+				{
+					type: "item"
+					item: { id: "cataclysm:black_steel_ingot", count: 1 }
+					count: 4
+					id: "15414E815FA91A6D"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 16
+					id: "2EA60530979BADD9"
+				}
+			]
+			dependencies: [ "7131033E7CCEDAAF" ]
+		}
+		{
+			id: "2A08C5D875EF019F"
+			icon: { id: "l2weaponry:sculkium_spear" }
+			x: 22.5d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "l2weaponry:sculkium_spear", count: 1 }
+					count: 1
+					id: "7AA6F2360FDB8175"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 275, id: "3C0DF8448F845851" }
+				{
+					type: "item"
+					item: { id: "l2complements:sculkium_ingot", count: 1 }
+					count: 2
+					id: "4AB3D14496C30A1D"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 3
+					id: "2DD618DCAEAE2FD0"
+				}
+			]
+			dependencies: [ "3A421C03D958740D" ]
+		}
+		{
+			id: "5514DDA35F3CE1E3"
+			icon: { id: "simplycataclysm:cursium_scythe" }
+			x: 25.0d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "simplycataclysm:cursium_scythe", count: 1 }
+					count: 1
+					id: "65725FE5157A6B4F"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 325, id: "79F0077F72FF5744" }
+				{
+					type: "item"
+					item: { id: "cataclysm:cursium_ingot", count: 1 }
+					count: 2
+					id: "4C7A953B8037ADF2"
+				}
+				{
+					type: "item"
+					item: { id: "cataclysm:witherite_ingot", count: 1 }
+					count: 2
+					id: "1DB1BFBCBC3C906B"
+				}
+			]
+			dependencies: [ "2A08C5D875EF019F" ]
+		}
+		{
+			id: "406A36A18A15C73D"
+			icon: { id: "cataclysm:the_incinerator" }
+			x: 27.5d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "cataclysm:the_incinerator", count: 1 }
+					count: 1
+					id: "5F9F2D8F2A2DEEC1"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 390, id: "49A64DEFB86073D7" }
+				{
+					type: "item"
+					item: { id: "cataclysm:ignitium_ingot", count: 1 }
+					count: 2
+					id: "44CDF0FD444F9304"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:enchanted_golden_apple", count: 1 }
+					count: 1
+					id: "5E6C32ADB8BE1E23"
+				}
+			]
+			dependencies: [ "5514DDA35F3CE1E3" ]
+		}
+		{
+			id: "3DB1CBF93C8D2514"
+			icon: { id: "simplycataclysm:ignitium_greathammer" }
+			x: 30.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "simplycataclysm:ignitium_greathammer", count: 1 }
+					count: 1
+					id: "5BA20CEEF0757E64"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 450, id: "2D8D8702AC51EB15" }
+				{
+					type: "item"
+					item: { id: "l2complements:eternium_ingot", count: 1 }
+					count: 2
+					id: "1D38EECC727502C7"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:nether_star", count: 1 }
+					count: 1
+					id: "256ADE8C24398C57"
+				}
+			]
+			dependencies: [ "406A36A18A15C73D" ]
+		}
+		{
+			id: "372A4BC40A82EE42"
+			icon: { id: "minecraft:bow" }
+			x: 0.0d
+			y: -2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "minecraft:bow", count: 1 }
+					count: 1
+					id: "213467D9062694DC"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 25, id: "7C0DB5CF19D82E76" }
+				{
+					type: "item"
+					item: { id: "minecraft:arrow", count: 1 }
+					count: 32
+					id: "30F67A8344ED016B"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:feather", count: 1 }
+					count: 16
+					id: "6F22706AE904C116"
+				}
+			]
+			dependencies: [ "51737374F936F86E" ]
+		}
+		{
+			id: "4FF312E32F398711"
+			icon: { id: "spartan_weaponry_unofficial:medium_arrow_quiver" }
+			x: 2.5d
+			y: -2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "spartan_weaponry_unofficial:medium_arrow_quiver", count: 1 }
+					count: 1
+					id: "44BCBEBB348BF70E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 45, id: "4EE242536508A22A" }
+				{
+					type: "item"
+					item: { id: "spartan_weaponry_unofficial:bolt", count: 1 }
+					count: 16
+					id: "74225DA753195728"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:leather", count: 1 }
+					count: 8
+					id: "447BCD34742713E7"
+				}
+			]
+			dependencies: [ "372A4BC40A82EE42" ]
+		}
+		{
+			id: "4FA72E85D82655E7"
+			icon: { id: "spartan_weaponry_unofficial:longbow_iron_strengthened" }
+			x: 5.0d
+			y: -2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "spartan_weaponry_unofficial:longbow_iron_strengthened"
+						count: 1
+					}
+					count: 1
+					id: "29E931558F063BB8"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 65, id: "2F0A0430C5EB30AD" }
+				{
+					type: "item"
+					item: { id: "minecraft:spectral_arrow", count: 1 }
+					count: 16
+					id: "5E0D448D70C1D4DC"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:iron_ingot", count: 1 }
+					count: 6
+					id: "24D908007AD91451"
+				}
+			]
+			dependencies: [ "4FF312E32F398711" ]
+		}
+		{
+			id: "125F27F813EDD166"
+			icon: { id: "spartan_weaponry_unofficial:javelin_iron" }
+			x: 7.5d
+			y: -2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "spartan_weaponry_unofficial:javelin_iron", count: 1 }
+					count: 1
+					id: "7181295602AD2D2E"
+				}
+				{
+					type: "item"
+					item: { id: "spartan_weaponry_unofficial:throwing_knife_iron", count: 1 }
+					count: 1
+					id: "434E34395ACD8E8B"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 80, id: "34780ADA5A41A1CF" }
+				{
+					type: "item"
+					item: { id: "spartan_weaponry_unofficial:boomerang_iron", count: 1 }
+					count: 1
+					id: "1A299A05BC97A20E"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:iron_ingot", count: 1 }
+					count: 6
+					id: "6B4EF131742B4066"
+				}
+			]
+			dependencies: [ "4FA72E85D82655E7" ]
+		}
+		{
+			id: "7F4EA75EEBF38891"
+			icon: { id: "better_crossbows:copper_crossbow" }
+			x: 10.0d
+			y: -2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "better_crossbows:copper_crossbow", count: 1 }
+					count: 1
+					id: "43767BB3C1E202F8"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 95, id: "250C9C40B92E91C2" }
+				{
+					type: "item"
+					item: { id: "better_crossbows:gold_crossbow", count: 1 }
+					count: 1
+					id: "38E6487D950CE16A"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:arrow", count: 1 }
+					count: 32
+					id: "1C983B039C54014D"
+				}
+			]
+			dependencies: [ "125F27F813EDD166" ]
+		}
+		{
+			id: "5D71A8EF72B2A962"
+			icon: {
+				id: "spartan_weaponry_unofficial:heavy_crossbow_diamond_strengthened"
+			}
+			x: 12.5d
+			y: -2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "spartan_weaponry_unofficial:heavy_crossbow_diamond_strengthened"
+						count: 1
+					}
+					count: 1
+					id: "44FB1A3008E4B3AE"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 130, id: "73CA49E821C48BBD" }
+				{
+					type: "item"
+					item: { id: "spartan_weaponry_unofficial:medium_bolt_quiver", count: 1 }
+					count: 1
+					id: "18B3CE4F71EB5106"
+				}
+				{
+					type: "item"
+					item: { id: "spartan_weaponry_unofficial:bolt", count: 1 }
+					count: 24
+					id: "550039A488BD7882"
+				}
+			]
+			dependencies: [ "7F4EA75EEBF38891" ]
+		}
+		{
+			id: "4C54F4C913517932"
+			icon: { id: "better_crossbows:netherite_crossbow" }
+			x: 15.0d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "better_crossbows:netherite_crossbow", count: 1 }
+					count: 1
+					id: "7C8D9A23FD340EEC"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 175, id: "432293895F932A81" }
+				{
+					type: "item"
+					item: { id: "minecraft:spectral_arrow", count: 1 }
+					count: 32
+					id: "15C858962E1A77B0"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 12
+					id: "4BE1621391A63989"
+				}
+			]
+			dependencies: [ "5D71A8EF72B2A962" ]
+		}
+		{
+			id: "144C11AB38D9601E"
+			icon: { id: "simplybows:unique_bow" }
+			x: 17.5d
+			y: -2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "simplybows:unique_bow", count: 1 }
+					count: 1
+					id: "2CC53D96B24EF25F"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 220, id: "2FB0DC9E8BD3C48B" }
+				{
+					type: "item"
+					item: { id: "minecraft:diamond", count: 1 }
+					count: 4
+					id: "6E2F410B5D4BA073"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:amethyst_shard", count: 1 }
+					count: 12
+					id: "1AD46E44AEDB4C90"
+				}
+			]
+			dependencies: [ "4C54F4C913517932" ]
+		}
+		{
+			id: "14B9D390F94C75A2"
+			icon: { id: "cataclysm:cursed_bow" }
+			x: 20.0d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "cataclysm:cursed_bow", count: 1 }
+					count: 1
+					id: "4D770E1DAC9ED3AE"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 340, id: "229200C608270E87" }
+				{
+					type: "item"
+					item: { id: "cataclysm:cursium_ingot", count: 1 }
+					count: 2
+					id: "302052EB7F3CC117"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:spectral_arrow", count: 1 }
+					count: 32
+					id: "1087222C12859B3E"
+				}
+			]
+			dependencies: [ "144C11AB38D9601E" ]
+		}
+		{
+			id: "119CF185AC19C832"
+			icon: { id: "musketmod:cartridge" }
+			x: 5.0d
+			y: -5.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "musketmod:cartridge", count: 1 }
+					count: 16
+					id: "738223FD32E41CCC"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 60, id: "1B046B481F29F304" }
+				{
+					type: "item"
+					item: { id: "minecraft:gunpowder", count: 1 }
+					count: 16
+					id: "5CC636A7103B1E8A"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:paper", count: 1 }
+					count: 16
+					id: "1F196190C5C148E4"
+				}
+			]
+			dependencies: [ "4FA72E85D82655E7" ]
+		}
+		{
+			id: "4F7C3B73833C3B4B"
+			icon: { id: "musketmod:pistol" }
+			x: 7.5d
+			y: -5.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "musketmod:pistol", count: 1 }
+					count: 1
+					id: "2EE0E41B4E5AA9C4"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 85, id: "51556C873CC21257" }
+				{
+					type: "item"
+					item: { id: "musketmod:cartridge", count: 1 }
+					count: 16
+					id: "3B98EC0533966E73"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:iron_ingot", count: 1 }
+					count: 6
+					id: "2E9CF81370BBD0C7"
+				}
+			]
+			dependencies: [ "119CF185AC19C832" ]
+		}
+		{
+			id: "3C6FF729CAD54FE6"
+			icon: { id: "musketmod:musket" }
+			x: 10.0d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "musketmod:musket", count: 1 }
+					count: 1
+					id: "25E09C86D4671FD5"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 115, id: "7C0F0F59DE338714" }
+				{
+					type: "item"
+					item: { id: "musketmod:cartridge", count: 1 }
+					count: 24
+					id: "52D8943F133F697B"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:gunpowder", count: 1 }
+					count: 16
+					id: "629000ACD6FD0208"
+				}
+			]
+			dependencies: [ "4F7C3B73833C3B4B" ]
+		}
+		{
+			id: "51A14955E44EC92D"
+			icon: { id: "musketmod:blunderbuss" }
+			x: 12.5d
+			y: -5.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "musketmod:blunderbuss", count: 1 }
+					count: 1
+					id: "6FA7A2367F848D21"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 135, id: "20FEA28E3169F1B8" }
+				{
+					type: "item"
+					item: { id: "musketmod:cartridge", count: 1 }
+					count: 24
+					id: "5B466A7F5298D2E6"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:iron_ingot", count: 1 }
+					count: 8
+					id: "1EF4FD8A05B42CD6"
+				}
+			]
+			dependencies: [ "3C6FF729CAD54FE6" ]
+		}
+		{
+			id: "5CB9E1829EFDC80F"
+			icon: { id: "musketmod:musket_with_scope" }
+			x: 15.0d
+			y: -5.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "musketmod:musket_with_scope", count: 1 }
+					count: 1
+					id: "31F8532D5487107B"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 170, id: "7A3371D679E186F6" }
+				{
+					type: "item"
+					item: { id: "musketmod:cartridge", count: 1 }
+					count: 32
+					id: "5DDFFC639EFD1508"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:spyglass", count: 1 }
+					count: 1
+					id: "7235FA23289554AE"
+				}
+			]
+			dependencies: [ "51A14955E44EC92D" ]
+		}
+		{
+			id: "221DEF14805DF43E"
+			icon: { id: "musketmod:musket_with_bayonet" }
+			x: 17.5d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "musketmod:musket_with_bayonet", count: 1 }
+					count: 1
+					id: "2B00EC0F86055F9E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 195, id: "63837FDD6DC43C25" }
+				{
+					type: "item"
+					item: { id: "musketmod:cartridge", count: 1 }
+					count: 32
+					id: "7EB6395BF669E56D"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:diamond", count: 1 }
+					count: 3
+					id: "2CD3BEAF21A24C6A"
+				}
+			]
+			dependencies: [ "5CB9E1829EFDC80F" ]
+		}
+		{
+			id: "5DE7032049D17F78"
+			icon: { id: "silentgear:blueprint_paper" }
+			x: 0.0d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "silentgear:template_board", count: 1 }
+					count: 4
+					id: "63B8891B90121A94"
+				}
+				{
+					type: "item"
+					item: { id: "silentgear:blueprint_paper", count: 1 }
+					count: 4
+					id: "2FEC3B7E23648036"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 30, id: "214BE0B608696069" }
+				{
+					type: "item"
+					item: { id: "silentgear:blueprint_book", count: 1 }
+					count: 1
+					id: "1C434AD7B67F6C98"
+				}
+				{
+					type: "item"
+					item: { id: "silentgear:guide_book", count: 1 }
+					count: 1
+					id: "271420F2E2601040"
+				}
+			]
+			dependencies: [ "51737374F936F86E" ]
+		}
+		{
+			id: "23B1A9A8BBC6F129"
+			icon: { id: "silentgear:sturdy_repair_kit" }
+			x: 2.5d
+			y: 2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "silentgear:sturdy_repair_kit", count: 1 }
+					count: 1
+					id: "1A10E92BB6FAAA90"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 45, id: "691F622242F2E79E" }
+				{
+					type: "item"
+					item: { id: "silentgear:crude_repair_kit", count: 1 }
+					count: 1
+					id: "704B720D5AE6C8A5"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:iron_ingot", count: 1 }
+					count: 6
+					id: "48815409F5B8E724"
+				}
+			]
+			dependencies: [ "5DE7032049D17F78" ]
+		}
+		{
+			id: "23B0D4085005F9FF"
+			icon: { id: "silentgear:sword_blueprint" }
+			x: 5.0d
+			y: 2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "silentgear:sword_blueprint", count: 1 }
+					count: 1
+					id: "75CF18BDE20311DB"
+				}
+				{
+					type: "item"
+					item: { id: "silentgear:grip_blueprint", count: 1 }
+					count: 1
+					id: "55318C8BE6529FBE"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 60, id: "1B8A95AC941CF5D9" }
+				{
+					type: "item"
+					item: { id: "silentgear:tip_blueprint", count: 1 }
+					count: 1
+					id: "23DE745D64E4DA6E"
+				}
+				{
+					type: "item"
+					item: { id: "silentgear:binding_blueprint", count: 1 }
+					count: 1
+					id: "35E14B2D98BE6EB2"
+				}
+			]
+			dependencies: [ "23B1A9A8BBC6F129" ]
+		}
+		{
+			id: "671B26C7A2862B25"
+			icon: { id: "silentgear:bow_blueprint" }
+			x: 7.5d
+			y: 2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "silentgear:bow_blueprint", count: 1 }
+					count: 1
+					id: "39DDD36A06022067"
+				}
+				{
+					type: "item"
+					item: { id: "silentgear:cord_blueprint", count: 1 }
+					count: 1
+					id: "730A53A9F0BF3D11"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 75, id: "1E6D8D7B4F6EBA98" }
+				{
+					type: "item"
+					item: { id: "silentgear:fletching_blueprint", count: 1 }
+					count: 1
+					id: "5872B39E0D45A8D5"
+				}
+				{
+					type: "item"
+					item: { id: "silentgear:flax_string", count: 1 }
+					count: 8
+					id: "19BCCB25F5DB0B2B"
+				}
+			]
+			dependencies: [ "23B0D4085005F9FF" ]
+		}
+		{
+			id: "4937540EC9374100"
+			icon: { id: "silentgear:salvager" }
+			x: 10.0d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "silentgear:salvager", count: 1 }
+					count: 1
+					id: "51D89AA932C597D2"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 100, id: "477B046E120102A7" }
+				{
+					type: "item"
+					item: { id: "silentgear:crimson_iron_ingot", count: 1 }
+					count: 8
+					id: "6854A08D2F9F7E1F"
+				}
+				{
+					type: "item"
+					item: { id: "silentgear:blaze_gold_ingot", count: 1 }
+					count: 4
+					id: "176E33A63E5206CD"
+				}
+			]
+			dependencies: [ "671B26C7A2862B25" ]
+		}
+		{
+			id: "28FFCD95995D29ED"
+			icon: { id: "silentgear:alloy_forge" }
+			x: 12.5d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "silentgear:alloy_forge", count: 1 }
+					count: 1
+					id: "130A6D21D6F98947"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 135, id: "53C96A38D24D23A8" }
+				{
+					type: "item"
+					item: { id: "silentgear:crimson_steel_ingot", count: 1 }
+					count: 4
+					id: "49FC1D2C4220D1AB"
+				}
+				{
+					type: "item"
+					item: { id: "silentgear:bort", count: 1 }
+					count: 6
+					id: "18A83F5DF5724ABA"
+				}
+			]
+			dependencies: [ "4937540EC9374100" ]
+		}
+		{
+			id: "4A25DBF3ADAA263E"
+			icon: { id: "silentgear:material_grader" }
+			x: 15.0d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "silentgear:material_grader", count: 1 }
+					count: 1
+					id: "222F73F2D7487DF8"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 170, id: "32530EDB675C5812" }
+				{
+					type: "item"
+					item: { id: "silentgear:glowing_dust", count: 1 }
+					count: 16
+					id: "75CB223B66C3DDBC"
+				}
+				{
+					type: "item"
+					item: { id: "silentgear:blazing_dust", count: 1 }
+					count: 8
+					id: "59FE3A70D67350EE"
+				}
+			]
+			dependencies: [ "28FFCD95995D29ED" ]
+		}
+		{
+			id: "6AFAB431354D1207"
+			icon: { id: "silentgear:recrystallizer" }
+			x: 17.5d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "silentgear:recrystallizer", count: 1 }
+					count: 1
+					id: "3ECFDB43B28DED04"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 210, id: "3ED7D36F3175179F" }
+				{
+					type: "item"
+					item: { id: "silentgear:glittery_dust", count: 1 }
+					count: 8
+					id: "5DF2BDD96431AED1"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:diamond", count: 1 }
+					count: 4
+					id: "21EB27B4ED11D00F"
+				}
+			]
+			dependencies: [ "4A25DBF3ADAA263E" ]
+		}
+		{
+			id: "5E381068C9296A0E"
+			icon: { id: "silentgear:starlight_charger" }
+			x: 20.0d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "silentgear:starlight_charger", count: 1 }
+					count: 1
+					id: "3C2EBB1447D035DC"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 260, id: "1B3AC21C4A9E3F16" }
+				{
+					type: "item"
+					item: { id: "silentgear:starmetal_dust", count: 1 }
+					count: 8
+					id: "564A661F2E8CA1D2"
+				}
+				{
+					type: "item"
+					item: { id: "silentgear:azure_silver_ingot", count: 1 }
+					count: 4
+					id: "54C23571828CA74A"
+				}
+			]
+			dependencies: [ "6AFAB431354D1207" ]
+		}
+		{
+			id: "4E39CE9A67A030AA"
+			icon: { id: "silentgear:chestplate_blueprint" }
+			x: 22.5d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "silentgear:chestplate_blueprint", count: 1 }
+					count: 1
+					id: "47D41E391A5207CF"
+				}
+				{
+					type: "item"
+					item: { id: "silentgear:coating_blueprint", count: 1 }
+					count: 1
+					id: "3F2463763958E05D"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 310, id: "23BA0CA94BEF697B" }
+				{
+					type: "item"
+					item: { id: "silentgear:lining_blueprint", count: 1 }
+					count: 1
+					id: "4BBFF981ECCDF1C0"
+				}
+				{
+					type: "item"
+					item: { id: "silentgear:azure_repair_kit", count: 1 }
+					count: 1
+					id: "5ABC43AFE554B219"
+				}
+			]
+			dependencies: [ "5E381068C9296A0E" ]
+		}
+		{
+			id: "11FB87E3FCE25F9E"
+			icon: { id: "silentgear:elytra_blueprint" }
+			x: 25.0d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "silentgear:elytra_blueprint", count: 1 }
+					count: 1
+					id: "704E7919AE380F18"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 370, id: "155CBE8DA7A3ADC1" }
+				{
+					type: "item"
+					item: { id: "silentgear:tyrian_steel_ingot", count: 1 }
+					count: 4
+					id: "576C96736542D6B6"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:phantom_membrane", count: 1 }
+					count: 8
+					id: "3468926A80ED8C39"
+				}
+			]
+			dependencies: [ "4E39CE9A67A030AA" ]
+		}
+		{
+			id: "413714CF6298D77E"
+			icon: { id: "immersive_armors:warrior_chestplate" }
+			x: 2.5d
+			y: 5.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "immersive_armors:warrior_chestplate", count: 1 }
+					count: 1
+					id: "212C1D72DC40C956"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 55, id: "6675F79192F1140A" }
+				{
+					type: "item"
+					item: { id: "immersive_armors:warrior_helmet", count: 1 }
+					count: 1
+					id: "24E15628F7B0F517"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:iron_ingot", count: 1 }
+					count: 8
+					id: "3C3B4655886F3A59"
+				}
+			]
+			dependencies: [ "23B1A9A8BBC6F129" ]
+		}
+		{
+			id: "10582774FA4583B3"
+			icon: { id: "immersive_armors:heavy_chestplate" }
+			x: 5.0d
+			y: 5.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "immersive_armors:heavy_chestplate", count: 1 }
+					count: 1
+					id: "561C65C5244F8B41"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 90, id: "519EBB4A4C4A413B" }
+				{
+					type: "item"
+					item: { id: "l2weaponry:diamond_round_shield", count: 1 }
+					count: 1
+					id: "65FC036DCCB1093F"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:iron_block", count: 1 }
+					count: 2
+					id: "3C938F0C2D8CB010"
+				}
+			]
+			dependencies: [ "413714CF6298D77E" ]
+		}
+		{
+			id: "4F89833630141E5C"
+			icon: { id: "immersive_armors:steampunk_chestplate" }
+			x: 7.5d
+			y: 5.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "immersive_armors:steampunk_chestplate", count: 1 }
+					count: 1
+					id: "53D216AF9F7F3B7E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 135, id: "6D2C2AB5FF67BDBA" }
+				{
+					type: "item"
+					item: { id: "immersive_armors:prismarine_boots", count: 1 }
+					count: 1
+					id: "6F6564774B2CD1AB"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:gold_ingot", count: 1 }
+					count: 8
+					id: "3E6466DEA6A124A9"
+				}
+			]
+			dependencies: [ "10582774FA4583B3" ]
+		}
+		{
+			id: "1937FEEC3057DD98"
+			icon: { id: "immersive_armors:divine_chestplate" }
+			x: 10.0d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "immersive_armors:divine_chestplate", count: 1 }
+					count: 1
+					id: "5EEB28D4BB8F5791"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 190, id: "64E99E492F02168D" }
+				{
+					type: "item"
+					item: { id: "immersive_armors:wither_helmet", count: 1 }
+					count: 1
+					id: "1514082BE1352BBD"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 3
+					id: "3771D36465DF7CD6"
+				}
+			]
+			dependencies: [ "4F89833630141E5C" ]
+		}
+		{
+			id: "552A22CF6ADFB8D9"
+			icon: { id: "l2weaponry:netherite_plate_shield" }
+			x: 12.5d
+			y: 5.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "l2weaponry:netherite_plate_shield", count: 1 }
+					count: 1
+					id: "16487DDA0009303C"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 250, id: "1D6C4FCB13E91D33" }
+				{
+					type: "item"
+					item: { id: "silentgear:shield_blueprint", count: 1 }
+					count: 1
+					id: "7556C2A9B9056531"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:netherite_scrap", count: 1 }
+					count: 2
+					id: "239335508092AE25"
+				}
+			]
+			dependencies: [ "1937FEEC3057DD98" ]
+		}
+		{
+			id: "134B5F5900DEEAC9"
+			icon: { id: "cataclysm:bulwark_of_the_flame" }
+			x: 15.0d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "cataclysm:bulwark_of_the_flame", count: 1 }
+					count: 1
+					id: "64ED93A8F58490A3"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 380, id: "2DBFF6330A3C3A45" }
+				{
+					type: "item"
+					item: { id: "cataclysm:ignitium_ingot", count: 1 }
+					count: 2
+					id: "1B8416E8F1E83700"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:enchanted_golden_apple", count: 1 }
+					count: 1
+					id: "15D653E5554FF150"
+				}
+			]
+			dependencies: [ "552A22CF6ADFB8D9" ]
+		}
+	]
+}

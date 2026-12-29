@@ -1,18 +1,18 @@
 {
 	id: "2D0E6AEF29DB6F18"
 	filename: "guide_fusion"
-	group: ""
+	group: "186030DF3A070411"
 	icon: { id: "draconicevolution:crafting_core" }
-	autofocus_id: "58533A4896A02623"
+	autofocus_id: "3A4861ED76B711D3"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 14
+	order_index: 20
 	quest_links: [
 		{
 			id: "5F556C6880D3DF5A"
 			linked_quest: "27A888C397DF9193"
-			x: 0.0d
-			y: -2.5d
+			x: -3.0d
+			y: 0.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -20,212 +20,1423 @@
 	]
 	quests: [
 		{
-			id: "58533A4896A02623"
+			id: "3A4861ED76B711D3"
 			icon: { id: "draconicevolution:draconium_ingot" }
 			x: 0.0d
 			y: 0.0d
 			shape: "hexagon"
-			size: 1.0d
+			size: 1.35d
 			tasks: [
 				{
 					type: "item"
+					item: { id: "draconicevolution:draconium_dust", count: 1 }
+					count: 8
+					id: "54F5483941C7AF6A"
+				}
+				{
+					type: "item"
 					item: { id: "draconicevolution:draconium_ingot", count: 1 }
-					count: 1
-					id: "34E29547E57CC20E"
+					count: 8
+					id: "65CEBC18D0E0D9D4"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 10, id: "7CACD6E93BA41C9D" }
+				{ type: "xp", xp: 100, id: "713166E36E7D7B44" }
 				{
 					type: "item"
-					item: { id: "minecraft:gold_ingot", count: 1 }
-					count: 2
-					id: "5015EDD74EB7DC08"
+					item: { id: "draconicevolution:draconium_ingot", count: 1 }
+					count: 8
+					id: "683BDD0D12EA60FD"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:diamond", count: 1 }
+					count: 4
+					id: "5EBA1CCAD36A0C67"
 				}
 			]
 			dependencies: [ "27A888C397DF9193" ]
 		}
 		{
-			id: "57D5BA3A912C808B"
+			id: "54C5C23360F0C565"
 			icon: { id: "draconicevolution:draconium_core" }
 			x: 2.5d
 			y: 0.0d
-			shape: "circle"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
 					type: "item"
 					item: { id: "draconicevolution:draconium_core", count: 1 }
-					count: 1
-					id: "1A86FA1CDF28290E"
+					count: 4
+					id: "53D5B28A5C1CDFB3"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 10, id: "2BD93F6A8962E875" }
+				{ type: "xp", xp: 130, id: "74EF97E32AE1E8B7" }
 				{
 					type: "item"
-					item: { id: "minecraft:redstone", count: 1 }
-					count: 8
-					id: "23481B5F2DA6248A"
+					item: { id: "draconicevolution:draconium_core", count: 1 }
+					count: 2
+					id: "466750F76C041E05"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:gold_block", count: 1 }
+					count: 2
+					id: "5E466C2F14B23C99"
 				}
 			]
-			dependencies: [ "58533A4896A02623" ]
+			dependencies: [ "3A4861ED76B711D3" ]
 		}
 		{
-			id: "6E80A4BD4E681B6F"
+			id: "127040F88FCE3858"
 			icon: { id: "draconicevolution:wyvern_core" }
 			x: 5.0d
 			y: 0.0d
-			shape: "circle"
-			size: 1.0d
+			shape: "hexagon"
+			size: 1.2d
 			tasks: [
 				{
 					type: "item"
 					item: { id: "draconicevolution:wyvern_core", count: 1 }
 					count: 1
-					id: "654446E342781783"
+					id: "7950B13E88D5628F"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 10, id: "2E66FA2E84E58F7F" }
+				{ type: "xp", xp: 220, id: "50596E6AED32566E" }
 				{
 					type: "item"
-					item: { id: "minecraft:ender_pearl", count: 1 }
+					item: { id: "draconicevolution:draconium_block", count: 1 }
 					count: 2
-					id: "6322630429A03659"
+					id: "469D30AE1D9C4141"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:nether_star", count: 1 }
+					count: 1
+					id: "1BC18A068E265868"
 				}
 			]
-			dependencies: [ "57D5BA3A912C808B" ]
+			dependencies: [ "54C5C23360F0C565" ]
 		}
 		{
-			id: "4D608B987BA4CACE"
+			id: "4DB592AB16645F33"
 			icon: { id: "draconicevolution:crafting_core" }
 			x: 7.5d
 			y: 0.0d
-			shape: "circle"
-			size: 1.0d
+			shape: "hexagon"
+			size: 1.2d
 			tasks: [
 				{
 					type: "item"
 					item: { id: "draconicevolution:crafting_core", count: 1 }
 					count: 1
-					id: "4C0F14245FCEC534"
+					id: "2294A652B8C6CC99"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 10, id: "29A0FB256D845BBD" }
+				{ type: "xp", xp: 260, id: "5BCFA623152BD111" }
 				{
 					type: "item"
-					item: { id: "minecraft:gold_ingot", count: 1 }
-					count: 2
-					id: "79F2B776F3025F0C"
+					item: { id: "draconicevolution:draconium_core", count: 1 }
+					count: 4
+					id: "72E8D31DC5463A3B"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:diamond_block", count: 1 }
+					count: 1
+					id: "17FD980719DFBBC5"
 				}
 			]
-			dependencies: [ "6E80A4BD4E681B6F" ]
+			dependencies: [ "127040F88FCE3858" ]
 		}
 		{
-			id: "7AF10CACEA34C44F"
+			id: "643E87523FAC429D"
 			icon: { id: "draconicevolution:basic_crafting_injector" }
-			x: 7.5d
-			y: 2.5d
-			shape: "circle"
+			x: 10.0d
+			y: 0.0d
+			shape: "gear"
 			size: 1.0d
 			tasks: [
 				{
 					type: "item"
 					item: { id: "draconicevolution:basic_crafting_injector", count: 1 }
-					count: 1
-					id: "43B4EE85F712B44F"
+					count: 8
+					id: "7001614F2341B9C3"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 15, id: "38CF20E68C34E385" }
+				{ type: "xp", xp: 210, id: "5A8BA8D58E1EBC50" }
 				{
 					type: "item"
-					item: { id: "minecraft:redstone", count: 1 }
-					count: 8
-					id: "1D001907DCD9461B"
+					item: { id: "draconicevolution:basic_crafting_injector", count: 1 }
+					count: 2
+					id: "3FC3E8E7F7124493"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:iron_block", count: 1 }
+					count: 4
+					id: "7CBEBAFFE1B2B49A"
 				}
 			]
-			dependencies: [ "4D608B987BA4CACE" ]
+			dependencies: [ "4DB592AB16645F33" ]
 		}
 		{
-			id: "78B96B1965D7A17B"
+			id: "203712962E16871C"
 			icon: { id: "draconicevolution:wyvern_crafting_injector" }
-			x: 5.0d
-			y: 2.5d
-			shape: "circle"
+			x: 12.5d
+			y: 0.0d
+			shape: "gear"
 			size: 1.0d
 			tasks: [
 				{
 					type: "item"
 					item: { id: "draconicevolution:wyvern_crafting_injector", count: 1 }
-					count: 1
-					id: "2E93C329538141F9"
+					count: 8
+					id: "44D38A9B8D178EAE"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 15, id: "1A3EE7B399995A39" }
+				{ type: "xp", xp: 280, id: "354ED6BB3062520F" }
 				{
 					type: "item"
-					item: { id: "minecraft:ender_pearl", count: 1 }
+					item: { id: "draconicevolution:wyvern_core", count: 1 }
+					count: 1
+					id: "6287D6EA94214190"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:draconium_block", count: 1 }
 					count: 2
-					id: "60752D5ED658988C"
+					id: "290E1E524C9CE8F9"
 				}
 			]
-			dependencies: [ "7AF10CACEA34C44F" ]
+			dependencies: [ "643E87523FAC429D" ]
 		}
 		{
-			id: "66387D2ACBA03C8C"
+			id: "5A7ED3A4DDA6B3A4"
 			icon: { id: "draconicevolution:awakened_draconium_block" }
-			x: 2.5d
-			y: 2.5d
-			shape: "circle"
+			x: 15.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "draconicevolution:dragon_heart", count: 1 }
+					count: 1
+					id: "3B363E014F7F890B"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:awakened_draconium_block", count: 1 }
+					count: 4
+					id: "7610E135C4835A1E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 340, id: "6349152EAEEA345A" }
+				{
+					type: "item"
+					item: { id: "draconicevolution:awakened_draconium_ingot", count: 1 }
+					count: 8
+					id: "1073826982BD6D6B"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:end_crystal", count: 1 }
+					count: 4
+					id: "5371B31C09CE3E92"
+				}
+			]
+			dependencies: [ "203712962E16871C" ]
+		}
+		{
+			id: "5EEC4E12B05B8408"
+			icon: { id: "draconicevolution:awakened_core" }
+			x: 17.5d
+			y: 0.0d
+			shape: "diamond"
 			size: 1.0d
 			tasks: [
 				{
 					type: "item"
-					item: { id: "draconicevolution:awakened_draconium_block", count: 1 }
+					item: { id: "draconicevolution:awakened_core", count: 1 }
 					count: 1
-					id: "21031AD4FC521E18"
+					id: "273FCA70DBA63EB1"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 15, id: "1E40B18C40DE0433" }
+				{ type: "xp", xp: 360, id: "4648385B609E0746" }
 				{
 					type: "item"
-					item: { id: "minecraft:gold_ingot", count: 1 }
+					item: { id: "draconicevolution:awakened_core", count: 1 }
+					count: 1
+					id: "1C0EEF38CEA346FB"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:wyvern_core", count: 1 }
 					count: 2
-					id: "3C7766EF903B63B2"
+					id: "771FAF47941D2A9B"
 				}
 			]
-			dependencies: [ "78B96B1965D7A17B" ]
+			dependencies: [ "5A7ED3A4DDA6B3A4" ]
 		}
 		{
-			id: "41C75AF4370C8F7C"
+			id: "4D55CDB23B36F460"
 			icon: { id: "draconicevolution:awakened_crafting_injector" }
-			x: 0.0d
-			y: 2.5d
-			shape: "hexagon"
+			x: 20.0d
+			y: 0.0d
+			shape: "gear"
 			size: 1.0d
 			tasks: [
 				{
 					type: "item"
 					item: { id: "draconicevolution:awakened_crafting_injector", count: 1 }
-					count: 1
-					id: "3AAFDD4637E35E1C"
+					count: 8
+					id: "284E3E5DE2B3435E"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 80, id: "11B24D9639072EBE" }
+				{ type: "xp", xp: 400, id: "7975F7DB39B67E02" }
+				{
+					type: "item"
+					item: { id: "draconicevolution:awakened_draconium_block", count: 1 }
+					count: 1
+					id: "1A84B45DD1F92384"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:nether_star", count: 1 }
+					count: 2
+					id: "6E157E4AC242AE28"
+				}
+			]
+			dependencies: [ "5EEC4E12B05B8408" ]
+		}
+		{
+			id: "6939D6F4EB886E61"
+			icon: { id: "draconicevolution:chaos_shard" }
+			x: 22.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "draconicevolution:chaos_shard", count: 1 }
+					count: 1
+					id: "1B53506783B37392"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:chaotic_core", count: 1 }
+					count: 1
+					id: "1F77D68EC4696FC7"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 480, id: "73DB5B66B947F38C" }
+				{
+					type: "item"
+					item: { id: "draconicevolution:chaos_shard", count: 1 }
+					count: 2
+					id: "490DB6791B0287C9"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:awakened_core", count: 1 }
+					count: 2
+					id: "70E9F8E9F0D46CB7"
+				}
+			]
+			dependencies: [ "4D55CDB23B36F460" ]
+		}
+		{
+			id: "14C8736C6C9E9635"
+			icon: { id: "draconicevolution:chaotic_crafting_injector" }
+			x: 25.0d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "draconicevolution:chaotic_crafting_injector", count: 1 }
+					count: 4
+					id: "3A1F7D7DB81FAB43"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 500, id: "51C2DB5D9D23BD11" }
+				{
+					type: "item"
+					item: { id: "draconicevolution:chaotic_core", count: 1 }
+					count: 1
+					id: "5DD066E7C93FC1FB"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:chaotic_capacitor", count: 1 }
+					count: 1
+					id: "2DA3151A1CB7FEFF"
+				}
+			]
+			dependencies: [ "6939D6F4EB886E61" ]
+		}
+		{
+			id: "667BD98028FA806F"
+			icon: { id: "draconicevolution:disenchanter" }
+			x: 2.5d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "draconicevolution:disenchanter", count: 1 }
+					count: 1
+					id: "290F6EAE24309528"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 135, id: "327F4BDFBB809D47" }
+				{
+					type: "item"
+					item: { id: "minecraft:book", count: 1 }
+					count: 16
+					id: "37DC8131A0F39F15"
+				}
 				{
 					type: "item"
 					item: { id: "minecraft:experience_bottle", count: 1 }
-					count: 4
-					id: "4A25D022F8884C94"
+					count: 16
+					id: "2ED4499AF8D4A7AB"
 				}
 			]
-			dependencies: [ "66387D2ACBA03C8C" ]
+			dependencies: [ "54C5C23360F0C565" ]
+		}
+		{
+			id: "376DC274FB8491CD"
+			icon: { id: "draconicevolution:energy_transfuser" }
+			x: 5.0d
+			y: -2.5d
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "draconicevolution:advanced_dislocator", count: 1 }
+					count: 1
+					id: "1FFEDAE5AA7EE971"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:energy_transfuser", count: 1 }
+					count: 1
+					id: "1820ED321098F485"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 180, id: "1B18F5D5957C615D" }
+				{
+					type: "item"
+					item: { id: "minecraft:ender_pearl", count: 1 }
+					count: 16
+					id: "169CB3F03232BC87"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:dislocator_pedestal", count: 1 }
+					count: 1
+					id: "27008974CBCA1485"
+				}
+			]
+			dependencies: [ "667BD98028FA806F", "127040F88FCE3858" ]
+		}
+		{
+			id: "5BC77859087132DF"
+			icon: { id: "draconicevolution:energy_core_stabilizer" }
+			x: 7.5d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "draconicevolution:energy_pylon", count: 1 }
+					count: 2
+					id: "1C15F897078211D0"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:energy_core_stabilizer", count: 1 }
+					count: 4
+					id: "30BD93ED50FA5DB7"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 210, id: "2E9B83C188BD5CA4" }
+				{
+					type: "item"
+					item: { id: "minecraft:redstone_block", count: 1 }
+					count: 16
+					id: "6ACB9D1602D6B72C"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:draconium_block", count: 1 }
+					count: 2
+					id: "4006601D4539D367"
+				}
+			]
+			dependencies: [ "376DC274FB8491CD" ]
+		}
+		{
+			id: "7CEAD30807C0FAFD"
+			icon: { id: "draconicevolution:energy_core" }
+			x: 10.0d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "draconicevolution:energy_core", count: 1 }
+					count: 1
+					id: "3A529C158DFE190C"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 260, id: "6CC8BF85DAA80745" }
+				{
+					type: "item"
+					item: { id: "draconicevolution:draconium_block", count: 1 }
+					count: 4
+					id: "71EF8845F2941889"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:redstone_block", count: 1 }
+					count: 8
+					id: "11ECDD53C21789A9"
+				}
+			]
+			dependencies: [ "5BC77859087132DF" ]
+		}
+		{
+			id: "1A3D0C190F4023CA"
+			icon: { id: "draconicevolution:flux_gate" }
+			x: 12.5d
+			y: -2.5d
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "draconicevolution:flux_gate", count: 1 }
+					count: 2
+					id: "469B8797004B4389"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 195, id: "47970195A9B6D1A8" }
+				{
+					type: "item"
+					item: { id: "draconicevolution:potentiometer", count: 1 }
+					count: 1
+					id: "6B3CA0E2E098187B"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:comparator", count: 1 }
+					count: 4
+					id: "6BCC05AE3B8DAED8"
+				}
+			]
+			dependencies: [ "7CEAD30807C0FAFD" ]
+		}
+		{
+			id: "52F750A3F8041CE9"
+			icon: { id: "draconicevolution:grinder" }
+			x: 15.0d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "draconicevolution:infused_obsidian", count: 1 }
+					count: 8
+					id: "1BCDC826BA8055BA"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:grinder", count: 1 }
+					count: 1
+					id: "72F40BB511F886D4"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 250, id: "530DB44322B238E3" }
+				{
+					type: "item"
+					item: { id: "draconicevolution:infused_obsidian", count: 1 }
+					count: 16
+					id: "2C3915DFF7EE376E"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:advanced_magnet", count: 1 }
+					count: 1
+					id: "496F180FB4569986"
+				}
+			]
+			dependencies: [ "1A3D0C190F4023CA", "5A7ED3A4DDA6B3A4" ]
+		}
+		{
+			id: "157E85B8ED5C45BB"
+			icon: { id: "draconicevolution:reactor_stabilizer" }
+			x: 17.5d
+			y: -2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "draconicevolution:reactor_stabilizer", count: 1 }
+					count: 4
+					id: "644E0D3EA2B7ABFF"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:reactor_injector", count: 1 }
+					count: 1
+					id: "19B28FB623BBB122"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 370, id: "4D44A03DA82B3149" }
+				{
+					type: "item"
+					item: { id: "draconicevolution:flux_gate", count: 1 }
+					count: 2
+					id: "103E68AE6A13A67E"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:awakened_draconium_block", count: 1 }
+					count: 1
+					id: "7C2CB58C16037D4D"
+				}
+			]
+			dependencies: [ "52F750A3F8041CE9", "5EEC4E12B05B8408" ]
+		}
+		{
+			id: "3A7451B144435486"
+			icon: { id: "draconicevolution:crystal_binder" }
+			x: 7.5d
+			y: -5.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "draconicevolution:crystal_binder", count: 1 }
+					count: 1
+					id: "29184D416382CE94"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 140, id: "626A9E4E0C6E6A29" }
+				{
+					type: "item"
+					item: { id: "draconicevolution:draconium_ingot", count: 1 }
+					count: 8
+					id: "307A6B63DDF58E39"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:blaze_rod", count: 1 }
+					count: 4
+					id: "529E85736349A975"
+				}
+			]
+			dependencies: [ "5BC77859087132DF" ]
+		}
+		{
+			id: "5D54516F39DDDB4E"
+			icon: { id: "draconicevolution:basic_wireless_crystal" }
+			x: 10.0d
+			y: -5.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "draconicevolution:basic_io_crystal", count: 1 }
+					count: 1
+					id: "76212C6B22E5A2BD"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:basic_relay_crystal", count: 1 }
+					count: 1
+					id: "2231F20A6D689FB5"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:basic_wireless_crystal", count: 1 }
+					count: 1
+					id: "4AC92F40EA5B2D40"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 165, id: "70E2B3A458702FBF" }
+				{
+					type: "item"
+					item: { id: "draconicevolution:basic_wireless_crystal", count: 1 }
+					count: 2
+					id: "4BB0863F6482DFDB"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:basic_relay_crystal", count: 1 }
+					count: 2
+					id: "50091A06E64312CF"
+				}
+			]
+			dependencies: [ "3A7451B144435486" ]
+		}
+		{
+			id: "3B266507197042D7"
+			icon: { id: "draconicevolution:wyvern_wireless_crystal" }
+			x: 12.5d
+			y: -5.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "draconicevolution:wyvern_io_crystal", count: 1 }
+					count: 1
+					id: "1BC719EA0AD331DA"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:wyvern_wireless_crystal", count: 1 }
+					count: 1
+					id: "113D44A9F36AE61E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 225, id: "10249E20AA96C97D" }
+				{
+					type: "item"
+					item: { id: "draconicevolution:wyvern_relay_crystal", count: 1 }
+					count: 2
+					id: "74C0A0785730B6B5"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:draconium_core", count: 1 }
+					count: 4
+					id: "310EC600989F19EF"
+				}
+			]
+			dependencies: [ "5D54516F39DDDB4E" ]
+		}
+		{
+			id: "137691877AC43351"
+			icon: { id: "draconicevolution:draconic_wireless_crystal" }
+			x: 15.0d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "draconicevolution:draconic_io_crystal", count: 1 }
+					count: 1
+					id: "459FB8ADF049C334"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:draconic_wireless_crystal", count: 1 }
+					count: 1
+					id: "2EF6890922CA81C0"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 310, id: "1FC437438BA08078" }
+				{
+					type: "item"
+					item: { id: "draconicevolution:draconic_relay_crystal", count: 1 }
+					count: 2
+					id: "37C1B6F26CB59AA6"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:awakened_draconium_ingot", count: 1 }
+					count: 4
+					id: "3038A47AA5608024"
+				}
+			]
+			dependencies: [ "3B266507197042D7" ]
+		}
+		{
+			id: "3F5D6906EBFCD0FA"
+			icon: { id: "draconicevolution:reactor_core" }
+			x: 17.5d
+			y: -5.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "draconicevolution:reactor_core", count: 1 }
+					count: 1
+					id: "371C365906C4691B"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 450, id: "2AB90B0AF80C0E15" }
+				{
+					type: "item"
+					item: { id: "draconicevolution:awakened_draconium_block", count: 1 }
+					count: 2
+					id: "6EB223D5961EE2DB"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:chaotic_energy_core", count: 1 }
+					count: 1
+					id: "65E69D2719B90220"
+				}
+			]
+			dependencies: [ "157E85B8ED5C45BB" ]
+		}
+		{
+			id: "1917322EB09D8E9F"
+			icon: { id: "draconicevolution:celestial_manipulator" }
+			x: 20.0d
+			y: -5.0d
+			shape: "pentagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "draconicevolution:celestial_manipulator", count: 1 }
+					count: 1
+					id: "106B257EEB4DF351"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 320, id: "118DC3BCF0EB56BA" }
+				{
+					type: "item"
+					item: { id: "draconicevolution:rain_sensor", count: 1 }
+					count: 1
+					id: "18B0EABDD4D3D7FF"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:awakened_draconium_ingot", count: 1 }
+					count: 6
+					id: "32449C5D52C822E4"
+				}
+			]
+			dependencies: [ "3F5D6906EBFCD0FA" ]
+		}
+		{
+			id: "1830E39304C4CAE8"
+			icon: { id: "draconicevolution:wyvern_capacitor" }
+			x: 5.0d
+			y: 2.5d
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "draconicevolution:wyvern_energy_core", count: 1 }
+					count: 1
+					id: "160E440F470F80F3"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:wyvern_capacitor", count: 1 }
+					count: 1
+					id: "70ACA7B2AC88BB0B"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 190, id: "6365869278995053" }
+				{
+					type: "item"
+					item: { id: "draconicevolution:wyvern_energy_core", count: 1 }
+					count: 1
+					id: "5A0CBCFB75D2AD47"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:draconium_core", count: 1 }
+					count: 4
+					id: "3D313902C0A6A3A6"
+				}
+			]
+			dependencies: [ "127040F88FCE3858" ]
+		}
+		{
+			id: "26438D383B9EFB99"
+			icon: { id: "draconicevolution:wyvern_chestpiece" }
+			x: 7.5d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "draconicevolution:wyvern_chestpiece", count: 1 }
+					count: 1
+					id: "42D7AB0976F45A4A"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 240, id: "496554E5DFC41CA9" }
+				{
+					type: "item"
+					item: { id: "draconicevolution:module_core", count: 1 }
+					count: 4
+					id: "44F2D57DA05BE3D0"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:draconium_ingot", count: 1 }
+					count: 16
+					id: "6753673199B5B213"
+				}
+			]
+			dependencies: [ "1830E39304C4CAE8" ]
+		}
+		{
+			id: "4D47B1D1077D26CC"
+			icon: { id: "draconicevolution:wyvern_bow" }
+			x: 10.0d
+			y: 2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "draconicevolution:wyvern_sword", count: 1 }
+					count: 1
+					id: "6FF3E14C25DB9C4B"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:wyvern_bow", count: 1 }
+					count: 1
+					id: "420FFFC90DAD6F9A"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 260, id: "514BD05E6B822C67" }
+				{
+					type: "item"
+					item: { id: "draconicevolution:item_wyvern_proj_damage", count: 1 }
+					count: 1
+					id: "49399D693DB868B3"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:item_wyvern_proj_velocity", count: 1 }
+					count: 1
+					id: "4E211F6D9C971206"
+				}
+			]
+			dependencies: [ "26438D383B9EFB99" ]
+		}
+		{
+			id: "197EED0DA2E07A5C"
+			icon: { id: "draconicevolution:wyvern_pickaxe" }
+			x: 12.5d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "draconicevolution:wyvern_pickaxe", count: 1 }
+					count: 1
+					id: "37DB7C9A33DE3AB7"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 240, id: "1A8E829E8CD3420A" }
+				{
+					type: "item"
+					item: { id: "draconicevolution:item_wyvern_mining_stability", count: 1 }
+					count: 1
+					id: "509CB64FBFCC9365"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:item_wyvern_junk_filter", count: 1 }
+					count: 1
+					id: "13AF1737A25BD79D"
+				}
+			]
+			dependencies: [ "4D47B1D1077D26CC" ]
+		}
+		{
+			id: "48EE17F8A62DE6FF"
+			icon: { id: "draconicevolution:draconic_capacitor" }
+			x: 15.0d
+			y: 2.5d
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "draconicevolution:draconic_energy_core", count: 1 }
+					count: 1
+					id: "2C7E0292C77F1965"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:draconic_capacitor", count: 1 }
+					count: 1
+					id: "4F13B12BF613119D"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 310, id: "6EAA4D3619DC2A13" }
+				{
+					type: "item"
+					item: { id: "draconicevolution:item_draconic_energy", count: 1 }
+					count: 1
+					id: "1B4A333B5F05287A"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:awakened_draconium_ingot", count: 1 }
+					count: 6
+					id: "1769CBB1B07A484D"
+				}
+			]
+			dependencies: [ "197EED0DA2E07A5C", "5A7ED3A4DDA6B3A4" ]
+		}
+		{
+			id: "797F2189D339F38C"
+			icon: { id: "draconicevolution:draconic_chestpiece" }
+			x: 17.5d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "draconicevolution:draconic_chestpiece", count: 1 }
+					count: 1
+					id: "41D57C087D6BD186"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 380, id: "691DBB2C1A0246EE" }
+				{
+					type: "item"
+					item: {
+						id: "draconicevolution:item_draconic_large_shield_capacity"
+						count: 1
+					}
+					count: 1
+					id: "1C6D7CDEBD037927"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:item_draconic_shield_recovery", count: 1 }
+					count: 1
+					id: "50BB4E95275BC24B"
+				}
+			]
+			dependencies: [ "48EE17F8A62DE6FF", "5EEC4E12B05B8408" ]
+		}
+		{
+			id: "75CB71398D9D601D"
+			icon: { id: "draconicevolution:draconic_staff" }
+			x: 20.0d
+			y: 2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "draconicevolution:draconic_staff", count: 1 }
+					count: 1
+					id: "22485D7F178B5BCB"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:draconic_bow", count: 1 }
+					count: 1
+					id: "74AD63730170F228"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 420, id: "744DC9899C5E1572" }
+				{
+					type: "item"
+					item: { id: "draconicevolution:item_draconic_proj_anti_immune", count: 1 }
+					count: 1
+					id: "59B96F44134B4536"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:item_draconic_proj_damage", count: 1 }
+					count: 1
+					id: "5721AA5C9DB5527B"
+				}
+			]
+			dependencies: [ "797F2189D339F38C" ]
+		}
+		{
+			id: "2429C9EB3CF06043"
+			icon: { id: "draconicevolution:chaotic_staff" }
+			x: 22.5d
+			y: 2.5d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "draconicevolution:chaotic_chestpiece", count: 1 }
+					count: 1
+					id: "36230B5A322B6BA7"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:chaotic_staff", count: 1 }
+					count: 1
+					id: "61328AB02E3FEE57"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:chaotic_bow", count: 1 }
+					count: 1
+					id: "2B87578620179AF4"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 500, id: "350356ED860CB785" }
+				{
+					type: "item"
+					item: { id: "draconicevolution:item_chaotic_flight", count: 1 }
+					count: 1
+					id: "5AB846065352700E"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:item_chaotic_damage", count: 1 }
+					count: 1
+					id: "2FA1D0E904C01BF8"
+				}
+			]
+			dependencies: [ "75CB71398D9D601D", "6939D6F4EB886E61" ]
+		}
+		{
+			id: "329F9894B9C158CE"
+			icon: { id: "draconicevolution:item_wyvern_energy" }
+			x: 7.5d
+			y: 5.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "draconicevolution:module_core", count: 1 }
+					count: 4
+					id: "192BF58835768616"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:item_wyvern_energy", count: 1 }
+					count: 1
+					id: "1352BD63CF76D5AD"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 175, id: "1BCD685486E415F0" }
+				{
+					type: "item"
+					item: { id: "draconicevolution:module_core", count: 1 }
+					count: 4
+					id: "109C38F639965F99"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:item_draconium_energy", count: 1 }
+					count: 2
+					id: "52B20B4213324D74"
+				}
+			]
+			dependencies: [ "26438D383B9EFB99" ]
+		}
+		{
+			id: "3490159F986176D9"
+			icon: { id: "draconicevolution:item_wyvern_shield_capacity" }
+			x: 10.0d
+			y: 5.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "draconicevolution:item_wyvern_shield_capacity", count: 1 }
+					count: 1
+					id: "615F38F6B14394EA"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:item_wyvern_shield_recovery", count: 1 }
+					count: 1
+					id: "27F15C86B72A5A5A"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:item_wyvern_shield_control", count: 1 }
+					count: 1
+					id: "6B5B7CA804E149DA"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 220, id: "532FB95A3ADCCA62" }
+				{
+					type: "item"
+					item: {
+						id: "draconicevolution:item_wyvern_large_shield_capacity"
+						count: 1
+					}
+					count: 1
+					id: "1DEF23E569323EBC"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:wyvern_core", count: 1 }
+					count: 1
+					id: "1E918A69A2DB5E7C"
+				}
+			]
+			dependencies: [ "329F9894B9C158CE" ]
+		}
+		{
+			id: "2BEC96C9485DECE4"
+			icon: { id: "draconicevolution:item_wyvern_flight" }
+			x: 12.5d
+			y: 5.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "draconicevolution:item_wyvern_flight", count: 1 }
+					count: 1
+					id: "213679205F1411EB"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:item_wyvern_speed", count: 1 }
+					count: 1
+					id: "1FAA7524F688C5C9"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:item_wyvern_jump", count: 1 }
+					count: 1
+					id: "7683F9E86E0EC349"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:item_wyvern_night_vision", count: 1 }
+					count: 1
+					id: "24535FAB09223058"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 240, id: "3B5B55CFC75B9834" }
+				{
+					type: "item"
+					item: { id: "draconicevolution:item_wyvern_hill_step", count: 1 }
+					count: 1
+					id: "64564824996BE024"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:item_wyvern_auto_feed", count: 1 }
+					count: 1
+					id: "6317D3AF661CEB7F"
+				}
+			]
+			dependencies: [ "3490159F986176D9" ]
+		}
+		{
+			id: "406BC4C28C74C54B"
+			icon: { id: "draconicevolution:item_wyvern_aoe" }
+			x: 15.0d
+			y: 5.0d
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "draconicevolution:item_wyvern_damage", count: 1 }
+					count: 1
+					id: "3B1E4AFA9867B9F5"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:item_wyvern_aoe", count: 1 }
+					count: 1
+					id: "1B28F6BCA5594247"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 250, id: "5BC8132F7FDCD75A" }
+				{
+					type: "item"
+					item: { id: "draconicevolution:item_wyvern_ender_collection", count: 1 }
+					count: 1
+					id: "1CB9BADCC1E0DF87"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:item_wyvern_undying", count: 1 }
+					count: 1
+					id: "4EC795C7C061FF44"
+				}
+			]
+			dependencies: [ "2BEC96C9485DECE4" ]
+		}
+		{
+			id: "19BC931E52A6712F"
+			icon: { id: "draconicevolution:item_draconic_undying" }
+			x: 17.5d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "draconicevolution:item_draconic_flight", count: 1 }
+					count: 1
+					id: "41FBFE958DA30785"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:item_draconic_undying", count: 1 }
+					count: 1
+					id: "5ED61F878AF5E0CC"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 360, id: "1680011F0B0BB2AC" }
+				{
+					type: "item"
+					item: { id: "draconicevolution:item_draconic_speed", count: 1 }
+					count: 1
+					id: "21170500ADBCF10E"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:item_draconic_auto_feed", count: 1 }
+					count: 1
+					id: "4DCE12E9C6F1E3E3"
+				}
+			]
+			dependencies: [ "406BC4C28C74C54B", "797F2189D339F38C" ]
+		}
+		{
+			id: "1CA6A72FBFD5843B"
+			icon: { id: "draconicevolution:item_draconic_aoe" }
+			x: 20.0d
+			y: 5.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "draconicevolution:item_draconic_damage", count: 1 }
+					count: 1
+					id: "12BEA2854C2EE2E6"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:item_draconic_aoe", count: 1 }
+					count: 1
+					id: "3AE6B3C01D873F9B"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 390, id: "15ED0061A7264DBE" }
+				{
+					type: "item"
+					item: { id: "draconicevolution:item_draconic_shield_control", count: 1 }
+					count: 1
+					id: "1AFE28BF09AD13D1"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:item_draconic_energy_link", count: 1 }
+					count: 1
+					id: "2BDEC0956E683631"
+				}
+			]
+			dependencies: [ "19BC931E52A6712F", "75CB71398D9D601D" ]
+		}
+		{
+			id: "3C8C6C1C591D78B6"
+			icon: { id: "draconicevolution:item_chaotic_undying" }
+			x: 22.5d
+			y: 5.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "draconicevolution:item_chaotic_undying", count: 1 }
+					count: 1
+					id: "4073E0344147D101"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:item_chaotic_shield_recovery", count: 1 }
+					count: 1
+					id: "7A087A3B36628808"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 500, id: "42EC6B77921537E8" }
+				{
+					type: "item"
+					item: {
+						id: "draconicevolution:item_chaotic_large_shield_capacity"
+						count: 1
+					}
+					count: 1
+					id: "37BE579C90BA7381"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:item_chaotic_aoe", count: 1 }
+					count: 1
+					id: "2B54A754D766C0AC"
+				}
+			]
+			dependencies: [ "1CA6A72FBFD5843B", "2429C9EB3CF06043" ]
 		}
 	]
 }

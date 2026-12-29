@@ -1,0 +1,1303 @@
+{
+	id: "3D1A54A3C2FA5353"
+	filename: "guide_realms_t3"
+	group: "1A105E2CDCA4BF61"
+	icon: { id: "undergarden:catalyst" }
+	autofocus_id: "7FD7C7DB3F9650F8"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 16
+	quest_links: [
+		{
+			id: "35DA9E5590A31CFA"
+			linked_quest: "27A888C397DF9193"
+			x: -3.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "7FD7C7DB3F9650F8"
+			icon: { id: "undergarden:catalyst" }
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "undergarden:catalyst", count: 1 }
+					count: 1
+					id: "46A249A5E827C0B7"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 140, id: "42007DC7B195B1F9" }
+				{
+					type: "item"
+					item: { id: "undergarden:shard_torch", count: 1 }
+					count: 16
+					id: "3EA09ECBF78B199F"
+				}
+				{
+					type: "item"
+					item: { id: "undergarden:dweller_steak", count: 1 }
+					count: 8
+					id: "7C9DF345215AF9A7"
+				}
+			]
+			dependencies: [ "27A888C397DF9193" ]
+		}
+		{
+			id: "2507A379E70AF2F7"
+			icon: { id: "undergarden:cloggrum_ingot" }
+			x: 2.5d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "undergarden:cloggrum_ingot", count: 1 }
+					count: 1
+					id: "32AAAD25577270F4"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 90, id: "198BF263523EB9BF" }
+				{
+					type: "item"
+					item: { id: "minecraft:coal_block", count: 1 }
+					count: 4
+					id: "29CF7A6EDFFAADA2"
+				}
+				{
+					type: "item"
+					item: { id: "undergarden:roasted_underbeans", count: 1 }
+					count: 8
+					id: "1D29059910D4528B"
+				}
+			]
+			dependencies: [ "7FD7C7DB3F9650F8" ]
+		}
+		{
+			id: "22EB380D4019454E"
+			icon: { id: "undergarden:froststeel_ingot" }
+			x: 5.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "undergarden:froststeel_ingot", count: 1 }
+					count: 1
+					id: "21C49680D814977D"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 130, id: "2198F075E50E6E6B" }
+				{
+					type: "item"
+					item: { id: "minecraft:blue_ice", count: 1 }
+					count: 8
+					id: "1FAF76E1E5F1D2C9"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_carrot", count: 1 }
+					count: 12
+					id: "40885E00069E8A2E"
+				}
+			]
+			dependencies: [ "2507A379E70AF2F7" ]
+		}
+		{
+			id: "6B46528CFFDFD8B4"
+			icon: { id: "undergarden:utherium_crystal" }
+			x: 7.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "undergarden:utherium_crystal", count: 1 }
+					count: 1
+					id: "21A212DE7D5F22B6"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 160, id: "5F9EC3FDC6B4C020" }
+				{
+					type: "item"
+					item: { id: "minecraft:diamond", count: 1 }
+					count: 4
+					id: "143F2BD3AD6B5809"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 12
+					id: "5F1791D74C1D2FAF"
+				}
+			]
+			dependencies: [ "22EB380D4019454E" ]
+		}
+		{
+			id: "525F6E21BFE0A02A"
+			icon: { id: "undergarden:regalium_crystal" }
+			x: 10.0d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "undergarden:regalium_crystal", count: 1 }
+					count: 1
+					id: "30C1DF3CD0D0C7B3"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 110, id: "287502196322C9C8" }
+				{
+					type: "item"
+					item: { id: "minecraft:emerald", count: 1 }
+					count: 8
+					id: "684259521175CAA7"
+				}
+				{
+					type: "item"
+					item: { id: "undergarden:gloomgourd_pie", count: 1 }
+					count: 4
+					id: "4022F05C8C5C9557"
+				}
+			]
+			dependencies: [ "6B46528CFFDFD8B4" ]
+		}
+		{
+			id: "1B03CCEC36A48088"
+			icon: { id: "undergarden:forgotten_nugget" }
+			x: 12.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "undergarden:forgotten_nugget", count: 1 }
+					count: 1
+					id: "2B5913DB73104D03"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 210, id: "18503D4C9BF67709" }
+				{
+					type: "item"
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 3
+					id: "4F96EC518F3A132D"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 16
+					id: "4F46A07CFC970F8B"
+				}
+			]
+			dependencies: [ "525F6E21BFE0A02A" ]
+		}
+		{
+			id: "424122FF26250463"
+			icon: { id: "undergarden:forgotten_ingot" }
+			x: 15.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "undergarden:forgotten_ingot", count: 1 }
+					count: 1
+					id: "102B3504EBDBA4C2"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 240, id: "27164912B3A71417" }
+				{
+					type: "item"
+					item: { id: "minecraft:netherite_scrap", count: 1 }
+					count: 2
+					id: "443FCC3BE57B8DA6"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_dust", count: 1 }
+					count: 6
+					id: "5F3237B491D3FD44"
+				}
+			]
+			dependencies: [ "1B03CCEC36A48088" ]
+		}
+		{
+			id: "47C4F4B85EBF2055"
+			icon: { id: "undergarden:forgotten_battleaxe" }
+			x: 17.5d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "undergarden:forgotten_battleaxe", count: 1 }
+					count: 1
+					id: "171DCDCF633520D7"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 220, id: "4CF0D39ACACC4A92" }
+				{
+					type: "item"
+					item: { id: "minecraft:diamond", count: 1 }
+					count: 4
+					id: "7F1249E65092D1D8"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:lapis_lazuli", count: 1 }
+					count: 16
+					id: "7B3F6EF261FE7246"
+				}
+			]
+			dependencies: [ "424122FF26250463" ]
+		}
+		{
+			id: "60A4CFCA3491C01D"
+			icon: { id: "undergarden:slingshot" }
+			x: 20.0d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "undergarden:slingshot", count: 1 }
+					count: 1
+					id: "47171FBDDFFE8359"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 200, id: "65A1C75D081EE9FE" }
+				{
+					type: "item"
+					item: { id: "undergarden:goo_ball", count: 1 }
+					count: 16
+					id: "6B9348D7C8A85707"
+				}
+				{
+					type: "item"
+					item: { id: "undergarden:blisterbomb", count: 1 }
+					count: 8
+					id: "16A7A0C78659D792"
+				}
+			]
+			dependencies: [ "47C4F4B85EBF2055" ]
+		}
+		{
+			id: "71B8A74E29F7530A"
+			icon: { id: "undergarden:depthrock" }
+			x: 2.5d
+			y: -2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "undergarden:depthrock", count: 1 }
+					count: 1
+					id: "4323E395A525F91A"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 50, id: "2625C944A6E11418" }
+				{
+					type: "item"
+					item: { id: "undergarden:shiverstone", count: 1 }
+					count: 32
+					id: "3ECFFA2546A953F3"
+				}
+				{
+					type: "item"
+					item: { id: "undergarden:shard_torch", count: 1 }
+					count: 16
+					id: "46CC34668FF888AA"
+				}
+			]
+			dependencies: [ "2507A379E70AF2F7" ]
+		}
+		{
+			id: "7846913B821034AF"
+			icon: { id: "undergarden:virulent_mix_bucket" }
+			x: 5.0d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "undergarden:virulent_mix_bucket", count: 1 }
+					count: 1
+					id: "4D67D05FF1A830FC"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 100, id: "69B9D11C1548459B" }
+				{
+					type: "item"
+					item: { id: "minecraft:glass_bottle", count: 1 }
+					count: 12
+					id: "6CB2D0599B3A8BD2"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:blaze_powder", count: 1 }
+					count: 4
+					id: "42C6AEC536CC4207"
+				}
+			]
+			dependencies: [ "71B8A74E29F7530A" ]
+		}
+		{
+			id: "2265D441FD7A17A6"
+			icon: { id: "undergarden:utherium_chestplate" }
+			x: 7.5d
+			y: -2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "undergarden:utherium_chestplate", count: 1 }
+					count: 1
+					id: "2C5FCC9255759F1B"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 150, id: "2740E1FD6B0F6906" }
+				{
+					type: "item"
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 2
+					id: "45E49EAEEC2BF39E"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:iron_block", count: 1 }
+					count: 2
+					id: "7273484D857DF99D"
+				}
+			]
+			dependencies: [ "6B46528CFFDFD8B4" ]
+		}
+		{
+			id: "4E59F16B1D371C85"
+			icon: { id: "undergarden:infuser" }
+			x: 10.0d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "undergarden:infuser", count: 1 }
+					count: 1
+					id: "4AC1F9355F194846"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 150, id: "5B16181C7177BD07" }
+				{
+					type: "item"
+					item: { id: "undergarden:utherium_crystal", count: 1 }
+					count: 2
+					id: "13DF2189028050A0"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 12
+					id: "661B23B7EE6EAEF3"
+				}
+			]
+			dependencies: [ "2265D441FD7A17A6" ]
+		}
+		{
+			id: "7067566BD8E98274"
+			icon: { id: "undergarden:ancient_chestplate" }
+			x: 12.5d
+			y: -2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "undergarden:ancient_chestplate", count: 1 }
+					count: 1
+					id: "44731172824826D5"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 190, id: "2D601FE10317035B" }
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_dust", count: 1 }
+					count: 6
+					id: "4BABD2E70BBD7AB2"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:diamond", count: 1 }
+					count: 3
+					id: "4471DE14026D0565"
+				}
+			]
+			dependencies: [ "1B03CCEC36A48088" ]
+		}
+		{
+			id: "4AB2D2BF27C05A2A"
+			icon: { id: "undergarden:brute_tusk" }
+			x: 15.0d
+			y: -2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "undergarden:brute_tusk", count: 1 }
+					count: 1
+					id: "78A0C863F325781C"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 130, id: "305AE4F29C86A3B8" }
+				{
+					type: "item"
+					item: { id: "undergarden:dweller_steak", count: 1 }
+					count: 12
+					id: "78CEC5E81E77C9D9"
+				}
+				{
+					type: "item"
+					item: { id: "relics:relic_experience_bottle", count: 1 }
+					count: 4
+					id: "36199944833C09A1"
+				}
+			]
+			dependencies: [ "7067566BD8E98274" ]
+		}
+		{
+			id: "4D82D04C16993A17"
+			icon: { id: "undergarden:cloggrum_shield" }
+			x: 17.5d
+			y: -2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "undergarden:cloggrum_shield", count: 1 }
+					count: 1
+					id: "41E1B6ED73DE0ED5"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 120, id: "111A390D153BED80" }
+				{
+					type: "item"
+					item: { id: "undergarden:cloggrum_ingot", count: 1 }
+					count: 8
+					id: "1A1CAB0FED09B273"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:gold_block", count: 1 }
+					count: 1
+					id: "3A8BE55A2841CA06"
+				}
+			]
+			dependencies: [ "47C4F4B85EBF2055" ]
+		}
+		{
+			id: "4C413511F78E984C"
+			icon: { id: "undergarden:gloomgourd_pie" }
+			x: 2.5d
+			y: -5.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "undergarden:gloomgourd_pie", count: 1 }
+					count: 1
+					id: "21AF458543679B3D"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 70, id: "73525D54FE584468" }
+				{
+					type: "item"
+					item: { id: "undergarden:blisterberry", count: 1 }
+					count: 16
+					id: "36FAF5B8B9ABAAFA"
+				}
+				{
+					type: "item"
+					item: { id: "undergarden:gloomgourd", count: 1 }
+					count: 4
+					id: "490FF01C8A6E1A3D"
+				}
+			]
+			dependencies: [ "71B8A74E29F7530A" ]
+		}
+		{
+			id: "2C8CF09C55E2BC92"
+			icon: { id: "undergarden:bloody_stew" }
+			x: 5.0d
+			y: -5.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "undergarden:bloody_stew", count: 1 }
+					count: 1
+					id: "78E24763612B7C5A"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 85, id: "71B0892800CD2BC7" }
+				{
+					type: "item"
+					item: { id: "minecraft:golden_carrot", count: 1 }
+					count: 8
+					id: "3A5063B5A09211E3"
+				}
+				{
+					type: "item"
+					item: { id: "undergarden:roasted_underbeans", count: 1 }
+					count: 8
+					id: "27ADE3BEACF4296E"
+				}
+			]
+			dependencies: [ "4C413511F78E984C" ]
+		}
+		{
+			id: "204BACC714ACA41A"
+			icon: { id: "undergarden:blisterbomb" }
+			x: 7.5d
+			y: -5.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "undergarden:blisterbomb", count: 1 }
+					count: 1
+					id: "394225CEE8B7E134"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 110, id: "48F9F140D318F08B" }
+				{
+					type: "item"
+					item: { id: "minecraft:gunpowder", count: 1 }
+					count: 16
+					id: "565A18EAE6CA74B7"
+				}
+				{
+					type: "item"
+					item: { id: "undergarden:goo_ball", count: 1 }
+					count: 8
+					id: "229D95936CE156F7"
+				}
+			]
+			dependencies: [ "7846913B821034AF" ]
+		}
+		{
+			id: "492E0B5E8E12AAC5"
+			icon: { id: "undergarden:rogdorium" }
+			x: 10.0d
+			y: -5.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "undergarden:rogdorium", count: 1 }
+					count: 1
+					id: "526BFBB30CB89AFC"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 160, id: "4E3DE49DCEE61FBF" }
+				{
+					type: "item"
+					item: { id: "minecraft:amethyst_shard", count: 1 }
+					count: 16
+					id: "673281D98A969C3B"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 16
+					id: "39B1694EA4152E26"
+				}
+			]
+			dependencies: [ "4E59F16B1D371C85" ]
+		}
+		{
+			id: "18629247C14D36D3"
+			icon: { id: "eternal_starlight:seeking_eye" }
+			x: 0.0d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "eternal_starlight:seeking_eye", count: 1 }
+					count: 1
+					id: "5497DAF3A0B05901"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 140, id: "6218CEDD7674F691" }
+				{
+					type: "item"
+					item: { id: "eternal_starlight:cooked_aurora_deer_steak", count: 1 }
+					count: 8
+					id: "27351D8DAFB20D1C"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:amethyst_shard", count: 1 }
+					count: 12
+					id: "6D808749E32700E6"
+				}
+			]
+			dependencies: [ "27A888C397DF9193" ]
+		}
+		{
+			id: "4BE55DACE67FBFC4"
+			icon: { id: "eternal_starlight:orb_of_prophecy" }
+			x: 2.5d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "eternal_starlight:orb_of_prophecy", count: 1 }
+					count: 1
+					id: "37BDB6A7C54F53C1"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 160, id: "3A0B882D390E318E" }
+				{
+					type: "item"
+					item: { id: "eternal_starlight:lunar_berries", count: 1 }
+					count: 16
+					id: "38968E6C0249FC2D"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 2
+					id: "55A8538FE6403E6D"
+				}
+			]
+			dependencies: [ "18629247C14D36D3" ]
+		}
+		{
+			id: "7C79C1EC521BE478"
+			icon: { id: "eternal_starlight:amaramber_ingot" }
+			x: 5.0d
+			y: 2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "eternal_starlight:amaramber_ingot", count: 1 }
+					count: 1
+					id: "25F24D7B481D9636"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 90, id: "2D9B6F703AE57468" }
+				{
+					type: "item"
+					item: { id: "minecraft:torch", count: 1 }
+					count: 32
+					id: "28411085A2D7A2F5"
+				}
+				{
+					type: "item"
+					item: { id: "eternal_starlight:cooked_aurora_deer_steak", count: 1 }
+					count: 6
+					id: "109C737A437A4A4E"
+				}
+			]
+			dependencies: [ "4BE55DACE67FBFC4" ]
+		}
+		{
+			id: "2EBADF40C37DA3BD"
+			icon: { id: "eternal_starlight:thermal_springstone" }
+			x: 7.5d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "eternal_starlight:thermal_springstone", count: 1 }
+					count: 1
+					id: "27ADD261199B641E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 140, id: "19F3B3E857FBC2F8" }
+				{
+					type: "item"
+					item: { id: "minecraft:blaze_powder", count: 1 }
+					count: 8
+					id: "184E09C1F1CAFB75"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:gold_ingot", count: 1 }
+					count: 8
+					id: "59099EF7671B0186"
+				}
+			]
+			dependencies: [ "7C79C1EC521BE478" ]
+		}
+		{
+			id: "147DB7E311E7EEEF"
+			icon: { id: "eternal_starlight:aethersent_ingot" }
+			x: 10.0d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "eternal_starlight:aethersent_ingot", count: 1 }
+					count: 1
+					id: "3A01F22BAA4777A2"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 180, id: "15B574795B5394A3" }
+				{
+					type: "item"
+					item: { id: "minecraft:ender_pearl", count: 1 }
+					count: 6
+					id: "7BFA5A47B9422466"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:diamond", count: 1 }
+					count: 3
+					id: "7C2831EA2F90EFE7"
+				}
+			]
+			dependencies: [ "2EBADF40C37DA3BD" ]
+		}
+		{
+			id: "24B14DCB830F837A"
+			icon: { id: "eternal_starlight:glacite" }
+			x: 12.5d
+			y: 2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "eternal_starlight:glacite", count: 1 }
+					count: 1
+					id: "1DBBA9E41408209E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 140, id: "7C81EE4258714CCF" }
+				{
+					type: "item"
+					item: { id: "eternal_starlight:malarite", count: 1 }
+					count: 6
+					id: "1968DE942FA2A081"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:blue_ice", count: 1 }
+					count: 8
+					id: "7B8F9D8E38B9785C"
+				}
+			]
+			dependencies: [ "147DB7E311E7EEEF" ]
+		}
+		{
+			id: "370FC9ACB2C0AF31"
+			icon: { id: "eternal_starlight:golem_steel_ingot" }
+			x: 15.0d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "eternal_starlight:golem_steel_ingot", count: 1 }
+					count: 1
+					id: "1647DEB08E84CDE1"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 230, id: "42C16BB1B7B87313" }
+				{
+					type: "item"
+					item: { id: "eternal_starlight:starcore", count: 1 }
+					count: 4
+					id: "24E4CEF120AF7974"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 3
+					id: "7C99B05DEBFE0CE3"
+				}
+			]
+			dependencies: [ "24B14DCB830F837A" ]
+		}
+		{
+			id: "6F829433DBE050A7"
+			icon: { id: "eternal_starlight:tenacious_petal" }
+			x: 17.5d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "eternal_starlight:tenacious_petal", count: 1 }
+					count: 1
+					id: "52207E4C5D2BC378"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 250, id: "26705CA80601CAD6" }
+				{
+					type: "item"
+					item: { id: "minecraft:fire_charge", count: 1 }
+					count: 8
+					id: "2B93A6ECDECBA1EE"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 20
+					id: "55AF71107C742086"
+				}
+			]
+			dependencies: [ "370FC9ACB2C0AF31" ]
+		}
+		{
+			id: "542AE225C040F749"
+			icon: { id: "eternal_starlight:coldsnap" }
+			x: 20.0d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "eternal_starlight:coldsnap", count: 1 }
+					count: 1
+					id: "1119B83B006F8A8B"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 270, id: "542D3633D06574D3" }
+				{
+					type: "item"
+					item: { id: "eternal_starlight:frozen_tube", count: 1 }
+					count: 2
+					id: "20400E3EA18A5184"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:diamond", count: 1 }
+					count: 4
+					id: "102150D6F5826489"
+				}
+			]
+			dependencies: [ "6F829433DBE050A7" ]
+		}
+		{
+			id: "15D3EC3130A2B648"
+			icon: { id: "eternal_starlight:unrealium_ingot" }
+			x: 22.5d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "eternal_starlight:unrealium_ingot", count: 1 }
+					count: 1
+					id: "74A2AECA7B0EA6BE"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 280, id: "337F8CABA4B9FAB9" }
+				{
+					type: "item"
+					item: { id: "eternal_starlight:flowglaze", count: 1 }
+					count: 6
+					id: "1355B7AD4E54DB41"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_dust", count: 1 }
+					count: 8
+					id: "6E6201E6304F28DC"
+				}
+			]
+			dependencies: [ "542AE225C040F749" ]
+		}
+		{
+			id: "391B97AF36944C19"
+			icon: { id: "eternal_starlight:starfire_hammer" }
+			x: 25.0d
+			y: 2.5d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "eternal_starlight:starfire_hammer", count: 1 }
+					count: 1
+					id: "2F17CF40E1EC39E0"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 320, id: "1E56CEF332A53BB5" }
+				{
+					type: "item"
+					item: { id: "minecraft:diamond_block", count: 1 }
+					count: 2
+					id: "187DA669E5734141"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:enchanted_golden_apple", count: 1 }
+					count: 1
+					id: "2B5F0ED776FDF5E1"
+				}
+			]
+			dependencies: [ "15D3EC3130A2B648" ]
+		}
+		{
+			id: "350CB3790E1871AE"
+			icon: { id: "eternal_starlight:deepsilver_ingot" }
+			x: 5.0d
+			y: 5.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "eternal_starlight:deepsilver_ingot", count: 1 }
+					count: 1
+					id: "3C18F177E1CBA810"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 95, id: "23C10BCC377ABA92" }
+				{
+					type: "item"
+					item: { id: "minecraft:iron_block", count: 1 }
+					count: 2
+					id: "3E6E89981C445CA7"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:lapis_lazuli", count: 1 }
+					count: 12
+					id: "2B7106767D047F8F"
+				}
+			]
+			dependencies: [ "7C79C1EC521BE478" ]
+		}
+		{
+			id: "248F1421515BB5CD"
+			icon: { id: "eternal_starlight:thermal_springstone_hammer" }
+			x: 7.5d
+			y: 5.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "eternal_starlight:thermal_springstone_hammer", count: 1 }
+					count: 1
+					id: "18CC1AB5E677029D"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 130, id: "4E70BA65C44737CC" }
+				{
+					type: "item"
+					item: { id: "eternal_starlight:thermal_springstone", count: 1 }
+					count: 8
+					id: "534E0A47886D1AEB"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:fire_charge", count: 1 }
+					count: 6
+					id: "2E7D02D2A7BAAAA9"
+				}
+			]
+			dependencies: [ "2EBADF40C37DA3BD" ]
+		}
+		{
+			id: "10639537E4E99510"
+			icon: { id: "eternal_starlight:aethersent_cape" }
+			x: 10.0d
+			y: 5.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "eternal_starlight:aethersent_cape", count: 1 }
+					count: 1
+					id: "446B5629FAB1A2E6"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 150, id: "1456873AC369AD94" }
+				{
+					type: "item"
+					item: { id: "eternal_starlight:aethersent_ingot", count: 1 }
+					count: 4
+					id: "7612B5AF71868140"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 12
+					id: "74EE8B5E45215D2A"
+				}
+			]
+			dependencies: [ "147DB7E311E7EEEF" ]
+		}
+		{
+			id: "162D9A45B107ECAE"
+			icon: { id: "eternal_starlight:malarite_spear" }
+			x: 12.5d
+			y: 5.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "eternal_starlight:malarite_spear", count: 1 }
+					count: 1
+					id: "21A9DFDFB0776962"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 140, id: "49E2BEEB83BF6F9F" }
+				{
+					type: "item"
+					item: { id: "eternal_starlight:glacite", count: 1 }
+					count: 6
+					id: "1C17D6DC67B585E2"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:spectral_arrow", count: 1 }
+					count: 24
+					id: "59000D7AF7BFA0F3"
+				}
+			]
+			dependencies: [ "24B14DCB830F837A" ]
+		}
+		{
+			id: "2ED4DC763ED9747C"
+			icon: { id: "eternal_starlight:energy_boomerang" }
+			x: 15.0d
+			y: 5.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "eternal_starlight:energy_boomerang", count: 1 }
+					count: 1
+					id: "555CA7D54640AF76"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 190, id: "60903C1CF7F60720" }
+				{
+					type: "item"
+					item: { id: "eternal_starlight:golem_steel_ingot", count: 1 }
+					count: 4
+					id: "14893AE06DAAA4E9"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_dust", count: 1 }
+					count: 6
+					id: "187065644160121F"
+				}
+			]
+			dependencies: [ "370FC9ACB2C0AF31" ]
+		}
+		{
+			id: "4C0A86699ABA7A1D"
+			icon: { id: "eternal_starlight:petal_scythe" }
+			x: 17.5d
+			y: 5.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "eternal_starlight:petal_scythe", count: 1 }
+					count: 1
+					id: "42B7E75D0132C3C8"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 210, id: "13CEDA8E0A7FC28E" }
+				{
+					type: "item"
+					item: { id: "eternal_starlight:tenacious_petal", count: 1 }
+					count: 4
+					id: "1B68368AAF1B35B1"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:emerald", count: 1 }
+					count: 8
+					id: "64C5B4E98C688AAB"
+				}
+			]
+			dependencies: [ "6F829433DBE050A7" ]
+		}
+		{
+			id: "17AE8885BC055E6E"
+			icon: { id: "eternal_starlight:flowglaze_shield" }
+			x: 22.5d
+			y: 5.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "eternal_starlight:flowglaze_shield", count: 1 }
+					count: 1
+					id: "784427FC7B9BFB7F"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 200, id: "7CC030D93588CA14" }
+				{
+					type: "item"
+					item: { id: "eternal_starlight:flowglaze", count: 1 }
+					count: 4
+					id: "7A5273C747D05957"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:arrow", count: 1 }
+					count: 48
+					id: "115D26416A2AF8A7"
+				}
+			]
+			dependencies: [ "15D3EC3130A2B648" ]
+		}
+		{
+			id: "4AB123CAA789F119"
+			icon: { id: "eternal_starlight:unrealium_chestplate" }
+			x: 25.0d
+			y: 5.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "eternal_starlight:unrealium_chestplate", count: 1 }
+					count: 1
+					id: "76E8620BB7D2A16D"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 240, id: "7A863EB9FA112324" }
+				{
+					type: "item"
+					item: { id: "minecraft:netherite_scrap", count: 1 }
+					count: 2
+					id: "6A1BBB87C5630BC0"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 20
+					id: "6AA33DB05B26AAA8"
+				}
+			]
+			dependencies: [ "17AE8885BC055E6E" ]
+		}
+		{
+			id: "38B2F6C49BD7ED0E"
+			icon: { id: "eternal_starlight:starfire_crossbow" }
+			x: 27.5d
+			y: 5.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "eternal_starlight:starfire_crossbow", count: 1 }
+					count: 1
+					id: "13410C6FA6666793"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 260, id: "5AFC23AFDB38A3DA" }
+				{
+					type: "item"
+					item: { id: "minecraft:firework_rocket", count: 1 }
+					count: 32
+					id: "3EFE66C63D6BEA71"
+				}
+				{
+					type: "item"
+					item: { id: "relics:relic_experience_bottle", count: 1 }
+					count: 6
+					id: "4758EABE9B0CF0E4"
+				}
+			]
+			dependencies: [ "391B97AF36944C19" ]
+		}
+	]
+}
