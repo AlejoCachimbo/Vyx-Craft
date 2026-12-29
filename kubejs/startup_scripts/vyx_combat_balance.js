@@ -71,34 +71,38 @@ function vyxFindWeaponRule(id) {
 }
 
 ItemEvents.modification(event => {
-  event.modify(/.*/, item => {
-    let id = String(item.item().kjs$getId())
-    let rule = vyxFindWeaponRule(id)
-    if (!rule) return
+  let seen = {}
+  for (let i = 0; i < VYX_WEAPON_RULES.length; i++) {
+    let rule = VYX_WEAPON_RULES[i]
+    event.modify(rule.match, item => {
+      let id = String(item.item())
+      if (seen[id]) return
+      seen[id] = true
 
-    // Scale base attack damage cleanly while preserving weapon-class speed ratios
-    try {
-      let baseDmg = item.getBaseAttackDamage()
-      if (baseDmg && baseDmg >= 2.0) {
-        let scaled = Math.min(baseDmg * rule.mult, rule.cap)
-        scaled = Math.round(scaled * 2.0) / 2.0
-        if (scaled > baseDmg) {
-          item.setBaseAttackDamage(scaled)
+      // Scale base attack damage cleanly while preserving weapon-class speed ratios
+      try {
+        let baseDmg = item.getBaseAttackDamage()
+        if (baseDmg && baseDmg >= 2.0) {
+          let scaled = Math.min(baseDmg * rule.mult, rule.cap)
+          scaled = Math.round(scaled * 2.0) / 2.0
+          if (scaled > baseDmg) {
+            item.setBaseAttackDamage(scaled)
+          }
         }
+      } catch (e) {
+        // Non-weapon items (armor, materials, etc.) safely skipped
       }
-    } catch (e) {
-      // Non-weapon items (armor, materials, etc.) safely skipped
-    }
 
-    // Ensure tiered weapons/tools have non-zero enchantability for the Enchanting Table
-    try {
-      item.setTier(tier => {
-        if (tier.enchantmentValue < rule.minEnch) {
-          tier.setEnchantmentValue(rule.minEnch)
-        }
-      })
-    } catch (e) {
-      // Non-tiered items safely skipped
-    }
-  })
+      // Ensure tiered weapons/tools have non-zero enchantability for the Enchanting Table
+      try {
+        item.setTier(tier => {
+          if (tier.enchantmentValue < rule.minEnch) {
+            tier.setEnchantmentValue(rule.minEnch)
+          }
+        })
+      } catch (e) {
+        // Non-tiered items safely skipped
+      }
+    })
+  }
 })

@@ -2,14 +2,73 @@
   "replace": false,
   "values": [],
   "remove": [
-    { "id": "l2complements:life_mending", "required": false },
-    { "id": "l2complements:tree_chopper", "required": false },
-    { "id": "l2complements:freezing_thorn", "required": false },
-    { "id": "l2complements:hellfire_thorn", "required": false },
-    { "id": "l2complements:eternal", "required": false },
-    { "id": "l2complements:invincible", "required": false },
-    { "id": "l2complements:cubic_chunk_eater", "required": false },
-    { "id": "l2complements:planar_chunk_eater", "required": false },
-    { "id": "l2hostility:vanish", "required": false }
+    {
+      "id": "l2complements:life_mending",
+      "required": false
+    },
+    {
+      "id": "l2complements:tree_chopper",
+      "required": false
+    },
+    {
+      "id": "l2complements:freezing_thorn",
+      "required": false
+    },
+    {
+      "id": "l2complements:hellfire_thorn",
+      "required": false
+    },
+    {
+      "id": "l2complements:eternal",
+      "required": false
+    },
+    {
+      "id": "l2complements:invincible",
+      "required": false
+    },
+    {
+      "id": "l2complements:cubic_chunk_eater",
+      "required": false
+    },
+    {
+      "id": "l2complements:planar_chunk_eater",
+      "required": false
+    },
+    {
+      "id": "l2hostility:vanish",
+      "required": false
+    },
+    {
+      "id": "spell_power:critical_chance",
+      "required": false
+    },
+    {
+      "id": "spell_power:critical_damage",
+      "required": false
+    },
+    {
+      "id": "spell_power:energize",
+      "required": false
+    },
+    {
+      "id": "spell_power:haste",
+      "required": false
+    },
+    {
+      "id": "spell_power:magic_protection",
+      "required": false
+    },
+    {
+      "id": "spell_power:soulfrost",
+      "required": false
+    },
+    {
+      "id": "spell_power:spell_power",
+      "required": false
+    },
+    {
+      "id": "spell_power:sunfire",
+      "required": false
+    }
   ]
 }

@@ -213,4 +213,16 @@ ServerEvents.recipes(event => {
     ],
     output: { id: 'ars_nouveau:glyph_linger', count: 1 },
   }).id('ars_nouveau:glyph_linger')
+
+  // Separate Jewelry (RPG Series) base rings from Aether's 4-ingot rings using a matching center nugget
+  event.remove({ id: 'jewelry:iron_ring' })
+  event.shaped('jewelry:iron_ring', [' I ', 'INI', ' I '], {
+    I: '#c:ingots/iron',
+    N: '#c:nuggets/iron',
+  }).id('jewelry:iron_ring')
+  event.remove({ id: 'jewelry:gold_ring' })
+  event.shaped('jewelry:gold_ring', [' G ', 'GNG', ' G '], {
+    G: '#c:ingots/gold',
+    N: '#c:nuggets/gold',
+  }).id('jewelry:gold_ring')
 })

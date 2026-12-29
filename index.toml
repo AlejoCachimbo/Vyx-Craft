@@ -14,11 +14,15 @@ hash = "589ec6822485bb0b1790b015cde3e6a029b10984d41ded4113b3a4c2287b1ed1"
 
 [[files]]
 file = "config/apotheosis/enchantments.cfg"
-hash = "7289db073545728ce2e878c8b790ca3d3452bb3739e51dcb78a024a63ce1a2dd"
+hash = "53d6a29d2c1e8dc313d25ba0d7f241486be11bd0ac88aa9da5888a547997c896"
 
 [[files]]
 file = "config/bettercombat/fallback_compatibility.json"
 hash = "f4407b4f46858cb47454e6f938364e9473c5837f3c1fae99c8809b65632afd65"
+
+[[files]]
+file = "config/block_factorys_bosses-server.toml"
+hash = "13e4f5e8b3cfe8cef1239227f9e792bc2f344c051d40f68e7e6e39cf8f6bae7a"
 
 [[files]]
 file = "config/create-client.toml"
@@ -50,7 +54,7 @@ hash = "0f02edc450de4173f95a0d6c293b77aae3fb7a21944920a3632e902c3ef01669"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
-hash = "5bc9c977a7cc0c6f4600ede8a8d565e245736aafcd08bca595a808e9bf718bdc"
+hash = "e992ee923d1acaa07bd299cb16fe43ddc8ed876a5b59d64ab3b69e70ededc8c7"
 
 [[files]]
 file = "config/fancymenu/options.txt"
@@ -1442,23 +1446,23 @@ hash = "b4999496a2e643cfe240d6ed2bc922e51eb7392a189952867a720f0d7231ada4"
 
 [[files]]
 file = "config/paxi/datapacks/vyx_progression/data/minecraft/tags/enchantment/in_enchanting_table.json"
-hash = "792a03cb4ddc9e7aabc19dc0a5342a6bd798a79c75aa181ed5c6ffc690ed5fa1"
+hash = "274b2f15d655b2ddb696099203aabaac8710494c4a459a97b0c3ac81f3746b1b"
 
 [[files]]
 file = "config/paxi/datapacks/vyx_progression/data/minecraft/tags/enchantment/non_treasure.json"
-hash = "792a03cb4ddc9e7aabc19dc0a5342a6bd798a79c75aa181ed5c6ffc690ed5fa1"
+hash = "274b2f15d655b2ddb696099203aabaac8710494c4a459a97b0c3ac81f3746b1b"
 
 [[files]]
 file = "config/paxi/datapacks/vyx_progression/data/minecraft/tags/enchantment/on_random_loot.json"
-hash = "792a03cb4ddc9e7aabc19dc0a5342a6bd798a79c75aa181ed5c6ffc690ed5fa1"
+hash = "274b2f15d655b2ddb696099203aabaac8710494c4a459a97b0c3ac81f3746b1b"
 
 [[files]]
 file = "config/paxi/datapacks/vyx_progression/data/minecraft/tags/enchantment/tradeable.json"
-hash = "792a03cb4ddc9e7aabc19dc0a5342a6bd798a79c75aa181ed5c6ffc690ed5fa1"
+hash = "274b2f15d655b2ddb696099203aabaac8710494c4a459a97b0c3ac81f3746b1b"
 
 [[files]]
 file = "config/paxi/datapacks/vyx_progression/data/oritech/tags/enchantment/catalyst_blacklist.json"
-hash = "3431d0d8db15619a2e936de7e5c6768ac93c7c8d3a17b655ad8cbddb31d375ca"
+hash = "f09e84173fafed2527aa5df46bb0275da860d767dac9f4a2ea7b6adfcc77d03d"
 
 [[files]]
 file = "config/paxi/datapacks/vyx_progression/data/twilightforest/l2hostility_config/entity/alpha_yeti.json"
@@ -1610,7 +1614,7 @@ hash = "db04d25aa709d69afbe02766c295b97f55c5a45a12eb073a936d935465e6bd38"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_recipe_conflicts.js"
-hash = "84a2a1ccf53b48462b433ec3fa79add46af677c1ff3a4fd8028f5ffff52fc5f6"
+hash = "c0fef304733736b1347af8091b464a9b3ff7a539cfdb0599c03abab2d110a94a"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_remembrances.js"
@@ -1626,7 +1630,7 @@ hash = "7fdca827032b3141a6723bd5e8ff4df9f43c890f7ca39f97c0ad582ee8f3db94"
 
 [[files]]
 file = "kubejs/startup_scripts/vyx_combat_balance.js"
-hash = "0232ece2ac3f52086f0d78bd0885ac65a0a0ebaba696cb6e20905763873ce321"
+hash = "c6907dd1e22fd21a32bd94d57780b08bec7dfc442b4d0524184ee3459eb14526"
 
 [[files]]
 file = "kubejs/startup_scripts/vyx_items.js"
@@ -1660,6 +1664,11 @@ metafile = true
 [[files]]
 file = "mods/almostunified.pw.toml"
 hash = "3fd61ad58b5caa764fdfa5e6cbfbbd03d121b508dbc6158d36115cd77777e673"
+metafile = true
+
+[[files]]
+file = "mods/ambientsounds.pw.toml"
+hash = "eacf1448a13b8df46bcb39e78ad164be69c4b199269255da6df38768bbe48c30"
 metafile = true
 
 [[files]]
@@ -1733,6 +1742,11 @@ hash = "f54cf71372645810ce22b0ba68e706139565437150e4cfd22bde4c14606099c4"
 metafile = true
 
 [[files]]
+file = "mods/attributes.pw.toml"
+hash = "acebd1b64e0dd1a2dbd112629cc6df124d11ea902a1bf9bfa7ee4a7f864428f2"
+metafile = true
+
+[[files]]
 file = "mods/azurelib.pw.toml"
 hash = "16ce784d3c4d481aa77129abdddf807265df6fc0cb889d3086908e1e9f0bc351"
 metafile = true
@@ -1798,6 +1812,11 @@ hash = "d20e603af6e9156021a1b8db31edd187a089b2b21cd7f70fa7eb7507bf81dbf9"
 metafile = true
 
 [[files]]
+file = "mods/bountiful.pw.toml"
+hash = "ba3b9990bc44bedb8eacbe11b2beffb7457cc6ddd854e78fcaf8d73d8f2578db"
+metafile = true
+
+[[files]]
 file = "mods/brandons-core.pw.toml"
 hash = "e86ba611faf7caeed1ea1191e17d6f396e9467a055facf94ab106ef87c24b305"
 metafile = true
@@ -1853,6 +1872,11 @@ hash = "8c41ec59a14ea99db89ea187dd3b93d71007a092c446080b1b2c35bf01a1dc0a"
 metafile = true
 
 [[files]]
+file = "mods/combat-roll.pw.toml"
+hash = "9bb81c87fca7a6429a10e18ad8665fb9accd758f53737f1a5543787be8308e51"
+metafile = true
+
+[[files]]
 file = "mods/controlling.pw.toml"
 hash = "457183ffa57dbc41080df031a87117e511b6d5fa5c488bf21bbd2c02cb0c919b"
 metafile = true
@@ -1875,6 +1899,11 @@ metafile = true
 [[files]]
 file = "mods/create.pw.toml"
 hash = "dcaf5f2e28db0b9a127d0167456832341045ddc9aec058c3d9fcf53f618d2404"
+metafile = true
+
+[[files]]
+file = "mods/creativecore.pw.toml"
+hash = "928ff43562ac66871ebfbf2085c2bbd6a81a4c7d80a8a5ce69f3529f3efb6911"
 metafile = true
 
 [[files]]
@@ -1920,6 +1949,11 @@ metafile = true
 [[files]]
 file = "mods/default-options.pw.toml"
 hash = "a6967d761dde867ccc1af53dc9f4e530eb9917a9cb21d0fc15708e8cd2c0f2ba"
+metafile = true
+
+[[files]]
+file = "mods/default-skill-trees.pw.toml"
+hash = "bd5044206dc78d8b5dba24aa8f64ef27f97da205e464ed678d818f2efa29c5a6"
 metafile = true
 
 [[files]]
@@ -2045,6 +2079,11 @@ metafile = true
 [[files]]
 file = "mods/ferrite-core.pw.toml"
 hash = "73360e397134d238ee8fd21d33fd7f9275e9441f74f8f1b6ed92278877c0b9f1"
+metafile = true
+
+[[files]]
+file = "mods/field-guide.pw.toml"
+hash = "73b3ec6b436bd5612517ebeb5de0eb489b5a10245ba05daf2be313e3303ef518"
 metafile = true
 
 [[files]]
@@ -2183,6 +2222,11 @@ hash = "df73c75604891c191a3ff94525f6aac9d99e306b12c318eaa1bf38cd74c7ed5d"
 metafile = true
 
 [[files]]
+file = "mods/irons-spells-n-spellbooks-dynamic-skill-trees.pw.toml"
+hash = "16d067a8f294335dcf3f4858b7285e90f4da66d081e2cf941106c97a10baef80"
+metafile = true
+
+[[files]]
 file = "mods/irons-spells-n-spellbooks.pw.toml"
 hash = "052f7557de9ed75f093304c3798ff333f6b4af9fb6811740f9f3ca80394c6b24"
 metafile = true
@@ -2203,8 +2247,18 @@ hash = "ceae33d762a9e4d3fda14f576fec5d00f93983cbfdee6aef27fe24e009937d78"
 metafile = true
 
 [[files]]
+file = "mods/jewelry.pw.toml"
+hash = "c555ec91cc2c7581a10de4b65c7916f5bd79bfdadc0e0af2aa425825a775eba3"
+metafile = true
+
+[[files]]
 file = "mods/jupiter.pw.toml"
 hash = "a3d803079f7cba47f9d6bf728198f2c335a13938ef50bbdaa3f7ae2457bef58d"
+metafile = true
+
+[[files]]
+file = "mods/kambrik.pw.toml"
+hash = "8a5e76693f22343bb2306011ad8018337971256a6f3b25cb03680b1d7d7470c1"
 metafile = true
 
 [[files]]
@@ -2328,6 +2382,11 @@ hash = "2c7cc7755b736ccd753f3fb7c2bb36b5b865f7b54a0d64c0d52e57a1715342af"
 metafile = true
 
 [[files]]
+file = "mods/mmmmmmmmmmmm.pw.toml"
+hash = "616a78e83977651454abca863e6ec9766ea4ce8d559269cd4a7d9aa8bf0223aa"
+metafile = true
+
+[[files]]
 file = "mods/mobs-of-mythology.pw.toml"
 hash = "50cd603d30350db9126baf45151ce068c04cc183c66eb5e3479194829b35bb0a"
 metafile = true
@@ -2340,6 +2399,11 @@ metafile = true
 [[files]]
 file = "mods/modonomicon.pw.toml"
 hash = "12040990e5ee7698cebfc33cd6caf17937711534dc888031c730b4d09eda4d0a"
+metafile = true
+
+[[files]]
+file = "mods/moonlight.pw.toml"
+hash = "90d85a64c76220e48595775dc736d62e25a1525f79202e56f688862e7d34c5fb"
 metafile = true
 
 [[files]]
@@ -2423,6 +2487,11 @@ hash = "55feab53b081fecec3f38be54fcbd3a772fd0722862df3fe7a3e0d49408808f6"
 metafile = true
 
 [[files]]
+file = "mods/parcool.pw.toml"
+hash = "8877dd7cdcf5937785bad93aa6c35c575be2372ff82bb9322288328ed696fb90"
+metafile = true
+
+[[files]]
 file = "mods/patchouli.pw.toml"
 hash = "d7f360ebb9f009d6dc0b368cd8fa399bdff70c0f6ef931687b2a35137f72715d"
 metafile = true
@@ -2473,8 +2542,18 @@ hash = "d9b38ba42434eb436d036b1c8add839bee003240dc85cc54ec626aac58c59070"
 metafile = true
 
 [[files]]
+file = "mods/pufferfishs-unofficial-additions.pw.toml"
+hash = "3a37a1911cee7925936f8720012eb00bcf4fbae5771a0869e4ce61e405eac91b"
+metafile = true
+
+[[files]]
 file = "mods/puzzles-lib.pw.toml"
 hash = "d465abcc806c0d4fdeefb6a5e774cca4fff0ffd27d7c75954ab4688f4c9eaf05"
+metafile = true
+
+[[files]]
+file = "mods/ranged-weapon-api.pw.toml"
+hash = "0a7c847cf1bacf6b9756f348a05271c6ff57fad00d1f9d2991ea302f8453340b"
 metafile = true
 
 [[files]]
@@ -2513,6 +2592,11 @@ hash = "3a181c58191972f82c8d5b4f364d206da330acccc0fc4d3a4706d791e3cff7b1"
 metafile = true
 
 [[files]]
+file = "mods/shoulder-surfing-reloaded.pw.toml"
+hash = "71b699a89d6727497f19e0b5e5d6ce5344963ae572d80b12d45bdc175437c2aa"
+metafile = true
+
+[[files]]
 file = "mods/silent-gear.pw.toml"
 hash = "cf9cd666e8360a558991829cebcd5475ea406296be5b90875149d2062a9d4642"
 metafile = true
@@ -2543,6 +2627,11 @@ hash = "4fd1283e3f2e8dad4c3023f8a77cb071086e5ebcc83f022a1cb060f41b18695a"
 metafile = true
 
 [[files]]
+file = "mods/skills.pw.toml"
+hash = "77e3c81c00c0a4c61aedea5e57760dac58f181788d670012e66f60614365def3"
+metafile = true
+
+[[files]]
 file = "mods/smartbrainlib.pw.toml"
 hash = "6e7ce9c2aee5bb72d2698eb89035c9b2458d20daa0782e1a03cfba7a6647621e"
 metafile = true
@@ -2568,6 +2657,11 @@ hash = "a2734c547e9fe862fde7e2e137163db9544735644b80a67b48c11a409e49ecb0"
 metafile = true
 
 [[files]]
+file = "mods/sound-physics-remastered.pw.toml"
+hash = "63eeeb6266ee35ddc518c48ff10e46918e9f947ff484c73c40b529aeb0e985ee"
+metafile = true
+
+[[files]]
 file = "mods/spark.pw.toml"
 hash = "593fa7b30ab016aa45be07bd6bef3a9f160ed0f24689850d60bf84995d69b843"
 metafile = true
@@ -2588,8 +2682,18 @@ hash = "09c0fa564f5c36ff70ed3981dfb11f6a3ec97a9d5337a253d1f07e64455985bb"
 metafile = true
 
 [[files]]
+file = "mods/spell-power.pw.toml"
+hash = "cc1491f8817a246d40d0222999788e8b3b442474e2c862637e1ef654997f3826"
+metafile = true
+
+[[files]]
 file = "mods/stellaris.pw.toml"
 hash = "06094f9d641eca3fad232ff9e2c615e323a9a689e15b2c558ebe33a27c59f4c8"
+metafile = true
+
+[[files]]
+file = "mods/structure-pool-api.pw.toml"
+hash = "b43fd8343ee66b129ea22bcd7ba47ad392e7edc33cb24be0ed604b2225ed0229"
 metafile = true
 
 [[files]]
