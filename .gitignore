@@ -1,5 +1,6 @@
-# Exported modpack archives
+# Exported modpack archives & saved full-pack backups
 dist/
+archive/
 *.mrpack
 *.zip
 !shaderpacks/*.zip

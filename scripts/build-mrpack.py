@@ -111,6 +111,7 @@ def main():
 
     mr_mods = []
     cf_mods = []
+    url_files = []
     override_files = []
 
     for entry in index.get("files", []):
@@ -123,6 +124,8 @@ def main():
                 mr_mods.append((rel, meta))
             elif "curseforge" in upd:
                 cf_mods.append((rel, meta))
+            elif meta.get("download", {}).get("url"):
+                url_files.append((rel, meta))
             else:
                 raise RuntimeError(f"Unsupported metafile source: {rel}")
         else:
@@ -179,6 +182,45 @@ def main():
                             "fileSize": size,
                         }
                     )
+
+    if url_files:
+        print(f"==> Resolving {len(url_files)} direct-URL assets (GitHub Releases / external)...")
+        for rel, meta in url_files:
+            fn = meta["filename"]
+            url = meta["download"]["url"]
+            folder = os.path.dirname(rel)
+            dest_rel = f"{folder}/{fn}" if folder else fn
+            expected = meta["download"].get("hash", "").lower()
+            hfmt = meta["download"].get("hash-format", "").lower()
+            # Prefer local file or cache to compute exact sha1/sha512/size without redownloading
+            local_candidates = [dest_rel, os.path.join("archive", fn), os.path.join(cache_dir, fn)]
+            src_path = next((p for p in local_candidates if os.path.exists(p)), None)
+            if src_path is None:
+                cached = os.path.join(cache_dir, fn)
+                tmp = f"{cached}.part"
+                req = urllib.request.Request(url, headers={"User-Agent": "Vyx-Craft-Exporter/1.0"})
+                with urllib.request.urlopen(req, timeout=300) as resp, open(tmp, "wb") as out:
+                    while True:
+                        chunk = resp.read(256 * 1024)
+                        if not chunk:
+                            break
+                        out.write(chunk)
+                os.replace(tmp, cached)
+                src_path = cached
+            s1, s512, size = hash_file(src_path)
+            if hfmt == "sha512" and expected and s512 != expected:
+                raise RuntimeError(f"SHA512 mismatch for {fn}: expected {expected}, got {s512}")
+            if hfmt == "sha1" and expected and s1 != expected:
+                raise RuntimeError(f"SHA1 mismatch for {fn}: expected {expected}, got {s1}")
+            manifest_files.append(
+                {
+                    "path": dest_rel,
+                    "hashes": {"sha1": s1, "sha512": s512},
+                    "env": env_from_side(meta.get("side", "client")),
+                    "downloads": [url],
+                    "fileSize": size,
+                }
+            )
 
     manifest_files.sort(key=lambda x: x["path"])
     cf_bundled.sort(key=lambda x: x[0])

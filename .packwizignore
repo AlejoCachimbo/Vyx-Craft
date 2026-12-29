@@ -11,6 +11,7 @@ prism/**
 server/**
 scripts/**
 dist/**
+archive/**
 *.mrpack
 *.zip
 !shaderpacks/*.zip
