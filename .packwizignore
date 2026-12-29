@@ -14,5 +14,6 @@ dist/**
 *.mrpack
 *.zip
 !shaderpacks/*.zip
+!resourcepacks/*.zip
 .DS_Store
 Thumbs.db
