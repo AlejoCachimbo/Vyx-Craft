@@ -166,12 +166,13 @@ $downloaded = 0
 $skipped = 0
 $expectedModNames = New-Object System.Collections.Generic.HashSet[string]([System.StringComparer]::OrdinalIgnoreCase)
 
+$tmpFile = Join-Path $TargetDir ".vyx-download.tmp"
 foreach ($m in $manifest.mods) {
     $dest = Join-Path $TargetDir ($m.path -replace '/', '\')
     $null = $expectedModNames.Add((Split-Path -Leaf $dest))
     $needDownload = $true
-    if (Test-Path $dest) {
-        $existingHash = (Get-FileHash -Path $dest -Algorithm SHA1).Hash.ToLower()
+    if (Test-Path -LiteralPath $dest) {
+        $existingHash = (Get-FileHash -LiteralPath $dest -Algorithm SHA1).Hash.ToLower()
         if ($existingHash -eq $m.sha1.ToLower()) {
             $needDownload = $false
             $skipped++
@@ -180,22 +181,23 @@ foreach ($m in $manifest.mods) {
     if ($needDownload) {
         $downloaded++
         Write-Host ("  [{0}/{1}] Downloading {2}" -f ($downloaded + $skipped), $manifest.mods.Count, (Split-Path -Leaf $dest))
-        $tmp = "$dest.part"
-        Invoke-WebRequest -Uri $m.url -OutFile $tmp -UseBasicParsing -Headers @{ "User-Agent" = "Vyx-Craft-ServerSetup/1.0" }
-        $gotHash = (Get-FileHash -Path $tmp -Algorithm SHA1).Hash.ToLower()
+        if (Test-Path -LiteralPath $tmpFile) { Remove-Item -LiteralPath $tmpFile -Force }
+        Invoke-WebRequest -Uri $m.url -OutFile $tmpFile -UseBasicParsing -Headers @{ "User-Agent" = "Vyx-Craft-ServerSetup/1.0" }
+        $gotHash = (Get-FileHash -LiteralPath $tmpFile -Algorithm SHA1).Hash.ToLower()
         if ($gotHash -ne $m.sha1.ToLower()) {
-            Remove-Item -Force -ErrorAction SilentlyContinue $tmp
+            Remove-Item -LiteralPath $tmpFile -Force -ErrorAction SilentlyContinue
             throw "SHA-1 mismatch for $($m.path): expected $($m.sha1), got $gotHash"
         }
-        Move-Item -Path $tmp -Destination $dest -Force
+        if (Test-Path -LiteralPath $dest) { [System.IO.File]::Delete($dest) }
+        [System.IO.File]::Move($tmpFile, $dest)
     }
 }
 
 # Remove stale/client-only jars previously in mods/ that are not in the server manifest
 $removed = 0
-Get-ChildItem -Path $modsDir -Filter "*.jar" -File -ErrorAction SilentlyContinue | ForEach-Object {
+Get-ChildItem -LiteralPath $modsDir -Filter "*.jar" -File -ErrorAction SilentlyContinue | ForEach-Object {
     if (-not $expectedModNames.Contains($_.Name)) {
-        Remove-Item -Force $_.FullName
+        Remove-Item -LiteralPath $_.FullName -Force
         $removed++
     }
 }
@@ -205,28 +207,29 @@ Write-Host "    Mods synced: $downloaded downloaded, $skipped unchanged, $remove
 Write-Host "==> Syncing $($manifest.overrides.Count) server configs & scripts..."
 $ovUpdated = 0
 $ovSkipped = 0
-$useLocalRepo = (Test-Path (Join-Path $RepoRoot "pack.toml")) -and (Test-Path (Join-Path $RepoRoot "kubejs"))
+$useLocalRepo = (Test-Path -LiteralPath (Join-Path $RepoRoot "pack.toml")) -and (Test-Path -LiteralPath (Join-Path $RepoRoot "kubejs"))
 foreach ($ov in $manifest.overrides) {
     $relWin = $ov.path -replace '/', '\'
     $dest = Join-Path $TargetDir $relWin
     $destParent = Split-Path -Parent $dest
-    if (-not (Test-Path $destParent)) {
+    if (-not (Test-Path -LiteralPath $destParent)) {
         New-Item -ItemType Directory -Force -Path $destParent | Out-Null
     }
-    if (Test-Path $dest) {
-        $existingHash = (Get-FileHash -Path $dest -Algorithm SHA256).Hash.ToLower()
+    if (Test-Path -LiteralPath $dest) {
+        $existingHash = (Get-FileHash -LiteralPath $dest -Algorithm SHA256).Hash.ToLower()
         if ($existingHash -eq $ov.sha256.ToLower()) {
             $ovSkipped++
             continue
         }
     }
     $localSrc = Join-Path $RepoRoot $relWin
-    if ($useLocalRepo -and (Test-Path $localSrc)) {
-        Copy-Item -Path $localSrc -Destination $dest -Force
+    if ($useLocalRepo -and (Test-Path -LiteralPath $localSrc)) {
+        Copy-Item -LiteralPath $localSrc -Destination $dest -Force
     } else {
-        $tmp = "$dest.part"
-        Invoke-WebRequest -Uri $ov.url -OutFile $tmp -UseBasicParsing -Headers @{ "User-Agent" = "Vyx-Craft-ServerSetup/1.0" }
-        Move-Item -Path $tmp -Destination $dest -Force
+        if (Test-Path -LiteralPath $tmpFile) { Remove-Item -LiteralPath $tmpFile -Force }
+        Invoke-WebRequest -Uri $ov.url -OutFile $tmpFile -UseBasicParsing -Headers @{ "User-Agent" = "Vyx-Craft-ServerSetup/1.0" }
+        if (Test-Path -LiteralPath $dest) { [System.IO.File]::Delete($dest) }
+        [System.IO.File]::Move($tmpFile, $dest)
     }
     $ovUpdated++
 }
