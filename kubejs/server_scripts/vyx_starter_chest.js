@@ -1,8 +1,8 @@
-// Vyx-Craft Unique Max-Space Starter Chest Backpack
-// Populates the Minecraft Starter Bonus Chest (minecraft:chests/spawn_bonus_chest)
-// with the unique "Vyx-Craft Sovereign Pack" (max-space 120-slot / 7-upgrade Netherite Backpack),
+// Vyx-Craft Unique Max-Space Starter Backpack (Auto-Given on First Join)
+// Automatically grants every player their own unique "Vyx-Craft Sovereign Pack"
+// (max-space 120-slot / 7-upgrade Netherite Backpack) the first time they enter a world,
 // pre-fitted with essential QoL upgrades and pre-packed with every essential mod guide & frontier goodie.
-// Works seamlessly with Lootr: every player opening the spawn bonus chest receives their own unique UUID pack!
+// Tracked per-player via KubeJS stages (survives death, dimension travel, and restarts; never duplicates).
 
 const VyxBackpackWrapper = Java.loadClass('net.p3pp3rf1y.sophisticatedbackpacks.backpack.wrapper.BackpackWrapper')
 const VyxUUID = Java.loadClass('java.util.UUID')
@@ -117,11 +117,17 @@ function vyxBuildStarterBackpack(baseStack) {
   }
 }
 
-LootJS.modifiers(event => {
-  event.addTableModifier('minecraft:chests/spawn_bonus_chest')
-    .removeLoot(ItemFilter.ANY)
-    .addLoot(LootEntry.of('sophisticatedbackpacks:netherite_backpack'))
-    .addLoot(LootEntry.of('minecraft:oak_log').setCount(8))
-    .addLoot(LootEntry.of('minecraft:torch').setCount(8))
-    .modifyLoot('sophisticatedbackpacks:netherite_backpack', stack => vyxBuildStarterBackpack(stack))
+PlayerEvents.loggedIn(event => {
+  const player = event.player
+  if (!player || player.stages.has('vyx_sovereign_pack')) return
+
+  const base = Item.of('sophisticatedbackpacks:netherite_backpack')
+  const pack = vyxBuildStarterBackpack(base)
+  player.stages.add('vyx_sovereign_pack')
+  player.give(pack)
+  player.tell(
+    Text.of('✦ You received the ').gray()
+      .append(Text.of('Vyx-Craft Sovereign Pack').gold().bold())
+      .append(Text.of('! Open it for 120 slots (4x stack), all mod guides, compasses, Waystones & starter supplies.').gray())
+  )
 })
