@@ -7,7 +7,10 @@ import sys
 from itertools import combinations
 from pathlib import Path
 
-CATALOG = set(json.load(open("/tmp/vyx-book-tools/catalog_262.json")))
+CATALOG_PATH = Path("/tmp/vyx-book-tools/live_catalog.json")
+if not CATALOG_PATH.exists():
+    CATALOG_PATH = Path("/tmp/vyx-book-tools/catalog_262.json")
+CATALOG = set(json.load(open(CATALOG_PATH)))
 VALID_GROUPS = {"rpg", "engineering", "magic", "realms", "endgame"}
 VALID_SHAPES = {"circle", "hexagon", "square", "diamond", "gear", "pentagon", "octagon", "rsquare"}
 

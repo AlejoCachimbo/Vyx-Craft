@@ -87,7 +87,7 @@ def campaign(key):
 victory = campaign("victory")
 master = campaign("master_hunter")
 contracts = set(by_id[master]["dependencies"])
-assert len(contracts) == 25
+assert len(contracts) == 36
 assert contracts == {q["id"] for q in board["quests"][1:-1]}
 assert {by_id[q]["tasks"][0]["entity"] for q in contracts
         if by_id[q]["tasks"][0]["type"] == "kill"} == {"minecraft:warden", "minecraft:ender_dragon"}

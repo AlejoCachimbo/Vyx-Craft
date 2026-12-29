@@ -10,29 +10,35 @@ sys.dont_write_bytecode = True
 from quest_paths import PATHS
 from hunt_notes import HUNTS as BOUNTIES
 from trees.tree_rpg_arsenal import TREES as TREES_RPG_ARSENAL
+from trees.tree_master_forging import TREES as TREES_MASTER_FORGING
 from trees.tree_apotheosis_enchanting import TREES as TREES_APOTH_ENCH
 from trees.tree_engineering_core import TREES as TREES_ENG_CORE
 from trees.tree_power_flight import TREES as TREES_POWER_FLIGHT
 from trees.tree_mekanism import TREES as TREES_MEKANISM
+from trees.tree_crossmod_bridges import TREES as TREES_CROSSMOD_BRIDGES
 from trees.tree_wizardry import TREES as TREES_WIZARDRY
 from trees.tree_occult_alchemy import TREES as TREES_OCCULT
 from trees.tree_neovitae import TREES as TREES_NEOVITAE
 from trees.tree_tombstone import TREES as TREES_TOMBSTONE
 from trees.tree_realms import TREES as TREES_REALMS
+from trees.tree_relics_dragons import TREES as TREES_RELICS_DRAGONS
 from trees.tree_frontier_cosmos import TREES as TREES_FRONTIER_COSMOS
 
 # Ordered cleanly by chapter group
 ALL_TREES = (
     TREES_RPG_ARSENAL
+    + TREES_MASTER_FORGING
     + TREES_APOTH_ENCH
     + TREES_ENG_CORE
     + TREES_POWER_FLIGHT
     + TREES_MEKANISM
+    + TREES_CROSSMOD_BRIDGES
     + TREES_WIZARDRY
     + TREES_OCCULT
     + TREES_NEOVITAE
     + TREES_TOMBSTONE
     + TREES_REALMS
+    + TREES_RELICS_DRAGONS
     + TREES_FRONTIER_COSMOS
 )
 
@@ -157,10 +163,10 @@ def build():
         lang[f"quest.{qid}.quest_desc"] = note.split("|")
 
     add("welcome", "Welcome to Vyx-Craft", "Start here • Conquer all bosses & the Chaos Guardian",
-        "Check this box to begin. To win Vyx-Craft, your team must defeat ALL 25 bosses on the Hunt Board AND conquer the Chaos Guardian in the End, then claim Champions of Vyx-Craft just below this quest.|"
+        "Check this box to begin. To win Vyx-Craft, your team must defeat ALL 36 bosses on the Hunt Board AND conquer the Chaos Guardian in the End, then claim Champions of Vyx-Craft just below this quest.|"
         "Campaign • Follow the hexagons to the right. Reach the Moon, visit Mars or build the Fusion Crafting Core, then defeat the Chaos Guardian in the End and recover a Chaos Shard.|"
-        "Hunt Board • Open the Hunt Board tab and check The hunt board before fighting. Complete all 25 boss contracts in any order and check Master Hunter.|"
-        "Your twelve paths and the 22 mod guide tabs are optional. Follow the large hexagons for milestones, circles for side projects and diamonds for joint projects. Use EMI to look up each target.|"
+        "Hunt Board • Open the Hunt Board tab and check The hunt board before fighting. Complete all 36 boss contracts in any order and check Master Hunter.|"
+        "Your twelve paths and the 26 mod guide tabs are optional. Follow the large hexagons for milestones, circles for side projects and diamonds for joint projects. Use EMI to look up each target.|"
         "Hold items before placing or spending them. Your team shares progress. Each player claims rewards separately.",
         0, 0, "", {"type": "checkmark"}, 5, "bread*3 torch*8", section=HOME,
         icon="vyx:tier_5_catalyst", shape="hexagon", size=1.7)
@@ -237,35 +243,42 @@ def build():
         "Use space metals and a T4 trophy for the Wyvern Core. Add a second trophy and T4 realm materials to make the Fusion Crafting Core.",
         25, 2, "t5_moon", "draconicevolution:crafting_core", 400, "experience_bottle*24", shape="hexagon")
     add("t5_chaos", "The Chaos Guardian", "Finale • Mars or fusion",
-        "After Mars or fusion, enter the End even if you took the Otherside route to space. Prepare reliable flight, charged gear, ranged damage and a return plan. Mark a safe point well away from the Chaos Island.|Break the Guardian’s crystal defenses and defeat it. Mine the exposed Chaos Crystal at the island center and escape the implosion. Hold a Chaos Shard for team credit. Once Master Hunter (all 25 boss hunts) is also complete, check Champions of Vyx-Craft on the Campaign Map.",
+        "After Mars or fusion, enter the End even if you took the Otherside route to space. Prepare reliable flight, charged gear, ranged damage and a return plan. Mark a safe point well away from the Chaos Island.|Break the Guardian’s crystal defenses and defeat it. Mine the exposed Chaos Crystal at the island center and escape the implosion. Hold a Chaos Shard for team credit. Once Master Hunter (all 36 boss hunts) is also complete, check Champions of Vyx-Craft on the Campaign Map.",
         28, 0, "t5_draconic t5_mars", "draconicevolution:chaos_shard", 1000, "beacon", minimum=1, shape="hexagon", size=1.6)
 
     # Keep the original identities when moving hunts to their own chapter.
-    add("intro", "The hunt board", "Victory pillar • Open all 25 boss contracts",
-        "Check here before your first fight. All 25 boss contracts open together. Read each target carefully. The Warden and Ender Dragon require kills. Hold the other 23 trophies before using them.|"
-        "Mark dangerous lairs and come back with better gear. Difficulty estimates and crafting tiers can differ. Complete all five rows and check Master Hunter here — required alongside The Chaos Guardian to claim Champions of Vyx-Craft.",
-        0, -7.5, "welcome", {"type": "checkmark"}, 5, "arrow*8", section=HUNTS,
+    total_hunts = len(BOUNTIES)
+    add("intro", "The hunt board", f"Victory pillar • Open all {total_hunts} boss contracts",
+        f"Check here before your first fight. All {total_hunts} boss contracts open together. Read each target carefully. The Warden and Ender Dragon require kills. Hold the other {total_hunts - 2} trophies before using them.|"
+        "Mark dangerous lairs and come back with better gear. Difficulty estimates and crafting tiers can differ. Complete all six rows and check Master Hunter here — required alongside The Chaos Guardian to claim Champions of Vyx-Craft.",
+        0, -9.0, "welcome", {"type": "checkmark"}, 5, "arrow*8", section=HUNTS,
         icon="minecraft:crossbow", shape="hexagon", size=1.3)
+    boss_tier_map = {
+        "b_fire_dragon": 2, "b_wither": 2, "b_ignis": 4, "b_ender_guardian": 4,
+        "b_valkyrie_queen": 1, "b_sun_spirit": 1, "b_ur_ghast": 1, "b_snow_queen": 1,
+        "b_sandworm": 1, "b_kraken": 1, "b_lord_pumpkinhead": 1, "b_krampus": 1,
+        "b_underworld_knight": 2, "b_withered_abomination": 2, "b_scylla": 2,
+    }
     for i, (key, (name, item, note)) in enumerate(BOUNTIES.items()):
-        row, col = divmod(i, 5)
+        row, col = divmod(i, 6)
         kill = key in ("b_warden", "b_dragon")
         icon = {"b_warden": "minecraft:sculk_shrieker", "b_dragon": "minecraft:dragon_head"}.get(key)
         target = {"type": "kill", "entity": item, "value": 1} if kill else item
-        level = {"b_fire_dragon": 2, "b_wither": 2, "b_ignis": 4, "b_ender_guardian": 4}.get(key, i // 6)
+        level = boss_tier_map.get(key, min(4, i // 6))
         gift = ("farmersdelight:chicken_sandwich*2", "golden_carrot*6", "experience_bottle*8",
                 "golden_apple*2", "diamond*3")[level]
         section = HUNTS + "_revised" if key in {"b_yeti", "b_eots", "b_ender_guardian"} else HUNTS
-        add(key, name, f"Hunt {i+1}/25 • " + ("Defeat the boss" if kill else "Hold the trophy"), note,
-            (col - 2) * 2.5, (row - 2) * 2.5, "intro", target,
+        add(key, name, f"Hunt {i+1}/{total_hunts} • " + ("Defeat the boss" if kill else "Hold the trophy"), note,
+            (col - 2.5) * 2.5, (row - 2.5) * 2.5, "intro", target,
             (50, 90, 145, 230, 340)[level], gift, section=section, icon=icon,
             shape="diamond", hide=True)
-    add("master_hunter", "Master Hunter", "Victory pillar • All 25 boss contracts",
-        "Check this after all 25 boss contracts. If one is missing, look for an unfinished diamond and check its exact trophy or kill requirement.|"
+    add("master_hunter", "Master Hunter", f"Victory pillar • All {total_hunts} boss contracts",
+        f"Check this after all {total_hunts} boss contracts. If one is missing, look for an unfinished diamond and check its exact trophy or kill requirement.|"
         "Once you have also defeated The Chaos Guardian on the Campaign Map, check Champions of Vyx-Craft to claim victory.",
-        0, 7.5, " ".join(BOUNTIES), {"type": "checkmark"}, 1000, "beacon",
+        0, 9.0, " ".join(BOUNTIES), {"type": "checkmark"}, 1000, "beacon",
         icon="minecraft:dragon_head", shape="hexagon", size=1.6, hide=True)
-    add("victory", "Champions of Vyx-Craft", "Victory • All 25 Bosses AND Chaos Guardian",
-        "True mastery of Vyx-Craft requires conquering BOTH pillars: finish all 25 boss contracts (Master Hunter on the Hunt Board) AND defeat The Chaos Guardian in the End (Chaos Shard on the right of this map).|"
+    add("victory", "Champions of Vyx-Craft", f"Victory • All {total_hunts} Bosses AND Chaos Guardian",
+        f"True mastery of Vyx-Craft requires conquering BOTH pillars: finish all {total_hunts} boss contracts (Master Hunter on the Hunt Board) AND defeat The Chaos Guardian in the End (Chaos Shard on the right of this map).|"
         "Check this box once your team has conquered every boss and the Chaos Guardian. Display the dragon head above your base — each teammate claims their own reward, and your worlds remain open.",
         0, 2.5, "t5_chaos master_hunter", {"type": "checkmark"}, 500, "dragon_head",
         icon="minecraft:nether_star", shape="hexagon", size=1.65, hide=True)
@@ -371,7 +384,7 @@ def build():
                    [k for k in quests if k not in separate], 0, "core")
     board = chapter(HUNTS, "Hunt Board", "minecraft:crossbow", groups[HUNTS], 1, "core")
     main["quest_links"] = [link("intro", -3.75, 0), link("master_hunter", -7, 0)]
-    board["quest_links"] = [link("welcome", -3, -7.5), link("victory", 3, 7.5)]
+    board["quest_links"] = [link("welcome", -3, -9.0), link("victory", 3, 9.0)]
     chapters = [main, board]
     # Order chapters grouped cleanly by CHAPTER_GROUPS order
     group_order = {gk: idx for idx, (gk, _) in enumerate(CHAPTER_GROUPS)}

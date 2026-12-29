@@ -1,6 +1,6 @@
 """Verified boss hunt metadata for scripts/generate-quests.py.
 
-Keys match the 25 bounty quests in scripts/generate-quests.py.
+Keys match the 36 bounty quests in scripts/generate-quests.py.
 Each value is (title, target, note) with two paragraphs split by "|".
 Only b_warden and b_dragon are entity kill tasks. All other entries are item checks.
 """
@@ -155,5 +155,71 @@ HUNTS = {
         "minecraft:ender_dragon",
         "Fill the End portal frame with any twelve distinct End Remastered Eyes, then bring water buckets, slow falling, a bow, blocks, and empty glass bottles. Destroy the End crystals first so the dragon cannot heal during the fight.|"
         "Your team must kill the Ender Dragon. Bottle dragon breath from the purple clouds before the final blow. If you missed credit, summon the dragon again with four End crystals around the exit portal.",
+    ),
+    "b_valkyrie_queen": (
+        "Valkyrie Queen",
+        "aether:silver_dungeon_key",
+        "Explore the floating Aether islands to locate a grand Silver Dungeon temple and defeat Valkyries inside until you hold ten Victory Medals. Speak to the Valkyrie Queen in her throne room with all ten medals to begin the duel.|"
+        "Dodge her lightning strikes and dash combos while punishing her openings. Hold the Silver Dungeon Key she drops before unlocking the treasure chest, and save spare Victory Medals for the Upgrade Orb remembrance recipe.",
+    ),
+    "b_sun_spirit": (
+        "Sun Spirit",
+        "aether:gold_dungeon_key",
+        "Search the Aether skies for a spherical Gold Dungeon island crowned with Golden Oak trees and enter its fiery sanctum. Bring fire resistance, strong food, and clean melee timing before provoking the Sun Spirit through dialogue.|"
+        "The Sun Spirit shrugs off direct hits until you knock its pale blue ice balls back into it to stun it. Hold the Gold Dungeon Key dropped alongside the Sun Altar before opening the dungeon's golden reward chest.",
+    ),
+    "b_ur_ghast": (
+        "Ur-Ghast",
+        "twilightforest:ur_ghast_trophy",
+        "Ascend a Dark Tower in the Twilight Forest after conquering the Knight Phantoms in the Goblin Knight Stronghold. Pack a strong bow, fire resistance, and blocks for the towering Carminite corridors and roof arena.|"
+        "Slay Carminite Ghastlings near the roof's Ghast Traps to charge them, then trigger the traps with redstone to yank the Ur-Ghast down into melee range. Hold the Ur-Ghast Trophy alongside its Carminite and Fiery Tears.",
+    ),
+    "b_snow_queen": (
+        "Snow Queen",
+        "twilightforest:snow_queen_trophy",
+        "First defeat an Alpha Yeti inside a Snowy Forest Yeti Lair to lift the frost curse protecting the Twilight Glacier, then climb the towering Aurora Palace. Bring knockback resistance, feather falling, and reliable ranged burst.|"
+        "Her floating ice-block sled shields her from underneath, so time shots from the sides or leap cleanly to strike her directly. Hold the Snow Queen Trophy dropped on victory to claim credit for conquering the frozen summit.",
+    ),
+    "b_sandworm": (
+        "Sirok, The Sandworm",
+        "block_factorys_bosses:sandworm_gauntlet",
+        "Scout expansive Overworld deserts for a sunken Sandworm Nest and bring mobility boots, poison antidotes, and high-burst melee or ranged weapons. Keep moving across open sand so Sirok's underground ambushes never trap you.|"
+        "Strike Sirok during its surfaced lunge and recovery windows while sidestepping its poison barrages. Hold the Sirok Gauntlet guaranteed on defeat—a venom-slinging weapon and mark of desert mastery.",
+    ),
+    "b_kraken": (
+        "Nerakyss, The Kraken",
+        "block_factorys_bosses:kraken_tooth",
+        "Sail across open oceans in search of a colossal Kraken Ship haunted by Nerakyss, The Kraken. Pack Depth Strider, Water Breathing, shield timing, and strong ranged damage for tentacles and cannon volleys.|"
+        "Clear summoned tentacles and punish the Kraken whenever it exposes itself beside the vessel. Hold a Kraken Tooth from its guaranteed drop—six to eight teeth fall per kill and forge the Kraken Trident.",
+    ),
+    "b_underworld_knight": (
+        "Helvar, the Underworld Knight",
+        "block_factorys_bosses:knight_sword",
+        "Seek an Underworld Arena deep within the Nether and unlock its Underworld Arena Door with an Underworld Arena Key. Bring fire resistance, strong armor, and disciplined shield timing against Helvar's sweeping soul slashes.|"
+        "Watch for his glowing blade waves and counterattack during recovery frames until the fallen knight falls. Hold Helvar's Sword guaranteed on victory—capable of launching powerful slashes on right-click.",
+    ),
+    "b_lord_pumpkinhead": (
+        "Lord Pumpkinhead",
+        "born_in_chaos_v1:soulbane",
+        "Craft an Infernal Evil Pumpkin from an Evil Carved Pumpkin, a Smoldering Infernal Ember, and a candle, then place and activate it at night on a wide, well-lit Overworld battlefield. Pack fire resistance, ranged pressure, and high sustain.|"
+        "Battle through Lord Pumpkinhead's mounted Felsteed charge, dismounted assault, and final floating head phase. Hold Soulbane, which drops guaranteed from its final phase alongside Pumpkin Handgun and holiday loot.",
+    ),
+    "b_krampus": (
+        "Krampus",
+        "born_in_chaos_v1:krampus_horn",
+        "Patrol snowy plains, taigas, and frozen peaks after dark to track down Krampus and his Krampus Henchmen. Bring fire weapons, knockback defense, and burst healing to weather his heavy frost strikes and bag slams.|"
+        "Cut down his henchmen quickly so you can kite and punish Krampus cleanly in open snow. Hold the Krampus Horn guaranteed on defeat alongside Krampus's Bag and Permafrost Shards.",
+    ),
+    "b_withered_abomination": (
+        "Withered Abomination",
+        "legendary_monsters:withered_bone",
+        "Craft an Eye of Soul by surrounding an ender pearl with four soul sand, then follow it across the Nether to the Soul Fortress Remains. Prepare wither-clearing milk or charms, heavy armor, and burst damage for its arena.|"
+        "Stay clear of its sweeping wither blasts and relentless charges while burning down its health pool. Hold a Withered Bone guaranteed on defeat, which pairs with Withered Horns to forge the Withered Scythe and Withered Ribcage.",
+    ),
+    "b_scylla": (
+        "Scylla",
+        "cataclysm:essence_of_the_storm",
+        "Craft an Eye of Storm with prismarine shards, a water bucket, and an eye of ender (check EMI) to locate the towering Acropolis suspended high above deep oceans. Bring reliable flight or elytra, mobility, and top late-game armor.|"
+        "Weather Scylla's hurricane lunges, lightning volleys, and Ceraunus throws across the storm-swept sky arena. Hold an Essence of the Storm from her guaranteed drop to seal mastery over Cataclysm's tempest queen.",
     ),
 }

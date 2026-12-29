@@ -1,0 +1,31 @@
+# Vyx-Craft Tech Combat Balance: Mekanism Gear (NeoForge 1.21.1)
+# Verified against Mekanism-1.21.1-10.7.20.86.jar GearConfig.class.
+# Tunes Atomic Disassembler (Tier 3), Meka-Tool (Tier 4-5), and MekaSuit (Tier 4-5)
+# so Mekanism endgame feels powerful without granting 100% AFK invincibility against
+# Cataclysm, Otherside, Space, or Chaos Guardian bosses.
+
+[atomic_disassembler]
+	# Tier 3 tech multi-tool damage (default min 4, max 20 -> max 22 to match Tier 3 melee)
+	minDamage = 4
+	maxDamage = 22
+
+[mekatool]
+	# Base 4 + Attack Amplification Units (LOW +4, MED +8, HIGH +16, EXTREME +24, MAX +32 -> up to 36 DMG = Tier 4-5)
+	baseDamage = 4
+
+	[mekatool.energy_usage]
+		# Higher per-swing energy draw for Tier 4-5 weapon hits (default 2000 J)
+		weapon = 4000
+
+[mekasuit]
+	[mekasuit.energy_usage]
+		# Meaningful battery drain when absorbing heavy Tier 4-5 boss hits (default 100000 J / dmg, magicReduce 1000 J)
+		damage = 150000
+		magicReduce = 2500
+
+	[mekasuit.damage_absorption]
+		# Keep fall-damage QoL immunity, but cap combat & magic absorption below 100%
+		# so Tier 4-5 bosses still deal chip damage and require dodging/healing (defaults: 1.0, 1.0, 1.0)
+		fallDamageReductionRatio = 1.0
+		magicDamageReductionRatio = 0.85
+		unspecifiedDamageReductionRatio = 0.90
