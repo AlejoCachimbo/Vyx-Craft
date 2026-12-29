@@ -62,26 +62,36 @@ const VYX_STARTER_GOODIES = [
 ]
 
 // Loose starter books auto-granted by mods on first join are already inside the Sovereign Pack.
-const VYX_DUPLICATE_STARTER_IDS = [
-  'ftbquests:book',
-  'patchouli:guide_book',
-  'ars_nouveau:worn_notebook',
-  'occultism:dictionary_of_spirits',
-  'malum:encyclopedia_arcana',
-  'evilcraft:origins_of_darkness',
-  'thaumaturge:runed_tablet',
-  'iceandfire:bestiary',
-  'aether:book_of_lore',
-  'eternal_starlight:book',
-  'parcool:parcool_guide',
-  'ae2:guide',
-  'powah:book',
-  'draconicevolution:info_tablet',
-  'silentgear:guide_book',
-  'silentgear:material_book',
-  'silentgear:blueprint_package',
-  'fieldguide:field_guide',
-]
+const VYX_DUPLICATE_STARTER_IDS = {
+  'ftbquests:book': true,
+  'patchouli:guide_book': true,
+  'ars_nouveau:worn_notebook': true,
+  'occultism:dictionary_of_spirits': true,
+  'malum:encyclopedia_arcana': true,
+  'evilcraft:origins_of_darkness': true,
+  'thaumaturge:runed_tablet': true,
+  'iceandfire:bestiary': true,
+  'aether:book_of_lore': true,
+  'eternal_starlight:book': true,
+  'parcool:parcool_guide': true,
+  'ae2:guide': true,
+  'powah:book': true,
+  'draconicevolution:info_tablet': true,
+  'silentgear:guide_book': true,
+  'silentgear:material_book': true,
+  'silentgear:blueprint_package': true,
+  'fieldguide:field_guide': true,
+}
+
+function vyxSafeItemOf(spec, count) {
+  const bracketIdx = spec.indexOf('[')
+  const baseId = bracketIdx >= 0 ? spec.substring(0, bracketIdx) : spec
+  if (!Item.exists(baseId)) {
+    console.warn('[Vyx-Craft Starter Pack] Item does not exist, skipping: ' + spec)
+    return null
+  }
+  return count && count > 1 ? Item.of(spec, count) : Item.of(spec)
+}
 
 function vyxBuildStarterBackpack(baseStack) {
   let pack = baseStack.copy()
@@ -105,7 +115,7 @@ function vyxBuildStarterBackpack(baseStack) {
     let upg = wrapper.getUpgradeHandler()
     for (let i = 0; i < VYX_STARTER_UPGRADES.length; i++) {
       try {
-        let uStack = Item.of(VYX_STARTER_UPGRADES[i])
+        let uStack = vyxSafeItemOf(VYX_STARTER_UPGRADES[i], 1)
         if (uStack && !uStack.isEmpty()) {
           upg.setStackInSlot(i, uStack)
         }
@@ -121,7 +131,7 @@ function vyxBuildStarterBackpack(baseStack) {
       let itemSpec = entry[1]
       let count = entry[2]
       try {
-        let gStack = count > 1 ? Item.of(itemSpec, count) : Item.of(itemSpec)
+        let gStack = vyxSafeItemOf(itemSpec, count)
         if (gStack && !gStack.isEmpty()) {
           inv.setStackInSlot(slot, gStack)
         }
@@ -140,10 +150,18 @@ function vyxBuildStarterBackpack(baseStack) {
 function vyxSweepDuplicateStarterBooks(player) {
   try {
     let inv = player.inventory
-    for (let id of VYX_DUPLICATE_STARTER_IDS) {
-      inv.clear(id)
+    let size = inv.getContainerSize()
+    let removed = 0
+    for (let i = 0; i < size; i++) {
+      let stack = inv.getItem(i)
+      if (stack && !stack.isEmpty() && VYX_DUPLICATE_STARTER_IDS[String(stack.id)]) {
+        inv.setItem(i, Item.empty)
+        removed++
+      }
     }
-    player.sendInventoryUpdate()
+    if (removed > 0) {
+      player.sendInventoryUpdate()
+    }
   } catch (e) {
     console.warn('[Vyx-Craft Starter Pack] Duplicate book sweep warning: ' + e)
   }

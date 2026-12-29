@@ -86,7 +86,7 @@ hash = "963a12a6f1a2ab55e26751aff86edeeae1e0162866a8c08ad7e7017f2c4d5f21"
 
 [[files]]
 file = "config/fancymenu/options.txt"
-hash = "40ac0abcf03074d432f050426d76ead31873b69dcc8405296773ad641134aeb4"
+hash = "6975be9194248b1c650cdf3a2d038e5e9628abcece1b95767196f82086fdab8f"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
@@ -1738,7 +1738,7 @@ hash = "2589aee6c13f5e6306d3aaceaf29e294ea5cd0a9db7ab1ebbabd9a93cacf9ed9"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_starter_chest.js"
-hash = "07d6a5ee53c53a90f460d7782a92e7344cdb5f92a97cb85de305aad47984152f"
+hash = "dd35c7a3f9d56d8069aa1186ce19f5ab39aef9a2e918ff8fdfca2576155558d5"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_synergies.js"
@@ -3137,7 +3137,7 @@ hash = "3f034a5fc6672f37aedf6f515ab7c8c7eae2aaa1ac272e736afd1d08a799a0e7"
 
 [[files]]
 file = "shaderpacks/Eclipse-Shader-Unstable.zip.txt"
-hash = "ed0f8f4279366e9440ceb66dc379e00806e9294196182de722aace94cfb88f5d"
+hash = "07a2e0efbe7d18ffcbe762bf895c41dab4437b8f3db1b9005c610749e25d07a0"
 
 [[files]]
 file = "shaderpacks/complementary-unbound.pw.toml"
@@ -3170,7 +3170,7 @@ metafile = true
 
 [[files]]
 file = "vyx-auto-update.ps1"
-hash = "973c48dfa84cbf0686da246638b271d97ea6781d5c6aa2f0b3e02de692b71465"
+hash = "a4c6ca75f266f8d37ae334deb7339a613e4008010135c8932fc110df92aae23a"
 
 [[files]]
 file = "vyx-auto-update.sh"

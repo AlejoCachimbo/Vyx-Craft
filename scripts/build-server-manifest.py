@@ -12,9 +12,26 @@ import hashlib
 import json
 import os
 from pathlib import Path
+import socket
 import tomllib
 import urllib.parse
 import urllib.request
+
+_ORIG_GETADDRINFO = socket.getaddrinfo
+
+
+def _ipv4_first_getaddrinfo(host, port, family=0, type=0, proto=0, flags=0):
+    if family == 0:
+        try:
+            res = _ORIG_GETADDRINFO(host, port, socket.AF_INET, type, proto, flags)
+            if res:
+                return res
+        except OSError:
+            pass
+    return _ORIG_GETADDRINFO(host, port, family, type, proto, flags)
+
+
+socket.getaddrinfo = _ipv4_first_getaddrinfo
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 RAW_BASE = "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main"

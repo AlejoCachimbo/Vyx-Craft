@@ -1,5 +1,5 @@
-# Vyx-Craft Balanced + Shader Grass + Pixlli LabPBR/POM Preset for Eclipse Shader (Unstable)
-# Based on Eclipse's Medium (Recommended/Balanced) profile with 3D Shader Grass & Distant Horizons tuned cleanly.
+# Vyx-Craft Balanced + Shader Grass + Seasons & Storms + Pixlli LabPBR/POM Preset for Eclipse Shader (Unstable)
+# Based on Eclipse's Medium (Recommended/Balanced) profile with 3D Shader Grass, Seasons, Storms, reduced Bloom & Distant Horizons.
 
 # --- Balanced Core Quality (Eclipse Medium / Recommended Baseline) ---
 QUARTER_RES_SSR=true
@@ -16,11 +16,7 @@ RAINBOW=1
 CUSTOM_MOON_ROTATION=true
 CUSTOM_SHADOWS_QUALITY=1
 END_ISLAND_LIGHT=true
-RIPPLE_PUDDLES=false
 RIPPLE_WATER=true
-PUDDLE_MODE=0
-ShaderSnow=0
-CUMULONIMBUS=0
 CloudLayer0=true
 CloudLayer1=true
 CloudLayer2=true
@@ -34,9 +30,28 @@ shadowMapResolution=2048
 shadowDistance=128.0
 RENDER_ENTITY_SHADOWS=false
 RENDER_PLAYER_SHADOWS=true
+TAA_UPSCALING=false
+
+# --- Bloom (Reduced for Crisper Visuals) ---
+BLOOM_STRENGTH=0.5
+BLOOMY_FOG=0.25
+
+# --- Seasons (Enabled by Default) ---
+Seasons=true
+Season_Length=24
+Start_Season=0
+Snowy_Winter=true
+
+# --- Storms & Weather (Enabled by Default) ---
+CUMULONIMBUS=1
+CUMULONIMBUS_LIGHTNING=true
+LIGHTNING_SHADOWS=1
 SAND_STORMS=true
 SNOW_STORMS=true
-TAA_UPSCALING=false
+END_LIGHTNING=true
+ShaderSnow=1
+PUDDLE_MODE=1
+RIPPLE_PUDDLES=true
 
 # --- Shader Grass (Enabled & Balanced) ---
 SHADER_GRASS_SETTING=true
