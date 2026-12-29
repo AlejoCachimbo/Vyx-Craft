@@ -15,7 +15,7 @@ echo "==> Refreshing packwiz index..."
 packwiz refresh
 
 echo "==> Exporting Modrinth pack (.mrpack)..."
-packwiz modrinth export -o "$DIST_DIR/${NAME}-${VERSION}.mrpack"
+python3 "$SCRIPT_DIR/build-mrpack.py" "$DIST_DIR/${NAME}-${VERSION}.mrpack"
 
 echo "==> Packaging standalone NeoForge server installer bundle..."
 STAGE="$(mktemp -d)"
