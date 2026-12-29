@@ -1,6 +1,6 @@
 # Vyx-Craft Master Playbook & Player Guide
 
-**Minecraft `1.21.1` · NeoForge `21.1.269` · 228 Mods · 327 quests · 15 tabs · 12 Playstyles · 8 Branching Realms · 26+ Scaled Bosses**
+**Minecraft `1.21.1` · NeoForge `21.1.269` · 229 Mods · 327 quests · 15 tabs · 12 Playstyles · 8 Branching Realms · 26+ Scaled Bosses**
 
 **How to win** — Open FTB Quests and check **Welcome to Vyx-Craft**. Either finish the space campaign and recover a Chaos Shard from the Chaos Guardian’s island or complete all 25 contracts on the Hunt Board. Check **Champions of Vyx-Craft** just below Welcome to collect your victory reward. You can keep playing after winning.
 
@@ -158,7 +158,7 @@ Beyond recipe & dimension gating, Vyx-Craft directly dials in numerical scaling 
 
 ## 6. Better Combat Universal Weapon Support
 
-Every melee weapon across all 228 mods (including **Simply Swords**, **Simply Swords: Cataclysm**, **Spartan Weaponry**, **L2 Weaponry**, and **Musket with Bayonet**) works seamlessly with **Better Combat** combos, weapon reach, sweeping arcs, and dual-wielding via:
+Every melee weapon across all 229 mods (including **Simply Swords**, **Simply Swords: Cataclysm**, **Spartan Weaponry**, **L2 Weaponry**, and **Musket with Bayonet**) works seamlessly with **Better Combat** combos, weapon reach, sweeping arcs, and dual-wielding via:
 1. Native mod `weapon_attributes` (e.g., Simply Swords, Cataclysm, etc. preserved untouched).
 2. Our custom global Paxi datapack **[`config/paxi/datapacks/vyx_better_combat/`](../config/paxi/datapacks/vyx_better_combat/)** assigning curated Better Combat movesets (`sword`, `claymore`, `katana`, `cutlass`, `dagger`, `axe`, `heavy_axe`, `double_axe`, `hammer`, `mace`, `spear`, `halberd`, `glaive`, `lance`, `scythe`, `sickle`, `claw`, `fist`, `anchor`, `staff`, `battlestaff`, `wand`, `trident`) to every modded weapon that lacked native attributes (including all 7 new boss mods, Draconic Evolution, Ice & Fire, Oritech, EvilCraft, Malum, Forbidden & Arcanus, Mowzie's, Aquamirae, Born in Chaos, Legendary Monsters, Deep Aether, Undergarden, Eternal Starlight, and Deeper & Darker).
 3. Tuned **[`config/bettercombat/fallback_compatibility.json`](../config/bettercombat/fallback_compatibility.json)** ensuring custom-crafted Silent Gear blades, hammers, spears, katanas, scythes, and axes inherit full Better Combat combos automatically.

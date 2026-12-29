@@ -50,7 +50,7 @@ hash = "0f02edc450de4173f95a0d6c293b77aae3fb7a21944920a3632e902c3ef01669"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
-hash = "2dfdab7a1bc6cdc958ebb9eddaebcc61065695ec600c1881df380ecb8796ddd2"
+hash = "5bc9c977a7cc0c6f4600ede8a8d565e245736aafcd08bca595a808e9bf718bdc"
 
 [[files]]
 file = "config/fancymenu/options.txt"
@@ -1920,6 +1920,11 @@ metafile = true
 [[files]]
 file = "mods/default-options.pw.toml"
 hash = "a6967d761dde867ccc1af53dc9f4e530eb9917a9cb21d0fc15708e8cd2c0f2ba"
+metafile = true
+
+[[files]]
+file = "mods/distanthorizons.pw.toml"
+hash = "3491403454c1f58ccb5473420e2dbfa1064d6ff993ca8d36e69364feb4e5b7a6"
 metafile = true
 
 [[files]]
