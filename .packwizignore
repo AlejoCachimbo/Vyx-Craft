@@ -6,6 +6,7 @@ CHANGELOG.md
 .github/**
 .gitignore
 .packwizignore
+docs/**
 server/**
 scripts/**
 dist/**
