@@ -153,7 +153,53 @@ foreach ($rq in $retiredQuestChapters) {
     }
 }
 
-# 5. Record synced manifest state
+# 5. One-time default enable of Pixlli resource packs in options.txt (respects manual changes afterwards)
+$pixlliMarker = Join-Path $TargetDir ".vyx-pixlli-enabled"
+if (-not (Test-Path -LiteralPath $pixlliMarker)) {
+    $optFile = Join-Path $TargetDir "options.txt"
+    $defaultOpt = Join-Path $TargetDir "config\defaultoptions\options.txt"
+    $pixlliPacks = @(
+        "file/Vyx-Craft-Pixlli-Complete.zip",
+        "file/Pixlli V58 [3D Foliage] 26.3-1.13 128x.zip"
+    )
+    if (-not (Test-Path -LiteralPath $optFile) -and (Test-Path -LiteralPath $defaultOpt)) {
+        Copy-Item -LiteralPath $defaultOpt -Destination $optFile -Force
+    } elseif (Test-Path -LiteralPath $optFile) {
+        try {
+            $optLines = Get-Content -LiteralPath $optFile
+            $foundLine = $false
+            for ($i = 0; $i -lt $optLines.Count; $i++) {
+                if ($optLines[$i] -like "resourcePacks:*") {
+                    $foundLine = $true
+                    $jsonRaw = $optLines[$i].Substring("resourcePacks:".Length).Trim()
+                    $arr = @($jsonRaw | ConvertFrom-Json)
+                    $changed = $false
+                    foreach ($p in $pixlliPacks) {
+                        if ($arr -notcontains $p) {
+                            $arr += $p
+                            $changed = $true
+                        }
+                    }
+                    if ($changed) {
+                        $optLines[$i] = "resourcePacks:" + ($arr | ConvertTo-Json -Compress)
+                        Set-Content -LiteralPath $optFile -Value $optLines -Encoding UTF8
+                        Write-Host "[Vyx-Craft] Enabled Pixlli PBR resource packs in options.txt."
+                    }
+                    break
+                }
+            }
+            if (-not $foundLine) {
+                $rpJson = (@("vanilla", "mod_resources") + $pixlliPacks) | ConvertTo-Json -Compress
+                Add-Content -LiteralPath $optFile -Value ("resourcePacks:" + $rpJson) -Encoding UTF8
+            }
+        } catch {
+            Write-Host "[Vyx-Craft] Note: could not auto-enable Pixlli in options.txt ($($_.Exception.Message))."
+        }
+    }
+    Set-Content -LiteralPath $pixlliMarker -Value "1" -NoNewline
+}
+
+# 6. Record synced manifest state
 $sortedFiles = @($currentManaged | Sort-Object)
 @{ files = $sortedFiles } | ConvertTo-Json -Depth 3 | Set-Content -LiteralPath $stateFile -Encoding UTF8
 Set-Content -LiteralPath $localShaFile -Value $remoteSha -NoNewline

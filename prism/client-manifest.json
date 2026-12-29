@@ -492,6 +492,12 @@
       "size": 1086553
     },
     {
+      "path": "mods/accessories-sodium-fix-1.0.0-1.21.1.jar",
+      "url": "https://mediafilez.forgecdn.net/files/10341/412/accessories-sodium-fix-1.0.0-1.21.1.jar",
+      "sha1": "54a6fb369bea7f8b735af970d1561c8f37ff7800",
+      "size": 5561
+    },
+    {
       "path": "mods/accessories_compat_layer-neoforge-0.1.13+1.21.1.jar",
       "url": "https://cdn.modrinth.com/data/ySnjMzLg/versions/UB8bxpVn/accessories_compat_layer-neoforge-0.1.13%2B1.21.1.jar",
       "sha1": "87032a586140cded332c0240a4aed13b50f28a44",
@@ -1858,14 +1864,14 @@
     {
       "path": "config/defaultoptions-common.toml",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/defaultoptions-common.toml",
-      "sha256": "70d13f7c6a33d3d5064f061dd4d089dc38b292889412b51f28cd5d505bf88685",
-      "size": 551
+      "sha256": "954e33ef7c78847c990ecea9619d23f8c5ff34a4378c6ada7306537462df8a7e",
+      "size": 626
     },
     {
       "path": "config/defaultoptions/options.txt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/defaultoptions/options.txt",
-      "sha256": "3b5efcb4145ba4a0e1a245ffe7f6a931d250d2d7edcfe3c3999c4def9ecfa975",
-      "size": 386
+      "sha256": "11d3a8066464f54acfc8b66729b802a16e8365b75c0660f1f93242c2afc61831",
+      "size": 407
     },
     {
       "path": "config/eccentrictome-common.toml",
@@ -4720,8 +4726,8 @@
     {
       "path": "vyx-auto-update.ps1",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/vyx-auto-update.ps1",
-      "sha256": "a4c6ca75f266f8d37ae334deb7339a613e4008010135c8932fc110df92aae23a",
-      "size": 6961
+      "sha256": "89b00cff5f0ebba10be0a18c4050d0677a7b1fef6544b79ba59a204180d9e136",
+      "size": 9190
     },
     {
       "path": "vyx-auto-update.sh",

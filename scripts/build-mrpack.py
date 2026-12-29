@@ -264,6 +264,9 @@ def main():
         out_zip.writestr("modrinth.index.json", json.dumps(modrinth_index, indent=2))
         for rel in override_files:
             out_zip.write(rel, f"overrides/{rel}")
+        # Also seed top-level overrides/options.txt on fresh .mrpack imports so Pixlli & 6/6 defaults apply immediately
+        if os.path.exists("config/defaultoptions/options.txt") and "options.txt" not in override_files:
+            out_zip.write("config/defaultoptions/options.txt", "overrides/options.txt")
         for dest_path, cached_path in cf_bundled:
             out_zip.write(cached_path, dest_path)
 

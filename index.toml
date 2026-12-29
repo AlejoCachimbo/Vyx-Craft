@@ -74,11 +74,11 @@ hash = "b3054e6545122927ec0caade058c0dfb97ad85ee40b9530ada2450551171a97b"
 
 [[files]]
 file = "config/defaultoptions-common.toml"
-hash = "70d13f7c6a33d3d5064f061dd4d089dc38b292889412b51f28cd5d505bf88685"
+hash = "954e33ef7c78847c990ecea9619d23f8c5ff34a4378c6ada7306537462df8a7e"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
-hash = "3b5efcb4145ba4a0e1a245ffe7f6a931d250d2d7edcfe3c3999c4def9ecfa975"
+hash = "11d3a8066464f54acfc8b66729b802a16e8365b75c0660f1f93242c2afc61831"
 
 [[files]]
 file = "config/eccentrictome-common.toml"
@@ -3119,6 +3119,11 @@ hash = "639d56a377ff9eeb9298a975fee77d09038d560f85dc2116ed997b78b0bafeaf"
 metafile = true
 
 [[files]]
+file = "mods/sodium-x-accessories-render-fix.pw.toml"
+hash = "689531fe41210007442e8003580d3be51f7fe4c7a204fd0ccf7ed43e7f8e9c98"
+metafile = true
+
+[[files]]
 file = "mods/sodium.pw.toml"
 hash = "6bc897a30555022634678322b8b27e3405005767c6f30175e27520d276ec9c5d"
 metafile = true
@@ -3432,7 +3437,7 @@ metafile = true
 
 [[files]]
 file = "vyx-auto-update.ps1"
-hash = "a4c6ca75f266f8d37ae334deb7339a613e4008010135c8932fc110df92aae23a"
+hash = "89b00cff5f0ebba10be0a18c4050d0677a7b1fef6544b79ba59a204180d9e136"
 
 [[files]]
 file = "vyx-auto-update.sh"
