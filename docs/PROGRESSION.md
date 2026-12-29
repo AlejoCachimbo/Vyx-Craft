@@ -3,40 +3,40 @@
 **Target:** Minecraft `1.21.1` · NeoForge `21.1.269` · 191 Mods  
 **Core Pillars:**
 1. **Four Parallel Progression Lanes** — *Tech*, *Wizardry*, *Dark Magic*, and *Bruiser / Colony* — each offering competitive **resource gathering** and **combat** at every tier.
-2. **Intra-Lane Feeding** — Similar mods in the same lane feed directly into one another rather than acting as isolated silos.
+2. **Synergy Accelerators, Never Hard Mod-Locks** — Avoiding *any* individual mod is never game-breaking. Mods remain playable standalone (just slower or pricier), while feeding sibling mods together unlocks **faster, cheaper, or higher-yield shortcut recipes**.
 3. **Zero Obsolescence** — Earlier investments (Create lines, MineColonies, Silent Gear, Ars Nouveau, Occultism, Malum, Thaumaturge) stay permanently valuable through Tier 5.
-4. **Parallel ("OR") Dimension Gates** — Every dimension key requires a previous-tier realm/boss drop + a catalyst from **any 1 of the 4 lanes**, so specialists aren't forced off-lane while parties combining lanes advance faster.
+4. **Tag-Based Parallel Dimension Gates** — Every dimension gate uses tier catalyst tags (`#vyx:tier_1_catalyst` … `#vyx:tier_5_catalyst`) craftable via **any of the 4 lanes** (plus a pricier pure-exploration/boss-drop fallback), so skipping any mod only slows progression slightly—never soft-locks it.
 
 ---
 
-## 1. Intra-Lane Feeding Webs
+## 1. Intra-Lane Synergy Webs *(Accelerators, Not Hard Locks)*
+
+> **Implementation rule for KubeJS:** Keep base recipes working (or add a pure-realm/vanilla fallback) and reward cross-mod investment with **2× yield, skipped intermediates, or deterministic recipes** that replace RNG grinds.
 
 ### Lane A — Energy & Mechanical Tech
 `Create` → `Powah!` & `AE2` → `Oritech` & `Hostile Neural Networks` & `Tesseract` → `Stellaris` → `Draconic Evolution`
-- **Create → AE2:** Create `Precision Mechanism` & `Electron Tube` feed into AE2 `ME Controller`, `Inscriber`, and `Wireless Receiver`.
-- **Create + Powah → Oritech:** Oritech `Basic Machine Frame` / `Machine Core` combines Create `Brass Casing` / `Sturdy Sheet` with Powah `Energized Steel` / `Dielectric Casing`.
-- **AE2 + Powah + Oritech → Tesseract & HNN:** Tesseract requires Powah `Ender Core` + AE2 `Fluix Pearl` + Oritech alloy; HNN `Simulation Chamber` uses an Oritech frame + AE2 processors.
-- **Oritech + Create + AE2 → Stellaris:** Stellaris `Rocket Station`, `Launch Pad`, and `Rocket Engine` require Oritech alloys/fuel + Create `Precision Mechanism` + AE2 processors + Tier 4 End/Otherside drops.
-- **Stellaris + Powah Nitro + Oritech → Draconic Evolution:** Wyvern Core & Fusion Crafting Core require Stellaris planet metals (`Desh` / `Ostrum` / `Calorite`) + Powah `Nitro Crystal` + Oritech endgame alloys.
+- **Create → AE2:** Standard AE2 Inscriber works standalone; Create `Precision Mechanism` / `Electron Tube` unlocks faster bulk processor & controller shortcuts.
+- **Create + Powah → Oritech:** Oritech works standalone; combining Create `Brass Casing` / `Sturdy Sheet` + Powah `Energized Steel` yields **2× Machine Cores / Frames**.
+- **AE2 + Powah + Oritech → Tesseract & HNN:** Each remains craftable via its base/tier recipe; cross-mod recipes with Powah `Ender Core`, AE2 `Fluix Pearl`, and Oritech frames are significantly cheaper.
+- **Tier 4–5 Convergence (Stellaris & Draconic):** Gated by **Dimension Tier** (End / Otherside / Space metals) + `#vyx:tier_4_catalyst` / `#vyx:tier_5_catalyst` (satisfiable by *any* lane, with Tech synergy recipes offering the highest output efficiency).
 - **Sophisticated Storage/Backpacks → AE2:** Early tiered storage hooks directly into AE2 Storage Buses rather than being replaced.
 
 ### Lane B — Wizardry / Arcane Magic
 `Ars Nouveau` ↔ `Thaumaturge` ↔ `Iron's Spells 'n Spellbooks` ↔ `Cataclysm: Spellbooks`
-- **Ars Nouveau ↔ Thaumaturge:** Ars `Source Gem` & `Archwood` feed into Thaumaturge arcane catalysts (`Create: Thaumaturgy` links Create too), while Thaumaturge arcane dust/crystals feed into Ars Tier 2–3 Spellbooks and `Ars Énergistique` (`Source Acceptor`).
-- **Ars Nouveau + Thaumaturge → Iron's Spells:** Iron's Spells `Scroll Forge`, `Arcane Anvil`, `Alchemist Cauldron`, and `Upgrade Orbs` incorporate Ars `Source Gem` / `Magebloom Fiber` and Thaumaturge reagents.
-- **Iron's Spells + Eternal Starlight + Ice & Fire + Cataclysm → Cataclysm: Spellbooks:** High-tier spellbooks and Eldritch/Cataclysm spells weave in Eternal Starlight crystals, Dragon Scales, and Cataclysm boss drops.
+- **Ars Nouveau ↔ Thaumaturge:** Both play cleanly solo; Ars `Source Gem` / `Archwood` and Thaumaturge reagents unlock cheaper cross-crafting shortcuts (`Create: Thaumaturgy` & `Ars Énergistique` add automation bridges).
+- **Ars Nouveau + Thaumaturge → Iron's Spells:** Solo Iron's Spells relies on dungeon looting & salvaging; feeding Ars `Source Gem` / `Magebloom` or Thaumaturge catalysts lets you **deterministically craft** Upgrade Orbs, Arcane Essence, and higher-tier Spellbooks much faster.
+- **Iron's Spells + Eternal Starlight + Ice & Fire + Cataclysm → Cataclysm: Spellbooks:** Boss drops and Starlight crystals unlock deterministic endgame spell upgrades.
 
 ### Lane C — Dark / Occult Magic
 `EvilCraft` → `Malum` → `Occultism` → `Forbidden & Arcanus`
-- **EvilCraft → Malum:** EvilCraft `Dark Gem` & blood-infused items feed into Malum `Spirit Altar` and `Soul-Stained Steel`.
-- **Malum → Occultism:** Malum spirits & `Runewood` feed into Occultism higher-tier chalks, `Dimensional Matrix`, and `Dimensional Mineshaft`.
-- **EvilCraft + Malum + Occultism → Forbidden & Arcanus:** The `Hephaestus Forge` and `Eternal Stella` (unbreakable gear) combine EvilCraft `Dark Power Gem`, Malum `Hallowed Gold` / `Malignant Pewter`, and Occultism `Iesnium`.
+- **EvilCraft ↔ Malum ↔ Occultism:** Each mod progresses normally solo; feeding EvilCraft `Dark Gem`/Blood into Malum and Malum Spirits/`Runewood` into Occultism chalks/matrices gives cheaper, higher-yield shortcuts.
+- **Forbidden & Arcanus Accelerator:** `Hephaestus Forge` upgrades & `Eternal Stella` remain obtainable through standard F&A exploration, while combining EvilCraft `Dark Power Gem` + Malum `Malignant Pewter` + Occultism `Iesnium` provides a reliable craftable shortcut.
 
 ### Lane D — Bruiser / Martial / Colony
 `MineColonies` + `Farmer's Delight` ↔ `Silent Gear` ↔ `Simply Swords` ↔ `Apotheosis` ↔ Boss Mods (`Mowzie's`, `Aquamirae`, `Ice & Fire`, `Born in Chaos`, `Legendary Monsters`, `Cataclysm`, `Relics`)
-- **MineColonies + Farmer's Delight:** Autonomous colonies supply raw materials, enchanted books, and high-saturation combat feasts for raids.
-- **Silent Gear + Boss Metals → Simply Swords & Immersive Armors:** Alloyed dimension metals (Twilight Fiery, Aether Gravitite, Undergarden Forgotten/Utherium, Starlight, Dragonsteel, Calorite) upgrade Silent Gear tools/weapons and craft Simply Swords runic/unique upgrades.
-- **Boss Trophies → Apotheosis & Dimension Keys:** Boss drops craft Apotheosis `Sigil of Socketing` / `Gem Dust` / `Mythic Reforging` catalysts and act as the Bruiser lane's dimension entry keys.
+- **MineColonies + Farmer's Delight:** Completely optional to run a colony, but running one automates bulk materials, enchanted books, and high-saturation raid feasts.
+- **Silent Gear + Dimension Metals → Simply Swords:** Alloyed dimension metals upgrade Silent Gear and unlock deterministic crafting/upgrading of Simply Swords runic & unique weapons (supplementing dungeon RNG).
+- **Boss Trophies → Apotheosis & Dimension Keys:** Boss drops craft Apotheosis socketing/reforging materials and satisfy every `#vyx:tier_X_catalyst` tag so pure combat/exploration players never have to touch tech or magic mods.
 
 ---
 
