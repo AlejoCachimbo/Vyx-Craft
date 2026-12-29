@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/AdvancedBackups.properties"
+hash = "28ba093f61d65cd602e5dfaacde03ce72de88720f04ec82e56cb9ea02fc9b60a"
+
+[[files]]
 file = "config/almostunified/duplicates.json"
 hash = "ec7a1d33fed4f0033370787834f3f5686e9eaf547e9e440ae3d19cea8f650fd8"
 
@@ -54,7 +58,7 @@ hash = "0f02edc450de4173f95a0d6c293b77aae3fb7a21944920a3632e902c3ef01669"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
-hash = "e992ee923d1acaa07bd299cb16fe43ddc8ed876a5b59d64ab3b69e70ededc8c7"
+hash = "c050351c90b52d3e1d4d63f2e8b9351e9f14536c68b0b7aba0eac6a3b7c8253e"
 
 [[files]]
 file = "config/fancymenu/options.txt"
@@ -1610,7 +1614,7 @@ hash = "ae641b018aa7d4b850253486df1988a0fa1236dbd4e036d9da0a3aa371171c02"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_ranged_scaling.js"
-hash = "db04d25aa709d69afbe02766c295b97f55c5a45a12eb073a936d935465e6bd38"
+hash = "605f1f127d3dcb788fda2e32f2af49e07c1042792eaec430e3dae3078a160bf2"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_recipe_conflicts.js"
@@ -1652,6 +1656,11 @@ hash = "74861362fa4cd4d10b2d9f07937526e00c8a2c978ef548f5a7037ba4715261f2"
 metafile = true
 
 [[files]]
+file = "mods/advanced-backups.pw.toml"
+hash = "6ff0459e53f8bc6d77862c242f96b321db7d99cc27398ced9cf7c94a39814ad0"
+metafile = true
+
+[[files]]
 file = "mods/ae2.pw.toml"
 hash = "e5a4c0315e40bab4b2ba410dd5d2dd8b7662eaea525c1b2e6bebfa35fe3e71c7"
 metafile = true
@@ -1659,6 +1668,16 @@ metafile = true
 [[files]]
 file = "mods/aether.pw.toml"
 hash = "cc3f6e6e8f1838d16e47cce9241e32176279673efb1438ff4451ccffa9579b14"
+metafile = true
+
+[[files]]
+file = "mods/alltheleaks.pw.toml"
+hash = "84bb1c9bde75416ec6299067c47953e30f2475d717aa9c85af1f9e548d32278e"
+metafile = true
+
+[[files]]
+file = "mods/almanac.pw.toml"
+hash = "251d6b4f85e9436a0a5a978e35666788065c4352974f01071130107f8812e620"
 metafile = true
 
 [[files]]
@@ -1817,6 +1836,11 @@ hash = "ba3b9990bc44bedb8eacbe11b2beffb7457cc6ddd854e78fcaf8d73d8f2578db"
 metafile = true
 
 [[files]]
+file = "mods/branded-logs.pw.toml"
+hash = "672b9f6e4987380b176621009ed23454249a1d5279db93d4093262f8335479e8"
+metafile = true
+
+[[files]]
 file = "mods/brandons-core.pw.toml"
 hash = "e86ba611faf7caeed1ea1191e17d6f396e9467a055facf94ab106ef87c24b305"
 metafile = true
@@ -1877,6 +1901,11 @@ hash = "9bb81c87fca7a6429a10e18ad8665fb9accd758f53737f1a5543787be8308e51"
 metafile = true
 
 [[files]]
+file = "mods/configurable.pw.toml"
+hash = "dcd40eb17aefa2335e200f44114967260f5b5bc3dbae4e426c19dabcc89a6019"
+metafile = true
+
+[[files]]
 file = "mods/controlling.pw.toml"
 hash = "457183ffa57dbc41080df031a87117e511b6d5fa5c488bf21bbd2c02cb0c919b"
 metafile = true
@@ -1889,6 +1918,11 @@ metafile = true
 [[files]]
 file = "mods/crash-assistant.pw.toml"
 hash = "f13994485d9005720181e64c20c8b20204edea6749030877fdcbe0b6fd6de443"
+metafile = true
+
+[[files]]
+file = "mods/crashexploitfixer.pw.toml"
+hash = "15244972e3544c32786ae43d04851e9b0af1b2e9a7de92886923bfdcf0b8fcf6"
 metafile = true
 
 [[files]]
@@ -2074,6 +2108,11 @@ metafile = true
 [[files]]
 file = "mods/farmers-delight.pw.toml"
 hash = "97347efd9e808841d72fe3599da8a11add8422e97f89ae1c85cdfc0acfa18f96"
+metafile = true
+
+[[files]]
+file = "mods/feature-recycler.pw.toml"
+hash = "3906397a3ebbc40c0978609fcf0934fab3870c2f7dd9f29ec65b1f257d7d2750"
 metafile = true
 
 [[files]]
@@ -2342,6 +2381,11 @@ hash = "c0611d8448bc043f372a008a435e14aa238ba8fca52fd1d79634424576ea9e12"
 metafile = true
 
 [[files]]
+file = "mods/lmd.pw.toml"
+hash = "80da9a0429682809b417e1f706aa43d6345b73e3581afe7be50b95b2aa7f2297"
+metafile = true
+
+[[files]]
 file = "mods/lodestone.pw.toml"
 hash = "8590e77951c4fb7c1ac4a52f8e1e0fa0103518b8c64ef3ae55ae654bfd6d2594"
 metafile = true
@@ -2379,6 +2423,11 @@ metafile = true
 [[files]]
 file = "mods/minecolonies.pw.toml"
 hash = "2c7cc7755b736ccd753f3fb7c2bb36b5b865f7b54a0d64c0d52e57a1715342af"
+metafile = true
+
+[[files]]
+file = "mods/mixintrace-reforged.pw.toml"
+hash = "238b4a0a76d7c739e757554d234c0df2388f30df31fcdf45a53c6006272b55be"
 metafile = true
 
 [[files]]
@@ -2449,6 +2498,16 @@ metafile = true
 [[files]]
 file = "mods/neat.pw.toml"
 hash = "ee3b820bf7350e4a48726ac7931e8e0e3fcd76688c7db0741a8d1d8d26adf69e"
+metafile = true
+
+[[files]]
+file = "mods/neruina.pw.toml"
+hash = "2dec6835297e950b5df86d8a879e97e279b5698d14c599c5a2a192918312c5c8"
+metafile = true
+
+[[files]]
+file = "mods/netherportalfix.pw.toml"
+hash = "748bdcbc7788a77881979189827f1baf3f6ef5fdaeb58b00e51e043c2c0abe39"
 metafile = true
 
 [[files]]
@@ -2742,6 +2801,11 @@ hash = "3934a485473e37ff0b96adb8a27cd69836ed6d2926571cafa4e0a6850ba7cf62"
 metafile = true
 
 [[files]]
+file = "mods/too-fast.pw.toml"
+hash = "49fb27f04c4ec26614fd121a7a8f7764d59949d0b6a3c32a63fb57fd2b3c8ea9"
+metafile = true
+
+[[files]]
 file = "mods/towns-and-towers.pw.toml"
 hash = "a9afe82b3d1b4975dd9f8b3272898450aeb29365678b3779059977301f88c101"
 metafile = true
@@ -2769,6 +2833,11 @@ metafile = true
 [[files]]
 file = "mods/uranus.pw.toml"
 hash = "e648a04b3c7922cabe24edae9473530fa9796aa3a4bfd82ae3de073110e33a50"
+metafile = true
+
+[[files]]
+file = "mods/uwrad.pw.toml"
+hash = "4c70550997c69637a8457d64d60b397198e9194e503bb4797aa30c4cc2d1c9da"
 metafile = true
 
 [[files]]

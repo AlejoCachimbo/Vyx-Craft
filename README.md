@@ -1,6 +1,6 @@
 # Vyx-Craft
 
-**Minecraft `1.21.1` · NeoForge `21.1.269` · 249 Mods · One shared questbook · 327 quests · 15 tabs · 12 paths · 8 Branching Realms · 26+ Scaled Bosses**
+**Minecraft `1.21.1` · NeoForge `21.1.269` · 262 Mods · One shared questbook · 327 quests · 15 tabs · 12 paths · 8 Branching Realms · 26+ Scaled Bosses**
 
 ## Recommended RAM, Java & Shaders
 - **Java:** **Java 21** (required for both client and server)

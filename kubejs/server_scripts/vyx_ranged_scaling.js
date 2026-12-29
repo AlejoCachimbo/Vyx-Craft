@@ -43,21 +43,26 @@ function vyxRangedMult(itemId) {
   return 1.0
 }
 
-NativeEvents.onEvent('net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent', event => {
-  let source = event.getSource()
-  if (!source) return
-  let attacker = source.getEntity()
-  let direct = source.getDirectEntity()
-  // Only scale player-fired projectiles (direct entity != attacker)
-  if (!attacker || !direct || attacker === direct || !attacker.isPlayer()) return
-  let target = event.getEntity()
-  if (!target || target.isPlayer()) return
+EntityEvents.beforeHurt(event => {
+  try {
+    let source = event.source
+    if (!source) return
+    let attacker = source.player
+    if (!attacker) return
+    let direct = source.immediate
+    // Only scale player-fired projectiles (immediate entity != player)
+    if (!direct || direct === attacker) return
+    let target = event.entity
+    if (!target || target.isPlayer()) return
 
-  let mainId = String(attacker.mainHandItem.id)
-  let offId = String(attacker.offHandItem.id)
-  let mult = vyxRangedMult(mainId)
-  if (mult <= 1.0) mult = vyxRangedMult(offId)
-  if (mult > 1.0) {
-    event.setAmount(event.getAmount() * mult)
+    let mainId = String(attacker.mainHandItem.id)
+    let offId = String(attacker.offHandItem.id)
+    let mult = vyxRangedMult(mainId)
+    if (mult <= 1.0) mult = vyxRangedMult(offId)
+    if (mult > 1.0) {
+      event.setDamage(event.damage * mult)
+    }
+  } catch (e) {
+    // Never interrupt entity damage ticking
   }
 })
