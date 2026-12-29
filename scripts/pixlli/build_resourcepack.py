@@ -39,6 +39,7 @@ DOMAINS = [
     ("arsenal_relics", "scripts.pixlli.rules_arsenal_relics"),
     ("neovitae_mekanism", "scripts.pixlli.rules_neovitae_mekanism"),
     ("tombstone", "scripts.pixlli.rules_tombstone"),
+    ("createaddition", "scripts.pixlli.rules_createaddition"),
 ]
 
 

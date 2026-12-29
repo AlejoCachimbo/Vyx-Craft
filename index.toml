@@ -9,6 +9,10 @@ file = "config/DistantHorizons.toml"
 hash = "32bc14c25b2f29ebac040369423d114c52a49515c76f82ab46649cc6cde872a2"
 
 [[files]]
+file = "config/Mekanism/common.toml"
+hash = "135c4f3482c6581b8d48843a004a88e15389c4932540d19560fb2ed11f5c5803"
+
+[[files]]
 file = "config/accessories.json5"
 hash = "40e012ea32e8f5404b05a1abf77b86e439801646c1f69665063689c0c090a58d"
 
@@ -1877,6 +1881,10 @@ file = "kubejs/server_scripts/vyx_base_protection.js"
 hash = "ab4f48fe619f9015c2a348be937a1b36c4b35de45a4d3baabd2d0b61d268b3b4"
 
 [[files]]
+file = "kubejs/server_scripts/vyx_blood_energy_compat.js"
+hash = "be5fe8740e748cd21a7d5a6faf2037d80974c7415f14eb494c35f7c837da84da"
+
+[[files]]
 file = "kubejs/server_scripts/vyx_boss_scaling.js"
 hash = "7258036b52feb3848a1ac4e0e904470f9e710bdb86e6cf08ea0275be398df6ea"
 
@@ -2251,6 +2259,11 @@ metafile = true
 [[files]]
 file = "mods/create.pw.toml"
 hash = "dcaf5f2e28db0b9a127d0167456832341045ddc9aec058c3d9fcf53f618d2404"
+metafile = true
+
+[[files]]
+file = "mods/createaddition.pw.toml"
+hash = "e5052e0fcba9af1e3c6c0734829b441bc5a23012108bf203ca01825ca12ff6b1"
 metafile = true
 
 [[files]]
@@ -3355,7 +3368,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/vyx-craft-pixlli-complete.pw.toml"
-hash = "e604882da4f320ab2ad1051c12130d18487e153ae57739ea5809d82fbdb326a3"
+hash = "9ed9e40c371fa5d23497a877538d1953b9e77c7bd4f7b232733220cd663b3de8"
 metafile = true
 
 [[files]]
