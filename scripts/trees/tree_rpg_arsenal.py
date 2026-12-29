@@ -211,7 +211,7 @@ TREES = [
                 "shape": "circle",
                 "desc": [
                     "Craft Explorer's Compass from four cobwebs, four cracked stone bricks, and a compass in the center. Right-click to search for specific structures—from Pillager Outposts and Ancient Cities to Cataclysm boss arenas and modded dungeons.",
-                    "Pair Explorer's Compass with your Waystones and ParCool mobility gear to turn boss hunting into a surgical campaign. When a structure sits thousands of blocks out, bring a spare Waystone to anchor your return trip.",
+                    "Pair Explorer's Compass with your Waystones and mobility Artifacts to turn boss hunting into a surgical campaign. When a structure sits thousands of blocks out, bring a spare Waystone to anchor your return trip.",
                 ],
             },
             {
@@ -248,7 +248,7 @@ TREES = [
                 "shape": "square",
                 "desc": [
                     "Craft a Cooking Pot from five iron ingots, two bricks, a water bucket, and a wooden shovel, then rest it directly atop your Campfire or a Farmer's Delight Stove. Combine meats, crops, and bowls to simmer hearty dishes.",
-                    "Nourishment and Comfort buffs from cooked meals keep natural health regeneration rolling between Better Combat combos and ParCool sprints. Pack bowls into your backpack's Feeding Upgrade so you never stall out mid-fight.",
+                    "Nourishment and Comfort buffs from cooked meals keep natural health regeneration rolling between Better Combat combos and Combat Roll dodges. Pack bowls into your backpack's Feeding Upgrade so you never stall out mid-fight.",
                 ],
             },
             {
@@ -511,59 +511,8 @@ TREES = [
                 ],
             },
             # =================================================================
-            # LOWER INNER (y=2.5): ParCool, Combat Roll & Pufferfish's Skills
+            # LOWER INNER (y=2.5): Combat Roll & Pufferfish's Skills
             # =================================================================
-            {
-                "id": "parcool_guide",
-                "title": "ParCool Field Manual",
-                "subtitle": "Master vaulting, wall-runs, slides, and parkour stamina",
-                "x": 2.5,
-                "y": 2.5,
-                "deps": ["camp_start"],
-                "item": "parcool:parcool_guide",
-                "icon": "parcool:parcool_guide",
-                "reward": "minecraft:golden_carrot*6 minecraft:leather_boots",
-                "xp": 30,
-                "shape": "square",
-                "desc": [
-                    "Craft the ParCool Guide (check JEI—typically a book and leather/feather) and open it to review every movement technique: Vault, Cling to Cliff, Wall-Jump, Slide, Fast Run, Dive, and Breakfall.",
-                    "Watch your ParCool Stamina bar while sprinting or vaulting; draining it completely leaves you briefly winded. Check Key Binds to customize Slide, Dodge, and Fast Run so movement feels effortless in combat.",
-                ],
-            },
-            {
-                "id": "traceur_gear",
-                "title": "Traceur Boots & Gloves",
-                "subtitle": "Equip dedicated parkour gear to conserve stamina and boost grip",
-                "x": 5.0,
-                "y": 2.5,
-                "deps": ["parcool_guide"],
-                "item": "parcool:traceur_boots parcool:traceur_gloves",
-                "icon": "parcool:traceur_boots",
-                "reward": "minecraft:feather*16 minecraft:iron_ingot*6",
-                "xp": 55,
-                "shape": "circle",
-                "desc": [
-                    "Craft Traceur Boots and Traceur Gloves (check JEI for wool, leather, and string patterns) to optimize your ParCool stamina economy and agility during long climbs and dungeon runs.",
-                    "Even before you unlock magical flight or Elytra, ParCool's Wall-Jump + Cling + Breakfall chain lets you scale cliffs, cross ravines, and dodge heavy melee bosses with zero fall damage.",
-                ],
-            },
-            {
-                "id": "grappling_zipline",
-                "title": "Grappling Hook & Ziplines",
-                "subtitle": "Anchor zipline cables and swing across vertical canyons",
-                "x": 7.5,
-                "y": 2.5,
-                "deps": ["traceur_gear"],
-                "item": "parcool:grappling_hook",
-                "icon": "parcool:grappling_hook",
-                "reward": "parcool:iron_zipline_hook parcool:zipline_rope*8",
-                "xp": 85,
-                "shape": "diamond",
-                "desc": [
-                    "Craft a ParCool Grappling Hook from iron, sticks, and rope/string (check JEI) to latch onto ledges, rafters, and dungeon ceilings when vertical climbs outstretch a normal jump.",
-                    "Use the rewarded Iron Zipline Hook and Zipline Rope to string fast-travel cables between your watchtowers, mine shafts, and colony terraces—fast, fuel-free, and endlessly fun to ride.",
-                ],
-            },
             {
                 "id": "combat_roll_prep",
                 "title": "Combat Roll & Footwork",
@@ -683,7 +632,7 @@ TREES = [
                 "shape": "circle",
                 "desc": [
                     "Explore underground campsites, Lootr dungeon chests, and suspicious chests (watch out for Mimics!) to claim Running Shoes. Equip them in your Curios Feet slot for effortless sprint speed and step-assist.",
-                    "Completing this hunt also awards a Cloud in a Bottle for mid-air double jumps. Stacking mobility Artifacts with ParCool wall-jumps and Combat Roll turns every boss arena into your playground.",
+                    "Completing this hunt also awards a Cloud in a Bottle for mid-air double jumps. Stacking mobility Artifacts with Combat Roll turns every boss arena into your playground.",
                 ],
             },
             {

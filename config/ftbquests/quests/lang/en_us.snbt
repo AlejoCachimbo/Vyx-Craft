@@ -378,6 +378,17 @@
 		"Link outposts with Tesseracts and automate factories via CC: Tweaked."
 		"For step-by-step instructions, see Automation • HNN, Mob Farms, Computers \\& Flight."
 	]
+	quest.3EAFC25BA40F17A8.title: "Mekanism Digital Miner \\& Fission"
+	quest.3EAFC25BA40F17A8.quest_subtitle: "Industrial Artificer • Optional"
+	quest.3EAFC25BA40F17A8.quest_desc: [
+		"Combine Undergarden Utherium and a T2 trophy for a Digital Miner, then enter Eternal Starlight for Fission Reactors."
+		"For step-by-step instructions, see Mekanism • Chemical \\& Atomic Tech."
+	]
+	quest.65FA213B35C13E89.title: "Mekanism Antimatter \\& Fusion"
+	quest.65FA213B35C13E89.quest_subtitle: "Industrial Artificer • Optional"
+	quest.65FA213B35C13E89.quest_desc: [
+		"Run a Supercritical Phase Shifter for Antimatter Pellets and ignite a D-T Fusion Reactor with Stellaris space metals."
+	]
 	quest.6AFE00B84457409A.title: "Stamped processors"
 	quest.6AFE00B84457409A.quest_subtitle: "Industrial Artificer • Optional"
 	quest.6AFE00B84457409A.quest_desc: [
@@ -440,6 +451,12 @@
 	quest.3D2156045917F7A2.quest_desc: [
 		"Stream Hostile Neural Networks loot \\& Tesseract drops straight into Barracks restocks."
 		"For step-by-step instructions, see Automation • HNN, Mob Farms, Computers \\& Flight."
+	]
+	quest.7A91674389931420.title: "Applied Mekanistics \\& QIO Grid"
+	quest.7A91674389931420.quest_subtitle: "Industrial Governor • Optional"
+	quest.7A91674389931420.quest_desc: [
+		"Store Mekanism gases directly inside your colony AE2 network with Applied Mekanistics, then upgrade to QIO."
+		"For step-by-step instructions, see Mekanism • Chemical \\& Atomic Tech."
 	]
 	quest.5B675D092628CF91.title: "Power the outposts"
 	quest.5B675D092628CF91.quest_subtitle: "Industrial Governor • Optional"
@@ -659,6 +676,12 @@
 		"Unleash maxed Cataclysm: Spellbooks \\& Ars utility from a Draconic shield rig."
 		"For step-by-step instructions, see Draconic Evolution • Fusion, Reactors \\& Chaos."
 	]
+	quest.3A7FD87047B43405.title: "Mekanism Infuser \\& Chemical Storage"
+	quest.3A7FD87047B43405.quest_subtitle: "Techno-Arcanist (Magitek) • Optional"
+	quest.3A7FD87047B43405.quest_desc: [
+		"Start Mekanism's Metallurgic Infuser and pair Applied Mekanistics Chemical Cell Housings with your AE2 network."
+		"For step-by-step instructions, see Mekanism • Chemical \\& Atomic Tech."
+	]
 	quest.2DB24CE02FC1E4BE.title: "CC: Tweaked \\& Oritech Exo-Suit"
 	quest.2DB24CE02FC1E4BE.quest_subtitle: "Techno-Arcanist (Magitek) • Optional"
 	quest.2DB24CE02FC1E4BE.quest_desc: [
@@ -800,6 +823,11 @@
 		"Infuse a Dark Nether Star at Hephaestus Forge Tier 5 for ultimate dark rituals."
 		"For step-by-step instructions, see Thaumaturge \\& Forbidden Arcanus • Vis \\& Hephaestus."
 	]
+	quest.2279EA120CAA4CAB.title: "Neo Vitae Altars \\& Demon Will"
+	quest.2279EA120CAA4CAB.quest_subtitle: "Dread Occultist • Optional"
+	quest.2279EA120CAA4CAB.quest_desc: [
+		"Raise an Ara Vitae to Tier 5, master the Hellfire Forge and Spiritus Gems, and bind a Dominus Orb of Vitae."
+	]
 	quest.5FD8BCCD33636CA7.title: "Bottled malice"
 	quest.5FD8BCCD33636CA7.quest_subtitle: "Dread Occultist • Optional"
 	quest.5FD8BCCD33636CA7.quest_desc: [
@@ -833,6 +861,18 @@
 	quest.543EAFD9BE0F33A2.quest_desc: [
 		"Power Draconic Fusion \\& Energy Cores with dark-industrial throughput and slay Chaos."
 	]
+	quest.1D38BE73B57A8374.title: "Neo Vitae Blood Altar"
+	quest.1D38BE73B57A8374.quest_subtitle: "Soulforge Mechanist • Optional"
+	quest.1D38BE73B57A8374.quest_desc: [
+		"Build an Ara Vitae alongside EvilCraft Blood Infusers to forge Tabula Rasa slates and your first Novicius Orb."
+		"For step-by-step instructions, see Neo Vitae • Blood Altars \\& Demon Will."
+	]
+	quest.5D93DF42292B6F89.title: "Sanguine Neural Networks"
+	quest.5D93DF42292B6F89.quest_subtitle: "Soulforge Mechanist • Optional"
+	quest.5D93DF42292B6F89.quest_desc: [
+		"Bridge Hostile Neural Networks prediction matrices with Neo Vitae slates for lag-free automated Life Essence."
+		"For step-by-step instructions, see Neo Vitae • Blood Altars \\& Demon Will."
+	]
 	quest.1CFCD9F01E045E88.title: "Orbital Marid 6x Refining"
 	quest.1CFCD9F01E045E88.quest_subtitle: "Soulforge Mechanist • Optional"
 	quest.1CFCD9F01E045E88.quest_desc: [
@@ -849,6 +889,12 @@
 	quest.27DE5DBE17F87425.quest_desc: [
 		"Power machines with Powah and feed EvilCraft Blood from an Easy Mob Farm."
 		"For step-by-step instructions, see Power • Powah! \\& Oritech Reactors."
+	]
+	quest.166EDEA77BEAF7E1.title: "Mekanism Refining \\& Chemical Tech"
+	quest.166EDEA77BEAF7E1.quest_subtitle: "Soulforge Mechanist • Optional"
+	quest.166EDEA77BEAF7E1.quest_desc: [
+		"Pair Mekanism Steel Casings, 3x-5x ore processing, and Fission power with your Occultism mineshaft."
+		"For step-by-step instructions, see Mekanism • Chemical \\& Atomic Tech."
 	]
 	quest.5701BE9803BF6835.title: "A second use for blood"
 	quest.5701BE9803BF6835.quest_subtitle: "Soulforge Mechanist • Optional"
@@ -889,6 +935,24 @@
 	quest.4CC05473515C6BA5.quest_subtitle: "Sanguine Cult Sovereign • Optional"
 	quest.4CC05473515C6BA5.quest_desc: [
 		"Feed Miner ores to a Foliot Crusher (2x) and condense blood in Blood Infusers."
+	]
+	quest.253F736D9E10C6F2.title: "Sanguine Neural Networks"
+	quest.253F736D9E10C6F2.quest_subtitle: "Sanguine Cult Sovereign • Optional"
+	quest.253F736D9E10C6F2.quest_desc: [
+		"Unite Hostile Neural Networks with Neo Vitae Suffering Incorporated for massive lag-free LP generation."
+		"For step-by-step instructions, see Neo Vitae • Blood Altars \\& Demon Will."
+	]
+	quest.3EF14FA638A98262.title: "Neo Vitae Ara Vitae"
+	quest.3EF14FA638A98262.quest_subtitle: "Sanguine Cult Sovereign • Optional"
+	quest.3EF14FA638A98262.quest_desc: [
+		"Consecrate an Ara Vitae in your citadel to distill Life Essence into Tabula slates and Blood Orbs."
+		"For step-by-step instructions, see Neo Vitae • Blood Altars \\& Demon Will."
+	]
+	quest.1C5083527A430D83.title: "Blood Rituals \\& Incense"
+	quest.1C5083527A430D83.quest_subtitle: "Sanguine Cult Sovereign • Optional"
+	quest.1C5083527A430D83.quest_desc: [
+		"Combine a T1 trophy and Tabula Robur to unlock the Master Ritual Stone and Ritual Diviner."
+		"For step-by-step instructions, see Neo Vitae • Blood Altars \\& Demon Will."
 	]
 	quest.1EB46D27E58E599B.title: "Ancient Tome Dark Rituals"
 	quest.1EB46D27E58E599B.quest_subtitle: "Sanguine Cult Sovereign • Optional"
@@ -1039,6 +1103,17 @@
 		"Pair the Harbinger Laser Gatling with Perfect Apotheosis Gems."
 		"For step-by-step instructions, see Tier 4 Realms • Nether, Otherside, End \\& Cataclysm."
 	]
+	quest.2406CE832033AF48.title: "Mekanism Jetpack \\& Disassembler"
+	quest.2406CE832033AF48.quest_subtitle: "Mecha Warlord • Optional"
+	quest.2406CE832033AF48.quest_desc: [
+		"Strap on an Armored Jetpack and wield an Atomic Disassembler before scaling up to endgame exo-armor."
+		"For step-by-step instructions, see Mekanism • Chemical \\& Atomic Tech."
+	]
+	quest.1D9CB0A7E19C8420.title: "MekaSuit \\& Meka-Tool"
+	quest.1D9CB0A7E19C8420.quest_subtitle: "Mecha Warlord • Optional"
+	quest.1D9CB0A7E19C8420.quest_desc: [
+		"Weave Otherside Reinforced Echo Shards, Polonium Pellets, and a T4 trophy into the modular MekaSuit."
+	]
 	quest.2FD9BBC285EC2302.title: "Armored circuitry"
 	quest.2FD9BBC285EC2302.quest_subtitle: "Mecha Warlord • Optional"
 	quest.2FD9BBC285EC2302.quest_desc: [
@@ -1077,6 +1152,12 @@
 	quest.2B06EC3382CC3B37.quest_desc: [
 		"Try Better Combat combos with a Malum Crude Scythe or Simply Swords Halberd."
 		"For step-by-step instructions, see Malum \\& EvilCraft • Spirits \\& Blood Magic."
+	]
+	quest.111E7DA9E6756D01.title: "Neo Vitae Sentient Blades"
+	quest.111E7DA9E6756D01.quest_subtitle: "Arcane Spellblade • Optional"
+	quest.111E7DA9E6756D01.quest_desc: [
+		"Forge a Sentient Sword or Scythe at the Hellfire Forge that scales dynamically with carried Spiritus Demon Will."
+		"For step-by-step instructions, see Neo Vitae • Blood Altars \\& Demon Will."
 	]
 	quest.1F0630FB1722F5C8.title: "The Incinerator \\& Godforged"
 	quest.1F0630FB1722F5C8.quest_subtitle: "Arcane Spellblade • Optional"
@@ -1235,7 +1316,7 @@
 	quest.4D7ED25AF670FEBB.quest_subtitle: "Track down dungeons, strongholds, and Cataclysm citadels"
 	quest.4D7ED25AF670FEBB.quest_desc: [
 		"Craft Explorer's Compass from four cobwebs, four cracked stone bricks, and a compass in the center. Right-click to search for specific structures—from Pillager Outposts and Ancient Cities to Cataclysm boss arenas and modded dungeons."
-		"Pair Explorer's Compass with your Waystones and ParCool mobility gear to turn boss hunting into a surgical campaign. When a structure sits thousands of blocks out, bring a spare Waystone to anchor your return trip."
+		"Pair Explorer's Compass with your Waystones and mobility Artifacts to turn boss hunting into a surgical campaign. When a structure sits thousands of blocks out, bring a spare Waystone to anchor your return trip."
 	]
 	quest.13D365FC0CAF22FF.title: "Netherite Expedition Pack"
 	quest.13D365FC0CAF22FF.quest_subtitle: "Fireproof 120-slot capstone backpack with seven upgrade bays"
@@ -1247,7 +1328,7 @@
 	quest.587C08A8723F27E7.quest_subtitle: "Upgrade from dry rations to high-saturation Farmer's Delight meals"
 	quest.587C08A8723F27E7.quest_desc: [
 		"Craft a Cooking Pot from five iron ingots, two bricks, a water bucket, and a wooden shovel, then rest it directly atop your Campfire or a Farmer's Delight Stove. Combine meats, crops, and bowls to simmer hearty dishes."
-		"Nourishment and Comfort buffs from cooked meals keep natural health regeneration rolling between Better Combat combos and ParCool sprints. Pack bowls into your backpack's Feeding Upgrade so you never stall out mid-fight."
+		"Nourishment and Comfort buffs from cooked meals keep natural health regeneration rolling between Better Combat combos and Combat Roll dodges. Pack bowls into your backpack's Feeding Upgrade so you never stall out mid-fight."
 	]
 	quest.2F9EE4B6DF1064F6.title: "Field Sleeping Bag"
 	quest.2F9EE4B6DF1064F6.quest_subtitle: "Pass dangerous nights on the road without moving your home spawn"
@@ -1339,24 +1420,6 @@
 		"Earn or craft a Deer Trophy from Wildernature hunting contracts and mount it proudly on the wall of your hunting cabin or guild hall."
 		"Completing this capstone grants both the Bison Trophy and Swift Fox Trophy to finish out your lodge collection, celebrating mastery over Vyx-Craft's living wilderness."
 	]
-	quest.75211059BA420177.title: "ParCool Field Manual"
-	quest.75211059BA420177.quest_subtitle: "Master vaulting, wall-runs, slides, and parkour stamina"
-	quest.75211059BA420177.quest_desc: [
-		"Craft the ParCool Guide (check JEI—typically a book and leather/feather) and open it to review every movement technique: Vault, Cling to Cliff, Wall-Jump, Slide, Fast Run, Dive, and Breakfall."
-		"Watch your ParCool Stamina bar while sprinting or vaulting; draining it completely leaves you briefly winded. Check Key Binds to customize Slide, Dodge, and Fast Run so movement feels effortless in combat."
-	]
-	quest.2B08F61823920936.title: "Traceur Boots \\& Gloves"
-	quest.2B08F61823920936.quest_subtitle: "Equip dedicated parkour gear to conserve stamina and boost grip"
-	quest.2B08F61823920936.quest_desc: [
-		"Craft Traceur Boots and Traceur Gloves (check JEI for wool, leather, and string patterns) to optimize your ParCool stamina economy and agility during long climbs and dungeon runs."
-		"Even before you unlock magical flight or Elytra, ParCool's Wall-Jump + Cling + Breakfall chain lets you scale cliffs, cross ravines, and dodge heavy melee bosses with zero fall damage."
-	]
-	quest.31B579B5A9AAF8D8.title: "Grappling Hook \\& Ziplines"
-	quest.31B579B5A9AAF8D8.quest_subtitle: "Anchor zipline cables and swing across vertical canyons"
-	quest.31B579B5A9AAF8D8.quest_desc: [
-		"Craft a ParCool Grappling Hook from iron, sticks, and rope/string (check JEI) to latch onto ledges, rafters, and dungeon ceilings when vertical climbs outstretch a normal jump."
-		"Use the rewarded Iron Zipline Hook and Zipline Rope to string fast-travel cables between your watchtowers, mine shafts, and colony terraces—fast, fuel-free, and endlessly fun to ride."
-	]
 	quest.61999DC2123B13B9.title: "Combat Roll \\& Footwork"
 	quest.61999DC2123B13B9.quest_subtitle: "Enchant your gear for multi-rolls and crisp dodge recovery"
 	quest.61999DC2123B13B9.quest_desc: [
@@ -1397,7 +1460,7 @@
 	quest.551B672B3EE472EB.quest_subtitle: "Hunt Mimics and campsites for speed and aerial curios"
 	quest.551B672B3EE472EB.quest_desc: [
 		"Explore underground campsites, Lootr dungeon chests, and suspicious chests (watch out for Mimics!) to claim Running Shoes. Equip them in your Curios Feet slot for effortless sprint speed and step-assist."
-		"Completing this hunt also awards a Cloud in a Bottle for mid-air double jumps. Stacking mobility Artifacts with ParCool wall-jumps and Combat Roll turns every boss arena into your playground."
+		"Completing this hunt also awards a Cloud in a Bottle for mid-air double jumps. Stacking mobility Artifacts with Combat Roll turns every boss arena into your playground."
 	]
 	quest.46A02C5E95D53C20.title: "Combat Relics \\& Gloves"
 	quest.46A02C5E95D53C20.quest_subtitle: "Amplify Better Combat swings with Curios hand artifacts"

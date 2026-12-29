@@ -1023,6 +1023,58 @@
 			dependencies: [ "4DE40E6FE5772CB7" ]
 		}
 		{
+			id: "3EAFC25BA40F17A8"
+			icon: { id: "mekanism:digital_miner" }
+			x: 17.625d
+			y: -6.375d
+			shape: "circle"
+			size: 0.9d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "mekanism:digital_miner", count: 1 }
+					count: 1
+					id: "30F28DF391E2883C"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 40, id: "1CD00BB67DBFDC8E" }
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 4
+					id: "7815FA0A31F4C66D"
+				}
+			]
+			dependencies: [ "6EFED6241745009A" ]
+		}
+		{
+			id: "65FA213B35C13E89"
+			icon: { id: "mekanism:pellet_antimatter" }
+			x: 20.875d
+			y: -6.375d
+			shape: "circle"
+			size: 0.9d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "mekanism:pellet_antimatter", count: 1 }
+					count: 1
+					id: "5AEFEB91A50AC8F7"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 50, id: "102E7A662930F871" }
+				{
+					type: "item"
+					item: { id: "minecraft:golden_carrot", count: 1 }
+					count: 5
+					id: "6209E43C574D1EA7"
+				}
+			]
+			dependencies: [ "4C5AE4B7046B25F7" ]
+		}
+		{
 			id: "6AFE00B84457409A"
 			icon: { id: "ae2:engineering_processor" }
 			x: 11.125d
@@ -1313,6 +1365,32 @@
 				}
 			]
 			dependencies: [ "6EF0751129B06811" ]
+		}
+		{
+			id: "7A91674389931420"
+			icon: { id: "appmek:chemical_cell_housing" }
+			x: 17.625d
+			y: -12.375d
+			shape: "circle"
+			size: 0.9d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "appmek:chemical_cell_housing", count: 1 }
+					count: 1
+					id: "5A5E3D9A0183FF84"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 40, id: "191CEB9DC3781C3C" }
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 4
+					id: "5DC396E0AD266DA8"
+				}
+			]
+			dependencies: [ "2FCAEE5CC9B51773" ]
 		}
 		{
 			id: "5B675D092628CF91"
@@ -2283,6 +2361,32 @@
 			dependencies: [ "5A4F5A2BAF1A7D9D" ]
 		}
 		{
+			id: "3A7FD87047B43405"
+			icon: { id: "mekanism:metallurgic_infuser" }
+			x: -11.125d
+			y: -12.375d
+			shape: "circle"
+			size: 0.9d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "mekanism:metallurgic_infuser", count: 1 }
+					count: 1
+					id: "75E2C999C93E53AD"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 20, id: "1639A380861EDF7C" }
+				{
+					type: "item"
+					item: { id: "minecraft:cooked_beef", count: 1 }
+					count: 3
+					id: "7707CC3C436E20A7"
+				}
+			]
+			dependencies: [ "1424FF45926EF119" ]
+		}
+		{
 			id: "2DB24CE02FC1E4BE"
 			icon: { id: "computercraft:computer_advanced" }
 			x: -14.375d
@@ -2931,6 +3035,32 @@
 			dependencies: [ "2EB9309D4026143A" ]
 		}
 		{
+			id: "2279EA120CAA4CAB"
+			icon: { id: "neovitae:blood_orb_archmage" }
+			x: -20.875d
+			y: 9.625d
+			shape: "circle"
+			size: 0.9d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "neovitae:blood_orb_archmage", count: 1 }
+					count: 1
+					id: "1BE521352107E55E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 50, id: "699F90DE7050DE5B" }
+				{
+					type: "item"
+					item: { id: "minecraft:golden_carrot", count: 1 }
+					count: 5
+					id: "53B74FAE7F37B5BF"
+				}
+			]
+			dependencies: [ "23C18F7DD4B1A57C" ]
+		}
+		{
 			id: "5FD8BCCD33636CA7"
 			icon: { id: "malum:wicked_spirit" }
 			x: -14.375d
@@ -3093,6 +3223,58 @@
 			dependencies: [ "267D95C25EE3B5B2" ]
 		}
 		{
+			id: "1D38BE73B57A8374"
+			icon: { id: "neovitae:ara_vitae" }
+			x: -7.875d
+			y: 12.375d
+			shape: "circle"
+			size: 0.9d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "neovitae:ara_vitae", count: 1 }
+					count: 1
+					id: "214AA1853AAE1AD0"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 10, id: "63E2264A55A50F44" }
+				{
+					type: "item"
+					item: { id: "farmersdelight:apple_pie_slice", count: 1 }
+					count: 2
+					id: "485FBB03BAB208F8"
+				}
+			]
+			dependencies: [ "76D053F7CAF33631" ]
+		}
+		{
+			id: "5D93DF42292B6F89"
+			icon: { id: "sanguine_networks:virtual_sacrificer" }
+			x: -14.375d
+			y: 12.375d
+			shape: "circle"
+			size: 0.9d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "sanguine_networks:virtual_sacrificer", count: 1 }
+					count: 1
+					id: "2ADB88774523C224"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 30, id: "557499BF964971B0" }
+				{
+					type: "item"
+					item: { id: "minecraft:lapis_lazuli", count: 1 }
+					count: 5
+					id: "45047576712D9ACB"
+				}
+			]
+			dependencies: [ "73CEDFF74430FD5E" ]
+		}
+		{
 			id: "1CFCD9F01E045E88"
 			icon: { id: "stellaris:neptunium_ingot" }
 			x: -20.875d
@@ -3169,6 +3351,32 @@
 				}
 			]
 			dependencies: [ "6D7806A015976AFF" ]
+		}
+		{
+			id: "166EDEA77BEAF7E1"
+			icon: { id: "mekanism:steel_casing" }
+			x: -17.625d
+			y: 15.625d
+			shape: "circle"
+			size: 0.9d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "mekanism:steel_casing", count: 1 }
+					count: 1
+					id: "189E876E5985CE8F"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 40, id: "4A238D1E4241883D" }
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 4
+					id: "68AB6DB7DFDF869D"
+				}
+			]
+			dependencies: [ "267D95C25EE3B5B2" ]
 		}
 		{
 			id: "5701BE9803BF6835"
@@ -3363,6 +3571,84 @@
 				}
 			]
 			dependencies: [ "249E2E3C10351ED7" ]
+		}
+		{
+			id: "253F736D9E10C6F2"
+			icon: { id: "sanguine_networks:suffering_incorporated" }
+			x: -17.625d
+			y: 18.375d
+			shape: "circle"
+			size: 0.9d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "sanguine_networks:suffering_incorporated", count: 1 }
+					count: 1
+					id: "72F7AEBC02CAB438"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 40, id: "5372858C954627B4" }
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 4
+					id: "29BFC7F28084B04F"
+				}
+			]
+			dependencies: [ "37C09DF59AA5E027" ]
+		}
+		{
+			id: "3EF14FA638A98262"
+			icon: { id: "neovitae:ara_vitae" }
+			x: -7.875d
+			y: 21.625d
+			shape: "circle"
+			size: 0.9d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "neovitae:ara_vitae", count: 1 }
+					count: 1
+					id: "17533EDD5940D388"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 10, id: "2DDE4D78B891B9EC" }
+				{
+					type: "item"
+					item: { id: "farmersdelight:apple_pie_slice", count: 1 }
+					count: 2
+					id: "21CB635CBC1B3CC9"
+				}
+			]
+			dependencies: [ "249E2E3C10351ED7" ]
+		}
+		{
+			id: "1C5083527A430D83"
+			icon: { id: "neovitae:master_ritual_stone" }
+			x: -11.125d
+			y: 21.625d
+			shape: "circle"
+			size: 0.9d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "neovitae:master_ritual_stone", count: 1 }
+					count: 1
+					id: "1C7BE0B6AE7CCDDB"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 20, id: "345B17DFC62034F3" }
+				{
+					type: "item"
+					item: { id: "minecraft:cooked_beef", count: 1 }
+					count: 3
+					id: "2A57555AEB7C1D8B"
+				}
+			]
+			dependencies: [ "57B95104393798EB" ]
 		}
 		{
 			id: "1EB46D27E58E599B"
@@ -4047,6 +4333,58 @@
 			dependencies: [ "659AC29C7D3C3EDA" ]
 		}
 		{
+			id: "2406CE832033AF48"
+			icon: { id: "mekanism:jetpack_armored" }
+			x: 11.125d
+			y: 15.625d
+			shape: "circle"
+			size: 0.9d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "mekanism:jetpack_armored", count: 1 }
+					count: 1
+					id: "49F11CABDFE7E56D"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 20, id: "4DE28ACD6817516F" }
+				{
+					type: "item"
+					item: { id: "minecraft:cooked_beef", count: 1 }
+					count: 3
+					id: "3BE785DC9024A2D7"
+				}
+			]
+			dependencies: [ "2629FC5CBF0411C7" ]
+		}
+		{
+			id: "1D9CB0A7E19C8420"
+			icon: { id: "mekanism:mekasuit_bodyarmor" }
+			x: 17.625d
+			y: 15.625d
+			shape: "circle"
+			size: 0.9d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "mekanism:mekasuit_bodyarmor", count: 1 }
+					count: 1
+					id: "5F914FB32829B33B"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 40, id: "75A97E081C79CC69" }
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 4
+					id: "1D5BE98B9C4D665C"
+				}
+			]
+			dependencies: [ "659AC29C7D3C3EDA" ]
+		}
+		{
 			id: "2FD9BBC285EC2302"
 			icon: { id: "oritech:enderic_compound" }
 			x: 14.375d
@@ -4233,6 +4571,32 @@
 				}
 			]
 			dependencies: [ "4B34272D37AF27ED" ]
+		}
+		{
+			id: "111E7DA9E6756D01"
+			icon: { id: "neovitae:sentient_sword" }
+			x: 11.125d
+			y: 18.375d
+			shape: "circle"
+			size: 0.9d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "neovitae:sentient_sword", count: 1 }
+					count: 1
+					id: "161D09B854771301"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 20, id: "2211C3E517899920" }
+				{
+					type: "item"
+					item: { id: "minecraft:cooked_beef", count: 1 }
+					count: 3
+					id: "77E0E79798B13AFC"
+				}
+			]
+			dependencies: [ "620720CE325EA11E" ]
 		}
 		{
 			id: "1F0630FB1722F5C8"

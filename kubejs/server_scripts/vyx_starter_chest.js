@@ -52,15 +52,14 @@ const VYX_STARTER_GOODIES = [
   [32, 'iceandfire:bestiary', 1],
   [33, 'aether:book_of_lore', 1],
   [34, 'eternal_starlight:book', 1],
-  [35, 'parcool:parcool_guide', 1],
+  [35, 'neovitae:guide_book', 1],
 
-  // Row 4 (Slots 36-41): Tech, Blood Magic & Gear Guide Library
+  // Row 4 (Slots 36-40): Tech & Gear Guide Library
   [36, 'ae2:guide', 1],
   [37, 'powah:book', 1],
   [38, 'draconicevolution:info_tablet', 1],
   [39, 'silentgear:guide_book', 1],
   [40, 'silentgear:material_book', 1],
-  [41, 'neovitae:guide_book', 1],
 ]
 
 // Loose starter books auto-granted by mods on first join are already inside the Sovereign Pack.
@@ -75,7 +74,6 @@ const VYX_DUPLICATE_STARTER_IDS = {
   'iceandfire:bestiary': true,
   'aether:book_of_lore': true,
   'eternal_starlight:book': true,
-  'parcool:parcool_guide': true,
   'ae2:guide': true,
   'powah:book': true,
   'draconicevolution:info_tablet': true,

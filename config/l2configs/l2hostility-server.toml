@@ -19,10 +19,10 @@ enableEquipmentDatapack = true
 	drownedTridentChancePerLevel = 0.005
 	# Default: 10
 	# Range: 0 ~ 1000
-	dimensionFactor = 6
+	dimensionFactor = 0
 	# Default: 0.003
 	# Range: 0.0 ~ 1000.0
-	distanceFactor = 0.002
+	distanceFactor = 0.0
 	#Not applicable to mobs with minimum level.
 	# Default: 1.0
 	# Range: 0.0 ~ 1.0
@@ -36,18 +36,18 @@ enableEquipmentDatapack = true
 	# Range: 0.0 ~ 1.0
 	globalTraitSuppression = 0.1
 	allowLegendary = true
-	allowSectionDifficulty = true
+	allowSectionDifficulty = false
 	allowBypassMinimum = true
 	allowExtraEnchantments = true
 	# Default: 20
 	# Range: 0 ~ 1000
-	defaultLevelBase = 12
+	defaultLevelBase = 10
 	# Default: 16.0
 	# Range: 0.0 ~ 1000.0
-	defaultLevelVar = 16.0
+	defaultLevelVar = 4.0
 	# Default: 1.5
 	# Range: 0.0 ~ 10.0
-	defaultLevelScale = 1.2
+	defaultLevelScale = 0.0
 	#Default k% = 0.01, so Lv.N mobs with have N% chance to have trait
 	#Mobs with entity config and trait chance of 1 will not be affected
 	# Default: 0.01
@@ -68,18 +68,18 @@ enableEquipmentDatapack = true
 	# Default: 9
 	# Range: 1 ~ 100
 	maxTraitCount = 4
-	enableAdaptiveLeveling = true
+	enableAdaptiveLeveling = false
 
 [difficulty]
 	# Default: 2000
 	# Range: 1 ~ 100000
-	maxPlayerLevel = 300
+	maxPlayerLevel = 1
 	# Default: 3000
 	# Range: 1 ~ 100000
 	maxMobLevel = 300
 	# Default: 30
 	# Range: 1 ~ 100000
-	killsPerLevel = 30
+	killsPerLevel = 100000
 	# Default: 0.8
 	# Range: 0.0 ~ 2.0
 	playerDeathDecay = 0.8
