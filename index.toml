@@ -61,6 +61,10 @@ file = "config/defaultoptions/options.txt"
 hash = "52b2bb4021b6510aaf42ea42845cfa8ca109daf477b09db5c4af5de2f71f9d69"
 
 [[files]]
+file = "config/eccentrictome-common.toml"
+hash = "e21d9a45a65229af1c6d0490e7a81349d3f6976e9b9b4006c9e4e5d889e7ed15"
+
+[[files]]
 file = "config/entityculling.json"
 hash = "b062423fd181f0346ee0b97b3ef2aa6cf538e5b664a4a7e9f12908147ac8be6e"
 
@@ -86,7 +90,7 @@ hash = "4c68ab99c906dd487952f61bf33c0635039a8bbff3f02099e3cd8272fe51b4aa"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
-hash = "75075cb82971b5c23493e809ba2f9ed4d6e864aaeaf955eaf34c932f4770b2e5"
+hash = "cfa9586f80c351e7056cf7c25422ddc9dd3271f161327479bcd9780d58b0abbf"
 
 [[files]]
 file = "config/fancymenu/options.txt"
@@ -1786,7 +1790,7 @@ hash = "2589aee6c13f5e6306d3aaceaf29e294ea5cd0a9db7ab1ebbabd9a93cacf9ed9"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_starter_chest.js"
-hash = "66d8bf3750067a78b60ca34949fdfd322b3c5db4f5d7828891e13bd49bb8453f"
+hash = "23690413f4a8c7614ea4910deaa03f7099f4205eef9d8f4a338734784e3e7f84"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_synergies.js"
@@ -2187,6 +2191,11 @@ metafile = true
 [[files]]
 file = "mods/easy-mob-farm.pw.toml"
 hash = "ba749add68a992e5abb021b004c1a089417359b4cb1dc922d715668c4bcd5426"
+metafile = true
+
+[[files]]
+file = "mods/eccentric-tome.pw.toml"
+hash = "b86a177d66066464ac40bbd04543c495f2fde48fdbd13a34ee574175b8ff9b26"
 metafile = true
 
 [[files]]

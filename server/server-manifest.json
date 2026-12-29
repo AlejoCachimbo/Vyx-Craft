@@ -672,6 +672,12 @@
       "size": 923337
     },
     {
+      "path": "mods/eccentrictome-1.21.1-NeoForge-2.0.0.jar",
+      "url": "https://cdn.modrinth.com/data/ZtdULK5c/versions/ltm3Sl0j/eccentrictome-1.21.1-NeoForge-2.0.0.jar",
+      "sha1": "908739c24165203b7d0fcef171b729dc4236ebc1",
+      "size": 56722
+    },
+    {
       "path": "mods/emi-1.1.24+1.21.1+neoforge.jar",
       "url": "https://cdn.modrinth.com/data/fRiHVvU7/versions/5sIPA1To/emi-1.1.24%2B1.21.1%2Bneoforge.jar",
       "sha1": "3fd494b37027dfbc7f78414d7cbf251c9eb6738a",
@@ -1494,6 +1500,12 @@
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/block_factorys_bosses-server.toml",
       "sha256": "13e4f5e8b3cfe8cef1239227f9e792bc2f344c051d40f68e7e6e39cf8f6bae7a",
       "size": 903
+    },
+    {
+      "path": "config/eccentrictome-common.toml",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/eccentrictome-common.toml",
+      "sha256": "e21d9a45a65229af1c6d0490e7a81349d3f6976e9b9b4006c9e4e5d889e7ed15",
+      "size": 595
     },
     {
       "path": "config/fml.toml",
@@ -3862,8 +3874,8 @@
     {
       "path": "kubejs/server_scripts/vyx_starter_chest.js",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_starter_chest.js",
-      "sha256": "66d8bf3750067a78b60ca34949fdfd322b3c5db4f5d7828891e13bd49bb8453f",
-      "size": 8227
+      "sha256": "23690413f4a8c7614ea4910deaa03f7099f4205eef9d8f4a338734784e3e7f84",
+      "size": 8260
     },
     {
       "path": "kubejs/server_scripts/vyx_synergies.js",

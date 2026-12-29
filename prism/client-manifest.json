@@ -810,6 +810,12 @@
       "size": 923337
     },
     {
+      "path": "mods/eccentrictome-1.21.1-NeoForge-2.0.0.jar",
+      "url": "https://cdn.modrinth.com/data/ZtdULK5c/versions/ltm3Sl0j/eccentrictome-1.21.1-NeoForge-2.0.0.jar",
+      "sha1": "908739c24165203b7d0fcef171b729dc4236ebc1",
+      "size": 56722
+    },
+    {
       "path": "mods/emi-1.1.24+1.21.1+neoforge.jar",
       "url": "https://cdn.modrinth.com/data/fRiHVvU7/versions/5sIPA1To/emi-1.1.24%2B1.21.1%2Bneoforge.jar",
       "sha1": "3fd494b37027dfbc7f78414d7cbf251c9eb6738a",
@@ -1808,6 +1814,12 @@
       "size": 387
     },
     {
+      "path": "config/eccentrictome-common.toml",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/eccentrictome-common.toml",
+      "sha256": "e21d9a45a65229af1c6d0490e7a81349d3f6976e9b9b4006c9e4e5d889e7ed15",
+      "size": 595
+    },
+    {
       "path": "config/entityculling.json",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/entityculling.json",
       "sha256": "b062423fd181f0346ee0b97b3ef2aa6cf538e5b664a4a7e9f12908147ac8be6e",
@@ -1846,8 +1858,8 @@
     {
       "path": "config/fancymenu/customization/title_screen_layout.txt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/fancymenu/customization/title_screen_layout.txt",
-      "sha256": "75075cb82971b5c23493e809ba2f9ed4d6e864aaeaf955eaf34c932f4770b2e5",
-      "size": 9963
+      "sha256": "cfa9586f80c351e7056cf7c25422ddc9dd3271f161327479bcd9780d58b0abbf",
+      "size": 9964
     },
     {
       "path": "config/fancymenu/options.txt",
@@ -4396,8 +4408,8 @@
     {
       "path": "kubejs/server_scripts/vyx_starter_chest.js",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_starter_chest.js",
-      "sha256": "66d8bf3750067a78b60ca34949fdfd322b3c5db4f5d7828891e13bd49bb8453f",
-      "size": 8227
+      "sha256": "23690413f4a8c7614ea4910deaa03f7099f4205eef9d8f4a338734784e3e7f84",
+      "size": 8260
     },
     {
       "path": "kubejs/server_scripts/vyx_synergies.js",

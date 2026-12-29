@@ -311,7 +311,7 @@ def build():
             x, y, f"{left} {right}", f"{output}*{count}", 95 if stage == 1 else 150,
             "farmersdelight:steak_and_potatoes*2 experience_bottle*4", shape="diamond", size=1.3)
 
-    # Build all 19 massively expanded branching guide trees.
+    # Build all 21 massively expanded branching guide trees.
     groups = {HUNTS: ["intro", *BOUNTIES, "master_hunter"]}
     guide_titles = {}
     for tree in ALL_TREES:

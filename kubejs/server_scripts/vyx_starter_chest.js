@@ -38,6 +38,7 @@ const VYX_STARTER_GOODIES = [
   [17, 'create:wrench', 1],
   [18, 'create:goggles', 1],
   [19, 'minecraft:bundle', 1],
+  [20, 'eccentrictome:tome', 1],
 
   // Row 3 (Slots 24-35): Arcane, Occult & RPG Guide Library
   [24, 'patchouli:guide_book[patchouli:book="apotheosis:apoth_chronicle"]', 1],
