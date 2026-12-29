@@ -33,6 +33,10 @@ file = "config/ars_nouveau-common.toml"
 hash = "b1a7e267eac38e5dab7a225798f854333eb45a405e1caee6e895af1cc51b006f"
 
 [[files]]
+file = "config/artifacts/general.toml"
+hash = "8b23ebd21f8de87713aa19d555e55261151b1539ee5f131da8b68577b6a182d0"
+
+[[files]]
 file = "config/bettercombat/fallback_compatibility.json"
 hash = "f4407b4f46858cb47454e6f938364e9473c5837f3c1fae99c8809b65632afd65"
 
@@ -61,10 +65,6 @@ file = "config/entityculling.json"
 hash = "b062423fd181f0346ee0b97b3ef2aa6cf538e5b664a4a7e9f12908147ac8be6e"
 
 [[files]]
-file = "config/equipmentcompare.toml"
-hash = "64d3172af2066bd78eb10fdd087cfbfa986951c2f67a7a34b12d0bc40ad0aa6e"
-
-[[files]]
 file = "config/fancymenu/assets/btn_hover.png"
 hash = "3ba152aa1d388e9bc5e2b3079ac6eb502696d0762f37174ed6c2c1323c89de27"
 
@@ -86,7 +86,7 @@ hash = "4c68ab99c906dd487952f61bf33c0635039a8bbff3f02099e3cd8272fe51b4aa"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
-hash = "3ffee5934469532729ed115f622a7aae82ebb89f50b7fc42e770375775f0f8bc"
+hash = "75075cb82971b5c23493e809ba2f9ed4d6e864aaeaf955eaf34c932f4770b2e5"
 
 [[files]]
 file = "config/fancymenu/options.txt"
@@ -1593,6 +1593,10 @@ file = "config/silentgear-common.toml"
 hash = "36c94511610f762d3c221add9bfcd398e8b8960ab9fb8cbafa6970a641fa5acf"
 
 [[files]]
+file = "config/simplyswords/loot.toml"
+hash = "5abb5053a1f11e0837eb8dc5c2bab9b5452f5019b1b1ba68cd81280082194cec"
+
+[[files]]
 file = "config/simplytooltips/config.toml"
 hash = "8d841088fcf91c96c3c4bff112f604961129c55687906fa0e8fd3968cc45002a"
 
@@ -1705,8 +1709,24 @@ file = "kubejs/assets/vyx/textures/item/twilight_key.png"
 hash = "dc40bdf394be29bd7d9ca9dc5d1dc2e0d92e255fff646490f3f7c431772b4379"
 
 [[files]]
+file = "kubejs/data/apotheosis/loot_modifiers/affix_conversion.json"
+hash = "9b2d1a272e5874f75e4d77ebba7b5253c7e9faf5f676f7167cd84ad940d2c036"
+
+[[files]]
+file = "kubejs/data/apotheosis/loot_modifiers/affix_loot_injection.json"
+hash = "50c3a59fc5287a270c38fd6b96a9c4d063eb2acb87cbede863ecf979b56b136f"
+
+[[files]]
+file = "kubejs/data/apotheosis/loot_modifiers/gem_loot_injection.json"
+hash = "e9755ee9853fbf985351e3f12479b9f7550cd71ed89628bf0f80cb8e9925e40d"
+
+[[files]]
 file = "kubejs/data/minecraft/kubejs/recipe_schema/smithing_transform.json"
 hash = "6673c34d86db9fbf77a9d0f8743fb44cc3472f5d39e07f5f6b8bd25d1602c465"
+
+[[files]]
+file = "kubejs/data/relics/loot_modifiers/relic_loot.json"
+hash = "9b6cfba0fe77e38abfc6fe1a3a87b9ef53dd98d1b9e634a74870d86786ea2461"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_base_protection.js"
@@ -1742,7 +1762,7 @@ hash = "e5a756e8b35e28e3360e4a840b76d2e7871a44eebbcf843fa67ef74f2761605d"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_loot_tables.js"
-hash = "df2f79dedfa22f4c8985d91be60b68c91d3c3fa3fa1c9f19d34c20d31586d11b"
+hash = "3b22d6258a8b8276c5befa2531759a4c3cffe4dee30a77f018730c43df1d5ac2"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_materials.js"
@@ -2218,11 +2238,6 @@ metafile = true
 [[files]]
 file = "mods/entityculling.pw.toml"
 hash = "d1e078300372d05e18f8e3e08b1a6cfa89f6b318a0001b2ac0025964688844c2"
-metafile = true
-
-[[files]]
-file = "mods/equipment-compare.pw.toml"
-hash = "5aada9e6769a55353ac1217b5288eff8a2e07944c87a5ebe31fd1046ae95b653"
 metafile = true
 
 [[files]]

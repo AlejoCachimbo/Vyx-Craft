@@ -1478,6 +1478,12 @@
       "size": 2814
     },
     {
+      "path": "config/artifacts/general.toml",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/artifacts/general.toml",
+      "sha256": "8b23ebd21f8de87713aa19d555e55261151b1539ee5f131da8b68577b6a182d0",
+      "size": 1065
+    },
+    {
       "path": "config/bettercombat/fallback_compatibility.json",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/bettercombat/fallback_compatibility.json",
       "sha256": "f4407b4f46858cb47454e6f938364e9473c5837f3c1fae99c8809b65632afd65",
@@ -3704,6 +3710,12 @@
       "size": 8740
     },
     {
+      "path": "config/simplyswords/loot.toml",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/simplyswords/loot.toml",
+      "sha256": "5abb5053a1f11e0837eb8dc5c2bab9b5452f5019b1b1ba68cd81280082194cec",
+      "size": 1350
+    },
+    {
       "path": "config/sparsestructures.json5",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/sparsestructures.json5",
       "sha256": "38efacf697f5d607fd469a015e123e0ad7e60cc699bd84f8cd341e55c97542d2",
@@ -3734,10 +3746,34 @@
       "size": 612
     },
     {
+      "path": "kubejs/data/apotheosis/loot_modifiers/affix_conversion.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/data/apotheosis/loot_modifiers/affix_conversion.json",
+      "sha256": "9b2d1a272e5874f75e4d77ebba7b5253c7e9faf5f676f7167cd84ad940d2c036",
+      "size": 344
+    },
+    {
+      "path": "kubejs/data/apotheosis/loot_modifiers/affix_loot_injection.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/data/apotheosis/loot_modifiers/affix_loot_injection.json",
+      "sha256": "50c3a59fc5287a270c38fd6b96a9c4d063eb2acb87cbede863ecf979b56b136f",
+      "size": 559
+    },
+    {
+      "path": "kubejs/data/apotheosis/loot_modifiers/gem_loot_injection.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/data/apotheosis/loot_modifiers/gem_loot_injection.json",
+      "sha256": "e9755ee9853fbf985351e3f12479b9f7550cd71ed89628bf0f80cb8e9925e40d",
+      "size": 553
+    },
+    {
       "path": "kubejs/data/minecraft/kubejs/recipe_schema/smithing_transform.json",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/data/minecraft/kubejs/recipe_schema/smithing_transform.json",
       "sha256": "6673c34d86db9fbf77a9d0f8743fb44cc3472f5d39e07f5f6b8bd25d1602c465",
       "size": 763
+    },
+    {
+      "path": "kubejs/data/relics/loot_modifiers/relic_loot.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/data/relics/loot_modifiers/relic_loot.json",
+      "sha256": "9b6cfba0fe77e38abfc6fe1a3a87b9ef53dd98d1b9e634a74870d86786ea2461",
+      "size": 136
     },
     {
       "path": "kubejs/server_scripts/vyx_base_protection.js",
@@ -3790,8 +3826,8 @@
     {
       "path": "kubejs/server_scripts/vyx_loot_tables.js",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_loot_tables.js",
-      "sha256": "df2f79dedfa22f4c8985d91be60b68c91d3c3fa3fa1c9f19d34c20d31586d11b",
-      "size": 13686
+      "sha256": "3b22d6258a8b8276c5befa2531759a4c3cffe4dee30a77f018730c43df1d5ac2",
+      "size": 13770
     },
     {
       "path": "kubejs/server_scripts/vyx_materials.js",

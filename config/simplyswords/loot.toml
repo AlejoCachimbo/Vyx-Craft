@@ -1,0 +1,34 @@
+# Vyx-Craft Simply Swords Loot Config (Rare & Unique weapons genuinely rare in chests)
+version = 3
+enableLootDrops = true
+enableLootInVillages = false
+standardLootTableWeight = 0.04
+rareLootTableWeight = 0.14
+runicLootTableWeight = 0.22
+uniqueLootTableWeight = 0.015
+uniqueSoftPityStart = 45
+uniqueSoftPityIncrement = 0.15
+uniqueHardPity = 120
+tabletHardPity = 100
+enableContainedRemnants = true
+disabledUniqueWeaponLoot = [  ]
+
+[uniqueLootTableOptions]
+"minecraft:entities/ender_dragon" = 5.0
+"minecraft:chests/ruined_portal" = 0.0
+"minecraft:chests/village/village_armorer" = 0.0
+"minecraft:chests/village/village_butcher" = 0.0
+"minecraft:chests/village/village_cartographer" = 0.0
+"minecraft:chests/village/village_desert_house" = 0.0
+"minecraft:chests/village/village_fisher" = 0.0
+"minecraft:chests/village/village_fletcher" = 0.0
+"minecraft:chests/village/village_mason" = 0.0
+"minecraft:chests/village/village_plains_house" = 0.0
+"minecraft:chests/village/village_savanna_house" = 0.0
+"minecraft:chests/village/village_shepherd" = 0.0
+"minecraft:chests/village/village_snowy_house" = 0.0
+"minecraft:chests/village/village_taiga_house" = 0.0
+"minecraft:chests/village/village_tannery" = 0.0
+"minecraft:chests/village/village_temple" = 0.0
+"minecraft:chests/village/village_toolsmith" = 0.0
+"minecraft:chests/village/village_weaponsmith" = 0.0

@@ -1,0 +1,27 @@
+# Vyx-Craft Artifacts General Config (Balanced chest rarity & underground campsite density)
+# The chance that an artifact generates in suspicious sand or gravel
+# Range: 0.0 ~ 1.0
+archaeologyChance = 0.03
+# Affects how common artifacts are in chests
+# Values above 1 will make artifacts rarer, values between 0 and 1 will make artifacts more common
+# Range: > 0.0
+artifactRarity = 2.8
+# The chance that a skeleton, zombie or piglin spawns with an artifact equipped
+# Range: 0.0 ~ 1.0
+entityEquipmentChance = 0.001
+
+[campsite]
+	# Whether campsites can contain blocks that emit light
+	allowLightSources = true
+	# How many times a campsite will attempt to generate per chunk
+	campsiteCount = 18
+	# The maximum height campsites can spawn at
+	maxY = 40
+	# The probability that a campsite has a mimic instead of a chest
+	mimicChance = 0.3
+	# The minimum height campsites can spawn at
+	minY = -60
+	# Replaces campsites with a single chest/mimic
+	minimalistCampsites = false
+	# Whether to use wooden chests from other mods when generating campsites
+	useModdedChests = true

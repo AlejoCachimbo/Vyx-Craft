@@ -1,0 +1,26 @@
+{
+    "type": "apotheosis:affix_loot",
+    "conditions": [],
+    "entries": [
+        {
+            "chance": 0.10,
+            "pattern": {
+                "domain": "minecraft",
+                "path_regex": "chests.*"
+            }
+        },
+        {
+            "chance": 0.08,
+            "pattern": {
+                "path_regex": "chests.*"
+            }
+        },
+        {
+            "chance": 0.10,
+            "pattern": {
+                "domain": "twilightforest",
+                "path_regex": "structures.*"
+            }
+        }
+    ]
+}
