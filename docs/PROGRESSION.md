@@ -85,3 +85,20 @@
   - Cross-lane convergence for **Stellaris** Rockets and **Draconic Fusion Crafting** (Create precision assemblies + Oritech fuel/nuclear + AE2 autocrafting + Powah Nitro + Ars/Thaumaturge + Occultism/Malum/Hephaestus + MineColonies/Silent Gear).
   - **Draconic Energy Core** & **Draconic Reactor**.
 - **Combat:** **Draconic Evolution** (**Wyvern → Draconic → Chaotic** modular gear — strictly gated to Tier 5) balanced alongside **Apotheosis Perfect Mythic + Cataclysm: Spellbooks + Iron's Spells + Calorite/Chaos Silent Gear + maxed Relics**.
+
+---
+
+## 3. Tag-Driven KubeJS Implementation Architecture *(Flexible Across All 12 Playstyles)*
+
+To guarantee that avoiding *any* individual mod never breaks progression—and that any Tech, Wizardry, Dark Magic, Bruiser, or Colony player can substitute whichever advanced mod(s) in their domain they invested in—all KubeJS gates and synergy accelerators use **Tiered Domain Tags** instead of rigid single-mod ingredients:
+
+- **Domain Tags (Tiers 1–4):**
+  - `#vyx:tech_t1` … `#vyx:tech_t4` — accepts equivalent tier milestones from **Create**, **Powah!**, **AE2**, **Oritech**, **HNN**, **Tesseract**, **Immersive Aircraft/Machinery**
+  - `#vyx:wizardry_t1` … `#vyx:wizardry_t4` — accepts **Ars Nouveau**, **Thaumaturge**, **Iron's Spells**, **Cataclysm: Spellbooks**
+  - `#vyx:dark_t1` … `#vyx:dark_t4` — accepts **EvilCraft**, **Malum**, **Occultism**, **Forbidden & Arcanus**
+  - `#vyx:bruiser_t1` … `#vyx:bruiser_t4` — accepts **Silent Gear** alloys, **Simply Swords** runic materials, **Apotheosis** rarity materials, and Boss trophies (**Mowzie's**, **Aquamirae**, **Ice & Fire**, **Born in Chaos**, **Legendary Monsters**, **Cataclysm**)
+  - `#vyx:colony_t1` … `#vyx:colony_t4` — accepts **MineColonies** milestones (`Ancient Tomes`, `Domum Ornamentum`, `Structurize`) & **Farmer's Delight** feasts
+- **Realm Tags (`#vyx:realm_t1` … `#vyx:realm_t5`):** accepts drops from any dimension in that tier (e.g., T2 = Nether / Twilight Climax / Aether; T3 = Undergarden / Eternal Starlight; T4 = Otherside / End / Enderscape; T5 = Stellaris planets / Draconic).
+- **Convergence Tags (`#vyx:tier_1_catalyst` … `#vyx:tier_5_catalyst`):** Every playstyle's tier catalyst—plus a pure-realm/boss fallback—is tagged into `#vyx:tier_X_catalyst`, which unlocks that tier's dimension key and endgame shortcuts.
+- **Hybrid Synergy Accelerators:** Combine any two domain tags (e.g., `#vyx:tech_t3` + `#vyx:wizardry_t3` for Techno-Arcanist, `#vyx:dark_t3` + `#vyx:tech_t3` for Soulforge Mechanist, `#vyx:colony_t2` + `#vyx:dark_t2` for Sanguine Cult, `#vyx:tech_t3` + `#vyx:bruiser_t3` for Mecha Warlord) to unlock **2× yield, skipped intermediates, or deterministic recipes** without ever deleting base solo paths.
+
