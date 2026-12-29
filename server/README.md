@@ -4,7 +4,7 @@ The setup scripts automatically read the exact `minecraft` and `neoforge` versio
 
 ## Requirements
 - **Java 21+** (`java -version`)
-- **8–12 GB RAM** recommended (`server/user_jvm_args.txt` defaults to `-Xms8G -Xmx10G`)
+- **10–12 GB RAM** recommended for 4–10 players (`server/user_jvm_args.txt` defaults to `-Xms10G -Xmx12G`; 8 GB minimum for 2–4 players)
 
 ## Linux / macOS
 ```bash

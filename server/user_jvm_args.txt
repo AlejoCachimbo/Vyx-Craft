@@ -1,7 +1,10 @@
 # Vyx-Craft Dedicated Server JVM Arguments (Java 21 required)
-# Adjust -Xms / -Xmx to match your host RAM (recommended: 8G-12G for 4-8 players)
--Xms8G
--Xmx10G
+# Tuned for 199 mods + Terralith + 8 dimensions + MineColonies:
+#   2-4 players  : -Xms8G  -Xmx8G
+#   4-10 players : -Xms10G -Xmx12G (default)
+#   10+ players  : -Xms14G -Xmx16G
+-Xms10G
+-Xmx12G
 -XX:+UseG1GC
 -XX:+ParallelRefProcEnabled
 -XX:MaxGCPauseMillis=200
