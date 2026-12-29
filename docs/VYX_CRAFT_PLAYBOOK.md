@@ -11,7 +11,7 @@
 ### Client Setup (Prism Launcher)
 1. Import **`Vyx-Craft-0.1.0.mrpack`** into Prism Launcher (`Add Instance → Import`).
 2. **Java:** Java 21 (Temurin or Zulu recommended).
-3. **Client RAM & GC:** `6144–10240 MiB` (`8–10 GB`) with Java 21 **Generational ZGC** (`-XX:+UseZGC -XX:+ZGenerational`, preset in [`prism/client-ram.cfg`](../prism/client-ram.cfg)) to prevent Distant Horizons GC pauses.
+3. **Client RAM & GC:** `6144–10240 MiB` (`6–10 GB`) with Java 21 **tuned low-pause G1GC** (`-XX:+UseG1GC -XX:MaxGCPauseMillis=50`, preset in [`prism/client-ram.cfg`](../prism/client-ram.cfg)) for smooth frametimes without Generational ZGC crashes.
 4. **Default Shader, Distant Horizons & Pixlli PBR (Pre-Tuned):**
    - **Default Shader:** **Eclipse Shader `Unstable`** pre-configured on **Balanced (Medium)** + **3D Shader Grass ON** (Medium density/quality, `32.5` range) + **LabPBR 1.3 / POM** + **Distant Horizons** fading/AO/SSR (entity shadows disabled for FPS, player shadow kept). Alternate shaders (**Complementary Unbound `r5.10.1`**, **Photon `v1.4`**, **Solas `V3.10`**, **Rethinking Voxels `r0.1-beta9`**) are included — press **`K`** to toggle or **`O`** to switch.
    - **Moderate Distant Horizons (`config/DistantHorizons.toml`):** Active by default at **`128`-chunk radius**, `MEDIUM` horizontal/vertical quality, **`SURFACE_ONLY`** background generation capped at **2 low-priority threads (`threadPriority = 2`, `50%` duty cycle)**, with non-terrain pocket/orbit dimensions ignored and DH clouds/SSAO handed off to Eclipse so your CPU never pegs at 100%.
