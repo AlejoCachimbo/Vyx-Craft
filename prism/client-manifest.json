@@ -1826,6 +1826,12 @@
       "size": 133
     },
     {
+      "path": "config/fml.toml",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/fml.toml",
+      "sha256": "17c3696173fd1a48a076bc930b743f8b2c9a6a4825ae63dfdb3a63e42b943d3f",
+      "size": 1240
+    },
+    {
       "path": "config/ftbchunks-client.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbchunks-client.snbt",
       "sha256": "2b07a88dce546da0809b06a5f0c3db477f877ef9ed94f20193154fc96b2a5fd5",
@@ -1984,8 +1990,8 @@
     {
       "path": "config/iceandfire/iaf-common.json",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/iceandfire/iaf-common.json",
-      "sha256": "b6c334b1d4808a1047c48e600df16a967a811634a7405ca0407521180bad4cfd",
-      "size": 230
+      "sha256": "e7715d187f2b73f9d03ef3cc6e2fd66a374029b54ad0dd77a55681c37c4c1c59",
+      "size": 232
     },
     {
       "path": "config/iris.properties",

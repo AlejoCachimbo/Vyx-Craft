@@ -89,6 +89,10 @@ file = "config/fancymenu/options.txt"
 hash = "6975be9194248b1c650cdf3a2d038e5e9628abcece1b95767196f82086fdab8f"
 
 [[files]]
+file = "config/fml.toml"
+hash = "17c3696173fd1a48a076bc930b743f8b2c9a6a4825ae63dfdb3a63e42b943d3f"
+
+[[files]]
 file = "config/ftbchunks-client.snbt"
 hash = "2b07a88dce546da0809b06a5f0c3db477f877ef9ed94f20193154fc96b2a5fd5"
 
@@ -194,7 +198,7 @@ hash = "0f338c822ebc6cad040079c0959987c141e8847b73cb6f75b4c2e8044c8e7be0"
 
 [[files]]
 file = "config/iceandfire/iaf-common.json"
-hash = "b6c334b1d4808a1047c48e600df16a967a811634a7405ca0407521180bad4cfd"
+hash = "e7715d187f2b73f9d03ef3cc6e2fd66a374029b54ad0dd77a55681c37c4c1c59"
 
 [[files]]
 file = "config/iris.properties"

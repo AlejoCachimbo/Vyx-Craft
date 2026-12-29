@@ -1454,6 +1454,12 @@
       "size": 903
     },
     {
+      "path": "config/fml.toml",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/fml.toml",
+      "sha256": "17c3696173fd1a48a076bc930b743f8b2c9a6a4825ae63dfdb3a63e42b943d3f",
+      "size": 1240
+    },
+    {
       "path": "config/ftbquests/quests/chapter_groups.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapter_groups.snbt",
       "sha256": "9a0785c5921e08b295cdf5422934ee382a7327fbf0a0b0edb2e2cb1e90c31599",
@@ -1600,8 +1606,8 @@
     {
       "path": "config/iceandfire/iaf-common.json",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/iceandfire/iaf-common.json",
-      "sha256": "b6c334b1d4808a1047c48e600df16a967a811634a7405ca0407521180bad4cfd",
-      "size": 230
+      "sha256": "e7715d187f2b73f9d03ef3cc6e2fd66a374029b54ad0dd77a55681c37c4c1c59",
+      "size": 232
     },
     {
       "path": "config/irons_spellbooks_spell_config/irons_spellbooks/abyssal_shroud.json",
