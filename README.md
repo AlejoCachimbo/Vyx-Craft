@@ -11,6 +11,7 @@
 ## Quickstart
 - **Master Playbook & Player Guide:** [`docs/VYX_CRAFT_PLAYBOOK.md`](docs/VYX_CRAFT_PLAYBOOK.md)
 - **Build client `.mrpack` & server installer zip:** `./scripts/export-pack.sh` (outputs to `dist/`)
+- **Fast in-place Prism instance update (only changed mods/configs, ~5s):** `./scripts/sync-prism.sh` (add `--dry-run` to preview or `--enable-pixlli` to enable both Pixlli packs in `options.txt`)
 - **Install/update dedicated server (auto-downloads exact NeoForge server version):** see [`server/README.md`](server/README.md)
 - **Deep-Dive Design Docs:** [`docs/PROGRESSION.md`](docs/PROGRESSION.md) · [`docs/PLAYSTYLES.md`](docs/PLAYSTYLES.md)
 

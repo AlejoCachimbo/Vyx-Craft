@@ -45,6 +45,10 @@ file = "config/cumulus_menus-client.toml"
 hash = "d00fd24762966d196be7c449a71e05269868d2b10b3fd46faf655033846177b3"
 
 [[files]]
+file = "config/defaultoptions-common.toml"
+hash = "70d13f7c6a33d3d5064f061dd4d089dc38b292889412b51f28cd5d505bf88685"
+
+[[files]]
 file = "config/defaultoptions/options.txt"
 hash = "52b2bb4021b6510aaf42ea42845cfa8ca109daf477b09db5c4af5de2f71f9d69"
 
