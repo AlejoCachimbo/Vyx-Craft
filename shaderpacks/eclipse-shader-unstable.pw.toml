@@ -1,0 +1,8 @@
+name = "Eclipse Shader Unstable"
+filename = "Eclipse-Shader-Unstable.zip"
+side = "client"
+
+[download]
+url = "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.0/Eclipse-Shader-Unstable.zip"
+hash-format = "sha512"
+hash = "bf3a4ff5028a9dace85c00e2f4bdcc33dc715b6a3e1b0b22603ab0efe918a542911d69443c3e4ce5a0d5f479534fd455d5d40e921d0f2fae151e814a99bd675b"

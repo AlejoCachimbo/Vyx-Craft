@@ -3118,21 +3118,18 @@ hash = "cfb7ce4c2b00cedd2e61f7d345b824d6bcc1471021668d2319ee2e4079108639"
 metafile = true
 
 [[files]]
-file = "resourcepacks/Vyx-Craft-Pixlli-Complete.zip"
-hash = "5844d1cde2ec41ae7197a7764f6fb02e1bba93f92f239649b404ff755e9b5258"
-
-[[files]]
 file = "resourcepacks/pixlli.pw.toml"
 hash = "a36ed929ddad1ed2494afe36bdc45082351fbba5cfe0f9a74134e6eb76a25550"
 metafile = true
 
 [[files]]
-file = "shaderpacks/ComplementaryUnbound_r5.10.1.zip.txt"
-hash = "3f034a5fc6672f37aedf6f515ab7c8c7eae2aaa1ac272e736afd1d08a799a0e7"
+file = "resourcepacks/vyx-craft-pixlli-complete.pw.toml"
+hash = "e5f6f1f416734daa03f62764867ebb82c2e440b7511ef8b270240c0ed9fc8192"
+metafile = true
 
 [[files]]
-file = "shaderpacks/Eclipse-Shader-Unstable.zip"
-hash = "78eaaab64c057b38a58f910a63c89c117fa3ac26bf55a7582e0cf97451dc9923"
+file = "shaderpacks/ComplementaryUnbound_r5.10.1.zip.txt"
+hash = "3f034a5fc6672f37aedf6f515ab7c8c7eae2aaa1ac272e736afd1d08a799a0e7"
 
 [[files]]
 file = "shaderpacks/Eclipse-Shader-Unstable.zip.txt"
@@ -3141,6 +3138,11 @@ hash = "ed0f8f4279366e9440ceb66dc379e00806e9294196182de722aace94cfb88f5d"
 [[files]]
 file = "shaderpacks/complementary-unbound.pw.toml"
 hash = "9367acc0c715d432bc3b99329cddf1f576046b4787679e5c9fcad99614585c5c"
+metafile = true
+
+[[files]]
+file = "shaderpacks/eclipse-shader-unstable.pw.toml"
+hash = "c1d5a5af9f504276995e54a7ea7b2b4381dce76d494c46fe6ef334c18ad14ddb"
 metafile = true
 
 [[files]]
