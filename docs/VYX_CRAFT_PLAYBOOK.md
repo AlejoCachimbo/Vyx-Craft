@@ -1,6 +1,6 @@
 # Vyx-Craft Master Playbook & Player Guide
 
-**Minecraft `1.21.1` · NeoForge `21.1.269` · 278 Mods · 1,115 quests · 23 tabs · 6 groups · 12 Playstyles · 8 Branching Realms · 26+ Scaled Bosses**
+**Minecraft `1.21.1` · NeoForge `21.1.269` · 279 Mods · 1,115 quests · 23 tabs · 6 groups · 12 Playstyles · 8 Branching Realms · 26+ Scaled Bosses**
 
 **How to win** — Open FTB Quests and check **Welcome to Vyx-Craft**. Either finish the space campaign and recover a Chaos Shard from the Chaos Guardian’s island or complete all 25 contracts on the Hunt Board. Check **Champions of Vyx-Craft** just below Welcome to collect your victory reward. You can keep playing after winning.
 

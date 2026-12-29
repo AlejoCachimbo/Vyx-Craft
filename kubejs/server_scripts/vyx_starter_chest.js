@@ -13,23 +13,23 @@ const VYX_STARTER_UPGRADES = [
 ]
 
 // Organized neatly by 12-column rows inside the 120-slot (10x12) backpack
-// Rows 5-10 (72+ slots) stay completely empty and ready for adventure loot!
+// All 17 mod guidebooks are pre-packed inside the Eccentric Tome in slot 1,
+// leaving Rows 3-10 (96+ slots) completely empty and ready for adventure loot!
 const VYX_STARTER_GOODIES = [
-  // Row 1 (Slots 0-11): Core Questbook, Navigation, Waystones & Rations
+  // Row 1 (Slots 0-11): Questbook, Packed Eccentric Tome (slot 1), Navigation, Waystones & Rations
   [0,  'ftbquests:book', 1],
-  [1,  'naturescompass:naturescompass', 1],
-  [2,  'explorerscompass:explorerscompass', 1],
-  [3,  'waystones:warp_stone', 1],
-  [4,  'waystones:waystone', 2],
-  [5,  'minecraft:spyglass', 1],
-  [6,  'minecraft:lantern', 8],
-  [7,  'minecraft:torch', 32],
-  [8,  'farmersdelight:steak_and_potatoes', 8],
-  [9,  'farmersdelight:apple_cider', 4],
-  [10, 'minecraft:oak_boat', 1],
-  [11, 'minecraft:compass', 1],
+  [2,  'naturescompass:naturescompass', 1],
+  [3,  'explorerscompass:explorerscompass', 1],
+  [4,  'waystones:warp_stone', 1],
+  [5,  'waystones:waystone', 2],
+  [6,  'minecraft:spyglass', 1],
+  [7,  'minecraft:lantern', 8],
+  [8,  'minecraft:torch', 32],
+  [9,  'farmersdelight:steak_and_potatoes', 8],
+  [10, 'farmersdelight:apple_cider', 4],
+  [11, 'minecraft:oak_boat', 1],
 
-  // Row 2 (Slots 12-19): Starter Frontier Tools, Blueprints & Engineering Utilities
+  // Row 2 (Slots 12-20): Starter Frontier Tools, Blueprints & Engineering Utilities
   [12, 'minecraft:stone_pickaxe', 1],
   [13, 'minecraft:stone_axe', 1],
   [14, 'minecraft:stone_shovel', 1],
@@ -38,28 +38,28 @@ const VYX_STARTER_GOODIES = [
   [17, 'create:wrench', 1],
   [18, 'create:goggles', 1],
   [19, 'minecraft:bundle', 1],
-  [20, 'eccentrictome:tome', 1],
+  [20, 'minecraft:compass', 1],
+]
 
-  // Row 3 (Slots 24-35): Arcane, Occult & RPG Guide Library
-  [24, 'patchouli:guide_book[patchouli:book="apotheosis:apoth_chronicle"]', 1],
-  [25, 'patchouli:guide_book[patchouli:book="irons_spellbooks:iss_guide_book"]', 1],
-  [26, 'patchouli:guide_book[patchouli:book="l2hostility:hostility_guide"]', 1],
-  [27, 'ars_nouveau:worn_notebook', 1],
-  [28, 'occultism:dictionary_of_spirits', 1],
-  [29, 'malum:encyclopedia_arcana', 1],
-  [30, 'evilcraft:origins_of_darkness', 1],
-  [31, 'thaumaturge:runed_tablet', 1],
-  [32, 'iceandfire:bestiary', 1],
-  [33, 'aether:book_of_lore', 1],
-  [34, 'eternal_starlight:book', 1],
-  [35, 'neovitae:guide_book', 1],
-
-  // Row 4 (Slots 36-40): Tech & Gear Guide Library
-  [36, 'ae2:guide', 1],
-  [37, 'powah:book', 1],
-  [38, 'draconicevolution:info_tablet', 1],
-  [39, 'silentgear:guide_book', 1],
-  [40, 'silentgear:material_book', 1],
+// All 17 mod guidebooks packed directly inside the starter Eccentric Tome (slot 1)
+const VYX_TOME_BOOKS = [
+  'patchouli:guide_book[patchouli:book="apotheosis:apoth_chronicle"]',
+  'patchouli:guide_book[patchouli:book="irons_spellbooks:iss_guide_book"]',
+  'patchouli:guide_book[patchouli:book="l2hostility:hostility_guide"]',
+  'ars_nouveau:worn_notebook',
+  'occultism:dictionary_of_spirits',
+  'malum:encyclopedia_arcana',
+  'evilcraft:origins_of_darkness',
+  'thaumaturge:runed_tablet',
+  'iceandfire:bestiary',
+  'aether:book_of_lore',
+  'eternal_starlight:book',
+  'neovitae:guide_book',
+  'ae2:guide',
+  'powah:book',
+  'draconicevolution:info_tablet',
+  'silentgear:guide_book',
+  'silentgear:material_book',
 ]
 
 // Loose starter books auto-granted by mods on first join are already inside the Sovereign Pack.
@@ -92,6 +92,30 @@ function vyxSafeItemOf(spec, count) {
     return null
   }
   return count && count > 1 ? Item.of(spec, count) : Item.of(spec)
+}
+
+function vyxBuildPackedTome() {
+  var tome = vyxSafeItemOf('eccentrictome:tome', 1)
+  if (!tome || tome.isEmpty()) return null
+  try {
+    var Tomes = Java.loadClass('website.eccentric.tome.Tomes')
+    for (var i = 0; i < VYX_TOME_BOOKS.length; i++) {
+      var bookSpec = VYX_TOME_BOOKS[i]
+      try {
+        var bookStack = vyxSafeItemOf(bookSpec, 1)
+        if (!bookStack || bookStack.isEmpty()) continue
+        var nextTome = Tomes.attach(tome, bookStack)
+        if (nextTome && !nextTome.isEmpty()) {
+          tome = nextTome
+        }
+      } catch (bookErr) {
+        console.warn('[Vyx-Craft Starter Pack] Failed to pack book ' + bookSpec + ': ' + bookErr)
+      }
+    }
+  } catch (e) {
+    console.warn('[Vyx-Craft Starter Pack] Eccentric Tome packing skipped: ' + e)
+  }
+  return tome
 }
 
 function vyxBuildStarterBackpack(baseStack) {
@@ -127,6 +151,10 @@ function vyxBuildStarterBackpack(baseStack) {
     upg.saveInventory()
 
     var inv = wrapper.getInventoryHandler()
+    var packedTome = vyxBuildPackedTome()
+    if (packedTome && !packedTome.isEmpty()) {
+      inv.setStackInSlot(1, packedTome)
+    }
     for (var j = 0; j < VYX_STARTER_GOODIES.length; j++) {
       var entry = VYX_STARTER_GOODIES[j]
       var slot = entry[0]

@@ -330,6 +330,12 @@
       "size": 326063
     },
     {
+      "path": "mods/PlayerRevive_NEOFORGE_v2.1.3_mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/ABIMzABM/versions/WkALsK2l/PlayerRevive_NEOFORGE_v2.1.3_mc1.21.1.jar",
+      "sha1": "6e7b29151996c3302751636fc4a42e4661c57b21",
+      "size": 5307904
+    },
+    {
       "path": "mods/Powah-6.2.10.jar",
       "url": "https://cdn.modrinth.com/data/KZO4S4DO/versions/1prWLuga/Powah-6.2.10.jar",
       "sha1": "f134ab3e0ace3793abf93129e318eb817898a4e1",
@@ -1732,14 +1738,14 @@
     {
       "path": "config/accessories.json5",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/accessories.json5",
-      "sha256": "f2b144c0d18c9005d43d3441cd761f4d2913493802c20f4b2225c3d947d90e5c",
-      "size": 922
+      "sha256": "40e012ea32e8f5404b05a1abf77b86e439801646c1f69665063689c0c090a58d",
+      "size": 923
     },
     {
       "path": "config/aether-client.toml",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/aether-client.toml",
-      "sha256": "f58641b7fa5abf8fe1dbdfddfb68fe73d1df1ab711afca142e42b459b0f147e1",
-      "size": 3550
+      "sha256": "52036dd0649e4439f6c87cf8617b8f50fbd4739309edce03879843434abbba28",
+      "size": 3549
     },
     {
       "path": "config/almostunified/duplicates.json",
@@ -1816,8 +1822,8 @@
     {
       "path": "config/curios-client.toml",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/curios-client.toml",
-      "sha256": "f1e31eed2ff11e1c6eda6517dc8b24dabd5b752ba1f8a3503c5ce750af1fc7b4",
-      "size": 741
+      "sha256": "b3054e6545122927ec0caade058c0dfb97ad85ee40b9530ada2450551171a97b",
+      "size": 742
     },
     {
       "path": "config/defaultoptions-common.toml",
@@ -1836,6 +1842,12 @@
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/eccentrictome-common.toml",
       "sha256": "fb8362141df33f11942c0a0f01509c20f262f3b105bc38d92a49e80d34d09ede",
       "size": 569
+    },
+    {
+      "path": "config/emi.css",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/emi.css",
+      "sha256": "83c62e8e46d860131f6a6b7382cffc594acdad34ff2e7ff8bf2060787947a59b",
+      "size": 10191
     },
     {
       "path": "config/enhancedai/server.toml",
@@ -2282,6 +2294,18 @@
       "size": 46
     },
     {
+      "path": "config/jade/jade.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/jade/jade.json",
+      "sha256": "7dd7ba057c934293795acca3324f5d7f9db2cc59171e73fda0e2fc1298c02d1e",
+      "size": 1092
+    },
+    {
+      "path": "config/jade/plugins.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/jade/plugins.json",
+      "sha256": "c42998c5ee99ae33d00a26f52ba3c2ef0b8f7d193637ccd07d2936ccff9709fb",
+      "size": 5131
+    },
+    {
       "path": "config/l2configs/l2complements-common.toml",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/l2configs/l2complements-common.toml",
       "sha256": "dc145c2c0939b4e3bfad9dc983ca805b64b55046446d30495e15c5e3cb9e6635",
@@ -2296,8 +2320,8 @@
     {
       "path": "config/l2configs/l2tabs-client.toml",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/l2configs/l2tabs-client.toml",
-      "sha256": "24ff7440f042a17d8363da9a4ec60868c55654f07ea287524e5ef9d8159f7972",
-      "size": 727
+      "sha256": "0f481790f9f95ac15a035a364a3ea30228c9308bc2912b21c9a9f2e6f47c7706",
+      "size": 736
     },
     {
       "path": "config/legendarytooltips.toml",
@@ -4468,8 +4492,8 @@
     {
       "path": "kubejs/server_scripts/vyx_starter_chest.js",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_starter_chest.js",
-      "sha256": "8fe96e0fc0750522c37762465940c6750df6ef410bdaf4f2c1a897bf76036582",
-      "size": 8178
+      "sha256": "835ec2860504a82a6b7bb5e95be8dfa0da6f8399aacbcba41f0e8d894586055f",
+      "size": 9034
     },
     {
       "path": "kubejs/server_scripts/vyx_synergies.js",
