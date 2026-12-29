@@ -82,7 +82,7 @@ hash = "4c68ab99c906dd487952f61bf33c0635039a8bbff3f02099e3cd8272fe51b4aa"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
-hash = "963a12a6f1a2ab55e26751aff86edeeae1e0162866a8c08ad7e7017f2c4d5f21"
+hash = "1f52fd841a671088ce94e67bb3be25181d04cb503faecbae584deb39b1ce8ecb"
 
 [[files]]
 file = "config/fancymenu/options.txt"
@@ -2434,6 +2434,11 @@ metafile = true
 [[files]]
 file = "mods/jupiter.pw.toml"
 hash = "a3d803079f7cba47f9d6bf728198f2c335a13938ef50bbdaa3f7ae2457bef58d"
+metafile = true
+
+[[files]]
+file = "mods/just-zoom.pw.toml"
+hash = "4c64dc39ebe1d44d39b5876848695d3f8d4670be71019509bf74905309ac2791"
 metafile = true
 
 [[files]]

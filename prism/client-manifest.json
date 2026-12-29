@@ -1056,6 +1056,12 @@
       "size": 278988
     },
     {
+      "path": "mods/justzoom_neoforge_3.1.0_MC_1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/iAiqcykM/versions/Ha3713r0/justzoom_neoforge_3.1.0_MC_1.21.1.jar",
+      "sha1": "e8eb95e2ff3730a9cf0491b1221745e4b6eb4d45",
+      "size": 168109
+    },
+    {
       "path": "mods/kambrik-neoforge-8.0.0-beta.2.jar",
       "url": "https://cdn.modrinth.com/data/zfbCkvdZ/versions/rCSmCZpX/kambrik-neoforge-8.0.0-beta.2.jar",
       "sha1": "9e41688287925e7a65375d96f32eefca7ab2a821",
@@ -1810,7 +1816,7 @@
     {
       "path": "config/fancymenu/customization/title_screen_layout.txt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/fancymenu/customization/title_screen_layout.txt",
-      "sha256": "963a12a6f1a2ab55e26751aff86edeeae1e0162866a8c08ad7e7017f2c4d5f21",
+      "sha256": "1f52fd841a671088ce94e67bb3be25181d04cb503faecbae584deb39b1ce8ecb",
       "size": 9963
     },
     {
