@@ -78,7 +78,7 @@ hash = "0f02edc450de4173f95a0d6c293b77aae3fb7a21944920a3632e902c3ef01669"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
-hash = "229d3ca568d68461e03d3682e3e91e36aabfac38abde0a70383d8a70ec83c93e"
+hash = "7e3b2c58e9668ad387f1a112dc1c3d0c258cd781062da140db7d473909cd30c1"
 
 [[files]]
 file = "config/fancymenu/options.txt"
@@ -1983,6 +1983,11 @@ hash = "1d5cc2b6dcfd1fc3adba4566b1c29b57ff1175316678c1f22e63cbc3e28a5ba0"
 metafile = true
 
 [[files]]
+file = "mods/clientsort.pw.toml"
+hash = "bc8f73d505924c9e0f05da43e0a232532b845287b26aa27abde2410971b0e278"
+metafile = true
+
+[[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "9ee624f820caf21d82e85b82e14834285db3191aa718c5eddb8df1e07f405b04"
 metafile = true
@@ -2805,6 +2810,11 @@ metafile = true
 [[files]]
 file = "mods/shoulder-surfing-reloaded.pw.toml"
 hash = "71b699a89d6727497f19e0b5e5d6ce5344963ae572d80b12d45bdc175437c2aa"
+metafile = true
+
+[[files]]
+file = "mods/shulkerboxtooltip.pw.toml"
+hash = "0bef7b3dd4758a661d3e6827bd390c12ff8a3ede4a66bb2e01e3c760f02bd509"
 metafile = true
 
 [[files]]
