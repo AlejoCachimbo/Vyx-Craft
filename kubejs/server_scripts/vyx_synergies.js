@@ -67,6 +67,32 @@ ServerEvents.recipes(event => {
     'minecraft:glass_pane',
   ]).id('vyx:syn_ae2_oritech_hnn_matrix')
 
+  // Create + Powah + Mekanism -> 2x Mekanism Steel Casing
+  event.shaped('2x mekanism:steel_casing', [
+    'SBP',
+    'SOS',
+    'PBS',
+  ], {
+    S: '#c:ingots/steel',
+    B: 'create:brass_casing',
+    P: 'powah:dielectric_casing',
+    O: '#c:ingots/osmium',
+  }).id('vyx:syn_create_powah_mek_steel_casing')
+
+  // AE2 + Mekanism (Applied Mekanistics) -> 2x Chemical Cell Housing
+  event.shapeless('2x appmek:chemical_cell_housing', [
+    'ae2:item_cell_housing',
+    'mekanism:alloy_infused',
+    '#c:ingots/osmium',
+  ]).id('vyx:syn_ae2_mek_chemical_housing')
+
+  // Oritech + Mekanism -> 2x Reinforced Alloy
+  event.shapeless('2x mekanism:alloy_reinforced', [
+    'oritech:biosteel_ingot',
+    'mekanism:alloy_infused',
+    'minecraft:diamond',
+  ]).id('vyx:syn_oritech_mek_reinforced_alloy')
+
   // =========================================================================
   // WIZARDRY LANE ACCELERATORS (Grand Archmage / Arcane Citadel / Techno-Arcanist)
   // =========================================================================
@@ -148,6 +174,20 @@ ServerEvents.recipes(event => {
     'occultism:spirit_attuned_gem',
     'minecraft:blaze_rod',
   ]).id('vyx:syn_malum_occultism_afrit')
+
+  // EvilCraft + Malum + Neo Vitae -> 2x Tabula Robur (Reinforced Slate)
+  event.shapeless('2x neovitae:tabula_robur', [
+    'neovitae:tabula_rasa',
+    'evilcraft:condensed_blood',
+    'malum:wicked_spirit',
+  ]).id('vyx:syn_evilcraft_malum_tabula_robur')
+
+  // Occultism + Neo Vitae -> 2x Rune of Sacrifice
+  event.shapeless('2x neovitae:rune_sacrifice', [
+    'occultism:spirit_attuned_gem',
+    'neovitae:rune_blank',
+    'neovitae:tabula_robur',
+  ]).id('vyx:syn_occultism_neovitae_rune_sacrifice')
 
   // =========================================================================
   // BRUISER & COLONY ACCELERATORS (Warlord / Spellblade / Sky-Captain / Colonies)

@@ -25,6 +25,7 @@ const VYX_WEAPON_RULES = [
   { match: /^malum:malignant_/, mult: 1.75, cap: 28.0, minEnch: 20 },
   { match: /^bosses_of_mass_destruction:earthdive_spear$/, mult: 1.75, cap: 28.0, minEnch: 18 },
   { match: /^forbidden_arcanus:draco_arcanus_/, mult: 1.65, cap: 27.0, minEnch: 20 },
+  { match: /^mekanism:meka_tool$/, mult: 1.50, cap: 30.0, minEnch: 20 },
 
   // === TIER 3–4 NORMALIZED: Ice & Fire Dragonsteel (already high base 21-25) ===
   { match: /^iceandfire:dragonsteel_/, mult: 1.05, cap: 28.0, minEnch: 20 },
@@ -43,6 +44,9 @@ const VYX_WEAPON_RULES = [
   { match: /^simplycataclysm:(ancient_metal|black_steel)_/, mult: 1.50, cap: 22.0, minEnch: 16 },
   { match: /^l2weaponry:(shulkerate|ancient_metal|black_steel)_/, mult: 1.50, cap: 22.0, minEnch: 16 },
   { match: /^evilcraft:(mace_of_|spikey_claws|vengeance_)/, mult: 1.45, cap: 22.0, minEnch: 16 },
+  { match: /^neovitae:(sentient_|lex_vitae$)/, mult: 1.45, cap: 22.0, minEnch: 18 },
+  { match: /^mekanism:atomic_disassembler$/, mult: 1.25, cap: 23.0, minEnch: 18 },
+  { match: /^mekanismtools:(refined_obsidian|refined_glowstone)_/, mult: 1.45, cap: 22.0, minEnch: 18 },
 
   // === TIER 2: Contested — Netherite, Twilight, Aether, Deep Aether, Born in Chaos, Dragonbone ===
   { match: /^minecraft:netherite_(sword|axe|pickaxe|shovel|hoe)$/, mult: 1.25, cap: 15.0, minEnch: 15 },
@@ -60,6 +64,7 @@ const VYX_WEAPON_RULES = [
   { match: /^iceandfire:(dragonbone|silver|myrmex|tide|dread|ghost|hippogryph|stymphalian|troll_weapon)/, mult: 1.25, cap: 18.0, minEnch: 16 },
   { match: /^irons_spellbooks:/, mult: 1.25, cap: 17.0, minEnch: 18 },
   { match: /^thaumaturge:thaumium_/, mult: 1.22, cap: 15.0, minEnch: 18 },
+  { match: /^mekanismtools:(osmium|steel|bronze)_/, mult: 1.22, cap: 16.0, minEnch: 15 },
   { match: /^musketmod:musket_with_bayonet$/, mult: 1.20, cap: 13.0, minEnch: 14 },
 ]
 

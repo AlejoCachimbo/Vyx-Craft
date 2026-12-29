@@ -56,6 +56,9 @@ ServerEvents.tags('item', event => {
     'immersive_aircraft:engine',
     'sophisticatedstorage:upgrade_base',
     'mobs_of_mythology:gear',
+    'mekanism:basic_control_circuit',
+    'mekanism:alloy_infused',
+    'mekanism:ingot_osmium',
   ])
   event.add('vyx:tech_t2', [
     'create:sturdy_sheet',
@@ -67,6 +70,9 @@ ServerEvents.tags('item', event => {
     'ae2:fluix_pearl',
     'oritech:biosteel_ingot',
     'oritech:machine_core_2',
+    'mekanism:advanced_control_circuit',
+    'mekanism:alloy_reinforced',
+    'mekanism:steel_casing',
   ])
   event.add('vyx:tech_t3', [
     'oritech:enderic_compound',
@@ -78,6 +84,11 @@ ServerEvents.tags('item', event => {
     'powah:ender_core',
     'hostilenetworks:prediction_matrix',
     'computercraft:wireless_modem_advanced',
+    'mekanism:elite_control_circuit',
+    'mekanism:alloy_atomic',
+    'mekanism:ingot_refined_obsidian',
+    'mekanism:hdpe_pellet',
+    'appmek:chemical_cell_housing',
   ])
   event.add('vyx:tech_t4', [
     'powah:crystal_spirited',
@@ -86,6 +97,10 @@ ServerEvents.tags('item', event => {
     'oritech:prometheum_ingot',
     'oritech:plutonium_pellet',
     'oritech:machine_core_6',
+    'mekanism:ultimate_control_circuit',
+    'mekanism:pellet_polonium',
+    'mekanism:pellet_plutonium',
+    'mekanism:pellet_antimatter',
   ])
 
   // === WIZARDRY DOMAIN TAGS ===
@@ -128,6 +143,8 @@ ServerEvents.tags('item', event => {
     'occultism:spirit_attuned_gem',
     'graveyard:dark_iron_ingot',
     'graveyard:corruption',
+    'neovitae:tabula_rasa',
+    'neovitae:blood_orb_weak',
   ])
   event.add('vyx:dark_t2', [
     'evilcraft:dark_power_gem',
@@ -136,6 +153,9 @@ ServerEvents.tags('item', event => {
     'forbidden_arcanus:arcane_crystal',
     'forbidden_arcanus:mundabitur_dust',
     'occultism:burnt_otherstone',
+    'neovitae:tabula_robur',
+    'neovitae:blood_orb_apprentice',
+    'neovitae:blood_orb_magician',
   ])
   event.add('vyx:dark_t3', [
     'occultism:iesnium_ingot',
@@ -144,12 +164,19 @@ ServerEvents.tags('item', event => {
     'forbidden_arcanus:stellarite_piece',
     'forbidden_arcanus:aureal_bottle',
     'evilcraft:vengeance_essence',
+    'neovitae:tabula_animata',
+    'neovitae:tabula_spiritus',
+    'neovitae:blood_orb_master',
+    'neovitae:ingot_hellforged',
   ])
   event.add('vyx:dark_t4', [
     'forbidden_arcanus:eternal_stella',
     'forbidden_arcanus:dark_nether_star',
     'occultism:marid_essence',
     'malum:void_salts',
+    'neovitae:tabula_aetherea',
+    'neovitae:blood_orb_archmage',
+    'neovitae:blood_orb_transcendent',
   ])
 
   // === BRUISER / BOSS / MARTIAL DOMAIN TAGS ===
@@ -170,6 +197,7 @@ ServerEvents.tags('item', event => {
     'aquamirae:ship_graveyard_echo',
     'apotheosis:sigil_of_socketing',
     'relics:relic_experience_bottle',
+    'neovitae:sentient_sword',
   ])
   event.add('vyx:bruiser_t3', [
     'iceandfire:dragonsteel_fire_ingot',
@@ -180,6 +208,7 @@ ServerEvents.tags('item', event => {
     'legendary_monsters:corrupted_soul',
     'legendary_monsters:withered_horn',
     'darkdoppelganger:shadow_orb',
+    'neovitae:ingot_hellforged',
   ])
   event.add('vyx:bruiser_t4', [
     'cataclysm:ignitium_ingot',
@@ -287,5 +316,6 @@ ServerEvents.tags('item', event => {
     'draconicevolution:chaos_shard',
     'stellaris:neptunium_ingot',
     'stellaris:corronium_ingot',
+    'mekanism:pellet_antimatter',
   ])
 })

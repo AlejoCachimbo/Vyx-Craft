@@ -1,0 +1,37 @@
+# Vyx-Craft Tech Power Curve: Mekanism Generators (NeoForge 1.21.1)
+# Mekanism internal units are Joules (J); default FE conversion is 2.5 J = 1 FE.
+# Early T1 generators stay lean alongside Powah Starter/Basic (15-160 FE/t) and Oritech T1 (24-96 RF/t)
+# so upgrading to Gas-Burning, Industrial Turbine, Fission (T3 Eternal Starlight), and Fusion (T5 Space)
+# delivers a clear, rewarding power jump alongside Powah Niotic/Nitro & Oritech Nuclear (45k RF/t).
+
+[solar_generator]
+	# Peak Solar Generator output: 45 J/t = 18 FE/t (default 50 J/t = 20 FE/t)
+	solarGeneration = 45
+	# Peak Advanced Solar Generator output: 200 J/t = 80 FE/t (default 300 J/t = 120 FE/t)
+	advancedSolarGeneration = 200
+
+[bio_generator]
+	# Bio-Generator output: 175 J/t = 70 FE/t (default 350 J/t = 140 FE/t)
+	bioGeneration = 175
+
+[heat_generator]
+	# Active Heat Generator output: 125 J/t = 50 FE/t (default 200 J/t = 80 FE/t)
+	heatGeneration = 125
+	# Passive adjacent lava bonus: 20 J/t = 8 FE/t per side (default 30 J/t = 12 FE/t)
+	heatGenerationLava = 20
+	# Ultrawarm (Nether) passive bonus: 75 J/t = 30 FE/t (default 100 J/t = 40 FE/t)
+	heatGenerationNether = 75
+
+[wind_generator]
+	# Minimum Wind Generator output: 50 J/t = 20 FE/t (default 60 J/t = 24 FE/t)
+	generationMin = 50
+	# Maximum Wind Generator output at build height: 275 J/t = 110 FE/t (default 480 J/t = 192 FE/t)
+	generationMax = 275
+
+[fission_reactor]
+	# Keep full Fission heat density (1,000,000 J/mB = 400k FE/mB) for T3-T4 Nuclear/Turbine scaling
+	energyPerFissionFuel = 1000000
+
+[fusion_reactor]
+	# Keep full Fusion fuel density (10,000,000 J/mB = 4M FE/mB) for T5 Space / Antimatter endgame
+	fuelEnergy = 10000000

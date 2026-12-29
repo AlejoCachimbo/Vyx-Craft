@@ -1,0 +1,26 @@
+# Vyx-Craft Ore Worldgen Balance: Mekanism (NeoForge 1.21.1)
+# Osmium, Fluorite, Tin, and Lead are unique to Mekanism in Overworld worldgen and stay enabled.
+# Oritech already generates exposed cave uranium patches (oritech:uranium_patch) in the Overworld,
+# so Mekanism's exposed small uranium veins are disabled while buried deepslate uranium stays enabled
+# (and unified via Almost Unified) to keep Fission Reactor & Nuclear fuel plentiful without cave clutter.
+
+[tin]
+	shouldGenerate = true
+
+[osmium]
+	shouldGenerate = true
+
+[fluorite]
+	shouldGenerate = true
+
+[lead]
+	shouldGenerate = true
+
+[uranium]
+	shouldGenerate = true
+
+	[uranium.small]
+		shouldGenerate = false
+
+	[uranium.buried]
+		shouldGenerate = true

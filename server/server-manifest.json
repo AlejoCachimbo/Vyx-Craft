@@ -36,6 +36,12 @@
       "size": 129784
     },
     {
+      "path": "mods/Applied-Mekanistics-1.6.3.jar",
+      "url": "https://cdn.modrinth.com/data/IiATswDj/versions/TpUCzFaW/Applied-Mekanistics-1.6.3.jar",
+      "sha1": "bec4a47269ec23bca2329742e13409bfde69c5c3",
+      "size": 149709
+    },
+    {
       "path": "mods/BOMD-NeoForge-1.21-1.3.3.jar",
       "url": "https://cdn.modrinth.com/data/hFUzfDsn/versions/snhDYBxP/BOMD-NeoForge-1.21-1.3.3.jar",
       "sha1": "446ff63afb858ad49149d24b72541739de83d38d",
@@ -208,6 +214,24 @@
       "url": "https://cdn.modrinth.com/data/46KJle7n/versions/PsPYpoCC/L_Ender%27s%20Cataclysm%201.21.1-3.33.jar",
       "sha1": "f0310277167c82fd16a5c2bab220b5c5c262f133",
       "size": 73375667
+    },
+    {
+      "path": "mods/Mekanism-1.21.1-10.7.20.86.jar",
+      "url": "https://cdn.modrinth.com/data/Ce6I4WUE/versions/FySlQ9qE/Mekanism-1.21.1-10.7.20.86.jar",
+      "sha1": "31b576663b23fd42173eae2bb1a934d928d8adac",
+      "size": 12206554
+    },
+    {
+      "path": "mods/MekanismGenerators-1.21.1-10.7.20.86.jar",
+      "url": "https://cdn.modrinth.com/data/OFVYKsAk/versions/iOQs2QhH/MekanismGenerators-1.21.1-10.7.20.86.jar",
+      "sha1": "9ebbbbee7cba304cb50ab6f249ad173fc3ba8921",
+      "size": 1151100
+    },
+    {
+      "path": "mods/MekanismTools-1.21.1-10.7.20.86.jar",
+      "url": "https://cdn.modrinth.com/data/tqQpq1lt/versions/ew3G6fMv/MekanismTools-1.21.1-10.7.20.86.jar",
+      "sha1": "5e82df9f80d51e5513be5eb8738fbc58bf309e4b",
+      "size": 567399
     },
     {
       "path": "mods/MutantMonsters-v21.1.1-1.21.1-NeoForge.jar",
@@ -1056,6 +1080,12 @@
       "size": 17036348
     },
     {
+      "path": "mods/neovitae-1.21.1-1.1.61.jar",
+      "url": "https://cdn.modrinth.com/data/rvaW4C93/versions/VGoPCKa5/neovitae-1.21.1-1.1.61.jar",
+      "sha1": "2898ff50d21b57b894e5c7077c9b808895d1f5b0",
+      "size": 12669962
+    },
+    {
       "path": "mods/neruina-3.3.5+1.21.1-neoforge.jar",
       "url": "https://cdn.modrinth.com/data/1s5x833P/versions/zGwTcpmb/neruina-3.3.5%2B1.21.1-neoforge.jar",
       "sha1": "f8556c45619b21b95741f340b0eaea48f26b4a6b",
@@ -1186,6 +1216,12 @@
       "url": "https://cdn.modrinth.com/data/sk9knFPE/versions/cQ4POTah/rhino-2101.2.7-build.85.jar",
       "sha1": "3c8d34c7efe9e42fc90506acbf9fc842d36f9a42",
       "size": 882075
+    },
+    {
+      "path": "mods/sanguine_networks-1.21.1-2.0.1.jar",
+      "url": "https://cdn.modrinth.com/data/8TLnjuAB/versions/FVKDJKlM/sanguine_networks-1.21.1-2.0.1.jar",
+      "sha1": "3ed5197ead9902189ea06a7c4508b3444d1a73a2",
+      "size": 212683
     },
     {
       "path": "mods/servercore-neoforge-1.5.19+1.21.1.jar",
@@ -1414,8 +1450,8 @@
     {
       "path": "config/almostunified/unification/materials.json",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/almostunified/unification/materials.json",
-      "sha256": "ff278d10f4a9fb5f623a83253faf4ca2043b6c6dbbeaf01460c673446910afc6",
-      "size": 1105
+      "sha256": "a433fe2e5bb9c97c253d4dae1929fd45a1ba9df29a3a93f681f4ce1d677990b7",
+      "size": 1162
     },
     {
       "path": "config/apotheosis/apothic_enchanting.cfg",
@@ -1486,7 +1522,7 @@
     {
       "path": "config/ftbquests/quests/chapters/guide_ars_nouveau.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_ars_nouveau.snbt",
-      "sha256": "d7bb74f908934564d1ec55a5faa5cf142a73440b4b29fbcf45bf41f16642329d",
+      "sha256": "660fc2a90568c3648333fb81dad6893cd18a8b81187009b061d7a1ef6255bcdc",
       "size": 34811
     },
     {
@@ -1510,7 +1546,7 @@
     {
       "path": "config/ftbquests/quests/chapters/guide_fusion.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_fusion.snbt",
-      "sha256": "9947673ecee6f00bd9ad16037c9eaab2dae83182c424cb4722802f134ef079a4",
+      "sha256": "efb4632b6946edcbd5735af129c72421e2f1d6e197437eda059b9b196106d2a2",
       "size": 31333
     },
     {
@@ -1522,25 +1558,37 @@
     {
       "path": "config/ftbquests/quests/chapters/guide_irons_spellbooks.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_irons_spellbooks.snbt",
-      "sha256": "16e6fcd68d75e4b4722f15bb994eba735917e86d41345647595c69b903d1ff9a",
+      "sha256": "4b634c5e91369fea24b032bf81fd6dc59c52960c54e1debbfcecef762df70e77",
       "size": 39403
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_malum_evilcraft.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_malum_evilcraft.snbt",
-      "sha256": "d1e1235887593e1d5879cb26b6f64138f41aca7223d2564c0767bc3dd3a89d57",
+      "sha256": "77398e366b7531977d215e40141af2f97c853bd00440f962b248bd5b489f1ab5",
       "size": 30357
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/guide_mekanism_atomic.snbt",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_mekanism_atomic.snbt",
+      "sha256": "d12f43fb68a3c11e6e40df3c202db4ae2be3497f91473977dd9e0f1c43b31289",
+      "size": 44446
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_minecolonies_frontier.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_minecolonies_frontier.snbt",
-      "sha256": "53935808cccee6d0c17acf219fe2d8c5dd69432a6efe53e5793314222d69753d",
+      "sha256": "847408d3ccecd96bda6ef7f55b2dc77ee607a45aa936bdffcf372559110bf537",
       "size": 35880
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/guide_neovitae_sanguine.snbt",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_neovitae_sanguine.snbt",
+      "sha256": "c0e024997713403410dcb6a85eabc3acc4d0a49b4e8edf0d9f799a00890454d5",
+      "size": 37132
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_occultism.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_occultism.snbt",
-      "sha256": "48bb73b7920fb85fd0fd6258b4d2c62253239dc432bfbdb1d87f85723bc9ee5c",
+      "sha256": "c2ec43fe8ee1ce8740d71ed043c8095eef951b5ed26782721fdad9eca611d216",
       "size": 25926
     },
     {
@@ -1552,19 +1600,19 @@
     {
       "path": "config/ftbquests/quests/chapters/guide_realms_t2.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_realms_t2.snbt",
-      "sha256": "2d875dc9056cc6fc0ed2637e3c2796a3c4deff3f253af7d1b7169c95bd14e0f8",
+      "sha256": "c85149214410e340521394df242ac410ef41dae44c5de1e7c379e1f7898a734d",
       "size": 27648
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_realms_t3.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_realms_t3.snbt",
-      "sha256": "a622e9d491275f51af9d917cd990ca3dec4276309ccf281efd889f6e34d1cef2",
+      "sha256": "7bac1e8c93589ffa5f73a9be2be95d4414575c39c1d93c6c8615d0985d46dfee",
       "size": 26743
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_realms_t4.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_realms_t4.snbt",
-      "sha256": "96eb78841d596f30f987a7e6920c2bfdf6eb2c54bc8238205a578e29836ad12a",
+      "sha256": "f79b6cb5cb24804ff544ce4f4a38f41c263e17b1604df4f3c2ccce254a02d489",
       "size": 29704
     },
     {
@@ -1576,13 +1624,13 @@
     {
       "path": "config/ftbquests/quests/chapters/guide_stellaris.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_stellaris.snbt",
-      "sha256": "842f023926eb40ca7d45b11fdebfd60f45203dc8509d729c58e1de8cf18a3c0c",
+      "sha256": "c7966947cdca4c870dee87db418a12dc646cabef4522b8568793029ebcaf7da4",
       "size": 28256
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_thaumaturge_arcanus.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_thaumaturge_arcanus.snbt",
-      "sha256": "33372a52f7d4e453fac092e8516d02ee5920201ea4d97d7ceff5d9463042a256",
+      "sha256": "03aaa6e28b02b378b9d763a2508e7d96d749b7bc349a940a3d1e187455c775fa",
       "size": 31745
     },
     {
@@ -1594,8 +1642,8 @@
     {
       "path": "config/ftbquests/quests/lang/en_us.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/lang/en_us.snbt",
-      "sha256": "dd89677ab8a3a5e28761a8228a224de2e27e9cb6fadae457137a610ed8a869b2",
-      "size": 593385
+      "sha256": "77f4546b62a1d885f80e3ca31305b60609cc9256e57846411dd7d5e7c51f229c",
+      "size": 674891
     },
     {
       "path": "config/iceandfire/iaf-common.json",
@@ -3656,6 +3704,18 @@
       "size": 946
     },
     {
+      "path": "defaultconfigs/Mekanism/generators.toml",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/defaultconfigs/Mekanism/generators.toml",
+      "sha256": "7d3128cc93d0f9299b93a71c17d66b32e698bf2f5bf83fecffb6328bccc15c38",
+      "size": 1662
+    },
+    {
+      "path": "defaultconfigs/Mekanism/world.toml",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/defaultconfigs/Mekanism/world.toml",
+      "sha256": "6b7ab4ce73002fe65e845505ca1be4c21ee8ee63769e23e913970dba3d08c53d",
+      "size": 714
+    },
+    {
       "path": "defaultconfigs/ars_nouveau-server.toml",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/defaultconfigs/ars_nouveau-server.toml",
       "sha256": "ecc46724cdb75d15b24a3994fca6822166a74389d9bd9483965e239613cab5bf",
@@ -3700,8 +3760,8 @@
     {
       "path": "kubejs/server_scripts/vyx_enchantable_tags.js",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_enchantable_tags.js",
-      "sha256": "c826811c1c0022b48847ebd7299f791954eab3bd9f8e2b1de6f0b96f3dad0361",
-      "size": 44236
+      "sha256": "aa2f5bb19cd2278cc9a32bed585c8c081cd274b31b0b5b1ce5e7244dd8e624bd",
+      "size": 46064
     },
     {
       "path": "kubejs/server_scripts/vyx_enchanting_compat.js",
@@ -3712,8 +3772,8 @@
     {
       "path": "kubejs/server_scripts/vyx_intertwined_recipes.js",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_intertwined_recipes.js",
-      "sha256": "21ffaf6c8ee0a79b10ea3bfe9b399832b2b450b2505fb945cf9c9e1ed84b9a9f",
-      "size": 9980
+      "sha256": "852a8a12041b80561f0f49cd5840a35e79b219a3d971d09cead4aa775ac578c8",
+      "size": 16313
     },
     {
       "path": "kubejs/server_scripts/vyx_joint_projects.js",
@@ -3742,8 +3802,8 @@
     {
       "path": "kubejs/server_scripts/vyx_recipe_conflicts.js",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_recipe_conflicts.js",
-      "sha256": "c0fef304733736b1347af8091b464a9b3ff7a539cfdb0599c03abab2d110a94a",
-      "size": 12175
+      "sha256": "e180dece48f6f6153df396f3ab60a174f39c22c6e93c4be6492e6bb3ddb2fdc5",
+      "size": 14229
     },
     {
       "path": "kubejs/server_scripts/vyx_remembrances.js",
@@ -3754,26 +3814,26 @@
     {
       "path": "kubejs/server_scripts/vyx_starter_chest.js",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_starter_chest.js",
-      "sha256": "c3693cc6905662a960268f8d9be09b0ebf1c5f4834d6b14deb20d37237f720a8",
-      "size": 8149
+      "sha256": "66d8bf3750067a78b60ca34949fdfd322b3c5db4f5d7828891e13bd49bb8453f",
+      "size": 8227
     },
     {
       "path": "kubejs/server_scripts/vyx_synergies.js",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_synergies.js",
-      "sha256": "9219ba082269b8e3852a08de50a3e7896b2e4b379d1c7371cc4de14024acfbb4",
-      "size": 9432
+      "sha256": "f9aac20c5f86f81914b812625f35d70ef5a9a69fa4051ff014443ff09db76cdc",
+      "size": 10734
     },
     {
       "path": "kubejs/server_scripts/vyx_tags.js",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_tags.js",
-      "sha256": "7fdca827032b3141a6723bd5e8ff4df9f43c890f7ca39f97c0ad582ee8f3db94",
-      "size": 8854
+      "sha256": "ae2118985439bafb3f21be8814ca373d03ea24d210ed0202509f1ff61cf31621",
+      "size": 9857
     },
     {
       "path": "kubejs/startup_scripts/vyx_combat_balance.js",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/startup_scripts/vyx_combat_balance.js",
-      "sha256": "c6907dd1e22fd21a32bd94d57780b08bec7dfc442b4d0524184ee3459eb14526",
-      "size": 6977
+      "sha256": "06a8b1f7f0923c2f5003b1c19bb694e858fb87a1e4ad7d4645a3b8d76c817043",
+      "size": 7413
     },
     {
       "path": "kubejs/startup_scripts/vyx_items.js",

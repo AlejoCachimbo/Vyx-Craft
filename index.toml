@@ -14,7 +14,7 @@ hash = "ec7a1d33fed4f0033370787834f3f5686e9eaf547e9e440ae3d19cea8f650fd8"
 
 [[files]]
 file = "config/almostunified/unification/materials.json"
-hash = "ff278d10f4a9fb5f623a83253faf4ca2043b6c6dbbeaf01460c673446910afc6"
+hash = "a433fe2e5bb9c97c253d4dae1929fd45a1ba9df29a3a93f681f4ce1d677990b7"
 
 [[files]]
 file = "config/apotheosis/apothic_enchanting.cfg"
@@ -82,7 +82,7 @@ hash = "4c68ab99c906dd487952f61bf33c0635039a8bbff3f02099e3cd8272fe51b4aa"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
-hash = "963a12a6f1a2ab55e26751aff86edeeae1e0162866a8c08ad7e7017f2c4d5f21"
+hash = "3ffee5934469532729ed115f622a7aae82ebb89f50b7fc42e770375775f0f8bc"
 
 [[files]]
 file = "config/fancymenu/options.txt"
@@ -118,7 +118,7 @@ hash = "d29ceaaedeb05d667779fc8a79d496d35ddd1adc6ea39e820a7d9d3781bf5471"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_ars_nouveau.snbt"
-hash = "d7bb74f908934564d1ec55a5faa5cf142a73440b4b29fbcf45bf41f16642329d"
+hash = "660fc2a90568c3648333fb81dad6893cd18a8b81187009b061d7a1ef6255bcdc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_arsenal_combat.snbt"
@@ -134,7 +134,7 @@ hash = "33b1e0ee53990066e6b168f3eafebc40dad08b05456a8ed763b6fc91ba9beda9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_fusion.snbt"
-hash = "9947673ecee6f00bd9ad16037c9eaab2dae83182c424cb4722802f134ef079a4"
+hash = "efb4632b6946edcbd5735af129c72421e2f1d6e197437eda059b9b196106d2a2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_hnn_transport.snbt"
@@ -142,19 +142,27 @@ hash = "916eeb7ea72456cdaa1b4a94058f343fae9476072f7bf79dfee7dcb846c44d60"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_irons_spellbooks.snbt"
-hash = "16e6fcd68d75e4b4722f15bb994eba735917e86d41345647595c69b903d1ff9a"
+hash = "4b634c5e91369fea24b032bf81fd6dc59c52960c54e1debbfcecef762df70e77"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_malum_evilcraft.snbt"
-hash = "d1e1235887593e1d5879cb26b6f64138f41aca7223d2564c0767bc3dd3a89d57"
+hash = "77398e366b7531977d215e40141af2f97c853bd00440f962b248bd5b489f1ab5"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guide_mekanism_atomic.snbt"
+hash = "d12f43fb68a3c11e6e40df3c202db4ae2be3497f91473977dd9e0f1c43b31289"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_minecolonies_frontier.snbt"
-hash = "53935808cccee6d0c17acf219fe2d8c5dd69432a6efe53e5793314222d69753d"
+hash = "847408d3ccecd96bda6ef7f55b2dc77ee607a45aa936bdffcf372559110bf537"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guide_neovitae_sanguine.snbt"
+hash = "c0e024997713403410dcb6a85eabc3acc4d0a49b4e8edf0d9f799a00890454d5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_occultism.snbt"
-hash = "48bb73b7920fb85fd0fd6258b4d2c62253239dc432bfbdb1d87f85723bc9ee5c"
+hash = "c2ec43fe8ee1ce8740d71ed043c8095eef951b5ed26782721fdad9eca611d216"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_powah_oritech_power.snbt"
@@ -162,15 +170,15 @@ hash = "0964507e4aa9711c0d131eb407ba0c3bf33fc6d58127b00d65ebbe1abf95a981"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_realms_t2.snbt"
-hash = "2d875dc9056cc6fc0ed2637e3c2796a3c4deff3f253af7d1b7169c95bd14e0f8"
+hash = "c85149214410e340521394df242ac410ef41dae44c5de1e7c379e1f7898a734d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_realms_t3.snbt"
-hash = "a622e9d491275f51af9d917cd990ca3dec4276309ccf281efd889f6e34d1cef2"
+hash = "7bac1e8c93589ffa5f73a9be2be95d4414575c39c1d93c6c8615d0985d46dfee"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_realms_t4.snbt"
-hash = "96eb78841d596f30f987a7e6920c2bfdf6eb2c54bc8238205a578e29836ad12a"
+hash = "f79b6cb5cb24804ff544ce4f4a38f41c263e17b1604df4f3c2ccce254a02d489"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_rpg_adventure.snbt"
@@ -178,11 +186,11 @@ hash = "46456db60e0371c8bce330fc6e5a5a2f0fbd59d49dbc153609795bbfbfcacdd9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_stellaris.snbt"
-hash = "842f023926eb40ca7d45b11fdebfd60f45203dc8509d729c58e1de8cf18a3c0c"
+hash = "c7966947cdca4c870dee87db418a12dc646cabef4522b8568793029ebcaf7da4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_thaumaturge_arcanus.snbt"
-hash = "33372a52f7d4e453fac092e8516d02ee5920201ea4d97d7ceff5d9463042a256"
+hash = "03aaa6e28b02b378b9d763a2508e7d96d749b7bc349a940a3d1e187455c775fa"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -190,7 +198,7 @@ hash = "168e94a18516f450af8b6a946585858ee76388ad3adde14274a12b272db869ab"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "dd89677ab8a3a5e28761a8228a224de2e27e9cb6fadae457137a610ed8a869b2"
+hash = "77f4546b62a1d885f80e3ca31305b60609cc9256e57846411dd7d5e7c51f229c"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -1597,6 +1605,14 @@ file = "config/sparsestructures.json5"
 hash = "38efacf697f5d607fd469a015e123e0ad7e60cc699bd84f8cd341e55c97542d2"
 
 [[files]]
+file = "defaultconfigs/Mekanism/generators.toml"
+hash = "7d3128cc93d0f9299b93a71c17d66b32e698bf2f5bf83fecffb6328bccc15c38"
+
+[[files]]
+file = "defaultconfigs/Mekanism/world.toml"
+hash = "6b7ab4ce73002fe65e845505ca1be4c21ee8ee63769e23e913970dba3d08c53d"
+
+[[files]]
 file = "defaultconfigs/ars_nouveau-server.toml"
 hash = "ecc46724cdb75d15b24a3994fca6822166a74389d9bd9483965e239613cab5bf"
 
@@ -1706,7 +1722,7 @@ hash = "56636affd4abbe7c40286d7082bded31ccd3e555140f410f44583fa106ada9b8"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_enchantable_tags.js"
-hash = "c826811c1c0022b48847ebd7299f791954eab3bd9f8e2b1de6f0b96f3dad0361"
+hash = "aa2f5bb19cd2278cc9a32bed585c8c081cd274b31b0b5b1ce5e7244dd8e624bd"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_enchanting_compat.js"
@@ -1714,7 +1730,7 @@ hash = "c3b128e05b06601ab443181d13394ac82d939e02acacadbddc3505b98bca5e8d"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_intertwined_recipes.js"
-hash = "21ffaf6c8ee0a79b10ea3bfe9b399832b2b450b2505fb945cf9c9e1ed84b9a9f"
+hash = "852a8a12041b80561f0f49cd5840a35e79b219a3d971d09cead4aa775ac578c8"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_joint_projects.js"
@@ -1734,7 +1750,7 @@ hash = "605f1f127d3dcb788fda2e32f2af49e07c1042792eaec430e3dae3078a160bf2"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_recipe_conflicts.js"
-hash = "c0fef304733736b1347af8091b464a9b3ff7a539cfdb0599c03abab2d110a94a"
+hash = "e180dece48f6f6153df396f3ab60a174f39c22c6e93c4be6492e6bb3ddb2fdc5"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_remembrances.js"
@@ -1742,19 +1758,19 @@ hash = "2589aee6c13f5e6306d3aaceaf29e294ea5cd0a9db7ab1ebbabd9a93cacf9ed9"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_starter_chest.js"
-hash = "c3693cc6905662a960268f8d9be09b0ebf1c5f4834d6b14deb20d37237f720a8"
+hash = "66d8bf3750067a78b60ca34949fdfd322b3c5db4f5d7828891e13bd49bb8453f"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_synergies.js"
-hash = "9219ba082269b8e3852a08de50a3e7896b2e4b379d1c7371cc4de14024acfbb4"
+hash = "f9aac20c5f86f81914b812625f35d70ef5a9a69fa4051ff014443ff09db76cdc"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_tags.js"
-hash = "7fdca827032b3141a6723bd5e8ff4df9f43c890f7ca39f97c0ad582ee8f3db94"
+hash = "ae2118985439bafb3f21be8814ca373d03ea24d210ed0202509f1ff61cf31621"
 
 [[files]]
 file = "kubejs/startup_scripts/vyx_combat_balance.js"
-hash = "c6907dd1e22fd21a32bd94d57780b08bec7dfc442b4d0524184ee3459eb14526"
+hash = "06a8b1f7f0923c2f5003b1c19bb694e858fb87a1e4ad7d4645a3b8d76c817043"
 
 [[files]]
 file = "kubejs/startup_scripts/vyx_items.js"
@@ -1843,6 +1859,11 @@ metafile = true
 [[files]]
 file = "mods/applied-energistics-2-wireless-terminals.pw.toml"
 hash = "ab149b9a909f6d9fa94879526b65ce66959c29bd949acdc5f72cade354b10e94"
+metafile = true
+
+[[files]]
+file = "mods/applied-mekanistics.pw.toml"
+hash = "bd25db756e368a27d83240e4345e4cc26d0237943ef0ca56603db1de4e0818f3"
 metafile = true
 
 [[files]]
@@ -2561,6 +2582,21 @@ hash = "cb3339242a641dcc82c446ac5ea5da84d6f40f023cea5da617044d3f3f2ab9a5"
 metafile = true
 
 [[files]]
+file = "mods/mekanism-generators.pw.toml"
+hash = "ea216db4f83ab5b784865c18848f928235f2a9e2e3a73171de73f7ae672cc7e9"
+metafile = true
+
+[[files]]
+file = "mods/mekanism-tools.pw.toml"
+hash = "c015d5962f213e02a3629ada95a6b3f90cd70ce0c5eb019b0e8ac15e44ba44fa"
+metafile = true
+
+[[files]]
+file = "mods/mekanism.pw.toml"
+hash = "22a4a8dafa79977f3459968c593fea7bc466c386e718b8bf6ca91a26f4b93909"
+metafile = true
+
+[[files]]
 file = "mods/melody.pw.toml"
 hash = "9dff522b00f5269538d0351536f34b22384996de30be454ef1369f1b1e5c1aeb"
 metafile = true
@@ -2648,6 +2684,11 @@ metafile = true
 [[files]]
 file = "mods/neat.pw.toml"
 hash = "ee3b820bf7350e4a48726ac7931e8e0e3fcd76688c7db0741a8d1d8d26adf69e"
+metafile = true
+
+[[files]]
+file = "mods/neovitae.pw.toml"
+hash = "a13cb0f87206b1dfff54e905bcedfaf46d1a19cd997f86552c8744da7b54a5e6"
 metafile = true
 
 [[files]]
@@ -2793,6 +2834,11 @@ metafile = true
 [[files]]
 file = "mods/rhino.pw.toml"
 hash = "e55ca32b338a0e0540f4fec5170675d860566255ae0f45692a00cb4ebf2eb535"
+metafile = true
+
+[[files]]
+file = "mods/sanguine-neural-networks.pw.toml"
+hash = "2b8a55c500aabc8e1bd02bc419fc5ebe9c3bc899fd5320386c07831c5ac485ca"
 metafile = true
 
 [[files]]
@@ -3132,7 +3178,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/vyx-craft-pixlli-complete.pw.toml"
-hash = "e5f6f1f416734daa03f62764867ebb82c2e440b7511ef8b270240c0ed9fc8192"
+hash = "82f4dc186ec271b1b0ce42812b04e30da8e6eeda9ccba7e77415187dc3309ed9"
 metafile = true
 
 [[files]]

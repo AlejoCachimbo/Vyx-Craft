@@ -3,7 +3,7 @@
 ServerEvents.recipes(event => {
   const drop = id => event.remove({ id: id })
   for (let id of [
-    // Keep Create for copper and brass, Occultism for silver, Oritech for steel and uranium.
+    // Keep Create for copper and brass, Occultism for silver, Oritech for steel/raw uranium, Mekanism for bronze/steel nuggets/uranium ingots.
     'iceandfire:copper_ingot_to_nuggets', 'iceandfire:copper_nuggets_to_ingot',
     'twilightforest:copper_ingot_to_nuggets', 'twilightforest:copper_nuggets_to_ingot',
     'thaumaturge:ingot_brass_from_block', 'thaumaturge:metal_brass',
@@ -13,6 +13,13 @@ ServerEvents.recipes(event => {
     'iceandfire:raw_silver_block_to_raw_silver', 'iceandfire:raw_silver_to_raw_silver_block',
     'stellaris:misc/raw_uranium_block', 'stellaris:misc/raw_uranium_ingot',
     'stellaris:misc/steel_block', 'stellaris:misc/steel_ingot',
+    'stellaris:misc/steel_nugget', 'stellaris:misc/steel_nugget_to_steel_ingot',
+    'stellaris:misc/uranium_block', 'stellaris:misc/uranium_ingot',
+    'mobs_of_mythology:bronze_block',
+    'mekanism:processing/uranium/raw_storage_blocks/from_raw',
+    'mekanism:processing/uranium/raw/from_raw_block',
+    'mekanism:storage_blocks/steel',
+    'mekanism:processing/steel/ingot/from_block',
 
     // Mirrored stairs/chalk and redundant building recipes.
     'legendary_monsters:ancient_dripstone_brick_stairs_left',
@@ -120,6 +127,12 @@ ServerEvents.recipes(event => {
   event.shaped('6x cataclysm:purpur_wall', ['PP', 'PP', 'PP'], {
     P: 'minecraft:purpur_block',
   }).id('cataclysm:purpur_wall')
+
+  // Keep the helmet grid for MekanismTools Steel Helmet; give Stellaris Rocket Fin a fin silhouette.
+  drop('stellaris:misc/rocket_fin')
+  event.shaped('stellaris:rocket_fin', [' S ', 'SSS', 'S S'], {
+    S: '#c:ingots/steel',
+  }).id('stellaris:misc/rocket_fin')
 })
 
 // Other vanilla workstations.
@@ -139,11 +152,46 @@ ServerEvents.recipes(event => {
   for (let method of ['smelting', 'blasting']) {
     for (let metal of ['iron', 'gold', 'copper']) {
       event.remove({ id: 'oritech:' + metal + '_ingot_from_' + method + '_' + metal + '_dust' })
+      event.remove({ id: 'mekanism:processing/' + metal + '/ingot/from_dust_' + method })
     }
-    let uranium = 'stellaris:misc/uranium_from_' + method
-    event.replaceInput({ id: uranium }, 'stellaris:mercury_uranium_ore', '#c:ores/uranium')
-    event.replaceInput({ id: uranium + '_raw_uranium' }, 'stellaris:raw_uranium', '#c:raw_materials/uranium')
+    event.remove({ id: 'mekanism:processing/netherite/ingot_from_dust_' + method })
+    event.remove({ id: 'stellaris:misc/uranium_from_' + method })
+    event.remove({ id: 'stellaris:misc/uranium_from_' + method + '_raw_uranium' })
+    event.remove({ id: 'mekanism:processing/uranium/ingot/from_ore_' + method })
+    event.remove({ id: 'mekanism:processing/uranium/ingot/from_raw_' + method })
   }
+  event.custom({
+    type: 'minecraft:smelting',
+    category: 'misc',
+    cookingtime: 200,
+    experience: 0.6,
+    ingredient: { tag: 'c:ores/uranium' },
+    result: { id: 'mekanism:ingot_uranium', count: 1 },
+  }).id('mekanism:processing/uranium/ingot/from_ore_smelting')
+  event.custom({
+    type: 'minecraft:blasting',
+    category: 'misc',
+    cookingtime: 100,
+    experience: 0.6,
+    ingredient: { tag: 'c:ores/uranium' },
+    result: { id: 'mekanism:ingot_uranium', count: 1 },
+  }).id('mekanism:processing/uranium/ingot/from_ore_blasting')
+  event.custom({
+    type: 'minecraft:smelting',
+    category: 'misc',
+    cookingtime: 200,
+    experience: 0.6,
+    ingredient: { tag: 'c:raw_materials/uranium' },
+    result: { id: 'mekanism:ingot_uranium', count: 1 },
+  }).id('mekanism:processing/uranium/ingot/from_raw_smelting')
+  event.custom({
+    type: 'minecraft:blasting',
+    category: 'misc',
+    cookingtime: 100,
+    experience: 0.6,
+    ingredient: { tag: 'c:raw_materials/uranium' },
+    result: { id: 'mekanism:ingot_uranium', count: 1 },
+  }).id('mekanism:processing/uranium/ingot/from_raw_blasting')
   for (let suffix of ['', '_from_smoking', '_from_campfire_cooking']) {
     event.replaceInput({ id: 'farmersdelight:fried_egg' + suffix }, 'minecraft:egg', '#c:eggs')
   }

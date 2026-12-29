@@ -25,7 +25,7 @@ REPO_ROOT = Path("/home/alejo/Vyx-Craft")
 STAGING_ROOT = Path("/tmp/vyx-pixlli-staging")
 PIXLLI_ZIP = Path(
     "/mnt/c/Users/alejo/AppData/Roaming/PrismLauncher/instances/"
-    "Vyx-Craft-0.1.0/minecraft/resourcepacks/"
+    "Vyx Craft/minecraft/resourcepacks/"
     "Pixlli V58 [3D Foliage] 26.3-1.13 128x.zip"
 )
 OUT_ZIP = REPO_ROOT / "resourcepacks" / "Vyx-Craft-Pixlli-Complete.zip"
@@ -37,6 +37,7 @@ DOMAINS = [
     ("realms_biomes", "scripts.pixlli.rules_realms_biomes"),
     ("bosses_world", "scripts.pixlli.rules_bosses_world"),
     ("arsenal_relics", "scripts.pixlli.rules_arsenal_relics"),
+    ("neovitae_mekanism", "scripts.pixlli.rules_neovitae_mekanism"),
 ]
 
 

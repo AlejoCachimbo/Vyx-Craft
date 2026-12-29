@@ -13,8 +13,10 @@ from trees.tree_rpg_arsenal import TREES as TREES_RPG_ARSENAL
 from trees.tree_apotheosis_enchanting import TREES as TREES_APOTH_ENCH
 from trees.tree_engineering_core import TREES as TREES_ENG_CORE
 from trees.tree_power_flight import TREES as TREES_POWER_FLIGHT
+from trees.tree_mekanism import TREES as TREES_MEKANISM
 from trees.tree_wizardry import TREES as TREES_WIZARDRY
 from trees.tree_occult_alchemy import TREES as TREES_OCCULT
+from trees.tree_neovitae import TREES as TREES_NEOVITAE
 from trees.tree_realms import TREES as TREES_REALMS
 from trees.tree_frontier_cosmos import TREES as TREES_FRONTIER_COSMOS
 
@@ -24,8 +26,10 @@ ALL_TREES = (
     + TREES_APOTH_ENCH
     + TREES_ENG_CORE
     + TREES_POWER_FLIGHT
+    + TREES_MEKANISM
     + TREES_WIZARDRY
     + TREES_OCCULT
+    + TREES_NEOVITAE
     + TREES_REALMS
     + TREES_FRONTIER_COSMOS
 )

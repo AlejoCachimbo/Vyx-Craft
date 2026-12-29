@@ -288,4 +288,188 @@ ServerEvents.recipes(event => {
     R: '#vyx:bruiser_t3',
     S: 'apotheosis:sigil_of_socketing',
   }).id('vyx:intertwined_godforged_pearl')
+
+  // =========================================================================
+  // C. MEKANISM, NEO VITAE & SANGUINE NETWORKS PROGRESSION GATES
+  // (Tier 1 entry stays open: Metallurgic Infuser, Ara Vitae, Hellfire Forge,
+  //  basic generators, basic slates & orbs are untouched.)
+  // =========================================================================
+
+  // 22. Mekanism Steel Casing (T2 Tech Bridge — any T1 Tech milestone works)
+  event.remove({ output: 'mekanism:steel_casing', not: { id: /^vyx:/ } })
+  event.shaped('mekanism:steel_casing', [
+    'SGS',
+    'TOT',
+    'SGS',
+  ], {
+    S: '#c:ingots/steel',
+    G: '#c:glass_blocks/cheap',
+    O: '#c:ingots/osmium',
+    T: '#vyx:tech_t1',
+  }).id('vyx:intertwined_mekanism_steel_casing')
+
+  // 23. Mekanism Digital Miner (T3 Undergarden Utherium + Boss T2)
+  event.remove({ output: 'mekanism:digital_miner', not: { id: /^vyx:/ } })
+  event.shaped('mekanism:digital_miner', [
+    'ABA',
+    'SRS',
+    'UTU',
+  ], {
+    A: 'mekanism:alloy_atomic',
+    B: '#vyx:boss_t2',
+    S: 'mekanism:logistical_sorter',
+    R: 'mekanism:robit',
+    U: 'undergarden:utherium_crystal',
+    T: 'mekanism:teleportation_core',
+  }).id('vyx:intertwined_mekanism_digital_miner')
+
+  // 24. Mekanism Fission Reactor Casing (T3 Eternal Starlight Aethersent, 4x output)
+  event.remove({ output: 'mekanismgenerators:fission_reactor_casing', not: { id: /^vyx:/ } })
+  event.shaped('4x mekanismgenerators:fission_reactor_casing', [
+    'ALA',
+    'LCL',
+    'ALA',
+  ], {
+    A: 'eternal_starlight:aethersent_ingot',
+    L: '#c:ingots/lead',
+    C: 'mekanism:steel_casing',
+  }).id('vyx:intertwined_mekanism_fission_casing')
+
+  // 25. Mekanism QIO Drive Array (T4 Enderscape Nebulite + Boss T3)
+  event.remove({ output: 'mekanism:qio_drive_array', not: { id: /^vyx:/ } })
+  event.shaped('mekanism:qio_drive_array', [
+    'NTN',
+    'C#C',
+    'TBT',
+  ], {
+    N: 'enderscape:nebulite',
+    T: 'mekanism:teleportation_core',
+    C: 'mekanism:ultimate_control_circuit',
+    '#': '#mekanism:personal_storage',
+    B: '#vyx:boss_t3',
+  }).id('vyx:intertwined_mekanism_qio_drive_array')
+
+  // 26. Mekanism SPS Casing (T4 Enderscape Nebulite + Boss T4, 2x output)
+  event.remove({ output: 'mekanism:sps_casing', not: { id: /^vyx:/ } })
+  event.shaped('2x mekanism:sps_casing', [
+    'NPN',
+    'A#A',
+    'CBC',
+  ], {
+    N: 'enderscape:nebulite',
+    P: 'mekanism:pellet_polonium',
+    A: 'mekanism:hdpe_sheet',
+    '#': 'mekanism:pellet_plutonium',
+    C: 'mekanism:ultimate_control_circuit',
+    B: '#vyx:boss_t4',
+  }).id('vyx:intertwined_mekanism_sps_casing')
+
+  // 27. Mekanism MekaSuit Armor & Meka-Tool (T4 Abyssal Apex — Otherside Echo + Boss T4)
+  var mekasuitPieces = [
+    ['mekanism:mekasuit_helmet', 'minecraft:netherite_helmet', 'helmet'],
+    ['mekanism:mekasuit_bodyarmor', 'minecraft:netherite_chestplate', 'bodyarmor'],
+    ['mekanism:mekasuit_pants', 'minecraft:netherite_leggings', 'pants'],
+    ['mekanism:mekasuit_boots', 'minecraft:netherite_boots', 'boots'],
+  ]
+  for (var mi = 0; mi < mekasuitPieces.length; mi++) {
+    var piece = mekasuitPieces[mi]
+    event.remove({ output: piece[0], not: { id: /^vyx:/ } })
+    event.shaped(piece[0], [
+      'RCR',
+      'P#P',
+      'ABA',
+    ], {
+      R: 'deeperdarker:reinforced_echo_shard',
+      C: 'mekanism:ultimate_control_circuit',
+      P: 'mekanism:hdpe_sheet',
+      '#': piece[1],
+      A: 'mekanism:pellet_polonium',
+      B: '#vyx:boss_t4',
+    }).id('vyx:intertwined_mekasuit_' + piece[2])
+  }
+
+  event.remove({ output: 'mekanism:meka_tool', not: { id: /^vyx:/ } })
+  event.shaped('mekanism:meka_tool', [
+    'CRC',
+    'o#P',
+    'ABA',
+  ], {
+    C: 'mekanism:ultimate_control_circuit',
+    R: 'deeperdarker:reinforced_echo_shard',
+    o: 'mekanism:configurator',
+    '#': 'mekanism:atomic_disassembler',
+    P: 'mekanism:basic_induction_cell',
+    A: 'mekanism:pellet_polonium',
+    B: '#vyx:boss_t4',
+  }).id('vyx:intertwined_meka_tool')
+
+  // 28. Mekanism Fusion Reactor Controller (T5 Space Pinnacle — Stellaris + Antimatter + Boss T4)
+  event.remove({ output: 'mekanismgenerators:fusion_reactor_controller', not: { id: /^vyx:/ } })
+  event.shaped('mekanismgenerators:fusion_reactor_controller', [
+    'CSC',
+    'FAF',
+    'FBF',
+  ], {
+    C: 'mekanism:ultimate_control_circuit',
+    S: '#vyx:realm_t5',
+    F: 'mekanismgenerators:fusion_reactor_frame',
+    A: 'mekanism:pellet_antimatter',
+    B: '#vyx:boss_t4',
+  }).id('vyx:intertwined_mekanism_fusion_controller')
+
+  // 29. Neo Vitae Master Ritual Stone (T2 Dark/Boss Bridge)
+  event.remove({ output: 'neovitae:master_ritual_stone', not: { id: /^vyx:/ } })
+  event.shaped('neovitae:master_ritual_stone', [
+    'OTO',
+    'RBR',
+    'ODO',
+  ], {
+    O: 'minecraft:obsidian',
+    T: 'neovitae:tabula_robur',
+    R: 'neovitae:ritual_stone',
+    B: '#vyx:boss_t1',
+    D: '#vyx:dark_t1',
+  }).id('vyx:intertwined_neovitae_master_ritual_stone')
+
+  // 30. Neo Vitae Sanguine Crafter (T3 Undergarden Utherium)
+  event.remove({ output: 'neovitae:sanguine_crafter', not: { id: /^vyx:/ } })
+  event.shaped('neovitae:sanguine_crafter', [
+    'CTC',
+    'UXU',
+    'CCC',
+  ], {
+    C: 'neovitae:sanguine_casing',
+    T: 'neovitae:tabula_spiritus',
+    U: 'undergarden:utherium_crystal',
+    X: 'minecraft:crafter',
+  }).id('vyx:intertwined_neovitae_sanguine_crafter')
+
+  // 31. Sanguine Networks Virtual Sacrificer & Suffering Incorporated (T3 Dark + Tech HNN Bridge)
+  event.remove({ output: 'sanguine_networks:virtual_sacrificer', not: { id: /^vyx:/ } })
+  event.shaped('sanguine_networks:virtual_sacrificer', [
+    'TDT',
+    'SMS',
+    'KCK',
+  ], {
+    T: '#vyx:tech_t2',
+    D: 'neovitae:rune_sacrifice',
+    S: 'neovitae:tabula_animata',
+    M: 'hostilenetworks:prediction_matrix',
+    K: '#vyx:dark_t2',
+    C: 'minecraft:comparator',
+  }).id('vyx:intertwined_sanguine_virtual_sacrificer')
+
+  event.remove({ output: 'sanguine_networks:suffering_incorporated', not: { id: /^vyx:/ } })
+  event.shaped('sanguine_networks:suffering_incorporated', [
+    'GMG',
+    'VSV',
+    'KTK',
+  ], {
+    G: 'neovitae:blood_stained_glass',
+    M: 'hostilenetworks:prediction_matrix',
+    V: 'sanguine_networks:virtual_sacrificer',
+    S: 'neovitae:tabula_spiritus',
+    K: '#vyx:dark_t2',
+    T: '#vyx:tech_t2',
+  }).id('vyx:intertwined_sanguine_suffering_inc')
 })

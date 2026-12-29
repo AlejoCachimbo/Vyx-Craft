@@ -1,0 +1,13 @@
+name = "Sanguine Neural Networks"
+filename = "sanguine_networks-1.21.1-2.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8TLnjuAB/versions/FVKDJKlM/sanguine_networks-1.21.1-2.0.1.jar"
+hash-format = "sha512"
+hash = "74db4bd21e54c5ba008f9b497bebf9e1b98d1d05e114a62b3a4976da7272bcf1f607bb52e44975f596f7aa0f3e18c58bf30f72abb06793c7a32284da4cf07160"
+
+[update]
+[update.modrinth]
+mod-id = "8TLnjuAB"
+version = "FVKDJKlM"
