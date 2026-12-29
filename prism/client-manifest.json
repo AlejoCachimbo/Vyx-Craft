@@ -636,12 +636,6 @@
       "size": 314830
     },
     {
-      "path": "mods/carryon-neoforge-1.21.1-2.2.8.jar",
-      "url": "https://cdn.modrinth.com/data/joEfVgkn/versions/2Zp8DMwR/carryon-neoforge-1.21.1-2.2.8.jar",
-      "sha1": "8c82ba56cc0341633ecebde9480c69cc48d98ddf",
-      "size": 370879
-    },
-    {
       "path": "mods/cataclysm_spellbooks-1.1.15-1.21.jar",
       "url": "https://cdn.modrinth.com/data/3FEg0A8D/versions/7fmcTGwb/cataclysm_spellbooks-1.1.15-1.21.jar",
       "sha1": "2083d49ebb1d222b682f5082e315277a17365342",
@@ -1816,7 +1810,7 @@
     {
       "path": "config/fancymenu/customization/title_screen_layout.txt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/fancymenu/customization/title_screen_layout.txt",
-      "sha256": "1f52fd841a671088ce94e67bb3be25181d04cb503faecbae584deb39b1ce8ecb",
+      "sha256": "963a12a6f1a2ab55e26751aff86edeeae1e0162866a8c08ad7e7017f2c4d5f21",
       "size": 9963
     },
     {

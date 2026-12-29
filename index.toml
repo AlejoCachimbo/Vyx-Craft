@@ -82,7 +82,7 @@ hash = "4c68ab99c906dd487952f61bf33c0635039a8bbff3f02099e3cd8272fe51b4aa"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
-hash = "1f52fd841a671088ce94e67bb3be25181d04cb503faecbae584deb39b1ce8ecb"
+hash = "963a12a6f1a2ab55e26751aff86edeeae1e0162866a8c08ad7e7017f2c4d5f21"
 
 [[files]]
 file = "config/fancymenu/options.txt"
@@ -1963,11 +1963,6 @@ metafile = true
 [[files]]
 file = "mods/brandons-core.pw.toml"
 hash = "e86ba611faf7caeed1ea1191e17d6f396e9467a055facf94ab106ef87c24b305"
-metafile = true
-
-[[files]]
-file = "mods/carry-on.pw.toml"
-hash = "047e87498c7b59186788d70211ab2e9951d0bf15231f7929715db3d646850f2b"
 metafile = true
 
 [[files]]
