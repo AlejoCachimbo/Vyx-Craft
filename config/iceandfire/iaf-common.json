@@ -1,0 +1,10 @@
+{
+  "worldgen": {
+    "dangerousDistanceLimit": 700.0
+  },
+  "dragon": {
+    "griefing": false,
+    "softBlockGriefing": false,
+    "tamedGriefing": false
+  }
+}

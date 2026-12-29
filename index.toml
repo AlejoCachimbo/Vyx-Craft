@@ -69,6 +69,10 @@ file = "config/ftbquests/quests/data.snbt"
 hash = "50b19aa943a70dbaefa6ae0c9d804a20e803de1aedb66a4063885b6e58c56032"
 
 [[files]]
+file = "config/iceandfire/iaf-common.json"
+hash = "deafd6246cdfba6e198d71531c3183cee4542b5b25577d3debd9b1dcf2cd3ea8"
+
+[[files]]
 file = "config/paxi/datapack_load_order.json"
 hash = "989372891791deff564230ff21704ad678b8ac5c81b1698a376b586d09900fde"
 
