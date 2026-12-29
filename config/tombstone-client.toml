@@ -1,0 +1,8 @@
+# Vyx-Craft Corail Tombstone Client Config
+
+[client]
+	# Avoid duplicate enchantment descriptions alongside Enchantment Descriptions & L2Core
+	show_info_on_enchantment = false
+	# Clean night vision without flashing when low
+	no_blinking_nightvision = true
+	skip_respawn_screen = false

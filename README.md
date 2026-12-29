@@ -1,6 +1,6 @@
 # Vyx-Craft
 
-**Minecraft `1.21.1` · NeoForge `21.1.269` · 280 Mods · One shared questbook · 1,115 quests · 23 tabs · 6 groups · 12 paths · 8 Branching Realms · 26+ Scaled Bosses**
+**Minecraft `1.21.1` · NeoForge `21.1.269` · 280 Mods · One shared questbook · 1,135 quests · 24 tabs · 6 groups · 12 paths · 8 Branching Realms · 26+ Scaled Bosses**
 
 ## Recommended RAM, Java & Shaders
 - **Java:** **Java 21** (required for both client and server)
@@ -22,7 +22,7 @@
 
 ## Questbook and recipes
 
-Start at **Welcome to Vyx-Craft** on the Campaign Map. To win, conquer **all 25 boss contracts** on the Hunt Board (**Master Hunter**) **and** complete the campaign to defeat **The Chaos Guardian** and recover a Chaos Shard. Return to **Champions of Vyx-Craft** below the starting quest for your victory reward. All 21 mod guides and 12 playstyle paths are optional.
+Start at **Welcome to Vyx-Craft** on the Campaign Map. To win, conquer **all 25 boss contracts** on the Hunt Board (**Master Hunter**) **and** complete the campaign to defeat **The Chaos Guardian** and recover a Chaos Shard. Return to **Champions of Vyx-Craft** below the starting quest for your victory reward. All 22 mod guides and 12 playstyle paths are optional.
 
 Open [the shared map guide](docs/VYX_CRAFT_PLAYBOOK.md#7-one-questbook-twelve-paths) for path locations, milestone rewards and optional joint projects. The [materials guide](docs/VYX_CRAFT_PLAYBOOK.md#shared-materials-and-recipe-changes) covers interchangeable ingredients and changed crafting patterns.
 

@@ -182,7 +182,7 @@ element {
 # --- Right Info Card: Pack Overview Copy ---
 element {
   interactable = false
-  source = **One questbook · 1,115 quests**%n%23 chapters across 6 groups.%n%Campaign, 25 hunts & 21 mod trees.%n%%n%**How to win**%n%Defeat all 25 Hunt Board bosses%n%and the Chaos Guardian.%n%%n%**Playing with friends**%n%Share progress with FTB Teams.%n%Each player claims their own rewards.%n%%n%**Java 21 · 6–10 GB RAM (G1GC)**%n%Eclipse Shader (**K**) · DH **128** chunks.
+  source = **One questbook · 1,135 quests**%n%24 chapters across 6 groups.%n%Campaign, 25 hunts & 22 mod trees.%n%%n%**How to win**%n%Defeat all 25 Hunt Board bosses%n%and the Chaos Guardian.%n%%n%**Playing with friends**%n%Share progress with FTB Teams.%n%Each player claims their own rewards.%n%%n%**Java 21 · 6–10 GB RAM (G1GC)**%n%Eclipse Shader (**K**) · DH **128** chunks.
   source_mode = direct
   shadow = true
   scale = 0.78

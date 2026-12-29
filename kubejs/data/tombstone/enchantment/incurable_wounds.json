@@ -1,0 +1,52 @@
+{
+  "description": {
+    "translate": "enchantment.tombstone.incurable_wounds"
+  },
+  "supported_items": "#tombstone:enchantable/any_weapon",
+  "slots": [
+    "mainhand"
+  ],
+  "max_level": 4,
+  "min_cost": {
+    "base": 1,
+    "per_level_above_first": 10
+  },
+  "max_cost": {
+    "base": 10,
+    "per_level_above_first": 10
+  },
+  "anvil_cost": 0,
+  "weight": 5,
+  "effects": {
+    "minecraft:post_attack": [
+      {
+        "enchanted": "attacker",
+        "affected": "victim",
+        "effect": {
+          "type": "tombstone:apply_stackable_effect",
+          "min_duration": {
+            "type": "minecraft:linear",
+            "base": 5,
+            "per_level_above_first": 2
+          },
+          "max_duration": {
+            "type": "minecraft:linear",
+            "base": 5,
+            "per_level_above_first": 2
+          },
+          "min_amplifier": {
+            "type": "minecraft:linear",
+            "base": 0,
+            "per_level_above_first": 1
+          },
+          "max_amplifier": {
+            "type": "minecraft:linear",
+            "base": 0,
+            "per_level_above_first": 1
+          },
+          "to_apply": "tombstone:incurable"
+        }
+      }
+    ]
+  }
+}

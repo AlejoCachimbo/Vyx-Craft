@@ -2930,6 +2930,32 @@
 			dependencies: [ "2EB9309D4026143A" ]
 		}
 		{
+			id: "3F4BC4065A064CF9"
+			icon: { id: "tombstone:ankh_of_prayer" }
+			x: -20.875d
+			y: 6.375d
+			shape: "circle"
+			size: 0.9d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "tombstone:ankh_of_prayer", count: 1 }
+					count: 1
+					id: "78E4585C6A7AEDC0"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 50, id: "2D8AC565B72E645C" }
+				{
+					type: "item"
+					item: { id: "minecraft:golden_carrot", count: 1 }
+					count: 5
+					id: "2932FA92FF4E55EC"
+				}
+			]
+			dependencies: [ "23C18F7DD4B1A57C" ]
+		}
+		{
 			id: "257AB164D8AAF98E"
 			icon: { id: "occultism:chalk_white" }
 			x: -7.875d
@@ -3570,6 +3596,32 @@
 				}
 			]
 			dependencies: [ "249E2E3C10351ED7" ]
+		}
+		{
+			id: "69D5ED80E55DE552"
+			icon: { id: "tombstone:impregnated_diamond" }
+			x: -11.125d
+			y: 18.375d
+			shape: "circle"
+			size: 0.9d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "tombstone:impregnated_diamond", count: 1 }
+					count: 1
+					id: "787F2E3C23648ED0"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 20, id: "6D58414397868B9C" }
+				{
+					type: "item"
+					item: { id: "minecraft:cooked_beef", count: 1 }
+					count: 3
+					id: "1F8973A1CA10036C"
+				}
+			]
+			dependencies: [ "57B95104393798EB" ]
 		}
 		{
 			id: "253F736D9E10C6F2"

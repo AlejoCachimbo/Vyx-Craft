@@ -24,7 +24,7 @@ TREES = [
                 "shape": "hexagon",
                 "desc": [
                     "Craft a Campfire from three sticks, three logs, and a piece of coal or charcoal. Drop it at your first shelter to cook four cuts of meat at once without burning fuel and to mark a safe staging spot before venturing into the wilds.",
-                    "Vyx-Craft scales bosses and hostile zones across five tiers, so steady food saturation and recovery habits matter from day one. If you do fall in combat, a GraveStone safely holds your gear and hands you an Obituary with your exact death coordinates.",
+                    "Vyx-Craft scales bosses and hostile zones across five tiers, so steady food saturation and recovery habits matter from day one. If you fall in combat and bleed out past PlayerRevive, a Corail Tombstone grave safely holds your gear and hands you a Grave's Key pointing straight back to it.",
                 ],
             },
             {

@@ -5,7 +5,7 @@
 		"Check this box to begin. To win Vyx-Craft, your team must defeat ALL 25 bosses on the Hunt Board AND conquer the Chaos Guardian in the End, then claim Champions of Vyx-Craft just below this quest."
 		"Campaign • Follow the hexagons to the right. Reach the Moon, visit Mars or build the Fusion Crafting Core, then defeat the Chaos Guardian in the End and recover a Chaos Shard."
 		"Hunt Board • Open the Hunt Board tab and check The hunt board before fighting. Complete all 25 boss contracts in any order and check Master Hunter."
-		"Your twelve paths and the 21 mod guide tabs are optional. Follow the large hexagons for milestones, circles for side projects and diamonds for joint projects. Use EMI to look up each target."
+		"Your twelve paths and the 22 mod guide tabs are optional. Follow the large hexagons for milestones, circles for side projects and diamonds for joint projects. Use EMI to look up each target."
 		"Hold items before placing or spending them. Your team shares progress. Each player claims rewards separately."
 	]
 	quest.5C674D8B5FA1E7B7.title: "A shared workbench"
@@ -801,6 +801,12 @@
 		"Channel Warden/Void energies into Void Salts and EvilCraft Vengeance Essence."
 		"For step-by-step instructions, see Malum \\& EvilCraft • Spirits \\& Blood Magic."
 	]
+	quest.3F4BC4065A064CF9.title: "Corail Tombstone \\& Soul Magic"
+	quest.3F4BC4065A064CF9.quest_subtitle: "Dread Occultist • Optional"
+	quest.3F4BC4065A064CF9.quest_desc: [
+		"Raise Decorative Graves, pray with an Ankh of Prayer for Knowledge of Death, and bind Soulbound \\& grave enchantments."
+		"For step-by-step instructions, see Corail Tombstone • Grave Magic \\& Souls."
+	]
 	quest.257AB164D8AAF98E.title: "Occultism Foliot 2x \\& Chalk"
 	quest.257AB164D8AAF98E.quest_subtitle: "Dread Occultist • Optional"
 	quest.257AB164D8AAF98E.quest_desc: [
@@ -935,6 +941,12 @@
 	quest.4CC05473515C6BA5.quest_subtitle: "Sanguine Cult Sovereign • Optional"
 	quest.4CC05473515C6BA5.quest_desc: [
 		"Feed Miner ores to a Foliot Crusher (2x) and condense blood in Blood Infusers."
+	]
+	quest.69D5ED80E55DE552.title: "Tombstone Graves \\& Soul Vessels"
+	quest.69D5ED80E55DE552.quest_subtitle: "Sanguine Cult Sovereign • Optional"
+	quest.69D5ED80E55DE552.quest_desc: [
+		"Place Decorative Graves in your citadel, distill Essence of Undeath, and craft Impregnated Diamonds for Tomes \\& Familiars."
+		"For step-by-step instructions, see Corail Tombstone • Grave Magic \\& Souls."
 	]
 	quest.253F736D9E10C6F2.title: "Sanguine Neural Networks"
 	quest.253F736D9E10C6F2.quest_subtitle: "Sanguine Cult Sovereign • Optional"
@@ -1250,7 +1262,7 @@
 	quest.53D9D96789B8FE13.quest_subtitle: "Establish a frontier camp and prepare for Tier 1 survival"
 	quest.53D9D96789B8FE13.quest_desc: [
 		"Craft a Campfire from three sticks, three logs, and a piece of coal or charcoal. Drop it at your first shelter to cook four cuts of meat at once without burning fuel and to mark a safe staging spot before venturing into the wilds."
-		"Vyx-Craft scales bosses and hostile zones across five tiers, so steady food saturation and recovery habits matter from day one. If you do fall in combat, a GraveStone safely holds your gear and hands you an Obituary with your exact death coordinates."
+		"Vyx-Craft scales bosses and hostile zones across five tiers, so steady food saturation and recovery habits matter from day one. If you fall in combat and bleed out past PlayerRevive, a Corail Tombstone grave safely holds your gear and hands you a Grave's Key pointing straight back to it."
 	]
 	quest.7D292C9C400AD415.title: "Leather Backpack"
 	quest.7D292C9C400AD415.quest_subtitle: "Expand your pocket space with Sophisticated Backpacks"
@@ -5396,6 +5408,114 @@
 		"Upgrade your Ritual Diviner with Tabula Spiritus and the Inscription Tool: Tenebrae to craft the Ritual Diviner [Tenebrae], unlocking automated construction of every Tenebrae-tier ritual circle including Falling Tower meteors and Endless Demon Realm gateways."
 		"Finally, infuse your Awakened Activation Crystal with a Prismatic Spiritus Gem at 5,000 Spiritus in the Hellfire Forge to claim the Divinus Activation Crystal — igniting Deus-tier apex rituals like the Deus Endless Quarry for unstoppable late-game resource mastery."
 	]
+	quest.5FCC8F22D7281B8A.title: "Grave's Dust \\& Death Lore"
+	quest.5FCC8F22D7281B8A.quest_subtitle: "Collect Grave's Dust and learn Vyx-Craft's grave \\& revive flow"
+	quest.5FCC8F22D7281B8A.quest_desc: [
+		"Slay undead mobs to gather Grave's Dust — or craft four deterministically in Vyx-Craft by combining Malum Wicked Spirit, EvilCraft Crushed Dark Gem, Bone Meal, and Soul Sand. Grave's Dust also counts as a Tier 1 Dark Magic reagent (#vyx:dark_t1)."
+		"If you fall in combat and bleed out past PlayerRevive, Corail Tombstone preserves every item safely inside a permanent owner-locked grave (even above the End or Aether void!) and hands you a Grave's Key that points straight back to it."
+	]
+	quest.1D6408CFD0697592.title: "Dark Marble \\& Decorative Graves"
+	quest.1D6408CFD0697592.quest_subtitle: "Carve marble tombstones that attract wandering Grave Souls"
+	quest.1D6408CFD0697592.quest_desc: [
+		"Combine Grave's Dust with Stone to craft Dark Marble (or tint it with Bone Meal, Lapis, Emerald, or Red Sand for White, Blue, Green, and Carmin Marble), then shape a Decorative Tombstone and place it at your base."
+		"Decorative Graves placed on natural soil or stone periodically attract a swirling blue Grave Soul. A Soul-charged grave is your ritual altar for enchanting keys, scrolls, tablets, and powerful Corail Tomes!"
+	]
+	quest.4E27E52203994793.title: "Ankh of Prayer \\& Knowledge of Death"
+	quest.4E27E52203994793.quest_subtitle: "Pray at Soul-charged graves to unlock perks and enchant keys"
+	quest.4E27E52203994793.quest_desc: [
+		"Craft an Ankh of Prayer from Grave's Dust, Sticks, and a Gold Ingot. Right-click a Soul-charged Decorative Grave while holding the Ankh to pray — earning Knowledge of Death XP, Alignment, and blessing effects."
+		"Press your Knowledge of Death key (or run /tbknowledge) to invest perk points into Soul Receptacle mastery, longer scroll buffs, stronger rune magic, and reduced teleport cooldowns. Hold a Grave's Key and Ender Pearl near a Soul-charged grave to enchant it for instant grave teleportation."
+	]
+	quest.51485C716E46A2E4.title: "Essence of Undeath"
+	quest.51485C716E46A2E4.quest_subtitle: "Distill concentrated necromantic essence for Tier 2 rituals"
+	quest.51485C716E46A2E4.quest_desc: [
+		"Claim an Essence of Undeath from rare undead drops, grave rituals, or Vyx-Craft's deterministic dark-magic recipe (four Grave's Dust, two #vyx:dark_t1 reagents, a #vyx:tier_1_catalyst, Bone, and Rotten Flesh)."
+		"Essence of Undeath counts as a Tier 2 Dark Magic reagent (#vyx:dark_t2) across Vyx-Craft's recipes and unlocks higher-tier Corail Tombstone soul magic and alignment rites."
+	]
+	quest.1FEF21E559074C6D.title: "Impregnated Diamond"
+	quest.1FEF21E559074C6D.quest_subtitle: "Saturate diamond in Grave's Dust to bind souls and familiars"
+	quest.1FEF21E559074C6D.quest_desc: [
+		"Surround a Diamond with eight Grave's Dust to forge an Impregnated Diamond — the core crystalline vessel for Familiar Receptacles and deep soul magic (also accepted as #vyx:dark_t2)."
+		"Keep a small garden of Decorative Graves near your workshop so you always have fresh Grave Souls ready whenever you want to charge books, scrolls, or tablets."
+	]
+	quest.7CB6018976EE86E1.title: "Book of Soulbound \\& Grave Enchants"
+	quest.7CB6018976EE86E1.quest_subtitle: "Bind vital gear to your soul and master Tombstone enchantments"
+	quest.7CB6018976EE86E1.quest_desc: [
+		"Craft a Book of Soulbound from Grave's Dust, Lapis, Diamonds, and a Book, then hold your target item in your offhand and use the book at a Soul-charged Decorative Grave to apply Tombstone Soulbound (disabled on vanilla enchanting tables in Vyx-Craft so it stays earned!)."
+		"Corail Tombstone also adds 11 combat enchantments balanced for Vyx-Craft's 5-tier boss curve: Decrepitude (max III), Ruthless Strike / Sanctified / Incurable Wounds (max IV), and Blessing / Frostbite / Plague Bringer / Magic Siphon / Curse of Bones / Spectral Bite \\& Conjurer (max V) — all compatible with Apothic Enchanting and modded weapons."
+	]
+	quest.72396640BCEB192F.title: "Strange Scroll"
+	quest.72396640BCEB192F.quest_subtitle: "Prepare parchment infused with Grave's Dust for spell scrolls"
+	quest.72396640BCEB192F.quest_desc: [
+		"Weave Paper, Sticks, and Grave's Dust into Strange Scrolls — the blank canvas for Corail Tombstone's ten utility scrolls."
+		"Crafted scrolls can be used directly or enhanced at a Soul-charged Decorative Grave to grant longer, stronger raid buffs that stack smoothly alongside Farmer's Delight meals and potion charms."
+	]
+	quest.296B34772CFD2C22.title: "Scroll of Preservation \\& Mercy"
+	quest.296B34772CFD2C22.quest_subtitle: "Protect active raid buffs and calm chaotic fights"
+	quest.296B34772CFD2C22.quest_desc: [
+		"Combine a Strange Scroll with a Rabbit's Foot to inscribe a Scroll of Preservation. Activating it before a boss pull keeps your beneficial potion effects and experience safe if the fight goes sideways."
+		"Keep the rewarded Scroll of Mercy (soothes nearby hostility) and Scroll of Feather Fall in your Sovereign Pack for Twilight, Aether, and Outer End expeditions."
+	]
+	quest.6E2F8EE43CB9DBD9.title: "Scroll of True Sight \\& Purification"
+	quest.6E2F8EE43CB9DBD9.quest_subtitle: "Pierce Otherside darkness, invisibility, and boss debuffs"
+	quest.6E2F8EE43CB9DBD9.quest_desc: [
+		"Combine a Strange Scroll with a Fermented Spider Eye to craft a Scroll of True Sight — illuminating pitch-black caves, underwater ruins, and Warden Darkness in The Otherside while revealing invisible enemies."
+		"Pair it with the rewarded Scroll of Purification (cleanses negative effects including L2Hostility curses/debuffs) and Lightning Resistance before taking on Cataclysm or Storm bosses."
+	]
+	quest.762600D2D026C466.title: "Strange Tablet"
+	quest.762600D2D026C466.quest_subtitle: "Inscribe marble tablets for recall, home, and party teleports"
+	quest.762600D2D026C466.quest_desc: [
+		"Combine any Corail Grave Marble with Grave's Dust to carve Strange Tablets. Before a carved tablet can be activated, charge it at a Soul-charged Decorative Grave (each tablet holds multiple charges once enchanted)."
+		"Tablets complement Vyx-Craft's Waystones by giving you pocket emergency recalls and direct party-member teleports without placing a Waystone block first."
+	]
+	quest.40A00DEBC5E07BF4.title: "Tablets of Recall \\& Home"
+	quest.40A00DEBC5E07BF4.quest_subtitle: "Anchor a Decorative Grave as your personal return sanctuary"
+	quest.40A00DEBC5E07BF4.quest_desc: [
+		"Combine a Strange Tablet with Bone Meal for a Tablet of Recall, then bind it to any Decorative Grave by right-clicking that grave while sneaking (and charge it with a Grave Soul)."
+		"Use the Tablet of Recall to warp back to your bound grave sanctuary from across the dimension, or use the rewarded Tablet of Home to snap straight back to your respawn bed."
+	]
+	quest.3B07B165215F3F42.title: "Tablet of Assistance"
+	quest.3B07B165215F3F42.quest_subtitle: "Warp straight to a party teammate in co-op raids"
+	quest.3B07B165215F3F42.quest_desc: [
+		"Combine a Strange Tablet with Gunpowder to craft a Tablet of Assistance, then engrave a teammate's name at an Anvil and charge it at a Soul-charged Decorative Grave."
+		"When a friend discovers a Cataclysm Citadel, Ancient City, or Dragon Roost — or gets downed and needs a PlayerRevive rescue — trigger the Tablet of Assistance to teleport directly to their location!"
+	]
+	quest.1EA1F266BA4CED89.title: "Book of Disenchantment"
+	quest.1EA1F266BA4CED89.quest_subtitle: "Extract rare enchantments from dungeon gear into books"
+	quest.1EA1F266BA4CED89.quest_desc: [
+		"Craft a Book of Disenchantment from Grave's Dust, Lapis, and a Book. Hold an enchanted loot weapon or armor piece in your offhand and use the Book of Disenchantment at a Soul-charged Decorative Grave to strip enchantments cleanly onto Enchanted Books."
+		"Feed those extracted books straight into your Apothic Enchanting Library of Alexandria so not a single high-level dungeon enchant goes to waste."
+	]
+	quest.58A23BA7DDEB1C80.title: "Book of Repairing \\& Recycling"
+	quest.58A23BA7DDEB1C80.quest_subtitle: "Restore damaged relics without raising anvil prior-work cost"
+	quest.58A23BA7DDEB1C80.quest_desc: [
+		"Craft a Book of Repairing from Grave's Dust, Quartz, Prismarine, and a Book. Hold any damaged weapon, tool, or armor piece in your offhand and activate it at a Soul-charged Decorative Grave to restore durability without spending anvil levels."
+		"Use the rewarded Book of Recycling at a Soul-charged grave to salvage unwanted dungeon gear back into its raw crafting ingots and gems."
+	]
+	quest.150614CD2BFFF8EF.title: "Book of Oblivion"
+	quest.150614CD2BFFF8EF.quest_subtitle: "Reset and re-specialize your Knowledge of Death perks anytime"
+	quest.150614CD2BFFF8EF.quest_desc: [
+		"Combine Grave's Dust, Emeralds, Amethyst Shards, and a Book to craft a Book of Oblivion. Use it at a Soul-charged Decorative Grave whenever you want to refund all of your Knowledge of Death perk points and try a new build."
+		"The rewarded Book of Scribe lets you copy and preserve your favorite magic scroll configurations as your Knowledge of Death rank climbs."
+	]
+	quest.30B6E1144FC7832F.title: "Voodoo Poppet"
+	quest.30B6E1144FC7832F.quest_subtitle: "Bind targeted death-protections against fire, fall, and lightning"
+	quest.30B6E1144FC7832F.quest_desc: [
+		"Craft a Voodoo Poppet from Grave's Dust, Clay, Leather, String, and a Dead Bush, then combine it with specific catalysts (e.g., Magma Cream for burn, Feather for fall, Pufferfish for suffocation, Rabbit's Foot for frost/wither) and enchant it at a Soul-charged grave."
+		"Carrying an imbued Voodoo Poppet intercepts matching fatal hazards automatically — an extraordinary backup layer alongside Totem of Void Undying and PlayerRevive."
+	]
+	quest.19B2276DE2777C60.title: "Bone Needle \\& Familiar Receptacle"
+	quest.19B2276DE2777C60.quest_subtitle: "Capture, shelter, and revive loyal tamed companions"
+	quest.19B2276DE2777C60.quest_desc: [
+		"Craft a Familiar Receptacle from an Impregnated Diamond, Iron Ingots, and Ghast Tears (and a Bone Needle from Grave's Dust + Bone to sample a pet's essence)."
+		"If a beloved tamed companion falls in battle, its soul can be captured inside a Familiar Receptacle and resurrected back to full life at a Soul-charged Decorative Grave — never lose a rare mount or wolf again!"
+	]
+	quest.246CA04651E49D06.title: "Bone Scepter \\& Rod of Misadventure"
+	quest.246CA04651E49D06.quest_subtitle: "Channel dark relics and fish up ancient Lost Tablets"
+	quest.246CA04651E49D06.quest_desc: [
+		"Craft a Bone Scepter from Bones and Grave's Dust for necromantic utility and undead alignment synergy, then try the rewarded Fishing Rod of Misadventure in open water or deep oceans."
+		"Fishing with a Rod of Misadventure yields rare Lost Tablets (leading straight to villages, hidden structures, and treasure across dimensions) along with bonus Corail magic scrolls and Knowledge of Death XP."
+	]
 	quest.331F45DF540B1E45.title: "The Twilight Key"
 	quest.331F45DF540B1E45.quest_subtitle: "Tier 2 Gate • Unlock the Twilight Forest"
 	quest.331F45DF540B1E45.quest_desc: [
@@ -7040,6 +7160,7 @@
 	chapter.21036BD3AFB8B8D2.title: "Occultism • Chalks, Demons \\& Dimensional Storage"
 	chapter.2B15879FEBBB9C3B.title: "Thaumaturge \\& Forbidden Arcanus • Vis \\& Hephaestus"
 	chapter.764D89F1D31FF004.title: "Neo Vitae • Blood Altars \\& Demon Will"
+	chapter.45677D6AD5E7A453.title: "Corail Tombstone • Grave Magic \\& Souls"
 	chapter.106FF904BF0B2A04.title: "Tier 2 Realms • Twilight Forest \\& Aether"
 	chapter.3D1A54A3C2FA5353.title: "Tier 3 Realms • Undergarden \\& Eternal Starlight"
 	chapter.1CC01AB2BD53B50F.title: "Tier 4 Realms • Nether, Otherside, End \\& Cataclysm"

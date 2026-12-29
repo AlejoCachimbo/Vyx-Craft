@@ -1,0 +1,27 @@
+# Vyx-Craft Corail Tombstone Common Config (Co-op, MineColonies & PlayerRevive friendly)
+
+[general]
+	# Cap Decrepitude % HP damage per tick so it remains strong without trivializing Tier 3-5 bosses
+	decrepitude_max_damage = 40
+
+[player_death]
+	# Prevents surprise hostile mobs from spawning when recovering your own grave
+	chance_mob_on_grave_recovery = 0
+	# Never lose items randomly on death
+	chance_loss_on_death = 0
+	percent_loss_on_death = 0
+	# Co-op protection: only the owner opens their grave
+	pvp_unlock_grave = false
+	# Always place a reachable grave if a player falls into the End/Aether void
+	prevent_death_outside_build_height = true
+	prevent_death_outside_world_border = true
+
+[village_siege]
+	# Disable surprise Corail Tombstone undead sieges on villages & MineColonies
+	handle_village_siege = false
+
+[compatibility]
+	# Automatically re-equip Curios/Accessories gear on grave recovery
+	curio_auto_equip = true
+	keep_cosmetic_armor = true
+	preserve_effects_on_return_end_conquered = true

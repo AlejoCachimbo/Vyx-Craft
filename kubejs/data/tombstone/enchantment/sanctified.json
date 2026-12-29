@@ -1,0 +1,80 @@
+{
+  "description": {
+    "translate": "enchantment.tombstone.sanctified"
+  },
+  "exclusive_set": "tombstone:decrepitude",
+  "supported_items": "#tombstone:enchantable/any_weapon",
+  "slots": [
+    "mainhand"
+  ],
+  "max_level": 4,
+  "min_cost": {
+    "base": 1,
+    "per_level_above_first": 10
+  },
+  "max_cost": {
+    "base": 10,
+    "per_level_above_first": 10
+  },
+  "anvil_cost": 0,
+  "weight": 5,
+  "effects": {
+    "minecraft:post_attack": [
+      {
+        "enchanted": "attacker",
+        "affected": "attacker",
+        "effect": {
+          "type": "tombstone:apply_stackable_effect",
+          "min_duration": {
+            "type": "minecraft:linear",
+            "base": 1,
+            "per_level_above_first": 1
+          },
+          "max_duration": {
+            "type": "minecraft:linear",
+            "base": 1,
+            "per_level_above_first": 1
+          },
+          "min_amplifier": {
+            "type": "minecraft:linear",
+            "base": 0,
+            "per_level_above_first": 0.5
+          },
+          "max_amplifier": {
+            "type": "minecraft:linear",
+            "base": 0,
+            "per_level_above_first": 0.5
+          },
+          "to_apply": "minecraft:regeneration"
+        }
+      },
+      {
+        "enchanted": "attacker",
+        "affected": "victim",
+        "effect": {
+          "type": "tombstone:apply_stackable_effect",
+          "min_duration": 1,
+          "max_duration": 1,
+          "min_amplifier": {
+            "type": "minecraft:linear",
+            "base": 0,
+            "per_level_above_first": 0.35
+          },
+          "max_amplifier": {
+            "type": "minecraft:linear",
+            "base": 0,
+            "per_level_above_first": 0.35
+          },
+          "to_apply": "minecraft:instant_health"
+        },
+        "requirements": {
+          "condition": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "type": "#minecraft:inverted_healing_and_harm"
+          }
+        }
+      }
+    ]
+  }
+}

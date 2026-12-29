@@ -118,7 +118,7 @@ hash = "4c68ab99c906dd487952f61bf33c0635039a8bbff3f02099e3cd8272fe51b4aa"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
-hash = "6f182ac1c0c6661c705dbf6a8cc6edaa859b9b1612282bd6723eb971120a30c7"
+hash = "b99d30c90b2b3f8f8b20a796faf749ef1aa37a15346aa297fca76e41f4084bc1"
 
 [[files]]
 file = "config/fancymenu/options.txt"
@@ -146,7 +146,7 @@ hash = "17ff7a2d28305aab26906be39571b837ce6aa3a32d9533b5588a84e547e289a2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/00_main_campaign.snbt"
-hash = "b1784ea2803218ae10839c8c11c56d322fede5471f99e91d146a968bdcd0e500"
+hash = "f850377d8381f9345772fed032133cc5bf503436b191db04f4de41a0e82484d0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_ae2_storage_processing.snbt"
@@ -174,7 +174,7 @@ hash = "33b1e0ee53990066e6b168f3eafebc40dad08b05456a8ed763b6fc91ba9beda9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_fusion.snbt"
-hash = "efb4632b6946edcbd5735af129c72421e2f1d6e197437eda059b9b196106d2a2"
+hash = "52fb014b802b4b357d0789984b3d983547e487c36b375e70e4880d42a7028322"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_hnn_transport.snbt"
@@ -194,7 +194,7 @@ hash = "d12f43fb68a3c11e6e40df3c202db4ae2be3497f91473977dd9e0f1c43b31289"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_minecolonies_frontier.snbt"
-hash = "847408d3ccecd96bda6ef7f55b2dc77ee607a45aa936bdffcf372559110bf537"
+hash = "3fea23d7724a27f7be7f5ab070e21133a84a21bb21d971ca6364d309753dd71a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_neovitae_sanguine.snbt"
@@ -210,15 +210,15 @@ hash = "0964507e4aa9711c0d131eb407ba0c3bf33fc6d58127b00d65ebbe1abf95a981"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_realms_t2.snbt"
-hash = "c85149214410e340521394df242ac410ef41dae44c5de1e7c379e1f7898a734d"
+hash = "4edc1c3341d038a5b151ce9d029dad5f27d5034c95fc471b11a2d51d02c39a25"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_realms_t3.snbt"
-hash = "7bac1e8c93589ffa5f73a9be2be95d4414575c39c1d93c6c8615d0985d46dfee"
+hash = "27d1503712c7decfce69636417a68365f2ead7ebef4cf00658ade621a3a8cd1d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_realms_t4.snbt"
-hash = "f79b6cb5cb24804ff544ce4f4a38f41c263e17b1604df4f3c2ccce254a02d489"
+hash = "bf2babac607deea823ba4478922d0459a95ea8d39d91a56d54828d3dd739a8a4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_rpg_adventure.snbt"
@@ -226,11 +226,15 @@ hash = "9c96f09f2b6541e040f8e975754bcfe29dd6860e287c862c6d78f4ab381d5d69"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_stellaris.snbt"
-hash = "c7966947cdca4c870dee87db418a12dc646cabef4522b8568793029ebcaf7da4"
+hash = "feb6640ba15fe06313f55e30cf411e8ffa2669d66bc24d01c07071bb8726edf9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_thaumaturge_arcanus.snbt"
 hash = "03aaa6e28b02b378b9d763a2508e7d96d749b7bc349a940a3d1e187455c775fa"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guide_tombstone_necromancy.snbt"
+hash = "4ee1af796d3e0f6cb0a8ee357dc77a0f39ec9ca3040062de4751bd259f144a58"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -238,7 +242,7 @@ hash = "168e94a18516f450af8b6a946585858ee76388ad3adde14274a12b272db869ab"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "4ffc138b240f82c6d994f446371b2215bddd9d89397e9675f3fab7fd46c75732"
+hash = "a60232ac761d74e174e72262a39e36552132d8b7eb29573f0d1540e16112ca27"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -394,7 +398,7 @@ hash = "7dd7ba057c934293795acca3324f5d7f9db2cc59171e73fda0e2fc1298c02d1e"
 
 [[files]]
 file = "config/jade/plugins.json"
-hash = "c42998c5ee99ae33d00a26f52ba3c2ef0b8f7d193637ccd07d2936ccff9709fb"
+hash = "034b743bc8326b6b347df83b767c470e72d5e2e1e0ea7cbf4b4b5eef64c466c6"
 
 [[files]]
 file = "config/l2configs/l2complements-common.toml"
@@ -1665,6 +1669,14 @@ file = "config/sparsestructures.json5"
 hash = "38efacf697f5d607fd469a015e123e0ad7e60cc699bd84f8cd341e55c97542d2"
 
 [[files]]
+file = "config/tombstone-client.toml"
+hash = "5461b61d34d4d594ab8eb38f32db01f574d6871cb037c1fcedab30ce41953586"
+
+[[files]]
+file = "config/tombstone-common.toml"
+hash = "a25eafb925c57c6d39650a5524b54e2fd100d505e90096bd3763b8d8ccadcf2d"
+
+[[files]]
 file = "config/xaero/lib/common.cfg"
 hash = "d46dfe4bfd416bfcdd2b757d33744b4e4595f489b6507eae3c62f5389b11a7c1"
 
@@ -1695,6 +1707,10 @@ hash = "ecc46724cdb75d15b24a3994fca6822166a74389d9bd9483965e239613cab5bf"
 [[files]]
 file = "defaultconfigs/irons_spellbooks-server.toml"
 hash = "03f46efeab68e1b5f09fdc32c89eacb57c489938d4f1e3cb675628763f9d6374"
+
+[[files]]
+file = "defaultconfigs/tombstone-server.toml"
+hash = "c7e740c02f4e4682602b9d79fad230a02449ad8dc0b67eef1436950d175aaac2"
 
 [[files]]
 file = "kubejs/assets/create/lang/en_us.json"
@@ -1813,6 +1829,50 @@ file = "kubejs/data/relics/loot_modifiers/relic_loot.json"
 hash = "9b6cfba0fe77e38abfc6fe1a3a87b9ef53dd98d1b9e634a74870d86786ea2461"
 
 [[files]]
+file = "kubejs/data/tombstone/enchantment/blessing.json"
+hash = "4b387bac30bb21f6ecfde238e0d62bf0e2167e9f3ce251aa8658cd03f38d3c1d"
+
+[[files]]
+file = "kubejs/data/tombstone/enchantment/curse_of_bones.json"
+hash = "55d2a4d2a1cc33dacacafcca0eb3e88799e86739a998e403adcc19de9bedc139"
+
+[[files]]
+file = "kubejs/data/tombstone/enchantment/decrepitude.json"
+hash = "08513a731b2bb776dc43d481133d1c250aac930586e6f7bbb79a84602301a369"
+
+[[files]]
+file = "kubejs/data/tombstone/enchantment/frostbite.json"
+hash = "5024e4aac04e3dc5ae76079816dd27235dc77922488537c5e929fdabf73c6599"
+
+[[files]]
+file = "kubejs/data/tombstone/enchantment/incurable_wounds.json"
+hash = "0a193b82af14d863ab72b6e80e1793fcb0870ff7b4257b3bd31ce38be04d2bb5"
+
+[[files]]
+file = "kubejs/data/tombstone/enchantment/magic_siphon.json"
+hash = "938df2a2282cb186c637ec0a15d05a270dfbe9ce536b2921c24cb11b3657f4ee"
+
+[[files]]
+file = "kubejs/data/tombstone/enchantment/plague_bringer.json"
+hash = "cbed7aa33ae29aa589db2b5669c2c87036be17211e5bf8402ed40a526d36c1e1"
+
+[[files]]
+file = "kubejs/data/tombstone/enchantment/ruthless_strike.json"
+hash = "cc8611f4cc3a1225631d3473dae8bc6d3edb41c9adf4c4ac18fef67fa7cc9e54"
+
+[[files]]
+file = "kubejs/data/tombstone/enchantment/sanctified.json"
+hash = "ead0905ea42ee137ba97cf374053b19197247223136342dea27c2f1963f481b6"
+
+[[files]]
+file = "kubejs/data/tombstone/enchantment/spectral_bite.json"
+hash = "686b5ec5c05ccce297af9cc6a13db751cd30a3e84293ed4a16e79a8657a22b3c"
+
+[[files]]
+file = "kubejs/data/tombstone/enchantment/spectral_conjurer.json"
+hash = "a1b9d6c0d15f2e0e3d6e02ce6aeb8977ae24ae454dcc44b39e5f3ad4078ab3ee"
+
+[[files]]
 file = "kubejs/server_scripts/vyx_base_protection.js"
 hash = "ab4f48fe619f9015c2a348be937a1b36c4b35de45a4d3baabd2d0b61d268b3b4"
 
@@ -1874,11 +1934,11 @@ hash = "835ec2860504a82a6b7bb5e95be8dfa0da6f8399aacbcba41f0e8d894586055f"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_synergies.js"
-hash = "f9aac20c5f86f81914b812625f35d70ef5a9a69fa4051ff014443ff09db76cdc"
+hash = "1b54a80b8396671805df3cd417cba3d4c12d47174e19663daa7767857844b159"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_tags.js"
-hash = "ae2118985439bafb3f21be8814ca373d03ea24d210ed0202509f1ff61cf31621"
+hash = "23fc9139b10f6404666cc4383130788e79b94ab71f530ec8dbc7409f9a01dc39"
 
 [[files]]
 file = "kubejs/startup_scripts/vyx_combat_balance.js"
@@ -2164,6 +2224,11 @@ hash = "457183ffa57dbc41080df031a87117e511b6d5fa5c488bf21bbd2c02cb0c919b"
 metafile = true
 
 [[files]]
+file = "mods/corail-tombstone.pw.toml"
+hash = "7b4e74ebfc923568149d8a27a90217788713f184af1333d2f93708dfbab83dfd"
+metafile = true
+
+[[files]]
 file = "mods/crafting-tweaks.pw.toml"
 hash = "b63999aa63a273098f42e22d8d5018c8617b8e2babdffc752d9aad3eefaaa76d"
 metafile = true
@@ -2441,11 +2506,6 @@ metafile = true
 [[files]]
 file = "mods/geckolib.pw.toml"
 hash = "496f96a4d4ed8abaf356094ca3622022c1666453c32248262d7ef79973b10329"
-metafile = true
-
-[[files]]
-file = "mods/gravestone-mod.pw.toml"
-hash = "d18f1ea4c6c1c2f99f18a8725d11e14c93abd29988df24c967794fc52e9c969c"
 metafile = true
 
 [[files]]
@@ -3295,7 +3355,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/vyx-craft-pixlli-complete.pw.toml"
-hash = "82f4dc186ec271b1b0ce42812b04e30da8e6eeda9ccba7e77415187dc3309ed9"
+hash = "e604882da4f320ab2ad1051c12130d18487e153ae57739ea5809d82fbdb326a3"
 metafile = true
 
 [[files]]

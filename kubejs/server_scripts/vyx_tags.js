@@ -145,6 +145,8 @@ ServerEvents.tags('item', event => {
     'graveyard:corruption',
     'neovitae:tabula_rasa',
     'neovitae:blood_orb_weak',
+    'tombstone:grave_dust',
+    'tombstone:dark_marble',
   ])
   event.add('vyx:dark_t2', [
     'evilcraft:dark_power_gem',
@@ -156,6 +158,8 @@ ServerEvents.tags('item', event => {
     'neovitae:tabula_robur',
     'neovitae:blood_orb_apprentice',
     'neovitae:blood_orb_magician',
+    'tombstone:essence_of_undeath',
+    'tombstone:impregnated_diamond',
   ])
   event.add('vyx:dark_t3', [
     'occultism:iesnium_ingot',
@@ -168,6 +172,8 @@ ServerEvents.tags('item', event => {
     'neovitae:tabula_spiritus',
     'neovitae:blood_orb_master',
     'neovitae:ingot_hellforged',
+    'tombstone:receptacle_of_soul',
+    'tombstone:book_of_soulbound',
   ])
   event.add('vyx:dark_t4', [
     'forbidden_arcanus:eternal_stella',

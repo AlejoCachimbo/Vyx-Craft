@@ -1,0 +1,599 @@
+{
+	id: "45677D6AD5E7A453"
+	filename: "guide_tombstone_necromancy"
+	group: "156BD10D14857930"
+	icon: { id: "tombstone:ankh_of_prayer" }
+	autofocus_id: "5FCC8F22D7281B8A"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 17
+	quest_links: [
+		{
+			id: "6F1E69D6EF5527EB"
+			linked_quest: "27A888C397DF9193"
+			x: -3.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "5FCC8F22D7281B8A"
+			icon: { id: "tombstone:grave_dust" }
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "tombstone:grave_dust", count: 1 }
+					count: 1
+					id: "3A72DA3B4DE24B2B"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 30, id: "67E84CA95E15A643" }
+				{
+					type: "item"
+					item: { id: "tombstone:grave_dust", count: 1 }
+					count: 4
+					id: "3BE76B8524D0CEB1"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:bone", count: 1 }
+					count: 6
+					id: "4E41D238C8095B25"
+				}
+			]
+			dependencies: [ "27A888C397DF9193" ]
+		}
+		{
+			id: "1D6408CFD0697592"
+			icon: { id: "tombstone:decorative_tombstone" }
+			x: 2.5d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "tombstone:decorative_tombstone", count: 1 }
+					count: 1
+					id: "7B972BE875B0FC34"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 55, id: "2154BBCD24FB2176" }
+				{
+					type: "item"
+					item: { id: "tombstone:dark_marble", count: 1 }
+					count: 8
+					id: "5FB53D9C2EF26358"
+				}
+				{
+					type: "item"
+					item: { id: "tombstone:grave_plate", count: 1 }
+					count: 1
+					id: "3775CA3AD7C72016"
+				}
+			]
+			dependencies: [ "5FCC8F22D7281B8A" ]
+		}
+		{
+			id: "4E27E52203994793"
+			icon: { id: "tombstone:ankh_of_prayer" }
+			x: 5.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "tombstone:ankh_of_prayer", count: 1 }
+					count: 1
+					id: "10C62766B5FCCBE5"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 85, id: "3FF54B0133CC51AB" }
+				{
+					type: "item"
+					item: { id: "tombstone:grave_dust", count: 1 }
+					count: 6
+					id: "47FD3533F8A27C80"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 8
+					id: "6503A1006B4DA2C9"
+				}
+			]
+			dependencies: [ "1D6408CFD0697592" ]
+		}
+		{
+			id: "51485C716E46A2E4"
+			icon: { id: "tombstone:essence_of_undeath" }
+			x: 7.5d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "tombstone:essence_of_undeath", count: 1 }
+					count: 1
+					id: "331D1AD8092A08A3"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 125, id: "70B380AB6A77114C" }
+				{
+					type: "item"
+					item: { id: "tombstone:grave_dust", count: 1 }
+					count: 8
+					id: "6CB66B931E81B2E8"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:diamond", count: 1 }
+					count: 2
+					id: "37D35F27EC770550"
+				}
+			]
+			dependencies: [ "4E27E52203994793" ]
+		}
+		{
+			id: "1FEF21E559074C6D"
+			icon: { id: "tombstone:impregnated_diamond" }
+			x: 10.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "tombstone:impregnated_diamond", count: 1 }
+					count: 1
+					id: "6B55DD7DD87774F4"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 165, id: "4ED7635F4EB62B7E" }
+				{
+					type: "item"
+					item: { id: "minecraft:ghast_tear", count: 1 }
+					count: 2
+					id: "244F01D2F7D20B56"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 12
+					id: "4B57D7980458FF54"
+				}
+			]
+			dependencies: [ "51485C716E46A2E4" ]
+		}
+		{
+			id: "7CB6018976EE86E1"
+			icon: { id: "tombstone:book_of_soulbound" }
+			x: 12.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "tombstone:book_of_soulbound", count: 1 }
+					count: 1
+					id: "251211674885029B"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 240, id: "5B6DFC05C2B75D03" }
+				{
+					type: "item"
+					item: { id: "tombstone:impregnated_diamond", count: 1 }
+					count: 1
+					id: "56236F2440A8D42E"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 24
+					id: "1C642B840E564C91"
+				}
+			]
+			dependencies: [ "1FEF21E559074C6D" ]
+		}
+		{
+			id: "72396640BCEB192F"
+			icon: { id: "tombstone:strange_scroll" }
+			x: 2.5d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "tombstone:strange_scroll", count: 1 }
+					count: 1
+					id: "6EEBF2ACDC802053"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 45, id: "6FD5F50E87FFEDC5" }
+				{
+					type: "item"
+					item: { id: "tombstone:strange_scroll", count: 1 }
+					count: 2
+					id: "1855B6228BD8A066"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:paper", count: 1 }
+					count: 8
+					id: "2BF42884086B286D"
+				}
+			]
+			dependencies: [ "5FCC8F22D7281B8A" ]
+		}
+		{
+			id: "296B34772CFD2C22"
+			icon: { id: "tombstone:scroll_of_preservation" }
+			x: 5.0d
+			y: -2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "tombstone:scroll_of_preservation", count: 1 }
+					count: 1
+					id: "587C096B449171C2"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 75, id: "692DA7D74C4CF7F9" }
+				{
+					type: "item"
+					item: { id: "tombstone:scroll_of_mercy", count: 1 }
+					count: 1
+					id: "143B12984F730467"
+				}
+				{
+					type: "item"
+					item: { id: "tombstone:scroll_of_feather_fall", count: 1 }
+					count: 1
+					id: "1F56FBA7BD30841A"
+				}
+			]
+			dependencies: [ "72396640BCEB192F" ]
+		}
+		{
+			id: "6E2F8EE43CB9DBD9"
+			icon: { id: "tombstone:scroll_of_true_sight" }
+			x: 7.5d
+			y: -2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "tombstone:scroll_of_true_sight", count: 1 }
+					count: 1
+					id: "3B7F1455A820F0A5"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 110, id: "5CEC98D7095D5390" }
+				{
+					type: "item"
+					item: { id: "tombstone:scroll_of_purification", count: 1 }
+					count: 1
+					id: "79FFD728C1661318"
+				}
+				{
+					type: "item"
+					item: { id: "tombstone:scroll_of_lightning_resistance", count: 1 }
+					count: 1
+					id: "6DF0EDEEF1B8A9D5"
+				}
+			]
+			dependencies: [ "296B34772CFD2C22" ]
+		}
+		{
+			id: "762600D2D026C466"
+			icon: { id: "tombstone:strange_tablet" }
+			x: 5.0d
+			y: -5.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "tombstone:strange_tablet", count: 1 }
+					count: 1
+					id: "4E2A43BBB7CC832A"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 65, id: "77B05A33626B3568" }
+				{
+					type: "item"
+					item: { id: "tombstone:strange_tablet", count: 1 }
+					count: 2
+					id: "18AFBF63AE541149"
+				}
+				{
+					type: "item"
+					item: { id: "tombstone:grave_dust", count: 1 }
+					count: 4
+					id: "65CC267144F75FE2"
+				}
+			]
+			dependencies: [ "1D6408CFD0697592" ]
+		}
+		{
+			id: "40A00DEBC5E07BF4"
+			icon: { id: "tombstone:tablet_of_recall" }
+			x: 7.5d
+			y: -5.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "tombstone:tablet_of_recall", count: 1 }
+					count: 1
+					id: "3D8AF96BA18BE7A4"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 105, id: "565D44212F2B09E1" }
+				{
+					type: "item"
+					item: { id: "tombstone:tablet_of_home", count: 1 }
+					count: 1
+					id: "2528FD9F04A90376"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:ender_pearl", count: 1 }
+					count: 4
+					id: "22BC181F92A4FD06"
+				}
+			]
+			dependencies: [ "762600D2D026C466" ]
+		}
+		{
+			id: "3B07B165215F3F42"
+			icon: { id: "tombstone:tablet_of_assistance" }
+			x: 10.0d
+			y: -5.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "tombstone:tablet_of_assistance", count: 1 }
+					count: 1
+					id: "6CB6437F39ECE539"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 150, id: "7F317899D1A2266A" }
+				{
+					type: "item"
+					item: { id: "tombstone:tablet_of_guard", count: 1 }
+					count: 1
+					id: "49C81375324EFEA7"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 12
+					id: "5990F6BDEB7833A3"
+				}
+			]
+			dependencies: [ "40A00DEBC5E07BF4" ]
+		}
+		{
+			id: "1EA1F266BA4CED89"
+			icon: { id: "tombstone:book_of_disenchantment" }
+			x: 5.0d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "tombstone:book_of_disenchantment", count: 1 }
+					count: 1
+					id: "3C5D98F4D9F9421A"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 95, id: "2205338CC0224AC1" }
+				{
+					type: "item"
+					item: { id: "minecraft:book", count: 1 }
+					count: 8
+					id: "474238ECECA51B71"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:lapis_lazuli", count: 1 }
+					count: 16
+					id: "223DD180BEE39C89"
+				}
+			]
+			dependencies: [ "4E27E52203994793" ]
+		}
+		{
+			id: "58A23BA7DDEB1C80"
+			icon: { id: "tombstone:book_of_repairing" }
+			x: 7.5d
+			y: 2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "tombstone:book_of_repairing", count: 1 }
+					count: 1
+					id: "17BB19D001412691"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 135, id: "2D17838995421BAB" }
+				{
+					type: "item"
+					item: { id: "tombstone:book_of_recycling", count: 1 }
+					count: 1
+					id: "749C9DC94CBC1E9B"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:prismarine_shard", count: 1 }
+					count: 8
+					id: "7459D50B28E81DFD"
+				}
+			]
+			dependencies: [ "1EA1F266BA4CED89" ]
+		}
+		{
+			id: "150614CD2BFFF8EF"
+			icon: { id: "tombstone:book_of_oblivion" }
+			x: 10.0d
+			y: 2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "tombstone:book_of_oblivion", count: 1 }
+					count: 1
+					id: "7B93CD9B53078F5F"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 165, id: "705B69CB40CF23A8" }
+				{
+					type: "item"
+					item: { id: "tombstone:book_of_scribe", count: 1 }
+					count: 1
+					id: "433C8D43AC2279E7"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:emerald", count: 1 }
+					count: 4
+					id: "4D3A9CC04495A9FF"
+				}
+			]
+			dependencies: [ "58A23BA7DDEB1C80" ]
+		}
+		{
+			id: "30B6E1144FC7832F"
+			icon: { id: "tombstone:voodoo_poppet" }
+			x: 7.5d
+			y: 5.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "tombstone:voodoo_poppet", count: 1 }
+					count: 1
+					id: "256FB74AD6149147"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 120, id: "6D07A95C08CCE1E9" }
+				{
+					type: "item"
+					item: { id: "tombstone:dust_of_vanishing", count: 1 }
+					count: 2
+					id: "4415271FC19AF526"
+				}
+				{
+					type: "item"
+					item: { id: "tombstone:smoke_ball", count: 1 }
+					count: 6
+					id: "6CD237B7BBFDFA8B"
+				}
+			]
+			dependencies: [ "4E27E52203994793" ]
+		}
+		{
+			id: "19B2276DE2777C60"
+			icon: { id: "tombstone:receptacle_of_familiar" }
+			x: 10.0d
+			y: 5.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "tombstone:receptacle_of_familiar", count: 1 }
+					count: 1
+					id: "1DD86D0596BA5CFE"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 180, id: "68FC5803E3FE0DF4" }
+				{
+					type: "item"
+					item: { id: "tombstone:bone_needle", count: 1 }
+					count: 2
+					id: "2757CF4BEC39E140"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 2
+					id: "30067054163BA7F4"
+				}
+			]
+			dependencies: [ "1FEF21E559074C6D" ]
+		}
+		{
+			id: "246CA04651E49D06"
+			icon: { id: "tombstone:bone_scepter" }
+			x: 12.5d
+			y: 5.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "tombstone:bone_scepter", count: 1 }
+					count: 1
+					id: "633974EE6B573C08"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 210, id: "6A0B541268A3530E" }
+				{
+					type: "item"
+					item: { id: "tombstone:fishing_rod_of_misadventure", count: 1 }
+					count: 1
+					id: "2ED3478C5CD331A3"
+				}
+				{
+					type: "item"
+					item: { id: "tombstone:dust_of_frost", count: 1 }
+					count: 2
+					id: "29BE22FE4F723718"
+				}
+			]
+			dependencies: [ "1FEF21E559074C6D" ]
+		}
+	]
+}

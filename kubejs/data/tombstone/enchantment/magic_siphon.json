@@ -1,0 +1,42 @@
+{
+  "description": {
+    "translate": "enchantment.tombstone.magic_siphon"
+  },
+  "exclusive_set": "tombstone:plague_bringer",
+  "supported_items": "#tombstone:enchantable/any_weapon",
+  "slots": [
+    "mainhand"
+  ],
+  "max_level": 5,
+  "min_cost": {
+    "base": 1,
+    "per_level_above_first": 10
+  },
+  "max_cost": {
+    "base": 10,
+    "per_level_above_first": 10
+  },
+  "anvil_cost": 0,
+  "weight": 5,
+  "effects": {
+    "minecraft:post_attack": [
+      {
+        "enchanted": "attacker",
+        "affected": "victim",
+        "effect": {
+          "type": "tombstone:steal_random_effect",
+          "min_duration": {
+            "type": "minecraft:linear",
+            "base": 30,
+            "per_level_above_first": 30
+          },
+          "max_duration": {
+            "type": "minecraft:linear",
+            "base": 30,
+            "per_level_above_first": 30
+          }
+        }
+      }
+    ]
+  }
+}

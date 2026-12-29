@@ -189,6 +189,27 @@ ServerEvents.recipes(event => {
     'neovitae:tabula_robur',
   ]).id('vyx:syn_occultism_neovitae_rune_sacrifice')
 
+  // Malum + EvilCraft -> 4x Corail Tombstone Grave's Dust (renewable dark-magic path)
+  event.shapeless('4x tombstone:grave_dust', [
+    'malum:wicked_spirit',
+    'evilcraft:dark_gem_crushed',
+    'minecraft:bone_meal',
+    'minecraft:soul_sand',
+  ]).id('vyx:syn_dark_tombstone_grave_dust')
+
+  // Dark Magic T1 + Grave's Dust -> Deterministic Essence of Undeath (skips undead drop RNG)
+  event.shaped('tombstone:essence_of_undeath', [
+    'GDG',
+    'BCR',
+    'GDG',
+  ], {
+    G: 'tombstone:grave_dust',
+    D: '#vyx:dark_t1',
+    B: 'minecraft:bone',
+    C: '#vyx:tier_1_catalyst',
+    R: 'minecraft:rotten_flesh',
+  }).id('vyx:syn_dark_tombstone_essence_of_undeath')
+
   // =========================================================================
   // BRUISER & COLONY ACCELERATORS (Warlord / Spellblade / Sky-Captain / Colonies)
   // =========================================================================

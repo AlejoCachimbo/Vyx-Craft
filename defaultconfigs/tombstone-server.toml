@@ -1,0 +1,14 @@
+# Vyx-Craft Corail Tombstone Server Defaults
+
+[player_death]
+	# Graves never decay/disappear (-1 = infinite)
+	decay_time = -1
+	# 60s ghostly protection after respawning
+	ghostly_shape_duration = 60
+	# Keep full XP on death (0% loss)
+	xp_loss_on_death = 0
+
+[enchantments]
+	# Earn Soulbound via Book of Soulbound / Decorative Grave rituals & treasure rather than table spam
+	soulbound_enchanting_table = false
+

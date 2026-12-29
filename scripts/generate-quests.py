@@ -17,6 +17,7 @@ from trees.tree_mekanism import TREES as TREES_MEKANISM
 from trees.tree_wizardry import TREES as TREES_WIZARDRY
 from trees.tree_occult_alchemy import TREES as TREES_OCCULT
 from trees.tree_neovitae import TREES as TREES_NEOVITAE
+from trees.tree_tombstone import TREES as TREES_TOMBSTONE
 from trees.tree_realms import TREES as TREES_REALMS
 from trees.tree_frontier_cosmos import TREES as TREES_FRONTIER_COSMOS
 
@@ -30,6 +31,7 @@ ALL_TREES = (
     + TREES_WIZARDRY
     + TREES_OCCULT
     + TREES_NEOVITAE
+    + TREES_TOMBSTONE
     + TREES_REALMS
     + TREES_FRONTIER_COSMOS
 )
@@ -158,7 +160,7 @@ def build():
         "Check this box to begin. To win Vyx-Craft, your team must defeat ALL 25 bosses on the Hunt Board AND conquer the Chaos Guardian in the End, then claim Champions of Vyx-Craft just below this quest.|"
         "Campaign • Follow the hexagons to the right. Reach the Moon, visit Mars or build the Fusion Crafting Core, then defeat the Chaos Guardian in the End and recover a Chaos Shard.|"
         "Hunt Board • Open the Hunt Board tab and check The hunt board before fighting. Complete all 25 boss contracts in any order and check Master Hunter.|"
-        "Your twelve paths and the 21 mod guide tabs are optional. Follow the large hexagons for milestones, circles for side projects and diamonds for joint projects. Use EMI to look up each target.|"
+        "Your twelve paths and the 22 mod guide tabs are optional. Follow the large hexagons for milestones, circles for side projects and diamonds for joint projects. Use EMI to look up each target.|"
         "Hold items before placing or spending them. Your team shares progress. Each player claims rewards separately.",
         0, 0, "", {"type": "checkmark"}, 5, "bread*3 torch*8", section=HOME,
         icon="vyx:tier_5_catalyst", shape="hexagon", size=1.7)

@@ -38,6 +38,7 @@ DOMAINS = [
     ("bosses_world", "scripts.pixlli.rules_bosses_world"),
     ("arsenal_relics", "scripts.pixlli.rules_arsenal_relics"),
     ("neovitae_mekanism", "scripts.pixlli.rules_neovitae_mekanism"),
+    ("tombstone", "scripts.pixlli.rules_tombstone"),
 ]
 
 

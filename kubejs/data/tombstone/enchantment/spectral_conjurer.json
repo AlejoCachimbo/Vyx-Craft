@@ -1,0 +1,52 @@
+{
+  "description": {
+    "translate": "enchantment.tombstone.spectral_conjurer"
+  },
+  "supported_items": "#minecraft:enchantable/head_armor",
+  "slots": [
+    "head"
+  ],
+  "max_level": 5,
+  "min_cost": {
+    "base": 1,
+    "per_level_above_first": 10
+  },
+  "max_cost": {
+    "base": 10,
+    "per_level_above_first": 10
+  },
+  "anvil_cost": 0,
+  "weight": 5,
+  "effects": {
+    "minecraft:post_attack": [
+      {
+        "enchanted": "victim",
+        "affected": "attacker",
+        "effect": {
+          "type": "tombstone:summon_spectral_wolf",
+          "min_duration": {
+            "type": "minecraft:linear",
+            "base": 5,
+            "per_level_above_first": 5
+          },
+          "max_duration": {
+            "type": "minecraft:linear",
+            "base": 5,
+            "per_level_above_first": 5
+          }
+        },
+        "requirements": {
+          "condition": "minecraft:random_chance",
+          "chance": {
+            "type": "minecraft:enchantment_level",
+            "amount": {
+              "type": "minecraft:linear",
+              "base": 0.05,
+              "per_level_above_first": 0.05
+            }
+          }
+        }
+      }
+    ]
+  }
+}
