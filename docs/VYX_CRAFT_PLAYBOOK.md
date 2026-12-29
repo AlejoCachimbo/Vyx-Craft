@@ -120,7 +120,14 @@ All **26+ major bosses** are scaled cleanly by Danger Tier in [`kubejs/server_sc
 | **Tier 4** *(Abyss & Void)* | `1.85×` | `1.50×` | `1.30×` (cap 22) | `1× Tier 4 Catalyst`, `1× Godforged Pearl (85%)`, `2–3 Legendary Ink`, `1× Upgrade Orb (55%)`, `6–8 Relic XP`, `2× Runic Tablets (80%)` |
 | **Tier 5** *(Pinnacle)* | `2.10×` | `1.65×` | `1.35×` (cap 26) | `1× Tier 5 Catalyst`, `2–3 Godforged Pearls`, `1× Eldritch Manuscript (60%)`, `4–8 Draconium Ingots`, `8–12 Relic XP` *(Chaos Guardian uses `1.25×` HP override for fair shield pacing)* |
 
-*Dungeon & Lootr Chests across all dimensions also roll curated progression nudges (`Warp Dust`, `Gem Dust`, `Relic XP`, `Arcane Essence`, `Source Gems`, `Blank Runes`, `Dark Gems`, `MineColonies Ancient Tomes`, and rare `Runic Tablets` / `Sigils of Socketing`).*
+*Dungeon & Lootr Chests are strictly tiered across **4 Dungeon Difficulty Tiers** ([`vyx_dungeon_difficulty.js`](../kubejs/server_scripts/vyx_dungeon_difficulty.js) + [`vyx_loot_tables.js`](../kubejs/server_scripts/vyx_loot_tables.js) + [`config/lootr-common.toml`](../config/lootr-common.toml)) so early Overworld Lootr chests NEVER leak Netherite, Runic Tablets, Godforged Pearls, or Legendary Ink:*
+
+| Dungeon Difficulty | Example Structures & Zones | Non-Boss Mob Scaling | Lootr Chest Rewards |
+|---|---|---|---|
+| **Tier 1 — Frontier** | Villages, Shipwrecks, Mineshafts, Small Dungeons, Towns & Towers, Seven Seas Small Ships, Surface Camps | `1.0×` baseline | Starter nudges only (`Warp Dust`, `Gem Dust`, `Arcane Essence`, `Source/Dark Gems`, `Ancient Tomes`); **Netherite/Totems/Endgame drops scrubbed!** |
+| **Tier 2 — Contested** | Strongholds, Mansions, Trial Chambers, Temples, Graveyard Crypts, Aquamirae, Mid *Dungeons Arise* (Thornborn, Coliseum, Plague Asylum, Shiraz), Twilight/Nether/Aether | `1.25× HP` · `1.15× DMG` · `+2 Armor` | `Gem Dust`, `Epic Ink`, `Blank Runes`, `Relic XP`, rare `Sigil of Socketing` & `Tier 1 Catalyst` |
+| **Tier 3 — Perilous** | Hard *Dungeons Arise* (Foundry, Keep Kayra, Infested Temple, Heavenly Fleet, Aviary), Bastions/Fortresses, Undergarden, Eternal Starlight, Bosses' Rise, Mid Cataclysm | `1.55× HP` · `1.30× DMG` · `+4 Armor` | `Runic Tablets`, `Sigils`, `Legendary Ink`, `Stellarite`, `Relic XP (2–3)`, `Tier 2 Catalyst` *(raw Overworld Netherite still downgraded to Diamond!)* |
+| **Tier 4 — Abyssal** | Ancient Cities, The Otherside, End Cities & Enderscape, Cataclysm Ancient Factory / Burning Arena / Ruined Citadel | `1.85× HP` · `1.45× DMG` · `+6 Armor` | High-rate `Runic Tablets`, `Legendary Ink`, `Sigils`, `Godforged Pearls`, `Upgrade Orbs`, `Tier 3 Catalyst` |
 
 ### Boss Roster & Elden Remembrance Recipes
 | Tier | Bosses & Where to Find Them | Key Trophy / Tag | Prestige Remembrance Unlock (`vyx_remembrances.js`) |

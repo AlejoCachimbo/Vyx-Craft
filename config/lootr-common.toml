@@ -1,0 +1,26 @@
+# Vyx-Craft Lootr Configuration (NeoForge 1.21.1)
+# Per-player loot for all multiplayer party members, with balanced anti-exploit rules.
+# Early-zone endgame loot scrubbing & 4-tier dungeon chest scaling are enforced in
+# kubejs/server_scripts/vyx_loot_tables.js (which runs automatically for every Lootr chest!).
+
+[conversion]
+	# Convert chests, barrels, shulkers, minecart chests, and End Ship elytras to per-player Lootr containers
+	convert_mineshafts = true
+	convert_elytras_to_chests = true
+	convert_item_frames = false
+
+[decay]
+	# Do not auto-destroy unopened/opened chests in active worlds
+	decay_all = false
+	perform_decay_while_ticking = false
+
+[refresh]
+	# Prevent infinite chest-farming exploits by keeping refresh disabled
+	refresh_all = false
+	perform_refresh_while_ticking = false
+
+[breaking]
+	# Require sneaking to break Lootr chests so players don't accidentally destroy party loot
+	enable_break = false
+	enable_fake_player_break = false
+	break_to_drop_loot = false

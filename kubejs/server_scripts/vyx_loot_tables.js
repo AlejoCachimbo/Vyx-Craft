@@ -1,6 +1,5 @@
-// Vyx-Craft Custom Boss & Dungeon Loot Tables (LootJS 3.7.0 · NeoForge 1.21.1)
-// Injects guaranteed Tier Catalysts, Apotheosis upgrades, Relic XP, Spellbooks Inks,
-// and Runic Tablets into every boss tier plus curated progression nudges into dungeon chests.
+// Vyx-Craft Tiered Boss Drops, Anti-Endgame-Leak Guard & 4-Tier Dungeon Chest Loot
+// (LootJS 3.7.0 · NeoForge 1.21.1 — applies cleanly to all Lootr per-player chests!)
 
 const VYX_LOOT_BOSS_T1 = [
   'mowziesmobs:ferrous_wroughtnaut',
@@ -80,8 +79,30 @@ const VYX_LOOT_BOSS_T5 = [
   'draconicevolution:draconic_guardian',
 ]
 
+// =========================================================================
+// CHEST TABLE TIER REGEXES (Matches Vanilla, YUNG's, Towns & Towers,
+// When Dungeons Arise + Seven Seas, and all Dimension/Boss Mods — Lootr safe!)
+// =========================================================================
+
+// TIER 1: Safe / Early Overworld Structures (Villages, Camps, Ships, Mineshafts, Small Dungeons)
+const VYX_CHEST_T1 = /^((minecraft:chests\/(spawn_bonus_chest|village\/.*|shipwreck_.*|abandoned_mineshaft|simple_dungeon|buried_treasure|igloo_chest|underwater_ruin_.*|ruined_portal))|(kaisyn:.*)|(bettermineshafts:.*)|(betterwitchhuts:.*)|(betterdungeons:.*(small_dungeon|zombie_dungeon|spider_dungeon|skeleton_dungeon).*)|(dungeons_arise_seven_seas:.*)|(dungeons_arise:chests\/(bandit_village|fishing_hut|giant_mushroom|greenwood_pub|illager_campsite|illager_windmill|jungle_tree_house|lighthouse|merchant_campsite|mining_system|mushroom_house|mushroom_mines|mushroom_village|small_blimp|wishing_well|bathhouse|abandoned_temple)\/.*))$/
+
+// TIER 2: Contested Mid-Game Dungeons & Tier 2 Realms (Temples, Strongholds, Mansions, Crypts, Twilight, Aether, Nether)
+const VYX_CHEST_T2 = /^((minecraft:chests\/(desert_pyramid|jungle_temple|pillager_outpost|woodland_mansion|stronghold_.*|nether_bridge|bastion_.*|trial_chambers\/.*))|(betterdeserttemples:.*)|(betterjungletemples:.*)|(betterstrongholds:.*)|(betteroceanmonuments:.*)|(betterfortresses:.*)|(graveyard:.*)|(aquamirae:.*)|(twilightforest:.*)|(aether:.*)|(deep_aether:.*)|(incendium:.*)|(dungeons_arise:chests\/(bandit_towers|ceryneian_hind|coliseum|illager_corsair|illager_fort|illager_galley|kisegi_sanctuary|mechanical_nest|mining_complex|monastery|plague_asylum|shiraz_palace|thornborn_towers|typhon|undead_pirate_ship)\/.*))$/
+
+// TIER 3: Perilous Mega-Dungeons & Tier 3 Realms (Undergarden, Eternal Starlight, Hard Dungeons Arise, Bosses' Rise)
+const VYX_CHEST_T3 = /^((undergarden:.*)|(eternal_starlight:.*)|(block_factorys_bosses:.*)|(bosses_of_mass_destruction:.*)|(dungeons_arise:chests\/(aviary|foundry|heavenly_challenger|heavenly_conqueror|heavenly_rider|infested_temple|keep_kayra|scorched_mines)\/.*))$/
+
+// TIER 4: Abyssal & Endgame Citadels (Ancient Cities, Otherside, End Cities, Enderscape, Cataclysm Arenas)
+const VYX_CHEST_T4 = /^((minecraft:chests\/(ancient_city.*|end_city_treasure))|(deeperdarker:.*)|(enderscape:.*)|(cataclysm:.*))$/
+
+// Overworld Dungeons Arise Mega-Dungeons still sit in the Overworld, so scrub raw Netherite gear/blocks!
+const VYX_OVERWORLD_DA_SCRUB = /^dungeons_arise:chests\/.*$/
+
 LootJS.modifiers(event => {
-  // === TIER 1 BOSS DROPS ===
+  // =========================================================================
+  // 1. BOSS PROGRESSION DROPS (5 DANGER TIERS)
+  // =========================================================================
   event.addEntityModifier(VYX_LOOT_BOSS_T1)
     .addLoot(LootEntry.of('vyx:tier_1_catalyst'))
     .addLoot(LootEntry.of('apotheosis:gem_dust').setCount([2, 4]))
@@ -89,7 +110,6 @@ LootJS.modifiers(event => {
     .addLoot(LootEntry.of('irons_spellbooks:arcane_essence').setCount([3, 6]).randomChance(0.65))
     .addLoot(LootEntry.of('waystones:warp_dust').setCount([2, 4]).randomChance(0.50))
 
-  // === TIER 2 BOSS DROPS ===
   event.addEntityModifier(VYX_LOOT_BOSS_T2)
     .addLoot(LootEntry.of('vyx:tier_2_catalyst'))
     .addLoot(LootEntry.of('apotheosis:gem_dust').setCount([4, 6]))
@@ -98,7 +118,6 @@ LootJS.modifiers(event => {
     .addLoot(LootEntry.of('simplyswords:runic_tablet').randomChance(0.45))
     .addLoot(LootEntry.of('irons_spellbooks:epic_ink').setCount([1, 2]).randomChance(0.50))
 
-  // === TIER 3 BOSS DROPS (+ Wither Reincarnated & I&F Dragons) ===
   event.addEntityModifier(VYX_LOOT_BOSS_T3)
     .addLoot(LootEntry.of('vyx:tier_3_catalyst'))
     .addLoot(LootEntry.of('apotheosis:sigil_of_socketing').setCount([1, 2]))
@@ -107,7 +126,6 @@ LootJS.modifiers(event => {
     .addLoot(LootEntry.of('irons_spellbooks:legendary_ink').setCount([1, 2]).randomChance(0.70))
     .addLoot(LootEntry.of('forbidden_arcanus:stellarite_piece').randomChance(0.35))
 
-  // === TIER 4 BOSS DROPS ===
   event.addEntityModifier(VYX_LOOT_BOSS_T4)
     .addLoot(LootEntry.of('vyx:tier_4_catalyst'))
     .addLoot(LootEntry.of('apotheosis:godforged_pearl').randomChance(0.85))
@@ -116,7 +134,6 @@ LootJS.modifiers(event => {
     .addLoot(LootEntry.of('relics:relic_experience_bottle').setCount([6, 8]))
     .addLoot(LootEntry.of('simplyswords:runic_tablet').setCount(2).randomChance(0.80))
 
-  // === TIER 5 BOSS DROPS ===
   event.addEntityModifier(VYX_LOOT_BOSS_T5)
     .addLoot(LootEntry.of('vyx:tier_5_catalyst'))
     .addLoot(LootEntry.of('apotheosis:godforged_pearl').setCount([2, 3]))
@@ -124,7 +141,7 @@ LootJS.modifiers(event => {
     .addLoot(LootEntry.of('draconicevolution:draconium_ingot').setCount([4, 8]))
     .addLoot(LootEntry.of('relics:relic_experience_bottle').setCount([8, 12]))
 
-  // === MOD-SPECIFIC BOSS BONUS DROPS (Deterministic Gate Insurance) ===
+  // Mod-specific boss drop guarantees
   event.addEntityModifier('graveyard:lich')
     .addLoot(LootEntry.of('graveyard:corruption').setCount([2, 4]))
 
@@ -137,16 +154,85 @@ LootJS.modifiers(event => {
   event.addEntityModifier('mobs_of_mythology:automaton')
     .addLoot(LootEntry.of('mobs_of_mythology:gear').setCount([2, 4]))
 
-  // === GLOBAL DUNGEON CHEST PROGRESSION NUDGES (Applies to Lootr chests too!) ===
-  event.addTableModifier(LootType.CHEST)
-    .addLoot(LootEntry.of('waystones:warp_dust').setCount([1, 3]).randomChance(0.12))
-    .addLoot(LootEntry.of('apotheosis:gem_dust').setCount([1, 3]).randomChance(0.12))
-    .addLoot(LootEntry.of('relics:relic_experience_bottle').setCount([1, 2]).randomChance(0.10))
-    .addLoot(LootEntry.of('irons_spellbooks:arcane_essence').setCount([2, 4]).randomChance(0.10))
-    .addLoot(LootEntry.of('ars_nouveau:source_gem').setCount([1, 2]).randomChance(0.08))
-    .addLoot(LootEntry.of('irons_spellbooks:blank_rune').randomChance(0.07))
-    .addLoot(LootEntry.of('evilcraft:dark_gem').setCount([1, 2]).randomChance(0.07))
+  // =========================================================================
+  // 2. ANTI-ENDGAME-LEAK GUARD FOR EARLY OVERWORLD LOOTR CHESTS
+  //    Prevents finding free Netherite, Runic Tablets, Godforged Pearls,
+  //    Legendary Ink, or Totems inside Day-1 villages, ships, or surface ruins!
+  // =========================================================================
+  event.addTableModifier(VYX_CHEST_T1)
+    .replaceLoot('minecraft:netherite_ingot', 'minecraft:diamond')
+    .replaceLoot('minecraft:netherite_scrap', 'minecraft:gold_ingot')
+    .replaceLoot('minecraft:netherite_helmet', 'minecraft:iron_helmet')
+    .replaceLoot('minecraft:netherite_chestplate', 'minecraft:iron_chestplate')
+    .replaceLoot('minecraft:netherite_leggings', 'minecraft:iron_leggings')
+    .replaceLoot('minecraft:netherite_boots', 'minecraft:iron_boots')
+    .replaceLoot('minecraft:netherite_sword', 'minecraft:iron_sword')
+    .replaceLoot('minecraft:netherite_axe', 'minecraft:iron_axe')
+    .replaceLoot('minecraft:netherite_pickaxe', 'minecraft:iron_pickaxe')
+    .replaceLoot('minecraft:enchanted_golden_apple', 'minecraft:golden_apple')
+    .replaceLoot('minecraft:diamond_block', 'minecraft:diamond')
+    .removeLoot('minecraft:totem_of_undying')
+    .removeLoot('simplyswords:runic_tablet')
+    .removeLoot('apotheosis:godforged_pearl')
+    .removeLoot('apotheosis:sigil_of_socketing')
+    .removeLoot('irons_spellbooks:legendary_ink')
+    .removeLoot('irons_spellbooks:upgrade_orb')
+    .removeLoot('irons_spellbooks:eldritch_manuscript')
+    .removeLoot('forbidden_arcanus:eternal_stella')
+    .removeLoot('forbidden_arcanus:stellarite_piece')
+
+  // Downgrade Overworld When Dungeons Arise mega-chest Netherite & Notch Apple spam
+  event.addTableModifier(VYX_OVERWORLD_DA_SCRUB)
+    .replaceLoot('minecraft:netherite_ingot', 'minecraft:diamond')
+    .replaceLoot('minecraft:netherite_block', 'minecraft:diamond_block')
+    .replaceLoot('minecraft:netherite_helmet', 'minecraft:diamond_helmet')
+    .replaceLoot('minecraft:netherite_chestplate', 'minecraft:diamond_chestplate')
+    .replaceLoot('minecraft:netherite_leggings', 'minecraft:diamond_leggings')
+    .replaceLoot('minecraft:netherite_boots', 'minecraft:diamond_boots')
+    .replaceLoot('minecraft:netherite_sword', 'minecraft:diamond_sword')
+    .replaceLoot('minecraft:netherite_axe', 'minecraft:diamond_axe')
+    .replaceLoot('minecraft:enchanted_golden_apple', 'minecraft:golden_apple')
+
+  // =========================================================================
+  // 3. FOUR-TIER DUNGEON CHEST LOOT INJECTION (Matches Dungeon Difficulty!)
+  // =========================================================================
+
+  // TIER 1 CHESTS — Frontier Explorer Nudges Only (No late-game items!)
+  event.addTableModifier(VYX_CHEST_T1)
+    .addLoot(LootEntry.of('waystones:warp_dust').setCount([1, 2]).randomChance(0.14))
+    .addLoot(LootEntry.of('apotheosis:gem_dust').setCount([1, 2]).randomChance(0.10))
+    .addLoot(LootEntry.of('irons_spellbooks:arcane_essence').setCount([1, 3]).randomChance(0.10))
+    .addLoot(LootEntry.of('ars_nouveau:source_gem').randomChance(0.08))
+    .addLoot(LootEntry.of('evilcraft:dark_gem').randomChance(0.07))
     .addLoot(LootEntry.of('minecolonies:ancienttome').randomChance(0.05))
-    .addLoot(LootEntry.of('simplyswords:runic_tablet').randomChance(0.03))
-    .addLoot(LootEntry.of('apotheosis:sigil_of_socketing').randomChance(0.03))
+    .addLoot(LootEntry.of('relics:relic_experience_bottle').randomChance(0.06))
+
+  // TIER 2 CHESTS — Contested Strongholds, Crypts, Temples & T2 Realms
+  event.addTableModifier(VYX_CHEST_T2)
+    .addLoot(LootEntry.of('apotheosis:gem_dust').setCount([2, 4]).randomChance(0.18))
+    .addLoot(LootEntry.of('relics:relic_experience_bottle').setCount([1, 2]).randomChance(0.14))
+    .addLoot(LootEntry.of('irons_spellbooks:blank_rune').randomChance(0.10))
+    .addLoot(LootEntry.of('irons_spellbooks:epic_ink').randomChance(0.10))
+    .addLoot(LootEntry.of('apotheosis:sigil_of_socketing').randomChance(0.06))
+    .addLoot(LootEntry.of('vyx:tier_1_catalyst').randomChance(0.08))
+    .addLoot(LootEntry.of('minecolonies:ancienttome').randomChance(0.07))
+
+  // TIER 3 CHESTS — Perilous Mega-Dungeons, Undergarden, Eternal Starlight & Bosses' Rise
+  event.addTableModifier(VYX_CHEST_T3)
+    .addLoot(LootEntry.of('apotheosis:sigil_of_socketing').randomChance(0.15))
+    .addLoot(LootEntry.of('simplyswords:runic_tablet').randomChance(0.10))
+    .addLoot(LootEntry.of('irons_spellbooks:legendary_ink').randomChance(0.12))
+    .addLoot(LootEntry.of('relics:relic_experience_bottle').setCount([2, 3]).randomChance(0.20))
+    .addLoot(LootEntry.of('forbidden_arcanus:stellarite_piece').randomChance(0.06))
+    .addLoot(LootEntry.of('vyx:tier_2_catalyst').randomChance(0.10))
+
+  // TIER 4 CHESTS — Abyssal Citadels, Ancient Cities, Otherside, End Cities & Cataclysm
+  event.addTableModifier(VYX_CHEST_T4)
+    .addLoot(LootEntry.of('simplyswords:runic_tablet').randomChance(0.16))
+    .addLoot(LootEntry.of('irons_spellbooks:legendary_ink').setCount([1, 2]).randomChance(0.20))
+    .addLoot(LootEntry.of('apotheosis:sigil_of_socketing').setCount([1, 2]).randomChance(0.20))
+    .addLoot(LootEntry.of('apotheosis:godforged_pearl').randomChance(0.06))
+    .addLoot(LootEntry.of('irons_spellbooks:upgrade_orb').randomChance(0.06))
+    .addLoot(LootEntry.of('relics:relic_experience_bottle').setCount([3, 5]).randomChance(0.25))
+    .addLoot(LootEntry.of('vyx:tier_3_catalyst').randomChance(0.10))
 })

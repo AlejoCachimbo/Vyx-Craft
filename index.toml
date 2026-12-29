@@ -105,6 +105,10 @@ file = "config/iris.properties"
 hash = "d6b5fda7adfe2827e022dfe4748937accf8b56b4a65bc7961f02d13a6f1260b1"
 
 [[files]]
+file = "config/lootr-common.toml"
+hash = "021851abbf55ed6addee3622cb1b309717b5b1d4f7b969e4975f5bdb534ec552"
+
+[[files]]
 file = "config/paxi/datapack_load_order.json"
 hash = "8cdef808de1d892e9d09093802c26081df2d01d62bd25236a5a2ce7aac1fcb29"
 
@@ -1201,12 +1205,16 @@ file = "kubejs/server_scripts/vyx_dimension_gates.js"
 hash = "b26b36ac6541c5315bfce55f4db2b8158043787eaa7682022283eef39a75c7e9"
 
 [[files]]
+file = "kubejs/server_scripts/vyx_dungeon_difficulty.js"
+hash = "feb755e616057525556dd0c2f5863b6ba57fa1e291788e6f1f345cd9e76ce9b9"
+
+[[files]]
 file = "kubejs/server_scripts/vyx_intertwined_recipes.js"
 hash = "e3ef7cc103c0bdb92852640cea3b997e2009b15417fc4e37820eb7e7ce79d74d"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_loot_tables.js"
-hash = "6e1ea9986c8f93495d74063fa3340d9e287189dc3f95a88166fb3ce255547aae"
+hash = "6c14a1f9b2900ce0793153d84593c49994f1d527bd721182cc5e70e8aa0851a3"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_remembrances.js"
