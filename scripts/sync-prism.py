@@ -24,8 +24,14 @@ import urllib.parse
 import urllib.request
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_PRISM_MC = Path(
-    "/mnt/c/Users/alejo/AppData/Roaming/PrismLauncher/instances/Vyx-Craft-0.1.0/minecraft"
+PRISM_INSTANCES = Path("/mnt/c/Users/alejo/AppData/Roaming/PrismLauncher/instances")
+DEFAULT_PRISM_MC = next(
+    (
+        p / "minecraft"
+        for p in (PRISM_INSTANCES / "Vyx Craft", PRISM_INSTANCES / "Vyx-Craft-0.1.0")
+        if (p / "minecraft").exists()
+    ),
+    PRISM_INSTANCES / "Vyx Craft" / "minecraft",
 )
 STATE_FILE = ".vyx-sync-manifest.json"
 RETIRED_QUEST_CHAPTERS = [
