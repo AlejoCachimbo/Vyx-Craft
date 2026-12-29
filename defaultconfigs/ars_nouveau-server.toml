@@ -1,0 +1,15 @@
+# Vyx-Craft Magic Power Curve: Ars Nouveau (NeoForge 1.21.1)
+# Creates a crisp progression jump from Novice (Tier 1) -> Apprentice (Tier 2) -> Archmage (Tier 3-5):
+# - Tier 1 Novice starts restrained (75 max mana, 4 regen) so early casting feels tactical.
+# - Upgrading Spell Book tiers (+125 max mana, +4 regen per tier) and unlocking deep glyph
+#   libraries (+20 max mana, +0.5 regen per glyph) scales into true endgame Archmage power!
+
+[mana]
+	baseMax = 75
+	baseRegen = 4
+	tierMax = 125
+	tierRegen = 4
+	glyphmax = 20
+	glyphRegen = 0.5
+	manaBoost = 35
+	manaRegenEnchantment = 3

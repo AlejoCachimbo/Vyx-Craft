@@ -1,0 +1,12 @@
+# Vyx-Craft Magic Power Curve: Iron's Spells 'n Spellbooks (NeoForge 1.21.1)
+# Keeps early mana deliberate while rewarding Spellblade melee-casters, high-rarity
+# gear/robes/rings, and per-tier spell power scaling in config/irons_spellbooks_spell_config/.
+
+[Misc]
+	# Protect bases & MineColonies from spell block destruction
+	spellGriefing = false
+	# Slightly tighter early regen; late-game robes, rings & Apotheosis gems scale it far higher
+	manaRegenMultiplier = 0.9
+	# Reward Arcane Spellblade hybrid melee-casters with faster imbued-sword cooldowns
+	swordsConsumeMana = true
+	swordsCooldownMultiplier = 0.85

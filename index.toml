@@ -105,8 +105,148 @@ file = "config/iris.properties"
 hash = "d6b5fda7adfe2827e022dfe4748937accf8b56b4a65bc7961f02d13a6f1260b1"
 
 [[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/abyssal_shroud.json"
+hash = "754a0a0e1209e15ed61822bbce32690bb68e4f13c623e2e15763607a5f5a324a"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/acid_orb.json"
+hash = "3c50708680c4552817198be750ff46ea57bc6d2a15221bfe0a5a1c1ae728922f"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/ball_lightning.json"
+hash = "3c50708680c4552817198be750ff46ea57bc6d2a15221bfe0a5a1c1ae728922f"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/black_hole.json"
+hash = "754a0a0e1209e15ed61822bbce32690bb68e4f13c623e2e15763607a5f5a324a"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/blaze_storm.json"
+hash = "3c50708680c4552817198be750ff46ea57bc6d2a15221bfe0a5a1c1ae728922f"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/blizzard.json"
+hash = "3c50708680c4552817198be750ff46ea57bc6d2a15221bfe0a5a1c1ae728922f"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/blood_needles.json"
+hash = "fca7947f0ba9faf09c54a1b1d14b35aa25c70688e4e883b26d6e1e5a5dc40474"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/blood_slash.json"
+hash = "3c50708680c4552817198be750ff46ea57bc6d2a15221bfe0a5a1c1ae728922f"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/chain_lightning.json"
+hash = "3c50708680c4552817198be750ff46ea57bc6d2a15221bfe0a5a1c1ae728922f"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/cone_of_cold.json"
+hash = "3c50708680c4552817198be750ff46ea57bc6d2a15221bfe0a5a1c1ae728922f"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/devour.json"
+hash = "754a0a0e1209e15ed61822bbce32690bb68e4f13c623e2e15763607a5f5a324a"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/divine_smite.json"
+hash = "754a0a0e1209e15ed61822bbce32690bb68e4f13c623e2e15763607a5f5a324a"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/dragon_breath.json"
+hash = "754a0a0e1209e15ed61822bbce32690bb68e4f13c623e2e15763607a5f5a324a"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/earthquake.json"
+hash = "3c50708680c4552817198be750ff46ea57bc6d2a15221bfe0a5a1c1ae728922f"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/eldritch_blast.json"
+hash = "754a0a0e1209e15ed61822bbce32690bb68e4f13c623e2e15763607a5f5a324a"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/electrocute.json"
+hash = "fca7947f0ba9faf09c54a1b1d14b35aa25c70688e4e883b26d6e1e5a5dc40474"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/fang_strike.json"
+hash = "fca7947f0ba9faf09c54a1b1d14b35aa25c70688e4e883b26d6e1e5a5dc40474"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/fireball.json"
+hash = "3c50708680c4552817198be750ff46ea57bc6d2a15221bfe0a5a1c1ae728922f"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/firebolt.json"
+hash = "fca7947f0ba9faf09c54a1b1d14b35aa25c70688e4e883b26d6e1e5a5dc40474"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/flaming_strike.json"
+hash = "3c50708680c4552817198be750ff46ea57bc6d2a15221bfe0a5a1c1ae728922f"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/frostbite.json"
+hash = "fca7947f0ba9faf09c54a1b1d14b35aa25c70688e4e883b26d6e1e5a5dc40474"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/guiding_bolt.json"
+hash = "fca7947f0ba9faf09c54a1b1d14b35aa25c70688e4e883b26d6e1e5a5dc40474"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/icicle.json"
+hash = "fca7947f0ba9faf09c54a1b1d14b35aa25c70688e4e883b26d6e1e5a5dc40474"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/lightning_lance.json"
+hash = "754a0a0e1209e15ed61822bbce32690bb68e4f13c623e2e15763607a5f5a324a"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/magic_arrow.json"
+hash = "fca7947f0ba9faf09c54a1b1d14b35aa25c70688e4e883b26d6e1e5a5dc40474"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/magic_missile.json"
+hash = "fca7947f0ba9faf09c54a1b1d14b35aa25c70688e4e883b26d6e1e5a5dc40474"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/poison_arrow.json"
+hash = "fca7947f0ba9faf09c54a1b1d14b35aa25c70688e4e883b26d6e1e5a5dc40474"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/ray_of_siphoning.json"
+hash = "3c50708680c4552817198be750ff46ea57bc6d2a15221bfe0a5a1c1ae728922f"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/sculk_tentacles.json"
+hash = "754a0a0e1209e15ed61822bbce32690bb68e4f13c623e2e15763607a5f5a324a"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/shockwave.json"
+hash = "754a0a0e1209e15ed61822bbce32690bb68e4f13c623e2e15763607a5f5a324a"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/sonic_boom.json"
+hash = "754a0a0e1209e15ed61822bbce32690bb68e4f13c623e2e15763607a5f5a324a"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/starfall.json"
+hash = "3c50708680c4552817198be750ff46ea57bc6d2a15221bfe0a5a1c1ae728922f"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/sunbeam.json"
+hash = "3c50708680c4552817198be750ff46ea57bc6d2a15221bfe0a5a1c1ae728922f"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/wall_of_fire.json"
+hash = "3c50708680c4552817198be750ff46ea57bc6d2a15221bfe0a5a1c1ae728922f"
+
+[[files]]
 file = "config/lootr-common.toml"
 hash = "021851abbf55ed6addee3622cb1b309717b5b1d4f7b969e4975f5bdb534ec552"
+
+[[files]]
+file = "config/oritech-common.toml"
+hash = "c43b5d35a5efe0364f38a5cc3eb545c35e093fba56b1c76d3542e7f0bf9074f7"
 
 [[files]]
 file = "config/paxi/datapack_load_order.json"
@@ -1167,6 +1307,18 @@ hash = "82f2db95363145a3c0c6dc3595d04a90dccf9bce304159b3dd539921bdd1e564"
 [[files]]
 file = "config/paxi/datapacks/vyx_progression/pack.mcmeta"
 hash = "80b0018372aec33d7d33721730142dcaf9290a3c221d9af32efae2b28cd59329"
+
+[[files]]
+file = "config/powah.json5"
+hash = "ccc0d22d0d84452114ad1135cbffa97ae6306a9c10987d515f832266071ae252"
+
+[[files]]
+file = "defaultconfigs/ars_nouveau-server.toml"
+hash = "ecc46724cdb75d15b24a3994fca6822166a74389d9bd9483965e239613cab5bf"
+
+[[files]]
+file = "defaultconfigs/irons_spellbooks-server.toml"
+hash = "03f46efeab68e1b5f09fdc32c89eacb57c489938d4f1e3cb675628763f9d6374"
 
 [[files]]
 file = "kubejs/assets/vyx/textures/item/tier_1_catalyst.png"

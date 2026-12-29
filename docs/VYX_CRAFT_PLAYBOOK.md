@@ -164,6 +164,13 @@ Vyx-Craft balances **crunchy cross-mod recipes** ([`vyx_intertwined_recipes.js`]
   - `apotheosis:godforged_pearl` blends **Stellaris Heavy Metal + `#vyx:boss_t4` + `#vyx:bruiser_t3`**.
 - **Avoiding one mod never soft-locks you:** Every cross-mod slot uses a tiered domain tag (`#vyx:*_t*`), so any sibling mod in that tier works—and combining sibling mods unlocks 2×–8× EMI shortcuts!
 
+### Tuned Magic & Tech Numerical Power Curves
+Beyond recipe & dimension gating, Vyx-Craft directly dials in numerical scaling so upgrading tiers feels dramatically stronger:
+- **Ars Nouveau ([`defaultconfigs/ars_nouveau-server.toml`](../defaultconfigs/ars_nouveau-server.toml)):** Novice starts disciplined (`75` max mana, `4` regen), while upgrading Spell Book tiers (`+125` max mana, `+4` regen per tier) and unlocking deep glyphs (`+20` max mana, `+0.5` regen per glyph) scales into massive Archmage pools.
+- **Iron's Spells 'n Spellbooks ([`defaultconfigs/irons_spellbooks-server.toml`](../defaultconfigs/irons_spellbooks-server.toml) + [`config/irons_spellbooks_spell_config/`](../config/irons_spellbooks_spell_config/irons_spellbooks/)):** `spellGriefing = false` protects bases, `swordsCooldownMultiplier = 0.85` rewards Arcane Spellblades, and 34 core spells are power-tiered: **T1 Starter Spells (`0.85×`) → T2 Baseline (`1.00×`) → T3 High-Tier Spells (`1.20×`) → T4–5 Apex & Eldritch Spells (`1.40×`)**.
+- **Powah! ([`config/powah.json5`](../config/powah.json5)):** Steep 7-tier exponential FE/t curve—Starter/Basic/Hardened generators stay lean (`15–1,600 FE/t`), Blazing holds Tier 2, and **Niotic (`16k FE/t` reactor, Eternal Starlight) → Spirited (`48k`) → Nitro (`160k`, Enderscape)** surge dramatically.
+- **Oritech ([`config/oritech-common.toml`](../config/oritech-common.toml)):** Early Basic (`24 RF/t`) & Bio (`48 RF/t`) generators stay modest while Fuel (`384 RF/t`) and **Nuclear Reactors (`45,000 RF/t`, `1.5×` pulse output)** deliver huge late-game leaps.
+
 ---
 
 ## 6. Better Combat Universal Weapon Support

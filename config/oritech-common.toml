@@ -1,0 +1,32 @@
+# Vyx-Craft Tech Power Curve: Oritech (NeoForge 1.21.1)
+# Early single-block generators stay modest so upgrading to Fuel/Steam multiblocks,
+# Nuclear Reactors, and Particle Accelerators creates an unmistakable power leap!
+
+[machineSettings]
+	[machineSettings.generators]
+		[machineSettings.generators.basicGeneratorData]
+			energyPerTick = 24
+			energyCapacity = 40000
+			maxEnergyExtraction = 256
+		[machineSettings.generators.bioGeneratorData]
+			energyPerTick = 48
+			energyCapacity = 80000
+			maxEnergyExtraction = 512
+		[machineSettings.generators.solarGeneratorData]
+			energyPerTick = 32
+			energyCapacity = 60000
+			maxEnergyExtraction = 256
+		[machineSettings.generators.lavaGeneratorData]
+			energyPerTick = 96
+			energyCapacity = 160000
+			maxEnergyExtraction = 1024
+		[machineSettings.generators.fuelGeneratorData]
+			energyPerTick = 384
+			energyCapacity = 400000
+			maxEnergyExtraction = 4096
+
+[reactor]
+	# Endgame Oritech Nuclear Reactor surge (1.5x throughput)
+	reactorMaxEnergyStored = 75000000
+	reactorMaxEnergyOutput = 45000
+	rfPerPulse = 105

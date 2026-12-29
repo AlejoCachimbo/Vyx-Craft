@@ -1,0 +1,162 @@
+// Vyx-Craft Tech Power Curve: Powah! (NeoForge 1.21.1)
+// Steep 7-tier exponential FE/t curve:
+//   - Starter (0.70x), Basic (0.80x), Hardened (0.90x): lean early power (cannot brute-force late tech)
+//   - Blazing (1.00x): solid Tier 2 Nether baseline
+//   - Niotic (1.25x, Eternal Starlight gated), Spirited (1.50x), Nitro (1.85x, Enderscape gated): huge endgame surge!
+{
+  "general": {
+    "energy_per_fuel_tick": 100,
+    "energizing_energy_ratio": 1.0,
+    "energizing_range": 4,
+    "player_aerial_pearl": true,
+    "dimensional_binding_card": true,
+    "lens_of_ender": true
+  },
+  "generators": {
+    "furnators": {
+      "capacities": {
+        "starter": 100000,
+        "basic": 200000,
+        "hardened": 400000,
+        "blazing": 800000,
+        "niotic": 2000000,
+        "spirited": 5000000,
+        "nitro": 12000000
+      },
+      "transfer_rates": {
+        "starter": 200,
+        "basic": 600,
+        "hardened": 2000,
+        "blazing": 6000,
+        "niotic": 18000,
+        "spirited": 50000,
+        "nitro": 150000
+      },
+      "generation_rates": {
+        "starter": 55,
+        "basic": 160,
+        "hardened": 450,
+        "blazing": 1200,
+        "niotic": 3750,
+        "spirited": 10500,
+        "nitro": 33000
+      }
+    },
+    "magmators": {
+      "capacities": {
+        "starter": 100000,
+        "basic": 200000,
+        "hardened": 400000,
+        "blazing": 800000,
+        "niotic": 2000000,
+        "spirited": 5000000,
+        "nitro": 12000000
+      },
+      "transfer_rates": {
+        "starter": 200,
+        "basic": 600,
+        "hardened": 2000,
+        "blazing": 6000,
+        "niotic": 18000,
+        "spirited": 50000,
+        "nitro": 150000
+      },
+      "generation_rates": {
+        "starter": 50,
+        "basic": 140,
+        "hardened": 420,
+        "blazing": 1100,
+        "niotic": 3500,
+        "spirited": 9800,
+        "nitro": 30000
+      }
+    },
+    "thermo_generators": {
+      "capacities": {
+        "starter": 100000,
+        "basic": 200000,
+        "hardened": 400000,
+        "blazing": 800000,
+        "niotic": 2000000,
+        "spirited": 5000000,
+        "nitro": 12000000
+      },
+      "transfer_rates": {
+        "starter": 200,
+        "basic": 600,
+        "hardened": 2000,
+        "blazing": 6000,
+        "niotic": 18000,
+        "spirited": 50000,
+        "nitro": 150000
+      },
+      "generation_rates": {
+        "starter": 30,
+        "basic": 90,
+        "hardened": 280,
+        "blazing": 800,
+        "niotic": 2500,
+        "spirited": 7200,
+        "nitro": 22000
+      }
+    },
+    "solar_panels": {
+      "capacities": {
+        "starter": 100000,
+        "basic": 200000,
+        "hardened": 400000,
+        "blazing": 800000,
+        "niotic": 2000000,
+        "spirited": 5000000,
+        "nitro": 12000000
+      },
+      "transfer_rates": {
+        "starter": 100,
+        "basic": 300,
+        "hardened": 1000,
+        "blazing": 3000,
+        "niotic": 10000,
+        "spirited": 30000,
+        "nitro": 100000
+      },
+      "generation_rates": {
+        "starter": 15,
+        "basic": 45,
+        "hardened": 135,
+        "blazing": 400,
+        "niotic": 1250,
+        "spirited": 3800,
+        "nitro": 12000
+      }
+    },
+    "reactors": {
+      "capacities": {
+        "starter": 500000,
+        "basic": 1500000,
+        "hardened": 4000000,
+        "blazing": 10000000,
+        "niotic": 30000000,
+        "spirited": 75000000,
+        "nitro": 200000000
+      },
+      "transfer_rates": {
+        "starter": 1000,
+        "basic": 3500,
+        "hardened": 10000,
+        "blazing": 30000,
+        "niotic": 100000,
+        "spirited": 300000,
+        "nitro": 1000000
+      },
+      "generation_rates": {
+        "starter": 180,
+        "basic": 550,
+        "hardened": 1600,
+        "blazing": 4500,
+        "niotic": 16000,
+        "spirited": 48000,
+        "nitro": 160000
+      }
+    }
+  }
+}
