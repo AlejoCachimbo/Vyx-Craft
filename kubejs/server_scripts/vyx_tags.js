@@ -1,10 +1,50 @@
-// Vyx-Craft Tiered Domain Tags, Realm Tags, and Portal Activator Tags
+// Vyx-Craft Tiered Domain Tags, Boss Remembrance Tags, Realm Tags, and Portal Activator Tags
 // All item IDs verified against the installed NeoForge 1.21.1 mod jars.
 
 ServerEvents.tags('item', event => {
   // === Portal Activator Gate: Twilight Forest requires vyx:twilight_key ===
   event.removeAll('twilightforest:portal/activator')
   event.add('twilightforest:portal/activator', 'vyx:twilight_key')
+
+  // === BOSS REMEMBRANCE TAGS (Tiers 1-4) ===
+  // Any boss kill in a tier unlocks that tier's boss-gated progression without locking you to one encounter.
+  event.add('vyx:boss_t1', [
+    'mowziesmobs:wrought_helmet',
+    'mowziesmobs:ice_crystal',
+    'mowziesmobs:sol_visage',
+    'mobs_of_mythology:automaton_head',
+    'bosses_of_mass_destruction:void_thorn',
+    'graveyard:corruption',
+    'block_factorys_bosses:yeti_ice',
+    'twilightforest:lich_trophy',
+  ])
+  event.add('vyx:boss_t2', [
+    'twilightforest:hydra_trophy',
+    'aether:victory_medal',
+    'deep_aether:medal_of_honor',
+    'bosses_of_mass_destruction:blazing_eye',
+    'bosses_of_mass_destruction:obsidian_heart',
+    'aquamirae:abyssal_amethyst',
+    'block_factorys_bosses:underworld_arena_key',
+  ])
+  event.add('vyx:boss_t3', [
+    'iceandfire:fire_dragon_heart',
+    'iceandfire:ice_dragon_heart',
+    'iceandfire:lightning_dragon_heart',
+    'darkdoppelganger:shadow_orb',
+    'legendary_monsters:corrupted_soul',
+    'legendary_monsters:withered_horn',
+    'block_factorys_bosses:dragon_skull',
+    'bosses_of_mass_destruction:ancient_anima',
+    'minecraft:nether_star',
+  ])
+  event.add('vyx:boss_t4', [
+    'deeperdarker:heart_of_the_deep',
+    'cataclysm:ignitium_ingot',
+    'cataclysm:witherite_ingot',
+    'cataclysm:void_core',
+    'cataclysm:cursium_ingot',
+  ])
 
   // === TECH DOMAIN TAGS (any advanced Tech mod in the tier works) ===
   event.add('vyx:tech_t1', [
@@ -15,6 +55,7 @@ ServerEvents.tags('item', event => {
     'ae2:logic_processor',
     'immersive_aircraft:engine',
     'sophisticatedstorage:upgrade_base',
+    'mobs_of_mythology:gear',
   ])
   event.add('vyx:tech_t2', [
     'create:sturdy_sheet',
@@ -86,6 +127,8 @@ ServerEvents.tags('item', event => {
     'malum:arcane_spirit',
     'malum:hex_ash',
     'occultism:spirit_attuned_gem',
+    'graveyard:dark_iron_ingot',
+    'graveyard:corruption',
   ])
   event.add('vyx:dark_t2', [
     'evilcraft:dark_power_gem',
@@ -118,6 +161,7 @@ ServerEvents.tags('item', event => {
     'mowziesmobs:wrought_helmet',
     'born_in_chaos_v1:dark_metal_ingot',
     'born_in_chaos_v1:ethereal_spirit',
+    'mobs_of_mythology:bronze_ingot',
   ])
   event.add('vyx:bruiser_t2', [
     'silentgear:crimson_steel_ingot',
@@ -136,6 +180,7 @@ ServerEvents.tags('item', event => {
     'cataclysm:ancient_metal_ingot',
     'legendary_monsters:corrupted_soul',
     'legendary_monsters:withered_horn',
+    'darkdoppelganger:shadow_orb',
   ])
   event.add('vyx:bruiser_t4', [
     'cataclysm:ignitium_ingot',
@@ -169,6 +214,7 @@ ServerEvents.tags('item', event => {
     'twilightforest:ironwood_ingot',
     'twilightforest:steeleaf_ingot',
     'minecraft:blaze_rod',
+    'aether:zanite_gemstone',
   ])
   event.add('vyx:realm_t2', [
     'twilightforest:fiery_ingot',
@@ -176,6 +222,9 @@ ServerEvents.tags('item', event => {
     'aether:zanite_gemstone',
     'aether:enchanted_gravitite',
     'aether:victory_medal',
+    'deep_aether:skyjade',
+    'deep_aether:bio_crystal',
+    'deep_aether:medal_of_honor',
     'minecraft:netherite_scrap',
   ])
   event.add('vyx:realm_t3', [
@@ -203,7 +252,7 @@ ServerEvents.tags('item', event => {
   ])
 
   // === CONVERGENCE TIER CATALYST TAGS ===
-  // Accepts BOTH the crafted vyx:tier_X_catalyst OR direct advanced domain milestones
+  // Accepts BOTH the crafted/dropped vyx:tier_X_catalyst OR direct advanced domain milestones
   event.add('vyx:tier_1_catalyst', [
     'vyx:tier_1_catalyst',
     '#vyx:tech_t1',

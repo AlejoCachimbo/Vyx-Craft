@@ -1,16 +1,40 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/bettercombat/fallback_compatibility.json"
+hash = "f4407b4f46858cb47454e6f938364e9473c5837f3c1fae99c8809b65632afd65"
+
+[[files]]
+file = "config/fancymenu/assets/btn_hover.png"
+hash = "3ba152aa1d388e9bc5e2b3079ac6eb502696d0762f37174ed6c2c1323c89de27"
+
+[[files]]
+file = "config/fancymenu/assets/btn_normal.png"
+hash = "ec859947bc0515da498905a68d1c3153041da1a38443f89478bc6236de5cafbd"
+
+[[files]]
+file = "config/fancymenu/assets/vyx_bg.png"
+hash = "d188830162e4f9ebc0e4b44027db03e6f816dbe49c8d7ebc48cf028de89d5c58"
+
+[[files]]
+file = "config/fancymenu/assets/vyx_logo.png"
+hash = "0f02edc450de4173f95a0d6c293b77aae3fb7a21944920a3632e902c3ef01669"
+
+[[files]]
+file = "config/fancymenu/customization/title_screen_layout.txt"
+hash = "39b75a7f5972ac060a0b7f94cdf0674ff4d98b6ac5157097895d20c0502c0f96"
+
+[[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
 hash = "4f07a4db00554dafbee95a9b08afddaa00d13a23b79b2a752648e05116aa1787"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/00_boss_bounties.snbt"
-hash = "20fc30c0fb692b9129c9cff1dfb6bd1cd5b7843d4d52e92bbc3b35e193da3392"
+hash = "481b507d9e1108f61b8d236b781a53fc7654a352031aea12923f4b38ad219e3d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/00_main_campaign.snbt"
-hash = "6829c9c0bc7b73207f9da3d78965106254d707aa6c6a26765274bfb10013bf98"
+hash = "9bb71a20ced55832e65d916b37343cc480a7a79d2fd608ae7532826e6267c037"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/00_welcome.snbt"
@@ -73,8 +97,1064 @@ file = "config/iceandfire/iaf-common.json"
 hash = "deafd6246cdfba6e198d71531c3183cee4542b5b25577d3debd9b1dcf2cd3ea8"
 
 [[files]]
+file = "config/iris.properties"
+hash = "d6b5fda7adfe2827e022dfe4748937accf8b56b4a65bc7961f02d13a6f1260b1"
+
+[[files]]
 file = "config/paxi/datapack_load_order.json"
-hash = "989372891791deff564230ff21704ad678b8ac5c81b1698a376b586d09900fde"
+hash = "8cdef808de1d892e9d09093802c26081df2d01d62bd25236a5a2ce7aac1fcb29"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/aether/weapon_attributes/candy_cane_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/aether/weapon_attributes/cloud_staff.json"
+hash = "e51b78af06b3f11a8884cd7df0597fd1c9a1a6a9059c9aedab27d9451c2f196d"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/aether/weapon_attributes/flaming_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/aether/weapon_attributes/gravitite_axe.json"
+hash = "2241e8b9e0e95336f4ae0331fb693f599a208c6485361da1a4383fc531d716c5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/aether/weapon_attributes/gravitite_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/aether/weapon_attributes/hammer_of_kingbdogz.json"
+hash = "3732572d89b8a5d5259efdeaf9aa02e3f9f1d1bdad8970060c2db97eaf48c9c0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/aether/weapon_attributes/holy_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/aether/weapon_attributes/holystone_axe.json"
+hash = "2241e8b9e0e95336f4ae0331fb693f599a208c6485361da1a4383fc531d716c5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/aether/weapon_attributes/holystone_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/aether/weapon_attributes/lightning_knife.json"
+hash = "0ff2da61f0aaf8b94a5d2243a345998dc5b6501255d83b656df95708a6b6c850"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/aether/weapon_attributes/lightning_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/aether/weapon_attributes/nature_staff.json"
+hash = "e51b78af06b3f11a8884cd7df0597fd1c9a1a6a9059c9aedab27d9451c2f196d"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/aether/weapon_attributes/pig_slayer.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/aether/weapon_attributes/skyroot_axe.json"
+hash = "2241e8b9e0e95336f4ae0331fb693f599a208c6485361da1a4383fc531d716c5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/aether/weapon_attributes/skyroot_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/aether/weapon_attributes/valkyrie_axe.json"
+hash = "2241e8b9e0e95336f4ae0331fb693f599a208c6485361da1a4383fc531d716c5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/aether/weapon_attributes/valkyrie_lance.json"
+hash = "fa833e7a2309c254aeaf43e2573607c30086130fb16a0d572282de6f61112382"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/aether/weapon_attributes/vampire_blade.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/aether/weapon_attributes/zanite_axe.json"
+hash = "2241e8b9e0e95336f4ae0331fb693f599a208c6485361da1a4383fc531d716c5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/aether/weapon_attributes/zanite_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/aquamirae/weapon_attributes/tempest_trident.json"
+hash = "3380115a2a0b0a6dd59ba3fa560bbd1b970977e43f0845741af7fc83c84faa1a"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/ars_nouveau/weapon_attributes/wand.json"
+hash = "6d5a2c0e3412ee135b37098db49c0c5d1b1f6dadc7b9f01126dfc7532423fd37"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/block_factorys_bosses/weapon_attributes/anchor.json"
+hash = "6907bf5c68bd3e58f0fdc4758f8f1c070b155d813e8d742cd737534c037de9ca"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/block_factorys_bosses/weapon_attributes/ice_gauntlet.json"
+hash = "a5920a45f29970b1b9814bf79a047ff9c286729a1ce0faba4da6d6b532b7e8a9"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/block_factorys_bosses/weapon_attributes/kraken_trident.json"
+hash = "3380115a2a0b0a6dd59ba3fa560bbd1b970977e43f0845741af7fc83c84faa1a"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/block_factorys_bosses/weapon_attributes/sandworm_gauntlet.json"
+hash = "a5920a45f29970b1b9814bf79a047ff9c286729a1ce0faba4da6d6b532b7e8a9"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/born_in_chaos_v1/weapon_attributes/carrot_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/born_in_chaos_v1/weapon_attributes/nightmare_claw.json"
+hash = "be595dc8163735694694ec347fdc67674b081d4d1fb1ce9c2dfaf3d12614eaff"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/born_in_chaos_v1/weapon_attributes/nut_hammer.json"
+hash = "3732572d89b8a5d5259efdeaf9aa02e3f9f1d1bdad8970060c2db97eaf48c9c0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/born_in_chaos_v1/weapon_attributes/pumpkinstaffa.json"
+hash = "e51b78af06b3f11a8884cd7df0597fd1c9a1a6a9059c9aedab27d9451c2f196d"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/born_in_chaos_v1/weapon_attributes/sharpened_dark_metal_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/born_in_chaos_v1/weapon_attributes/spiritual_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/born_in_chaos_v1/weapon_attributes/staffof_blindness.json"
+hash = "e51b78af06b3f11a8884cd7df0597fd1c9a1a6a9059c9aedab27d9451c2f196d"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/born_in_chaos_v1/weapon_attributes/stop_hammer.json"
+hash = "3732572d89b8a5d5259efdeaf9aa02e3f9f1d1bdad8970060c2db97eaf48c9c0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/born_in_chaos_v1/weapon_attributes/sweet_axe.json"
+hash = "2241e8b9e0e95336f4ae0331fb693f599a208c6485361da1a4383fc531d716c5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/born_in_chaos_v1/weapon_attributes/sweet_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/born_in_chaos_v1/weapon_attributes/trident_hayfork.json"
+hash = "3380115a2a0b0a6dd59ba3fa560bbd1b970977e43f0845741af7fc83c84faa1a"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/bosses_of_mass_destruction/weapon_attributes/earthdive_spear.json"
+hash = "b8c91854160b5938f2d29b581e786cf84ca0490956df072f4d76957f5fde4cf5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/cataclysm/weapon_attributes/ancient_spear.json"
+hash = "b8c91854160b5938f2d29b581e786cf84ca0490956df072f4d76957f5fde4cf5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/cataclysm/weapon_attributes/black_steel_axe.json"
+hash = "2241e8b9e0e95336f4ae0331fb693f599a208c6485361da1a4383fc531d716c5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/cataclysm/weapon_attributes/black_steel_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/cataclysm/weapon_attributes/chitin_claw.json"
+hash = "be595dc8163735694694ec347fdc67674b081d4d1fb1ce9c2dfaf3d12614eaff"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/cataclysm/weapon_attributes/gauntlet_of_bulwark.json"
+hash = "a5920a45f29970b1b9814bf79a047ff9c286729a1ce0faba4da6d6b532b7e8a9"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/cataclysm/weapon_attributes/gauntlet_of_guard.json"
+hash = "a5920a45f29970b1b9814bf79a047ff9c286729a1ce0faba4da6d6b532b7e8a9"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/cataclysm/weapon_attributes/gauntlet_of_maelstrom.json"
+hash = "a5920a45f29970b1b9814bf79a047ff9c286729a1ce0faba4da6d6b532b7e8a9"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/cataclysm/weapon_attributes/meat_shredder.json"
+hash = "a76779ef67ff1f1efc154aac12d54d226736a4fca93bf1876b415bdda93b2da8"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/cataclysm/weapon_attributes/soul_render.json"
+hash = "0d3f342e3314fca09d28f4fc1716a3932a31e54784e75c6e07542aa4658effb3"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/cataclysm/weapon_attributes/the_annihilator.json"
+hash = "3732572d89b8a5d5259efdeaf9aa02e3f9f1d1bdad8970060c2db97eaf48c9c0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/cataclysm_spellbooks/weapon_attributes/amber_staff.json"
+hash = "e51b78af06b3f11a8884cd7df0597fd1c9a1a6a9059c9aedab27d9451c2f196d"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/cataclysm_spellbooks/weapon_attributes/bloom_stone_staff.json"
+hash = "e51b78af06b3f11a8884cd7df0597fd1c9a1a6a9059c9aedab27d9451c2f196d"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/cataclysm_spellbooks/weapon_attributes/coral_staff.json"
+hash = "e51b78af06b3f11a8884cd7df0597fd1c9a1a6a9059c9aedab27d9451c2f196d"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/cataclysm_spellbooks/weapon_attributes/gauntlet_of_gattling.json"
+hash = "a5920a45f29970b1b9814bf79a047ff9c286729a1ce0faba4da6d6b532b7e8a9"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/cataclysm_spellbooks/weapon_attributes/gauntlet_of_power.json"
+hash = "a5920a45f29970b1b9814bf79a047ff9c286729a1ce0faba4da6d6b532b7e8a9"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/cataclysm_spellbooks/weapon_attributes/murasama_blade.json"
+hash = "e9a8c6e4f895403ae31893460f9250597336e05f4f50686e4e6a97976535bdcd"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/cataclysm_spellbooks/weapon_attributes/void_staff.json"
+hash = "e51b78af06b3f11a8884cd7df0597fd1c9a1a6a9059c9aedab27d9451c2f196d"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/create/weapon_attributes/cardboard_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/deep_aether/weapon_attributes/blade_of_luck.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/deep_aether/weapon_attributes/skyjade_axe.json"
+hash = "2241e8b9e0e95336f4ae0331fb693f599a208c6485361da1a4383fc531d716c5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/deep_aether/weapon_attributes/skyjade_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/deep_aether/weapon_attributes/storm_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/deep_aether/weapon_attributes/stratus_axe.json"
+hash = "2241e8b9e0e95336f4ae0331fb693f599a208c6485361da1a4383fc531d716c5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/deep_aether/weapon_attributes/stratus_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/deeperdarker/weapon_attributes/resonarium_axe.json"
+hash = "2241e8b9e0e95336f4ae0331fb693f599a208c6485361da1a4383fc531d716c5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/deeperdarker/weapon_attributes/resonarium_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/deeperdarker/weapon_attributes/sonorous_staff.json"
+hash = "e51b78af06b3f11a8884cd7df0597fd1c9a1a6a9059c9aedab27d9451c2f196d"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/deeperdarker/weapon_attributes/warden_axe.json"
+hash = "2241e8b9e0e95336f4ae0331fb693f599a208c6485361da1a4383fc531d716c5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/deeperdarker/weapon_attributes/warden_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/draconicevolution/weapon_attributes/chaotic_axe.json"
+hash = "bc7e2ec1ae03db272a8c5e3215d93334bc5fc45f7b26f684e0ef7dd3e3cd2cec"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/draconicevolution/weapon_attributes/chaotic_staff.json"
+hash = "3732572d89b8a5d5259efdeaf9aa02e3f9f1d1bdad8970060c2db97eaf48c9c0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/draconicevolution/weapon_attributes/chaotic_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/draconicevolution/weapon_attributes/draconic_axe.json"
+hash = "bc7e2ec1ae03db272a8c5e3215d93334bc5fc45f7b26f684e0ef7dd3e3cd2cec"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/draconicevolution/weapon_attributes/draconic_staff.json"
+hash = "3732572d89b8a5d5259efdeaf9aa02e3f9f1d1bdad8970060c2db97eaf48c9c0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/draconicevolution/weapon_attributes/draconic_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/draconicevolution/weapon_attributes/wyvern_axe.json"
+hash = "2241e8b9e0e95336f4ae0331fb693f599a208c6485361da1a4383fc531d716c5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/draconicevolution/weapon_attributes/wyvern_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/eternal_starlight/weapon_attributes/amaramber_axe.json"
+hash = "2241e8b9e0e95336f4ae0331fb693f599a208c6485361da1a4383fc531d716c5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/eternal_starlight/weapon_attributes/amaramber_sickle.json"
+hash = "84f22bec7209f31094337a764e25211d4c551995f652978330352ce7ce951e50"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/eternal_starlight/weapon_attributes/amaramber_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/eternal_starlight/weapon_attributes/crescent_spear.json"
+hash = "b8c91854160b5938f2d29b581e786cf84ca0490956df072f4d76957f5fde4cf5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/eternal_starlight/weapon_attributes/dagger_of_hunger.json"
+hash = "0ff2da61f0aaf8b94a5d2243a345998dc5b6501255d83b656df95708a6b6c850"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/eternal_starlight/weapon_attributes/deepsilver_axe.json"
+hash = "2241e8b9e0e95336f4ae0331fb693f599a208c6485361da1a4383fc531d716c5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/eternal_starlight/weapon_attributes/deepsilver_sickle.json"
+hash = "84f22bec7209f31094337a764e25211d4c551995f652978330352ce7ce951e50"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/eternal_starlight/weapon_attributes/deepsilver_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/eternal_starlight/weapon_attributes/energy_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/eternal_starlight/weapon_attributes/flowglaze_axe.json"
+hash = "2241e8b9e0e95336f4ae0331fb693f599a208c6485361da1a4383fc531d716c5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/eternal_starlight/weapon_attributes/flowglaze_scythe.json"
+hash = "f794ba175acd94984fa9dc15f5666486e2db8a30ce5b5c5bc40f26e36b985c31"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/eternal_starlight/weapon_attributes/flowglaze_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/eternal_starlight/weapon_attributes/glacite_axe.json"
+hash = "2241e8b9e0e95336f4ae0331fb693f599a208c6485361da1a4383fc531d716c5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/eternal_starlight/weapon_attributes/glacite_scythe.json"
+hash = "f794ba175acd94984fa9dc15f5666486e2db8a30ce5b5c5bc40f26e36b985c31"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/eternal_starlight/weapon_attributes/glacite_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/eternal_starlight/weapon_attributes/golem_steel_greatsword.json"
+hash = "0d3f342e3314fca09d28f4fc1716a3932a31e54784e75c6e07542aa4658effb3"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/eternal_starlight/weapon_attributes/malarite_axe.json"
+hash = "2241e8b9e0e95336f4ae0331fb693f599a208c6485361da1a4383fc531d716c5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/eternal_starlight/weapon_attributes/malarite_sickle.json"
+hash = "84f22bec7209f31094337a764e25211d4c551995f652978330352ce7ce951e50"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/eternal_starlight/weapon_attributes/malarite_spear.json"
+hash = "b8c91854160b5938f2d29b581e786cf84ca0490956df072f4d76957f5fde4cf5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/eternal_starlight/weapon_attributes/malarite_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/eternal_starlight/weapon_attributes/petal_scythe.json"
+hash = "f794ba175acd94984fa9dc15f5666486e2db8a30ce5b5c5bc40f26e36b985c31"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/eternal_starlight/weapon_attributes/starfire_axe.json"
+hash = "2241e8b9e0e95336f4ae0331fb693f599a208c6485361da1a4383fc531d716c5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/eternal_starlight/weapon_attributes/starfire_hammer.json"
+hash = "3732572d89b8a5d5259efdeaf9aa02e3f9f1d1bdad8970060c2db97eaf48c9c0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/eternal_starlight/weapon_attributes/starfire_scythe.json"
+hash = "f794ba175acd94984fa9dc15f5666486e2db8a30ce5b5c5bc40f26e36b985c31"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/eternal_starlight/weapon_attributes/starfire_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/eternal_starlight/weapon_attributes/starlit_diamond_axe.json"
+hash = "2241e8b9e0e95336f4ae0331fb693f599a208c6485361da1a4383fc531d716c5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/eternal_starlight/weapon_attributes/starlit_diamond_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/eternal_starlight/weapon_attributes/tentacle_spike.json"
+hash = "b8c91854160b5938f2d29b581e786cf84ca0490956df072f4d76957f5fde4cf5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/eternal_starlight/weapon_attributes/unrealium_axe.json"
+hash = "2241e8b9e0e95336f4ae0331fb693f599a208c6485361da1a4383fc531d716c5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/eternal_starlight/weapon_attributes/unrealium_sickle.json"
+hash = "84f22bec7209f31094337a764e25211d4c551995f652978330352ce7ce951e50"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/eternal_starlight/weapon_attributes/unrealium_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/eternal_starlight/weapon_attributes/wand_of_teleportation.json"
+hash = "6d5a2c0e3412ee135b37098db49c0c5d1b1f6dadc7b9f01126dfc7532423fd37"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/evilcraft/weapon_attributes/mace_of_destruction.json"
+hash = "836ca2ab7f95088f3d1edac658921228f205c8e23e06acb35967ef5e40c69d3c"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/evilcraft/weapon_attributes/mace_of_distortion.json"
+hash = "836ca2ab7f95088f3d1edac658921228f205c8e23e06acb35967ef5e40c69d3c"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/evilcraft/weapon_attributes/necromancer_staff.json"
+hash = "e51b78af06b3f11a8884cd7df0597fd1c9a1a6a9059c9aedab27d9451c2f196d"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/evilcraft/weapon_attributes/spikey_claws.json"
+hash = "be595dc8163735694694ec347fdc67674b081d4d1fb1ce9c2dfaf3d12614eaff"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/evilcraft/weapon_attributes/vein_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/farmersdelight/weapon_attributes/diamond_knife.json"
+hash = "0ff2da61f0aaf8b94a5d2243a345998dc5b6501255d83b656df95708a6b6c850"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/farmersdelight/weapon_attributes/flint_knife.json"
+hash = "0ff2da61f0aaf8b94a5d2243a345998dc5b6501255d83b656df95708a6b6c850"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/farmersdelight/weapon_attributes/golden_knife.json"
+hash = "0ff2da61f0aaf8b94a5d2243a345998dc5b6501255d83b656df95708a6b6c850"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/farmersdelight/weapon_attributes/iron_knife.json"
+hash = "0ff2da61f0aaf8b94a5d2243a345998dc5b6501255d83b656df95708a6b6c850"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/farmersdelight/weapon_attributes/netherite_knife.json"
+hash = "0ff2da61f0aaf8b94a5d2243a345998dc5b6501255d83b656df95708a6b6c850"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/forbidden_arcanus/weapon_attributes/draco_arcanus_axe.json"
+hash = "2241e8b9e0e95336f4ae0331fb693f599a208c6485361da1a4383fc531d716c5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/forbidden_arcanus/weapon_attributes/draco_arcanus_scepter.json"
+hash = "e51b78af06b3f11a8884cd7df0597fd1c9a1a6a9059c9aedab27d9451c2f196d"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/forbidden_arcanus/weapon_attributes/draco_arcanus_staff.json"
+hash = "e51b78af06b3f11a8884cd7df0597fd1c9a1a6a9059c9aedab27d9451c2f196d"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/forbidden_arcanus/weapon_attributes/draco_arcanus_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/forbidden_arcanus/weapon_attributes/magic_wand.json"
+hash = "6d5a2c0e3412ee135b37098db49c0c5d1b1f6dadc7b9f01126dfc7532423fd37"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/graveyard/weapon_attributes/black_bone_staff.json"
+hash = "e51b78af06b3f11a8884cd7df0597fd1c9a1a6a9059c9aedab27d9451c2f196d"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/graveyard/weapon_attributes/cyan_bone_staff.json"
+hash = "e51b78af06b3f11a8884cd7df0597fd1c9a1a6a9059c9aedab27d9451c2f196d"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/graveyard/weapon_attributes/purple_bone_staff.json"
+hash = "e51b78af06b3f11a8884cd7df0597fd1c9a1a6a9059c9aedab27d9451c2f196d"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/graveyard/weapon_attributes/red_bone_staff.json"
+hash = "e51b78af06b3f11a8884cd7df0597fd1c9a1a6a9059c9aedab27d9451c2f196d"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/graveyard/weapon_attributes/white_bone_staff.json"
+hash = "e51b78af06b3f11a8884cd7df0597fd1c9a1a6a9059c9aedab27d9451c2f196d"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/iceandfire/weapon_attributes/cockatrice_scepter.json"
+hash = "e51b78af06b3f11a8884cd7df0597fd1c9a1a6a9059c9aedab27d9451c2f196d"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/iceandfire/weapon_attributes/copper_axe.json"
+hash = "2241e8b9e0e95336f4ae0331fb693f599a208c6485361da1a4383fc531d716c5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/iceandfire/weapon_attributes/copper_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/iceandfire/weapon_attributes/deathworm_gauntlet_red.json"
+hash = "a5920a45f29970b1b9814bf79a047ff9c286729a1ce0faba4da6d6b532b7e8a9"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/iceandfire/weapon_attributes/deathworm_gauntlet_white.json"
+hash = "a5920a45f29970b1b9814bf79a047ff9c286729a1ce0faba4da6d6b532b7e8a9"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/iceandfire/weapon_attributes/deathworm_gauntlet_yellow.json"
+hash = "a5920a45f29970b1b9814bf79a047ff9c286729a1ce0faba4da6d6b532b7e8a9"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/iceandfire/weapon_attributes/dragonsteel_fire_axe.json"
+hash = "2241e8b9e0e95336f4ae0331fb693f599a208c6485361da1a4383fc531d716c5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/iceandfire/weapon_attributes/dragonsteel_fire_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/iceandfire/weapon_attributes/dragonsteel_ice_axe.json"
+hash = "2241e8b9e0e95336f4ae0331fb693f599a208c6485361da1a4383fc531d716c5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/iceandfire/weapon_attributes/dragonsteel_ice_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/iceandfire/weapon_attributes/dragonsteel_lightning_axe.json"
+hash = "2241e8b9e0e95336f4ae0331fb693f599a208c6485361da1a4383fc531d716c5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/iceandfire/weapon_attributes/dragonsteel_lightning_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/iceandfire/weapon_attributes/dread_knight_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/iceandfire/weapon_attributes/dread_queen_staff.json"
+hash = "e51b78af06b3f11a8884cd7df0597fd1c9a1a6a9059c9aedab27d9451c2f196d"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/iceandfire/weapon_attributes/dread_queen_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/iceandfire/weapon_attributes/dread_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/iceandfire/weapon_attributes/ghost_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/iceandfire/weapon_attributes/hippogryph_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/iceandfire/weapon_attributes/lich_staff.json"
+hash = "e51b78af06b3f11a8884cd7df0597fd1c9a1a6a9059c9aedab27d9451c2f196d"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/iceandfire/weapon_attributes/pixie_wand.json"
+hash = "6d5a2c0e3412ee135b37098db49c0c5d1b1f6dadc7b9f01126dfc7532423fd37"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/iceandfire/weapon_attributes/silver_axe.json"
+hash = "2241e8b9e0e95336f4ae0331fb693f599a208c6485361da1a4383fc531d716c5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/iceandfire/weapon_attributes/silver_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/iceandfire/weapon_attributes/stymphalian_bird_dagger.json"
+hash = "0ff2da61f0aaf8b94a5d2243a345998dc5b6501255d83b656df95708a6b6c850"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/iceandfire/weapon_attributes/tide_trident.json"
+hash = "3380115a2a0b0a6dd59ba3fa560bbd1b970977e43f0845741af7fc83c84faa1a"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/iceandfire/weapon_attributes/troll_weapon_axe.json"
+hash = "2241e8b9e0e95336f4ae0331fb693f599a208c6485361da1a4383fc531d716c5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/iceandfire/weapon_attributes/troll_weapon_hammer.json"
+hash = "3732572d89b8a5d5259efdeaf9aa02e3f9f1d1bdad8970060c2db97eaf48c9c0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/irons_spellbooks/weapon_attributes/dev_staff.json"
+hash = "e51b78af06b3f11a8884cd7df0597fd1c9a1a6a9059c9aedab27d9451c2f196d"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/irons_spellbooks/weapon_attributes/hither_thither_wand.json"
+hash = "6d5a2c0e3412ee135b37098db49c0c5d1b1f6dadc7b9f01126dfc7532423fd37"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/irons_spellbooks/weapon_attributes/improved_blood_staff.json"
+hash = "e51b78af06b3f11a8884cd7df0597fd1c9a1a6a9059c9aedab27d9451c2f196d"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/irons_spellbooks/weapon_attributes/staff_of_the_nines.json"
+hash = "e51b78af06b3f11a8884cd7df0597fd1c9a1a6a9059c9aedab27d9451c2f196d"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/legendary_monsters/weapon_attributes/axe_of_lightning1.json"
+hash = "2241e8b9e0e95336f4ae0331fb693f599a208c6485361da1a4383fc531d716c5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/legendary_monsters/weapon_attributes/axe_of_lightning2.json"
+hash = "2241e8b9e0e95336f4ae0331fb693f599a208c6485361da1a4383fc531d716c5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/legendary_monsters/weapon_attributes/axe_of_lightning3.json"
+hash = "2241e8b9e0e95336f4ae0331fb693f599a208c6485361da1a4383fc531d716c5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/legendary_monsters/weapon_attributes/chorus_blade.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/legendary_monsters/weapon_attributes/chorus_blade1.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/legendary_monsters/weapon_attributes/chorus_blade2.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/legendary_monsters/weapon_attributes/dino_club1.json"
+hash = "3732572d89b8a5d5259efdeaf9aa02e3f9f1d1bdad8970060c2db97eaf48c9c0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/legendary_monsters/weapon_attributes/dino_club2.json"
+hash = "3732572d89b8a5d5259efdeaf9aa02e3f9f1d1bdad8970060c2db97eaf48c9c0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/legendary_monsters/weapon_attributes/ender_hammer.json"
+hash = "3732572d89b8a5d5259efdeaf9aa02e3f9f1d1bdad8970060c2db97eaf48c9c0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/legendary_monsters/weapon_attributes/enderitium_axe.json"
+hash = "2241e8b9e0e95336f4ae0331fb693f599a208c6485361da1a4383fc531d716c5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/legendary_monsters/weapon_attributes/enderitium_sickle.json"
+hash = "84f22bec7209f31094337a764e25211d4c551995f652978330352ce7ce951e50"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/legendary_monsters/weapon_attributes/enderitium_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/legendary_monsters/weapon_attributes/golden_halberd1.json"
+hash = "11815ef5e1d8d1e9caa424d9fbf3c5b33fa84795b16632d84bb8546e17c8e663"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/legendary_monsters/weapon_attributes/golden_halberd2.json"
+hash = "11815ef5e1d8d1e9caa424d9fbf3c5b33fa84795b16632d84bb8546e17c8e663"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/legendary_monsters/weapon_attributes/m_anchor1.json"
+hash = "6907bf5c68bd3e58f0fdc4758f8f1c070b155d813e8d742cd737534c037de9ca"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/legendary_monsters/weapon_attributes/m_anchor2.json"
+hash = "6907bf5c68bd3e58f0fdc4758f8f1c070b155d813e8d742cd737534c037de9ca"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/legendary_monsters/weapon_attributes/m_anchor3.json"
+hash = "6907bf5c68bd3e58f0fdc4758f8f1c070b155d813e8d742cd737534c037de9ca"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/legendary_monsters/weapon_attributes/mossy_hammer1.json"
+hash = "3732572d89b8a5d5259efdeaf9aa02e3f9f1d1bdad8970060c2db97eaf48c9c0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/legendary_monsters/weapon_attributes/mossy_hammer2.json"
+hash = "3732572d89b8a5d5259efdeaf9aa02e3f9f1d1bdad8970060c2db97eaf48c9c0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/legendary_monsters/weapon_attributes/mossy_hammer3.json"
+hash = "3732572d89b8a5d5259efdeaf9aa02e3f9f1d1bdad8970060c2db97eaf48c9c0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/legendary_monsters/weapon_attributes/mossy_hammer4.json"
+hash = "3732572d89b8a5d5259efdeaf9aa02e3f9f1d1bdad8970060c2db97eaf48c9c0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/legendary_monsters/weapon_attributes/mossy_hammer5.json"
+hash = "3732572d89b8a5d5259efdeaf9aa02e3f9f1d1bdad8970060c2db97eaf48c9c0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/legendary_monsters/weapon_attributes/reinforced_monstrous_anchor.json"
+hash = "6907bf5c68bd3e58f0fdc4758f8f1c070b155d813e8d742cd737534c037de9ca"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/legendary_monsters/weapon_attributes/resurrected_javelin.json"
+hash = "b8c91854160b5938f2d29b581e786cf84ca0490956df072f4d76957f5fde4cf5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/legendary_monsters/weapon_attributes/sharp_battle_axe.json"
+hash = "2241e8b9e0e95336f4ae0331fb693f599a208c6485361da1a4383fc531d716c5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/legendary_monsters/weapon_attributes/sharp_sai.json"
+hash = "0ff2da61f0aaf8b94a5d2243a345998dc5b6501255d83b656df95708a6b6c850"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/legendary_monsters/weapon_attributes/sickle_of_harvest.json"
+hash = "84f22bec7209f31094337a764e25211d4c551995f652978330352ce7ce951e50"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/legendary_monsters/weapon_attributes/somber_key_blade.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/legendary_monsters/weapon_attributes/soul_great_sword1.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/legendary_monsters/weapon_attributes/soul_great_sword2.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/legendary_monsters/weapon_attributes/soul_great_sword3.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/legendary_monsters/weapon_attributes/soul_great_sword4.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/legendary_monsters/weapon_attributes/soul_great_sword5.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/legendary_monsters/weapon_attributes/spiky_spear.json"
+hash = "b8c91854160b5938f2d29b581e786cf84ca0490956df072f4d76957f5fde4cf5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/legendary_monsters/weapon_attributes/void_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/legendary_monsters/weapon_attributes/wand_of_clouds1.json"
+hash = "6d5a2c0e3412ee135b37098db49c0c5d1b1f6dadc7b9f01126dfc7532423fd37"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/legendary_monsters/weapon_attributes/wand_of_clouds2.json"
+hash = "6d5a2c0e3412ee135b37098db49c0c5d1b1f6dadc7b9f01126dfc7532423fd37"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/legendary_monsters/weapon_attributes/withered_scythe1.json"
+hash = "f794ba175acd94984fa9dc15f5666486e2db8a30ce5b5c5bc40f26e36b985c31"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/legendary_monsters/weapon_attributes/withered_scythe2.json"
+hash = "f794ba175acd94984fa9dc15f5666486e2db8a30ce5b5c5bc40f26e36b985c31"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/malum/weapon_attributes/artificers_claw.json"
+hash = "be595dc8163735694694ec347fdc67674b081d4d1fb1ce9c2dfaf3d12614eaff"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/malum/weapon_attributes/crude_scythe.json"
+hash = "f794ba175acd94984fa9dc15f5666486e2db8a30ce5b5c5bc40f26e36b985c31"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/malum/weapon_attributes/soul_stained_steel_axe.json"
+hash = "2241e8b9e0e95336f4ae0331fb693f599a208c6485361da1a4383fc531d716c5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/malum/weapon_attributes/soul_stained_steel_knife.json"
+hash = "0ff2da61f0aaf8b94a5d2243a345998dc5b6501255d83b656df95708a6b6c850"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/malum/weapon_attributes/soul_stained_steel_scythe.json"
+hash = "f794ba175acd94984fa9dc15f5666486e2db8a30ce5b5c5bc40f26e36b985c31"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/malum/weapon_attributes/soul_stained_steel_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/malum/weapon_attributes/spellweaving_axe.json"
+hash = "2241e8b9e0e95336f4ae0331fb693f599a208c6485361da1a4383fc531d716c5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/malum/weapon_attributes/totemic_staff.json"
+hash = "e51b78af06b3f11a8884cd7df0597fd1c9a1a6a9059c9aedab27d9451c2f196d"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/mobs_of_mythology/weapon_attributes/kobold_spear.json"
+hash = "b8c91854160b5938f2d29b581e786cf84ca0490956df072f4d76957f5fde4cf5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/mowziesmobs/weapon_attributes/earthrend_gauntlet.json"
+hash = "a5920a45f29970b1b9814bf79a047ff9c286729a1ce0faba4da6d6b532b7e8a9"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/mowziesmobs/weapon_attributes/naga_fang_dagger.json"
+hash = "0ff2da61f0aaf8b94a5d2243a345998dc5b6501255d83b656df95708a6b6c850"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/mowziesmobs/weapon_attributes/sculptor_staff.json"
+hash = "e51b78af06b3f11a8884cd7df0597fd1c9a1a6a9059c9aedab27d9451c2f196d"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/mowziesmobs/weapon_attributes/spear.json"
+hash = "b8c91854160b5938f2d29b581e786cf84ca0490956df072f4d76957f5fde4cf5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/mowziesmobs/weapon_attributes/wrought_axe.json"
+hash = "bc7e2ec1ae03db272a8c5e3215d93334bc5fc45f7b26f684e0ef7dd3e3cd2cec"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/occultism/weapon_attributes/butcher_knife.json"
+hash = "0ff2da61f0aaf8b94a5d2243a345998dc5b6501255d83b656df95708a6b6c850"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/occultism/weapon_attributes/iesnium_butcher_knife.json"
+hash = "0ff2da61f0aaf8b94a5d2243a345998dc5b6501255d83b656df95708a6b6c850"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/occultism/weapon_attributes/true_sight_staff.json"
+hash = "e51b78af06b3f11a8884cd7df0597fd1c9a1a6a9059c9aedab27d9451c2f196d"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/oritech/weapon_attributes/chainsaw.json"
+hash = "a76779ef67ff1f1efc154aac12d54d226736a4fca93bf1876b415bdda93b2da8"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/oritech/weapon_attributes/electric_mace.json"
+hash = "836ca2ab7f95088f3d1edac658921228f205c8e23e06acb35967ef5e40c69d3c"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/oritech/weapon_attributes/promethium_axe.json"
+hash = "bc7e2ec1ae03db272a8c5e3215d93334bc5fc45f7b26f684e0ef7dd3e3cd2cec"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/relics/weapon_attributes/chorus_staff.json"
+hash = "e51b78af06b3f11a8884cd7df0597fd1c9a1a6a9059c9aedab27d9451c2f196d"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/silentgear/weapon_attributes/crude_hammer.json"
+hash = "3732572d89b8a5d5259efdeaf9aa02e3f9f1d1bdad8970060c2db97eaf48c9c0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/silentgear/weapon_attributes/crude_knife.json"
+hash = "0ff2da61f0aaf8b94a5d2243a345998dc5b6501255d83b656df95708a6b6c850"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/silentgear/weapon_attributes/mattock.json"
+hash = "a76779ef67ff1f1efc154aac12d54d226736a4fca93bf1876b415bdda93b2da8"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/silentgear/weapon_attributes/prospector_hammer.json"
+hash = "3732572d89b8a5d5259efdeaf9aa02e3f9f1d1bdad8970060c2db97eaf48c9c0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/silentgear/weapon_attributes/saw.json"
+hash = "2241e8b9e0e95336f4ae0331fb693f599a208c6485361da1a4383fc531d716c5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/simplyswords/weapon_attributes/diamond_scythe.json"
+hash = "f794ba175acd94984fa9dc15f5666486e2db8a30ce5b5c5bc40f26e36b985c31"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/simplyswords/weapon_attributes/gold_scythe.json"
+hash = "f794ba175acd94984fa9dc15f5666486e2db8a30ce5b5c5bc40f26e36b985c31"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/simplyswords/weapon_attributes/iron_scythe.json"
+hash = "f794ba175acd94984fa9dc15f5666486e2db8a30ce5b5c5bc40f26e36b985c31"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/simplyswords/weapon_attributes/netherite_scythe.json"
+hash = "f794ba175acd94984fa9dc15f5666486e2db8a30ce5b5c5bc40f26e36b985c31"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/simplyswords/weapon_attributes/runic_scythe.json"
+hash = "f794ba175acd94984fa9dc15f5666486e2db8a30ce5b5c5bc40f26e36b985c31"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/stellaris/weapon_attributes/steel_axe.json"
+hash = "2241e8b9e0e95336f4ae0331fb693f599a208c6485361da1a4383fc531d716c5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/stellaris/weapon_attributes/steel_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/thaumaturge/weapon_attributes/crimson_blade.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/thaumaturge/weapon_attributes/elemental_axe.json"
+hash = "2241e8b9e0e95336f4ae0331fb693f599a208c6485361da1a4383fc531d716c5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/thaumaturge/weapon_attributes/elemental_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/thaumaturge/weapon_attributes/pech_wand.json"
+hash = "6d5a2c0e3412ee135b37098db49c0c5d1b1f6dadc7b9f01126dfc7532423fd37"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/thaumaturge/weapon_attributes/primal_crusher.json"
+hash = "3732572d89b8a5d5259efdeaf9aa02e3f9f1d1bdad8970060c2db97eaf48c9c0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/thaumaturge/weapon_attributes/thaumium_axe.json"
+hash = "2241e8b9e0e95336f4ae0331fb693f599a208c6485361da1a4383fc531d716c5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/thaumaturge/weapon_attributes/thaumium_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/thaumaturge/weapon_attributes/void_axe.json"
+hash = "2241e8b9e0e95336f4ae0331fb693f599a208c6485361da1a4383fc531d716c5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/thaumaturge/weapon_attributes/void_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/thaumaturge/weapon_attributes/wand.json"
+hash = "6d5a2c0e3412ee135b37098db49c0c5d1b1f6dadc7b9f01126dfc7532423fd37"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/thaumaturge/weapon_attributes/wand_rod_blaze.json"
+hash = "6d5a2c0e3412ee135b37098db49c0c5d1b1f6dadc7b9f01126dfc7532423fd37"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/thaumaturge/weapon_attributes/wand_rod_ice.json"
+hash = "6d5a2c0e3412ee135b37098db49c0c5d1b1f6dadc7b9f01126dfc7532423fd37"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/thaumaturge/weapon_attributes/wand_rod_obsidian.json"
+hash = "6d5a2c0e3412ee135b37098db49c0c5d1b1f6dadc7b9f01126dfc7532423fd37"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/thaumaturge/weapon_attributes/wand_rod_quartz.json"
+hash = "6d5a2c0e3412ee135b37098db49c0c5d1b1f6dadc7b9f01126dfc7532423fd37"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/thaumaturge/weapon_attributes/wand_rod_reed.json"
+hash = "6d5a2c0e3412ee135b37098db49c0c5d1b1f6dadc7b9f01126dfc7532423fd37"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/twilightforest/weapon_attributes/fiery_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/twilightforest/weapon_attributes/giant_sword.json"
+hash = "0d3f342e3314fca09d28f4fc1716a3932a31e54784e75c6e07542aa4658effb3"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/twilightforest/weapon_attributes/glass_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/twilightforest/weapon_attributes/ice_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/twilightforest/weapon_attributes/ironwood_axe.json"
+hash = "2241e8b9e0e95336f4ae0331fb693f599a208c6485361da1a4383fc531d716c5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/twilightforest/weapon_attributes/ironwood_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/twilightforest/weapon_attributes/knightmetal_axe.json"
+hash = "2241e8b9e0e95336f4ae0331fb693f599a208c6485361da1a4383fc531d716c5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/twilightforest/weapon_attributes/knightmetal_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/twilightforest/weapon_attributes/steeleaf_axe.json"
+hash = "2241e8b9e0e95336f4ae0331fb693f599a208c6485361da1a4383fc531d716c5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/twilightforest/weapon_attributes/steeleaf_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/undergarden/weapon_attributes/forgotten_axe.json"
+hash = "2241e8b9e0e95336f4ae0331fb693f599a208c6485361da1a4383fc531d716c5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/undergarden/weapon_attributes/forgotten_battleaxe.json"
+hash = "bc7e2ec1ae03db272a8c5e3215d93334bc5fc45f7b26f684e0ef7dd3e3cd2cec"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/undergarden/weapon_attributes/forgotten_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/undergarden/weapon_attributes/froststeel_axe.json"
+hash = "2241e8b9e0e95336f4ae0331fb693f599a208c6485361da1a4383fc531d716c5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/undergarden/weapon_attributes/froststeel_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/undergarden/weapon_attributes/spear.json"
+hash = "b8c91854160b5938f2d29b581e786cf84ca0490956df072f4d76957f5fde4cf5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/undergarden/weapon_attributes/utherium_axe.json"
+hash = "2241e8b9e0e95336f4ae0331fb693f599a208c6485361da1a4383fc531d716c5"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/data/undergarden/weapon_attributes/utherium_sword.json"
+hash = "1884cbfaa2ce24d99ec6b17eb2b65e3b3ad9b71b1cc8125785444f4b2defcdc0"
+
+[[files]]
+file = "config/paxi/datapacks/vyx_better_combat/pack.mcmeta"
+hash = "82f2db95363145a3c0c6dc3595d04a90dccf9bce304159b3dd539921bdd1e564"
 
 [[files]]
 file = "config/paxi/datapacks/vyx_progression/pack.mcmeta"
@@ -109,20 +1189,32 @@ file = "kubejs/server_scripts/vyx_base_protection.js"
 hash = "ab4f48fe619f9015c2a348be937a1b36c4b35de45a4d3baabd2d0b61d268b3b4"
 
 [[files]]
+file = "kubejs/server_scripts/vyx_boss_scaling.js"
+hash = "377e71151b14aa973c8654b0a77df31a24512602a7c25fa064cddd03dd2ae0e3"
+
+[[files]]
 file = "kubejs/server_scripts/vyx_dimension_gates.js"
-hash = "3ff31c38b9898714b779498d0613449c17a76561f08383a17aaa2f77a1b8803a"
+hash = "b26b36ac6541c5315bfce55f4db2b8158043787eaa7682022283eef39a75c7e9"
+
+[[files]]
+file = "kubejs/server_scripts/vyx_intertwined_recipes.js"
+hash = "e3ef7cc103c0bdb92852640cea3b997e2009b15417fc4e37820eb7e7ce79d74d"
+
+[[files]]
+file = "kubejs/server_scripts/vyx_loot_tables.js"
+hash = "6e1ea9986c8f93495d74063fa3340d9e287189dc3f95a88166fb3ce255547aae"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_remembrances.js"
-hash = "b0d1db01bec449bb7ab11b1ebada48031883ae08af98d222a72d93a529b9466b"
+hash = "830bd12495f6085fb734ea1af6651d27abc13ff39d5da7b51533df4b8cd795d4"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_synergies.js"
-hash = "b6b4c571df8878e4ecaa9b2650f70710031f612257cc27ee8dff6e0daae8ef6c"
+hash = "37090df62a03affcca210cac0c3246d197489ffef696e5f8bfb44446edafd8db"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_tags.js"
-hash = "b2236e91a7958e5838b5a2abbcf6b025520af8f853552a9f4e71311ec919b0d7"
+hash = "a1ab716e0bbb8425e90bb1a8710a20ce5718b683cb4a54a08e81fe9f88146cb6"
 
 [[files]]
 file = "kubejs/startup_scripts/vyx_items.js"
@@ -279,6 +1371,16 @@ hash = "4a7d85fc2f67432dad21dd3b316a557ff73d1b4992a54cc1e0877d2ae0c8207a"
 metafile = true
 
 [[files]]
+file = "mods/bosses-of-mass-destruction-forge.pw.toml"
+hash = "74143850a12b0f9daf3ef2c503e61141319f3715a48a2fde53bc31b3c9719788"
+metafile = true
+
+[[files]]
+file = "mods/bossesrise.pw.toml"
+hash = "d20e603af6e9156021a1b8db31edd187a089b2b21cd7f70fa7eb7507bf81dbf9"
+metafile = true
+
+[[files]]
 file = "mods/brandons-core.pw.toml"
 hash = "e86ba611faf7caeed1ea1191e17d6f396e9467a055facf94ab106ef87c24b305"
 metafile = true
@@ -296,6 +1398,11 @@ metafile = true
 [[files]]
 file = "mods/cc-tweaked.pw.toml"
 hash = "4994aea04371402e19cfed72af81bb9ceb6d180b507df0408a7abf0764f53d15"
+metafile = true
+
+[[files]]
+file = "mods/cerbons-api.pw.toml"
+hash = "479dab388743fb59d3399d2d87a0a7dc0819a4184b74f734fa9cc1eecdd6f6f6"
 metafile = true
 
 [[files]]
@@ -374,6 +1481,16 @@ hash = "c17d55e47642ea221fc517978d21b82b164cab30ef8f6a13439dc8690f229b38"
 metafile = true
 
 [[files]]
+file = "mods/dark-doppelganger.pw.toml"
+hash = "889550f7ad859134158d39e2c21a2240aef67b6f32f7514be91b6611a3ff3acb"
+metafile = true
+
+[[files]]
+file = "mods/deep-aether.pw.toml"
+hash = "e3211d7d54a7203a183ed3b453be5dd52d27f389dbef26dd7e769f20e1dea81f"
+metafile = true
+
+[[files]]
 file = "mods/deeperdarker.pw.toml"
 hash = "a9ecc4476d26e707189e9f988c19f22961c33dfd5e5b4db1dfd6f87c6a81c545"
 metafile = true
@@ -449,6 +1566,11 @@ hash = "66c06c1178f86060a18612e21e24ff201528f3e6dc1fa2161bd4959d35b2a69e"
 metafile = true
 
 [[files]]
+file = "mods/enhanced-boss-bars-mod.pw.toml"
+hash = "7cfeb8bfb620c6cf5597e584c3639981e180334bba91ddb285022d04f11a3c45"
+metafile = true
+
+[[files]]
 file = "mods/entityculling.pw.toml"
 hash = "d1e078300372d05e18f8e3e08b1a6cfa89f6b318a0001b2ac0025964688844c2"
 metafile = true
@@ -481,6 +1603,11 @@ metafile = true
 [[files]]
 file = "mods/fallingtree.pw.toml"
 hash = "7d61ad815f97afb27f7e97475e80376aa19fecf25a1b04a500a4c3a6e5055973"
+metafile = true
+
+[[files]]
+file = "mods/fancymenu.pw.toml"
+hash = "7572347e294b9674d207995e0fbec16f84e01ab80fc1988ceb2332c58b292dac"
 metafile = true
 
 [[files]]
@@ -649,6 +1776,11 @@ hash = "a3d803079f7cba47f9d6bf728198f2c335a13938ef50bbdaa3f7ae2457bef58d"
 metafile = true
 
 [[files]]
+file = "mods/konkrete.pw.toml"
+hash = "5707b722541648df013644f3b4d50083c77965d536f219df9fac5026f6103777"
+metafile = true
+
+[[files]]
 file = "mods/kotlin-for-forge.pw.toml"
 hash = "72e9372cfead0a5d2578da09c2a5d0611a1533251a460545c57bdc89cb5f45bc"
 metafile = true
@@ -714,6 +1846,11 @@ hash = "8590e77951c4fb7c1ac4a52f8e1e0fa0103518b8c64ef3ae55ae654bfd6d2594"
 metafile = true
 
 [[files]]
+file = "mods/lootjs.pw.toml"
+hash = "e42581d8eb65aa947dcbe6edb71b2082e84f31936b01f131758395d88dabc919"
+metafile = true
+
+[[files]]
 file = "mods/lootr.pw.toml"
 hash = "3007a93d57ed086b0b9edb4e486afd00f35113cb06fda44fea6724afc6074b8c"
 metafile = true
@@ -729,6 +1866,11 @@ hash = "cb3339242a641dcc82c446ac5ea5da84d6f40f023cea5da617044d3f3f2ab9a5"
 metafile = true
 
 [[files]]
+file = "mods/melody.pw.toml"
+hash = "9dff522b00f5269538d0351536f34b22384996de30be454ef1369f1b1e5c1aeb"
+metafile = true
+
+[[files]]
 file = "mods/mezzconfig.pw.toml"
 hash = "300d0f4c19cf41ec5e95c5b9c8f71b07721bdb4cd0375201a037755ddecd7113"
 metafile = true
@@ -736,6 +1878,11 @@ metafile = true
 [[files]]
 file = "mods/minecolonies.pw.toml"
 hash = "2c7cc7755b736ccd753f3fb7c2bb36b5b865f7b54a0d64c0d52e57a1715342af"
+metafile = true
+
+[[files]]
+file = "mods/mobs-of-mythology.pw.toml"
+hash = "50cd603d30350db9126baf45151ce068c04cc183c66eb5e3479194829b35bb0a"
 metafile = true
 
 [[files]]
@@ -984,6 +2131,11 @@ hash = "2a116c1b47f5c4122701176acf588bf4818b04640121da6f069ed0428e798029"
 metafile = true
 
 [[files]]
+file = "mods/terrablender.pw.toml"
+hash = "15962183bec2468058c70e87aa32e902a08489b0f86741088cdc9aa958ba4931"
+metafile = true
+
+[[files]]
 file = "mods/terralith.pw.toml"
 hash = "81c5c05f9ed4c07b9f027ff6c421939bb04e476075091f135d34aaa05af1f950"
 metafile = true
@@ -996,6 +2148,11 @@ metafile = true
 [[files]]
 file = "mods/thaumaturge.pw.toml"
 hash = "3a0ee81efd2c5b5ab27045ed3ea9bcca5ae2f7afd8bcbc9468dc5f7a11153377"
+metafile = true
+
+[[files]]
+file = "mods/the-graveyard-fabric.pw.toml"
+hash = "dc2c6aee92eeeac4527b10dd8ecb7f3f6332f0c08c6603ca523e7e8a6a961448"
 metafile = true
 
 [[files]]
@@ -1044,6 +2201,11 @@ hash = "f05197caaa06d6cf3807ae2d81928c4f5eff1336597b863207c6320ab7f2e4b0"
 metafile = true
 
 [[files]]
+file = "mods/villagerstradingplus.pw.toml"
+hash = "a15e0c1dbfe367ca9997c3464024960f2d38010d227aed65c33dc874c2b3e2d8"
+metafile = true
+
+[[files]]
 file = "mods/waystones.pw.toml"
 hash = "13cf7527bae1c7fee5228544367577fb7fc56cb85d2e02dd0d2afc30857e91f7"
 metafile = true
@@ -1056,6 +2218,11 @@ metafile = true
 [[files]]
 file = "mods/when-dungeons-arise.pw.toml"
 hash = "485906ff55a5d6ad06070abb80663d6adadc3e4b32f8b52240d8596e7aaef9fa"
+metafile = true
+
+[[files]]
+file = "mods/wither-reincarnated.pw.toml"
+hash = "4c763ea5adfeb8f39d057c499ae5ace236c2e3691e2f48a38461aaf73983ea53"
 metafile = true
 
 [[files]]
@@ -1121,4 +2288,13 @@ metafile = true
 [[files]]
 file = "mods/yungs-extras.pw.toml"
 hash = "cfb7ce4c2b00cedd2e61f7d345b824d6bcc1471021668d2319ee2e4079108639"
+metafile = true
+
+[[files]]
+file = "shaderpacks/ComplementaryUnbound_r5.10.1.zip.txt"
+hash = "2d568131d057bccca09b9f4c0d1ca2ee89aad02a8a959bc84572001c4e2c25e6"
+
+[[files]]
+file = "shaderpacks/complementary-unbound.pw.toml"
+hash = "9367acc0c715d432bc3b99329cddf1f576046b4787679e5c9fcad99614585c5c"
 metafile = true

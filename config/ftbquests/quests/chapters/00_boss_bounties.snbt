@@ -10,8 +10,9 @@
 	quests: [
 		{
 			description: [
-				"Not every foe you find on Day 1 is meant to die on Day 1! Mark lethal lairs with Waystones or Map waypoints and return when geared."
-				"Defeating bosses unlocks optional Prestige Remembrance recipes in EMI (4x Sigils, 8x Relic XP, 3x Dragon Heart overclocks, 2x Godforged Pearls, and 2x Wyvern Cores)."
+				"Every major boss in Vyx-Craft is scaled by Danger Tier (T1 1.20x HP -> T5 2.10x HP) and drops guaranteed Tier Catalysts, Apotheosis upgrades, Relic XP, Runic Tablets & Spell Ink!"
+				"Any boss kill in a tier satisfies that tier's #vyx:boss_t* progression gate — hunt the bosses you enjoy most."
+				"Check EMI for 20+ Prestige Remembrance recipes using boss trophies!"
 			]
 			icon: { id: "apotheosis:sigil_of_socketing" }
 			id: "465A21F857A49BE7"
@@ -23,23 +24,23 @@
 				}
 			]
 			shape: "hexagon"
-			subtitle: "Lethal bosses lurk from Day 1 — mark them and return stronger!"
+			size: 1.3d
+			subtitle: "26+ Scaled Bosses Across 5 Danger Tiers — Mark Lairs & Return Stronger!"
 			tasks: [
 				{
 					id: "1E96944A2594D346"
-					title: "Elden Ring-Style World Threats"
+					title: "Elden Ring-Style Scaled Boss Board"
 					type: "checkmark"
 				}
 			]
-			title: "Elden Ring-Style World Threats"
-			x: -6.0d
+			title: "Elden Ring-Style Scaled Boss Board"
+			x: -6.5d
 			y: 0.0d
 		}
 		{
 			dependencies: ["465A21F857A49BE7"]
 			description: [
-				"Lurks in underground stone chambers (Mowzie's Mobs). Hit its back after vertical slams!"
-				"Remembrance Unlock: Crafts 4x Apotheosis Sigils of Socketing."
+				"Strike its back after vertical axe slams! Remembrance: 4x Apotheosis Sigils of Socketing."
 			]
 			icon: { id: "mowziesmobs:wrought_helmet" }
 			id: "4C68071F1E3E25E9"
@@ -56,7 +57,7 @@
 				}
 			]
 			shape: "diamond"
-			subtitle: "Overworld Underground · Danger: Tier 1-2"
+			subtitle: "Underground Chambers (Mowzie's) · 1.20x HP"
 			tasks: [
 				{
 					id: "4FE4DE3DD4338AB5"
@@ -64,47 +65,95 @@
 					type: "item"
 				}
 			]
-			title: "Hunt: Ferrous Wroughtnaut"
-			x: -3.5d
-			y: -2.5d
+			title: "T1 Hunt: Ferrous Wroughtnaut"
+			x: -4.0d
+			y: -3.5d
 		}
 		{
 			dependencies: ["465A21F857A49BE7"]
 			description: [
-				"A sleeping tundra beast guarding its Ice Crystal (Mowzie's Mobs)."
-				"Remembrance Unlock: Crafts 8x Relic Experience Bottles."
+				"Mechanical colossus guarding Bronze & Gears. Remembrance: 3x Create Precision Mechanisms & Oritech Core 2 gate!"
 			]
-			icon: { id: "mowziesmobs:ice_crystal" }
-			id: "46CAD850A0061332"
+			icon: { id: "mobs_of_mythology:automaton_head" }
+			id: "24F2D57B4F0098B2"
 			rewards: [
 				{
-					id: "49D47DA3F21D5A99"
+					id: "1C5A2234B6CC4B0D"
 					type: "xp"
 					xp: 250
 				}
-				{
-					id: "2C2CFE5BF3588152"
-					item: { count: 1, id: "relics:relic_experience_bottle" }
-					type: "item"
-				}
 			]
 			shape: "diamond"
-			subtitle: "Snowy Biomes · Danger: Tier 1-2"
+			subtitle: "Overworld Ruins (Mobs of Mythology) · 1.20x HP"
 			tasks: [
 				{
-					id: "18AF201C74A93A7E"
-					item: { count: 1, id: "mowziesmobs:ice_crystal" }
+					id: "3AD57A0CE0BE449C"
+					item: { count: 1, id: "mobs_of_mythology:automaton_head" }
 					type: "item"
 				}
 			]
-			title: "Hunt: Frostmaw"
-			x: -3.5d
-			y: -0.8d
+			title: "T1 Hunt: Bronze Automaton"
+			x: -4.0d
+			y: -2.1d
 		}
 		{
 			dependencies: ["465A21F857A49BE7"]
 			description: [
-				"Defeat the Sunbird in savanna groves to claim the Sol Visage."
+				"Follow Void Lilies underground to fight the subterranean Void Blossom! Remembrance: 4x Ars Source Gem Blocks."
+			]
+			icon: { id: "bosses_of_mass_destruction:void_thorn" }
+			id: "35E92CA1E359A382"
+			rewards: [
+				{
+					id: "33DEB738517816C2"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "diamond"
+			subtitle: "Deep Overworld Caves (BOMD) · 1.20x HP"
+			tasks: [
+				{
+					id: "19EEB11A44C7F212"
+					item: { count: 1, id: "bosses_of_mass_destruction:void_thorn" }
+					type: "item"
+				}
+			]
+			title: "T1 Hunt: Void Blossom"
+			x: -4.0d
+			y: -0.7d
+		}
+		{
+			dependencies: ["465A21F857A49BE7"]
+			description: [
+				"Hunt Bosses' Rise's wandering Yeti or Pirate Captain! Remembrance: 4x Silent Gear Crimson Steel."
+			]
+			icon: { id: "block_factorys_bosses:yeti_ice" }
+			id: "1D694AEA7E22B0FA"
+			rewards: [
+				{
+					id: "60B5A2211D5A8B7E"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "diamond"
+			subtitle: "Tundra / Seas (Bosses' Rise) · 1.20x HP"
+			tasks: [
+				{
+					id: "55581228F049F07C"
+					item: { count: 1, id: "block_factorys_bosses:yeti_ice" }
+					type: "item"
+				}
+			]
+			title: "T1 Hunt: Yeti & Pirate Captain"
+			x: -4.0d
+			y: 0.7d
+		}
+		{
+			dependencies: ["465A21F857A49BE7"]
+			description: [
+				"Defeat the Sunbird to claim the Sol Visage and satisfy #vyx:boss_t1."
 			]
 			icon: { id: "mowziesmobs:sol_visage" }
 			id: "35B60D715032FF35"
@@ -116,7 +165,7 @@
 				}
 			]
 			shape: "diamond"
-			subtitle: "Savanna Groves · Danger: Tier 1-2"
+			subtitle: "Savanna Groves (Mowzie's) · 1.20x HP"
 			tasks: [
 				{
 					id: "35897B10464F6CEC"
@@ -124,14 +173,14 @@
 					type: "item"
 				}
 			]
-			title: "Hunt: Umvuthi the Sunbird"
-			x: -3.5d
-			y: 0.8d
+			title: "T1 Hunt: Umvuthi the Sunbird"
+			x: -4.0d
+			y: 2.1d
 		}
 		{
 			dependencies: ["465A21F857A49BE7"]
 			description: [
-				"Survive Nightmare Stalkers and Missioners to harvest Dark Metal & Ethereal Spirits."
+				"Survive Nightmare Stalkers and Missioners for Dark Metal & Ethereal Spirits."
 			]
 			icon: { id: "born_in_chaos_v1:dark_metal_ingot" }
 			id: "4C13069CCC99ED45"
@@ -143,7 +192,7 @@
 				}
 			]
 			shape: "diamond"
-			subtitle: "Overworld Nights · Danger: Tier 1-2"
+			subtitle: "Overworld Nights · Dark Metal & Spirits"
 			tasks: [
 				{
 					id: "16C55EBFD9A5A601"
@@ -151,15 +200,95 @@
 					type: "item"
 				}
 			]
-			title: "Nightmare Hunt: Born in Chaos"
-			x: -3.5d
-			y: 2.5d
+			title: "T1 Hunt: Born in Chaos Nightmares"
+			x: -4.0d
+			y: 3.5d
 		}
 		{
 			dependencies: ["465A21F857A49BE7"]
 			description: [
-				"Sound the Shell Horn in an Aquamirae Ship Graveyard to summon Captain Cornelia."
-				"Remembrance Unlock: Crafts 2x Apothic Seashelves."
+				"Summon The Graveyard's Lich with the 3 Bone Staff pieces & Blood Vial! Core for EvilCraft Dark Power Gems & 4x Soul-Stained Steel."
+			]
+			icon: { id: "graveyard:corruption" }
+			id: "68FCEB7CB60F6A4A"
+			rewards: [
+				{
+					id: "3B4A840A31C53CB6"
+					type: "xp"
+					xp: 350
+				}
+			]
+			shape: "diamond"
+			subtitle: "The Graveyard Lich Prison · 1.35x HP"
+			tasks: [
+				{
+					id: "264F12604271A65E"
+					item: { count: 1, id: "graveyard:corruption" }
+					type: "item"
+				}
+			]
+			title: "T2 Hunt: Corrupted Champion (Lich)"
+			x: -1.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["465A21F857A49BE7"]
+			description: [
+				"Follow Soul Stars to a Night Lich Tower! Drops Ancient Anima (Remembrance: 4x Iron's Legendary Ink)."
+			]
+			icon: { id: "bosses_of_mass_destruction:ancient_anima" }
+			id: "2A94B52B8901F9DC"
+			rewards: [
+				{
+					id: "375F74B752DF338D"
+					type: "xp"
+					xp: 400
+				}
+			]
+			shape: "diamond"
+			subtitle: "Cold Towers (BOMD) · 1.35x HP"
+			tasks: [
+				{
+					id: "13CD3D2706FDD5D7"
+					item: { count: 1, id: "bosses_of_mass_destruction:ancient_anima" }
+					type: "item"
+				}
+			]
+			title: "T2 Hunt: Night Lich"
+			x: -1.5d
+			y: -2.1d
+		}
+		{
+			dependencies: ["465A21F857A49BE7"]
+			description: [
+				"Conquer Deep Aether's Brass Dungeon for Medal of Honor & Skyjade! Remembrance: 3x Iron's Upgrade Orbs."
+			]
+			icon: { id: "deep_aether:medal_of_honor" }
+			id: "48BF93978AE8A301"
+			rewards: [
+				{
+					id: "2FBACA04D8E128AF"
+					type: "xp"
+					xp: 400
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Deep Aether Brass Dungeon · 1.35x HP"
+			tasks: [
+				{
+					id: "5156FB556D625D85"
+					item: { count: 1, id: "deep_aether:medal_of_honor" }
+					type: "item"
+				}
+			]
+			title: "T2 Hunt: Eye of the Storm"
+			x: -1.5d
+			y: -0.7d
+		}
+		{
+			dependencies: ["465A21F857A49BE7"]
+			description: [
+				"Blow the Shell Horn in a Ship Graveyard! Remembrance: 2x Apothic Seashelves."
 			]
 			icon: { id: "aquamirae:abyssal_amethyst" }
 			id: "1E45821C706EC84F"
@@ -171,7 +300,7 @@
 				}
 			]
 			shape: "diamond"
-			subtitle: "Frozen Ocean Ship Graveyard · Danger: Tier 2"
+			subtitle: "Frozen Ocean Ship Graveyard (Aquamirae) · 1.35x HP"
 			tasks: [
 				{
 					id: "4CAE304FEC0684C5"
@@ -179,15 +308,46 @@
 					type: "item"
 				}
 			]
-			title: "Hunt: Captain Cornelia"
-			x: -1.0d
-			y: -2.5d
+			title: "T2 Hunt: Captain Cornelia"
+			x: -1.5d
+			y: 0.7d
 		}
 		{
 			dependencies: ["465A21F857A49BE7"]
 			description: [
-				"Slay a Fire Dragon (Ice & Fire) to forge Fire Dragonsteel."
-				"Remembrance Unlock: Fire Dragon Heart + Tech T2 -> 3x Oritech Fluxite!"
+				"Steal the Ice Crystal from a sleeping Frostmaw! Remembrance: 8x Relic Experience Bottles."
+			]
+			icon: { id: "mowziesmobs:ice_crystal" }
+			id: "46CAD850A0061332"
+			rewards: [
+				{
+					id: "49D47DA3F21D5A99"
+					type: "xp"
+					xp: 350
+				}
+				{
+					id: "2C2CFE5BF3588152"
+					item: { count: 1, id: "relics:relic_experience_bottle" }
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			subtitle: "Snowy Biomes (Mowzie's) · 1.35x HP"
+			tasks: [
+				{
+					id: "18AF201C74A93A7E"
+					item: { count: 1, id: "mowziesmobs:ice_crystal" }
+					type: "item"
+				}
+			]
+			title: "T2 Hunt: Frostmaw"
+			x: -1.5d
+			y: 2.1d
+		}
+		{
+			dependencies: ["465A21F857A49BE7"]
+			description: [
+				"Slay Fire, Ice, or Lightning Dragons for Dragon Hearts! Remembrance: 3x Oritech Fluxite / Legendary Ink / Powah Niotic!"
 			]
 			icon: { id: "iceandfire:fire_dragon_heart" }
 			id: "58424DA74FCED1B8"
@@ -204,7 +364,7 @@
 				}
 			]
 			shape: "hexagon"
-			subtitle: "Overworld Roost/Cave · Danger: Tier 2-3"
+			subtitle: "Overworld Roosts & Caves (>700 blocks) · 1.30x HP"
 			tasks: [
 				{
 					id: "298771544DC889B7"
@@ -212,74 +372,102 @@
 					type: "item"
 				}
 			]
-			title: "Dragon Hunt: Fire Dragon Heart"
-			x: -1.0d
-			y: -0.8d
+			title: "T2-3 Hunt: Ice & Fire Dragons"
+			x: -1.5d
+			y: 3.5d
 		}
 		{
-			dependencies: ["465A21F857A49BE7"]
+			dependencies: ["68FCEB7CB60F6A4A", "2A94B52B8901F9DC", "1E45821C706EC84F", "48BF93978AE8A301"]
 			description: [
-				"Slay an Ice Dragon to forge Ice Dragonsteel."
-				"Remembrance Unlock: Ice Dragon Heart + Wizardry T2 -> 3x Iron's Legendary Ink!"
+				"Smash the Nether Gauntlet inside its Nether arena for Blazing Eyes (#vyx:boss_t2)."
 			]
-			icon: { id: "iceandfire:ice_dragon_heart" }
-			id: "2940D19C23449B56"
+			icon: { id: "bosses_of_mass_destruction:blazing_eye" }
+			id: "3E005B3A39CB3440"
+			min_required_dependencies: 1
 			rewards: [
 				{
-					id: "382FE6AE213B6CB9"
+					id: "7F254D71D2BDFE78"
 					type: "xp"
-					xp: 450
+					xp: 500
 				}
 			]
-			shape: "hexagon"
-			subtitle: "Frozen Peaks/Caves · Danger: Tier 2-3"
+			shape: "diamond"
+			subtitle: "Nether Arenas (BOMD) · 1.55x HP"
 			tasks: [
 				{
-					id: "2F3FC0A1843B1CC6"
-					item: { count: 1, id: "iceandfire:ice_dragon_heart" }
+					id: "2FAFE3F8698FB544"
+					item: { count: 1, id: "bosses_of_mass_destruction:blazing_eye" }
 					type: "item"
 				}
 			]
-			title: "Dragon Hunt: Ice Dragon Heart"
-			x: -1.0d
-			y: 0.8d
+			title: "T3 Hunt: Nether Gauntlet"
+			x: 1.0d
+			y: -3.5d
 		}
 		{
-			dependencies: ["465A21F857A49BE7"]
+			dependencies: ["68FCEB7CB60F6A4A", "2A94B52B8901F9DC", "58424DA74FCED1B8"]
 			description: [
-				"Slay a Lightning Dragon to forge Lightning Dragonsteel."
-				"Remembrance Unlock: Lightning Dragon Heart + Energized Steel -> 3x Powah Niotic Crystals!"
+				"Challenge Bosses' Rise's Underworld Knight & Infernal Dragon! Remembrance: 3x Fire Dragonsteel Ingots."
 			]
-			icon: { id: "iceandfire:lightning_dragon_heart" }
-			id: "1215FFEFDE8E746A"
+			icon: { id: "block_factorys_bosses:dragon_skull" }
+			id: "5C7CDDFBEFB17F13"
+			min_required_dependencies: 1
 			rewards: [
 				{
-					id: "6C86CCB5B5C4385B"
+					id: "2C6CFF45591B5221"
 					type: "xp"
-					xp: 450
+					xp: 550
 				}
 			]
 			shape: "hexagon"
-			subtitle: "Badlands/Jungles · Danger: Tier 2-3"
+			subtitle: "Nether Arenas (Bosses' Rise) · 1.55x HP"
 			tasks: [
 				{
-					id: "40FF839CD646B6C5"
-					item: { count: 1, id: "iceandfire:lightning_dragon_heart" }
+					id: "4ADCC64FAC32F7EC"
+					item: { count: 1, id: "block_factorys_bosses:dragon_skull" }
 					type: "item"
 				}
 			]
-			title: "Dragon Hunt: Lightning Dragon Heart"
-			x: -1.0d
-			y: 2.5d
+			title: "T3 Hunt: Underworld Knight & Infernal Dragon"
+			x: 1.0d
+			y: -2.1d
 		}
 		{
-			dependencies: ["4C68071F1E3E25E9"]
+			dependencies: ["2A94B52B8901F9DC", "1E45821C706EC84F", "46CAD850A0061332"]
 			description: [
-				"Challenge Legendary Monsters bosses (Ancient Guardian, Cloud Golem, Dune Sentinel)."
-				"Remembrance Unlock: Corrupted Soul + Withered Horn -> 2x Simply Swords Runic Tablets!"
+				"Duel your lethal shadow mirror for Shadow Orbs & Doppelganger Rings! Remembrance: 2x Eldritch Manuscripts."
+			]
+			icon: { id: "darkdoppelganger:shadow_orb" }
+			id: "23A0602014EF6DC5"
+			min_required_dependencies: 1
+			rewards: [
+				{
+					id: "327E08E8E12E047D"
+					type: "xp"
+					xp: 550
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Overworld / Dark Sanctums · 1.55x HP"
+			tasks: [
+				{
+					id: "5BF15A471A5C1158"
+					item: { count: 1, id: "darkdoppelganger:shadow_orb" }
+					type: "item"
+				}
+			]
+			title: "T3 Hunt: Dark Doppelganger"
+			x: 1.0d
+			y: -0.7d
+		}
+		{
+			dependencies: ["4C68071F1E3E25E9", "24F2D57B4F0098B2"]
+			description: [
+				"Slay Withered Abomination / Lava Eater / Ancient Guardian. Remembrance: 2x Simply Swords Runic Tablets!"
 			]
 			icon: { id: "legendary_monsters:corrupted_soul" }
 			id: "3E8482F46AA5D500"
+			min_required_dependencies: 1
 			rewards: [
 				{
 					id: "1FDFE32EBB9FF056"
@@ -288,7 +476,7 @@
 				}
 			]
 			shape: "diamond"
-			subtitle: "Overworld & Nether Arenas · Danger: Tier 3"
+			subtitle: "Overworld & Nether Arenas · 1.55x HP"
 			tasks: [
 				{
 					id: "7D011A8538B7D131"
@@ -296,26 +484,27 @@
 					type: "item"
 				}
 			]
-			title: "Hunt: Legendary Monsters"
-			x: 1.5d
-			y: -2.5d
+			title: "T3 Hunt: Legendary Monsters"
+			x: 1.0d
+			y: 0.7d
 		}
 		{
-			dependencies: ["58424DA74FCED1B8"]
+			dependencies: ["58424DA74FCED1B8", "48BF93978AE8A301"]
 			description: [
-				"Awaken and defeat the Ancient Remnant for Ancient Metal Ingots and Cataclysm desert relics."
+				"Conquer Ancient Remnant & Maledictus for Ancient Metal & Cursium Ingots."
 			]
 			icon: { id: "cataclysm:ancient_metal_ingot" }
 			id: "2F90B79EF954308C"
+			min_required_dependencies: 1
 			rewards: [
 				{
 					id: "117A07C3BC9CBB1E"
 					type: "xp"
-					xp: 600
+					xp: 650
 				}
 			]
 			shape: "hexagon"
-			subtitle: "Cursed Pyramid (Desert) · Danger: Tier 3"
+			subtitle: "Cursed Pyramid / Frosted Prison · 1.55x HP"
 			tasks: [
 				{
 					id: "6267B7E2B197D9F7"
@@ -323,44 +512,18 @@
 					type: "item"
 				}
 			]
-			title: "Cataclysm: Ancient Remnant"
-			x: 1.5d
-			y: -0.8d
+			title: "T3 Raid: Cataclysm Remnant & Maledictus"
+			x: 1.0d
+			y: 2.1d
 		}
 		{
-			dependencies: ["2940D19C23449B56"]
-			description: [
-				"Storm the Frosted Prison and claim Cursium Ingots from Maledictus."
-			]
-			icon: { id: "cataclysm:cursium_ingot" }
-			id: "5380683639D9A622"
-			rewards: [
-				{
-					id: "70DF5F6062F692D5"
-					type: "xp"
-					xp: 650
-				}
-			]
-			shape: "hexagon"
-			subtitle: "Frosted Prison · Danger: Tier 3-4"
-			tasks: [
-				{
-					id: "160168F8F1F7F11A"
-					item: { count: 1, id: "cataclysm:cursium_ingot" }
-					type: "item"
-				}
-			]
-			title: "Cataclysm: Maledictus"
-			x: 1.5d
-			y: 0.8d
-		}
-		{
-			dependencies: ["1E45821C706EC84F"]
+			dependencies: ["1E45821C706EC84F", "1D694AEA7E22B0FA"]
 			description: [
 				"Offer an Abyssal Sacrifice in the Sunken City to defeat The Leviathan."
 			]
 			icon: { id: "cataclysm:abyssal_egg" }
 			id: "7F446461C9CA219C"
+			min_required_dependencies: 1
 			rewards: [
 				{
 					id: "5B11E6D2B6DDF07A"
@@ -369,7 +532,7 @@
 				}
 			]
 			shape: "hexagon"
-			subtitle: "Sunken City (Deep Ocean) · Danger: Tier 3-4"
+			subtitle: "Sunken City (Deep Ocean) · 1.55x HP"
 			tasks: [
 				{
 					id: "19993CCFCDBE70C4"
@@ -377,17 +540,76 @@
 					type: "item"
 				}
 			]
-			title: "Cataclysm: The Leviathan"
-			x: 1.5d
-			y: 2.5d
+			title: "T3 Raid: Cataclysm The Leviathan"
+			x: 1.0d
+			y: 3.5d
 		}
 		{
-			dependencies: ["2F90B79EF954308C"]
+			dependencies: ["3E005B3A39CB3440", "5C7CDDFBEFB17F13", "23A0602014EF6DC5"]
 			description: [
-				"Defeat The Harbinger for Witherite Ingots — unlocks the Meat Shredder, Laser Gatling, and 2x Wyvern Core Remembrance!"
+				"Wither: Reincarnated transforms the vanilla Wither into a lethal multi-phase boss! Drops Nether Stars & Tier 3-4 Catalysts."
+			]
+			icon: { id: "minecraft:nether_star" }
+			id: "39224CCB0F73B167"
+			min_required_dependencies: 1
+			rewards: [
+				{
+					id: "10BB05CFD1262BC7"
+					type: "xp"
+					xp: 750
+				}
+			]
+			shape: "hexagon"
+			size: 1.1d
+			subtitle: "Overhauled Multi-Phase Wither · 1.30x HP + New AI"
+			tasks: [
+				{
+					id: "711053E21EF3A4F8"
+					item: { count: 1, id: "minecraft:nether_star" }
+					type: "item"
+				}
+			]
+			title: "T4 Raid: Wither: Reincarnated"
+			x: 3.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3E005B3A39CB3440", "23A0602014EF6DC5", "3E8482F46AA5D500"]
+			description: [
+				"Shatter the Obsidilith's runes in The End for Obsidian Hearts & Godforged Pearls."
+			]
+			icon: { id: "bosses_of_mass_destruction:obsidian_heart" }
+			id: "5FC2CC825D9D5747"
+			min_required_dependencies: 1
+			rewards: [
+				{
+					id: "56B278FB8DFB1C5C"
+					type: "xp"
+					xp: 800
+				}
+			]
+			shape: "hexagon"
+			size: 1.1d
+			subtitle: "End Rune Pillars (BOMD) · 1.85x HP"
+			tasks: [
+				{
+					id: "12233F9361CC8CE3"
+					item: { count: 1, id: "bosses_of_mass_destruction:obsidian_heart" }
+					type: "item"
+				}
+			]
+			title: "T4 Raid: Obsidilith"
+			x: 3.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2F90B79EF954308C", "5C7CDDFBEFB17F13"]
+			description: [
+				"Claim Witherite Ingots — unlocks Cataclysm Technomancy Orbs & 2x Wyvern Core Remembrance!"
 			]
 			icon: { id: "cataclysm:witherite_ingot" }
 			id: "58BBE387A8237228"
+			min_required_dependencies: 1
 			rewards: [
 				{
 					id: "1DCC1156EE696D5F"
@@ -397,7 +619,7 @@
 			]
 			shape: "hexagon"
 			size: 1.2d
-			subtitle: "Ancient Factory · Danger: Tier 4"
+			subtitle: "Ancient Factory · 1.85x HP"
 			tasks: [
 				{
 					id: "6A98F38543B07634"
@@ -405,28 +627,28 @@
 					type: "item"
 				}
 			]
-			title: "Apex Raid: The Harbinger"
-			x: 4.0d
-			y: -2.0d
+			title: "T4 Raid: The Harbinger"
+			x: 3.5d
+			y: 0.0d
 		}
 		{
-			dependencies: ["5380683639D9A622"]
+			dependencies: ["2F90B79EF954308C", "7F446461C9CA219C"]
 			description: [
-				"Challenge Ignis in the Nether Burning Arena for Ignitium Ingots."
-				"Remembrance Unlock: Ignitium -> 2x Apotheosis Godforged Pearls!"
+				"Challenge Ignis for Ignitium Ingots! Remembrance: 2x Apotheosis Godforged Pearls."
 			]
 			icon: { id: "cataclysm:ignitium_ingot" }
 			id: "1B560F5C627EEA72"
+			min_required_dependencies: 1
 			rewards: [
 				{
 					id: "365CCBF3AB598811"
 					type: "xp"
-					xp: 900
+					xp: 950
 				}
 			]
 			shape: "hexagon"
 			size: 1.2d
-			subtitle: "Burning Arena (Nether) · Danger: Tier 4"
+			subtitle: "Burning Arena (Nether) · 2.10x HP / 1.65x DMG"
 			tasks: [
 				{
 					id: "61442C9D962A06D1"
@@ -434,17 +656,18 @@
 					type: "item"
 				}
 			]
-			title: "Apex Raid: Ignis"
-			x: 4.0d
-			y: 0.0d
+			title: "T5 Apex Raid: Ignis"
+			x: 3.5d
+			y: 1.5d
 		}
 		{
-			dependencies: ["7F446461C9CA219C"]
+			dependencies: ["7F446461C9CA219C", "5FC2CC825D9D5747"]
 			description: [
-				"Conquer the Ruined Citadel in The End for a Void Core (unlocks 2x Wyvern Core Remembrance)."
+				"Conquer the Ruined Citadel for Void Cores (unlocks 2x Wyvern Core Remembrance)."
 			]
 			icon: { id: "cataclysm:void_core" }
 			id: "70DE25F5DB1D7213"
+			min_required_dependencies: 1
 			rewards: [
 				{
 					id: "5AE427C7D999FDE0"
@@ -454,7 +677,7 @@
 			]
 			shape: "hexagon"
 			size: 1.2d
-			subtitle: "Ruined Citadel (The End) · Danger: Tier 4"
+			subtitle: "Ruined Citadel (The End) · 2.10x HP / 1.65x DMG"
 			tasks: [
 				{
 					id: "197D2382927AB8D2"
@@ -462,17 +685,18 @@
 					type: "item"
 				}
 			]
-			title: "Apex Raid: Ender Guardian"
-			x: 4.0d
-			y: 2.0d
+			title: "T5 Apex Raid: Ender Guardian"
+			x: 3.5d
+			y: 3.0d
 		}
 		{
-			dependencies: ["58BBE387A8237228", "1B560F5C627EEA72", "70DE25F5DB1D7213"]
+			dependencies: ["39224CCB0F73B167", "5FC2CC825D9D5747", "58BBE387A8237228", "1B560F5C627EEA72", "70DE25F5DB1D7213"]
 			description: [
-				"Bring your whole party, maxed Apotheosis/Draconic/Cataclysm gear, and claim a Chaos Shard!"
+				"Defeat at least 2 Tier 4-5 Apex Bosses, assemble your party with maxed Apotheosis/Draconic/Cataclysm gear, and claim a Chaos Shard!"
 			]
 			icon: { id: "draconicevolution:chaos_shard" }
 			id: "79C0BDBA5F9145DD"
+			min_required_dependencies: 2
 			rewards: [
 				{
 					id: "1BCF5C2A39A6CFE1"
@@ -482,7 +706,7 @@
 			]
 			shape: "hexagon"
 			size: 1.5d
-			subtitle: "Chaos Island (10,000 blocks in The End) · Danger: Tier 5"
+			subtitle: "Chaos Island (10,000 blocks in The End) · 1.25x Shielded HP"
 			tasks: [
 				{
 					id: "6259932C1FEEFE4E"
@@ -490,8 +714,8 @@
 					type: "item"
 				}
 			]
-			title: "Ultimate Calamity: Chaos Guardian"
-			x: 6.5d
+			title: "T5 Ultimate Calamity: Chaos Guardian"
+			x: 6.0d
 			y: 0.0d
 		}
 	]

@@ -14,11 +14,21 @@ QUEST_DIR = os.path.join(REPO_ROOT, "config", "ftbquests", "quests")
 CHAPTER_DIR = os.path.join(QUEST_DIR, "chapters")
 
 # Allowlist of all jar-verified mod item IDs used across chapters (plus vanilla minecraft:* and vyx:*)
-VERIFIED_EXTRA_CHECK = "/tmp/vyx_id_scan/catalog.json"
-VALID_MOD_ITEMS = None
-if os.path.exists(VERIFIED_EXTRA_CHECK):
-    with open(VERIFIED_EXTRA_CHECK, "r", encoding="utf-8") as f:
-        VALID_MOD_ITEMS = {i for v in json.load(f).values() for i in v["items"]}
+VERIFIED_EXTRA_CHECKS = [
+    "/tmp/vyx_id_scan/catalog.json",
+    "/tmp/vyx_new_bosses/new_boss_catalog.json",
+]
+VALID_MOD_ITEMS_BY_NS = {}
+for path in VERIFIED_EXTRA_CHECKS:
+    if os.path.exists(path):
+        with open(path, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        for v in data.values():
+            if isinstance(v, dict) and "items" in v:
+                for item in v["items"]:
+                    if ":" in item:
+                        ns = item.split(":")[0]
+                        VALID_MOD_ITEMS_BY_NS.setdefault(ns, set()).add(item)
 
 VYX_ITEMS = {
     "vyx:twilight_key",
@@ -48,7 +58,7 @@ def validate_item(item_id: str):
     if ns == "minecraft" or item_id in VYX_ITEMS:
         return
     CHECKED_ITEMS += 1
-    if VALID_MOD_ITEMS is not None and item_id not in VALID_MOD_ITEMS:
+    if ns in VALID_MOD_ITEMS_BY_NS and item_id not in VALID_MOD_ITEMS_BY_NS[ns]:
         raise ValueError(f"INVALID ITEM ID in FTB Quests: {item_id}")
 
 
@@ -123,6 +133,8 @@ def build_chapter_snbt(ch: dict, group_id_map: dict) -> str:
         if icon:
             lines.append(f'\t\t\ticon: {{ id: "{icon}" }}')
         lines.append(f'\t\t\tid: "{q_ids[q["key"]]}"')
+        if q.get("min_deps"):
+            lines.append(f'\t\t\tmin_required_dependencies: {q["min_deps"]}')
         if q.get("rewards"):
             lines.append("\t\t\trewards: [")
             for idx, r in enumerate(q["rewards"]):
@@ -161,7 +173,7 @@ def build_chapter_snbt(ch: dict, group_id_map: dict) -> str:
     )
 
 
-def item_q(key, title, subtitle, desc, item, x, y, deps=None, xp=100, shape=None, size=None, bonus_item=None, count=1):
+def item_q(key, title, subtitle, desc, item, x, y, deps=None, xp=100, shape=None, size=None, bonus_item=None, count=1, min_deps=None):
     rewards = [{"type": "xp", "xp": xp}]
     if bonus_item:
         rewards.append({"type": "item", "item": bonus_item, "count": 1})
@@ -174,6 +186,7 @@ def item_q(key, title, subtitle, desc, item, x, y, deps=None, xp=100, shape=None
         "x": x,
         "y": y,
         "deps": deps or [],
+        "min_deps": min_deps,
         "shape": shape,
         "size": size,
         "tasks": [{"type": "item", "item": item, "count": count}],
@@ -181,7 +194,7 @@ def item_q(key, title, subtitle, desc, item, x, y, deps=None, xp=100, shape=None
     }
 
 
-def dim_q(key, title, subtitle, desc, dimension, icon, x, y, deps=None, xp=200, shape="hexagon", size=1.2):
+def dim_q(key, title, subtitle, desc, dimension, icon, x, y, deps=None, xp=200, shape="hexagon", size=1.2, min_deps=None):
     return {
         "key": key,
         "title": title,
@@ -191,6 +204,7 @@ def dim_q(key, title, subtitle, desc, dimension, icon, x, y, deps=None, xp=200, 
         "x": x,
         "y": y,
         "deps": deps or [],
+        "min_deps": min_deps,
         "shape": shape,
         "size": size,
         "tasks": [{"type": "dimension", "dimension": dimension, "title": title}],
@@ -198,7 +212,7 @@ def dim_q(key, title, subtitle, desc, dimension, icon, x, y, deps=None, xp=200, 
     }
 
 
-def check_q(key, title, subtitle, desc, icon, x, y, deps=None, xp=50, shape="rsquare", bonus_item=None):
+def check_q(key, title, subtitle, desc, icon, x, y, deps=None, xp=50, shape="rsquare", bonus_item=None, min_deps=None, size=None):
     rewards = [{"type": "xp", "xp": xp}]
     if bonus_item:
         rewards.append({"type": "item", "item": bonus_item, "count": 1})
@@ -211,7 +225,9 @@ def check_q(key, title, subtitle, desc, icon, x, y, deps=None, xp=50, shape="rsq
         "x": x,
         "y": y,
         "deps": deps or [],
+        "min_deps": min_deps,
         "shape": shape,
+        "size": size,
         "tasks": [{"type": "checkmark", "title": title}],
         "rewards": rewards,
     }
@@ -342,7 +358,7 @@ def main():
     })
 
     # =========================================================================
-    # CHAPTER 0B: MAIN CAMPAIGN — REALMS, BOSSES & WORLD PROGRESSION
+    # CHAPTER 0B: MAIN CAMPAIGN — BRANCHING REALMS, BOSSES & WORLD PROGRESSION
     # =========================================================================
     chapters.append({
         "filename": "00_main_campaign",
@@ -351,76 +367,97 @@ def main():
         "title": "Main Campaign: Realms & World",
         "icon": "vyx:twilight_key",
         "quests": [
-            item_q("t1_key", "Tier 1: Forge the Twilight Key", "Any Playstyle Catalyst or Exploration works!",
-                   ["Craft the Twilight Realm Key using #vyx:tier_1_catalyst + Diamond + Ender Pearl (or the 4x Diamond exploration recipe).",
-                    "Toss it into a 2x2 flower-ringed water pool to open the Twilight Forest portal."],
-                   "vyx:twilight_key", -6.0, 0.0, xp=150, shape="hexagon", size=1.2),
-            dim_q("t1_tf_dim", "Enter The Twilight Forest", "Tier 1 Dimension",
-                  ["Step into The Twilight Forest and begin its classic boss ladder (Naga -> Lich -> Hydra -> Ur-Ghast -> Snow Queen)."],
-                  "twilightforest:twilight_forest", "twilightforest:naga_scale", -4.0, 0.0, ["t1_key"], xp=200),
-            item_q("t1_naga_lich", "Twilight Early Bosses: Naga & Lich", "Unlock deeper Twilight biomes",
-                   ["Defeat the Naga and Twilight Lich to progress deeper into the forest."],
-                   "twilightforest:lich_trophy", -4.0, -2.0, ["t1_tf_dim"], xp=250, shape="diamond"),
+            check_q(
+                "t0_overworld", "Tier 1: Frontier Awakening", "Choose Your Route — Not Every Realm Is Mandatory!",
+                [
+                    "Vyx-Craft uses Branching World Progression: you do NOT need to visit every dimension to reach The End, Space, or Chaos!",
+                    "However, EVERY dimension is required for specific mid/late mod progression lines (see EMI and the Vyx-Craft Playbook).",
+                    "Defeat any Tier 1 Boss (#vyx:boss_t1) and pick at least ONE Tier 2 realm below to begin your climb!",
+                ],
+                "vyx:tier_1_catalyst", -6.5, 0.0, xp=100, shape="hexagon", size=1.3
+            ),
 
-            dim_q("t2_nether", "Enter The Nether (Incendium)", "Tier 2 Dimension — Overhauled Nether",
-                  ["Brave Incendium's fiery biomes, YUNG's Better Nether Fortresses, and Cataclysm's Netherite Monstrosity."],
-                  "minecraft:the_nether", "minecraft:blaze_rod", -2.0, -1.5, ["t1_tf_dim"], xp=250),
-            dim_q("t2_aether", "Ascend to The Aether", "Tier 2 Dimension — Sky Realms",
-                  ["Build a Glowstone portal frame and activate it with a Water Bucket to enter The Aether."],
-                  "aether:the_aether", "aether:enchanted_gravitite", -2.0, 1.5, ["t1_tf_dim"], xp=250),
+            # === TIER 2 PARALLEL BRANCHES (Pick >= 1 of 3!) ===
+            # Branch A (Top): Twilight Forest
+            item_q("t1_key", "Branch A: Forge the Twilight Key", "Requires #vyx:boss_t1 + #vyx:tier_1_catalyst",
+                   ["Defeat any Tier 1 Overworld Boss (Wroughtnaut, Automaton, Void Blossom, Yeti, Graveyard Lich, etc.) to forge the Twilight Key.",
+                    "Required for: Powah Ender Core, EvilCraft Dark Power Gem, Waystones Warp Stone shortcuts."],
+                   "vyx:twilight_key", -4.5, -3.0, ["t0_overworld"], xp=150, shape="hexagon"),
+            dim_q("t1_tf_dim", "Enter The Twilight Forest", "Tier 2 Branch A (Optional for Main, Core for Powah/EvilCraft)",
+                  ["Step into The Twilight Forest and progress Naga -> Lich -> Hydra -> Ur-Ghast for Fiery Ingots & Carminite."],
+                  "twilightforest:twilight_forest", "twilightforest:naga_scale", -2.5, -3.0, ["t1_key"], xp=200),
             item_q("t2_tf_climax", "Twilight Climax: Hydra & Ur-Ghast", "Fiery Ingots & Carminite (#vyx:realm_t2)",
-                   ["Slay the Hydra and Ur-Ghast to harvest Tier 2 realm materials."],
-                   "twilightforest:fiery_ingot", -2.0, -3.5, ["t1_naga_lich"], xp=300, shape="diamond"),
-            item_q("t2_aether_boss", "Aether Dungeons: Valkyrie & Sun Spirit", "Sky Dungeon Mastery",
-                   ["Conquer Silver and Gold Dungeons in The Aether for Victory Medals and Enchanted Gravitite."],
-                   "aether:victory_medal", -2.0, 3.5, ["t2_aether"], xp=300, shape="diamond"),
+                   ["Claim Fiery Ingots & Carminite for Powah Ender Cores and EvilCraft Dark Power Gems."],
+                   "twilightforest:fiery_ingot", -0.5, -3.0, ["t1_tf_dim"], xp=300, shape="diamond"),
 
-            item_q("t3_ug_cat", "Tier 3: Craft the Undergarden Catalyst", "Requires Tier 2 Realm + Playstyle Catalyst",
-                   ["Combine #vyx:realm_t2 with any #vyx:tier_2_catalyst to forge the Undergarden Catalyst."],
-                   "undergarden:catalyst", 0.0, 0.0, ["t2_nether", "t2_aether"], xp=300, shape="hexagon"),
-            dim_q("t3_ug_dim", "Enter The Undergarden", "Tier 3 Dimension — Subterranean Realm",
-                  ["Light a Stone Brick portal with your Undergarden Catalyst. Mine Cloggrum, Froststeel, Utherium, and Forgotten Ingots."],
-                  "undergarden:undergarden", "undergarden:forgotten_ingot", 2.0, -1.5, ["t3_ug_cat"], xp=350),
-            item_q("t3_es_eye", "Forge the Seeking Eye", "Unlocks Eternal Starlight",
-                   ["Combine #vyx:realm_t3 with any #vyx:tier_3_catalyst to craft the Seeking Eye."],
-                   "eternal_starlight:seeking_eye", 2.0, 1.5, ["t3_ug_dim"], xp=350, shape="hexagon"),
-            dim_q("t3_es_dim", "Enter Eternal Starlight", "Tier 3 Dimension — Arcane Starlight Realm",
-                  ["Follow the Seeking Eye to a Starlight Portal and challenge the Starlight Golem and Lunar Monstrosity."],
-                  "eternal_starlight:starlight", "eternal_starlight:aethersent_ingot", 4.0, 1.5, ["t3_es_eye"], xp=400),
+            # Branch B (Center): Incendium Nether
+            dim_q("t2_nether", "Branch B: Enter The Nether (Incendium)", "Tier 2 Branch B — Core Hub for Fire & Industry",
+                  ["Brave Incendium's fiery biomes, BOMD Nether Gauntlet, Bosses' Rise Underworld Knight, and Cataclysm's Netherite Monstrosity."],
+                  "minecraft:the_nether", "minecraft:blaze_rod", -2.5, 0.0, ["t0_overworld"], xp=250),
 
-            item_q("t4_heart", "Tier 4: Heart of the Deep", "Slay the Warden or craft via Tier 3 Mastery",
-                   ["Claim the Heart of the Deep from a Warden (or use the Tier 3 Echo Shard backup recipe)."],
-                   "deeperdarker:heart_of_the_deep", 4.0, -1.5, ["t3_ug_dim", "t3_es_dim"], xp=500, shape="hexagon"),
-            dim_q("t4_otherside", "Enter The Otherside", "Tier 4 Dimension — Deeper & Darker",
-                  ["Activate the Ancient City portal frame with your Heart of the Deep for Reinforced Echo Shards and Warden Carapaces."],
-                  "deeperdarker:otherside", "deeperdarker:reinforced_echo_shard", 6.0, -1.5, ["t4_heart"], xp=550),
-            item_q("t4_eyes", "End Remastered: 12 Unique Eyes", "Dungeon loot OR craftable Realm-tied Eyes!",
-                   ["Fill a YUNG's Better Stronghold portal with 12 unique Eyes. Check EMI for 8 deterministic realm/playstyle Eye recipes!"],
-                   "endrem:magical_eye", 6.0, 1.5, ["t4_otherside"], xp=500, shape="hexagon"),
-            dim_q("t4_end", "Enter The End (Enderscape)", "Tier 4 Dimension — Dragon & Enderscape",
-                  ["Defeat the Ender Dragon on YUNG's Better End Island and explore Enderscape's biomes for Nebulite."],
+            # Branch C (Bottom): Aether + Deep Aether
+            dim_q("t2_aether", "Branch C: Ascend to Aether & Deep Aether", "Tier 2 Branch C (Core for AE2, Iron's Orbs & Aircraft)",
+                  ["Build a Glowstone portal frame and activate with Water. Harvest Gravitite, Zanite, Deep Aether Skyjade & Bio Crystals!"],
+                  "aether:the_aether", "aether:enchanted_gravitite", -2.5, 3.0, ["t0_overworld"], xp=250),
+            item_q("t2_aether_boss", "Sky Dungeons: Valkyrie & Eye of the Storm", "Victory Medal & Deep Aether Skyjade (#vyx:realm_t2)",
+                   ["Conquer Silver/Gold Dungeons & Deep Aether's Brass Dungeon (Eye of the Storm) to unlock Iron's Upgrade Orbs & AE2 Fluix Pearls."],
+                   "deep_aether:medal_of_honor", -0.5, 3.0, ["t2_aether"], xp=300, shape="diamond"),
+
+            # === TIER 3 PARALLEL BRANCHES (Pick >= 1 of 3 — min_required_dependencies: 1!) ===
+            # Branch 3A (Top): The Undergarden
+            item_q("t3_ug_cat", "Tier 3A: Undergarden Catalyst", "Requires #vyx:realm_t2 + #vyx:boss_t2 + #vyx:tier_2_catalyst",
+                   ["Unlocks The Undergarden (parallel to Eternal Starlight!). Required for Oritech Core 4, HNN Matrices & Simply Swords Runic Tablets."],
+                   "undergarden:catalyst", 1.5, -3.0, ["t2_tf_climax", "t2_nether", "t2_aether_boss"], xp=300, shape="hexagon", min_deps=1),
+            dim_q("t3_ug_dim", "Enter The Undergarden", "Tier 3 Branch A — Core for Oritech, HNN & Runic Blades",
+                  ["Light a Stone Brick portal with your Undergarden Catalyst. Mine Cloggrum, Froststeel, Utherium & Forgotten Ingots."],
+                  "undergarden:undergarden", "undergarden:forgotten_ingot", 3.5, -3.0, ["t3_ug_cat"], xp=350),
+
+            # Branch 3B (Center): The Otherside (Deeper & Darker)
+            item_q("t4_heart", "Tier 3B: Heart of the Deep", "Slay the Warden OR craft with #vyx:realm_t3 + #vyx:boss_t3",
+                   ["Claim a Heart of the Deep from an Ancient City Warden (or via the Tier 3 backup recipe). Core for Dark Magic & Eldritch Spells!"],
+                   "deeperdarker:heart_of_the_deep", 1.5, 0.0, ["t2_nether", "t3_ug_dim", "t3_es_dim"], xp=450, shape="hexagon", min_deps=1),
+            dim_q("t4_otherside", "Enter The Otherside", "Tier 3/4 Branch B — Core for Eternal Stella, Marid 6x & Eldritch",
+                  ["Activate the Ancient City portal for Reinforced Echo Shards, Soul Crystals & Warden Carapaces."],
+                  "deeperdarker:otherside", "deeperdarker:reinforced_echo_shard", 3.5, 0.0, ["t4_heart"], xp=550),
+
+            # Branch 3C (Bottom): Eternal Starlight
+            item_q("t3_es_eye", "Tier 3C: Forge the Seeking Eye", "Requires #vyx:realm_t2 + #vyx:boss_t2 + #vyx:tier_2_catalyst",
+                   ["Decoupled from Undergarden! Required for Powah Niotic, Thaumaturge Void Metal, Ars Energistique & Cataclysm Technomancy."],
+                   "eternal_starlight:seeking_eye", 1.5, 3.0, ["t2_tf_climax", "t2_nether", "t2_aether_boss"], xp=300, shape="hexagon", min_deps=1),
+            dim_q("t3_es_dim", "Enter Eternal Starlight", "Tier 3 Branch C — Core for Starlight Wizardry, Powah & Magitek",
+                  ["Follow the Seeking Eye to a Starlight Portal and challenge the Starlight Golem & Lunar Monstrosity."],
+                  "eternal_starlight:starlight", "eternal_starlight:aethersent_ingot", 3.5, 3.0, ["t3_es_eye"], xp=400),
+
+            # === TIER 4 CONVERGENCE: THE END (Any 12 End Remastered Eyes!) ===
+            item_q("t4_eyes", "Tier 4 Convergence: 12 Unique End Eyes", "Dungeon loot OR craftable Realm Eyes — ANY route converges here!",
+                   ["Fill a YUNG's Better Stronghold portal with ANY 12 unique End Remastered Eyes.",
+                    "Dungeon structures remain active AND 8 deterministic craftable Eyes exist across realms — visit only the realms your build loves!"],
+                   "endrem:magical_eye", 6.0, 0.0, ["t2_nether", "t2_tf_climax", "t2_aether_boss", "t3_ug_dim", "t3_es_dim", "t4_otherside"], xp=500, shape="hexagon", size=1.2, min_deps=1),
+            dim_q("t4_end", "Enter The End (Enderscape)", "Tier 4 Convergence — Dragon, Enderscape & Void Core",
+                  ["Defeat the Ender Dragon and explore Enderscape for Nebulite (required for AE2 Quantum, Oritech Core 6 & Tesseracts)."],
                   "minecraft:the_end", "enderscape:nebulite", 8.0, 0.0, ["t4_eyes"], xp=700),
 
-            item_q("t5_rocket_station", "Tier 5: Build the Rocket Station", "Unlocks Stellaris Spaceflight",
-                   ["Combine #vyx:realm_t4 + any #vyx:tier_4_catalyst to build Stellaris's Rocket Station."],
-                   "stellaris:rocket_station", 10.0, 0.0, ["t4_end"], xp=800, shape="hexagon", size=1.2),
-            dim_q("t5_moon", "Touchdown: The Moon", "Stellaris Tier 5 — Harvest Desh",
-                  ["Launch to the Moon and mine Desh Ingots to push deeper into Mars, Venus, and Mercury."],
+            # === TIER 5 ENDGAME: SPACE & CHAOS ===
+            item_q("t5_rocket_station", "Tier 5: Build the Rocket Station", "Requires #vyx:realm_t4 + #vyx:boss_t4 + #vyx:tier_4_catalyst",
+                   ["Defeat a Tier 4 Apex Boss (Warden, Harbinger, Ignis, Ender Guardian or Maledictus) and build Stellaris's Rocket Station!"],
+                   "stellaris:rocket_station", 10.0, 0.0, ["t4_end", "t4_otherside"], xp=800, shape="hexagon", size=1.2, min_deps=1),
+            dim_q("t5_moon", "Touchdown: The Moon", "Stellaris Tier 5 — Harvest Desh (Unlocks Draconic Wyvern)",
+                  ["Launch to the Moon and mine Desh Ingots — Space metals unlock Draconic Evolution & Apotheosis Godforged Pearls!"],
                   "stellaris:moon", "stellaris:desh_ingot", 12.0, -1.5, ["t5_rocket_station"], xp=900),
-            dim_q("t5_mars", "Red Frontier: Mars & Beyond", "Stellaris Tier 5 — Deep Space Metals",
-                  ["Explore Mars, Venus, and Mercury for Heavy Metal, Corronium, Neptunium, and Plutonium."],
-                  "stellaris:mars", "stellaris:corronium_ingot", 12.0, 1.5, ["t5_moon"], xp=1000),
-            item_q("t5_draconic", "Awaken Draconic Fusion", "Draconic Evolution Endgame Gateway",
-                   ["Use Space/End materials (#vyx:realm_t5) + #vyx:tier_4_catalyst to forge your Wyvern Core and Fusion Crafting Core."],
-                   "draconicevolution:crafting_core", 14.0, 0.0, ["t5_moon"], xp=1200, shape="hexagon", size=1.2),
+            dim_q("t5_mars", "Red Frontier: Mars & Beyond", "Stellaris Tier 5 — Heavy Metal, Corronium & Neptunium",
+                  ["Explore Mars, Venus & Mercury for Heavy Metal (Godforged Pearls), Corronium, Neptunium & Plutonium."],
+                  "stellaris:mars", "stellaris:corronium_ingot", 14.0, -1.5, ["t5_moon"], xp=1000),
+            item_q("t5_draconic", "Awaken Draconic Fusion", "Requires Space (#vyx:realm_t5) + #vyx:boss_t4 + #vyx:tier_4_catalyst",
+                   ["Forge your Wyvern Core and Fusion Crafting Core to enter the Draconic Evolution endgame!"],
+                   "draconicevolution:crafting_core", 12.5, 1.5, ["t5_moon"], xp=1200, shape="hexagon", size=1.2),
             item_q("t5_chaos", "Pack Finale: Slay the Chaos Guardian", "Ultimate Party Raid — Chaos Island",
-                   ["Venture 10,000 blocks out in The End to a Chaos Island and defeat the Chaos Guardian with your party!"],
-                   "draconicevolution:chaos_shard", 16.0, 0.0, ["t5_draconic", "t5_mars"], xp=2500, shape="hexagon", size=1.5),
+                   ["Venture 10,000 blocks out in The End to a Chaos Island and defeat the scaled Chaos Guardian with your party!"],
+                   "draconicevolution:chaos_shard", 16.0, 0.0, ["t5_draconic", "t5_mars"], xp=2500, shape="hexagon", size=1.5, min_deps=1),
         ],
     })
 
     # =========================================================================
-    # CHAPTER 0C: ELDEN HUNTS & BOSS REMEMBRANCES (COME-BACK-LATER THREATS)
+    # CHAPTER 0C: ELDEN HUNTS & BOSS REMEMBRANCES (5 DANGER TIERS + 7 NEW BOSS MODS)
     # =========================================================================
     chapters.append({
         "filename": "00_boss_bounties",
@@ -430,76 +467,96 @@ def main():
         "icon": "cataclysm:ignitium_ingot",
         "quests": [
             check_q(
-                "intro", "Elden Ring-Style World Threats", "Lethal bosses lurk from Day 1 — mark them and return stronger!",
+                "intro", "Elden Ring-Style Scaled Boss Board", "26+ Scaled Bosses Across 5 Danger Tiers — Mark Lairs & Return Stronger!",
                 [
-                    "Not every foe you find on Day 1 is meant to die on Day 1! Mark lethal lairs with Waystones or Map waypoints and return when geared.",
-                    "Defeating bosses unlocks optional Prestige Remembrance recipes in EMI (4x Sigils, 8x Relic XP, 3x Dragon Heart overclocks, 2x Godforged Pearls, and 2x Wyvern Cores).",
+                    "Every major boss in Vyx-Craft is scaled by Danger Tier (T1 1.20x HP -> T5 2.10x HP) and drops guaranteed Tier Catalysts, Apotheosis upgrades, Relic XP, Runic Tablets & Spell Ink!",
+                    "Any boss kill in a tier satisfies that tier's #vyx:boss_t* progression gate — hunt the bosses you enjoy most.",
+                    "Check EMI for 20+ Prestige Remembrance recipes using boss trophies!",
                 ],
-                "apotheosis:sigil_of_socketing", -6.0, 0.0, xp=50, shape="hexagon"
+                "apotheosis:sigil_of_socketing", -6.5, 0.0, xp=50, shape="hexagon", size=1.3
             ),
-            # Column 1: Overworld Early Threats (x = -3.5)
-            item_q("b_wroughtnaut", "Hunt: Ferrous Wroughtnaut", "Overworld Underground · Danger: Tier 1-2",
-                   ["Lurks in underground stone chambers (Mowzie's Mobs). Hit its back after vertical slams!",
-                    "Remembrance Unlock: Crafts 4x Apotheosis Sigils of Socketing."],
-                   "mowziesmobs:wrought_helmet", -3.5, -2.5, ["intro"], xp=250, shape="diamond", bonus_item="apotheosis:sigil_of_socketing"),
-            item_q("b_frostmaw", "Hunt: Frostmaw", "Snowy Biomes · Danger: Tier 1-2",
-                   ["A sleeping tundra beast guarding its Ice Crystal (Mowzie's Mobs).",
-                    "Remembrance Unlock: Crafts 8x Relic Experience Bottles."],
-                   "mowziesmobs:ice_crystal", -3.5, -0.8, ["intro"], xp=250, shape="diamond", bonus_item="relics:relic_experience_bottle"),
-            item_q("b_umvuthi", "Hunt: Umvuthi the Sunbird", "Savanna Groves · Danger: Tier 1-2",
-                   ["Defeat the Sunbird in savanna groves to claim the Sol Visage."],
-                   "mowziesmobs:sol_visage", -3.5, 0.8, ["intro"], xp=250, shape="diamond"),
-            item_q("b_chaos_night", "Nightmare Hunt: Born in Chaos", "Overworld Nights · Danger: Tier 1-2",
-                   ["Survive Nightmare Stalkers and Missioners to harvest Dark Metal & Ethereal Spirits."],
-                   "born_in_chaos_v1:dark_metal_ingot", -3.5, 2.5, ["intro"], xp=200, shape="diamond"),
 
-            # Column 2: Mid-Game Hunts (x = -1.0)
-            item_q("b_cornelia", "Hunt: Captain Cornelia", "Frozen Ocean Ship Graveyard · Danger: Tier 2",
-                   ["Sound the Shell Horn in an Aquamirae Ship Graveyard to summon Captain Cornelia.",
-                    "Remembrance Unlock: Crafts 2x Apothic Seashelves."],
-                   "aquamirae:abyssal_amethyst", -1.0, -2.5, ["intro"], xp=350, shape="diamond"),
-            item_q("b_fire_dragon", "Dragon Hunt: Fire Dragon Heart", "Overworld Roost/Cave · Danger: Tier 2-3",
-                   ["Slay a Fire Dragon (Ice & Fire) to forge Fire Dragonsteel.",
-                    "Remembrance Unlock: Fire Dragon Heart + Tech T2 -> 3x Oritech Fluxite!"],
-                   "iceandfire:fire_dragon_heart", -1.0, -0.8, ["intro"], xp=450, shape="hexagon", bonus_item="iceandfire:bestiary"),
-            item_q("b_ice_dragon", "Dragon Hunt: Ice Dragon Heart", "Frozen Peaks/Caves · Danger: Tier 2-3",
-                   ["Slay an Ice Dragon to forge Ice Dragonsteel.",
-                    "Remembrance Unlock: Ice Dragon Heart + Wizardry T2 -> 3x Iron's Legendary Ink!"],
-                   "iceandfire:ice_dragon_heart", -1.0, 0.8, ["intro"], xp=450, shape="hexagon"),
-            item_q("b_lightning_dragon", "Dragon Hunt: Lightning Dragon Heart", "Badlands/Jungles · Danger: Tier 2-3",
-                   ["Slay a Lightning Dragon to forge Lightning Dragonsteel.",
-                    "Remembrance Unlock: Lightning Dragon Heart + Energized Steel -> 3x Powah Niotic Crystals!"],
-                   "iceandfire:lightning_dragon_heart", -1.0, 2.5, ["intro"], xp=450, shape="hexagon"),
+            # === COLUMN 1: TIER 1 FRONTIER HUNTS (x = -4.0, 1.20x HP / 1.15x DMG) ===
+            item_q("b_wroughtnaut", "T1 Hunt: Ferrous Wroughtnaut", "Underground Chambers (Mowzie's) · 1.20x HP",
+                   ["Strike its back after vertical axe slams! Remembrance: 4x Apotheosis Sigils of Socketing."],
+                   "mowziesmobs:wrought_helmet", -4.0, -3.5, ["intro"], xp=250, shape="diamond", bonus_item="apotheosis:sigil_of_socketing"),
+            item_q("b_automaton", "T1 Hunt: Bronze Automaton", "Overworld Ruins (Mobs of Mythology) · 1.20x HP",
+                   ["Mechanical colossus guarding Bronze & Gears. Remembrance: 3x Create Precision Mechanisms & Oritech Core 2 gate!"],
+                   "mobs_of_mythology:automaton_head", -4.0, -2.1, ["intro"], xp=250, shape="diamond"),
+            item_q("b_void_blossom", "T1 Hunt: Void Blossom", "Deep Overworld Caves (BOMD) · 1.20x HP",
+                   ["Follow Void Lilies underground to fight the subterranean Void Blossom! Remembrance: 4x Ars Source Gem Blocks."],
+                   "bosses_of_mass_destruction:void_thorn", -4.0, -0.7, ["intro"], xp=250, shape="diamond"),
+            item_q("b_yeti", "T1 Hunt: Yeti & Pirate Captain", "Tundra / Seas (Bosses' Rise) · 1.20x HP",
+                   ["Hunt Bosses' Rise's wandering Yeti or Pirate Captain! Remembrance: 4x Silent Gear Crimson Steel."],
+                   "block_factorys_bosses:yeti_ice", -4.0, 0.7, ["intro"], xp=250, shape="diamond"),
+            item_q("b_umvuthi", "T1 Hunt: Umvuthi the Sunbird", "Savanna Groves (Mowzie's) · 1.20x HP",
+                   ["Defeat the Sunbird to claim the Sol Visage and satisfy #vyx:boss_t1."],
+                   "mowziesmobs:sol_visage", -4.0, 2.1, ["intro"], xp=250, shape="diamond"),
+            item_q("b_chaos_night", "T1 Hunt: Born in Chaos Nightmares", "Overworld Nights · Dark Metal & Spirits",
+                   ["Survive Nightmare Stalkers and Missioners for Dark Metal & Ethereal Spirits."],
+                   "born_in_chaos_v1:dark_metal_ingot", -4.0, 3.5, ["intro"], xp=200, shape="diamond"),
 
-            # Column 3: Late-Game Raids (x = 1.5)
-            item_q("b_legendary", "Hunt: Legendary Monsters", "Overworld & Nether Arenas · Danger: Tier 3",
-                   ["Challenge Legendary Monsters bosses (Ancient Guardian, Cloud Golem, Dune Sentinel).",
-                    "Remembrance Unlock: Corrupted Soul + Withered Horn -> 2x Simply Swords Runic Tablets!"],
-                   "legendary_monsters:corrupted_soul", 1.5, -2.5, ["b_wroughtnaut"], xp=500, shape="diamond"),
-            item_q("b_remnant", "Cataclysm: Ancient Remnant", "Cursed Pyramid (Desert) · Danger: Tier 3",
-                   ["Awaken and defeat the Ancient Remnant for Ancient Metal Ingots and Cataclysm desert relics."],
-                   "cataclysm:ancient_metal_ingot", 1.5, -0.8, ["b_fire_dragon"], xp=600, shape="hexagon"),
-            item_q("b_maledictus", "Cataclysm: Maledictus", "Frosted Prison · Danger: Tier 3-4",
-                   ["Storm the Frosted Prison and claim Cursium Ingots from Maledictus."],
-                   "cataclysm:cursium_ingot", 1.5, 0.8, ["b_ice_dragon"], xp=650, shape="hexagon"),
-            item_q("b_leviathan", "Cataclysm: The Leviathan", "Sunken City (Deep Ocean) · Danger: Tier 3-4",
+            # === COLUMN 2: TIER 2 SKY, FIRE & CRYPT HUNTS (x = -1.5, 1.35x HP / 1.25x DMG) ===
+            item_q("b_graveyard_lich", "T2 Hunt: Corrupted Champion (Lich)", "The Graveyard Lich Prison · 1.35x HP",
+                   ["Summon The Graveyard's Lich with the 3 Bone Staff pieces & Blood Vial! Core for EvilCraft Dark Power Gems & 4x Soul-Stained Steel."],
+                   "graveyard:corruption", -1.5, -3.5, ["intro"], xp=350, shape="diamond"),
+            item_q("b_night_lich", "T2 Hunt: Night Lich", "Cold Towers (BOMD) · 1.35x HP",
+                   ["Follow Soul Stars to a Night Lich Tower! Drops Ancient Anima (Remembrance: 4x Iron's Legendary Ink)."],
+                   "bosses_of_mass_destruction:ancient_anima", -1.5, -2.1, ["intro"], xp=400, shape="diamond"),
+            item_q("b_eots", "T2 Hunt: Eye of the Storm", "Deep Aether Brass Dungeon · 1.35x HP",
+                   ["Conquer Deep Aether's Brass Dungeon for Medal of Honor & Skyjade! Remembrance: 3x Iron's Upgrade Orbs."],
+                   "deep_aether:medal_of_honor", -1.5, -0.7, ["intro"], xp=400, shape="hexagon"),
+            item_q("b_cornelia", "T2 Hunt: Captain Cornelia", "Frozen Ocean Ship Graveyard (Aquamirae) · 1.35x HP",
+                   ["Blow the Shell Horn in a Ship Graveyard! Remembrance: 2x Apothic Seashelves."],
+                   "aquamirae:abyssal_amethyst", -1.5, 0.7, ["intro"], xp=350, shape="diamond"),
+            item_q("b_frostmaw", "T2 Hunt: Frostmaw", "Snowy Biomes (Mowzie's) · 1.35x HP",
+                   ["Steal the Ice Crystal from a sleeping Frostmaw! Remembrance: 8x Relic Experience Bottles."],
+                   "mowziesmobs:ice_crystal", -1.5, 2.1, ["intro"], xp=350, shape="diamond", bonus_item="relics:relic_experience_bottle"),
+            item_q("b_fire_dragon", "T2-3 Hunt: Ice & Fire Dragons", "Overworld Roosts & Caves (>700 blocks) · 1.30x HP",
+                   ["Slay Fire, Ice, or Lightning Dragons for Dragon Hearts! Remembrance: 3x Oritech Fluxite / Legendary Ink / Powah Niotic!"],
+                   "iceandfire:fire_dragon_heart", -1.5, 3.5, ["intro"], xp=450, shape="hexagon", bonus_item="iceandfire:bestiary"),
+
+            # === COLUMN 3: TIER 3 UNDER-REALMS & HEAVY RAIDS (x = 1.0, 1.55x HP / 1.35x DMG) ===
+            item_q("b_gauntlet", "T3 Hunt: Nether Gauntlet", "Nether Arenas (BOMD) · 1.55x HP",
+                   ["Smash the Nether Gauntlet inside its Nether arena for Blazing Eyes (#vyx:boss_t2)."],
+                   "bosses_of_mass_destruction:blazing_eye", 1.0, -3.5, ["b_graveyard_lich", "b_night_lich", "b_cornelia", "b_eots"], xp=500, shape="diamond", min_deps=1),
+            item_q("b_infernal_dragon", "T3 Hunt: Underworld Knight & Infernal Dragon", "Nether Arenas (Bosses' Rise) · 1.55x HP",
+                   ["Challenge Bosses' Rise's Underworld Knight & Infernal Dragon! Remembrance: 3x Fire Dragonsteel Ingots."],
+                   "block_factorys_bosses:dragon_skull", 1.0, -2.1, ["b_graveyard_lich", "b_night_lich", "b_fire_dragon"], xp=550, shape="hexagon", min_deps=1),
+            item_q("b_doppelganger", "T3 Hunt: Dark Doppelganger", "Overworld / Dark Sanctums · 1.55x HP",
+                   ["Duel your lethal shadow mirror for Shadow Orbs & Doppelganger Rings! Remembrance: 2x Eldritch Manuscripts."],
+                   "darkdoppelganger:shadow_orb", 1.0, -0.7, ["b_night_lich", "b_cornelia", "b_frostmaw"], xp=550, shape="hexagon", min_deps=1),
+            item_q("b_legendary", "T3 Hunt: Legendary Monsters", "Overworld & Nether Arenas · 1.55x HP",
+                   ["Slay Withered Abomination / Lava Eater / Ancient Guardian. Remembrance: 2x Simply Swords Runic Tablets!"],
+                   "legendary_monsters:corrupted_soul", 1.0, 0.7, ["b_wroughtnaut", "b_automaton"], xp=500, shape="diamond", min_deps=1),
+            item_q("b_remnant", "T3 Raid: Cataclysm Remnant & Maledictus", "Cursed Pyramid / Frosted Prison · 1.55x HP",
+                   ["Conquer Ancient Remnant & Maledictus for Ancient Metal & Cursium Ingots."],
+                   "cataclysm:ancient_metal_ingot", 1.0, 2.1, ["b_fire_dragon", "b_eots"], xp=650, shape="hexagon", min_deps=1),
+            item_q("b_leviathan", "T3 Raid: Cataclysm The Leviathan", "Sunken City (Deep Ocean) · 1.55x HP",
                    ["Offer an Abyssal Sacrifice in the Sunken City to defeat The Leviathan."],
-                   "cataclysm:abyssal_egg", 1.5, 2.5, ["b_cornelia"], xp=700, shape="hexagon"),
+                   "cataclysm:abyssal_egg", 1.0, 3.5, ["b_cornelia", "b_yeti"], xp=700, shape="hexagon", min_deps=1),
 
-            # Column 4: Apex Calamities (x = 4.0)
-            item_q("b_harbinger", "Apex Raid: The Harbinger", "Ancient Factory · Danger: Tier 4",
-                   ["Defeat The Harbinger for Witherite Ingots — unlocks the Meat Shredder, Laser Gatling, and 2x Wyvern Core Remembrance!"],
-                   "cataclysm:witherite_ingot", 4.0, -2.0, ["b_remnant"], xp=850, shape="hexagon", size=1.2),
-            item_q("b_ignis", "Apex Raid: Ignis", "Burning Arena (Nether) · Danger: Tier 4",
-                   ["Challenge Ignis in the Nether Burning Arena for Ignitium Ingots.",
-                    "Remembrance Unlock: Ignitium -> 2x Apotheosis Godforged Pearls!"],
-                   "cataclysm:ignitium_ingot", 4.0, 0.0, ["b_maledictus"], xp=900, shape="hexagon", size=1.2),
-            item_q("b_ender_guardian", "Apex Raid: Ender Guardian", "Ruined Citadel (The End) · Danger: Tier 4",
-                   ["Conquer the Ruined Citadel in The End for a Void Core (unlocks 2x Wyvern Core Remembrance)."],
-                   "cataclysm:void_core", 4.0, 2.0, ["b_leviathan"], xp=950, shape="hexagon", size=1.2),
-            item_q("b_chaos_guardian", "Ultimate Calamity: Chaos Guardian", "Chaos Island (10,000 blocks in The End) · Danger: Tier 5",
-                   ["Bring your whole party, maxed Apotheosis/Draconic/Cataclysm gear, and claim a Chaos Shard!"],
-                   "draconicevolution:chaos_shard", 6.5, 0.0, ["b_harbinger", "b_ignis", "b_ender_guardian"], xp=2500, shape="hexagon", size=1.5),
+            # === COLUMN 4: TIER 4 APEX CALAMITIES (x = 3.5, 1.85x HP / 1.50x DMG) ===
+            item_q("b_wither", "T4 Raid: Wither: Reincarnated", "Overhauled Multi-Phase Wither · 1.30x HP + New AI",
+                   ["Wither: Reincarnated transforms the vanilla Wither into a lethal multi-phase boss! Drops Nether Stars & Tier 3-4 Catalysts."],
+                   "minecraft:nether_star", 3.5, -3.0, ["b_gauntlet", "b_infernal_dragon", "b_doppelganger"], xp=750, shape="hexagon", size=1.15, min_deps=1),
+            item_q("b_obsidilith", "T4 Raid: Obsidilith", "End Rune Pillars (BOMD) · 1.85x HP",
+                   ["Shatter the Obsidilith's runes in The End for Obsidian Hearts & Godforged Pearls."],
+                   "bosses_of_mass_destruction:obsidian_heart", 3.5, -1.5, ["b_gauntlet", "b_doppelganger", "b_legendary"], xp=800, shape="hexagon", size=1.15, min_deps=1),
+            item_q("b_harbinger", "T4 Raid: The Harbinger", "Ancient Factory · 1.85x HP",
+                   ["Claim Witherite Ingots — unlocks Cataclysm Technomancy Orbs & 2x Wyvern Core Remembrance!"],
+                   "cataclysm:witherite_ingot", 3.5, 0.0, ["b_remnant", "b_infernal_dragon"], xp=850, shape="hexagon", size=1.2, min_deps=1),
+            item_q("b_ignis", "T5 Apex Raid: Ignis", "Burning Arena (Nether) · 2.10x HP / 1.65x DMG",
+                   ["Challenge Ignis for Ignitium Ingots! Remembrance: 2x Apotheosis Godforged Pearls."],
+                   "cataclysm:ignitium_ingot", 3.5, 1.5, ["b_remnant", "b_leviathan"], xp=950, shape="hexagon", size=1.2, min_deps=1),
+            item_q("b_ender_guardian", "T5 Apex Raid: Ender Guardian", "Ruined Citadel (The End) · 2.10x HP / 1.65x DMG",
+                   ["Conquer the Ruined Citadel for Void Cores (unlocks 2x Wyvern Core Remembrance)."],
+                   "cataclysm:void_core", 3.5, 3.0, ["b_leviathan", "b_obsidilith"], xp=950, shape="hexagon", size=1.2, min_deps=1),
+
+            # === COLUMN 5: TIER 5 ULTIMATE CALAMITY (x = 6.0) ===
+            item_q("b_chaos_guardian", "T5 Ultimate Calamity: Chaos Guardian", "Chaos Island (10,000 blocks in The End) · 1.25x Shielded HP",
+                   ["Defeat at least 2 Tier 4-5 Apex Bosses, assemble your party with maxed Apotheosis/Draconic/Cataclysm gear, and claim a Chaos Shard!"],
+                   "draconicevolution:chaos_shard", 6.0, 0.0, ["b_wither", "b_obsidilith", "b_harbinger", "b_ignis", "b_ender_guardian"], xp=2500, shape="hexagon", size=1.5, min_deps=2),
         ],
     })
 

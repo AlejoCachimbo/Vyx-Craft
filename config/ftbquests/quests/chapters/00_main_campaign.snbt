@@ -10,8 +10,38 @@
 	quests: [
 		{
 			description: [
-				"Craft the Twilight Realm Key using #vyx:tier_1_catalyst + Diamond + Ender Pearl (or the 4x Diamond exploration recipe)."
-				"Toss it into a 2x2 flower-ringed water pool to open the Twilight Forest portal."
+				"Vyx-Craft uses Branching World Progression: you do NOT need to visit every dimension to reach The End, Space, or Chaos!"
+				"However, EVERY dimension is required for specific mid/late mod progression lines (see EMI and the Vyx-Craft Playbook)."
+				"Defeat any Tier 1 Boss (#vyx:boss_t1) and pick at least ONE Tier 2 realm below to begin your climb!"
+			]
+			icon: { id: "vyx:tier_1_catalyst" }
+			id: "13088EFF99C061F8"
+			rewards: [
+				{
+					id: "7EDBBCF146BCEC25"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: "Choose Your Route — Not Every Realm Is Mandatory!"
+			tasks: [
+				{
+					id: "74A41A5BFD21146E"
+					title: "Tier 1: Frontier Awakening"
+					type: "checkmark"
+				}
+			]
+			title: "Tier 1: Frontier Awakening"
+			x: -6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["13088EFF99C061F8"]
+			description: [
+				"Defeat any Tier 1 Overworld Boss (Wroughtnaut, Automaton, Void Blossom, Yeti, Graveyard Lich, etc.) to forge the Twilight Key."
+				"Required for: Powah Ender Core, EvilCraft Dark Power Gem, Waystones Warp Stone shortcuts."
 			]
 			icon: { id: "vyx:twilight_key" }
 			id: "2FC01D9ECFAEBAA9"
@@ -23,8 +53,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.2d
-			subtitle: "Any Playstyle Catalyst or Exploration works!"
+			subtitle: "Requires #vyx:boss_t1 + #vyx:tier_1_catalyst"
 			tasks: [
 				{
 					id: "7D3EDDE1DBB7946E"
@@ -32,14 +61,14 @@
 					type: "item"
 				}
 			]
-			title: "Tier 1: Forge the Twilight Key"
-			x: -6.0d
-			y: 0.0d
+			title: "Branch A: Forge the Twilight Key"
+			x: -4.5d
+			y: -3.0d
 		}
 		{
 			dependencies: ["2FC01D9ECFAEBAA9"]
 			description: [
-				"Step into The Twilight Forest and begin its classic boss ladder (Naga -> Lich -> Hydra -> Ur-Ghast -> Snow Queen)."
+				"Step into The Twilight Forest and progress Naga -> Lich -> Hydra -> Ur-Ghast for Fiery Ingots & Carminite."
 			]
 			icon: { id: "twilightforest:naga_scale" }
 			id: "55ABA22B4D390E44"
@@ -52,7 +81,7 @@
 			]
 			shape: "hexagon"
 			size: 1.2d
-			subtitle: "Tier 1 Dimension"
+			subtitle: "Tier 2 Branch A (Optional for Main, Core for Powah/EvilCraft)"
 			tasks: [
 				{
 					id: "2423315BCAAAB645"
@@ -62,98 +91,13 @@
 				}
 			]
 			title: "Enter The Twilight Forest"
-			x: -4.0d
-			y: 0.0d
+			x: -2.5d
+			y: -3.0d
 		}
 		{
 			dependencies: ["55ABA22B4D390E44"]
 			description: [
-				"Defeat the Naga and Twilight Lich to progress deeper into the forest."
-			]
-			icon: { id: "twilightforest:lich_trophy" }
-			id: "33713BEBE8E143F3"
-			rewards: [
-				{
-					id: "7F7C1FF7D186115F"
-					type: "xp"
-					xp: 250
-				}
-			]
-			shape: "diamond"
-			subtitle: "Unlock deeper Twilight biomes"
-			tasks: [
-				{
-					id: "14A0B36E44FAC650"
-					item: { count: 1, id: "twilightforest:lich_trophy" }
-					type: "item"
-				}
-			]
-			title: "Twilight Early Bosses: Naga & Lich"
-			x: -4.0d
-			y: -2.0d
-		}
-		{
-			dependencies: ["55ABA22B4D390E44"]
-			description: [
-				"Brave Incendium's fiery biomes, YUNG's Better Nether Fortresses, and Cataclysm's Netherite Monstrosity."
-			]
-			icon: { id: "minecraft:blaze_rod" }
-			id: "43684BF08E6E99A6"
-			rewards: [
-				{
-					id: "5FEE66EC9F82FB41"
-					type: "xp"
-					xp: 250
-				}
-			]
-			shape: "hexagon"
-			size: 1.2d
-			subtitle: "Tier 2 Dimension — Overhauled Nether"
-			tasks: [
-				{
-					id: "3E4C553139CA51D0"
-					dimension: "minecraft:the_nether"
-					title: "Enter The Nether (Incendium)"
-					type: "dimension"
-				}
-			]
-			title: "Enter The Nether (Incendium)"
-			x: -2.0d
-			y: -1.5d
-		}
-		{
-			dependencies: ["55ABA22B4D390E44"]
-			description: [
-				"Build a Glowstone portal frame and activate it with a Water Bucket to enter The Aether."
-			]
-			icon: { id: "aether:enchanted_gravitite" }
-			id: "10C6DDAB88E15E3A"
-			rewards: [
-				{
-					id: "7A14A87091E99584"
-					type: "xp"
-					xp: 250
-				}
-			]
-			shape: "hexagon"
-			size: 1.2d
-			subtitle: "Tier 2 Dimension — Sky Realms"
-			tasks: [
-				{
-					id: "3263DF54695C4DA5"
-					dimension: "aether:the_aether"
-					title: "Ascend to The Aether"
-					type: "dimension"
-				}
-			]
-			title: "Ascend to The Aether"
-			x: -2.0d
-			y: 1.5d
-		}
-		{
-			dependencies: ["33713BEBE8E143F3"]
-			description: [
-				"Slay the Hydra and Ur-Ghast to harvest Tier 2 realm materials."
+				"Claim Fiery Ingots & Carminite for Powah Ender Cores and EvilCraft Dark Power Gems."
 			]
 			icon: { id: "twilightforest:fiery_ingot" }
 			id: "6FD476D495113632"
@@ -174,15 +118,73 @@
 				}
 			]
 			title: "Twilight Climax: Hydra & Ur-Ghast"
-			x: -2.0d
-			y: -3.5d
+			x: -0.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["13088EFF99C061F8"]
+			description: [
+				"Brave Incendium's fiery biomes, BOMD Nether Gauntlet, Bosses' Rise Underworld Knight, and Cataclysm's Netherite Monstrosity."
+			]
+			icon: { id: "minecraft:blaze_rod" }
+			id: "43684BF08E6E99A6"
+			rewards: [
+				{
+					id: "5FEE66EC9F82FB41"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "Tier 2 Branch B — Core Hub for Fire & Industry"
+			tasks: [
+				{
+					id: "3E4C553139CA51D0"
+					dimension: "minecraft:the_nether"
+					title: "Branch B: Enter The Nether (Incendium)"
+					type: "dimension"
+				}
+			]
+			title: "Branch B: Enter The Nether (Incendium)"
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["13088EFF99C061F8"]
+			description: [
+				"Build a Glowstone portal frame and activate with Water. Harvest Gravitite, Zanite, Deep Aether Skyjade & Bio Crystals!"
+			]
+			icon: { id: "aether:enchanted_gravitite" }
+			id: "10C6DDAB88E15E3A"
+			rewards: [
+				{
+					id: "7A14A87091E99584"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "Tier 2 Branch C (Core for AE2, Iron's Orbs & Aircraft)"
+			tasks: [
+				{
+					id: "3263DF54695C4DA5"
+					dimension: "aether:the_aether"
+					title: "Branch C: Ascend to Aether & Deep Aether"
+					type: "dimension"
+				}
+			]
+			title: "Branch C: Ascend to Aether & Deep Aether"
+			x: -2.5d
+			y: 3.0d
 		}
 		{
 			dependencies: ["10C6DDAB88E15E3A"]
 			description: [
-				"Conquer Silver and Gold Dungeons in The Aether for Victory Medals and Enchanted Gravitite."
+				"Conquer Silver/Gold Dungeons & Deep Aether's Brass Dungeon (Eye of the Storm) to unlock Iron's Upgrade Orbs & AE2 Fluix Pearls."
 			]
-			icon: { id: "aether:victory_medal" }
+			icon: { id: "deep_aether:medal_of_honor" }
 			id: "10550AC1CB477410"
 			rewards: [
 				{
@@ -192,25 +194,26 @@
 				}
 			]
 			shape: "diamond"
-			subtitle: "Sky Dungeon Mastery"
+			subtitle: "Victory Medal & Deep Aether Skyjade (#vyx:realm_t2)"
 			tasks: [
 				{
 					id: "533543180238FC02"
-					item: { count: 1, id: "aether:victory_medal" }
+					item: { count: 1, id: "deep_aether:medal_of_honor" }
 					type: "item"
 				}
 			]
-			title: "Aether Dungeons: Valkyrie & Sun Spirit"
-			x: -2.0d
-			y: 3.5d
+			title: "Sky Dungeons: Valkyrie & Eye of the Storm"
+			x: -0.5d
+			y: 3.0d
 		}
 		{
-			dependencies: ["43684BF08E6E99A6", "10C6DDAB88E15E3A"]
+			dependencies: ["6FD476D495113632", "43684BF08E6E99A6", "10550AC1CB477410"]
 			description: [
-				"Combine #vyx:realm_t2 with any #vyx:tier_2_catalyst to forge the Undergarden Catalyst."
+				"Unlocks The Undergarden (parallel to Eternal Starlight!). Required for Oritech Core 4, HNN Matrices & Simply Swords Runic Tablets."
 			]
 			icon: { id: "undergarden:catalyst" }
 			id: "5C53D5963EDD1133"
+			min_required_dependencies: 1
 			rewards: [
 				{
 					id: "7C4B3E45F8E0D427"
@@ -219,7 +222,7 @@
 				}
 			]
 			shape: "hexagon"
-			subtitle: "Requires Tier 2 Realm + Playstyle Catalyst"
+			subtitle: "Requires #vyx:realm_t2 + #vyx:boss_t2 + #vyx:tier_2_catalyst"
 			tasks: [
 				{
 					id: "76A3572C8DCDC0A5"
@@ -227,14 +230,14 @@
 					type: "item"
 				}
 			]
-			title: "Tier 3: Craft the Undergarden Catalyst"
-			x: 0.0d
-			y: 0.0d
+			title: "Tier 3A: Undergarden Catalyst"
+			x: 1.5d
+			y: -3.0d
 		}
 		{
 			dependencies: ["5C53D5963EDD1133"]
 			description: [
-				"Light a Stone Brick portal with your Undergarden Catalyst. Mine Cloggrum, Froststeel, Utherium, and Forgotten Ingots."
+				"Light a Stone Brick portal with your Undergarden Catalyst. Mine Cloggrum, Froststeel, Utherium & Forgotten Ingots."
 			]
 			icon: { id: "undergarden:forgotten_ingot" }
 			id: "5340B6C2D82644E8"
@@ -247,7 +250,7 @@
 			]
 			shape: "hexagon"
 			size: 1.2d
-			subtitle: "Tier 3 Dimension — Subterranean Realm"
+			subtitle: "Tier 3 Branch A — Core for Oritech, HNN & Runic Blades"
 			tasks: [
 				{
 					id: "64886D75923011BE"
@@ -257,81 +260,26 @@
 				}
 			]
 			title: "Enter The Undergarden"
-			x: 2.0d
-			y: -1.5d
+			x: 3.5d
+			y: -3.0d
 		}
 		{
-			dependencies: ["5340B6C2D82644E8"]
+			dependencies: ["43684BF08E6E99A6", "5340B6C2D82644E8", "513753EE90AE12D6"]
 			description: [
-				"Combine #vyx:realm_t3 with any #vyx:tier_3_catalyst to craft the Seeking Eye."
-			]
-			icon: { id: "eternal_starlight:seeking_eye" }
-			id: "57422AAEEA0B2CF0"
-			rewards: [
-				{
-					id: "3B8DE247D648417A"
-					type: "xp"
-					xp: 350
-				}
-			]
-			shape: "hexagon"
-			subtitle: "Unlocks Eternal Starlight"
-			tasks: [
-				{
-					id: "4ACB4C62E88CE7DF"
-					item: { count: 1, id: "eternal_starlight:seeking_eye" }
-					type: "item"
-				}
-			]
-			title: "Forge the Seeking Eye"
-			x: 2.0d
-			y: 1.5d
-		}
-		{
-			dependencies: ["57422AAEEA0B2CF0"]
-			description: [
-				"Follow the Seeking Eye to a Starlight Portal and challenge the Starlight Golem and Lunar Monstrosity."
-			]
-			icon: { id: "eternal_starlight:aethersent_ingot" }
-			id: "513753EE90AE12D6"
-			rewards: [
-				{
-					id: "4FFCDC4E12398CDB"
-					type: "xp"
-					xp: 400
-				}
-			]
-			shape: "hexagon"
-			size: 1.2d
-			subtitle: "Tier 3 Dimension — Arcane Starlight Realm"
-			tasks: [
-				{
-					id: "72A151EA22191494"
-					dimension: "eternal_starlight:starlight"
-					title: "Enter Eternal Starlight"
-					type: "dimension"
-				}
-			]
-			title: "Enter Eternal Starlight"
-			x: 4.0d
-			y: 1.5d
-		}
-		{
-			dependencies: ["5340B6C2D82644E8", "513753EE90AE12D6"]
-			description: [
-				"Claim the Heart of the Deep from a Warden (or use the Tier 3 Echo Shard backup recipe)."
+				"Claim a Heart of the Deep from an Ancient City Warden (or via the Tier 3 backup recipe). Core for Dark Magic & Eldritch Spells!"
 			]
 			icon: { id: "deeperdarker:heart_of_the_deep" }
 			id: "54ECA2C641187BFA"
+			min_required_dependencies: 1
 			rewards: [
 				{
 					id: "6EE55FA13ABBB2E3"
 					type: "xp"
-					xp: 500
+					xp: 450
 				}
 			]
 			shape: "hexagon"
-			subtitle: "Slay the Warden or craft via Tier 3 Mastery"
+			subtitle: "Slay the Warden OR craft with #vyx:realm_t3 + #vyx:boss_t3"
 			tasks: [
 				{
 					id: "5210EF044643CBA9"
@@ -339,14 +287,14 @@
 					type: "item"
 				}
 			]
-			title: "Tier 4: Heart of the Deep"
-			x: 4.0d
-			y: -1.5d
+			title: "Tier 3B: Heart of the Deep"
+			x: 1.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["54ECA2C641187BFA"]
 			description: [
-				"Activate the Ancient City portal frame with your Heart of the Deep for Reinforced Echo Shards and Warden Carapaces."
+				"Activate the Ancient City portal for Reinforced Echo Shards, Soul Crystals & Warden Carapaces."
 			]
 			icon: { id: "deeperdarker:reinforced_echo_shard" }
 			id: "68659575C7BD1054"
@@ -359,7 +307,7 @@
 			]
 			shape: "hexagon"
 			size: 1.2d
-			subtitle: "Tier 4 Dimension — Deeper & Darker"
+			subtitle: "Tier 3/4 Branch B — Core for Eternal Stella, Marid 6x & Eldritch"
 			tasks: [
 				{
 					id: "6EDD36639BD796D4"
@@ -369,16 +317,75 @@
 				}
 			]
 			title: "Enter The Otherside"
-			x: 6.0d
-			y: -1.5d
+			x: 3.5d
+			y: 0.0d
 		}
 		{
-			dependencies: ["68659575C7BD1054"]
+			dependencies: ["6FD476D495113632", "43684BF08E6E99A6", "10550AC1CB477410"]
 			description: [
-				"Fill a YUNG's Better Stronghold portal with 12 unique Eyes. Check EMI for 8 deterministic realm/playstyle Eye recipes!"
+				"Decoupled from Undergarden! Required for Powah Niotic, Thaumaturge Void Metal, Ars Energistique & Cataclysm Technomancy."
+			]
+			icon: { id: "eternal_starlight:seeking_eye" }
+			id: "57422AAEEA0B2CF0"
+			min_required_dependencies: 1
+			rewards: [
+				{
+					id: "3B8DE247D648417A"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Requires #vyx:realm_t2 + #vyx:boss_t2 + #vyx:tier_2_catalyst"
+			tasks: [
+				{
+					id: "4ACB4C62E88CE7DF"
+					item: { count: 1, id: "eternal_starlight:seeking_eye" }
+					type: "item"
+				}
+			]
+			title: "Tier 3C: Forge the Seeking Eye"
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["57422AAEEA0B2CF0"]
+			description: [
+				"Follow the Seeking Eye to a Starlight Portal and challenge the Starlight Golem & Lunar Monstrosity."
+			]
+			icon: { id: "eternal_starlight:aethersent_ingot" }
+			id: "513753EE90AE12D6"
+			rewards: [
+				{
+					id: "4FFCDC4E12398CDB"
+					type: "xp"
+					xp: 400
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "Tier 3 Branch C — Core for Starlight Wizardry, Powah & Magitek"
+			tasks: [
+				{
+					id: "72A151EA22191494"
+					dimension: "eternal_starlight:starlight"
+					title: "Enter Eternal Starlight"
+					type: "dimension"
+				}
+			]
+			title: "Enter Eternal Starlight"
+			x: 3.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["43684BF08E6E99A6", "6FD476D495113632", "10550AC1CB477410", "5340B6C2D82644E8", "513753EE90AE12D6", "68659575C7BD1054"]
+			description: [
+				"Fill a YUNG's Better Stronghold portal with ANY 12 unique End Remastered Eyes."
+				"Dungeon structures remain active AND 8 deterministic craftable Eyes exist across realms — visit only the realms your build loves!"
 			]
 			icon: { id: "endrem:magical_eye" }
 			id: "2FBE2C7094414A98"
+			min_required_dependencies: 1
 			rewards: [
 				{
 					id: "52C94637D62F2392"
@@ -387,7 +394,8 @@
 				}
 			]
 			shape: "hexagon"
-			subtitle: "Dungeon loot OR craftable Realm-tied Eyes!"
+			size: 1.2d
+			subtitle: "Dungeon loot OR craftable Realm Eyes — ANY route converges here!"
 			tasks: [
 				{
 					id: "4E888E51AC6F642B"
@@ -395,14 +403,14 @@
 					type: "item"
 				}
 			]
-			title: "End Remastered: 12 Unique Eyes"
+			title: "Tier 4 Convergence: 12 Unique End Eyes"
 			x: 6.0d
-			y: 1.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["2FBE2C7094414A98"]
 			description: [
-				"Defeat the Ender Dragon on YUNG's Better End Island and explore Enderscape's biomes for Nebulite."
+				"Defeat the Ender Dragon and explore Enderscape for Nebulite (required for AE2 Quantum, Oritech Core 6 & Tesseracts)."
 			]
 			icon: { id: "enderscape:nebulite" }
 			id: "2A88A0842F2ACF5A"
@@ -415,7 +423,7 @@
 			]
 			shape: "hexagon"
 			size: 1.2d
-			subtitle: "Tier 4 Dimension — Dragon & Enderscape"
+			subtitle: "Tier 4 Convergence — Dragon, Enderscape & Void Core"
 			tasks: [
 				{
 					id: "4B8B3AEBF39FE5D9"
@@ -429,12 +437,13 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["2A88A0842F2ACF5A"]
+			dependencies: ["2A88A0842F2ACF5A", "68659575C7BD1054"]
 			description: [
-				"Combine #vyx:realm_t4 + any #vyx:tier_4_catalyst to build Stellaris's Rocket Station."
+				"Defeat a Tier 4 Apex Boss (Warden, Harbinger, Ignis, Ender Guardian or Maledictus) and build Stellaris's Rocket Station!"
 			]
 			icon: { id: "stellaris:rocket_station" }
 			id: "686DF9CE4A1EACC7"
+			min_required_dependencies: 1
 			rewards: [
 				{
 					id: "10B71B735E14DE3B"
@@ -444,7 +453,7 @@
 			]
 			shape: "hexagon"
 			size: 1.2d
-			subtitle: "Unlocks Stellaris Spaceflight"
+			subtitle: "Requires #vyx:realm_t4 + #vyx:boss_t4 + #vyx:tier_4_catalyst"
 			tasks: [
 				{
 					id: "1F7117D34B04EE50"
@@ -459,7 +468,7 @@
 		{
 			dependencies: ["686DF9CE4A1EACC7"]
 			description: [
-				"Launch to the Moon and mine Desh Ingots to push deeper into Mars, Venus, and Mercury."
+				"Launch to the Moon and mine Desh Ingots — Space metals unlock Draconic Evolution & Apotheosis Godforged Pearls!"
 			]
 			icon: { id: "stellaris:desh_ingot" }
 			id: "34469EAF011051AF"
@@ -472,7 +481,7 @@
 			]
 			shape: "hexagon"
 			size: 1.2d
-			subtitle: "Stellaris Tier 5 — Harvest Desh"
+			subtitle: "Stellaris Tier 5 — Harvest Desh (Unlocks Draconic Wyvern)"
 			tasks: [
 				{
 					id: "260622E6D4335E49"
@@ -488,7 +497,7 @@
 		{
 			dependencies: ["34469EAF011051AF"]
 			description: [
-				"Explore Mars, Venus, and Mercury for Heavy Metal, Corronium, Neptunium, and Plutonium."
+				"Explore Mars, Venus & Mercury for Heavy Metal (Godforged Pearls), Corronium, Neptunium & Plutonium."
 			]
 			icon: { id: "stellaris:corronium_ingot" }
 			id: "15613BDFAE179D1A"
@@ -501,7 +510,7 @@
 			]
 			shape: "hexagon"
 			size: 1.2d
-			subtitle: "Stellaris Tier 5 — Deep Space Metals"
+			subtitle: "Stellaris Tier 5 — Heavy Metal, Corronium & Neptunium"
 			tasks: [
 				{
 					id: "3B343A5DB7D38D03"
@@ -511,13 +520,13 @@
 				}
 			]
 			title: "Red Frontier: Mars & Beyond"
-			x: 12.0d
-			y: 1.5d
+			x: 14.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["34469EAF011051AF"]
 			description: [
-				"Use Space/End materials (#vyx:realm_t5) + #vyx:tier_4_catalyst to forge your Wyvern Core and Fusion Crafting Core."
+				"Forge your Wyvern Core and Fusion Crafting Core to enter the Draconic Evolution endgame!"
 			]
 			icon: { id: "draconicevolution:crafting_core" }
 			id: "6DC3F9EA5C53B21B"
@@ -530,7 +539,7 @@
 			]
 			shape: "hexagon"
 			size: 1.2d
-			subtitle: "Draconic Evolution Endgame Gateway"
+			subtitle: "Requires Space (#vyx:realm_t5) + #vyx:boss_t4 + #vyx:tier_4_catalyst"
 			tasks: [
 				{
 					id: "175B8BF342B22F39"
@@ -539,16 +548,17 @@
 				}
 			]
 			title: "Awaken Draconic Fusion"
-			x: 14.0d
-			y: 0.0d
+			x: 12.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["6DC3F9EA5C53B21B", "15613BDFAE179D1A"]
 			description: [
-				"Venture 10,000 blocks out in The End to a Chaos Island and defeat the Chaos Guardian with your party!"
+				"Venture 10,000 blocks out in The End to a Chaos Island and defeat the scaled Chaos Guardian with your party!"
 			]
 			icon: { id: "draconicevolution:chaos_shard" }
 			id: "68EC3488CA3A1184"
+			min_required_dependencies: 1
 			rewards: [
 				{
 					id: "465CD17690B5A31E"
