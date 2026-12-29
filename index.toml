@@ -93,6 +93,10 @@ file = "config/entityculling.json"
 hash = "b062423fd181f0346ee0b97b3ef2aa6cf538e5b664a4a7e9f12908147ac8be6e"
 
 [[files]]
+file = "config/fallingtree.json"
+hash = "7f38dfac3880315033e8a783a3207a060e0ad4737cfa4ad21fe3d1ad7bda5028"
+
+[[files]]
 file = "config/fancymenu/assets/btn_hover.png"
 hash = "3ba152aa1d388e9bc5e2b3079ac6eb502696d0762f37174ed6c2c1323c89de27"
 
@@ -127,6 +131,10 @@ hash = "17c3696173fd1a48a076bc930b743f8b2c9a6a4825ae63dfdb3a63e42b943d3f"
 [[files]]
 file = "config/ftbchunks-client.snbt"
 hash = "2b07a88dce546da0809b06a5f0c3db477f877ef9ed94f20193154fc96b2a5fd5"
+
+[[files]]
+file = "config/ftbchunks-world.snbt"
+hash = "683238e729dd2b798e5549711b292b0224e0c46de005e9a16213ee00d05a1e10"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
@@ -1651,6 +1659,18 @@ hash = "02e0b4e8d12ca2b0e1f12779948e302b48d5d4c4c98f55ce3da07851d1744fea"
 [[files]]
 file = "config/sparsestructures.json5"
 hash = "38efacf697f5d607fd469a015e123e0ad7e60cc699bd84f8cd341e55c97542d2"
+
+[[files]]
+file = "config/xaero/lib/common.cfg"
+hash = "d46dfe4bfd416bfcdd2b757d33744b4e4595f489b6507eae3c62f5389b11a7c1"
+
+[[files]]
+file = "config/xaero/minimap/default_radar_categories_client.json"
+hash = "8c0eeafaec9dbc3f57162bd7099e65e6db26bd6cdb9a0e0ddc21c213abe4de17"
+
+[[files]]
+file = "config/xaero/minimap/profiles/default.cfg"
+hash = "f1ff62b22cfc97486d00e8bd3367a3207f0a8da235e7b365c5aa2a54e3f8dc25"
 
 [[files]]
 file = "config/xaero/world-map/profiles/default.cfg"

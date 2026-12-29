@@ -1544,10 +1544,22 @@
       "size": 75378
     },
     {
+      "path": "config/fallingtree.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/fallingtree.json",
+      "sha256": "7f38dfac3880315033e8a783a3207a060e0ad4737cfa4ad21fe3d1ad7bda5028",
+      "size": 3766
+    },
+    {
       "path": "config/fml.toml",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/fml.toml",
       "sha256": "17c3696173fd1a48a076bc930b743f8b2c9a6a4825ae63dfdb3a63e42b943d3f",
       "size": 1240
+    },
+    {
+      "path": "config/ftbchunks-world.snbt",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbchunks-world.snbt",
+      "sha256": "683238e729dd2b798e5549711b292b0224e0c46de005e9a16213ee00d05a1e10",
+      "size": 9515
     },
     {
       "path": "config/ftbquests/quests/chapter_groups.snbt",
@@ -3786,6 +3798,24 @@
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/sparsestructures.json5",
       "sha256": "38efacf697f5d607fd469a015e123e0ad7e60cc699bd84f8cd341e55c97542d2",
       "size": 946
+    },
+    {
+      "path": "config/xaero/lib/common.cfg",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/xaero/lib/common.cfg",
+      "sha256": "d46dfe4bfd416bfcdd2b757d33744b4e4595f489b6507eae3c62f5389b11a7c1",
+      "size": 235
+    },
+    {
+      "path": "config/xaero/minimap/default_radar_categories_client.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/xaero/minimap/default_radar_categories_client.json",
+      "sha256": "8c0eeafaec9dbc3f57162bd7099e65e6db26bd6cdb9a0e0ddc21c213abe4de17",
+      "size": 6263
+    },
+    {
+      "path": "config/xaero/minimap/profiles/default.cfg",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/xaero/minimap/profiles/default.cfg",
+      "sha256": "f1ff62b22cfc97486d00e8bd3367a3207f0a8da235e7b365c5aa2a54e3f8dc25",
+      "size": 3825
     },
     {
       "path": "config/xaero/world-map/profiles/default.cfg",
