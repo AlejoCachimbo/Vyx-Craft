@@ -2,6 +2,7 @@
 """Build the shared FTB Quests 2101 book, its English text, and the matching crafting projects."""
 import hashlib
 import json
+import re
 from pathlib import Path
 import sys
 
@@ -394,8 +395,21 @@ def snbt(value, depth=0):
     return json.dumps(value, ensure_ascii=False)
 
 
+def ftb_escape(value):
+    """Escape literal '&' as '\\&' for FTB Library's TextComponentParser."""
+    if isinstance(value, str):
+        return re.sub(r"(?<!\\)&", r"\\&", value)
+    if isinstance(value, list):
+        return [ftb_escape(v) for v in value]
+    if isinstance(value, dict):
+        return {k: ftb_escape(v) for k, v in value.items()}
+    return value
+
+
 def render():
     chapters, lang, chapter_groups = build()
+    safe_lang = ftb_escape(lang)
+    safe_groups = [{"id": grp["id"], "title": ftb_escape(grp["title"])} for grp in chapter_groups]
     data = dict(version=13, default_autoclaim_rewards="disabled", default_consume_items=False,
                 default_quest_disable_jei=False, default_quest_shape="circle", default_reward_team=False,
                 detection_delay=20, drop_book_on_death=False, drop_loot_crates=False, emergency_items_cooldown=300,
@@ -410,9 +424,9 @@ def render():
         js += [f"    '{item}'," for item in inputs.split()]
         js.append(f"  ]).id('vyx:joint_{a}_{b}')")
     return {BOOK / "data.snbt": snbt(data) + "\n",
-            BOOK / "chapter_groups.snbt": snbt({"chapter_groups": chapter_groups}) + "\n",
+            BOOK / "chapter_groups.snbt": snbt({"chapter_groups": safe_groups}) + "\n",
             **{BOOK / "chapters" / (c["filename"] + ".snbt"): snbt(c) + "\n" for c in chapters},
-            BOOK / "lang/en_us.snbt": snbt(lang) + "\n",
+            BOOK / "lang/en_us.snbt": snbt(safe_lang) + "\n",
             ROOT / "kubejs/server_scripts/vyx_joint_projects.js": "\n".join(js + ["})", ""])}
 
 

@@ -122,6 +122,14 @@ for a, b, _, _, item, count, _, _ in g["PROJECTS"]:
     assert len(q["dependencies"]) == 2 and "min_required_dependencies" not in q
     assert q["tasks"][0]["count"] == count and q["tasks"][0]["item"]["id"] == item
 
+import json, re
+for snbt_file in (g["BOOK"] / "lang/en_us.snbt", g["BOOK"] / "chapter_groups.snbt"):
+    raw = snbt_file.read_text(encoding="utf-8")
+    for m in re.finditer(r'"([^"\\]*(?:\\.[^"\\]*)*)"', raw):
+        val = json.loads(m.group(0))
+        assert not re.search(r"(?<!\\)&", val), f"Unescaped '&' in {snbt_file}: {val!r}"
+        assert "{" not in val, f"Unescaped '{{' in {snbt_file}: {val!r}"
+
 assert {p.stem for p in (g["BOOK"] / "chapters").glob("*.snbt")} == {c["filename"] for c in chapters}
 for file, text in g["render"]().items():
     assert file.read_text(encoding="utf-8") == text, f"Stale {file}, run generate-quests.py"

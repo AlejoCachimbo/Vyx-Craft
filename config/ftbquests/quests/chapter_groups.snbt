@@ -1,10 +1,10 @@
 {
 	chapter_groups: [
-		{ id: "5BB6A61242A7C52C", title: "Campaign & Hunts" }
-		{ id: "145E2F7FE663A288", title: "RPG, Gear & Enchanting" }
-		{ id: "63F82C86E9599879", title: "Engineering & Automation" }
-		{ id: "156BD10D14857930", title: "Arcane & Occult Magic" }
-		{ id: "1A105E2CDCA4BF61", title: "Realms & Frontier" }
-		{ id: "186030DF3A070411", title: "Endgame & Cosmos" }
+		{ id: "5BB6A61242A7C52C", title: "Campaign \\& Hunts" }
+		{ id: "145E2F7FE663A288", title: "RPG, Gear \\& Enchanting" }
+		{ id: "63F82C86E9599879", title: "Engineering \\& Automation" }
+		{ id: "156BD10D14857930", title: "Arcane \\& Occult Magic" }
+		{ id: "1A105E2CDCA4BF61", title: "Realms \\& Frontier" }
+		{ id: "186030DF3A070411", title: "Endgame \\& Cosmos" }
 	]
 }
