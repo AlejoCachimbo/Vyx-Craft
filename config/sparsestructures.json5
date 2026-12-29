@@ -1,0 +1,38 @@
+// Vyx-Craft Structure Density Tuning (Sparse Structures 3.0)
+// Spreads structures cleanly across the world (1.65x spacing -> ~2.7x less clutter per area)
+// and assigns unique id-based salts so modded structures stop colliding on top of each other,
+// while keeping core progression structures comfortably reachable.
+{
+  "spreadFactor": 1.65,
+  "idBasedSalt": true,
+  "customSpreadFactors": [
+    {
+      "structure": "minecraft:strongholds",
+      "factor": 1.0
+    },
+    {
+      "structure": "minecraft:villages",
+      "factor": 1.3
+    },
+    {
+      "structure": "minecraft:ancient_cities",
+      "factor": 1.25
+    },
+    {
+      "structure": "minecraft:nether_complexes",
+      "factor": 1.25
+    },
+    {
+      "structure": "minecraft:end_cities",
+      "factor": 1.2
+    },
+    {
+      "structure": "minecraft:trial_chambers",
+      "factor": 1.35
+    },
+    {
+      "structure": "minecraft:mansion",
+      "factor": 1.65
+    }
+  ]
+}

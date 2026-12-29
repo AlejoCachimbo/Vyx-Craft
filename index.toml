@@ -50,7 +50,7 @@ hash = "0f02edc450de4173f95a0d6c293b77aae3fb7a21944920a3632e902c3ef01669"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
-hash = "72bfeab5e3cbbe561fd3c82b3d68fcaef867470991f76b994e645a2352eca1a2"
+hash = "2dfdab7a1bc6cdc958ebb9eddaebcc61065695ec600c1881df380ecb8796ddd2"
 
 [[files]]
 file = "config/fancymenu/options.txt"
@@ -1501,8 +1501,16 @@ file = "config/powah.json5"
 hash = "ccc0d22d0d84452114ad1135cbffa97ae6306a9c10987d515f832266071ae252"
 
 [[files]]
+file = "config/servercore/config.yml"
+hash = "38038adf6c4edee11839c808a43a216a4ea362001a5200ef1dd6450811339048"
+
+[[files]]
 file = "config/simplytooltips/config.toml"
 hash = "8d841088fcf91c96c3c4bff112f604961129c55687906fa0e8fd3968cc45002a"
+
+[[files]]
+file = "config/sparsestructures.json5"
+hash = "38efacf697f5d607fd469a015e123e0ad7e60cc699bd84f8cd341e55c97542d2"
 
 [[files]]
 file = "defaultconfigs/ars_nouveau-server.toml"
@@ -1880,6 +1888,11 @@ hash = "08a334ae5565e122d26b819cba16ce784776a10fe100ab2b22de72a5a2bac653"
 metafile = true
 
 [[files]]
+file = "mods/critters-and-companions.pw.toml"
+hash = "6510577a3f287e952ca1c3fde030cfbb8aac0dbfe0feaa24c6ef9b163fca8472"
+metafile = true
+
+[[files]]
 file = "mods/curios.pw.toml"
 hash = "9ba9429afe373ac3b955325120adfd18d5cb342db0f7e12fb7774839a05c587d"
 metafile = true
@@ -2090,6 +2103,11 @@ hash = "afbf995d300c4337cc36704087731f5c9a3d7bc49f9110bcfe72b9c345f24bd7"
 metafile = true
 
 [[files]]
+file = "mods/herd-instinct.pw.toml"
+hash = "a939b2a6f97e57bc56fe3730879779e802f69ecc04b729b881385a6cd86c4f10"
+metafile = true
+
+[[files]]
 file = "mods/hostile-neural-networks.pw.toml"
 hash = "534542ea5df1738d5a0a4690fda61afd9c1bc04a2d7b35903218eb972b2d64ff"
 metafile = true
@@ -2237,6 +2255,16 @@ metafile = true
 [[files]]
 file = "mods/legendary-tooltips.pw.toml"
 hash = "9ca14134538c66b6d8ef74107f6b15ba9487ec632d984427e84ad38aa47afa60"
+metafile = true
+
+[[files]]
+file = "mods/lets-do-foundation.pw.toml"
+hash = "a5fe53a23602cdc809da62b0c273ab87f7c58c09cab98d9bffad387e3aca91e9"
+metafile = true
+
+[[files]]
+file = "mods/lets-do-wildernature.pw.toml"
+hash = "1e04e66687eb316ae36cef1c083adf89b7e646d15cd759b05c8134558febad9b"
 metafile = true
 
 [[files]]
@@ -2537,6 +2565,11 @@ metafile = true
 [[files]]
 file = "mods/spark.pw.toml"
 hash = "593fa7b30ab016aa45be07bd6bef3a9f160ed0f24689850d60bf84995d69b843"
+metafile = true
+
+[[files]]
+file = "mods/sparsestructures.pw.toml"
+hash = "993b4e4970e1a5ef2fe7c6712212f57a84dcf8b31d4b6863540b6395c4f9ce09"
 metafile = true
 
 [[files]]

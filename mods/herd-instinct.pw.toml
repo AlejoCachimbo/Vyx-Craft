@@ -1,0 +1,13 @@
+name = "Herd Instinct"
+filename = "herdinstinct-neoforge-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/2Xpup9Ls/versions/O5Ddijp5/herdinstinct-neoforge-1.0.0.jar"
+hash-format = "sha512"
+hash = "416cff97d10e662c40c6680f629aed5091fac409d9f669db9fe9a71282fad4574b22a42d15234f1a99ec58f08cac1daf5ba14b8713d7f84115cabaec15afadce"
+
+[update]
+[update.modrinth]
+mod-id = "2Xpup9Ls"
+version = "O5Ddijp5"
