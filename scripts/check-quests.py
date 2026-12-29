@@ -91,14 +91,16 @@ assert len(contracts) == 25
 assert contracts == {q["id"] for q in board["quests"][1:-1]}
 assert {by_id[q]["tasks"][0]["entity"] for q in contracts
         if by_id[q]["tasks"][0]["type"] == "kill"} == {"minecraft:warden", "minecraft:ender_dragon"}
-assert by_id[victory]["min_required_dependencies"] == 1
+assert "min_required_dependencies" not in by_id[victory]
 assert set(by_id[victory]["dependencies"]) == {master, campaign("t5_chaos")}
 skip_guides = {q["id"] for c in guides for q in c["quests"]}
 skip_story = {q["id"] for q in chapter["quests"]} - {home, victory}
-assert victory in reachable(skip_story | skip_guides)
+# Victory requires BOTH all 25 bosses (master_hunter) AND the Chaos Guardian (t5_chaos).
+assert victory not in reachable(skip_story | skip_guides)
+assert victory not in reachable({campaign("t5_chaos")})
+assert victory not in reachable({master})
 for missing in contracts:
-    assert victory not in reachable({missing, campaign("t5_chaos")})
-assert victory not in reachable({master, campaign("t5_chaos")})
+    assert victory not in reachable({missing})
 
 # No specific first realm, End eye, or playstyle should be mandatory for the finale.
 hubs = {q["id"] for q in chapter["quests"] if q["shape"] == "gear"}
@@ -106,7 +108,7 @@ assert len(hubs) == 4
 for pair in combinations(["t1_tf_dim", "t2_nether", "t2_aether"], 2):
     for realm in ("t4_end", "t4_otherside"):
         for final in ("t5_mars", "t5_draconic"):
-            assert victory in reachable(hubs | contracts | skip_guides | {campaign(k) for k in (*pair, realm, final)})
+            assert victory in reachable(hubs | skip_guides | {campaign(k) for k in (*pair, realm, final)})
 assert not any(t.get("item", {}).get("id", "").startswith("endrem:") for q in quests for t in q["tasks"])
 
 for _, path, _ in g["PATHS"].values():

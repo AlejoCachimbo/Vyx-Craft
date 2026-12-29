@@ -154,11 +154,11 @@ def build():
         lang[f"quest.{qid}.quest_subtitle"] = subtitle
         lang[f"quest.{qid}.quest_desc"] = note.split("|")
 
-    add("welcome", "Welcome to Vyx-Craft", "Start here • Two ways to win",
-        "Check this box to begin. Your team wins by completing either route. Return to Champions of Vyx-Craft just below this quest to claim victory.|"
+    add("welcome", "Welcome to Vyx-Craft", "Start here • Conquer all bosses & the Chaos Guardian",
+        "Check this box to begin. To win Vyx-Craft, your team must defeat ALL 25 bosses on the Hunt Board AND conquer the Chaos Guardian in the End, then claim Champions of Vyx-Craft just below this quest.|"
         "Campaign • Follow the hexagons to the right. Reach the Moon, visit Mars or build the Fusion Crafting Core, then defeat the Chaos Guardian in the End and recover a Chaos Shard.|"
-        "Hunts • Open the Hunt Board tab and check The hunt board before fighting. Complete all 25 contracts in any order and check Master Hunter. You can skip space entirely.|"
-        "Your twelve paths and the mod guide tabs are optional. Follow the large hexagons for milestones, circles for side projects and diamonds for joint projects. Use EMI to look up each target.|"
+        "Hunt Board • Open the Hunt Board tab and check The hunt board before fighting. Complete all 25 boss contracts in any order and check Master Hunter.|"
+        "Your twelve paths and the 21 mod guide tabs are optional. Follow the large hexagons for milestones, circles for side projects and diamonds for joint projects. Use EMI to look up each target.|"
         "Hold items before placing or spending them. Your team shares progress. Each player claims rewards separately.",
         0, 0, "", {"type": "checkmark"}, 5, "bread*3 torch*8", section=HOME,
         icon="vyx:tier_5_catalyst", shape="hexagon", size=1.7)
@@ -235,13 +235,13 @@ def build():
         "Use space metals and a T4 trophy for the Wyvern Core. Add a second trophy and T4 realm materials to make the Fusion Crafting Core.",
         25, 2, "t5_moon", "draconicevolution:crafting_core", 400, "experience_bottle*24", shape="hexagon")
     add("t5_chaos", "The Chaos Guardian", "Finale • Mars or fusion",
-        "After Mars or fusion, enter the End even if you took the Otherside route to space. Prepare reliable flight, charged gear, ranged damage and a return plan. Mark a safe point well away from the Chaos Island.|Break the Guardian’s crystal defenses and defeat it. Mine the exposed Chaos Crystal at the island center and escape the implosion. Hold a Chaos Shard for team credit, then check Champions of Vyx-Craft on the campaign map.",
+        "After Mars or fusion, enter the End even if you took the Otherside route to space. Prepare reliable flight, charged gear, ranged damage and a return plan. Mark a safe point well away from the Chaos Island.|Break the Guardian’s crystal defenses and defeat it. Mine the exposed Chaos Crystal at the island center and escape the implosion. Hold a Chaos Shard for team credit. Once Master Hunter (all 25 boss hunts) is also complete, check Champions of Vyx-Craft on the Campaign Map.",
         28, 0, "t5_draconic t5_mars", "draconicevolution:chaos_shard", 1000, "beacon", minimum=1, shape="hexagon", size=1.6)
 
     # Keep the original identities when moving hunts to their own chapter.
-    add("intro", "The hunt board", "Hunt victory • Open all 25 contracts",
-        "Check here before your first fight. All 25 contracts open together. Read each target carefully. The Warden and Ender Dragon require kills. Hold the other 23 trophies before using them.|"
-        "Mark dangerous lairs and come back with better gear. Difficulty estimates and crafting tiers can differ. After all five rows are complete, check Master Hunter here and claim victory on the Campaign Map.",
+    add("intro", "The hunt board", "Victory pillar • Open all 25 boss contracts",
+        "Check here before your first fight. All 25 boss contracts open together. Read each target carefully. The Warden and Ender Dragon require kills. Hold the other 23 trophies before using them.|"
+        "Mark dangerous lairs and come back with better gear. Difficulty estimates and crafting tiers can differ. Complete all five rows and check Master Hunter here — required alongside The Chaos Guardian to claim Champions of Vyx-Craft.",
         0, -7.5, "welcome", {"type": "checkmark"}, 5, "arrow*8", section=HUNTS,
         icon="minecraft:crossbow", shape="hexagon", size=1.3)
     for i, (key, (name, item, note)) in enumerate(BOUNTIES.items()):
@@ -257,16 +257,16 @@ def build():
             (col - 2) * 2.5, (row - 2) * 2.5, "intro", target,
             (50, 90, 145, 230, 340)[level], gift, section=section, icon=icon,
             shape="diamond", hide=True)
-    add("master_hunter", "Master Hunter", "Hunt victory • All 25 contracts",
-        "Check this after all 25 contracts. If one is missing, look for an unfinished diamond and check its exact trophy or kill requirement.|"
-        "Return to the Campaign Map and check Champions of Vyx-Craft. You can still pursue the Chaos Guardian for its separate reward.",
+    add("master_hunter", "Master Hunter", "Victory pillar • All 25 boss contracts",
+        "Check this after all 25 boss contracts. If one is missing, look for an unfinished diamond and check its exact trophy or kill requirement.|"
+        "Once you have also defeated The Chaos Guardian on the Campaign Map, check Champions of Vyx-Craft to claim victory.",
         0, 7.5, " ".join(BOUNTIES), {"type": "checkmark"}, 1000, "beacon",
         icon="minecraft:dragon_head", shape="hexagon", size=1.6, hide=True)
-    add("victory", "Champions of Vyx-Craft", "Victory • Chaos Guardian OR Master Hunter",
-        "Either route wins the pack. Finish The Chaos Guardian on the right of this map or Master Hunter on the Hunt Board. Check this box once your team has secured either victory.|"
-        "Display the dragon head above your base. Each teammate can claim their own reward. Your worlds, paths and remaining contracts stay open.",
+    add("victory", "Champions of Vyx-Craft", "Victory • All 25 Bosses AND Chaos Guardian",
+        "True mastery of Vyx-Craft requires conquering BOTH pillars: finish all 25 boss contracts (Master Hunter on the Hunt Board) AND defeat The Chaos Guardian in the End (Chaos Shard on the right of this map).|"
+        "Check this box once your team has conquered every boss and the Chaos Guardian. Display the dragon head above your base — each teammate claims their own reward, and your worlds remain open.",
         0, 2.5, "t5_chaos master_hunter", {"type": "checkmark"}, 500, "dragon_head",
-        icon="minecraft:nether_star", minimum=1, shape="hexagon", size=1.65, hide=True)
+        icon="minecraft:nether_star", shape="hexagon", size=1.65, hide=True)
 
     def path_key(n, key):
         return f"{n}/{key}"

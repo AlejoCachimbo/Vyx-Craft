@@ -22,7 +22,7 @@
 
 ## Questbook and recipes
 
-Start at **Welcome to Vyx-Craft** on the Campaign Map. Complete the campaign and recover a Chaos Shard, or finish all 25 contracts on the Hunt Board. Return to **Champions of Vyx-Craft** below the starting quest for your victory reward. All 13 mod guides are optional.
+Start at **Welcome to Vyx-Craft** on the Campaign Map. To win, conquer **all 25 boss contracts** on the Hunt Board (**Master Hunter**) **and** complete the campaign to defeat **The Chaos Guardian** and recover a Chaos Shard. Return to **Champions of Vyx-Craft** below the starting quest for your victory reward. All 21 mod guides and 12 playstyle paths are optional.
 
 Open [the shared map guide](docs/VYX_CRAFT_PLAYBOOK.md#7-one-questbook-twelve-paths) for path locations, milestone rewards and optional joint projects. The [materials guide](docs/VYX_CRAFT_PLAYBOOK.md#shared-materials-and-recipe-changes) covers interchangeable ingredients and changed crafting patterns.
 

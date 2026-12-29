@@ -2,7 +2,7 @@
 
 **Minecraft `1.21.1` · NeoForge `21.1.269` · 280 Mods · 1,115 quests · 23 tabs · 6 groups · 12 Playstyles · 8 Branching Realms · 26+ Scaled Bosses**
 
-**How to win** — Open FTB Quests and check **Welcome to Vyx-Craft**. Either finish the space campaign and recover a Chaos Shard from the Chaos Guardian’s island or complete all 25 contracts on the Hunt Board. Check **Champions of Vyx-Craft** just below Welcome to collect your victory reward. You can keep playing after winning.
+**How to win** — Open FTB Quests and check **Welcome to Vyx-Craft**. Conquer **both** victory pillars: defeat all **25 boss contracts** on the Hunt Board (**Master Hunter**) **and** finish the space campaign to defeat **The Chaos Guardian** in the End and recover a Chaos Shard. Then check **Champions of Vyx-Craft** just below Welcome to claim your victory reward. You can keep playing after winning.
 
 ---
 
@@ -43,7 +43,7 @@
 5. Reach the Moon and either visit Mars or make the Fusion Crafting Core. For help, open **Stellaris • First launch** or **Draconic Evolution • Fusion**. Both branches lead to the outer End. The Otherside route delays the End trip until the finale.
 6. Defeat the Chaos Guardian, mine the Chaos Crystal and escape the island. Hold a Chaos Shard to complete **The Chaos Guardian**. The book checks possession of the shard, so a teammate can bring it back. Return to **Champions of Vyx-Craft** on the Campaign Map.
 
-The Hunt Board offers an independent ending. You can skip the Moon, Mars and fusion if you complete all 25 contracts.
+Both the **Chaos Guardian** (space/fusion finale) **and** **Master Hunter** (all 25 Hunt Board boss contracts) are required to unlock **Champions of Vyx-Craft**.
 
 ### Main Progression Gate Keys
 | Transition | Gate Item | Recipe Requirement |
@@ -190,7 +190,7 @@ Every melee weapon across all 262 mods (including **Simply Swords**, **Simply Sw
 
 Follow the **five hexagons** along any row. Circles show optional projects. You can work on any number of paths. Hold each target before placing or using it. Item checks leave it in your inventory.
 
-**Rewards.** Claim rewards individually, even on a team. The welcome quest gives bread and torches. Each path’s milestones pay 25, 55, 100, 170 and 300 XP points plus supplies for that path. The Sky-Captain earns leather, iron, fireworks, pearls and a lodestone. Each route awards a beacon and 1,000 XP. The shared victory quest pays a dragon head and 500 XP once per player, even if you finish both routes. The head can go on display or into a Draconic Endshelf.
+**Rewards.** Claim rewards individually, even on a team. The welcome quest gives bread and torches. Each path’s milestones pay 25, 55, 100, 170 and 300 XP points plus supplies for that path. The Sky-Captain earns leather, iron, fireworks, pearls and a lodestone. Both Master Hunter and The Chaos Guardian award a beacon and 1,000 XP, and completing both unlocks the shared victory quest (**Champions of Vyx-Craft**, paying a dragon head and 500 XP once per player). The head can go on display or into a Draconic Endshelf.
 
 **Shared projects.** Diamonds between two rows open when both connected milestones are complete. Collect the full batch at once to earn two steak and potato meals, four experience bottles and 95 or 150 XP. Solo players can complete both paths. The recipes work at any time and the quest accepts items from any source.
 

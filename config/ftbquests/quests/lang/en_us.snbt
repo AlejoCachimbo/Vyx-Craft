@@ -1,11 +1,11 @@
 {
 	quest.27A888C397DF9193.title: "Welcome to Vyx-Craft"
-	quest.27A888C397DF9193.quest_subtitle: "Start here • Two ways to win"
+	quest.27A888C397DF9193.quest_subtitle: "Start here • Conquer all bosses \\& the Chaos Guardian"
 	quest.27A888C397DF9193.quest_desc: [
-		"Check this box to begin. Your team wins by completing either route. Return to Champions of Vyx-Craft just below this quest to claim victory."
+		"Check this box to begin. To win Vyx-Craft, your team must defeat ALL 25 bosses on the Hunt Board AND conquer the Chaos Guardian in the End, then claim Champions of Vyx-Craft just below this quest."
 		"Campaign • Follow the hexagons to the right. Reach the Moon, visit Mars or build the Fusion Crafting Core, then defeat the Chaos Guardian in the End and recover a Chaos Shard."
-		"Hunts • Open the Hunt Board tab and check The hunt board before fighting. Complete all 25 contracts in any order and check Master Hunter. You can skip space entirely."
-		"Your twelve paths and the mod guide tabs are optional. Follow the large hexagons for milestones, circles for side projects and diamonds for joint projects. Use EMI to look up each target."
+		"Hunt Board • Open the Hunt Board tab and check The hunt board before fighting. Complete all 25 boss contracts in any order and check Master Hunter."
+		"Your twelve paths and the 21 mod guide tabs are optional. Follow the large hexagons for milestones, circles for side projects and diamonds for joint projects. Use EMI to look up each target."
 		"Hold items before placing or spending them. Your team shares progress. Each player claims rewards separately."
 	]
 	quest.5C674D8B5FA1E7B7.title: "A shared workbench"
@@ -131,13 +131,13 @@
 	quest.68EC3488CA3A1184.quest_subtitle: "Finale • Mars or fusion"
 	quest.68EC3488CA3A1184.quest_desc: [
 		"After Mars or fusion, enter the End even if you took the Otherside route to space. Prepare reliable flight, charged gear, ranged damage and a return plan. Mark a safe point well away from the Chaos Island."
-		"Break the Guardian’s crystal defenses and defeat it. Mine the exposed Chaos Crystal at the island center and escape the implosion. Hold a Chaos Shard for team credit, then check Champions of Vyx-Craft on the campaign map."
+		"Break the Guardian’s crystal defenses and defeat it. Mine the exposed Chaos Crystal at the island center and escape the implosion. Hold a Chaos Shard for team credit. Once Master Hunter (all 25 boss hunts) is also complete, check Champions of Vyx-Craft on the Campaign Map."
 	]
 	quest.465A21F857A49BE7.title: "The hunt board"
-	quest.465A21F857A49BE7.quest_subtitle: "Hunt victory • Open all 25 contracts"
+	quest.465A21F857A49BE7.quest_subtitle: "Victory pillar • Open all 25 boss contracts"
 	quest.465A21F857A49BE7.quest_desc: [
-		"Check here before your first fight. All 25 contracts open together. Read each target carefully. The Warden and Ender Dragon require kills. Hold the other 23 trophies before using them."
-		"Mark dangerous lairs and come back with better gear. Difficulty estimates and crafting tiers can differ. After all five rows are complete, check Master Hunter here and claim victory on the Campaign Map."
+		"Check here before your first fight. All 25 boss contracts open together. Read each target carefully. The Warden and Ender Dragon require kills. Hold the other 23 trophies before using them."
+		"Mark dangerous lairs and come back with better gear. Difficulty estimates and crafting tiers can differ. Complete all five rows and check Master Hunter here — required alongside The Chaos Guardian to claim Champions of Vyx-Craft."
 	]
 	quest.4C68071F1E3E25E9.title: "Ferrous Wroughtnaut"
 	quest.4C68071F1E3E25E9.quest_subtitle: "Hunt 1/25 • Hold the trophy"
@@ -290,16 +290,16 @@
 		"Your team must kill the Ender Dragon. Bottle dragon breath from the purple clouds before the final blow. If you missed credit, summon the dragon again with four End crystals around the exit portal."
 	]
 	quest.16BA679E6BC42452.title: "Master Hunter"
-	quest.16BA679E6BC42452.quest_subtitle: "Hunt victory • All 25 contracts"
+	quest.16BA679E6BC42452.quest_subtitle: "Victory pillar • All 25 boss contracts"
 	quest.16BA679E6BC42452.quest_desc: [
-		"Check this after all 25 contracts. If one is missing, look for an unfinished diamond and check its exact trophy or kill requirement."
-		"Return to the Campaign Map and check Champions of Vyx-Craft. You can still pursue the Chaos Guardian for its separate reward."
+		"Check this after all 25 boss contracts. If one is missing, look for an unfinished diamond and check its exact trophy or kill requirement."
+		"Once you have also defeated The Chaos Guardian on the Campaign Map, check Champions of Vyx-Craft to claim victory."
 	]
 	quest.442C20FFBADBB96B.title: "Champions of Vyx-Craft"
-	quest.442C20FFBADBB96B.quest_subtitle: "Victory • Chaos Guardian OR Master Hunter"
+	quest.442C20FFBADBB96B.quest_subtitle: "Victory • All 25 Bosses AND Chaos Guardian"
 	quest.442C20FFBADBB96B.quest_desc: [
-		"Either route wins the pack. Finish The Chaos Guardian on the right of this map or Master Hunter on the Hunt Board. Check this box once your team has secured either victory."
-		"Display the dragon head above your base. Each teammate can claim their own reward. Your worlds, paths and remaining contracts stay open."
+		"True mastery of Vyx-Craft requires conquering BOTH pillars: finish all 25 boss contracts (Master Hunter on the Hunt Board) AND defeat The Chaos Guardian in the End (Chaos Shard on the right of this map)."
+		"Check this box once your team has conquered every boss and the Chaos Guardian. Display the dragon head above your base — each teammate claims their own reward, and your worlds remain open."
 	]
 	quest.1A2012341F223476.title: "Industry"
 	quest.1A2012341F223476.quest_subtitle: "Three open paths"
