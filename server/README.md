@@ -1,38 +1,23 @@
 # Vyx-Craft Dedicated Server Setup
 
-The setup scripts automatically read the exact `minecraft` and `neoforge` versions from `pack.toml`, download the matching official **NeoForge server installer** from `maven.neoforged.net`, install the server runtime, and sync all server-side mods (`side = both/server`), configs, and scripts while skipping client-only mods (`Sodium`, `Iris`, `Colorwheel`, `Neat`, etc.).
-
 ## Requirements
-- **Java 21+** (`java -version`)
-- **10–12 GB RAM** recommended for 4–10 players (`server/user_jvm_args.txt` defaults to `-Xms10G -Xmx12G`; 8 GB minimum for 2–4 players)
+- **Java 21** (automatically detected on Windows even if system `PATH` points to Java 17)
+- **RAM:** `6–10 GB` default in `user_jvm_args.txt` (bump to `10–12 GB` for 5–10 players or `14–16 GB` for 10+)
+
+## Windows (Recommended)
+1. Extract `Vyx-Craft-0.1.0-server-installer.zip` into your server folder (e.g. `F:\Other\MineCraft\Servers\Vyx-Craft-0.1.0-server`).
+2. **Double-click `install-server.bat`**.
+   - Auto-detects Java 21+, installs NeoForge `21.1.269`, patches `run.bat` to use Java 21, downloads all **233** server-side Modrinth & CurseForge mods with SHA-1 verification, and syncs all server configs/quests/KubeJS scripts.
+3. Open `eula.txt` and change `eula=false` to `eula=true`.
+4. **Double-click `run.bat`** to start the server.
 
 ## Linux / macOS
 ```bash
-# From a local clone (requires packwiz on PATH):
-./server/setup-server.sh /path/to/vyx-server
-
-# Or directly from GitHub (no packwiz needed on the server host):
-./server/setup-server.sh /path/to/vyx-server https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/pack.toml
+chmod +x setup-server.sh
+./setup-server.sh
+# Edit eula.txt -> eula=true, then:
+./run.sh
 ```
 
-## Windows (PowerShell)
-```powershell
-# From a local clone:
-.\server\setup-server.ps1 -TargetDir "C:\vyx-server"
-
-# Or directly from GitHub:
-.\server\setup-server.ps1 -TargetDir "C:\vyx-server" -PackUrl "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/pack.toml"
-```
-
-## Updating an Existing Server
-Re-run the same command against your existing server directory:
-- If the NeoForge version in `pack.toml` hasn't changed, the NeoForge reinstall is skipped.
-- If `pack.toml` bumped NeoForge, the new NeoForge server version is installed automatically.
-- `packwiz-installer-bootstrap.jar -g -s server` adds/updates/removes mods and syncs `config/` and `kubejs/` without touching your `world/` folder.
-
-## Pre-Generating Chunks (Recommended)
-Because Vyx-Craft includes Terralith and 8 dimensions, pre-generate spawn chunks with **Chunky** before players join:
-```text
-/chunky radius 2500
-/chunky start
-```
+## Updating Later
+Re-run `install-server.bat` (Windows) or `./setup-server.sh` (Linux/macOS) — it skips NeoForge and all unchanged mods/configs, downloading only updated files and keeping your `world/`, `ops.json`, and `server.properties` intact.

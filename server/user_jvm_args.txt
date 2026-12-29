@@ -1,10 +1,10 @@
 # Vyx-Craft Dedicated Server JVM Arguments (Java 21 required)
-# Tuned for 199 mods + Terralith + 8 dimensions + MineColonies:
-#   2-4 players  : -Xms8G  -Xmx8G
-#   4-10 players : -Xms10G -Xmx12G (default)
+# Tuned for 233 server-side mods + Terralith + 8 dimensions + MineColonies:
+#   2-4 players  : -Xms6G  -Xmx10G (default — safe if hosting & playing on one 32 GB PC)
+#   4-10 players : -Xms10G -Xmx12G
 #   10+ players  : -Xms14G -Xmx16G
--Xms10G
--Xmx12G
+-Xms6G
+-Xmx10G
 -XX:+UseG1GC
 -XX:+ParallelRefProcEnabled
 -XX:MaxGCPauseMillis=200
