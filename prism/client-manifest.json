@@ -1736,6 +1736,12 @@
       "size": 922
     },
     {
+      "path": "config/aether-client.toml",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/aether-client.toml",
+      "sha256": "f58641b7fa5abf8fe1dbdfddfb68fe73d1df1ab711afca142e42b459b0f147e1",
+      "size": 3550
+    },
+    {
       "path": "config/almostunified/duplicates.json",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/almostunified/duplicates.json",
       "sha256": "ec7a1d33fed4f0033370787834f3f5686e9eaf547e9e440ae3d19cea8f650fd8",
@@ -1746,6 +1752,12 @@
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/almostunified/unification/materials.json",
       "sha256": "a433fe2e5bb9c97c253d4dae1929fd45a1ba9df29a3a93f681f4ce1d677990b7",
       "size": 1162
+    },
+    {
+      "path": "config/apotheosis/apothic_attributes.cfg",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/apotheosis/apothic_attributes.cfg",
+      "sha256": "d6c2753526023774aa67fcff47892a70ec105f613d0dd4b27ee6f5ceb51df2b5",
+      "size": 5166
     },
     {
       "path": "config/apotheosis/apothic_enchanting.cfg",
@@ -1784,6 +1796,12 @@
       "size": 903
     },
     {
+      "path": "config/clientsort.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/clientsort.json",
+      "sha256": "0e7dc60ff3634dbcb0f3e10296882edb03bba332c4c96d1ebc8aef8ae274cf40",
+      "size": 5881
+    },
+    {
       "path": "config/create-client.toml",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/create-client.toml",
       "sha256": "3093a341bef66537a358b13c5f47b2e3af60011d426dad4a9459a166c35c8152",
@@ -1796,6 +1814,12 @@
       "size": 264
     },
     {
+      "path": "config/curios-client.toml",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/curios-client.toml",
+      "sha256": "f1e31eed2ff11e1c6eda6517dc8b24dabd5b752ba1f8a3503c5ce750af1fc7b4",
+      "size": 741
+    },
+    {
       "path": "config/defaultoptions-common.toml",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/defaultoptions-common.toml",
       "sha256": "70d13f7c6a33d3d5064f061dd4d089dc38b292889412b51f28cd5d505bf88685",
@@ -1804,14 +1828,20 @@
     {
       "path": "config/defaultoptions/options.txt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/defaultoptions/options.txt",
-      "sha256": "52b2bb4021b6510aaf42ea42845cfa8ca109daf477b09db5c4af5de2f71f9d69",
-      "size": 387
+      "sha256": "3b5efcb4145ba4a0e1a245ffe7f6a931d250d2d7edcfe3c3999c4def9ecfa975",
+      "size": 386
     },
     {
       "path": "config/eccentrictome-common.toml",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/eccentrictome-common.toml",
       "sha256": "fb8362141df33f11942c0a0f01509c20f262f3b105bc38d92a49e80d34d09ede",
       "size": 569
+    },
+    {
+      "path": "config/enhancedai/server.toml",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/enhancedai/server.toml",
+      "sha256": "b2616a928f9359f837fe41062eb3ae9d11c7489ff82aea333c477626c13f0432",
+      "size": 75378
     },
     {
       "path": "config/entityculling.json",
@@ -2262,6 +2292,12 @@
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/l2configs/l2hostility-server.toml",
       "sha256": "7ed16768f09b094bc1d26dcb94374feae400ac71e24b992b61c41d4673ffaf4a",
       "size": 8892
+    },
+    {
+      "path": "config/l2configs/l2tabs-client.toml",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/l2configs/l2tabs-client.toml",
+      "sha256": "24ff7440f042a17d8363da9a4ec60868c55654f07ea287524e5ef9d8159f7972",
+      "size": 727
     },
     {
       "path": "config/legendarytooltips.toml",
@@ -4404,6 +4440,12 @@
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_materials.js",
       "sha256": "ae641b018aa7d4b850253486df1988a0fa1236dbd4e036d9da0a3aa371171c02",
       "size": 4344
+    },
+    {
+      "path": "kubejs/server_scripts/vyx_mob_targeting.js",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_mob_targeting.js",
+      "sha256": "dfc76b2d50212a207186d3e18d1ea44a3b5f32c3ce18bc6079db0e0a764aed66",
+      "size": 5639
     },
     {
       "path": "kubejs/server_scripts/vyx_ranged_scaling.js",
