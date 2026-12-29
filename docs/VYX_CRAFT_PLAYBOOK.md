@@ -1,6 +1,6 @@
 # Vyx-Craft Master Playbook & Player Guide
 
-**Minecraft `1.21.1` · NeoForge `21.1.269` · 214 Mods · 12 Playstyles · 8 Branching Realms · 26+ Scaled Bosses**
+**Minecraft `1.21.1` · NeoForge `21.1.269` · 217 Mods · 12 Playstyles · 8 Branching Realms · 26+ Scaled Bosses**
 
 Welcome to the official **Vyx-Craft** Master Playbook. Whether you're spinning up a fresh server with your party or plotting a brand-new replay route, this guide explains how every system interlocks—from RAM & shader tuning to branching dimensions, boss scaling, custom loot tables, intertwined cross-mod crafting, Better Combat weapon animations, and all 12 Playstyles.
 
@@ -25,6 +25,7 @@ Welcome to the official **Vyx-Craft** Master Playbook. Whether you're spinning u
 - **Server RAM:** Pre-configured in [`server/user_jvm_args.txt`](../server/user_jvm_args.txt) at **`-Xms10G -Xmx12G`** with Java 21 G1GC tuning (recommended for 4–8 players).
 
 ### Co-op Party & Base Protection Rules
+- **Map & Waypoints:** **Xaero's Minimap**, **Xaero's World Map**, and **XaeroPlus** handle minimap, fullscreen world mapping, cave mode, and cross-dimension boss/Waystone waypoints (FTB Chunks' built-in minimap HUD is pre-disabled in [`config/ftbchunks-client.snbt`](../config/ftbchunks-client.snbt) so there is zero HUD overlap while keeping FTB Chunks base claiming & force-loading active).
 - **FTB Teams:** Click the top-left inventory icon (or run `/ftbteams party create`) to form a Party. Party members share **Main Campaign** quest progress and **FTB Chunks** claims while choosing completely different **Playstyle Questbooks**.
 - **Lootr:** Every dungeon, structure, and stronghold chest generates **private per-player loot**—nobody steals your party's early Relics, Spellbooks, or End Remastered Eyes.
 - **Smart Monsters, Zero Base Griefing:**

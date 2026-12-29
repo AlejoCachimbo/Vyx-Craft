@@ -1,6 +1,6 @@
 # Vyx-Craft
 
-**Minecraft `1.21.1` · NeoForge `21.1.269` · 214 Mods · 15 FTB Quests Chapters · 12 Playstyles · 8 Branching Realms · 26+ Scaled Bosses**
+**Minecraft `1.21.1` · NeoForge `21.1.269` · 217 Mods · 15 FTB Quests Chapters · 12 Playstyles · 8 Branching Realms · 26+ Scaled Bosses**
 
 ## Recommended RAM, Java & Shaders
 - **Java:** **Java 21** (required for both client and server)

@@ -1,0 +1,8 @@
+// Vyx-Craft FTB Chunks Client Config
+// Disables FTB Chunks' built-in minimap HUD so Xaero's Minimap + World Map + XaeroPlus
+// runs cleanly without overlapping minimaps. FTB Chunks claiming & force-loading stay active!
+{
+	minimap: {
+		enabled: false
+	}
+}
