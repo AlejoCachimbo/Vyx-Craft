@@ -19,5 +19,8 @@ chmod +x setup-server.sh
 ./run.sh
 ```
 
-## Updating Later
-Re-run `install-server.bat` (Windows) or `./setup-server.sh` (Linux/macOS) — it skips NeoForge and all unchanged mods/configs, downloading only updated files and keeping your `world/`, `ops.json`, and `server.properties` intact.
+## Updating Later (1 Click)
+- **Windows:** Stop the server, then double-click **`update-server.bat`**.
+- **Linux / macOS:** Stop the server, then run **`./update-server.sh`**.
+
+Both pull the latest `server-manifest.json` from GitHub `main`, download only new/updated mods and configs, remove retired mods, and keep your `world/`, `ops.json`, `whitelist.json`, `eula.txt`, `user_jvm_args.txt`, and `server.properties` untouched.

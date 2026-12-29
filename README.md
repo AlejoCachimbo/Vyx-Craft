@@ -10,8 +10,13 @@
 
 ## Quickstart
 - **Master Playbook & Player Guide:** [`docs/VYX_CRAFT_PLAYBOOK.md`](docs/VYX_CRAFT_PLAYBOOK.md)
-- **Build client `.mrpack` & server installer zip:** `./scripts/export-pack.sh` (outputs to `dist/`)
-- **Fast in-place Prism instance update (only changed mods/configs, ~5s):** `./scripts/sync-prism.sh` (add `--dry-run` to preview or `--enable-pixlli` to enable both Pixlli packs in `options.txt`)
+- **Build client `.mrpack`, server installer zip & auto-update manifests:** `./scripts/export-pack.sh` (outputs to `dist/`, `server/`, and `prism/`)
+- **Prism Launcher Auto-Update from GitHub (Windows):** In Prism → **Edit Instance → Settings → Custom Commands**, enable **Custom commands** and set **Pre-launch command** to:
+  ```
+  powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$INST_MC_DIR\vyx-auto-update.ps1"
+  ```
+  *(Linux/macOS: `bash "$INST_MC_DIR/vyx-auto-update.sh"` — checks GitHub in <0.5s on launch, downloads only changed mods/configs including CurseForge & GitHub Release packs, never touches saves or options.)*
+- **Fast local WSL Prism sync:** `./scripts/sync-prism.sh`
 - **Install/update dedicated server (auto-downloads exact NeoForge server version):** see [`server/README.md`](server/README.md)
 - **Deep-Dive Design Docs:** [`docs/PROGRESSION.md`](docs/PROGRESSION.md) · [`docs/PLAYSTYLES.md`](docs/PLAYSTYLES.md)
 

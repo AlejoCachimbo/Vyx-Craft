@@ -10,7 +10,8 @@
 
 param(
     [string]$TargetDir = "",
-    [string]$ManifestUrl = "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/server/server-manifest.json"
+    [string]$ManifestUrl = "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/server/server-manifest.json",
+    [switch]$UpdateFromGitHub
 )
 
 $ErrorActionPreference = "Stop"
@@ -84,14 +85,16 @@ if (-not $javaInfo) {
 $JavaExe = $javaInfo.Path
 Write-Host "==> Using Java $($javaInfo.Major): $JavaExe"
 
-# 2. Load server-manifest.json (local if present, else fetch latest from GitHub)
+# 2. Load server-manifest.json (fetch latest from GitHub when -UpdateFromGitHub is set or local missing)
 $localManifest = Join-Path $ScriptDir "server-manifest.json"
-if (Test-Path $localManifest) {
-    Write-Host "==> Reading local server-manifest.json..."
-    $manifest = Get-Content -Raw -Path $localManifest | ConvertFrom-Json
-} else {
+if ($UpdateFromGitHub -or -not (Test-Path -LiteralPath $localManifest)) {
     Write-Host "==> Fetching latest server-manifest.json from GitHub..."
-    $manifest = (Invoke-WebRequest -Uri $ManifestUrl -UseBasicParsing).Content | ConvertFrom-Json
+    $manifestRaw = (Invoke-WebRequest -Uri $ManifestUrl -UseBasicParsing -Headers @{ "User-Agent" = "Vyx-Craft-ServerSetup/1.0" }).Content
+    Set-Content -LiteralPath $localManifest -Value $manifestRaw -Encoding UTF8
+    $manifest = $manifestRaw | ConvertFrom-Json
+} else {
+    Write-Host "==> Reading local server-manifest.json..."
+    $manifest = Get-Content -LiteralPath $localManifest -Raw | ConvertFrom-Json
 }
 
 $mcVersion = $manifest.minecraft

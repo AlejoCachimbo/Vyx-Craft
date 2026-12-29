@@ -30,6 +30,8 @@ CLIENT_ONLY_PREFIXES = (
     "config/simplytooltips/",
 )
 CLIENT_ONLY_FILES = {
+    "vyx-auto-update.ps1",
+    "vyx-auto-update.sh",
     "config/iris.properties",
     "config/sodium-options.json",
     "config/entityculling.json",

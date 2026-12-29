@@ -20,11 +20,14 @@ python3 "$SCRIPT_DIR/build-mrpack.py" "$DIST_DIR/${NAME}-${VERSION}.mrpack"
 echo "==> Generating dedicated server manifest..."
 python3 "$SCRIPT_DIR/build-server-manifest.py"
 
+echo "==> Generating Prism auto-update client manifest..."
+python3 "$SCRIPT_DIR/build-client-manifest.py"
+
 echo "==> Packaging standalone NeoForge server installer bundle..."
 STAGE="$(mktemp -d)"
 trap 'rm -rf "$STAGE"' EXIT
 mkdir -p "$STAGE/${NAME}-${VERSION}-server"
-cp server/install-server.bat server/setup-server.sh server/setup-server.ps1 server/server-manifest.json server/user_jvm_args.txt server/server.properties.template server/README.md "$STAGE/${NAME}-${VERSION}-server/"
+cp server/install-server.bat server/update-server.bat server/update-server.sh server/setup-server.sh server/setup-server.ps1 server/server-manifest.json server/user_jvm_args.txt server/server.properties.template server/README.md "$STAGE/${NAME}-${VERSION}-server/"
 cp pack.toml "$STAGE/${NAME}-${VERSION}-server/"
 (cd "$STAGE" && python3 -m zipfile -c "$DIST_DIR/${NAME}-${VERSION}-server-installer.zip" "${NAME}-${VERSION}-server")
 

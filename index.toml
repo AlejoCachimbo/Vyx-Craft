@@ -42,7 +42,7 @@ hash = "3093a341bef66537a358b13c5f47b2e3af60011d426dad4a9459a166c35c8152"
 
 [[files]]
 file = "config/cumulus_menus-client.toml"
-hash = "d00fd24762966d196be7c449a71e05269868d2b10b3fd46faf655033846177b3"
+hash = "6188321fc128b6eb9c444573f19f7a462c520e04f377029a8f1ed091b1275612"
 
 [[files]]
 file = "config/defaultoptions-common.toml"
@@ -77,8 +77,12 @@ file = "config/fancymenu/assets/vyx_logo.png"
 hash = "0f02edc450de4173f95a0d6c293b77aae3fb7a21944920a3632e902c3ef01669"
 
 [[files]]
+file = "config/fancymenu/customizablemenus.txt"
+hash = "4c68ab99c906dd487952f61bf33c0635039a8bbff3f02099e3cd8272fe51b4aa"
+
+[[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
-hash = "7e3b2c58e9668ad387f1a112dc1c3d0c258cd781062da140db7d473909cd30c1"
+hash = "963a12a6f1a2ab55e26751aff86edeeae1e0162866a8c08ad7e7017f2c4d5f21"
 
 [[files]]
 file = "config/fancymenu/options.txt"
@@ -3163,3 +3167,11 @@ metafile = true
 file = "shaderpacks/solas-shader.pw.toml"
 hash = "dd65f06a03b8f4cb4a176530e49b39680df915d49e60375882a5870659759691"
 metafile = true
+
+[[files]]
+file = "vyx-auto-update.ps1"
+hash = "973c48dfa84cbf0686da246638b271d97ea6781d5c6aa2f0b3e02de692b71465"
+
+[[files]]
+file = "vyx-auto-update.sh"
+hash = "0b4f8d8aa701ad58f55b5bdf307a9404d0edf99a564c42523449ab8c1bfd7c6e"
