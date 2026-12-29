@@ -1,0 +1,22 @@
+{
+	// Whether Persistent Mining features are enabled.
+	"enabled": true,
+	// Maximum lifetime of stored mining progress when progress decay is disabled, in seconds.
+	"persistenceSeconds": 30,
+	// When enabled, stored mining progress decays until it reaches zero instead of expiring by persistence time.
+	"enableProgressDecay": false,
+	// How many seconds to wait after mining stops before progress decay begins.
+	"decayStartDelaySeconds": 30,
+	// How many seconds it takes to lose one crack stage worth of stored progress.
+	"decaySecondsPerCrackStage": 3,
+	// Maximum number of partially mined blocks stored per player before the oldest entries are discarded.
+	"maxStoredBlocksPerPlayer": 64,
+	// Whether stored mining progress can only be restored when the player uses the same tool again.
+	"requireSameTool": false,
+	// Whether stored mining progress should be reset when the player moves too far away from the block.
+	"resetOnMoveAway": false,
+	// Maximum distance in blocks from a stored mining position before it is considered too far away.
+	"maxDistance": 64,
+	// Writes important persistent mining state changes to the log for troubleshooting.
+	"debugLogging": false
+}

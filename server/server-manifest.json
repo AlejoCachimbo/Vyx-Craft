@@ -1140,6 +1140,12 @@
       "size": 1187194
     },
     {
+      "path": "mods/persistent_mining-neoforge-1.0.1.jar",
+      "url": "https://cdn.modrinth.com/data/72GgkwrQ/versions/5FJe3Lum/persistent_mining-neoforge-1.0.1.jar",
+      "sha1": "161052bb6f2747f5625dea4e4f267df5dc17d51b",
+      "size": 71530
+    },
+    {
       "path": "mods/pipez-neoforge-1.21.1-1.2.31.jar",
       "url": "https://cdn.modrinth.com/data/iRmWy6ga/versions/BPGKb8pi/pipez-neoforge-1.21.1-1.2.31.jar",
       "sha1": "a5671f7e8d38dfc092ace4091250e8f9e1245e1e",
@@ -3768,6 +3774,12 @@
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/paxi/datapacks/vyx_progression/pack.mcmeta",
       "sha256": "80b0018372aec33d7d33721730142dcaf9290a3c221d9af32efae2b28cd59329",
       "size": 119
+    },
+    {
+      "path": "config/persistent_mining.json5",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/persistent_mining.json5",
+      "sha256": "ddef0dfb6718f1466885690db787b425c1ed81d9bb05e2861389d07ef1ddbf22",
+      "size": 1175
     },
     {
       "path": "config/powah.json5",

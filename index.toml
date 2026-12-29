@@ -1629,6 +1629,10 @@ file = "config/paxi/datapacks/vyx_progression/pack.mcmeta"
 hash = "80b0018372aec33d7d33721730142dcaf9290a3c221d9af32efae2b28cd59329"
 
 [[files]]
+file = "config/persistent_mining.json5"
+hash = "ddef0dfb6718f1466885690db787b425c1ed81d9bb05e2861389d07ef1ddbf22"
+
+[[files]]
 file = "config/powah.json5"
 hash = "ccc0d22d0d84452114ad1135cbffa97ae6306a9c10987d515f832266071ae252"
 
@@ -2857,6 +2861,11 @@ metafile = true
 [[files]]
 file = "mods/paxi.pw.toml"
 hash = "215d597764d5c5db89e700fc3495b72dc0a7f09c975de19dc8c580bde3469a5e"
+metafile = true
+
+[[files]]
+file = "mods/persistent-mining.pw.toml"
+hash = "b3c705565549aa9676c0985c5cde5446b9487b140936dece3a4b10da38dd6751"
 metafile = true
 
 [[files]]
