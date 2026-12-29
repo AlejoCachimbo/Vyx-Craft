@@ -13,7 +13,7 @@
 - **Build client `.mrpack`, server installer zip & auto-update manifests:** `./scripts/export-pack.sh` (outputs to `dist/`, `server/`, and `prism/`)
 - **Prism Launcher Auto-Update from GitHub (Windows):** In Prism → **Edit Instance → Settings → Custom Commands**, enable **Custom commands** and set **Pre-launch command** to:
   ```
-  powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$INST_MC_DIR\vyx-auto-update.ps1"
+  powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$INST_MC_DIR/vyx-auto-update.ps1"
   ```
   *(Linux/macOS: `bash "$INST_MC_DIR/vyx-auto-update.sh"` — checks GitHub in <0.5s on launch, downloads only changed mods/configs including CurseForge & GitHub Release packs, never touches saves or options.)*
 - **Fast local WSL Prism sync:** `./scripts/sync-prism.sh`

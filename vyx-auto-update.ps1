@@ -4,7 +4,7 @@
 # quests, and KubeJS scripts — never touching saves/, options.txt, servers.dat, or waypoints.
 #
 # Prism Launcher setup (Edit Instance -> Settings -> Custom Commands -> Pre-launch command):
-#   powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$INST_MC_DIR\vyx-auto-update.ps1"
+#   powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$INST_MC_DIR/vyx-auto-update.ps1"
 
 param(
     [string]$TargetDir = "",
