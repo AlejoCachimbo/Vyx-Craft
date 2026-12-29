@@ -43,17 +43,17 @@ from scipy.sparse.csgraph import connected_components
 
 # --------------------------------------------------------------------------- paths
 
-MC_DIR = "/mnt/c/Users/alejo/AppData/Roaming/PrismLauncher/instances/Vyx-Craft-0.1.0/minecraft"
+MC_DIR = "/mnt/c/Users/alejo/AppData/Roaming/PrismLauncher/instances/Vyx Craft/minecraft"
 MODS_DIR = os.path.join(MC_DIR, "mods")
 PIXLLI_ZIP = os.path.join(MC_DIR, "resourcepacks", "Pixlli V58 [3D Foliage] 26.3-1.13 128x.zip")
-VANILLA_JAR = "/tmp/vyx-book-tools/mods/vanilla.jar"
+VANILLA_JAR = "/mnt/c/Users/alejo/AppData/Roaming/PrismLauncher/libraries/com/mojang/minecraft/1.21.1/minecraft-1.21.1-client.jar"
 VYX_ASSETS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "kubejs", "assets", "vyx")
 
 MAX_ATLAS_DIM = 2048
 HIRES_NAMESPACES = ("minecraft", "vyx")  # default target 128, everything else 64
 NORMAL_Y_DOWN = True  # LabPBR / Pixlli use DirectX normals. False would emit OpenGL.
 
-NORMAL_GAIN = 0.75  # calibrated against the Pixlli V58 _n samples
+NORMAL_GAIN = 0.58  # calibrated against real Pixlli V58 stone/cobble/deepslate/iron_block _n stddevs
 
 # LabPBR 1.3 hardcoded metal ids
 IRON, GOLD, ALUMINUM, CHROME, COPPER, LEAD, PLATINUM, SILVER = range(230, 238)
@@ -62,30 +62,31 @@ IRON, GOLD, ALUMINUM, CHROME, COPPER, LEAD, PLATINUM, SILVER = range(230, 238)
 
 _BASE = dict(
     merge=9.0,  # colour distance below which neighbouring pixels share a tile
-    bevel=0.55,  # normal slope of the tile bevel
+    bevel=0.46,  # normal slope of the tile bevel (uniform Pixlli V58 relief)
     bevel_width=0.30,  # fraction of a native pixel
     corner=0.24,  # rounded corner radius, fraction of a native pixel
-    level=0.22,  # tile height step (native pixels) driven by tile luminance
+    level=0.20,  # tile height step (native pixels) driven by tile luminance
     invert=False,  # True: brighter tiles sit lower (mortar)
     mortar=False,  # recess pale desaturated lines in saturated masonry
     seams=False,  # recess the dark horizontal gap rows between planks
-    crevice=0.20,  # albedo darkening at tile edges
-    highlight=0.045,  # top/left light, bottom/right shade inside each tile
-    ao=52.0,
-    pom=34.0,
-    pom_crevice=16.0,
+    crevice=0.16,  # albedo darkening at tile edges
+    highlight=0.040,  # top/left light, bottom/right shade inside each tile
+    ao=44.0,
+    pom=28.0,
+    pom_crevice=12.0,
     pom_flat=False,
     grain="mineral",
-    grain_normal=0.34,
-    grain_color=0.115,
+    grain_normal=0.28,
+    grain_color=0.085,
     facet=0.0,  # slope of crystal facets
-    smooth=(50.0, 130.0),
+    smooth=(48.0, 130.0),
     f0=0,
     metal_mask="all",  # all | neutral | brass | rust
     blue=0,  # porosity (0..64) or SSS (65..255)
     emit=None,  # dict(v, s, white, q, floor, max)
     segment=None,  # "ore" | "handle"
     sub=None,  # preset used inside the segment mask
+    pixlli_host=None,  # real Pixlli V58 host rock key for ores: stone|deepslate|netherrack|endstone|blackstone
 )
 
 
@@ -95,10 +96,10 @@ def _p(**kw):
     return d
 
 
-def _metal(f0, smooth=(130.0, 190.0), **kw):
-    base = dict(merge=5.0, bevel=0.68, crevice=0.17, highlight=0.075, grain="brushed",
-                grain_normal=0.16, grain_color=0.055, smooth=smooth, f0=f0, level=0.16,
-                pom=22.0, pom_crevice=16.0, ao=58.0)
+def _metal(f0, smooth=(120.0, 178.0), **kw):
+    base = dict(merge=5.0, bevel=0.56, crevice=0.15, highlight=0.065, grain="brushed",
+                grain_normal=0.13, grain_color=0.045, smooth=smooth, f0=f0, level=0.15,
+                pom=20.0, pom_crevice=14.0, ao=50.0)
     base.update(kw)
     return _p(**base)
 
@@ -108,83 +109,85 @@ def _emit(v=150, s=0.0, white=236, q=50, floor=70, mx=230):
 
 
 def _item(**kw):
-    base = dict(pom_flat=True, merge=10.0, crevice=0.17, highlight=0.065, bevel=0.55, ao=44.0)
+    base = dict(pom_flat=True, merge=10.0, crevice=0.15, highlight=0.055, bevel=0.48, ao=40.0)
     base.update(kw)
     return _p(**base)
 
 
 MATERIAL_PRESETS = {
-    # rock
-    "stone": _p(blue=20, smooth=(48, 130)),
-    "deepslate": _p(blue=18, smooth=(55, 135), grain_color=0.12, merge=8),
-    "cobble": _p(blue=22, bevel=0.70, level=0.36, pom=50, pom_crevice=10, ao=70, crevice=0.22, smooth=(60, 135)),
-    "brick": _p(blue=25, bevel=0.65, level=0.35, mortar=True, merge=14, pom=48, ao=68, smooth=(45, 120)),
-    "terracotta": _p(blue=30, grain="fine", grain_color=0.05, grain_normal=0.22, crevice=0.13, smooth=(50, 105), merge=7),
-    "obsidian": _p(blue=0, smooth=(75, 150), facet=0.28, grain_color=0.10, merge=7, crevice=0.22),
-    "netherrack": _p(blue=30, grain="cells", grain_normal=0.55, grain_color=0.09, bevel=0.6, smooth=(45, 110)),
-    "endstone": _p(blue=35, grain="cells", grain_normal=0.40, grain_color=0.06, smooth=(55, 115)),
-    # wood
-    "wood_planks": _p(seams=True, merge=27, grain="wood_h", grain_normal=0.30, grain_color=0.11, bevel=0.75, level=0.42,
-                      crevice=0.20, pom=42, ao=72, blue=10, smooth=(65, 145), corner=0.10),
-    "wood_log": _p(merge=6, grain="wood_v", grain_normal=0.55, grain_color=0.12, bevel=0.65, level=0.45,
-                   pom=52, ao=70, blue=10, smooth=(65, 120), corner=0.12),
-    "wood_stripped": _p(merge=22, grain="wood_v", grain_normal=0.20, grain_color=0.09, bevel=0.45, level=0.20,
-                        pom=26, blue=8, smooth=(80, 145), corner=0.10),
-    # metals
-    "metal_iron": _metal(IRON, (100, 150)),
-    "metal_gold": _metal(GOLD, (115, 170), grain_color=0.04),
-    "metal_copper": _metal(COPPER, (120, 180)),
-    "metal_brass": _metal(GOLD, (120, 185)),
-    "metal_silver": _metal(SILVER, (140, 195)),
-    "metal_chrome": _metal(CHROME, (165, 195), grain_normal=0.08, grain_color=0.035),
-    "metal_dark": _metal(IRON, (115, 170), grain_color=0.085),
-    "metal_rusted": _metal(IRON, (115, 160), metal_mask="rust", grain="mineral", grain_normal=0.45,
-                           grain_color=0.10, blue=15),
-    # ores (host rock + segmented vein)
-    "ore_gem": _p(blue=20, smooth=(48, 130), segment="ore", sub="_vein_gem"),
-    "ore_metal": _p(blue=20, smooth=(48, 130), segment="ore", sub="_vein_metal"),
-    "_vein_gem": _p(grain="fine", grain_normal=0.08, grain_color=0.05, facet=0.55, bevel=0.75, highlight=0.11,
-                    smooth=(170, 235), blue=210, pom=10, level=0.45),
-    "_vein_metal": _metal(IRON, (125, 190), facet=0.40, highlight=0.10, pom=12, level=0.45, bevel=0.75),
+    # rock (calibrated directly against Pixlli V58 128x stone / deepslate / cobble / bricks)
+    "stone": _p(blue=0, smooth=(45, 130), bevel=0.40, grain_normal=0.26, grain_color=0.075, crevice=0.14, ao=34, pom=24, pom_crevice=10),
+    "deepslate": _p(blue=0, smooth=(45, 128), bevel=0.48, grain_normal=0.30, grain_color=0.09, crevice=0.17, ao=48, pom=30, pom_crevice=12, merge=8),
+    "cobble": _p(blue=0, bevel=0.52, level=0.28, pom=34, pom_crevice=10, ao=52, crevice=0.17, smooth=(50, 145)),
+    "brick": _p(blue=0, bevel=0.50, level=0.28, mortar=True, merge=14, pom=34, ao=52, crevice=0.17, smooth=(22, 102)),
+    "terracotta": _p(blue=0, grain="fine", grain_color=0.05, grain_normal=0.22, crevice=0.13, smooth=(45, 100), merge=7),
+    "obsidian": _p(blue=0, smooth=(75, 150), facet=0.28, grain_color=0.09, merge=7, crevice=0.18),
+    "netherrack": _p(blue=0, grain="cells", grain_normal=0.50, grain_color=0.085, bevel=0.56, smooth=(40, 110)),
+    "endstone": _p(blue=0, grain="cells", grain_normal=0.38, grain_color=0.06, smooth=(52, 118)),
+    # wood (calibrated against Pixlli V58 oak_planks & oak_log)
+    "wood_planks": _p(seams=True, merge=27, grain="wood_h", grain_normal=0.28, grain_color=0.10, bevel=0.58, level=0.34,
+                      crevice=0.17, pom=34, ao=56, blue=0, smooth=(66, 146), corner=0.10),
+    "wood_log": _p(merge=6, grain="wood_v", grain_normal=0.48, grain_color=0.11, bevel=0.55, level=0.36,
+                   pom=36, ao=56, blue=0, smooth=(22, 76), corner=0.12, crevice=0.17),
+    "wood_stripped": _p(merge=22, grain="wood_v", grain_normal=0.20, grain_color=0.085, bevel=0.42, level=0.20,
+                        pom=24, ao=42, blue=0, smooth=(72, 138), corner=0.10),
+    # metals (calibrated against Pixlli V58 iron_block / gold_block / copper_block)
+    "metal_iron": _metal(IRON, (96, 138)),
+    "metal_gold": _metal(GOLD, (118, 158), grain_color=0.04),
+    "metal_copper": _metal(COPPER, (76, 166)),
+    "metal_brass": _metal(GOLD, (112, 168)),
+    "metal_silver": _metal(SILVER, (125, 175)),
+    "metal_chrome": _metal(CHROME, (148, 185), grain_normal=0.08, grain_color=0.035),
+    "metal_dark": _metal(IRON, (98, 148), grain_color=0.07),
+    "metal_rusted": _metal(IRON, (95, 145), metal_mask="rust", grain="mineral", grain_normal=0.42,
+                           grain_color=0.09, blue=0),
+    # ores (host rock + segmented vein; vanilla hosts composite directly onto real Pixlli V58 rock)
+    "ore_gem": _p(blue=0, smooth=(45, 130), segment="ore", sub="_vein_gem"),
+    "ore_metal": _p(blue=0, smooth=(45, 130), segment="ore", sub="_vein_metal"),
+    "_vein_gem": _p(grain="fine", grain_normal=0.07, grain_color=0.04, facet=0.22, bevel=0.38, highlight=0.075,
+                    crevice=0.13, smooth=(155, 212), blue=0, pom=12, level=0.18, ao=32),
+    "_vein_metal": _metal(IRON, (105, 162), facet=0.16, highlight=0.07, crevice=0.13, pom=12, level=0.18,
+                          bevel=0.38, ao=34),
     # crystal / glass
-    "crystal_gem": _p(merge=12, facet=0.55, grain="fine", grain_normal=0.06, grain_color=0.04, highlight=0.09,
-                      crevice=0.17, smooth=(170, 235), blue=215),
-    "ice_packed": _p(merge=12, facet=0.30, grain_normal=0.15, grain_color=0.045, crevice=0.10, ao=30, pom=18,
+    "crystal_gem": _p(merge=12, facet=0.48, grain="fine", grain_normal=0.06, grain_color=0.04, highlight=0.085,
+                      crevice=0.15, smooth=(165, 225), blue=215),
+    "ice_packed": _p(merge=12, facet=0.28, grain_normal=0.15, grain_color=0.045, crevice=0.10, ao=30, pom=18,
                      smooth=(185, 235), blue=205),
     "glass": _p(merge=10, facet=0.0, grain="none", grain_normal=0.0, grain_color=0.0, bevel=0.30, crevice=0.06,
                 highlight=0.05, ao=14, pom_flat=True, level=0.05, smooth=(218, 247)),
     "stained_glass": _p(merge=10, grain="fine", grain_normal=0.04, grain_color=0.02, bevel=0.30, crevice=0.07,
                         highlight=0.05, ao=14, pom_flat=True, level=0.05, smooth=(215, 245), blue=200),
-    # ground / plants
-    "soil_dirt": _p(grain="cells", grain_normal=0.65, grain_color=0.10, merge=10, bevel=0.55, blue=45, smooth=(45, 95)),
-    "sand_gravel": _p(grain="fine", grain_normal=0.60, grain_color=0.09, merge=8, bevel=0.40, crevice=0.11,
-                      level=0.30, blue=45, smooth=(50, 115)),
-    "grass_top": _p(grain="organic", grain_normal=0.60, grain_color=0.10, merge=9, bevel=0.45, crevice=0.14,
-                    blue=90, smooth=(50, 100)),
-    "snow": _p(grain="fine", grain_normal=0.30, grain_color=0.025, crevice=0.05, highlight=0.025, bevel=0.30,
+    # ground / plants (calibrated against Pixlli V58 dirt / oak_leaves)
+    "soil_dirt": _p(grain="cells", grain_normal=0.55, grain_color=0.09, merge=10, bevel=0.46, crevice=0.15,
+                    ao=48, pom=28, blue=0, smooth=(20, 105)),
+    "sand_gravel": _p(grain="fine", grain_normal=0.52, grain_color=0.085, merge=8, bevel=0.38, crevice=0.11,
+                      level=0.28, ao=38, pom=22, blue=0, smooth=(35, 105)),
+    "grass_top": _p(grain="organic", grain_normal=0.52, grain_color=0.09, merge=9, bevel=0.42, crevice=0.13,
+                    blue=90, smooth=(35, 95)),
+    "snow": _p(grain="fine", grain_normal=0.28, grain_color=0.025, crevice=0.05, highlight=0.025, bevel=0.28,
                ao=24, pom=14, blue=100, smooth=(90, 135), merge=14),
-    "foliage_leaves": _p(grain="organic", grain_normal=0.45, grain_color=0.09, merge=12, bevel=0.55, crevice=0.17,
-                         pom_flat=True, blue=153, smooth=(55, 105)),
-    "plant_cutout": _p(grain="organic", grain_normal=0.25, grain_color=0.06, merge=14, bevel=0.35, crevice=0.10,
-                       ao=30, pom_flat=True, blue=153, smooth=(55, 105)),
-    "mushroom_organic": _p(grain="organic", grain_normal=0.40, grain_color=0.07, merge=14, bevel=0.45,
-                           crevice=0.13, blue=110, smooth=(65, 125)),
+    "foliage_leaves": _p(grain="organic", grain_normal=0.40, grain_color=0.08, merge=12, bevel=0.44, crevice=0.14,
+                         ao=36, pom_flat=True, blue=153, smooth=(18, 96)),
+    "plant_cutout": _p(grain="organic", grain_normal=0.24, grain_color=0.055, merge=14, bevel=0.32, crevice=0.10,
+                       ao=28, pom_flat=True, blue=153, smooth=(18, 96)),
+    "mushroom_organic": _p(grain="organic", grain_normal=0.36, grain_color=0.07, merge=14, bevel=0.42,
+                           crevice=0.13, blue=80, smooth=(55, 118)),
     # organic
-    "fabric_wool": _p(grain="woven", grain_normal=0.55, grain_color=0.07, merge=11, bevel=0.40, crevice=0.12,
-                      highlight=0.025, blue=55, smooth=(45, 80)),
-    "leather_hide": _p(grain="cells", grain_normal=0.35, grain_color=0.07, merge=14, bevel=0.45, crevice=0.14,
-                       blue=20, smooth=(70, 130)),
-    "bone_fossil": _p(grain="mineral", grain_normal=0.30, grain_color=0.06, merge=12, blue=12, smooth=(80, 145)),
-    "sculk_organic": _p(grain="organic", grain_normal=0.50, grain_color=0.09, merge=9, blue=30, smooth=(80, 160),
+    "fabric_wool": _p(grain="woven", grain_normal=0.48, grain_color=0.065, merge=11, bevel=0.38, crevice=0.12,
+                      highlight=0.025, ao=38, pom=22, blue=0, smooth=(45, 82)),
+    "leather_hide": _p(grain="cells", grain_normal=0.32, grain_color=0.07, merge=14, bevel=0.42, crevice=0.13,
+                       blue=0, smooth=(62, 122)),
+    "bone_fossil": _p(grain="mineral", grain_normal=0.28, grain_color=0.06, merge=12, blue=0, smooth=(70, 135)),
+    "sculk_organic": _p(grain="organic", grain_normal=0.45, grain_color=0.085, merge=9, blue=0, smooth=(75, 150),
                         emit=_emit(v=120, s=0.55, white=245, q=80, floor=45, mx=180)),
-    "slime_gel": _p(grain="organic", grain_normal=0.20, grain_color=0.035, merge=14, bevel=0.60, crevice=0.09,
+    "slime_gel": _p(grain="organic", grain_normal=0.20, grain_color=0.035, merge=14, bevel=0.55, crevice=0.09,
                     ao=28, pom=18, blue=225, smooth=(185, 235)),
     # machines / magic / light
-    "machine_metal": _metal(IRON, (105, 175), metal_mask="neutral", merge=9, bevel=0.65, level=0.28, pom=34),
-    "machine_brass": _metal(GOLD, (115, 185), metal_mask="brass", merge=9, bevel=0.65, level=0.28, pom=34),
-    "machine_tech_glow": _metal(IRON, (105, 180), metal_mask="neutral", merge=9, bevel=0.60, level=0.25,
+    "machine_metal": _metal(IRON, (96, 158), metal_mask="neutral", merge=9, bevel=0.56, level=0.24, pom=28),
+    "machine_brass": _metal(GOLD, (112, 170), metal_mask="brass", merge=9, bevel=0.56, level=0.24, pom=28),
+    "machine_tech_glow": _metal(IRON, (98, 162), metal_mask="neutral", merge=9, bevel=0.54, level=0.22,
                                 emit=_emit(v=165, s=0.45, white=238, q=60, floor=80, mx=220)),
-    "magic_stone_glow": _p(blue=12, smooth=(70, 150), emit=_emit(v=130, s=0.42, white=232, q=68, floor=75, mx=220)),
+    "magic_stone_glow": _p(blue=0, smooth=(58, 140), emit=_emit(v=130, s=0.42, white=232, q=68, floor=75, mx=220)),
     "emissive_lamp": _p(merge=10, bevel=0.45, grain_normal=0.20, grain_color=0.05, smooth=(90, 160),
                         emit=_emit(v=150, s=0.0, white=225, q=42, floor=90, mx=245)),
     "emissive_crystal": _p(merge=12, facet=0.45, grain="fine", grain_normal=0.06, grain_color=0.035,
@@ -489,6 +492,122 @@ def classify_default(namespace, rel_path, kind, image=None):
     return result
 
 
+# ---------------------------------------------------------- Pixlli V58 host rock
+
+_PIXLLI_HOST_FILES = {
+    "stone": "stone",
+    "deepslate": "deepslate",
+    "netherrack": "netherrack",
+    "endstone": "end_stone",
+    "blackstone": "blackstone",
+}
+_CUSTOM_ROCK_WORDS = (
+    "holystone", "depthrock", "dreadrock", "shiverstone", "tremblecrust",
+    "grimstone", "voidstone", "gloomslate", "darkstone", "otherstone", "sculk",
+    "moon_", "mars_", "mercury_", "venus_", "glacio_", "aether", "eternal_ice",
+    "haze_ice", "nightfall", "shingle", "sandstone", "basalt", "tuff",
+    "granite", "diorite", "andesite", "calcite", "dungeon", "cthonic",
+    "iesnium", "stella", "deposit", "diamondort",
+)
+_VANILLA_HOST_CACHE: dict[str, np.ndarray | None] = {}
+_PIXLLI_HOST_CACHE: dict[tuple[str, int, int], tuple[np.ndarray, np.ndarray, np.ndarray] | None] = {}
+
+
+def _get_vanilla_host(host_key: str) -> np.ndarray | None:
+    """Cached 16x16 float32 RGB array of a vanilla Minecraft host rock."""
+    if host_key in _VANILLA_HOST_CACHE:
+        return _VANILLA_HOST_CACHE[host_key]
+    block = _PIXLLI_HOST_FILES.get(host_key)
+    if not block or not os.path.exists(VANILLA_JAR):
+        _VANILLA_HOST_CACHE[host_key] = None
+        return None
+    try:
+        with zipfile.ZipFile(VANILLA_JAR) as vz:
+            raw = vz.read(f"assets/minecraft/textures/block/{block}.png")
+        arr = np.asarray(Image.open(io.BytesIO(raw)).convert("RGBA"), dtype=np.float32)[..., :3]
+        _VANILLA_HOST_CACHE[host_key] = arr
+        return arr
+    except Exception:
+        _VANILLA_HOST_CACHE[host_key] = None
+        return None
+
+
+def _get_pixlli_host(host_key: str, ow: int, oh: int):
+    """Cached (albedo, normal, specular) uint8 (oh, ow, 4) arrays from Pixlli V58."""
+    cache_key = (host_key, ow, oh)
+    if cache_key in _PIXLLI_HOST_CACHE:
+        return _PIXLLI_HOST_CACHE[cache_key]
+    block = _PIXLLI_HOST_FILES.get(host_key)
+    if not block or not os.path.exists(PIXLLI_ZIP):
+        _PIXLLI_HOST_CACHE[cache_key] = None
+        return None
+    native_key = (host_key, 128, 128)
+    if native_key not in _PIXLLI_HOST_CACHE:
+        try:
+            with zipfile.ZipFile(PIXLLI_ZIP) as pz:
+                a = np.asarray(Image.open(io.BytesIO(pz.read(f"assets/minecraft/textures/block/{block}.png"))).convert("RGBA"), dtype=np.uint8)
+                n = np.asarray(Image.open(io.BytesIO(pz.read(f"assets/minecraft/textures/block/{block}_n.png"))).convert("RGBA"), dtype=np.uint8)
+                s = np.asarray(Image.open(io.BytesIO(pz.read(f"assets/minecraft/textures/block/{block}_s.png"))).convert("RGBA"), dtype=np.uint8)
+            _PIXLLI_HOST_CACHE[native_key] = (a, n, s)
+        except Exception:
+            _PIXLLI_HOST_CACHE[native_key] = None
+    native = _PIXLLI_HOST_CACHE[native_key]
+    if native is None:
+        _PIXLLI_HOST_CACHE[cache_key] = None
+        return None
+    a, n, s = native
+    if (a.shape[1], a.shape[0]) == (ow, oh):
+        _PIXLLI_HOST_CACHE[cache_key] = native
+        return native
+    ra = np.asarray(Image.fromarray(a, "RGBA").resize((ow, oh), Image.LANCZOS), dtype=np.uint8)
+    rn = np.asarray(Image.fromarray(n, "RGBA").resize((ow, oh), Image.BILINEAR), dtype=np.uint8)
+    # Resize specular R smoothly, keep discrete LabPBR channels (F0/porosity/emit) crisp.
+    rs_r = np.asarray(Image.fromarray(s[..., 0], "L").resize((ow, oh), Image.BILINEAR), dtype=np.uint8)
+    rs_gba = np.asarray(Image.fromarray(s, "RGBA").resize((ow, oh), Image.NEAREST), dtype=np.uint8)
+    rs = rs_gba.copy()
+    rs[..., 0] = rs_r
+    res = (ra, rn, rs)
+    _PIXLLI_HOST_CACHE[cache_key] = res
+    return res
+
+
+def _prewarm_hosts():
+    """Load vanilla & Pixlli V58 128x host rocks once before forking worker processes."""
+    for hk in _PIXLLI_HOST_FILES:
+        _get_vanilla_host(hk)
+        _get_pixlli_host(hk, 128, 128)
+
+
+def _detect_pixlli_host(frame: np.ndarray, rel_path: str, explicit_host: str | None = None) -> str | None:
+    """Return a Pixlli V58 host rock key iff ``frame`` sits on genuine vanilla rock."""
+    stem = rel_path.rsplit("/", 1)[-1].rsplit(".", 1)[0].lower()
+    if any(w in stem for w in _CUSTOM_ROCK_WORDS):
+        return None
+    if frame.shape[:2] != (16, 16):
+        return None
+    opaque = frame[..., 3] > 0
+    if float(opaque.mean()) < 0.45:
+        return None
+    rgb = frame[..., :3].astype(np.float32)
+    scores: dict[str, float] = {}
+    for hk in _PIXLLI_HOST_FILES:
+        vh = _get_vanilla_host(hk)
+        if vh is None:
+            continue
+        dist = np.sqrt(((rgb - vh) ** 2).sum(-1))
+        scores[hk] = float((dist[opaque] <= 22.0).mean())
+    if not scores:
+        return None
+    if explicit_host in scores and scores[explicit_host] >= 0.32:
+        if explicit_host != "blackstone" or "blackstone" in stem:
+            return explicit_host
+    best_h = max(scores, key=scores.get)
+    best_f = scores[best_h]
+    if best_h == "blackstone":
+        return "blackstone" if ("blackstone" in stem and best_f >= 0.40) else None
+    return best_h if best_f >= 0.36 else None
+
+
 def resolve_params(spec, namespace, rel_path, kind, image):
     """Turn a classifier result into (preset_name, params, sub_params|None)."""
     over = {}
@@ -524,6 +643,15 @@ def resolve_params(spec, namespace, rel_path, kind, image):
     if unknown:
         raise KeyError(f"unknown override(s) {sorted(unknown)} for {namespace}:{rel_path}")
     params.update(over)
+    if (
+        params["segment"] == "ore"
+        and kind == "block"
+        and params["pixlli_host"] is None
+        and image is not None
+    ):
+        ih, iw = image.shape[:2]
+        frame0 = image[:iw, :iw] if (ih > iw and ih % iw == 0) else image
+        params["pixlli_host"] = _detect_pixlli_host(frame0, rel_path, explicit_host=host)
     return spec, params, sub
 
 
@@ -763,11 +891,35 @@ def _global_stats(rgba, params, sub):
     return stats
 
 
-def _segment_mask(frame, mode, stats):
+def _segment_mask(frame, mode, stats, pixlli_host=None):
     """Native-resolution mask of the pixels that take the sub preset."""
     opaque = frame[..., 3] > 0
     rgb = frame[..., :3].astype(np.float32)
     if mode == "ore":
+        if pixlli_host and frame.shape[:2] == (16, 16):
+            vh = _get_vanilla_host(pixlli_host)
+            if vh is not None:
+                vdiff = np.sqrt(((rgb - vh) ** 2).sum(-1))
+                lum = _lum(rgb)
+                vlum = _lum(vh)
+                chroma = rgb - lum[..., None]
+                vchroma = vh - vlum[..., None]
+                cdiff = np.sqrt(((chroma - vchroma) ** 2).sum(-1))
+                ldiff = lum - vlum
+                vlo, vhi = float(np.percentile(vlum, 3)), float(np.percentile(vlum, 97))
+                # Reject shifted/older-MC neutral rock pixels that fall inside the host rock's own luminance band
+                shifted_rock = (cdiff < 12.0) & (lum >= vlo - 6.0) & (lum <= vhi + 6.0) & (vdiff < 30.0)
+                for c_thr, hi_thr, lo_thr, v_thr in (
+                    (14.0, 22.0, -34.0, 42.0),
+                    (18.0, 28.0, -42.0, 52.0),
+                    (11.0, 16.0, -26.0, 32.0),
+                ):
+                    mask = opaque & ~shifted_rock & (
+                        (cdiff > c_thr) | (ldiff > hi_thr) | (ldiff < lo_thr) | (vdiff > v_thr)
+                    )
+                    frac = mask.sum() / max(1, opaque.sum())
+                    if 0.03 <= frac <= 0.56:
+                        return mask
         med = stats["med_rgb"]
         med_lum = float(_lum(med))
         lum = _lum(rgb)
@@ -820,7 +972,7 @@ def _render_frame(frame, ow, oh, params, sub, stats, noise, wrap, pom_flat):
     alpha_n = frame[..., 3]
     opaque_n = alpha_n > 0
 
-    seg = _segment_mask(frame, params["segment"], stats) if sub else np.zeros((fh, fw), bool)
+    seg = _segment_mask(frame, params["segment"], stats, params.get("pixlli_host")) if sub else np.zeros((fh, fw), bool)
     has_seg = bool(seg.any())
 
     iy, dt, db = _axis_map(fh, oh)
@@ -922,7 +1074,8 @@ def _render_frame(frame, ow, oh, params, sub, stats, noise, wrap, pom_flat):
     color = up(color_n).astype(np.float32)
 
     # --- normal map ----------------------------------------------------------
-    height = (par("level") * s * k_s * tile + par("bevel") * bw * 0.85 * k_s * profile
+    # Cap tile-step scale at 4x so 128x textures don't double the normal gradient vs 64x
+    height = (par("level") * min(s, 4.0) * k_s * tile + par("bevel") * bw * 0.85 * k_s * profile
               + par("grain_normal") * (1.0 if s >= 2 else 0.7) * grain)
     if s <= 2:  # native-resolution detail carries its own relief
         soft = ndimage.gaussian_filter(up(lum_n), 0.6, mode="wrap" if wrap else "nearest")
@@ -1010,6 +1163,44 @@ def _render_frame(frame, ow, oh, params, sub, stats, noise, wrap, pom_flat):
     specular[..., 2] = np.broadcast_to(par("blue"), (oh, ow))
     specular[..., 3] = emission
     specular[~opaque] = (0, 0, 0, 255)
+
+    # Composite genuine vanilla-rock modded ores directly onto real Pixlli V58 rock
+    host_key = params.get("pixlli_host")
+    if params["segment"] == "ore" and host_key and (has_seg or not opaque_n.all()):
+        host_maps = _get_pixlli_host(host_key, ow, oh)
+        if host_maps is not None:
+            ha, hn, hs = (m.copy() for m in host_maps)
+            if has_seg:
+                r1 = max(1, int(round(s * 0.25)))
+                r2 = max(2, int(round(s * 0.48)))
+                dil1 = ndimage.binary_dilation(seg_o, iterations=r1) & ~seg_o
+                dil2 = ndimage.binary_dilation(seg_o, iterations=r2) & ~seg_o & ~dil1
+                # Subtle socket shadow & rock indentation right around embedded ore veins
+                ha_rgb = ha[..., :3].astype(np.float32)
+                ha_rgb[dil1] *= 0.84
+                ha_rgb[dil2] *= 0.93
+                ha[..., :3] = np.clip(np.rint(ha_rgb), 0, 255).astype(np.uint8)
+                hn_ao = hn[..., 2].astype(np.int16)
+                hn_ao[dil1] -= 22
+                hn_ao[dil2] -= 10
+                hn[..., 2] = np.clip(hn_ao, 165, 255).astype(np.uint8)
+                if not pom_flat:
+                    hn_h = hn[..., 3].astype(np.int16)
+                    hn_h[dil1] -= 6
+                    hn_h[dil2] -= 2
+                    hn[..., 3] = np.clip(hn_h, 212, 255).astype(np.uint8)
+                    # Keep ore vein POM height harmonized with Pixlli V58 stone/deepslate height (225..255)
+                    vein_h = np.clip(np.rint(234.0 + 19.0 * profile + 2.0 * tile), 225, 255).astype(np.uint8)
+                    normal[..., 3] = np.where(seg_o, vein_h, normal[..., 3])
+                ha[seg_o] = albedo[seg_o]
+                hn[seg_o] = normal[seg_o]
+                hs[seg_o] = specular[seg_o]
+            if not opaque_n.all():
+                ha[~opaque] = albedo[~opaque]
+                hn[~opaque] = (128, 128, 255, 255)
+                hs[~opaque] = (0, 0, 0, 255)
+            return ha, hn, hs
+
     return albedo, normal, specular
 
 
@@ -1019,14 +1210,17 @@ def process_texture(rgba, namespace, rel_path, kind, spec=None, target_res=None,
     rgba: (H, W, 4) uint8. meta: parsed .mcmeta dict or None.
     Returns (albedo, normal, specular, info) as uint8 arrays plus a dict.
     """
+    explicit_res = isinstance(spec, dict) and bool(spec.get("target_res"))
     if target_res is None:
         target_res = 128 if namespace in HIRES_NAMESPACES else 64
-    if isinstance(spec, dict) and spec.get("target_res"):
+    if explicit_res:
         target_res = spec["target_res"]
     h, w = rgba.shape[:2]
     fw, fh, animated = _frame_layout(w, h, meta)
-    ow, oh = _output_size(w, h, fw, fh, animated, int(target_res))
     preset, params, sub = resolve_params(spec, namespace, rel_path, kind, rgba)
+    if params.get("pixlli_host") and not explicit_res:
+        target_res = max(int(target_res), 128)
+    ow, oh = _output_size(w, h, fw, fh, animated, int(target_res))
     stats = _global_stats(rgba, params, sub)
 
     has_alpha = bool((rgba[..., 3] < 255).any())
@@ -1283,6 +1477,7 @@ def process_domain(domain_name, namespaces, output_dir, classifier=None, target_
         tasks.append((name, png, meta, specs[name], res, output_dir, existing))
 
     workers = max_workers or os.cpu_count() or 1
+    _prewarm_hosts()
     if workers == 1 or len(tasks) < 8:
         results = [_worker(t) for t in tasks]
     else:

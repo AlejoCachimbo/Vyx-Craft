@@ -1,0 +1,19 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "#minecraft:logs", "required": false },
+    { "id": "#c:logs", "required": false },
+    { "id": "forbidden_arcanus:fungyss_stem", "required": false },
+    { "id": "forbidden_arcanus:fungyss_hyphae", "required": false },
+    { "id": "eternal_starlight:bouldershroom_stem", "required": false },
+    { "id": "eternal_starlight:glowing_mushroom_stem", "required": false },
+    { "id": "eternal_starlight:marimold_stem", "required": false },
+    { "id": "eternal_starlight:shining_mushroom_stem", "required": false },
+    { "id": "twilightforest:huge_mushgloom_stem", "required": false },
+    { "id": "undergarden:blood_mushroom_stem", "required": false },
+    { "id": "undergarden:indigo_mushroom_stem", "required": false },
+    { "id": "undergarden:ink_mushroom_stem", "required": false },
+    { "id": "undergarden:puff_mushroom_stem", "required": false },
+    { "id": "undergarden:veil_mushroom_stem", "required": false }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "#aether:skyroot_logs", "required": false },
+    { "id": "#aether:golden_oak_logs", "required": false },
+    { "id": "#deep_aether:rose_logs", "required": false },
+    { "id": "#deeperdarker:echo_logs", "required": false },
+    { "id": "#deeperdarker:bloom_stems", "required": false },
+    { "id": "#enderscape:celestial_stems", "required": false },
+    { "id": "#enderscape:murublight_stems", "required": false },
+    { "id": "#enderscape:veiled_logs", "required": false },
+    { "id": "#twilightforest:twilight_oak_logs", "required": false },
+    { "id": "#twilightforest:canopy_logs", "required": false },
+    { "id": "#twilightforest:mangrove_logs", "required": false },
+    { "id": "#twilightforest:darkwood_logs", "required": false },
+    { "id": "#twilightforest:timewood_logs", "required": false },
+    { "id": "#twilightforest:transwood_logs", "required": false },
+    { "id": "#twilightforest:mining_logs", "required": false },
+    { "id": "#twilightforest:sortwood_logs", "required": false },
+    { "id": "#twilightforest:hollow_logs", "required": false },
+    { "id": "#malum:runewood_logs", "required": false },
+    { "id": "#malum:soulwood_logs", "required": false },
+    { "id": "#graveyard:charred_logs", "required": false },
+    { "id": "#graveyard:scorched_logs", "required": false },
+    { "id": "#oritech:mineable/cutter_logs", "required": false }
+  ]
+}

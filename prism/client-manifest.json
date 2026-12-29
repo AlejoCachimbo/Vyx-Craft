@@ -168,12 +168,6 @@
       "size": 775401
     },
     {
-      "path": "mods/FallingTree-1.21.1-1.21.1.11.jar",
-      "url": "https://cdn.modrinth.com/data/Fb4jn8m6/versions/wxGXaJMA/FallingTree-1.21.1-1.21.1.11.jar",
-      "sha1": "7e1b3ee0ba89b556d5a468797bb1b5f4e2b8ccb7",
-      "size": 496356
-    },
-    {
       "path": "mods/FarmersDelight-1.21.1-1.3.4.jar",
       "url": "https://cdn.modrinth.com/data/R2OftAxM/versions/XTVZDOol/FarmersDelight-1.21.1-1.3.4.jar",
       "sha1": "27675ddfcb8cc37e6ea1ab6c15051c7949d94657",
@@ -408,6 +402,12 @@
       "size": 235345
     },
     {
+      "path": "mods/TreeChop-1.21.1-neoforge-0.19.3.jar",
+      "url": "https://cdn.modrinth.com/data/gHoB7SHO/versions/iLXWmfax/TreeChop-1.21.1-neoforge-0.19.3.jar",
+      "sha1": "7bf7c1bde0f574e3fb9077115a2d4f59e534486c",
+      "size": 517750
+    },
+    {
       "path": "mods/XaeroPlus-2.37.4+neoforge-1.21.1-WM1.47.0-MM26.6.0.jar",
       "url": "https://cdn.modrinth.com/data/EnPUzSTg/versions/ZKExSVUy/XaeroPlus-2.37.4%2Bneoforge-1.21.1-WM1.47.0-MM26.6.0.jar",
       "sha1": "9fc09eec6076bc81d9211b696b859a7f35266744",
@@ -606,12 +606,6 @@
       "size": 786009
     },
     {
-      "path": "mods/better-advanced-tooltips-2101.1.0-build.5.jar",
-      "url": "https://cdn.modrinth.com/data/iHLDc0eo/versions/uPFbnD32/better-advanced-tooltips-2101.1.0-build.5.jar",
-      "sha1": "5b73537b908764f2d3fd593a0f56a8b1b034bc50",
-      "size": 37653
-    },
-    {
       "path": "mods/bettercombat-neoforge-2.4.0+1.21.1.jar",
       "url": "https://cdn.modrinth.com/data/5sy6g3kz/versions/VhIOvcXP/bettercombat-neoforge-2.4.0%2B1.21.1.jar",
       "sha1": "bacbc8c86671663e9998b141c5732250c1f4d4fb",
@@ -646,12 +640,6 @@
       "url": "https://cdn.modrinth.com/data/BpwWFOVM/versions/swTb6NU9/bountiful-neoforge-8.0.0-beta.2.jar",
       "sha1": "8c1786d2850bd15c3a2dd0f50fccfda09125faa5",
       "size": 721006
-    },
-    {
-      "path": "mods/brandedlogs-neoforge-2.2.0+1.21.1.jar",
-      "url": "https://cdn.modrinth.com/data/tbktcZz2/versions/z6kcdrmF/brandedlogs-neoforge-2.2.0%2B1.21.1.jar",
-      "sha1": "16eaaef8a77ccbb57af84c06dddfbdf6abff9035",
-      "size": 314830
     },
     {
       "path": "mods/cataclysm_spellbooks-1.1.15-1.21.jar",
@@ -900,6 +888,12 @@
       "size": 2859416
     },
     {
+      "path": "mods/fallingtrees-neoforge-1.0.1+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/i2kUe4lq/versions/ieq87IfW/fallingtrees-neoforge-1.0.1%2B1.21.1.jar",
+      "sha1": "a43fd0f69b1bfba625da9ddcc97590cd41c98856",
+      "size": 530880
+    },
+    {
       "path": "mods/fancymenu_neoforge_3.11.2_MC_1.21.1.jar",
       "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/5tFSgsvL/fancymenu_neoforge_3.11.2_MC_1.21.1.jar",
       "sha1": "9433f75ff1e4f78d92167c449e814a3435aa11eb",
@@ -988,12 +982,6 @@
       "url": "https://cdn.modrinth.com/data/Ck4E7v7R/versions/QeYKsstN/guideme-21.1.22.jar",
       "sha1": "eb2f531c91566a0f119b4b3a3acd927b48b6b27e",
       "size": 9332340
-    },
-    {
-      "path": "mods/herdinstinct-neoforge-1.0.0.jar",
-      "url": "https://cdn.modrinth.com/data/2Xpup9Ls/versions/O5Ddijp5/herdinstinct-neoforge-1.0.0.jar",
-      "sha1": "20531e1f8208e3808cf5eb794be34c054f746786",
-      "size": 59041
     },
     {
       "path": "mods/iceandfire_create-1.21.1-Neoforge.jar",
@@ -1344,10 +1332,10 @@
       "size": 46623
     },
     {
-      "path": "mods/papyrus-1.1.0-neoforge-mc1.21.jar",
-      "url": "https://cdn.modrinth.com/data/LN9BxssP/versions/FPHrjOgD/papyrus-1.1.0-neoforge-mc1.21.jar",
-      "sha1": "a779402c0bb3b0cc09cec320b01b10a8fc475550",
-      "size": 1187194
+      "path": "mods/pandalib-neoforge-1.0.3+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/mEEGbEIu/versions/18z9Y1wV/pandalib-neoforge-1.0.3%2B1.21.1.jar",
+      "sha1": "06ad42f95c538ed590fe6cdaf85eb388489e918f",
+      "size": 10140865
     },
     {
       "path": "mods/particle_core-0.3.3+1.21+neoforge.jar",
@@ -1506,6 +1494,18 @@
       "size": 1298426
     },
     {
+      "path": "mods/sodium_dynamic_lights-2.0.2+1.21.1-neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/PxQSWIcD/versions/4cI3bWuZ/sodium_dynamic_lights-2.0.2%2B1.21.1-neoforge.jar",
+      "sha1": "39d7d89cf5ed65e9ab3db75362987b3731b148e0",
+      "size": 510446
+    },
+    {
+      "path": "mods/sodium_options_api-2.2.1+1.21.1-neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/Es5v4eyq/versions/EmO1J3rE/sodium_options_api-2.2.1%2B1.21.1-neoforge.jar",
+      "sha1": "f658d9e95d29fdbb6ee525bab3407cbce5134cdf",
+      "size": 404902
+    },
+    {
       "path": "mods/sophisticatedbackpacks-1.21.1-3.26.28.2310.jar",
       "url": "https://cdn.modrinth.com/data/TyCTlI4b/versions/EMF5GBdO/sophisticatedbackpacks-1.21.1-3.26.28.2310.jar",
       "sha1": "4889626e54564c552aa1197f08b583e08f49fc9a",
@@ -1638,6 +1638,12 @@
       "size": 27154121
     },
     {
+      "path": "mods/txnilib-2.1.0+1.21.1-neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/vBbPDuOs/versions/fqFbbxlH/txnilib-2.1.0%2B1.21.1-neoforge.jar",
+      "sha1": "5e1bf8d61cb1f7af8d13adda8913770066e7ae45",
+      "size": 718922
+    },
+    {
       "path": "mods/unsafe-world-random-access-detector-1.1.4+neoforge.jar",
       "url": "https://cdn.modrinth.com/data/MsGuTgPJ/versions/S8Xtmi9v/unsafe-world-random-access-detector-1.1.4%2Bneoforge.jar",
       "sha1": "11de4f0e9e9f200c9c4c2644298f5c3b5e867366",
@@ -1700,8 +1706,8 @@
     {
       "path": "resourcepacks/Vyx-Craft-Pixlli-Complete.zip",
       "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.0/Vyx-Craft-Pixlli-Complete.zip",
-      "sha1": "cd8fb046cbc23dddee9c95d23e87b595c4d04e10",
-      "size": 231288659
+      "sha1": "912f2c38f8d646101552d4589380190ee3fadd07",
+      "size": 288003734
     },
     {
       "path": "shaderpacks/ComplementaryUnbound_r5.10.1.zip",
@@ -1878,12 +1884,6 @@
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/entityculling.json",
       "sha256": "b062423fd181f0346ee0b97b3ef2aa6cf538e5b664a4a7e9f12908147ac8be6e",
       "size": 921
-    },
-    {
-      "path": "config/fallingtree.json",
-      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/fallingtree.json",
-      "sha256": "7f38dfac3880315033e8a783a3207a060e0ad4737cfa4ad21fe3d1ad7bda5028",
-      "size": 3766
     },
     {
       "path": "config/fancymenu/assets/btn_hover.png",
@@ -2346,6 +2346,12 @@
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/l2configs/l2complements-common.toml",
       "sha256": "dc145c2c0939b4e3bfad9dc983ca805b64b55046446d30495e15c5e3cb9e6635",
       "size": 453
+    },
+    {
+      "path": "config/l2configs/l2core-client.toml",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/l2configs/l2core-client.toml",
+      "sha256": "446cf1817566de7d0dd9ab15a255498dc235cbbceff8a0abf48727ba092023a1",
+      "size": 192
     },
     {
       "path": "config/l2configs/l2hostility-server.toml",
@@ -4306,8 +4312,8 @@
     {
       "path": "defaultconfigs/tombstone-server.toml",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/defaultconfigs/tombstone-server.toml",
-      "sha256": "c7e740c02f4e4682602b9d79fad230a02449ad8dc0b67eef1436950d175aaac2",
-      "size": 409
+      "sha256": "73fe8a15d8bf76e4a4234ba54314d72c6998dc83735958f386f1e3cdbbe8c366",
+      "size": 521
     },
     {
       "path": "kubejs/assets/create/lang/en_us.json",
@@ -4478,6 +4484,12 @@
       "size": 763
     },
     {
+      "path": "kubejs/data/minecraft/tags/block/logs.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/data/minecraft/tags/block/logs.json",
+      "sha256": "2527379fe73f91c20a80c6eb5905d52dae6f3745d54d932f1c18b0b61a403494",
+      "size": 1422
+    },
+    {
       "path": "kubejs/data/relics/loot_modifiers/relic_loot.json",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/data/relics/loot_modifiers/relic_loot.json",
       "sha256": "9b6cfba0fe77e38abfc6fe1a3a87b9ef53dd98d1b9e634a74870d86786ea2461",
@@ -4548,6 +4560,18 @@
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/data/tombstone/enchantment/spectral_conjurer.json",
       "sha256": "a1b9d6c0d15f2e0e3d6e02ce6aeb8977ae24ae454dcc44b39e5f3ad4078ab3ee",
       "size": 1189
+    },
+    {
+      "path": "kubejs/data/treechop/tags/block/choppables.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/data/treechop/tags/block/choppables.json",
+      "sha256": "660a10868f3b296b15b3c948c0ec8ad986d39cde0ad5750d3823cb831d2fc01d",
+      "size": 974
+    },
+    {
+      "path": "kubejs/data/treechop/tags/block/leaves_like.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/data/treechop/tags/block/leaves_like.json",
+      "sha256": "1b615efdf2f6ff8d51b08f8e84db566277d30841f576284cd019113697da872c",
+      "size": 1231
     },
     {
       "path": "kubejs/server_scripts/vyx_base_protection.js",

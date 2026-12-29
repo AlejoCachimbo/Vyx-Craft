@@ -1,0 +1,4 @@
+# Disable L2Core's duplicate enchantment descriptions (Enchantment Descriptions already handles them cleanly)
+addEnchantmentDescription = "DISABLE"
+overlayZVal = 250
+renderOverlayIcons = true

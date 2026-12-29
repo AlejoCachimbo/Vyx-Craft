@@ -12,3 +12,7 @@
 	# Earn Soulbound via Book of Soulbound / Decorative Grave rituals & treasure rather than table spam
 	soulbound_enchanting_table = false
 
+[magic_item]
+	# 10% chance on every death to receive an Enchanted Grave's Key
+	chance_enchanted_grave_key = 10
+

@@ -1,0 +1,23 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "#minecraft:leaves", "required": false },
+    { "id": "#c:leaves", "required": false },
+    { "id": "#minecraft:leaves/archwood_leaves", "required": false },
+    { "id": "#oritech:mineable/cutter_leaves", "required": false },
+    { "id": "#minecraft:wart_blocks", "required": false },
+    { "id": "enderscape:celestial_cap", "required": false },
+    { "id": "enderscape:murublight_cap", "required": false },
+    { "id": "forbidden_arcanus:fungyss_block", "required": false },
+    { "id": "eternal_starlight:bouldershroom_block", "required": false },
+    { "id": "eternal_starlight:glowing_mushroom_block", "required": false },
+    { "id": "eternal_starlight:shining_mushroom_block", "required": false },
+    { "id": "twilightforest:huge_mushgloom", "required": false },
+    { "id": "undergarden:blood_mushroom_cap", "required": false },
+    { "id": "undergarden:engorged_blood_mushroom_cap", "required": false },
+    { "id": "undergarden:indigo_mushroom_cap", "required": false },
+    { "id": "undergarden:ink_mushroom_cap", "required": false },
+    { "id": "undergarden:puff_mushroom_cap", "required": false },
+    { "id": "undergarden:veil_mushroom_cap", "required": false }
+  ]
+}
