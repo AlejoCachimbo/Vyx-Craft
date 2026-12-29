@@ -84,8 +84,8 @@ const VYX_DUPLICATE_STARTER_IDS = {
 }
 
 function vyxSafeItemOf(spec, count) {
-  const bracketIdx = spec.indexOf('[')
-  const baseId = bracketIdx >= 0 ? spec.substring(0, bracketIdx) : spec
+  var bracketIdx = spec.indexOf('[')
+  var baseId = bracketIdx >= 0 ? spec.substring(0, bracketIdx) : spec
   if (!Item.exists(baseId)) {
     console.warn('[Vyx-Craft Starter Pack] Item does not exist, skipping: ' + spec)
     return null
@@ -94,7 +94,7 @@ function vyxSafeItemOf(spec, count) {
 }
 
 function vyxBuildStarterBackpack(baseStack) {
-  let pack = baseStack.copy()
+  var pack = baseStack.copy()
   try {
     pack = pack.withCustomName(
       Text.of('✦ Vyx-Craft Sovereign Pack ✦').gold().bold().italic(false)
@@ -105,17 +105,17 @@ function vyxBuildStarterBackpack(baseStack) {
       Text.of('Pre-packed with Vyx-Craft Guides, Compasses, Waystones & Rations.').lightPurple().italic(false),
     ])
 
-    let BackpackWrapper = Java.loadClass('net.p3pp3rf1y.sophisticatedbackpacks.backpack.wrapper.BackpackWrapper')
-    let wrapper = BackpackWrapper.fromStack(pack)
+    var BackpackWrapper = Java.loadClass('net.p3pp3rf1y.sophisticatedbackpacks.backpack.wrapper.BackpackWrapper')
+    var wrapper = BackpackWrapper.fromStack(pack)
     wrapper.setSlotNumbers(120, 7)
     // Unique Vyx-Craft Astral Obsidian (#1E1338) + Starlight Cyan (#22D3EE) trim
     wrapper.setColors(0x1E1338, 0x22D3EE)
     wrapper.setPersistent(true)
 
-    let upg = wrapper.getUpgradeHandler()
-    for (let i = 0; i < VYX_STARTER_UPGRADES.length; i++) {
+    var upg = wrapper.getUpgradeHandler()
+    for (var i = 0; i < VYX_STARTER_UPGRADES.length; i++) {
       try {
-        let uStack = vyxSafeItemOf(VYX_STARTER_UPGRADES[i], 1)
+        var uStack = vyxSafeItemOf(VYX_STARTER_UPGRADES[i], 1)
         if (uStack && !uStack.isEmpty()) {
           upg.setStackInSlot(i, uStack)
         }
@@ -125,13 +125,14 @@ function vyxBuildStarterBackpack(baseStack) {
     }
     upg.saveInventory()
 
-    let inv = wrapper.getInventoryHandler()
-    for (let entry of VYX_STARTER_GOODIES) {
-      let slot = entry[0]
-      let itemSpec = entry[1]
-      let count = entry[2]
+    var inv = wrapper.getInventoryHandler()
+    for (var j = 0; j < VYX_STARTER_GOODIES.length; j++) {
+      var entry = VYX_STARTER_GOODIES[j]
+      var slot = entry[0]
+      var itemSpec = entry[1]
+      var count = entry[2]
       try {
-        let gStack = vyxSafeItemOf(itemSpec, count)
+        var gStack = vyxSafeItemOf(itemSpec, count)
         if (gStack && !gStack.isEmpty()) {
           inv.setStackInSlot(slot, gStack)
         }
@@ -149,11 +150,11 @@ function vyxBuildStarterBackpack(baseStack) {
 
 function vyxSweepDuplicateStarterBooks(player) {
   try {
-    let inv = player.inventory
-    let size = inv.getContainerSize()
-    let removed = 0
-    for (let i = 0; i < size; i++) {
-      let stack = inv.getItem(i)
+    var inv = player.inventory
+    var size = inv.getContainerSize()
+    var removed = 0
+    for (var i = 0; i < size; i++) {
+      var stack = inv.getItem(i)
       if (stack && !stack.isEmpty() && VYX_DUPLICATE_STARTER_IDS[String(stack.id)]) {
         inv.setItem(i, Item.empty)
         removed++
@@ -167,40 +168,45 @@ function vyxSweepDuplicateStarterBooks(player) {
   }
 }
 
-PlayerEvents.loggedIn(event => {
-  const player = event.player
+function vyxGrantSovereignPack(player, server) {
+  try {
+    if (!player || !player.isAlive()) return
+    if (player.tags.contains('vyx_sovereign_pack')) return
+
+    vyxSweepDuplicateStarterBooks(player)
+    var baseStack = Item.of('sophisticatedbackpacks:netherite_backpack')
+    var starterPack = vyxBuildStarterBackpack(baseStack)
+    player.addTag('vyx_sovereign_pack')
+    player.give(starterPack)
+    player.sendInventoryUpdate()
+    console.info('[Vyx-Craft Starter Pack] Granted Vyx-Craft Sovereign Pack to ' + player.username)
+
+    player.tell(
+      Text.of('✦ You received the ').gray()
+        .append(Text.of('Vyx-Craft Sovereign Pack').gold().bold())
+        .append(Text.of('! Open it for 120 slots (4x stack), all mod guides, compasses, Waystones & starter supplies.').gray())
+    )
+
+    // One final sweep 20 ticks later in case any mod grants a delayed advancement book
+    server.scheduleInTicks(20, function () {
+      if (player && player.isAlive()) {
+        vyxSweepDuplicateStarterBooks(player)
+      }
+    })
+  } catch (e) {
+    console.error('[Vyx-Craft Starter Pack] Error granting Sovereign Pack: ' + e)
+  }
+}
+
+PlayerEvents.loggedIn(function (event) {
+  var player = event.player
+  var server = event.server
   if (!player) return
   if (player.tags.contains('vyx_sovereign_pack')) return
 
   // Schedule 10 ticks (0.5s) after join so singleplayer/multiplayer Overworld BackpackStorage,
   // player inventory sync, and other mods' first-join hooks have all finished initializing.
-  event.server.scheduleInTicks(10, () => {
-    try {
-      if (!player || !player.isAlive()) return
-      if (player.tags.contains('vyx_sovereign_pack')) return
-
-      vyxSweepDuplicateStarterBooks(player)
-      const base = Item.of('sophisticatedbackpacks:netherite_backpack')
-      const pack = vyxBuildStarterBackpack(base)
-      player.addTag('vyx_sovereign_pack')
-      player.give(pack)
-      player.sendInventoryUpdate()
-      console.info('[Vyx-Craft Starter Pack] Granted Vyx-Craft Sovereign Pack to ' + player.username)
-
-      player.tell(
-        Text.of('✦ You received the ').gray()
-          .append(Text.of('Vyx-Craft Sovereign Pack').gold().bold())
-          .append(Text.of('! Open it for 120 slots (4x stack), all mod guides, compasses, Waystones & starter supplies.').gray())
-      )
-
-      // One final sweep 20 ticks later in case any mod grants a delayed advancement book
-      event.server.scheduleInTicks(20, () => {
-        if (player && player.isAlive()) {
-          vyxSweepDuplicateStarterBooks(player)
-        }
-      })
-    } catch (e) {
-      console.error('[Vyx-Craft Starter Pack] Error granting Sovereign Pack: ' + e)
-    }
+  server.scheduleInTicks(10, function () {
+    vyxGrantSovereignPack(player, server)
   })
 })
