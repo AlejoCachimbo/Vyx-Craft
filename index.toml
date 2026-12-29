@@ -2919,6 +2919,11 @@ hash = "5bdded88050d12f0211015ed5cbe0c31fb24dfcd9b49637fe99845391c50917d"
 metafile = true
 
 [[files]]
+file = "mods/papyrus-config-lib.pw.toml"
+hash = "55feab53b081fecec3f38be54fcbd3a772fd0722862df3fe7a3e0d49408808f6"
+metafile = true
+
+[[files]]
 file = "mods/particle-core.pw.toml"
 hash = "7333c29c224d843384e26b2c7d9af1d31dada870d776fb1ad8f3d8c3040b313d"
 metafile = true
