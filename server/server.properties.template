@@ -1,0 +1,14 @@
+# Vyx-Craft Recommended Dedicated Server Properties
+# Copied to server.properties on first setup if none exists
+motd=Vyx-Craft | NeoForge 1.21.1
+allow-flight=true
+difficulty=normal
+enable-command-block=true
+max-players=20
+max-tick-time=180000
+online-mode=true
+pvp=true
+simulation-distance=8
+view-distance=10
+spawn-protection=0
+sync-chunk-writes=true

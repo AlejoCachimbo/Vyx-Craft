@@ -1,0 +1,15 @@
+# Repo / meta files that shouldn't be packaged into the modpack
+README.md
+LICENSE
+CHANGELOG.md
+.git/**
+.github/**
+.gitignore
+.packwizignore
+server/**
+scripts/**
+dist/**
+*.mrpack
+*.zip
+.DS_Store
+Thumbs.db

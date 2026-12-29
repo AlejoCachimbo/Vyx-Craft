@@ -1,0 +1,11 @@
+# Exported modpack archives
+dist/
+*.mrpack
+*.zip
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
