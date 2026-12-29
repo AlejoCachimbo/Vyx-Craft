@@ -11,7 +11,7 @@
 		{
 			description: [
 				"Magic + Bruiser Hybrid: Better Combat + Simply Swords + Silent Gear + Iron's Spells + Cataclysm: Spellbooks + Ars Enchanter's Sword + Malum Scythes + Apotheosis."
-				"A nomadic boss-rusher weaving melee combos with reactive spells straight out of Lootr dungeons and upgraded backpacks."
+				"Follow the large center hexagons for your core focus, or branch up/down anytime to explore every supporting mod in your roster."
 			]
 			icon: { id: "ars_nouveau:enchanters_sword" }
 			id: "1AAA3F07DBA1F30F"
@@ -28,7 +28,7 @@
 				}
 			]
 			shape: "hexagon"
-			subtitle: "Choose or blend freely — zero hard mod locks"
+			subtitle: "Center Spine = Core Focus | Side Tracks = Explore Every Mod"
 			tasks: [
 				{
 					id: "431CF3C722327FAD"
@@ -37,277 +37,415 @@
 				}
 			]
 			title: "Path of the Arcane Spellblade"
-			x: -6.0d
+			x: -6.5d
 			y: 0.0d
 		}
 		{
 			dependencies: ["1AAA3F07DBA1F30F"]
 			description: [
-				"Craft an Ars Enchanter's Sword or Malum Crude Scythe and raid Overworld Lootr dungeons with a Backpack."
+				"Craft an Ars Enchanter's Sword and Copper Iron's Spellbook for melee+spell weaving."
 			]
 			icon: { id: "ars_nouveau:enchanters_sword" }
-			id: "204769BFB036DE64"
+			id: "4B34272D37AF27ED"
 			rewards: [
 				{
-					id: "2F438574529297BB"
+					id: "22D352E4F41C6E0D"
 					type: "xp"
 					xp: 100
 				}
 			]
-			subtitle: "Tier 1 — Frontier"
+			shape: "hexagon"
+			size: 1.1d
+			subtitle: "Core Focus · Tier 1 — Frontier"
 			tasks: [
 				{
-					id: "49B15C665C8D716D"
+					id: "1EDC79F804C26B3A"
 					item: { count: 1, id: "ars_nouveau:enchanters_sword" }
 					type: "item"
 				}
 			]
-			title: "Enchanter's Blade & Scythe"
+			title: "Enchanter's Sword & Spellbook"
 			x: -4.0d
-			y: -1.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["1AAA3F07DBA1F30F"]
+			dependencies: ["4B34272D37AF27ED"]
 			description: [
-				"Grab a Copper/Iron Iron's Spellbook and weave combat spells between Better Combat swings."
-			]
-			icon: { id: "irons_spellbooks:copper_spell_book" }
-			id: "3A2D1A9303D18324"
-			rewards: [
-				{
-					id: "10B473B4AF9FAD7A"
-					type: "xp"
-					xp: 100
-				}
-			]
-			subtitle: "Tier 1 — Frontier"
-			tasks: [
-				{
-					id: "1402135DE86D56F4"
-					item: { count: 1, id: "irons_spellbooks:copper_spell_book" }
-					type: "item"
-				}
-			]
-			title: "Battle-Mage Spellbook"
-			x: -4.0d
-			y: 1.0d
-		}
-		{
-			dependencies: ["204769BFB036DE64"]
-			description: [
-				"Set up a tiny Waystone camp with Drygmys and an Easy Mob Farm for passive boss/mob drops."
-			]
-			icon: { id: "easy_mob_farm:monster_plains_cave_farm" }
-			id: "20B0455C0C90415E"
-			rewards: [
-				{
-					id: "70864D1A86EE531D"
-					type: "xp"
-					xp: 200
-				}
-			]
-			subtitle: "Tier 2 — Sky & Fire"
-			tasks: [
-				{
-					id: "1A671013170921CA"
-					item: { count: 1, id: "easy_mob_farm:monster_plains_cave_farm" }
-					type: "item"
-				}
-			]
-			title: "Compact Drygmy & Mob Outpost"
-			x: -2.0d
-			y: -1.0d
-		}
-		{
-			dependencies: ["3A2D1A9303D18324"]
-			description: [
-				"Upgrade to Runic Simply Swords / Soul-Stained Steel Scythes and a Diamond/Netherite Spellbook."
+				"Upgrade to Runic Simply Swords / Soul-Stained Scythes and a Netherite Spellbook."
 			]
 			icon: { id: "irons_spellbooks:netherite_spell_book" }
-			id: "5DBC797CFCCE7607"
+			id: "620720CE325EA11E"
 			rewards: [
 				{
-					id: "59E3EB1FFE2FF6DC"
+					id: "3BC90A4917EC5F1A"
 					type: "xp"
 					xp: 200
 				}
 			]
-			subtitle: "Tier 2 — Sky & Fire"
+			shape: "hexagon"
+			size: 1.1d
+			subtitle: "Core Focus · Tier 2 — Sky & Fire"
 			tasks: [
 				{
-					id: "43D98211D2A98ED7"
+					id: "6D91D9ACF5A97733"
 					item: { count: 1, id: "irons_spellbooks:netherite_spell_book" }
 					type: "item"
 				}
 			]
 			title: "Runic Blades & Netherite Book"
 			x: -2.0d
-			y: 1.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["20B0455C0C90415E"]
+			dependencies: ["620720CE325EA11E"]
 			description: [
-				"Forge Dragonsteel weapons and unlock Legendary Ink & Eldritch/Starlight spell upgrades."
+				"Forge Dragonsteel weapons paired with Legendary Ink & Archmage reactive spells."
 			]
 			icon: { id: "iceandfire:dragonsteel_lightning_ingot" }
-			id: "18751981EEBD4044"
+			id: "3759C188D2B74EE4"
 			rewards: [
 				{
-					id: "528BE9925A4A2D2E"
+					id: "232AE0B2741E610D"
 					type: "xp"
 					xp: 350
 				}
 			]
-			subtitle: "Tier 3 — Under-Realms"
+			shape: "hexagon"
+			size: 1.1d
+			subtitle: "Core Focus · Tier 3 — Under-Realms"
 			tasks: [
 				{
-					id: "14BC54E05AF99923"
+					id: "46604AF4188F0073"
 					item: { count: 1, id: "iceandfire:dragonsteel_lightning_ingot" }
 					type: "item"
 				}
 			]
 			title: "Dragonsteel & Starlight Spells"
 			x: 0.0d
-			y: -1.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["5DBC797CFCCE7607"]
+			dependencies: ["3759C188D2B74EE4"]
 			description: [
-				"Make your favorite Simply Swords Unique or Silent Gear blade unbreakable with Eternal Stella."
-			]
-			icon: { id: "simplyswords:emberblade" }
-			id: "4523304CA6F05C1B"
-			rewards: [
-				{
-					id: "2A4759D8F52DE3EB"
-					type: "xp"
-					xp: 350
-				}
-			]
-			subtitle: "Tier 3 — Under-Realms"
-			tasks: [
-				{
-					id: "6519318E2CC6CA93"
-					item: { count: 1, id: "simplyswords:emberblade" }
-					type: "item"
-				}
-			]
-			title: "Eternal Stella & Mythic Relics"
-			x: 0.0d
-			y: 1.0d
-		}
-		{
-			dependencies: ["18751981EEBD4044"]
-			description: [
-				"Combine Cataclysm melee weapons with Cataclysm: Spellbooks and Perfect Spell+Melee Apotheosis Gems."
+				"Combine Cataclysm melee weapons with Cataclysm: Spellbooks & Perfect Gems."
 			]
 			icon: { id: "cataclysm_spellbooks:codex_of_malice_spell_book" }
-			id: "16A54125F820CA07"
+			id: "19D4DCC15155E119"
 			rewards: [
 				{
-					id: "5C312A95193A3A98"
+					id: "113F2A9929EAFA52"
 					type: "xp"
-					xp: 500
+					xp: 550
 				}
 			]
-			subtitle: "Tier 4 — Abyss & Void"
+			shape: "hexagon"
+			size: 1.1d
+			subtitle: "Core Focus · Tier 4 — Abyss & Void"
 			tasks: [
 				{
-					id: "5B65E9AA072436B0"
+					id: "2C360608A9CF9CD3"
 					item: { count: 1, id: "cataclysm_spellbooks:codex_of_malice_spell_book" }
 					type: "item"
 				}
 			]
 			title: "Cataclysm Spellblade Apex"
 			x: 2.0d
-			y: -1.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["4523304CA6F05C1B"]
+			dependencies: ["19D4DCC15155E119"]
 			description: [
-				"Slay Ignis, Harbinger, and the Warden to complete your Tier 4 Spellblade kit."
-			]
-			icon: { id: "cataclysm:the_incinerator" }
-			id: "2C79C3C3E68ACE01"
-			rewards: [
-				{
-					id: "33EC11FFCAA14105"
-					type: "xp"
-					xp: 500
-				}
-			]
-			subtitle: "Tier 4 — Abyss & Void"
-			tasks: [
-				{
-					id: "3F7D650BEF1FABC6"
-					item: { count: 1, id: "cataclysm:the_incinerator" }
-					type: "item"
-				}
-			]
-			title: "Abyssal & Ignitium Mastery"
-			x: 2.0d
-			y: 1.0d
-		}
-		{
-			dependencies: ["16A54125F820CA07"]
-			description: [
-				"Carry your Waystone & Backpack arsenal onto Stellaris planets for off-world alloy upgrades."
-			]
-			icon: { id: "stellaris:heavy_metal_ingot" }
-			id: "4C743D0D6C6366FF"
-			rewards: [
-				{
-					id: "7480917E5C055F4D"
-					type: "xp"
-					xp: 800
-				}
-			]
-			shape: "hexagon"
-			subtitle: "Tier 5 — Orbit & Chaos"
-			tasks: [
-				{
-					id: "37443AEBF0C9CFAF"
-					item: { count: 1, id: "stellaris:heavy_metal_ingot" }
-					type: "item"
-				}
-			]
-			title: "Star-Forged Nomad"
-			x: 4.0d
-			y: -1.0d
-		}
-		{
-			dependencies: ["2C79C3C3E68ACE01"]
-			description: [
-				"Weave endgame Cataclysm: Spellbooks, Ars Reactive shields, and Perfect-Mythic Uniques against the Chaos Guardian."
+				"Weave endgame Cataclysm: Spellbooks, Ars shields & Eternal Stella Uniques against Chaos."
 			]
 			icon: { id: "draconicevolution:chaos_shard" }
-			id: "1C502A687D646999"
+			id: "6B9F78EEC1E910AA"
 			rewards: [
 				{
-					id: "1906F358E13F24AC"
+					id: "1BB52A9EC649B180"
 					type: "xp"
-					xp: 1000
+					xp: 900
 				}
 			]
 			shape: "hexagon"
-			subtitle: "Tier 5 — Endgame Pinnacle"
+			size: 1.1d
+			subtitle: "Core Focus · Tier 5 — Orbit & Chaos"
 			tasks: [
 				{
-					id: "1FE25F12DDF874E5"
+					id: "6DF3016ADBF7E601"
 					item: { count: 1, id: "draconicevolution:chaos_shard" }
 					type: "item"
 				}
 			]
 			title: "Chaos Duelist"
 			x: 4.0d
-			y: 1.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["20B0455C0C90415E"]
+			dependencies: ["1AAA3F07DBA1F30F"]
 			description: [
-				"Check EMI: Bruiser T2 drops craft Runic Tablets & Sigils of Socketing, while Wizardry T2 crafts 2x Upgrade Orbs!"
+				"Try Better Combat combos with a Malum Crude Scythe or Simply Swords Halberd."
+			]
+			icon: { id: "malum:crude_scythe" }
+			id: "2B06EC3382CC3B37"
+			rewards: [
+				{
+					id: "41D39908E12FA76A"
+					type: "xp"
+					xp: 80
+				}
+			]
+			subtitle: "Mod Track · Tier 1 — Frontier"
+			tasks: [
+				{
+					id: "1925D339AE8D2A0D"
+					item: { count: 1, id: "malum:crude_scythe" }
+					type: "item"
+				}
+			]
+			title: "Malum Scythe & Simply Swords"
+			x: -4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4B34272D37AF27ED"]
+			description: [
+				"Build an Apotheosis Reforging Table and alloy Silent Gear blades."
+			]
+			icon: { id: "apotheosis:reforging_table" }
+			id: "111E7DA9E6756D01"
+			rewards: [
+				{
+					id: "2211C3E517899920"
+					type: "xp"
+					xp: 160
+				}
+			]
+			subtitle: "Mod Track · Tier 2 — Sky & Fire"
+			tasks: [
+				{
+					id: "161D09B854771301"
+					item: { count: 1, id: "apotheosis:reforging_table" }
+					type: "item"
+				}
+			]
+			title: "Silent Gear & Apotheosis"
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["620720CE325EA11E"]
+			description: [
+				"Claim Unique Legendary blades and make them unbreakable with Eternal Stella."
+			]
+			icon: { id: "simplyswords:emberblade" }
+			id: "6A370E85E1AE21DD"
+			rewards: [
+				{
+					id: "410D51B2D333FF73"
+					type: "xp"
+					xp: 280
+				}
+			]
+			subtitle: "Mod Track · Tier 3 — Under-Realms"
+			tasks: [
+				{
+					id: "4B29AC700C8E56C7"
+					item: { count: 1, id: "simplyswords:emberblade" }
+					type: "item"
+				}
+			]
+			title: "Simply Swords Uniques & Stella"
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3759C188D2B74EE4"]
+			description: [
+				"Slay Ignis for The Incinerator and socket Perfect Spell+Melee Gems."
+			]
+			icon: { id: "cataclysm:the_incinerator" }
+			id: "1F0630FB1722F5C8"
+			rewards: [
+				{
+					id: "77731395BC568EDE"
+					type: "xp"
+					xp: 440
+				}
+			]
+			subtitle: "Mod Track · Tier 4 — Abyss & Void"
+			tasks: [
+				{
+					id: "4AA999ECFB6A80BE"
+					item: { count: 1, id: "cataclysm:the_incinerator" }
+					type: "item"
+				}
+			]
+			title: "The Incinerator & Godforged"
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["19D4DCC15155E119"]
+			description: [
+				"Take your Backpack & Waystone arsenal to Stellaris planets for Heavy Metal & Corronium."
+			]
+			icon: { id: "stellaris:heavy_metal_ingot" }
+			id: "2ED8D46AC00A194F"
+			rewards: [
+				{
+					id: "2ACCA693D2BC7E26"
+					type: "xp"
+					xp: 720
+				}
+			]
+			subtitle: "Mod Track · Tier 5 — Orbit & Chaos"
+			tasks: [
+				{
+					id: "34FEC0E6088CD665"
+					item: { count: 1, id: "stellaris:heavy_metal_ingot" }
+					type: "item"
+				}
+			]
+			title: "Star-Forged Nomad"
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1AAA3F07DBA1F30F"]
+			description: [
+				"Live on the road with upgraded Sophisticated Backpacks and Waystones."
+			]
+			icon: { id: "sophisticatedbackpacks:diamond_backpack" }
+			id: "42ABD2302755C3F9"
+			rewards: [
+				{
+					id: "2B85DC2658CE7A3D"
+					type: "xp"
+					xp: 80
+				}
+			]
+			subtitle: "Mod Track · Tier 1 — Frontier"
+			tasks: [
+				{
+					id: "7220D46718BD43C4"
+					item: { count: 1, id: "sophisticatedbackpacks:diamond_backpack" }
+					type: "item"
+				}
+			]
+			title: "Nomad Backpacks & Lootr"
+			x: -4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4B34272D37AF27ED"]
+			description: [
+				"Set up a tiny Waystone camp with Drygmys + Easy Mob Farm for passive drops."
+			]
+			icon: { id: "easy_mob_farm:monster_plains_cave_farm" }
+			id: "1D66C8D0886E7662"
+			rewards: [
+				{
+					id: "38D6469C9CF630FA"
+					type: "xp"
+					xp: 160
+				}
+			]
+			subtitle: "Mod Track · Tier 2 — Sky & Fire"
+			tasks: [
+				{
+					id: "2E11E21B54A1C4A1"
+					item: { count: 1, id: "easy_mob_farm:monster_plains_cave_farm" }
+					type: "item"
+				}
+			]
+			title: "Compact Drygmy & Mob Outpost"
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["620720CE325EA11E"]
+			description: [
+				"Craft Cooldown/Spell Upgrade Orbs and level up Relics skill trees."
 			]
 			icon: { id: "irons_spellbooks:cooldown_upgrade_orb" }
+			id: "6189982870063539"
+			rewards: [
+				{
+					id: "7F645DA3197C71A3"
+					type: "xp"
+					xp: 280
+				}
+			]
+			subtitle: "Mod Track · Tier 3 — Under-Realms"
+			tasks: [
+				{
+					id: "45C734FC010BD644"
+					item: { count: 1, id: "irons_spellbooks:cooldown_upgrade_orb" }
+					type: "item"
+				}
+			]
+			title: "Iron's Upgrade Orbs & Relics"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3759C188D2B74EE4"]
+			description: [
+				"Harvest Otherside Eldritch Manuscripts and Ward/Blink spells."
+			]
+			icon: { id: "irons_spellbooks:eldritch_manuscript" }
+			id: "5FAD8C410B6E3F8F"
+			rewards: [
+				{
+					id: "6E20E8074C2BB234"
+					type: "xp"
+					xp: 440
+				}
+			]
+			subtitle: "Mod Track · Tier 4 — Abyss & Void"
+			tasks: [
+				{
+					id: "2910DCC0F68B237D"
+					item: { count: 1, id: "irons_spellbooks:eldritch_manuscript" }
+					type: "item"
+				}
+			]
+			title: "Eldritch & Abyssal Magic"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["19D4DCC15155E119"]
+			description: [
+				"Optionally weave Wyvern/Draconic flight into your endgame Spellblade kit."
+			]
+			icon: { id: "draconicevolution:wyvern_core" }
+			id: "5FDC2C535CD78C2D"
+			rewards: [
+				{
+					id: "2A7C6D8D91A45950"
+					type: "xp"
+					xp: 720
+				}
+			]
+			subtitle: "Mod Track · Tier 5 — Orbit & Chaos"
+			tasks: [
+				{
+					id: "6452A12D0014A15C"
+					item: { count: 1, id: "draconicevolution:wyvern_core" }
+					type: "item"
+				}
+			]
+			title: "Wyvern & Draconic Mobility"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["111E7DA9E6756D01"]
+			description: [
+				"EMI Shortcut: Bruiser T2 boss trophies craft Simply Swords Runic Tablets & 2x Sigils of Socketing!"
+			]
+			icon: { id: "simplyswords:runic_tablet" }
 			id: "3487FCBEC47F3FF7"
 			rewards: [
 				{
@@ -317,44 +455,71 @@
 				}
 			]
 			shape: "diamond"
-			subtitle: "Optional Cross-Mod Accelerator"
+			subtitle: "Synergy Accelerator (Optional)"
 			tasks: [
 				{
 					id: "4DE18FA67D5B0195"
-					title: "Nomad Boss -> Upgrade Orbs & Runic Tablets"
+					title: "Boss Drops -> Runic Tablets & Sigils"
 					type: "checkmark"
 				}
 			]
-			title: "Nomad Boss -> Upgrade Orbs & Runic Tablets"
+			title: "Boss Drops -> Runic Tablets & Sigils"
 			x: -1.0d
-			y: -2.5d
+			y: -3.5d
 		}
 		{
-			dependencies: ["4523304CA6F05C1B"]
+			dependencies: ["6189982870063539"]
 			description: [
-				"Blend Malum/Occultism/Ars loot for deterministic Eternal Stella and Legendary Ink without grinding megabases."
+				"EMI Shortcut: Combine Wizardry T2 + Blank Rune for 2x Iron's Upgrade Orbs!"
 			]
-			icon: { id: "forbidden_arcanus:eternal_stella" }
+			icon: { id: "irons_spellbooks:upgrade_orb" }
 			id: "14C2037AF92B6C87"
 			rewards: [
 				{
 					id: "6F81930B048BA50B"
 					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "diamond"
+			subtitle: "Synergy Accelerator (Optional)"
+			tasks: [
+				{
+					id: "4B74260384171233"
+					title: "Wizardry T2 -> 2x Upgrade Orbs"
+					type: "checkmark"
+				}
+			]
+			title: "Wizardry T2 -> 2x Upgrade Orbs"
+			x: 1.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["19D4DCC15155E119"]
+			description: [
+				"Want an Exo-Suit or a Wizard Citadel? Check #10 Mecha Warlord or #11 Arcane Citadel Archon!"
+			]
+			icon: { id: "oritech:exo_chestplate" }
+			id: "2DDE4D880D2CB987"
+			rewards: [
+				{
+					id: "4FDCBEB7B3F18627"
+					type: "xp"
 					xp: 250
 				}
 			]
 			shape: "diamond"
-			subtitle: "Optional Cross-Mod Accelerator"
+			subtitle: "Explore Other Playstyles"
 			tasks: [
 				{
-					id: "4B74260384171233"
-					title: "Dark + Wizardry -> Eternal Stella & Ink"
+					id: "4432CBF38D376374"
+					title: "Dip Into Tech or Colony?"
 					type: "checkmark"
 				}
 			]
-			title: "Dark + Wizardry -> Eternal Stella & Ink"
-			x: 1.0d
-			y: 2.5d
+			title: "Dip Into Tech or Colony?"
+			x: 3.0d
+			y: -3.5d
 		}
 	]
 	title: "Arcane Spellblade"

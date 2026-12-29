@@ -11,7 +11,7 @@
 		{
 			description: [
 				"Pure Wizardry & Arcane Research: Ars Nouveau <-> Thaumaturge <-> Iron's Spells <-> Cataclysm: Spellbooks + Apotheosis."
-				"Automate every resource magically with Starbuncles, Drygmys, Whirlisprigs, Amethyst Golems, and Thaumaturge Infusion — zero tech needed."
+				"Follow the large center hexagons for your core focus, or branch up/down anytime to explore every supporting mod in your roster."
 			]
 			icon: { id: "ars_nouveau:archmage_spell_book" }
 			id: "35190973988F4BEF"
@@ -28,7 +28,7 @@
 				}
 			]
 			shape: "hexagon"
-			subtitle: "Choose or blend freely — zero hard mod locks"
+			subtitle: "Center Spine = Core Focus | Side Tracks = Explore Every Mod"
 			tasks: [
 				{
 					id: "5F1F1AAFACB1041F"
@@ -37,275 +37,413 @@
 				}
 			]
 			title: "Path of the Grand Archmage"
-			x: -6.0d
+			x: -6.5d
 			y: 0.0d
 		}
 		{
 			dependencies: ["35190973988F4BEF"]
 			description: [
-				"Grow Sourceberries, craft a Novice Spell Book, and crystallize Source Gems."
+				"Craft a Novice Spell Book, Imbuement Chamber, and Source Gems."
 			]
 			icon: { id: "ars_nouveau:source_gem" }
-			id: "6CC654EA46FCE46A"
+			id: "206343945BE00996"
 			rewards: [
 				{
-					id: "44714464CB2E9658"
+					id: "36001A2692EA626E"
 					type: "xp"
 					xp: 100
 				}
 			]
-			subtitle: "Tier 1 — Frontier"
+			shape: "hexagon"
+			size: 1.1d
+			subtitle: "Core Focus · Tier 1 — Frontier"
 			tasks: [
 				{
-					id: "485727CC42024476"
+					id: "66895A07BE0E259C"
 					item: { count: 1, id: "ars_nouveau:source_gem" }
 					type: "item"
 				}
 			]
 			title: "Ars Nouveau Imbuement"
 			x: -4.0d
-			y: -1.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["35190973988F4BEF"]
+			dependencies: ["206343945BE00996"]
 			description: [
-				"Begin Thaumaturge Crucible research and build an Iron's Scroll Forge."
-			]
-			icon: { id: "irons_spellbooks:scroll_forge" }
-			id: "53FD5B453CE821CF"
-			rewards: [
-				{
-					id: "738559DFEFE93263"
-					type: "xp"
-					xp: 100
-				}
-			]
-			subtitle: "Tier 1 — Frontier"
-			tasks: [
-				{
-					id: "16029734E5135B92"
-					item: { count: 1, id: "irons_spellbooks:scroll_forge" }
-					type: "item"
-				}
-			]
-			title: "Thaumaturge & Iron's Spells"
-			x: -4.0d
-			y: 1.0d
-		}
-		{
-			dependencies: ["6CC654EA46FCE46A"]
-			description: [
-				"Summon Drygmys around Containment Jars to passively harvest mob & boss loot."
-			]
-			icon: { id: "ars_nouveau:drygmy_charm" }
-			id: "3C5364E00F005CD3"
-			rewards: [
-				{
-					id: "2CFF2561710E0076"
-					type: "xp"
-					xp: 200
-				}
-			]
-			subtitle: "Tier 2 — Sky & Fire"
-			tasks: [
-				{
-					id: "2353F2CAA5BB20AB"
-					item: { count: 1, id: "ars_nouveau:drygmy_charm" }
-					type: "item"
-				}
-			]
-			title: "Drygmy Passive Boss Farms"
-			x: -2.0d
-			y: -1.0d
-		}
-		{
-			dependencies: ["53FD5B453CE821CF"]
-			description: [
-				"Forge Thaumium Ingots and ascend to a Diamond/Netherite Spellbook & Apprentice Book."
+				"Forge Thaumaturge Thaumium and upgrade to an Apprentice & Diamond Spellbook."
 			]
 			icon: { id: "thaumaturge:ingot_thaumium" }
-			id: "2B38A16494108CF6"
+			id: "2AE56E383C8D9B82"
 			rewards: [
 				{
-					id: "18BA961498A7B4F6"
+					id: "79F99D8E2E77BA26"
 					type: "xp"
 					xp: 200
 				}
 			]
-			subtitle: "Tier 2 — Sky & Fire"
+			shape: "hexagon"
+			size: 1.1d
+			subtitle: "Core Focus · Tier 2 — Sky & Fire"
 			tasks: [
 				{
-					id: "263F9C255874045D"
+					id: "6AF1B2130B3C4DD8"
 					item: { count: 1, id: "thaumaturge:ingot_thaumium" }
 					type: "item"
 				}
 			]
-			title: "Thaumium & Diamond Spellbook"
+			title: "Thaumium & Apprentice Magic"
 			x: -2.0d
-			y: 1.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["3C5364E00F005CD3"]
+			dependencies: ["2AE56E383C8D9B82"]
 			description: [
-				"Claim a Wilden Tribute for the Archmage Spell Book and unlock Thaumaturge Void Metal."
+				"Defeat the Wilden Chimera for a Wilden Tribute and craft the Archmage Spell Book."
 			]
 			icon: { id: "ars_nouveau:archmage_spell_book" }
-			id: "6287DBE4FCE4D309"
+			id: "132CBA81B8E0F733"
 			rewards: [
 				{
-					id: "3914F4B5BAE71913"
+					id: "7DCF3BECD1B33172"
 					type: "xp"
 					xp: 350
 				}
 			]
-			subtitle: "Tier 3 — Under-Realms"
+			shape: "hexagon"
+			size: 1.1d
+			subtitle: "Core Focus · Tier 3 — Under-Realms"
 			tasks: [
 				{
-					id: "7B08113F2BC63B2C"
+					id: "16488FC15E2637EE"
 					item: { count: 1, id: "ars_nouveau:archmage_spell_book" }
 					type: "item"
 				}
 			]
-			title: "Archmage Book & Void Metal"
+			title: "Archmage Spell Book"
 			x: 0.0d
-			y: -1.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["2B38A16494108CF6"]
+			dependencies: ["132CBA81B8E0F733"]
 			description: [
-				"Craft Upgrade Orbs to supercharge your favorite Iron's Spell school."
-			]
-			icon: { id: "irons_spellbooks:upgrade_orb" }
-			id: "5F12EE77D658F11B"
-			rewards: [
-				{
-					id: "4EBE1D19661E60EF"
-					type: "xp"
-					xp: 350
-				}
-			]
-			subtitle: "Tier 3 — Under-Realms"
-			tasks: [
-				{
-					id: "378C853F31002130"
-					item: { count: 1, id: "irons_spellbooks:upgrade_orb" }
-					type: "item"
-				}
-			]
-			title: "Legendary Ink & Upgrade Orbs"
-			x: 0.0d
-			y: 1.0d
-		}
-		{
-			dependencies: ["6287DBE4FCE4D309"]
-			description: [
-				"Plunder Ancient Cities/Otherside for Eldritch Manuscripts and build Apothic End/Sculk Shelves."
-			]
-			icon: { id: "irons_spellbooks:eldritch_manuscript" }
-			id: "49C660A19E0C949D"
-			rewards: [
-				{
-					id: "20A615076AAA6B4D"
-					type: "xp"
-					xp: 500
-				}
-			]
-			subtitle: "Tier 4 — Abyss & Void"
-			tasks: [
-				{
-					id: "27B350C8B185A1E3"
-					item: { count: 1, id: "irons_spellbooks:eldritch_manuscript" }
-					type: "item"
-				}
-			]
-			title: "Eldritch Manuscripts & Apothic Shelves"
-			x: 2.0d
-			y: -1.0d
-		}
-		{
-			dependencies: ["5F12EE77D658F11B"]
-			description: [
-				"Forge Ignis, Desert, or Codex of Malice spellbooks from Cataclysm boss trophies."
+				"Claim Cataclysm boss trophies to craft Ignis, Desert, or Codex of Malice spellbooks."
 			]
 			icon: { id: "cataclysm_spellbooks:ignis_spell_book" }
-			id: "1D16856012FA934B"
+			id: "76C12107ADD833F6"
 			rewards: [
 				{
-					id: "1BA750B5B31ACBCC"
+					id: "1267C07A295FD8A2"
 					type: "xp"
-					xp: 500
+					xp: 550
 				}
 			]
-			subtitle: "Tier 4 — Abyss & Void"
+			shape: "hexagon"
+			size: 1.1d
+			subtitle: "Core Focus · Tier 4 — Abyss & Void"
 			tasks: [
 				{
-					id: "4D44DE65C9B651F9"
+					id: "1F996EAA79544343"
 					item: { count: 1, id: "cataclysm_spellbooks:ignis_spell_book" }
 					type: "item"
 				}
 			]
-			title: "Cataclysm: Spellbooks Mastery"
+			title: "Cataclysm: Spellbooks"
 			x: 2.0d
-			y: 1.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["49C660A19E0C949D"]
+			dependencies: ["76C12107ADD833F6"]
 			description: [
-				"Use Wizardry T4 catalysts to unlock Stellaris Spaceflight and gather off-world metals."
-			]
-			icon: { id: "stellaris:desh_ingot" }
-			id: "487462419B9C325C"
-			rewards: [
-				{
-					id: "2DDA4D75B6AA865B"
-					type: "xp"
-					xp: 800
-				}
-			]
-			shape: "hexagon"
-			subtitle: "Tier 5 — Orbit & Chaos"
-			tasks: [
-				{
-					id: "7D9467EA337B7918"
-					item: { count: 1, id: "stellaris:desh_ingot" }
-					type: "item"
-				}
-			]
-			title: "Void-Transmuted Starflight"
-			x: 4.0d
-			y: -1.0d
-		}
-		{
-			dependencies: ["1D16856012FA934B"]
-			description: [
-				"Combine Perfect Apotheosis Spell Gems, Cataclysm: Spellbooks, and Archmage robes to challenge the Chaos Guardian."
+				"Pair Perfect Apotheosis Spell Gems, Archmage robes & Cataclysm: Spellbooks against Chaos."
 			]
 			icon: { id: "draconicevolution:chaos_shard" }
-			id: "7A1DE7B3D62BC625"
+			id: "6E9884D0D7193E92"
 			rewards: [
 				{
-					id: "44916B1FF50A2AEF"
+					id: "5D8FE71298173E5B"
 					type: "xp"
-					xp: 1000
+					xp: 900
 				}
 			]
 			shape: "hexagon"
-			subtitle: "Tier 5 — Endgame Pinnacle"
+			size: 1.1d
+			subtitle: "Core Focus · Tier 5 — Orbit & Chaos"
 			tasks: [
 				{
-					id: "2ECBC952EACDA8F1"
+					id: "363005EB95C86099"
 					item: { count: 1, id: "draconicevolution:chaos_shard" }
 					type: "item"
 				}
 			]
 			title: "Chaos-Parity Grand Archmage"
 			x: 4.0d
-			y: 1.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["3C5364E00F005CD3"]
+			dependencies: ["35190973988F4BEF"]
 			description: [
-				"Check EMI: Source Gem + Thaumaturge Essentia Crystal crafts 4x Arcane Essence and deterministic Epic/Legendary Ink!"
+				"Automate logistics & crystal farming with Starbuncles, Whirlisprigs & Amethyst Golems."
+			]
+			icon: { id: "ars_nouveau:starbuncle_charm" }
+			id: "7DD056553D36858B"
+			rewards: [
+				{
+					id: "1211583205551FCD"
+					type: "xp"
+					xp: 80
+				}
+			]
+			subtitle: "Mod Track · Tier 1 — Frontier"
+			tasks: [
+				{
+					id: "20CA02DCCE2349BF"
+					item: { count: 1, id: "ars_nouveau:starbuncle_charm" }
+					type: "item"
+				}
+			]
+			title: "Ars Familiars (Starbuncles/Golems)"
+			x: -4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["206343945BE00996"]
+			description: [
+				"Use Drygmy Charms around Containment Jars to farm passive mob & boss drops."
+			]
+			icon: { id: "ars_nouveau:drygmy_charm" }
+			id: "2ED5FA3CF84EC000"
+			rewards: [
+				{
+					id: "636A332CFA47E53E"
+					type: "xp"
+					xp: 160
+				}
+			]
+			subtitle: "Mod Track · Tier 2 — Sky & Fire"
+			tasks: [
+				{
+					id: "10D1B01FCECBBE1B"
+					item: { count: 1, id: "ars_nouveau:drygmy_charm" }
+					type: "item"
+				}
+			]
+			title: "Drygmy Boss-Drop Shrines"
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2AE56E383C8D9B82"]
+			description: [
+				"Push Thaumaturge alchemy into Void Metal and arcane catalysts."
+			]
+			icon: { id: "thaumaturge:ingot_void" }
+			id: "282A7F7BAA1B63FA"
+			rewards: [
+				{
+					id: "755B7978943FA1DF"
+					type: "xp"
+					xp: 280
+				}
+			]
+			subtitle: "Mod Track · Tier 3 — Under-Realms"
+			tasks: [
+				{
+					id: "31737ABCBC61FB30"
+					item: { count: 1, id: "thaumaturge:ingot_void" }
+					type: "item"
+				}
+			]
+			title: "Thaumaturge Void Metal"
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["132CBA81B8E0F733"]
+			description: [
+				"Build an Apothic Library with End/Sculk shelves to store and max every enchant."
+			]
+			icon: { id: "apothic_enchanting:library" }
+			id: "7AAC11C91614835D"
+			rewards: [
+				{
+					id: "5E9B1AB0E2A474BC"
+					type: "xp"
+					xp: 440
+				}
+			]
+			subtitle: "Mod Track · Tier 4 — Abyss & Void"
+			tasks: [
+				{
+					id: "184CDC9F79C2A397"
+					item: { count: 1, id: "apothic_enchanting:library" }
+					type: "item"
+				}
+			]
+			title: "Apothic Enchanting Library"
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["76C12107ADD833F6"]
+			description: [
+				"Use Wizardry T4 catalysts to launch to the Moon & Mars with zero tech factories."
+			]
+			icon: { id: "stellaris:desh_ingot" }
+			id: "22B3655617C5726C"
+			rewards: [
+				{
+					id: "5F87F1F4AB9BDBB7"
+					type: "xp"
+					xp: 720
+				}
+			]
+			subtitle: "Mod Track · Tier 5 — Orbit & Chaos"
+			tasks: [
+				{
+					id: "7669186858B16049"
+					item: { count: 1, id: "stellaris:desh_ingot" }
+					type: "item"
+				}
+			]
+			title: "Stellaris Astral Voyages"
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["35190973988F4BEF"]
+			description: [
+				"Craft an Iron's Scroll Forge and a Thaumaturge Crucible."
+			]
+			icon: { id: "irons_spellbooks:scroll_forge" }
+			id: "4DCD0A14A06DE155"
+			rewards: [
+				{
+					id: "5458474BACD416A4"
+					type: "xp"
+					xp: 80
+				}
+			]
+			subtitle: "Mod Track · Tier 1 — Frontier"
+			tasks: [
+				{
+					id: "376C10C1F622B454"
+					item: { count: 1, id: "irons_spellbooks:scroll_forge" }
+					type: "item"
+				}
+			]
+			title: "Iron's Scroll Forge & Crucible"
+			x: -4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["206343945BE00996"]
+			description: [
+				"Upgrade scrolls and craft a Netherite Spellbook at the Arcane Anvil."
+			]
+			icon: { id: "irons_spellbooks:arcane_anvil" }
+			id: "6AE7FF22C3D25017"
+			rewards: [
+				{
+					id: "170B14D7E6490F62"
+					type: "xp"
+					xp: 160
+				}
+			]
+			subtitle: "Mod Track · Tier 2 — Sky & Fire"
+			tasks: [
+				{
+					id: "742FDBB07ACD6D32"
+					item: { count: 1, id: "irons_spellbooks:arcane_anvil" }
+					type: "item"
+				}
+			]
+			title: "Iron's Arcane Anvil & Spells"
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2AE56E383C8D9B82"]
+			description: [
+				"Synthesize Legendary Ink and Upgrade Orbs to specialize your spell schools."
+			]
+			icon: { id: "irons_spellbooks:upgrade_orb" }
+			id: "1A72FB9CD46C5A57"
+			rewards: [
+				{
+					id: "472BDC115BEDCCEF"
+					type: "xp"
+					xp: 280
+				}
+			]
+			subtitle: "Mod Track · Tier 3 — Under-Realms"
+			tasks: [
+				{
+					id: "5671DDE522DF94EB"
+					item: { count: 1, id: "irons_spellbooks:upgrade_orb" }
+					type: "item"
+				}
+			]
+			title: "Upgrade Orbs & Legendary Ink"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["132CBA81B8E0F733"]
+			description: [
+				"Plunder Ancient Cities & The Otherside for Eldritch Manuscripts and Ward spells."
+			]
+			icon: { id: "irons_spellbooks:eldritch_manuscript" }
+			id: "4D6786A9173B7A11"
+			rewards: [
+				{
+					id: "7C2F80815158D16B"
+					type: "xp"
+					xp: 440
+				}
+			]
+			subtitle: "Mod Track · Tier 4 — Abyss & Void"
+			tasks: [
+				{
+					id: "11FB4510FFD0F210"
+					item: { count: 1, id: "irons_spellbooks:eldritch_manuscript" }
+					type: "item"
+				}
+			]
+			title: "Eldritch Manuscripts"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["76C12107ADD833F6"]
+			description: [
+				"Socket Perfect Gems and level up Relics for endgame spell survivability."
+			]
+			icon: { id: "apotheosis:godforged_pearl" }
+			id: "7FD5D940E610054F"
+			rewards: [
+				{
+					id: "27FEFF12123ECAC7"
+					type: "xp"
+					xp: 720
+				}
+			]
+			subtitle: "Mod Track · Tier 5 — Orbit & Chaos"
+			tasks: [
+				{
+					id: "672C7D811C921C6D"
+					item: { count: 1, id: "apotheosis:godforged_pearl" }
+					type: "item"
+				}
+			]
+			title: "Godforged Arcane Relics"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2ED5FA3CF84EC000"]
+			description: [
+				"EMI Shortcut: Source Gem + Essentia Crystal yields 4x Iron's Arcane Essence and deterministic Epic/Legendary Ink!"
 			]
 			icon: { id: "irons_spellbooks:legendary_ink" }
 			id: "51B82638B35CDAFE"
@@ -317,7 +455,7 @@
 				}
 			]
 			shape: "diamond"
-			subtitle: "Optional Cross-Mod Accelerator"
+			subtitle: "Synergy Accelerator (Optional)"
 			tasks: [
 				{
 					id: "2C9FE573EDFF4834"
@@ -327,12 +465,12 @@
 			]
 			title: "Ars + Thaumaturge -> 4x Arcane Essence"
 			x: -1.0d
-			y: -2.5d
+			y: -3.5d
 		}
 		{
-			dependencies: ["5F12EE77D658F11B"]
+			dependencies: ["1A72FB9CD46C5A57"]
 			description: [
-				"Combine Ars Source Gems + Thaumium for 2x Apothic Endshelves and 2x Iron's Upgrade Orbs."
+				"EMI Shortcut: Combine Ars + Thaumaturge for 2x Apothic Endshelves and 2x Upgrade Orbs."
 			]
 			icon: { id: "apothic_enchanting:endshelf" }
 			id: "6F2B59683C03733B"
@@ -340,21 +478,48 @@
 				{
 					id: "5F85FA84F621672A"
 					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "diamond"
+			subtitle: "Synergy Accelerator (Optional)"
+			tasks: [
+				{
+					id: "27486CDF60DA3DF3"
+					title: "Wizardry -> 2x Apothic Endshelf & Orbs"
+					type: "checkmark"
+				}
+			]
+			title: "Wizardry -> 2x Apothic Endshelf & Orbs"
+			x: 1.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["76C12107ADD833F6"]
+			description: [
+				"Want ME Source storage or a living Wizard Academy? Explore Techno-Arcanist (#5) or Arcane Citadel Archon (#11)!"
+			]
+			icon: { id: "minecolonies:blockhutenchanter" }
+			id: "1B640D5943B158D5"
+			rewards: [
+				{
+					id: "325424517180090B"
+					type: "xp"
 					xp: 250
 				}
 			]
 			shape: "diamond"
-			subtitle: "Optional Cross-Mod Accelerator"
+			subtitle: "Explore Other Playstyles"
 			tasks: [
 				{
-					id: "27486CDF60DA3DF3"
-					title: "Wizardry -> 2x Apothic Endshelf"
+					id: "5854A3E073DD5091"
+					title: "Dip Into Tech or Colony?"
 					type: "checkmark"
 				}
 			]
-			title: "Wizardry -> 2x Apothic Endshelf"
-			x: 1.0d
-			y: 2.5d
+			title: "Dip Into Tech or Colony?"
+			x: 3.0d
+			y: -3.5d
 		}
 	]
 	title: "Grand Archmage"

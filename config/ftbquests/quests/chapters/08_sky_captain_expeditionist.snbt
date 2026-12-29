@@ -10,8 +10,8 @@
 	quests: [
 		{
 			description: [
-				"Aerial/Exploration + Colony + Light Tech/Magic Hybrid: Immersive Aircraft + Man of Many Planes + Immersive Machinery + Create Trains + MineColonies + Waystones + Dragon Mounts + Stellaris."
-				"Be your party's scout, fleet captain, and forward-base quartermaster from Terralith oceans to Mars."
+				"Aerial/Exploration + Colony + Light Tech/Magic Hybrid: Immersive Aircraft + Man of Many Planes + Immersive Machinery + Create Trains + MineColonies + Waystones + Dragons + Stellaris."
+				"Follow the large center hexagons for your core focus, or branch up/down anytime to explore every supporting mod in your roster."
 			]
 			icon: { id: "immersive_aircraft:airship" }
 			id: "492161BAA744FD27"
@@ -28,7 +28,7 @@
 				}
 			]
 			shape: "hexagon"
-			subtitle: "Choose or blend freely — zero hard mod locks"
+			subtitle: "Center Spine = Core Focus | Side Tracks = Explore Every Mod"
 			tasks: [
 				{
 					id: "7FE2756B3165F8B5"
@@ -37,275 +37,413 @@
 				}
 			]
 			title: "Path of the Sky-Captain Expeditionist"
-			x: -6.0d
+			x: -6.5d
 			y: 0.0d
 		}
 		{
 			dependencies: ["492161BAA744FD27"]
 			description: [
-				"Craft an Immersive Aircraft Biplane/Airship and scout Terralith, Towns & Towers, and Seven Seas."
+				"Craft an Immersive Aircraft Airship or Biplane and chart Terralith & Seven Seas."
 			]
 			icon: { id: "immersive_aircraft:airship" }
-			id: "78C299D389B87CD9"
+			id: "22E5A6C238CFB3E2"
 			rewards: [
 				{
-					id: "21FC8BBAFD67443C"
+					id: "40551EA16EF2DE11"
 					type: "xp"
 					xp: 100
 				}
 			]
-			subtitle: "Tier 1 — Frontier"
+			shape: "hexagon"
+			size: 1.1d
+			subtitle: "Core Focus · Tier 1 — Frontier"
 			tasks: [
 				{
-					id: "31D21355549D6199"
+					id: "1475FFA3A64537CB"
 					item: { count: 1, id: "immersive_aircraft:airship" }
 					type: "item"
 				}
 			]
-			title: "First Wings & Compasses"
+			title: "First Wings (Airship/Biplane)"
 			x: -4.0d
-			y: -1.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["492161BAA744FD27"]
+			dependencies: ["22E5A6C238CFB3E2"]
 			description: [
-				"Establish Waystone camps stocked with Farmer's Delight meals and Sophisticated Backpacks."
-			]
-			icon: { id: "waystones:waystone" }
-			id: "21FACA6E71907701"
-			rewards: [
-				{
-					id: "2F1C4DBFD7B32AD2"
-					type: "xp"
-					xp: 100
-				}
-			]
-			subtitle: "Tier 1 — Frontier"
-			tasks: [
-				{
-					id: "5048D19193F9D2E7"
-					item: { count: 1, id: "waystones:waystone" }
-					type: "item"
-				}
-			]
-			title: "Forward Waystones & Rations"
-			x: -4.0d
-			y: 1.0d
-		}
-		{
-			dependencies: ["78C299D389B87CD9"]
-			description: [
-				"Build an Immersive Machinery Copperfin submarine / Tunnel Digger and link Create Trains to your colony."
-			]
-			icon: { id: "immersive_machinery:copperfin" }
-			id: "22CB31BEACA7D7F3"
-			rewards: [
-				{
-					id: "215700665505AA2C"
-					type: "xp"
-					xp: 200
-				}
-			]
-			subtitle: "Tier 2 — Sky & Fire"
-			tasks: [
-				{
-					id: "393CE79E1F69E879"
-					item: { count: 1, id: "immersive_machinery:copperfin" }
-					type: "item"
-				}
-			]
-			title: "Copperfin, Drills & Trains"
-			x: -2.0d
-			y: -1.0d
-		}
-		{
-			dependencies: ["21FACA6E71907701"]
-			description: [
-				"Upgrade to a Warship or Scarlet Biplane and tame Hippogryphs or Dragons for Aether & Nether runs."
+				"Upgrade to a Warship/Scarlet Biplane and tame Hippogryphs or Dragons for Aether skies."
 			]
 			icon: { id: "immersive_aircraft:warship" }
-			id: "2A7A054D739CF95A"
+			id: "6637CB641F5586E5"
 			rewards: [
 				{
-					id: "296FBF40ACA054AC"
+					id: "24172A9CB957D755"
 					type: "xp"
 					xp: 200
 				}
 			]
-			subtitle: "Tier 2 — Sky & Fire"
+			shape: "hexagon"
+			size: 1.1d
+			subtitle: "Core Focus · Tier 2 — Sky & Fire"
 			tasks: [
 				{
-					id: "3C180D9E586AED07"
+					id: "242175C8E8152DD9"
 					item: { count: 1, id: "immersive_aircraft:warship" }
 					type: "item"
 				}
 			]
 			title: "Sky Warship & Dragon Mounts"
 			x: -2.0d
-			y: 1.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["22CB31BEACA7D7F3"]
+			dependencies: ["6637CB641F5586E5"]
 			description: [
-				"Deploy Tesseract drop-boxes at Undergarden and Eternal Starlight camps to beam Lootr spoils home."
+				"Deploy Waystone + Tesseract forward camps in Undergarden & Eternal Starlight."
 			]
 			icon: { id: "tesseract:tesseract" }
-			id: "653A018FB7C974E3"
+			id: "3312AD99651EE546"
 			rewards: [
 				{
-					id: "339449E1CCCFC9D7"
+					id: "5FCBAB036379EBA4"
 					type: "xp"
 					xp: 350
 				}
 			]
-			subtitle: "Tier 3 — Under-Realms"
+			shape: "hexagon"
+			size: 1.1d
+			subtitle: "Core Focus · Tier 3 — Under-Realms"
 			tasks: [
 				{
-					id: "18662923D0A5BE3C"
+					id: "2C3827D9443DE30F"
 					item: { count: 1, id: "tesseract:tesseract" }
 					type: "item"
 				}
 			]
-			title: "Tesseract Drop-Box Logistics"
+			title: "Tesseract Drop-Box Camps"
 			x: 0.0d
-			y: -1.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["2A7A054D739CF95A"]
+			dependencies: ["3312AD99651EE546"]
 			description: [
-				"Equip Dragonsteel armor, Better Tridents, and high-tier Relics for Dungeons Arise citadel raids."
-			]
-			icon: { id: "iceandfire:dragonsteel_ice_ingot" }
-			id: "507EB22D54822365"
-			rewards: [
-				{
-					id: "2F7037C6F7DE937A"
-					type: "xp"
-					xp: 350
-				}
-			]
-			subtitle: "Tier 3 — Under-Realms"
-			tasks: [
-				{
-					id: "3662EA811B2A5485"
-					item: { count: 1, id: "iceandfire:dragonsteel_ice_ingot" }
-					type: "item"
-				}
-			]
-			title: "Dragonsteel Fleet & Relics"
-			x: 0.0d
-			y: 1.0d
-		}
-		{
-			dependencies: ["653A018FB7C974E3"]
-			description: [
-				"Carry an AE2 Wireless Universal Terminal and Warp Stones into The Otherside and Enderscape."
+				"Carry an AE2 Wireless Universal Terminal & Enderscape Mirror across Otherside & End."
 			]
 			icon: { id: "ae2wtlib:wireless_universal_terminal" }
-			id: "679237BAB96ADEAC"
+			id: "238834AF478B8DEF"
 			rewards: [
 				{
-					id: "5A8C2BCE2F3143AE"
+					id: "4A070F44084520AD"
 					type: "xp"
-					xp: 500
+					xp: 550
 				}
 			]
-			subtitle: "Tier 4 — Abyss & Void"
+			shape: "hexagon"
+			size: 1.1d
+			subtitle: "Core Focus · Tier 4 — Abyss & Void"
 			tasks: [
 				{
-					id: "1126BB84A0E0C359"
+					id: "6AB0EDF550F59EE1"
 					item: { count: 1, id: "ae2wtlib:wireless_universal_terminal" }
 					type: "item"
 				}
 			]
-			title: "Void Charting & Wireless Storage"
+			title: "Void Charting & Wireless ME"
 			x: 2.0d
-			y: -1.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["507EB22D54822365"]
+			dependencies: ["238834AF478B8DEF"]
 			description: [
-				"Collect all 12 End Remastered Eyes across your expeditions and chart Enderscape's outer islands."
-			]
-			icon: { id: "enderscape:mirror" }
-			id: "58F8738C15CFD039"
-			rewards: [
-				{
-					id: "271923486187710E"
-					type: "xp"
-					xp: 500
-				}
-			]
-			subtitle: "Tier 4 — Abyss & Void"
-			tasks: [
-				{
-					id: "78CF0C997864685F"
-					item: { count: 1, id: "enderscape:mirror" }
-					type: "item"
-				}
-			]
-			title: "Enderscape & Seven Seas Mastery"
-			x: 2.0d
-			y: 1.0d
-		}
-		{
-			dependencies: ["679237BAB96ADEAC"]
-			description: [
-				"Graduate from Airships to Stellaris Rockets and plant Waystone outposts on Moon, Mars, Venus, and Mercury."
+				"Graduate from Airships to Stellaris Rockets and plant Waystones across the solar system!"
 			]
 			icon: { id: "stellaris:rocket" }
-			id: "2F2D204B34CBB797"
+			id: "30EFEFEFDC643E8D"
 			rewards: [
 				{
-					id: "6E9EEC5692B54594"
+					id: "2562B4029864417B"
 					type: "xp"
-					xp: 800
+					xp: 900
 				}
 			]
 			shape: "hexagon"
-			subtitle: "Tier 5 — Orbit & Chaos"
+			size: 1.1d
+			subtitle: "Core Focus · Tier 5 — Orbit & Chaos"
 			tasks: [
 				{
-					id: "21145BB692D00A8F"
+					id: "6F84E7B093799B32"
 					item: { count: 1, id: "stellaris:rocket" }
 					type: "item"
 				}
 			]
 			title: "Stellaris Pioneer Fleet"
 			x: 4.0d
-			y: -1.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["58F8738C15CFD039"]
+			dependencies: ["492161BAA744FD27"]
 			description: [
-				"Upgrade from Space Suits to Draconic Evolution flight armor and lead the party to Chaos Islands."
+				"Craft Nature's/Explorer's Compasses and link a global Waystone network."
 			]
-			icon: { id: "draconicevolution:wyvern_core" }
-			id: "16E13A5713B2C2CB"
+			icon: { id: "waystones:waystone" }
+			id: "2195F09D2AA4584E"
 			rewards: [
 				{
-					id: "74578C6E5C61594C"
+					id: "77E79C429A4E62CC"
 					type: "xp"
-					xp: 1000
+					xp: 80
 				}
 			]
-			shape: "hexagon"
-			subtitle: "Tier 5 — Endgame Pinnacle"
+			subtitle: "Mod Track · Tier 1 — Frontier"
 			tasks: [
 				{
-					id: "26F4999E979F1140"
+					id: "60A23CBEE590187E"
+					item: { count: 1, id: "waystones:waystone" }
+					type: "item"
+				}
+			]
+			title: "Compasses & Waystones"
+			x: -4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["22E5A6C238CFB3E2"]
+			description: [
+				"Explore sunken oceans in a Copperfin submarine and bore tunnels with a Tunnel Digger."
+			]
+			icon: { id: "immersive_machinery:copperfin" }
+			id: "6F992F7AB8CCA31F"
+			rewards: [
+				{
+					id: "56A2887D8AD04A67"
+					type: "xp"
+					xp: 160
+				}
+			]
+			subtitle: "Mod Track · Tier 2 — Sky & Fire"
+			tasks: [
+				{
+					id: "6BBE35725D783D7B"
+					item: { count: 1, id: "immersive_machinery:copperfin" }
+					type: "item"
+				}
+			]
+			title: "Copperfin & Tunnel Digger"
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6637CB641F5586E5"]
+			description: [
+				"Equip Ice Dragonsteel armor, Better Tridents, and maxed mobility Relics."
+			]
+			icon: { id: "iceandfire:dragonsteel_ice_ingot" }
+			id: "4B6ABAFB9FD22231"
+			rewards: [
+				{
+					id: "3C815C44B829E28B"
+					type: "xp"
+					xp: 280
+				}
+			]
+			subtitle: "Mod Track · Tier 3 — Under-Realms"
+			tasks: [
+				{
+					id: "5977A562120C5428"
+					item: { count: 1, id: "iceandfire:dragonsteel_ice_ingot" }
+					type: "item"
+				}
+			]
+			title: "Dragonsteel Fleet & Relics"
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3312AD99651EE546"]
+			description: [
+				"Chart Enderscape's outer islands and assemble all 12 End Remastered Eyes."
+			]
+			icon: { id: "enderscape:mirror" }
+			id: "6A1F215EC649EDA3"
+			rewards: [
+				{
+					id: "483AC293A6FE1586"
+					type: "xp"
+					xp: 440
+				}
+			]
+			subtitle: "Mod Track · Tier 4 — Abyss & Void"
+			tasks: [
+				{
+					id: "7C65C95E82526D8D"
+					item: { count: 1, id: "enderscape:mirror" }
+					type: "item"
+				}
+			]
+			title: "Enderscape Mirror & Eyes"
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["238834AF478B8DEF"]
+			description: [
+				"Upgrade from Space Suits to Wyvern -> Draconic flight and lead the Chaos raid."
+			]
+			icon: { id: "draconicevolution:wyvern_core" }
+			id: "615A742AA4EB89B2"
+			rewards: [
+				{
+					id: "721EA4CFC7FECEC7"
+					type: "xp"
+					xp: 720
+				}
+			]
+			subtitle: "Mod Track · Tier 5 — Orbit & Chaos"
+			tasks: [
+				{
+					id: "5723506F9EA31683"
 					item: { count: 1, id: "draconicevolution:wyvern_core" }
 					type: "item"
 				}
 			]
-			title: "Chaos Frontier Captain"
+			title: "Draconic Flight Commander"
 			x: 4.0d
-			y: 1.0d
+			y: -2.0d
 		}
 		{
-			dependencies: ["22CB31BEACA7D7F3"]
+			dependencies: ["492161BAA744FD27"]
 			description: [
-				"Check EMI: Tech T1 crafts 2x Aircraft Engines, and Realm T2 + Tech T1 crafts 2x Hull Reinforcements!"
+				"Pack Farmer's Delight feasts into a Netherite-bound Sophisticated Backpack."
+			]
+			icon: { id: "farmersdelight:roast_chicken_block" }
+			id: "7C3210F03E17E9FE"
+			rewards: [
+				{
+					id: "291C85C6EE220AF6"
+					type: "xp"
+					xp: 80
+				}
+			]
+			subtitle: "Mod Track · Tier 1 — Frontier"
+			tasks: [
+				{
+					id: "34266358E46F1A04"
+					item: { count: 1, id: "farmersdelight:roast_chicken_block" }
+					type: "item"
+				}
+			]
+			title: "Backpacks & Expedition Rations"
+			x: -4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["22E5A6C238CFB3E2"]
+			description: [
+				"Link a MineColonies home harbor to Create freight rail lines."
+			]
+			icon: { id: "create:track" }
+			id: "1A330B6B9177003A"
+			rewards: [
+				{
+					id: "18F254512EA85911"
+					type: "xp"
+					xp: 160
+				}
+			]
+			subtitle: "Mod Track · Tier 2 — Sky & Fire"
+			tasks: [
+				{
+					id: "3BB24B9355E095EF"
+					item: { count: 1, id: "create:track" }
+					type: "item"
+				}
+			]
+			title: "Create Trains & Colony Harbor"
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6637CB641F5586E5"]
+			description: [
+				"Expand your hangar with Scarlet Biplanes and Economy Planes."
+			]
+			icon: { id: "man_of_many_planes:scarlet_biplane" }
+			id: "6C5A900073A43253"
+			rewards: [
+				{
+					id: "1A4418D7EA727775"
+					type: "xp"
+					xp: 280
+				}
+			]
+			subtitle: "Mod Track · Tier 3 — Under-Realms"
+			tasks: [
+				{
+					id: "464E46360A8B6524"
+					item: { count: 1, id: "man_of_many_planes:scarlet_biplane" }
+					type: "item"
+				}
+			]
+			title: "Man of Many Planes"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3312AD99651EE546"]
+			description: [
+				"Upgrade to a Netherite Backpack with Magnet, Feeding & Inception upgrades."
+			]
+			icon: { id: "sophisticatedbackpacks:netherite_backpack" }
+			id: "5841777947F036A4"
+			rewards: [
+				{
+					id: "59110277BF1E6188"
+					type: "xp"
+					xp: 440
+				}
+			]
+			subtitle: "Mod Track · Tier 4 — Abyss & Void"
+			tasks: [
+				{
+					id: "27B3A845691B926B"
+					item: { count: 1, id: "sophisticatedbackpacks:netherite_backpack" }
+					type: "item"
+				}
+			]
+			title: "Netherite Backpack Logistics"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["238834AF478B8DEF"]
+			description: [
+				"Connect Moon, Mars, Venus & Mercury outposts straight back to your home colony."
+			]
+			icon: { id: "stellaris:desh_ingot" }
+			id: "437D326D90693B9B"
+			rewards: [
+				{
+					id: "1F4F4E2AB801DF19"
+					type: "xp"
+					xp: 720
+				}
+			]
+			subtitle: "Mod Track · Tier 5 — Orbit & Chaos"
+			tasks: [
+				{
+					id: "34568B345E271DD2"
+					item: { count: 1, id: "stellaris:desh_ingot" }
+					type: "item"
+				}
+			]
+			title: "Off-World Waystone Network"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6F992F7AB8CCA31F"]
+			description: [
+				"EMI Shortcut: Tech T1 crafts 2x Aircraft Engines; Realm T2 + Tech T1 crafts 2x Hull Reinforcements!"
 			]
 			icon: { id: "immersive_aircraft:hull_reinforcement" }
 			id: "4C8D12938153F9FD"
@@ -317,7 +455,7 @@
 				}
 			]
 			shape: "diamond"
-			subtitle: "Optional Cross-Mod Accelerator"
+			subtitle: "Synergy Accelerator (Optional)"
 			tasks: [
 				{
 					id: "61AD5444D158406D"
@@ -327,12 +465,12 @@
 			]
 			title: "Tech T1 -> 2x Aircraft Engines & Hulls"
 			x: -1.0d
-			y: -2.5d
+			y: -3.5d
 		}
 		{
-			dependencies: ["507EB22D54822365"]
+			dependencies: ["6C5A900073A43253"]
 			description: [
-				"Combine Powah Ender Core + Amethyst for 2x Warp Stones, and Tech T3 + Ender Core for 2x Tesseracts!"
+				"EMI Shortcut: Powah Ender Core + Amethyst crafts 2x Waystones Warp Stones!"
 			]
 			icon: { id: "waystones:warp_stone" }
 			id: "6F9544876E8F0754"
@@ -340,11 +478,11 @@
 				{
 					id: "5F8EA9CC905782A7"
 					type: "xp"
-					xp: 250
+					xp: 200
 				}
 			]
 			shape: "diamond"
-			subtitle: "Optional Cross-Mod Accelerator"
+			subtitle: "Synergy Accelerator (Optional)"
 			tasks: [
 				{
 					id: "3549F28958FF6A5C"
@@ -354,7 +492,34 @@
 			]
 			title: "Powah Ender Core -> 2x Warp Stones"
 			x: 1.0d
-			y: 2.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["238834AF478B8DEF"]
+			description: [
+				"Ready to turn your harbor into an automated Spaceport? Check #12 Industrial Governor or #4 Warlord Sovereign!"
+			]
+			icon: { id: "minecolonies:blockhutwarehouse" }
+			id: "3E07B2648A0FCFEC"
+			rewards: [
+				{
+					id: "4DE9EB455B8E1487"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "diamond"
+			subtitle: "Explore Other Playstyles"
+			tasks: [
+				{
+					id: "28B8EE57DD72A762"
+					title: "Dip Into Full Industry or Colony?"
+					type: "checkmark"
+				}
+			]
+			title: "Dip Into Full Industry or Colony?"
+			x: 3.0d
+			y: -3.5d
 		}
 	]
 	title: "Sky-Captain Expeditionist"

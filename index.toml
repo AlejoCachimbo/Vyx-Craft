@@ -5,60 +5,64 @@ file = "config/ftbquests/quests/chapter_groups.snbt"
 hash = "4f07a4db00554dafbee95a9b08afddaa00d13a23b79b2a752648e05116aa1787"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/00_boss_bounties.snbt"
+hash = "20fc30c0fb692b9129c9cff1dfb6bd1cd5b7843d4d52e92bbc3b35e193da3392"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/00_main_campaign.snbt"
-hash = "32ba5d056a1c0373fb636736393ce298fbbda831d5f4a8735e2580acbb427339"
+hash = "6829c9c0bc7b73207f9da3d78965106254d707aa6c6a26765274bfb10013bf98"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/00_welcome.snbt"
-hash = "138a3a3d59a48db9a86b469c9c54e52b5e5ecfece515e9dda3e5dca53e6b47d9"
+hash = "9d6d8b0de1ae10a36dc1fa1ac2c5b047971b496d5dca6795245ab43ef0daafb4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/01_industrial_artificer.snbt"
-hash = "3953cdbbb7fceb9bf1d42903aad8422659c483f55df43834fcaa594bcf068052"
+hash = "c6f0cc7da1ff6e0992e801e73817c499eb93e21ff26d5e840de0d460162b51fa"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/02_grand_archmage.snbt"
-hash = "470b94c93de2af65c5e62675c44343adf233fb0f7a5e0044beccaab6305d0f92"
+hash = "df44b320fba6f215bee5a93d24c6efde043b4f3bd8b5f73c5cb64de9de468b1e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/03_dread_occultist.snbt"
-hash = "dc4053865a1aeee0f9efc11fb9b3644728d7f4fb1ed546f7782f9e0e1b51a3cc"
+hash = "dbf4e9bc69eea4692d9a11879555a1b031f5a2c51a1127e8138f01eacdf0fa03"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/04_warlord_colony_sovereign.snbt"
-hash = "634dbb56b2794d9b65381a56383f2069fc822c4be1da3915d1d8f2108e160e65"
+hash = "2a78e5de311d45aee52e2bf00bda3a642e2143684aa1bfb27a81223e621d9d8c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/05_techno_arcanist.snbt"
-hash = "a81ad87e12d4c18b1e3a666bd803853565c65b02faa52dfdc00e694e0b108075"
+hash = "1dccfdefcc4862aae5687d5d85246ec331c2cf0a5689e6567f56113561ad3c40"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/06_soulforge_mechanist.snbt"
-hash = "49a10f63a8c834165c01c2404be49718c7d6bb56a955ca949a13e3235e980eee"
+hash = "bc3e15a9ff3a4432fe6386ca0d190883bbd12a194ec71ca6a10552b7e8bd29a5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/07_arcane_spellblade.snbt"
-hash = "4e8b96c22796a0683b15a62acf11fb7a9716974f010272cfcb27e19d26ccba64"
+hash = "2f3f4bf8c673fe4d0d5457723788867cfa975fb4c0ff0ec3ce298f8b9601ea67"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/08_sky_captain_expeditionist.snbt"
-hash = "994e1fefafc3057081a5a038e3d8d67e07d7cfb318b3e3fb38036eb19bc234ca"
+hash = "1059e468a26955340280976c08d15e77b02bab3461727380fedfa0a21b7f2c49"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/09_sanguine_cult_sovereign.snbt"
-hash = "ead55260bece84c926c2986f206b46ba883740041451584928bbebbae598799a"
+hash = "1fc8bd00a49a885234183439ffb5b596e8aa265709f563322d3a20e57136a74e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/10_mecha_warlord.snbt"
-hash = "d0e15ccd36eedbbec0e986ed1336da44936ea9cfaf4afcc4d8bcc95db9b0888b"
+hash = "eb0403cb50f4191a1f259f446256a5ebd3c0d2dae9c010a20341fbc1fb50a9ac"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/11_arcane_citadel_archon.snbt"
-hash = "5f7994b971724fb555ec7340a790577177dd75bf0eb81edf913717b4b3c7d10e"
+hash = "521d7c69e3da551e2d4ad586a67697c1718b1ea37c047f0f0b4ebd1d0cae84d6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/12_industrial_governor.snbt"
-hash = "96901e2c7ab9b76bb6cc718461f4868ab1be30e17bb370920bea753016861fb7"
+hash = "e04bffbbea275fac76df0700731a81e2d144433ceef36a5fb135839cb8e7ffb7"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -97,8 +101,16 @@ file = "kubejs/assets/vyx/textures/item/twilight_key.png"
 hash = "dc40bdf394be29bd7d9ca9dc5d1dc2e0d92e255fff646490f3f7c431772b4379"
 
 [[files]]
+file = "kubejs/server_scripts/vyx_base_protection.js"
+hash = "ab4f48fe619f9015c2a348be937a1b36c4b35de45a4d3baabd2d0b61d268b3b4"
+
+[[files]]
 file = "kubejs/server_scripts/vyx_dimension_gates.js"
 hash = "3ff31c38b9898714b779498d0613449c17a76561f08383a17aaa2f77a1b8803a"
+
+[[files]]
+file = "kubejs/server_scripts/vyx_remembrances.js"
+hash = "b0d1db01bec449bb7ab11b1ebada48031883ae08af98d222a72d93a529b9466b"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_synergies.js"
@@ -150,6 +162,11 @@ metafile = true
 [[files]]
 file = "mods/apothic-attributes.pw.toml"
 hash = "8f5f05a72596ecc0dd11be483785c8a521e987dc2fe6d2fef212c2a382a0c779"
+metafile = true
+
+[[files]]
+file = "mods/apothic-combat.pw.toml"
+hash = "1b48a649e684ae1b73f49676450ab123ad28c02459cf28b2bb231b9c1112ca3b"
 metafile = true
 
 [[files]]
@@ -423,6 +440,11 @@ hash = "43e084efa5f7f4d41eb1c27c998029cf79d403549c8721e7621f650558f94c6e"
 metafile = true
 
 [[files]]
+file = "mods/enhanced-ai.pw.toml"
+hash = "66c06c1178f86060a18612e21e24ff201528f3e6dc1fa2161bd4959d35b2a69e"
+metafile = true
+
+[[files]]
 file = "mods/entityculling.pw.toml"
 hash = "d1e078300372d05e18f8e3e08b1a6cfa89f6b318a0001b2ac0025964688844c2"
 metafile = true
@@ -578,8 +600,18 @@ hash = "391f5b0b0fcae3ce77be6ab211435228faec79cb92c50d69471c52ba36b139d6"
 metafile = true
 
 [[files]]
+file = "mods/insanelib.pw.toml"
+hash = "337fd2d681a5154166aaf806aa6014339ee79a05e639bf385e89ba33e34ac8e0"
+metafile = true
+
+[[files]]
 file = "mods/iris.pw.toml"
 hash = "db1c1e6382878b78e994dba1b9026935f8d1c5ca685c89d2437858e0a0dcab58"
+metafile = true
+
+[[files]]
+file = "mods/irons-apothic-invaders.pw.toml"
+hash = "7137a38df33a37160fb76ce790254180788162022ac90457ee714c2515112225"
 metafile = true
 
 [[files]]
@@ -620,6 +652,21 @@ metafile = true
 [[files]]
 file = "mods/kubejs.pw.toml"
 hash = "be9f3f981dd69822b4a3e5ab6fd677ec69a4e01dcf66c62e239b6ef65f31f0fd"
+metafile = true
+
+[[files]]
+file = "mods/l2-complements.pw.toml"
+hash = "9fc7c2eefc34c5aad250388688e55f539a0eb506d2971561bb1d27bef5ac1631"
+metafile = true
+
+[[files]]
+file = "mods/l2hostility.pw.toml"
+hash = "723cadc13c6b4f45211a48e26f550edbba335e217fffe91a65de4ad5107ffb07"
+metafile = true
+
+[[files]]
+file = "mods/l2library.pw.toml"
+hash = "36eb918296d99302ececf70a5016ccd8b62496a746ecc052fe183ab8fcef98da"
 metafile = true
 
 [[files]]

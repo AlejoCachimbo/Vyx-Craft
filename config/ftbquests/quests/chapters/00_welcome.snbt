@@ -10,10 +10,10 @@
 	quests: [
 		{
 			description: [
-				"Welcome! Vyx-Craft is built for multiplayer parties and solo adventurers alike."
-				"1. Use the Main Campaign chapter to track Dimensions, Bosses, and World Progression."
-				"2. Pick ANY of the 12 Playstyle Questbooks in the sidebar — or blend several freely!"
-				"3. Avoiding any individual mod will NEVER soft-lock you; combining sibling mods grants faster/2x synergy shortcuts."
+				"1. Main Campaign tracks all 8 Dimensions and World Progression (shared with your FTB Team)."
+				"2. Elden Hunts & Boss Remembrances tracks roaming Day-1 lethal threats and Boss Prestige unlocks."
+				"3. Pick ANY of the 12 Playstyle Questbooks — follow the central Focus Spine or branch out into every mod in your roster!"
+				"4. Skipping any individual mod never breaks progression; combining sibling mods grants faster/2x synergy shortcuts."
 			]
 			icon: { id: "vyx:tier_5_catalyst" }
 			id: "27A888C397DF9193"
@@ -42,7 +42,6 @@
 			description: [
 				"Open FTB Teams from the top-left inventory button to create or join a Party."
 				"Party members share Main Campaign progress and can specialize in completely different Playstyle chapters!"
-				"Use FTB Chunks to claim your base/MineColony and force-load key chunks."
 			]
 			icon: { id: "minecraft:white_banner" }
 			id: "22D69A157797B788"
@@ -69,7 +68,7 @@
 		{
 			dependencies: ["27A888C397DF9193"]
 			description: [
-				"Dungeon chests use Lootr — every player gets their own private loot instance!"
+				"Dungeon chests use Lootr — every player gets their own private loot!"
 				"Craft a Sophisticated Backpack early and link Waystones as your party expands."
 			]
 			icon: { id: "sophisticatedbackpacks:backpack" }
@@ -96,7 +95,7 @@
 		{
 			dependencies: ["27A888C397DF9193"]
 			description: [
-				"With Terralith, Towns & Towers, YUNG's, Dungeons Arise, and 8 realms, Nature's Compass and Explorer's Compass save hours of blind wandering."
+				"Use Nature's Compass and Explorer's Compass to locate Terralith biomes, YUNG's dungeons, and Cataclysm boss arenas."
 			]
 			icon: { id: "naturescompass:naturescompass" }
 			id: "13B7D958468AC8D5"

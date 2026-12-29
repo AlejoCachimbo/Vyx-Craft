@@ -11,7 +11,7 @@
 		{
 			description: [
 				"Pure Dark & Forbidden Magic: EvilCraft <-> Malum <-> Occultism <-> Forbidden & Arcanus."
-				"Turn blood, spirits, and demon pacts into a 6x ore-multiplying engine and indestructible Eternal Stella combat gear."
+				"Follow the large center hexagons for your core focus, or branch up/down anytime to explore every supporting mod in your roster."
 			]
 			icon: { id: "malum:spirit_altar" }
 			id: "238487FAF38BB8F4"
@@ -28,7 +28,7 @@
 				}
 			]
 			shape: "hexagon"
-			subtitle: "Choose or blend freely — zero hard mod locks"
+			subtitle: "Center Spine = Core Focus | Side Tracks = Explore Every Mod"
 			tasks: [
 				{
 					id: "1ED56573D95DE0C5"
@@ -37,275 +37,413 @@
 				}
 			]
 			title: "Path of the Dread Occultist"
-			x: -6.0d
+			x: -6.5d
 			y: 0.0d
 		}
 		{
 			dependencies: ["238487FAF38BB8F4"]
 			description: [
-				"Mine Dark Gems and craft a Blood Extractor & Blood Infuser."
-			]
-			icon: { id: "evilcraft:blood_extractor" }
-			id: "214D54F9BFAF45EA"
-			rewards: [
-				{
-					id: "7ABE6FEA148242C0"
-					type: "xp"
-					xp: 100
-				}
-			]
-			subtitle: "Tier 1 — Frontier"
-			tasks: [
-				{
-					id: "678E0D2C1906F8AC"
-					item: { count: 1, id: "evilcraft:blood_extractor" }
-					type: "item"
-				}
-			]
-			title: "EvilCraft Blood & Dark Gems"
-			x: -4.0d
-			y: -1.0d
-		}
-		{
-			dependencies: ["238487FAF38BB8F4"]
-			description: [
-				"Build a Malum Spirit Altar with a Crude Scythe and summon an Occultism Foliot Crusher (2x ore)."
+				"Harvest spirits with a Crude Scythe and build your first Spirit Altar."
 			]
 			icon: { id: "malum:spirit_altar" }
-			id: "6031490D4CA1AEAC"
+			id: "77EDA100216417AF"
 			rewards: [
 				{
-					id: "1E8332BD7898A294"
+					id: "13C47E01DD3347C8"
 					type: "xp"
 					xp: 100
 				}
 			]
-			subtitle: "Tier 1 — Frontier"
+			shape: "hexagon"
+			size: 1.1d
+			subtitle: "Core Focus · Tier 1 — Frontier"
 			tasks: [
 				{
-					id: "30C19A3DFAB3D07D"
+					id: "24087F6EE4185A3F"
 					item: { count: 1, id: "malum:spirit_altar" }
 					type: "item"
 				}
 			]
-			title: "Malum Spirit Altar & Foliot 2x"
+			title: "Malum Spirit Altar"
 			x: -4.0d
-			y: 1.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["214D54F9BFAF45EA"]
+			dependencies: ["77EDA100216417AF"]
 			description: [
-				"Forge Malum Soul-Stained Steel and upgrade to Occultism Djinni Crushers (3x) & Dimensional Storage."
+				"Forge Malum Soul-Stained Steel and bind Occultism Djinni Crushers (3x ore)."
 			]
 			icon: { id: "malum:soul_stained_steel_ingot" }
-			id: "6B9A03AD4A39837D"
+			id: "10DDD22A218E3BF0"
 			rewards: [
 				{
-					id: "19357CF56903592C"
+					id: "72B604533AE2A34F"
 					type: "xp"
 					xp: 200
 				}
 			]
-			subtitle: "Tier 2 — Sky & Fire"
+			shape: "hexagon"
+			size: 1.1d
+			subtitle: "Core Focus · Tier 2 — Sky & Fire"
 			tasks: [
 				{
-					id: "3FBDDD09E38602E6"
+					id: "26868C5AE75BA72C"
 					item: { count: 1, id: "malum:soul_stained_steel_ingot" }
 					type: "item"
 				}
 			]
-			title: "Soul-Stained Steel & Djinni 3x"
+			title: "Soul-Stained Steel & Djinni"
 			x: -2.0d
-			y: -1.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["6031490D4CA1AEAC"]
+			dependencies: ["10DDD22A218E3BF0"]
 			description: [
-				"Construct a Tier 1-2 Forbidden & Arcanus Hephaestus Forge and collect Arcane Crystals."
-			]
-			icon: { id: "forbidden_arcanus:hephaestus_forge_tier_1" }
-			id: "3F7D29DEAD95CD09"
-			rewards: [
-				{
-					id: "2D244491A29289E4"
-					type: "xp"
-					xp: 200
-				}
-			]
-			subtitle: "Tier 2 — Sky & Fire"
-			tasks: [
-				{
-					id: "5171516598EA8B39"
-					item: { count: 1, id: "forbidden_arcanus:hephaestus_forge_tier_1" }
-					type: "item"
-				}
-			]
-			title: "Hephaestus Forge Awakening"
-			x: -2.0d
-			y: 1.0d
-		}
-		{
-			dependencies: ["6B9A03AD4A39837D"]
-			description: [
-				"Bind Occultism Dimensional Mineshafts for passive rare ores and smelt Iesnium Ingots."
-			]
-			icon: { id: "occultism:dimensional_mineshaft" }
-			id: "72B1A7921FF8653C"
-			rewards: [
-				{
-					id: "30B6681741F3D2DB"
-					type: "xp"
-					xp: 350
-				}
-			]
-			subtitle: "Tier 3 — Under-Realms"
-			tasks: [
-				{
-					id: "70A5D0C5F8914248"
-					item: { count: 1, id: "occultism:dimensional_mineshaft" }
-					type: "item"
-				}
-			]
-			title: "Dimensional Mineshaft & Iesnium"
-			x: 0.0d
-			y: -1.0d
-		}
-		{
-			dependencies: ["3F7D29DEAD95CD09"]
-			description: [
-				"Forge Malignant Pewter and craft an Eternal Stella to make your weapons and armor unbreakable!"
+				"Bind Dimensional Mineshafts for Iesnium and forge an unbreakable Eternal Stella!"
 			]
 			icon: { id: "forbidden_arcanus:eternal_stella" }
-			id: "25642F64A068CA17"
+			id: "2ACAE9222868DB34"
 			rewards: [
 				{
-					id: "4FCE8688A8093320"
+					id: "176FD1EAB2906885"
 					type: "xp"
 					xp: 350
 				}
 			]
-			subtitle: "Tier 3 — Under-Realms"
+			shape: "hexagon"
+			size: 1.1d
+			subtitle: "Core Focus · Tier 3 — Under-Realms"
 			tasks: [
 				{
-					id: "783E4E4D1036BE61"
+					id: "6A4C6818162983C9"
 					item: { count: 1, id: "forbidden_arcanus:eternal_stella" }
 					type: "item"
 				}
 			]
-			title: "Malignant Pewter & Eternal Stella"
+			title: "Dimensional Mineshaft & Stella"
 			x: 0.0d
-			y: 1.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["72B1A7921FF8653C"]
+			dependencies: ["2ACAE9222868DB34"]
 			description: [
-				"Bind a Marid Crusher (6x ore multiplication!) and upgrade your Hephaestus Forge to Tier 5."
+				"Bind a Marid Crusher (6x ore!) and ascend your Hephaestus Forge to Tier 5."
 			]
 			icon: { id: "occultism:marid_essence" }
-			id: "23D1F41A84391903"
+			id: "2EB9309D4026143A"
 			rewards: [
 				{
-					id: "692AAD6DB4B48848"
+					id: "6DFBD5DBD847BE0E"
 					type: "xp"
-					xp: 500
+					xp: 550
 				}
 			]
-			subtitle: "Tier 4 — Abyss & Void"
+			shape: "hexagon"
+			size: 1.1d
+			subtitle: "Core Focus · Tier 4 — Abyss & Void"
 			tasks: [
 				{
-					id: "7119CB40B3948201"
+					id: "14ABB1A0D9CFBD22"
 					item: { count: 1, id: "occultism:marid_essence" }
 					type: "item"
 				}
 			]
-			title: "Marid 6x Crushers & Forge Tier 5"
+			title: "Marid 6x & Hephaestus Tier 5"
 			x: 2.0d
-			y: -1.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["25642F64A068CA17"]
+			dependencies: ["2EB9309D4026143A"]
 			description: [
-				"Channel Otherside and End void energies into Malum Void Salts and Dark Nether Stars."
-			]
-			icon: { id: "forbidden_arcanus:dark_nether_star" }
-			id: "59CA5D92DC42E4CD"
-			rewards: [
-				{
-					id: "392A0D139BC927B2"
-					type: "xp"
-					xp: 500
-				}
-			]
-			subtitle: "Tier 4 — Abyss & Void"
-			tasks: [
-				{
-					id: "502BDB19E1BAB8E2"
-					item: { count: 1, id: "forbidden_arcanus:dark_nether_star" }
-					type: "item"
-				}
-			]
-			title: "Dark Nether Star & Void Salts"
-			x: 2.0d
-			y: 1.0d
-		}
-		{
-			dependencies: ["23D1F41A84391903"]
-			description: [
-				"Use Dark T4 catalysts to reach Stellaris planets and multiply Space ores 6x with Marid spirits."
-			]
-			icon: { id: "stellaris:desh_ingot" }
-			id: "400980624C5E9852"
-			rewards: [
-				{
-					id: "1B7EDF1F34833138"
-					type: "xp"
-					xp: 800
-				}
-			]
-			shape: "hexagon"
-			subtitle: "Tier 5 — Orbit & Chaos"
-			tasks: [
-				{
-					id: "76BC43B449359D8C"
-					item: { count: 1, id: "stellaris:desh_ingot" }
-					type: "item"
-				}
-			]
-			title: "Forbidden Spaceflight"
-			x: 4.0d
-			y: -1.0d
-		}
-		{
-			dependencies: ["59CA5D92DC42E4CD"]
-			description: [
-				"Face the Chaos Guardian clad in unbreakable Perfect-Mythic Malignant/Draco Arcanus gear with demon familiars."
+				"Face the Chaos Guardian in unbreakable Malignant/Draco Arcanus gear with Demon Familiars."
 			]
 			icon: { id: "draconicevolution:chaos_shard" }
-			id: "4F50AEBF22D3CA15"
+			id: "13D865ECA05EB2E6"
 			rewards: [
 				{
-					id: "10636B9885611C47"
+					id: "2447538AB345E6E9"
 					type: "xp"
-					xp: 1000
+					xp: 900
 				}
 			]
 			shape: "hexagon"
-			subtitle: "Tier 5 — Endgame Pinnacle"
+			size: 1.1d
+			subtitle: "Core Focus · Tier 5 — Orbit & Chaos"
 			tasks: [
 				{
-					id: "628B998D359C090C"
+					id: "3ED81F1236C99DDE"
 					item: { count: 1, id: "draconicevolution:chaos_shard" }
 					type: "item"
 				}
 			]
 			title: "Chaos Guardian Dominion"
 			x: 4.0d
-			y: 1.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["6B9A03AD4A39837D"]
+			dependencies: ["238487FAF38BB8F4"]
 			description: [
-				"Check EMI: Crushed Dark Gem + Condensed Blood + Hex Ash yields 2x Wicked Spirits and faster Afrit Essence!"
+				"Mine Dark Gems and craft a Blood Extractor, Blood Infuser & Blood Chest."
+			]
+			icon: { id: "evilcraft:blood_extractor" }
+			id: "6E487C5FA795D73A"
+			rewards: [
+				{
+					id: "31E169253564614B"
+					type: "xp"
+					xp: 80
+				}
+			]
+			subtitle: "Mod Track · Tier 1 — Frontier"
+			tasks: [
+				{
+					id: "53D622512E7D2C8E"
+					item: { count: 1, id: "evilcraft:blood_extractor" }
+					type: "item"
+				}
+			]
+			title: "EvilCraft Blood Extractor"
+			x: -4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["77EDA100216417AF"]
+			description: [
+				"Fuel a Spirit Furnace with blood and take flight on an EvilCraft Broom."
+			]
+			icon: { id: "evilcraft:broom" }
+			id: "404E2D4707EFAD27"
+			rewards: [
+				{
+					id: "2FE7C0666391DB45"
+					type: "xp"
+					xp: 160
+				}
+			]
+			subtitle: "Mod Track · Tier 2 — Sky & Fire"
+			tasks: [
+				{
+					id: "777BA615EA0F47B6"
+					item: { count: 1, id: "evilcraft:broom" }
+					type: "item"
+				}
+			]
+			title: "EvilCraft Spirit Furnace & Broom"
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["10DDD22A218E3BF0"]
+			description: [
+				"Advance Malum soul alchemy into Malignant Pewter and runic trinkets."
+			]
+			icon: { id: "malum:malignant_pewter_ingot" }
+			id: "56B7F856553D2730"
+			rewards: [
+				{
+					id: "296BBECC1B6769E7"
+					type: "xp"
+					xp: 280
+				}
+			]
+			subtitle: "Mod Track · Tier 3 — Under-Realms"
+			tasks: [
+				{
+					id: "489190263E928826"
+					item: { count: 1, id: "malum:malignant_pewter_ingot" }
+					type: "item"
+				}
+			]
+			title: "Malum Malignant Pewter"
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2ACAE9222868DB34"]
+			description: [
+				"Channel Warden/Void energies into Void Salts and EvilCraft Vengeance Essence."
+			]
+			icon: { id: "malum:void_salts" }
+			id: "718A481224A6A4B6"
+			rewards: [
+				{
+					id: "197CC28746D95FC2"
+					type: "xp"
+					xp: 440
+				}
+			]
+			subtitle: "Mod Track · Tier 4 — Abyss & Void"
+			tasks: [
+				{
+					id: "4C00DCAA550571EE"
+					item: { count: 1, id: "malum:void_salts" }
+					type: "item"
+				}
+			]
+			title: "Malum Void Salts & Otherside"
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2EB9309D4026143A"]
+			description: [
+				"Use Dark T4 catalysts to reach Stellaris planets and multiply Space ores 6x!"
+			]
+			icon: { id: "stellaris:desh_ingot" }
+			id: "3F4BC4065A064CF9"
+			rewards: [
+				{
+					id: "2D8AC565B72E645C"
+					type: "xp"
+					xp: 720
+				}
+			]
+			subtitle: "Mod Track · Tier 5 — Orbit & Chaos"
+			tasks: [
+				{
+					id: "78E4585C6A7AEDC0"
+					item: { count: 1, id: "stellaris:desh_ingot" }
+					type: "item"
+				}
+			]
+			title: "Dark Spaceflight (Marid 6x)"
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["238487FAF38BB8F4"]
+			description: [
+				"Craft White Chalk and summon a Foliot Crusher for early 2x ore doubling."
+			]
+			icon: { id: "occultism:chalk_white" }
+			id: "257AB164D8AAF98E"
+			rewards: [
+				{
+					id: "15C5704A696DC84D"
+					type: "xp"
+					xp: 80
+				}
+			]
+			subtitle: "Mod Track · Tier 1 — Frontier"
+			tasks: [
+				{
+					id: "5BACA0FEACC09A85"
+					item: { count: 1, id: "occultism:chalk_white" }
+					type: "item"
+				}
+			]
+			title: "Occultism Foliot 2x & Chalk"
+			x: -4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["77EDA100216417AF"]
+			description: [
+				"Build Hephaestus Forge T1 and an Occultism Dimensional Storage Controller."
+			]
+			icon: { id: "forbidden_arcanus:hephaestus_forge_tier_1" }
+			id: "202E5E9FCEDAEC12"
+			rewards: [
+				{
+					id: "603B45E6ADA71BE1"
+					type: "xp"
+					xp: 160
+				}
+			]
+			subtitle: "Mod Track · Tier 2 — Sky & Fire"
+			tasks: [
+				{
+					id: "2767C5CAD100DDD8"
+					item: { count: 1, id: "forbidden_arcanus:hephaestus_forge_tier_1" }
+					type: "item"
+				}
+			]
+			title: "Hephaestus Forge & Storage"
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["10DDD22A218E3BF0"]
+			description: [
+				"Smelt Iesnium Ingots and forge Draco Arcanus armor in your Hephaestus Forge."
+			]
+			icon: { id: "occultism:iesnium_ingot" }
+			id: "197B9FBEE9D9A9BA"
+			rewards: [
+				{
+					id: "277E834D5F61B3C8"
+					type: "xp"
+					xp: 280
+				}
+			]
+			subtitle: "Mod Track · Tier 3 — Under-Realms"
+			tasks: [
+				{
+					id: "710243ACE4A39585"
+					item: { count: 1, id: "occultism:iesnium_ingot" }
+					type: "item"
+				}
+			]
+			title: "Iesnium & Draco Arcanus"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2ACAE9222868DB34"]
+			description: [
+				"Infuse a Dark Nether Star at Hephaestus Forge Tier 5 for ultimate dark rituals."
+			]
+			icon: { id: "forbidden_arcanus:dark_nether_star" }
+			id: "2C6E162FBB048282"
+			rewards: [
+				{
+					id: "79D8B837E591AAD7"
+					type: "xp"
+					xp: 440
+				}
+			]
+			subtitle: "Mod Track · Tier 4 — Abyss & Void"
+			tasks: [
+				{
+					id: "27A60D93F774E807"
+					item: { count: 1, id: "forbidden_arcanus:dark_nether_star" }
+					type: "item"
+				}
+			]
+			title: "Dark Nether Star"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2EB9309D4026143A"]
+			description: [
+				"Combine Eternal Stella + Perfect Apotheosis Gems for immortal dark combat."
+			]
+			icon: { id: "apotheosis:godforged_pearl" }
+			id: "2279EA120CAA4CAB"
+			rewards: [
+				{
+					id: "699F90DE7050DE5B"
+					type: "xp"
+					xp: 720
+				}
+			]
+			subtitle: "Mod Track · Tier 5 — Orbit & Chaos"
+			tasks: [
+				{
+					id: "1BE521352107E55E"
+					item: { count: 1, id: "apotheosis:godforged_pearl" }
+					type: "item"
+				}
+			]
+			title: "Indestructible Godforged Gear"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["404E2D4707EFAD27"]
+			description: [
+				"EMI Shortcut: Crushed Dark Gem + Condensed Blood + Hex Ash yields 2x Wicked Spirits & faster Afrit Essence!"
 			]
 			icon: { id: "malum:wicked_spirit" }
 			id: "7C413C4C58B05F32"
@@ -317,22 +455,22 @@
 				}
 			]
 			shape: "diamond"
-			subtitle: "Optional Cross-Mod Accelerator"
+			subtitle: "Synergy Accelerator (Optional)"
 			tasks: [
 				{
 					id: "4FFEE6879514E062"
-					title: "EvilCraft + Malum Spirit Surge"
+					title: "EvilCraft + Malum -> 2x Wicked Spirits"
 					type: "checkmark"
 				}
 			]
-			title: "EvilCraft + Malum Spirit Surge"
+			title: "EvilCraft + Malum -> 2x Wicked Spirits"
 			x: -1.0d
-			y: -2.5d
+			y: -3.5d
 		}
 		{
-			dependencies: ["25642F64A068CA17"]
+			dependencies: ["197B9FBEE9D9A9BA"]
 			description: [
-				"Combine Occultism Iesnium + Malum Malignant Pewter + EvilCraft Dark Power Gem for a deterministic Eternal Stella!"
+				"EMI Shortcut: Iesnium + Malignant Pewter + Dark Power Gem + Stellarite crafts Eternal Stella deterministically!"
 			]
 			icon: { id: "forbidden_arcanus:stellarite_piece" }
 			id: "4F55992E71DA424F"
@@ -340,11 +478,11 @@
 				{
 					id: "180B19ABA383972D"
 					type: "xp"
-					xp: 250
+					xp: 200
 				}
 			]
 			shape: "diamond"
-			subtitle: "Optional Cross-Mod Accelerator"
+			subtitle: "Synergy Accelerator (Optional)"
 			tasks: [
 				{
 					id: "1208D6C1F59DDD31"
@@ -354,7 +492,34 @@
 			]
 			title: "Dark Quartet -> Deterministic Eternal Stella"
 			x: 1.0d
-			y: 2.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2EB9309D4026143A"]
+			description: [
+				"Want Occultism 6x Crushers piped into AE2/Oritech, or a Blood Cult MineColony? Check #6 Soulforge Mechanist or #9 Sanguine Cult!"
+			]
+			icon: { id: "evilcraft:spiked_plate" }
+			id: "3539EC7E018119B1"
+			rewards: [
+				{
+					id: "45CE0496A680C072"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "diamond"
+			subtitle: "Explore Other Playstyles"
+			tasks: [
+				{
+					id: "5571592719D1CA82"
+					title: "Dip Into Tech or Colony?"
+					type: "checkmark"
+				}
+			]
+			title: "Dip Into Tech or Colony?"
+			x: 3.0d
+			y: -3.5d
 		}
 	]
 	title: "Dread Occultist"
