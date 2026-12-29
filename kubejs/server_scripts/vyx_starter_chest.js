@@ -2,10 +2,7 @@
 // Automatically grants every player their own unique "Vyx-Craft Sovereign Pack"
 // (max-space 120-slot / 7-upgrade Netherite Backpack) the first time they enter a world,
 // pre-fitted with essential QoL upgrades and pre-packed with every essential mod guide & frontier goodie.
-// Tracked per-player via KubeJS stages (survives death, dimension travel, and restarts; never duplicates).
-
-const VyxBackpackWrapper = Java.loadClass('net.p3pp3rf1y.sophisticatedbackpacks.backpack.wrapper.BackpackWrapper')
-const VyxUUID = Java.loadClass('java.util.UUID')
+// Tracked per-player via vanilla scoreboard entity tags (survives death, dimension travel, and restarts).
 
 // Pre-installed upgrades (slots 0-3; leaves slots 4-6 open for player customization)
 const VYX_STARTER_UPGRADES = [
@@ -64,8 +61,7 @@ const VYX_STARTER_GOODIES = [
   [40, 'silentgear:material_book', 1],
 ]
 
-// Any loose starter book / starter package auto-granted by mods on first join
-// is already neatly packed inside the Sovereign Pack, so sweep loose duplicates from the hotbar once.
+// Loose starter books auto-granted by mods on first join are already inside the Sovereign Pack.
 const VYX_DUPLICATE_STARTER_IDS = [
   'ftbquests:book',
   'patchouli:guide_book',
@@ -88,8 +84,8 @@ const VYX_DUPLICATE_STARTER_IDS = [
 ]
 
 function vyxBuildStarterBackpack(baseStack) {
+  let pack = baseStack.copy()
   try {
-    let pack = baseStack.copy()
     pack = pack.withCustomName(
       Text.of('✦ Vyx-Craft Sovereign Pack ✦').gold().bold().italic(false)
     )
@@ -99,8 +95,8 @@ function vyxBuildStarterBackpack(baseStack) {
       Text.of('Pre-packed with Vyx-Craft Guides, Compasses, Waystones & Rations.').lightPurple().italic(false),
     ])
 
-    let wrapper = VyxBackpackWrapper.fromStack(pack)
-    wrapper.setContentsUuid(VyxUUID.randomUUID())
+    let BackpackWrapper = Java.loadClass('net.p3pp3rf1y.sophisticatedbackpacks.backpack.wrapper.BackpackWrapper')
+    let wrapper = BackpackWrapper.fromStack(pack)
     wrapper.setSlotNumbers(120, 7)
     // Unique Vyx-Craft Astral Obsidian (#1E1338) + Starlight Cyan (#22D3EE) trim
     wrapper.setColors(0x1E1338, 0x22D3EE)
@@ -137,7 +133,7 @@ function vyxBuildStarterBackpack(baseStack) {
     return pack
   } catch (e) {
     console.error('[Vyx-Craft Starter Pack] Failed to build starter backpack: ' + e)
-    return baseStack
+    return pack
   }
 }
 
@@ -155,25 +151,38 @@ function vyxSweepDuplicateStarterBooks(player) {
 
 PlayerEvents.loggedIn(event => {
   const player = event.player
-  if (!player || player.stages.has('vyx_sovereign_pack')) return
+  if (!player) return
+  if (player.tags.contains('vyx_sovereign_pack')) return
 
-  const base = Item.of('sophisticatedbackpacks:netherite_backpack')
-  const pack = vyxBuildStarterBackpack(base)
-  player.stages.add('vyx_sovereign_pack')
-
-  // Sweep any loose starter books given immediately, then sweep once more 10 ticks later
-  // (after other mods' first-join/advancement book handlers finish firing), then hand out the pack cleanly.
-  vyxSweepDuplicateStarterBooks(player)
-  player.give(pack)
+  // Schedule 10 ticks (0.5s) after join so singleplayer/multiplayer Overworld BackpackStorage,
+  // player inventory sync, and other mods' first-join hooks have all finished initializing.
   event.server.scheduleInTicks(10, () => {
-    if (player && player.isAlive()) {
+    try {
+      if (!player || !player.isAlive()) return
+      if (player.tags.contains('vyx_sovereign_pack')) return
+
       vyxSweepDuplicateStarterBooks(player)
+      const base = Item.of('sophisticatedbackpacks:netherite_backpack')
+      const pack = vyxBuildStarterBackpack(base)
+      player.addTag('vyx_sovereign_pack')
+      player.give(pack)
+      player.sendInventoryUpdate()
+      console.info('[Vyx-Craft Starter Pack] Granted Vyx-Craft Sovereign Pack to ' + player.username)
+
+      player.tell(
+        Text.of('✦ You received the ').gray()
+          .append(Text.of('Vyx-Craft Sovereign Pack').gold().bold())
+          .append(Text.of('! Open it for 120 slots (4x stack), all mod guides, compasses, Waystones & starter supplies.').gray())
+      )
+
+      // One final sweep 20 ticks later in case any mod grants a delayed advancement book
+      event.server.scheduleInTicks(20, () => {
+        if (player && player.isAlive()) {
+          vyxSweepDuplicateStarterBooks(player)
+        }
+      })
+    } catch (e) {
+      console.error('[Vyx-Craft Starter Pack] Error granting Sovereign Pack: ' + e)
     }
   })
-
-  player.tell(
-    Text.of('✦ You received the ').gray()
-      .append(Text.of('Vyx-Craft Sovereign Pack').gold().bold())
-      .append(Text.of('! Open it for 120 slots (4x stack), all mod guides, compasses, Waystones & starter supplies.').gray())
-  )
 })

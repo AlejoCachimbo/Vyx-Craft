@@ -1600,8 +1600,8 @@
     {
       "path": "config/iceandfire/iaf-common.json",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/iceandfire/iaf-common.json",
-      "sha256": "deafd6246cdfba6e198d71531c3183cee4542b5b25577d3debd9b1dcf2cd3ea8",
-      "size": 161
+      "sha256": "b6c334b1d4808a1047c48e600df16a967a811634a7405ca0407521180bad4cfd",
+      "size": 230
     },
     {
       "path": "config/irons_spellbooks_spell_config/irons_spellbooks/abyssal_shroud.json",
@@ -3754,8 +3754,8 @@
     {
       "path": "kubejs/server_scripts/vyx_starter_chest.js",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_starter_chest.js",
-      "sha256": "3e85bf2ea0fd2a03564c448355791d7cf685cf832a16682b0330c774b56daad8",
-      "size": 6951
+      "sha256": "07d6a5ee53c53a90f460d7782a92e7344cdb5f92a97cb85de305aad47984152f",
+      "size": 7316
     },
     {
       "path": "kubejs/server_scripts/vyx_synergies.js",

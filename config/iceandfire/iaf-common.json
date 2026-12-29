@@ -5,6 +5,8 @@
   "dragon": {
     "griefing": false,
     "softBlockGriefing": false,
-    "tamedGriefing": false
+    "tamedGriefing": false,
+    "generate.skeletons": true,
+    "generate.skeletonChance": 2400
   }
 }
