@@ -20,6 +20,11 @@
 	# Disable surprise Corail Tombstone undead sieges on villages & MineColonies
 	handle_village_siege = false
 
+[special_events]
+	# Disable seasonal Christmas/Halloween free +5 Jailer perk bonus (which pushed Enchanted Grave's Key chance to 100%)
+	allow_christmas = false
+	allow_halloween = false
+
 [compatibility]
 	# Automatically re-equip Curios/Accessories gear on grave recovery
 	curio_auto_equip = true

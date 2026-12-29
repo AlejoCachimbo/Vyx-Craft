@@ -238,6 +238,13 @@ foreach ($ov in $manifest.overrides) {
 }
 Write-Host "    Overrides synced: $ovUpdated updated, $ovSkipped unchanged."
 
+# Mirror updated pack defaultconfigs/tombstone-server.toml into existing world/serverconfig if present
+$tombDefault = Join-Path $TargetDir "defaultconfigs\tombstone-server.toml"
+$worldSrvCfgDir = Join-Path $TargetDir "world\serverconfig"
+if ((Test-Path -LiteralPath $tombDefault) -and (Test-Path -LiteralPath $worldSrvCfgDir)) {
+    Copy-Item -LiteralPath $tombDefault -Destination (Join-Path $worldSrvCfgDir "tombstone-server.toml") -Force
+}
+
 Write-Host ""
 Write-Host "=========================================================="
 Write-Host "  Vyx-Craft Dedicated Server Ready at:"

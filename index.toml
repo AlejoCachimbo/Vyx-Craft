@@ -1678,7 +1678,7 @@ hash = "5461b61d34d4d594ab8eb38f32db01f574d6871cb037c1fcedab30ce41953586"
 
 [[files]]
 file = "config/tombstone-common.toml"
-hash = "a25eafb925c57c6d39650a5524b54e2fd100d505e90096bd3763b8d8ccadcf2d"
+hash = "dcc89b0a8e4fffbf9f5a74a3a9a5782ad5c444cb9da93af7d2187e3a9fecbdbc"
 
 [[files]]
 file = "config/xaero/lib/common.cfg"
@@ -1959,6 +1959,10 @@ hash = "1b54a80b8396671805df3cd417cba3d4c12d47174e19663daa7767857844b159"
 [[files]]
 file = "kubejs/server_scripts/vyx_tags.js"
 hash = "23fc9139b10f6404666cc4383130788e79b94ab71f530ec8dbc7409f9a01dc39"
+
+[[files]]
+file = "kubejs/server_scripts/vyx_world_rules.js"
+hash = "e431be5f96e9da0dfe92be8fa322ece612b721c2f57ec85405afe3cf37eb389e"
 
 [[files]]
 file = "kubejs/startup_scripts/vyx_combat_balance.js"

@@ -4270,8 +4270,8 @@
     {
       "path": "config/tombstone-common.toml",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/tombstone-common.toml",
-      "sha256": "a25eafb925c57c6d39650a5524b54e2fd100d505e90096bd3763b8d8ccadcf2d",
-      "size": 1002
+      "sha256": "dcc89b0a8e4fffbf9f5a74a3a9a5782ad5c444cb9da93af7d2187e3a9fecbdbc",
+      "size": 1188
     },
     {
       "path": "config/xaero/lib/common.cfg",
@@ -4692,6 +4692,12 @@
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_tags.js",
       "sha256": "23fc9139b10f6404666cc4383130788e79b94ab71f530ec8dbc7409f9a01dc39",
       "size": 10058
+    },
+    {
+      "path": "kubejs/server_scripts/vyx_world_rules.js",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_world_rules.js",
+      "sha256": "e431be5f96e9da0dfe92be8fa322ece612b721c2f57ec85405afe3cf37eb389e",
+      "size": 225
     },
     {
       "path": "kubejs/startup_scripts/vyx_combat_balance.js",

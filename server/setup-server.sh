@@ -146,6 +146,10 @@ for ov in manifest["overrides"]:
         tmp.replace(dst)
     ov_u += 1
 print(f"    Overrides synced: {ov_u} updated, {ov_s} unchanged.")
+tomb_def = target / "defaultconfigs" / "tombstone-server.toml"
+world_sc = target / "world" / "serverconfig"
+if tomb_def.exists() and world_sc.exists():
+    shutil.copy2(tomb_def, world_sc / "tombstone-server.toml")
 PY
 
 echo ""
