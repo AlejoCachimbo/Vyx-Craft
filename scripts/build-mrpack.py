@@ -1,15 +1,17 @@
 #!/usr/bin/env python3
-"""Fast, SHA-verified .mrpack exporter for packwiz repos.
+"""Fast, SHA-verified .mrpack exporter for packwiz repos (Prism Launcher friendly).
 
-- Resolves all Modrinth mods in bulk via /v2/versions (no redundant jar downloads).
-- Downloads & SHA1-verifies CurseForge mods in parallel (cached in ~/.cache/vyx-cf-cache)
-  and places them in overrides/mods/ so the .mrpack works in both Modrinth App and Prism Launcher.
+- Resolves all Modrinth mods in bulk via /v2/versions.
+- Computes SHA1/SHA512/size for CurseForge mods (cached in ~/.cache/vyx-cf-cache)
+  and links their official mediafilez.forgecdn.net URLs directly in modrinth.index.json
+  by default (tiny .mrpack, no untrusted-override warning in Prism Launcher).
+- Pass --bundle-cf to bundle CurseForge jars into overrides/mods/ for Modrinth App.
 """
 from concurrent.futures import ThreadPoolExecutor, as_completed
+import argparse
 import hashlib
 import json
 import os
-import sys
 import tomllib
 import urllib.parse
 import urllib.request
@@ -45,26 +47,31 @@ def cf_cdn_url(file_id: int, filename: str) -> str:
     return f"https://mediafilez.forgecdn.net/files/{p1}/{p2}/{urllib.parse.quote(filename)}"
 
 
-def sha1_file(path: str) -> str:
-    h = hashlib.sha1()
+def hash_file(path: str) -> tuple[str, str, int]:
+    h1 = hashlib.sha1()
+    h512 = hashlib.sha512()
+    size = 0
     with open(path, "rb") as f:
         for chunk in iter(lambda: f.read(1024 * 1024), b""):
-            h.update(chunk)
-    return h.hexdigest()
+            h1.update(chunk)
+            h512.update(chunk)
+            size += len(chunk)
+    return h1.hexdigest(), h512.hexdigest(), size
 
 
-def download_cf_mod(rel: str, meta: dict, cache_dir: str) -> tuple[str, str]:
+def resolve_cf_mod(rel: str, meta: dict, cache_dir: str) -> tuple[str, str, str, str, int, str]:
     fid = meta["update"]["curseforge"]["file-id"]
     fn = meta["filename"]
     expected_hash = meta["download"]["hash"].lower()
     hash_fmt = meta["download"]["hash-format"].lower()
+    url = cf_cdn_url(fid, fn)
 
     cached = os.path.join(cache_dir, f"{fid}-{fn}")
     if os.path.exists(cached):
-        if hash_fmt != "sha1" or sha1_file(cached) == expected_hash:
-            return rel, cached
+        s1, s512, size = hash_file(cached)
+        if hash_fmt != "sha1" or s1 == expected_hash:
+            return rel, cached, url, s1, size, s512
 
-    url = cf_cdn_url(fid, fn)
     tmp = f"{cached}.part"
     req = urllib.request.Request(url, headers={"User-Agent": "Vyx-Craft-Exporter/1.0"})
     with urllib.request.urlopen(req, timeout=120) as resp, open(tmp, "wb") as out:
@@ -74,19 +81,27 @@ def download_cf_mod(rel: str, meta: dict, cache_dir: str) -> tuple[str, str]:
                 break
             out.write(chunk)
 
-    if hash_fmt == "sha1":
-        got = sha1_file(tmp)
-        if got != expected_hash:
-            os.remove(tmp)
-            raise RuntimeError(f"SHA1 mismatch for {fn}: expected {expected_hash}, got {got}")
+    s1, s512, size = hash_file(tmp)
+    if hash_fmt == "sha1" and s1 != expected_hash:
+        os.remove(tmp)
+        raise RuntimeError(f"SHA1 mismatch for {fn}: expected {expected_hash}, got {s1}")
 
     os.replace(tmp, cached)
-    return rel, cached
+    return rel, cached, url, s1, size, s512
 
 
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("output", help="Output .mrpack path")
+    parser.add_argument(
+        "--bundle-cf",
+        action="store_true",
+        help="Bundle CurseForge jars in overrides/mods/ instead of linking forgecdn URLs",
+    )
+    args = parser.parse_args()
+
     repo_root = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-    out_path = os.path.abspath(sys.argv[1])
+    out_path = os.path.abspath(args.output)
     os.chdir(repo_root)
 
     with open("pack.toml", "rb") as f:
@@ -143,16 +158,27 @@ def main():
     os.makedirs(cache_dir, exist_ok=True)
     cf_bundled = []
     if cf_mods:
-        print(f"==> Fetching & verifying {len(cf_mods)} CurseForge mods in parallel...")
+        mode_desc = "bundling" if args.bundle_cf else "linking CDN URLs for"
+        print(f"==> Verifying & {mode_desc} {len(cf_mods)} CurseForge mods...")
         with ThreadPoolExecutor(max_workers=6) as ex:
-            futs = {ex.submit(download_cf_mod, rel, meta, cache_dir): (rel, meta) for rel, meta in cf_mods}
+            futs = {ex.submit(resolve_cf_mod, rel, meta, cache_dir): (rel, meta) for rel, meta in cf_mods}
             for fut in as_completed(futs):
                 rel, meta = futs[fut]
-                _, cached_path = fut.result()
+                _, cached_path, url, s1, size, s512 = fut.result()
                 folder = os.path.dirname(rel)
-                dest_path = f"overrides/{folder}/{meta['filename']}" if folder else f"overrides/{meta['filename']}"
-                cf_bundled.append((dest_path, cached_path))
-                print(f"    OK {meta['filename']}")
+                dest_rel = f"{folder}/{meta['filename']}" if folder else meta["filename"]
+                if args.bundle_cf:
+                    cf_bundled.append((f"overrides/{dest_rel}", cached_path))
+                else:
+                    manifest_files.append(
+                        {
+                            "path": dest_rel,
+                            "hashes": {"sha1": s1, "sha512": s512},
+                            "env": env_from_side(meta.get("side", "both")),
+                            "downloads": [url],
+                            "fileSize": size,
+                        }
+                    )
 
     manifest_files.sort(key=lambda x: x["path"])
     cf_bundled.sort(key=lambda x: x[0])
@@ -183,7 +209,7 @@ def main():
             out_zip.write(cached_path, dest_path)
 
     print(
-        f"==> Built {out_path} ({len(manifest_files)} manifest mods, "
+        f"==> Built {out_path} ({len(manifest_files)} manifest downloads, "
         f"{len(cf_bundled)} bundled CF jars, {len(override_files)} config overrides)"
     )
 
