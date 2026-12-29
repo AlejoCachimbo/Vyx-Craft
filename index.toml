@@ -9,6 +9,10 @@ file = "config/DistantHorizons.toml"
 hash = "32bc14c25b2f29ebac040369423d114c52a49515c76f82ab46649cc6cde872a2"
 
 [[files]]
+file = "config/accessories.json5"
+hash = "f2b144c0d18c9005d43d3441cd761f4d2913493802c20f4b2225c3d947d90e5c"
+
+[[files]]
 file = "config/almostunified/duplicates.json"
 hash = "ec7a1d33fed4f0033370787834f3f5686e9eaf547e9e440ae3d19cea8f650fd8"
 
@@ -362,7 +366,7 @@ hash = "3a6940d32b732fd7a8957338f0c5090c72537b5340e2b9a190689fbb454dc376"
 
 [[files]]
 file = "config/lootr-common.toml"
-hash = "021851abbf55ed6addee3622cb1b309717b5b1d4f7b969e4975f5bdb534ec552"
+hash = "5f99e5c5952c2ede093816be6dd48b625f8b47d478170a6bfc74f60c4a8e43d4"
 
 [[files]]
 file = "config/modernfix-mixins.properties"

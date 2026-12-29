@@ -1442,6 +1442,12 @@
       "size": 1123
     },
     {
+      "path": "config/accessories.json5",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/accessories.json5",
+      "sha256": "f2b144c0d18c9005d43d3441cd761f4d2913493802c20f4b2225c3d947d90e5c",
+      "size": 922
+    },
+    {
       "path": "config/almostunified/duplicates.json",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/almostunified/duplicates.json",
       "sha256": "ec7a1d33fed4f0033370787834f3f5686e9eaf547e9e440ae3d19cea8f650fd8",
@@ -1870,8 +1876,8 @@
     {
       "path": "config/lootr-common.toml",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/lootr-common.toml",
-      "sha256": "021851abbf55ed6addee3622cb1b309717b5b1d4f7b969e4975f5bdb534ec552",
-      "size": 982
+      "sha256": "5f99e5c5952c2ede093816be6dd48b625f8b47d478170a6bfc74f60c4a8e43d4",
+      "size": 1226
     },
     {
       "path": "config/modernfix-mixins.properties",

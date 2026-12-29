@@ -8,6 +8,12 @@
 	convert_mineshafts = true
 	convert_elytras_to_chests = true
 	convert_item_frames = false
+	# Roll fresh random loot per player from each chest's loot table (instead of sharing identical loot)
+	randomise_seed = true
+
+[team]
+	# Give every player their own individual random loot roll instead of sharing one team roll
+	team_loot = false
 
 [decay]
 	# Do not auto-destroy unopened/opened chests in active worlds
