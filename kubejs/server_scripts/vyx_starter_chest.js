@@ -1,0 +1,127 @@
+// Vyx-Craft Unique Max-Space Starter Chest Backpack
+// Populates the Minecraft Starter Bonus Chest (minecraft:chests/spawn_bonus_chest)
+// with the unique "Vyx-Craft Sovereign Pack" (max-space 120-slot / 7-upgrade Netherite Backpack),
+// pre-fitted with essential QoL upgrades and pre-packed with every essential mod guide & frontier goodie.
+// Works seamlessly with Lootr: every player opening the spawn bonus chest receives their own unique UUID pack!
+
+const VyxBackpackWrapper = Java.loadClass('net.p3pp3rf1y.sophisticatedbackpacks.backpack.wrapper.BackpackWrapper')
+const VyxUUID = Java.loadClass('java.util.UUID')
+
+// Pre-installed upgrades (slots 0-3; leaves slots 4-6 open for player customization)
+const VYX_STARTER_UPGRADES = [
+  'sophisticatedbackpacks:everlasting_upgrade',    // Indestructible (immune to lava, fire, explosions, void)
+  'sophisticatedbackpacks:stack_upgrade_tier_2',   // 4x stack limit (256/slot x 120 slots = 30,720 items!)
+  'sophisticatedbackpacks:crafting_upgrade',       // Built-in portable crafting grid
+  'sophisticatedbackpacks:sleeping_upgrade',       // Built-in portable sleeping bag
+]
+
+// Organized neatly by 12-column rows inside the 120-slot (10x12) backpack
+// Rows 5-10 (72+ slots) stay completely empty and ready for adventure loot!
+const VYX_STARTER_GOODIES = [
+  // Row 1 (Slots 0-11): Core Questbook, Navigation, Waystones & Rations
+  [0,  'ftbquests:book', 1],
+  [1,  'fieldguide:field_guide', 1],
+  [2,  'naturescompass:naturescompass', 1],
+  [3,  'explorerscompass:explorerscompass', 1],
+  [4,  'waystones:warp_stone', 1],
+  [5,  'waystones:waystone', 2],
+  [6,  'minecraft:spyglass', 1],
+  [7,  'minecraft:lantern', 8],
+  [8,  'minecraft:torch', 32],
+  [9,  'farmersdelight:steak_and_potatoes', 8],
+  [10, 'farmersdelight:apple_cider', 4],
+  [11, 'minecraft:oak_boat', 1],
+
+  // Row 2 (Slots 12-19): Starter Frontier Tools & Engineering Utilities
+  [12, 'minecraft:stone_pickaxe', 1],
+  [13, 'minecraft:stone_axe', 1],
+  [14, 'minecraft:stone_shovel', 1],
+  [15, 'farmersdelight:flint_knife', 1],
+  [16, 'create:wrench', 1],
+  [17, 'create:goggles', 1],
+  [18, 'minecraft:bundle', 1],
+  [19, 'minecraft:compass', 1],
+
+  // Row 3 (Slots 24-35): Arcane, Occult & RPG Guide Library
+  [24, 'patchouli:guide_book[patchouli:book="apotheosis:apoth_chronicle"]', 1],
+  [25, 'patchouli:guide_book[patchouli:book="irons_spellbooks:iss_guide_book"]', 1],
+  [26, 'patchouli:guide_book[patchouli:book="l2hostility:hostility_guide"]', 1],
+  [27, 'ars_nouveau:worn_notebook', 1],
+  [28, 'occultism:dictionary_of_spirits', 1],
+  [29, 'malum:encyclopedia_arcana', 1],
+  [30, 'evilcraft:origins_of_darkness', 1],
+  [31, 'thaumaturge:runed_tablet', 1],
+  [32, 'iceandfire:bestiary', 1],
+  [33, 'aether:book_of_lore', 1],
+  [34, 'eternal_starlight:book', 1],
+  [35, 'parcool:parcool_guide', 1],
+
+  // Row 4 (Slots 36-39): Tech & Gear Guide Library
+  [36, 'ae2:guide', 1],
+  [37, 'powah:book', 1],
+  [38, 'draconicevolution:info_tablet', 1],
+  [39, 'silentgear:guide_book', 1],
+]
+
+function vyxBuildStarterBackpack(baseStack) {
+  try {
+    let pack = baseStack.copy()
+    pack = pack.withCustomName(
+      Text.of('✦ Vyx-Craft Sovereign Pack ✦').gold().bold().italic(false)
+    )
+    pack = pack.withLore([
+      Text.of('Unique Max-Space Starter Relic · 120 Slots · 7 Upgrade Slots').aqua().italic(false),
+      Text.of('Pre-fitted: Everlasting · 4x Stack · Crafting · Sleeping').gray().italic(false),
+      Text.of('Pre-packed with Vyx-Craft Guides, Compasses, Waystones & Rations.').lightPurple().italic(false),
+    ])
+
+    let wrapper = VyxBackpackWrapper.fromStack(pack)
+    wrapper.setContentsUuid(VyxUUID.randomUUID())
+    wrapper.setSlotNumbers(120, 7)
+    // Unique Vyx-Craft Astral Obsidian (#1E1338) + Starlight Cyan (#22D3EE) trim
+    wrapper.setColors(0x1E1338, 0x22D3EE)
+    wrapper.setPersistent(true)
+
+    let upg = wrapper.getUpgradeHandler()
+    for (let i = 0; i < VYX_STARTER_UPGRADES.length; i++) {
+      try {
+        let uStack = Item.of(VYX_STARTER_UPGRADES[i])
+        if (uStack && !uStack.isEmpty()) {
+          upg.setStackInSlot(i, uStack)
+        }
+      } catch (e) {
+        console.warn('[Vyx-Craft Starter Pack] Skipped upgrade ' + VYX_STARTER_UPGRADES[i] + ': ' + e)
+      }
+    }
+    upg.saveInventory()
+
+    let inv = wrapper.getInventoryHandler()
+    for (let entry of VYX_STARTER_GOODIES) {
+      let slot = entry[0]
+      let itemSpec = entry[1]
+      let count = entry[2]
+      try {
+        let gStack = count > 1 ? Item.of(itemSpec, count) : Item.of(itemSpec)
+        if (gStack && !gStack.isEmpty()) {
+          inv.setStackInSlot(slot, gStack)
+        }
+      } catch (e) {
+        console.warn('[Vyx-Craft Starter Pack] Skipped goodie ' + itemSpec + ': ' + e)
+      }
+    }
+    inv.saveInventory()
+    return pack
+  } catch (e) {
+    console.error('[Vyx-Craft Starter Pack] Failed to build starter backpack: ' + e)
+    return baseStack
+  }
+}
+
+LootJS.modifiers(event => {
+  event.addTableModifier('minecraft:chests/spawn_bonus_chest')
+    .removeLoot(ItemFilter.ANY)
+    .addLoot(LootEntry.of('sophisticatedbackpacks:netherite_backpack'))
+    .addLoot(LootEntry.of('minecraft:oak_log').setCount(8))
+    .addLoot(LootEntry.of('minecraft:torch').setCount(8))
+    .modifyLoot('sophisticatedbackpacks:netherite_backpack', stack => vyxBuildStarterBackpack(stack))
+})

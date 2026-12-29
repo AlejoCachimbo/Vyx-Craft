@@ -1702,7 +1702,7 @@ hash = "e5a756e8b35e28e3360e4a840b76d2e7871a44eebbcf843fa67ef74f2761605d"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_loot_tables.js"
-hash = "aad96c2ea45737e8689ef1dcacfa199295e4047bc0bdbba9aafd0be09b5dfdb6"
+hash = "df2f79dedfa22f4c8985d91be60b68c91d3c3fa3fa1c9f19d34c20d31586d11b"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_materials.js"
@@ -1719,6 +1719,10 @@ hash = "c0fef304733736b1347af8091b464a9b3ff7a539cfdb0599c03abab2d110a94a"
 [[files]]
 file = "kubejs/server_scripts/vyx_remembrances.js"
 hash = "2589aee6c13f5e6306d3aaceaf29e294ea5cd0a9db7ab1ebbabd9a93cacf9ed9"
+
+[[files]]
+file = "kubejs/server_scripts/vyx_starter_chest.js"
+hash = "68d289430f043d6dbf7c71790268bfe46c687485ef0993dda63b8dc85a5c9d62"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_synergies.js"
