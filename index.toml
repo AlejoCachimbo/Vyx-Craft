@@ -1613,6 +1613,10 @@ file = "config/sparsestructures.json5"
 hash = "38efacf697f5d607fd469a015e123e0ad7e60cc699bd84f8cd341e55c97542d2"
 
 [[files]]
+file = "config/xaero/world-map/profiles/default.cfg"
+hash = "6b28c03f82764ee9d2b9a17d044b4b4d39bfa61527bce9f562341b1774f9aa07"
+
+[[files]]
 file = "defaultconfigs/Mekanism/generators.toml"
 hash = "7d3128cc93d0f9299b93a71c17d66b32e698bf2f5bf83fecffb6328bccc15c38"
 

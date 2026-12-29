@@ -4136,6 +4136,12 @@
       "size": 946
     },
     {
+      "path": "config/xaero/world-map/profiles/default.cfg",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/xaero/world-map/profiles/default.cfg",
+      "sha256": "6b28c03f82764ee9d2b9a17d044b4b4d39bfa61527bce9f562341b1774f9aa07",
+      "size": 1715
+    },
+    {
       "path": "defaultconfigs/Mekanism/generators.toml",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/defaultconfigs/Mekanism/generators.toml",
       "sha256": "7d3128cc93d0f9299b93a71c17d66b32e698bf2f5bf83fecffb6328bccc15c38",
