@@ -2,8 +2,10 @@
 setlocal
 title Vyx-Craft Dedicated Server Installer
 cd /d "%~dp0"
-echo Starting Vyx-Craft Dedicated Server Setup in "%~dp0"...
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File "%~dp0setup-server.ps1" -TargetDir "%~dp0"
+set "HERE=%~dp0"
+if "%HERE:~-1%"=="\" set "HERE=%HERE:~0,-1%"
+echo Starting Vyx-Craft Dedicated Server Setup in "%HERE%"...
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File "%HERE%\setup-server.ps1" -TargetDir "%HERE%"
 set "RC=%ERRORLEVEL%"
 echo.
 if not "%RC%"=="0" (

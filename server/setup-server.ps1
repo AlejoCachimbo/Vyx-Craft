@@ -28,6 +28,7 @@ if (-not $TargetDir) {
     }
 }
 
+$TargetDir = $TargetDir.Trim().Trim('"').TrimEnd('\')
 New-Item -ItemType Directory -Force -Path $TargetDir | Out-Null
 $TargetDir = (Resolve-Path $TargetDir).Path
 
