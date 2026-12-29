@@ -41,6 +41,14 @@ file = "config/cumulus_menus-client.toml"
 hash = "d00fd24762966d196be7c449a71e05269868d2b10b3fd46faf655033846177b3"
 
 [[files]]
+file = "config/defaultoptions/options.txt"
+hash = "52b2bb4021b6510aaf42ea42845cfa8ca109daf477b09db5c4af5de2f71f9d69"
+
+[[files]]
+file = "config/entityculling.json"
+hash = "b062423fd181f0346ee0b97b3ef2aa6cf538e5b664a4a7e9f12908147ac8be6e"
+
+[[files]]
 file = "config/equipmentcompare.toml"
 hash = "64d3172af2066bd78eb10fdd087cfbfa986951c2f67a7a34b12d0bc40ad0aa6e"
 
@@ -62,7 +70,7 @@ hash = "0f02edc450de4173f95a0d6c293b77aae3fb7a21944920a3632e902c3ef01669"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
-hash = "24719b387ce71698c2683d7981ca83b4589b77ea09ccadfdfc01f9544f5d324c"
+hash = "229d3ca568d68461e03d3682e3e91e36aabfac38abde0a70383d8a70ec83c93e"
 
 [[files]]
 file = "config/fancymenu/options.txt"
@@ -331,6 +339,14 @@ hash = "3a6940d32b732fd7a8957338f0c5090c72537b5340e2b9a190689fbb454dc376"
 [[files]]
 file = "config/lootr-common.toml"
 hash = "021851abbf55ed6addee3622cb1b309717b5b1d4f7b969e4975f5bdb534ec552"
+
+[[files]]
+file = "config/modernfix-mixins.properties"
+hash = "dd5ca13978d27058cea3b0f72e2e695c186d1c0d4c8211bc7b8fa86435d3e09a"
+
+[[files]]
+file = "config/moreculling.toml"
+hash = "40c5f149c61cc05c0ec4c815866a1ac605baf9ca456c0ae7270ec23ec0898048"
 
 [[files]]
 file = "config/neat-client.toml"
@@ -1542,11 +1558,15 @@ hash = "ccc0d22d0d84452114ad1135cbffa97ae6306a9c10987d515f832266071ae252"
 
 [[files]]
 file = "config/servercore/config.yml"
-hash = "38038adf6c4edee11839c808a43a216a4ea362001a5200ef1dd6450811339048"
+hash = "2fc91aa793690be95f828768b596b517a047b5482266fee210a2f8e8130a16f3"
 
 [[files]]
 file = "config/simplytooltips/config.toml"
 hash = "8d841088fcf91c96c3c4bff112f604961129c55687906fa0e8fd3968cc45002a"
+
+[[files]]
+file = "config/sodium-options.json"
+hash = "787b911d6cdb63376f508e9a86ecc00dfe3ff0781ccda212ca22493d158ac4c3"
 
 [[files]]
 file = "config/sound_physics_remastered/soundphysics.properties"
@@ -2087,6 +2107,11 @@ hash = "61dbbdcc41c7bf50540b8d1e83fdf61d9367f392690b45d3cdece8aad55370ac"
 metafile = true
 
 [[files]]
+file = "mods/dynamic-fps.pw.toml"
+hash = "ae6fd52d8bdcbeca5bbe6db840f22f92c1928fe0fda22017b19612b9b00a245a"
+metafile = true
+
+[[files]]
 file = "mods/easy-mob-farm.pw.toml"
 hash = "ba749add68a992e5abb021b004c1a089417359b4cb1dc922d715668c4bcd5426"
 metafile = true
@@ -2184,6 +2209,21 @@ metafile = true
 [[files]]
 file = "mods/farmers-delight.pw.toml"
 hash = "97347efd9e808841d72fe3599da8a11add8422e97f89ae1c85cdfc0acfa18f96"
+metafile = true
+
+[[files]]
+file = "mods/fastfurnace.pw.toml"
+hash = "632f283dcdbb6a5011c03fa1d3e2fa84b1686e8f718550ccaae427b5b9880403"
+metafile = true
+
+[[files]]
+file = "mods/fastsuite.pw.toml"
+hash = "336456ba2dae48ef86917e5777d8ca24a174dd6def2a8631853afe7c1b468baa"
+metafile = true
+
+[[files]]
+file = "mods/fastworkbench.pw.toml"
+hash = "a72d0e28aaf0b93d674ac2ba92d9713e63cb91df21739bc7d72db5477a299f32"
 metafile = true
 
 [[files]]
@@ -2384,6 +2424,11 @@ metafile = true
 [[files]]
 file = "mods/kotlin-for-forge.pw.toml"
 hash = "72e9372cfead0a5d2578da09c2a5d0611a1533251a460545c57bdc89cb5f45bc"
+metafile = true
+
+[[files]]
+file = "mods/krypton-fnp.pw.toml"
+hash = "5a96006110f4cdd98460a994373153909a5f0bf6cb68c5ac3a64adbda86eb302"
 metafile = true
 
 [[files]]
@@ -2627,6 +2672,11 @@ hash = "8877dd7cdcf5937785bad93aa6c35c575be2372ff82bb9322288328ed696fb90"
 metafile = true
 
 [[files]]
+file = "mods/particle-core.pw.toml"
+hash = "7333c29c224d843384e26b2c7d9af1d31dada870d776fb1ad8f3d8c3040b313d"
+metafile = true
+
+[[files]]
 file = "mods/patchouli.pw.toml"
 hash = "d7f360ebb9f009d6dc0b368cd8fa399bdff70c0f6ef931687b2a35137f72715d"
 metafile = true
@@ -2692,6 +2742,11 @@ hash = "0a7c847cf1bacf6b9756f348a05271c6ff57fad00d1f9d2991ea302f8453340b"
 metafile = true
 
 [[files]]
+file = "mods/reeses-sodium-options.pw.toml"
+hash = "48a99b61df2a0b57c1cc34cd06a3abcefcb01dad07a8c441c55e05b2e719a849"
+metafile = true
+
+[[files]]
 file = "mods/relics-mod.pw.toml"
 hash = "f7cd86e5def032c5c7d16f2e908dba4342793dd306c7b86a4ec854bce0747d5a"
 metafile = true
@@ -2709,6 +2764,11 @@ metafile = true
 [[files]]
 file = "mods/rhino.pw.toml"
 hash = "e55ca32b338a0e0540f4fec5170675d860566255ae0f45692a00cb4ebf2eb535"
+metafile = true
+
+[[files]]
+file = "mods/scalablelux.pw.toml"
+hash = "9d9330972174ff5c68779f15ecd7023b357eb2e0a5bdc99b63ca7768e90616f1"
 metafile = true
 
 [[files]]
@@ -2769,6 +2829,11 @@ metafile = true
 [[files]]
 file = "mods/smartbrainlib.pw.toml"
 hash = "6e7ce9c2aee5bb72d2698eb89035c9b2458d20daa0782e1a03cfba7a6647621e"
+metafile = true
+
+[[files]]
+file = "mods/sodium-extra.pw.toml"
+hash = "7a30ecc75cffce478cfc5def3a8be5beb4d1cfebab075c4639f579e530e79b24"
 metafile = true
 
 [[files]]

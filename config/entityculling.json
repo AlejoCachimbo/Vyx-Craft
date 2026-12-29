@@ -1,0 +1,37 @@
+{
+  "configVersion": 9,
+  "safeMode": true,
+  "renderNametagsThroughWalls": false,
+  "blockEntityWhitelist": [
+    "botania:flame_ring",
+    "create:rope_pulley",
+    "minecraft:beacon",
+    "create:hose_pulley",
+    "betterend:eternal_pedestal",
+    "botania:magic_missile",
+    "botania:falling_star"
+  ],
+  "entityWhitelist": [
+    "botania:mana_burst",
+    "drg_flares:drg_flares",
+    "quark:soul_bead"
+  ],
+  "tracingDistance": 96,
+  "debugMode": false,
+  "sleepDelay": 10,
+  "hitboxLimit": 50,
+  "captureRate": 5,
+  "tickCulling": true,
+  "tickCullingWhitelist": [
+    "cinematiccataclysm:scylla_cutscene",
+    "minecraft:block_display",
+    "alexscaves:gum_worm",
+    "cinematiccataclysm:maledictus_cutscene",
+    "minecraft:boat",
+    "minecraft:chest_boat",
+    "minecraft:firework_rocket",
+    "create:stationary_contraption",
+    "create:carriage_contraption",
+    "draconicevolution:draconic_guardian"
+  ]
+}
