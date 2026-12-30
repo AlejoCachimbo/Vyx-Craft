@@ -684,6 +684,12 @@
       "size": 1164704
     },
     {
+      "path": "mods/colorfulhearts-neoforge-1.21.1-10.5.9.jar",
+      "url": "https://cdn.modrinth.com/data/wQfMUdZT/versions/us0gze50/colorfulhearts-neoforge-1.21.1-10.5.9.jar",
+      "sha1": "ec63110d126cf95dabe220116bd394e701265de7",
+      "size": 156588
+    },
+    {
       "path": "mods/colorwheel-neoforge-1.3.3+mc1.21.1.jar",
       "url": "https://cdn.modrinth.com/data/BzHgFoGz/versions/jDPIQMH7/colorwheel-neoforge-1.3.3%2Bmc1.21.1.jar",
       "sha1": "e23a8b2ca78420b438d48a945c9e9e5ae4351f65",
@@ -1966,7 +1972,7 @@
     {
       "path": "config/fancymenu/customization/title_screen_layout.txt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/fancymenu/customization/title_screen_layout.txt",
-      "sha256": "ee6f7889be881c6790d645a3d1690ba35f24741c8cde3d8cf5037936a117f2a4",
+      "sha256": "e26490d7586722dc85715615dd34fb61d2b3de0abfcb5948d6e2d6c22edb4170",
       "size": 9954
     },
     {

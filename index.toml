@@ -126,7 +126,7 @@ hash = "4c68ab99c906dd487952f61bf33c0635039a8bbff3f02099e3cd8272fe51b4aa"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
-hash = "ee6f7889be881c6790d645a3d1690ba35f24741c8cde3d8cf5037936a117f2a4"
+hash = "e26490d7586722dc85715615dd34fb61d2b3de0abfcb5948d6e2d6c22edb4170"
 
 [[files]]
 file = "config/fancymenu/options.txt"
@@ -3168,6 +3168,11 @@ metafile = true
 [[files]]
 file = "mods/codechicken-lib.pw.toml"
 hash = "7e9d2995c415fd1c7009c6be5b8a3111110c9c862464c47cc36149978211d86b"
+metafile = true
+
+[[files]]
+file = "mods/colorful-hearts.pw.toml"
+hash = "3f6e74711a0c2677548ec3a5ef36a3fbf79b5a9f2b406aab73b1ca678fc518f9"
 metafile = true
 
 [[files]]
