@@ -23,10 +23,15 @@ from trees.tree_tombstone import TREES as TREES_TOMBSTONE
 from trees.tree_realms import TREES as TREES_REALMS
 from trees.tree_relics_dragons import TREES as TREES_RELICS_DRAGONS
 from trees.tree_frontier_cosmos import TREES as TREES_FRONTIER_COSMOS
+from trees.tree_wild_hunts import TREES as TREES_WILD_HUNTS
+from trees.tree_combat_mastery import TREES as TREES_COMBAT_MASTERY
+from trees.tree_ascendants import TREES as TREES_ASCENDANTS
 
 # Ordered cleanly by chapter group
 ALL_TREES = (
-    TREES_RPG_ARSENAL
+    TREES_WILD_HUNTS
+    + TREES_RPG_ARSENAL
+    + TREES_COMBAT_MASTERY
     + TREES_MASTER_FORGING
     + TREES_APOTH_ENCH
     + TREES_ENG_CORE
@@ -40,6 +45,7 @@ ALL_TREES = (
     + TREES_REALMS
     + TREES_RELICS_DRAGONS
     + TREES_FRONTIER_COSMOS
+    + TREES_ASCENDANTS
 )
 
 CHAPTER_GROUPS = [
@@ -166,7 +172,7 @@ def build():
         "Check this box to begin. To win Vyx-Craft, your team must defeat ALL 36 bosses on the Hunt Board AND conquer the Chaos Guardian in the End, then claim Champions of Vyx-Craft just below this quest.|"
         "Campaign • Follow the hexagons to the right. Reach the Moon, visit Mars or build the Fusion Crafting Core, then defeat the Chaos Guardian in the End and recover a Chaos Shard.|"
         "Hunt Board • Open the Hunt Board tab and check The hunt board before fighting. Complete all 36 boss contracts in any order and check Master Hunter.|"
-        "Your twelve paths and the 26 mod guide tabs are optional. Follow the large hexagons for milestones, circles for side projects and diamonds for joint projects. Use EMI to look up each target.|"
+        "Your twelve paths, Wild Hunts, The Ascendants, Combat Mastery, and the 26 mod guide tabs are optional. Follow the large hexagons for milestones, circles for side projects and diamonds for joint projects. Use EMI to look up each target.|"
         "Hold items before placing or spending them. Your team shares progress. Each player claims rewards separately.",
         0, 0, "", {"type": "checkmark"}, 5, "bread*3 torch*8", section=HOME,
         icon="vyx:tier_5_catalyst", shape="hexagon", size=1.7)
@@ -178,6 +184,12 @@ def build():
     add("stone_shop", "The stone workshop", "Materials • Building supplies",
         "Try combining stone, andesite and granite below an iron ingot to make a stonecutter. Solid stones also work in computers and repeaters. For pistons and levers, use the stone crafting materials shown in EMI.",
         -3.75, 4.5, "materials", "stonecutter", 20, "iron_ingot*2", section=HOME)
+    add("controls", "Controls & Keybinds", "Getting started • Clean 60% & full keyboard layout",
+        "Combat keys use plain letters or Left Alt only (never Shift or Ctrl) so sprinting and sneaking never trigger abilities: R Dodge Roll, G / Alt+G Simply Swords weapon abilities, V Cast Iron’s spell (Alt+V wheel, Alt+1..5 quick cast), X / [ / ] / ; Ars Nouveau spells & book, Z / ' / , armour abilities, and C Zoom.|"
+        "Out-of-combat tools group into Shift / Ctrl / Alt families on one base key: B Bags & Satchels, H Accessories & HUD, J Quests / Teams / Claims, K Skills / Knowledge of Death / Apotheosis, M World Map & Minimap, N Waypoints, I Mekanism Modes, O AE2 & Shaders, U Relics & Artifacts, Y Draconic, and \\ Oritech Implants.|"
+        "Raw-key mods (Ars Nouveau, Cataclysm, Oritech) stay on plain keys. Open Options -> Controls -> Key Binds in-game to rebind anything or assign rare keys left unbound by default (see docs/KEYBINDS.md for the full reference).",
+        0, -2.5, "welcome", {"type": "checkmark"}, 10, "torch*8", section=HOME,
+        icon="minecraft:writable_book", shape="square")
     add("backpack", "Pack your gear", "Getting started • Storage",
         "Craft a backpack before your first dungeon. Lootr gives each player a separate chest inventory.",
         0, -5, "welcome", "sophisticatedbackpacks:backpack", 20, "leather*3", section=HOME)
@@ -326,7 +338,7 @@ def build():
             x, y, f"{left} {right}", f"{output}*{count}", 95 if stage == 1 else 150,
             "farmersdelight:steak_and_potatoes*2 experience_bottle*4", shape="diamond", size=1.3)
 
-    # Build all 21 massively expanded branching guide trees.
+    # Build all branching guide, combat, and hunt trees.
     groups = {HUNTS: ["intro", *BOUNTIES, "master_hunter"]}
     guide_titles = {}
     for tree in ALL_TREES:
@@ -343,12 +355,13 @@ def build():
             note = "|".join(q["desc"])
             add(key, q["title"], q["subtitle"], note, q["x"], q["y"], deps_str,
                 q["item"], q["xp"], q["reward"], section=group,
-                icon=q.get("icon"), shape=shape, size=size)
+                icon=q.get("icon"), shape=shape, size=size, hide=q.get("hide", False))
             groups[group].append(key)
-            first_item = q["item"].split()[0].partition("*")[0]
-            if ":" not in first_item:
-                first_item = "minecraft:" + first_item
-            guide_titles.setdefault(first_item, title)
+            if isinstance(q["item"], str):
+                first_item = q["item"].split()[0].partition("*")[0]
+                if ":" not in first_item:
+                    first_item = "minecraft:" + first_item
+                guide_titles.setdefault(first_item, title)
 
     for key, deps in refs.items():
         q = quests[key]

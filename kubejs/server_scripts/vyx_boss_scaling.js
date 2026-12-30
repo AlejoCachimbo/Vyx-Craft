@@ -1,215 +1,264 @@
-// Vyx-Craft 5-Tier Boss Difficulty Scaling (NeoForge 1.21.1 · KubeJS 7)
-// L2Hostility-Compensated Effective Scaling:
-//   L2Hostility applies ADD_MULTIPLIED_TOTAL on top of base attributes using:
-//     HP_L2  = 1 + level * 0.018 * healthScale
-//     DMG_L2 = 1 + level * 0.010 * attackScale
-//   Many bosses also ship built-in L2Hostility entity configs (base 20-50, healthScale 0.5-1.0)
-//   that stack with dimension base levels (Overworld 0, Twilight 18, Aether 20, Nether 22,
-//   Undergarden 38, Starlight 42, Otherside 58, End 60, Space 75-100).
-//
-//   To prevent extreme double-scaling (e.g. 7x-9x HP End/Otherside/Space bosses), this script
-//   defines the TARGET EFFECTIVE HP & DMG multipliers per tier and compensates for expected
-//   L2Hostility scaling so every boss lands smoothly on Vyx-Craft's 5-tier progression curve:
-//     - Tier 1 (Frontier):  ~1.20x effective HP · ~1.12x effective DMG
-//     - Tier 2 (Contested): ~1.85x effective HP · ~1.45x effective DMG
-//     - Tier 3 (Perilous):  ~2.75x effective HP · ~1.80x effective DMG
-//     - Tier 4 (Abyssal):   ~3.85x effective HP · ~2.15x effective DMG
-//     - Tier 5 (Cosmic):    ~5.00x effective HP · ~2.55x effective DMG
-//     - Chaos Guardian:     ~2.50x effective HP · ~1.75x effective DMG (respects crystal/shield loop)
+// Vyx-Craft Closed-Loop 5-Tier Boss Scaling & Party Scaling (NeoForge 1.21.1 · KubeJS 7)
+// Reads all tiers, multipliers, and armor bonuses solely from global.VYX_BOSSES / global.VYX_BOSS_TIER_STATS.
+// Uses permanent attribute modifiers (`vyx:boss_tier`) so Ice & Fire dragon stage changes
+// and chunk reloads preserve scaling, and compensates for whatever L2Hostility actually applied.
+// Effective HP above vanilla's 1024 max_health cap is stored in persistentData double `vyx_overflow`.
 
-const VYX_L2_HP_FACTOR = 0.018
-const VYX_L2_DMG_FACTOR = 0.010
+const VyxAttrMod = Java.loadClass('net.minecraft.world.entity.ai.attributes.AttributeModifier')
+const VyxAttrOp = Java.loadClass('net.minecraft.world.entity.ai.attributes.AttributeModifier$Operation')
+const VyxRL = Java.loadClass('net.minecraft.resources.ResourceLocation')
+const VYX_BOSS_MOD_ID = VyxRL.parse('vyx:boss_tier')
+const VYX_RECHECK_TICKS = [2, 10, 40, 100]
+const VYX_PARTY_RANGE_SQ = 64.0 * 64.0
 
-// Mirrors kubejs/data/l2hostility/l2hostility_config/difficulty/*.json
-const VYX_L2_DIM_BASE = {
-  'minecraft:overworld': 0,
-  'twilightforest:twilight_forest': 18,
-  'aether:the_aether': 20,
-  'minecraft:the_nether': 22,
-  'undergarden:undergarden': 38,
-  'eternal_starlight:starlight': 42,
-  'neovitae:dungeon': 48,
-  'thaumaturge:outer_lands': 52,
-  'deeperdarker:otherside': 58,
-  'minecraft:the_end': 60,
-  'stellaris:earth_orbit': 70,
-  'stellaris:moon': 75,
-  'stellaris:mars_orbit': 80,
-  'stellaris:mars': 85,
-  'stellaris:mercury_orbit': 85,
-  'stellaris:mercury': 90,
-  'stellaris:venus_orbit': 90,
-  'stellaris:venus': 95,
-  'stellaris:jupiter': 100,
+let vyxBossLogOnce = false
+function vyxBossErr(msg, e) {
+  if (!vyxBossLogOnce) {
+    vyxBossLogOnce = true
+    console.error('[Vyx BossScaling] ' + msg + ': ' + e)
+  }
 }
 
-// Mirrors l2hostility-3.0.18.jar built-in entity configs (base level, healthScale, attackScale)
-const VYX_L2_ENTITY_CFG = {
-  'bosses_of_mass_destruction:void_blossom': { base: 50, hpScale: 1.0, atkScale: 1.0 },
-  'bosses_of_mass_destruction:lich': { base: 50, hpScale: 1.0, atkScale: 1.0 },
-  'bosses_of_mass_destruction:gauntlet': { base: 50, hpScale: 1.0, atkScale: 1.0 },
-  'bosses_of_mass_destruction:obsidilith': { base: 50, hpScale: 1.0, atkScale: 1.0 },
-  'cataclysm:netherite_monstrosity': { base: 50, hpScale: 0.5, atkScale: 0.8 },
-  'cataclysm:ancient_remnant': { base: 50, hpScale: 0.5, atkScale: 0.8 },
-  'cataclysm:maledictus': { base: 50, hpScale: 0.5, atkScale: 0.8 },
-  'cataclysm:the_leviathan': { base: 50, hpScale: 0.5, atkScale: 0.8 },
-  'cataclysm:scylla': { base: 50, hpScale: 0.5, atkScale: 0.8 },
-  'cataclysm:the_harbinger': { base: 50, hpScale: 0.5, atkScale: 0.8 },
-  'cataclysm:ignis': { base: 50, hpScale: 0.5, atkScale: 0.8 },
-  'cataclysm:ender_guardian': { base: 50, hpScale: 0.5, atkScale: 0.8 },
-  'twilightforest:naga': { base: 20, hpScale: 1.0, atkScale: 1.0 },
-  'twilightforest:lich': { base: 30, hpScale: 1.0, atkScale: 1.0 },
-  'twilightforest:minoshroom': { base: 30, hpScale: 1.0, atkScale: 1.0 },
-  'twilightforest:alpha_yeti': { base: 30, hpScale: 1.0, atkScale: 1.0 },
-  'twilightforest:knight_phantom': { base: 50, hpScale: 1.0, atkScale: 1.0 },
-  'twilightforest:hydra': { base: 50, hpScale: 1.0, atkScale: 1.0 },
-  'twilightforest:ur_ghast': { base: 50, hpScale: 1.0, atkScale: 1.0 },
-  'twilightforest:snow_queen': { base: 50, hpScale: 1.0, atkScale: 1.0 },
-  'minecraft:warden': { base: 20, hpScale: 1.0, atkScale: 1.0 },
-  'minecraft:wither': { base: 50, hpScale: 1.0, atkScale: 1.0 },
-  'minecraft:ender_dragon': { base: 50, hpScale: 1.0, atkScale: 1.0 },
+// Compute unclamped attribute values from live modifiers, excluding our own modifier
+// and separating any l2hostility:* modifiers so we compensate closed-loop.
+function vyxInspectAttr(attr) {
+  let base = Number(attr.getBaseValue())
+  let addStock = 0.0
+  let mulBaseStock = 0.0
+  let mulTotalStock = 1.0
+  let addL2 = 0.0
+  let mulBaseL2 = 0.0
+  let mulTotalL2 = 1.0
+
+  let it = attr.getModifiers().iterator()
+  while (it.hasNext()) {
+    let mod = it.next()
+    let mid = String(mod.id())
+    if (mid === 'vyx:boss_tier') continue
+    let amt = Number(mod.amount())
+    let op = String(mod.operation())
+    let isL2 = mid.indexOf('l2hostility:') === 0
+
+    if (op === 'ADD_VALUE' || op === 'ADDITION') {
+      if (isL2) addL2 += amt
+      else addStock += amt
+    } else if (op === 'ADD_MULTIPLIED_BASE' || op === 'MULTIPLY_BASE') {
+      if (isL2) mulBaseL2 += amt
+      else mulBaseStock += amt
+    } else if (op === 'ADD_MULTIPLIED_TOTAL' || op === 'MULTIPLY_TOTAL') {
+      if (isL2) mulTotalL2 *= (1.0 + amt)
+      else mulTotalStock *= (1.0 + amt)
+    }
+  }
+
+  let stockVal = (base + addStock) * (1.0 + mulBaseStock) * mulTotalStock
+  let withL2Val = (base + addStock + addL2) * (1.0 + mulBaseStock + mulBaseL2) * mulTotalStock * mulTotalL2
+  return { stockVal: stockVal, withL2Val: withL2Val }
 }
 
-// Target EFFECTIVE HP & DMG multipliers (post-L2Hostility) + armor tuning
-const VYX_TIER_1 = { hp: 1.20, dmg: 1.12, armorMult: 1.05, armorFloor: 2, armorCap: 10 }
-const VYX_TIER_2 = { hp: 1.85, dmg: 1.45, armorMult: 1.18, armorFloor: 4, armorCap: 14 }
-const VYX_TIER_3 = { hp: 2.75, dmg: 1.80, armorMult: 1.25, armorFloor: 6, armorCap: 18 }
-const VYX_TIER_3_SPECIAL = { hp: 1.85, dmg: 1.45, armorMult: 1.15, armorFloor: 5, armorCap: 18 }
-const VYX_TIER_4 = { hp: 3.85, dmg: 2.15, armorMult: 1.32, armorFloor: 8, armorCap: 24 }
-const VYX_TIER_5 = { hp: 5.00, dmg: 2.55, armorMult: 1.40, armorFloor: 10, armorCap: 28 }
-const VYX_CHAOS_OVERRIDE = { hp: 2.50, dmg: 1.75, armorMult: 1.15, armorFloor: 10, armorCap: 28 }
+function vyxSetBossMod(attr, amt, op) {
+  if (Math.abs(amt) < 0.0001) {
+    attr['removeModifier(net.minecraft.resources.ResourceLocation)'](VYX_BOSS_MOD_ID)
+  } else {
+    attr.addOrReplacePermanentModifier(new VyxAttrMod(VYX_BOSS_MOD_ID, amt, op))
+  }
+}
 
-const VYX_BOSS_TIERS = {
-  // === TIER 1: Frontier & Early Overworld/Twilight/Aether Bosses ===
-  'mowziesmobs:ferrous_wroughtnaut': VYX_TIER_1,
-  'mowziesmobs:umvuthi': VYX_TIER_1,
-  'mobs_of_mythology:automaton': VYX_TIER_1,
-  'bosses_of_mass_destruction:void_blossom': VYX_TIER_1,
-  'block_factorys_bosses:pirate_captain': VYX_TIER_1,
-  'block_factorys_bosses:yeti': VYX_TIER_1,
-  'twilightforest:naga': VYX_TIER_1,
-  'twilightforest:lich': VYX_TIER_1,
-  'twilightforest:minoshroom': VYX_TIER_1,
-  'aether:slider': VYX_TIER_1,
-  'eternal_starlight:the_gatekeeper': VYX_TIER_1,
-  'legendary_monsters:cloud_golem': VYX_TIER_1,
-  'legendary_monsters:skeletosaurus': VYX_TIER_1,
-  'legendary_monsters:dune_sentinel': VYX_TIER_1,
+function vyxCountNearbySurvivalPlayers(entity) {
+  let level = entity.level
+  if (!level) return 0
+  let players = level.players
+  if (!players) return 0
+  let count = 0
+  let len = typeof players.size === 'function' ? players.size() : players.length
+  for (let i = 0; i < len; i++) {
+    let p = typeof players.get === 'function' ? players.get(i) : players[i]
+    if (!p || !p.isAlive() || p.isSpectator() || p.isCreative()) continue
+    if (p.distanceToSqr(entity) <= VYX_PARTY_RANGE_SQ) {
+      count++
+    }
+  }
+  return count
+}
 
-  // === TIER 2: Sky, Fire, Ocean & Mid-Game Bosses ===
-  'mowziesmobs:frostmaw': VYX_TIER_2,
-  'mowziesmobs:sculptor': VYX_TIER_2,
-  'aquamirae:captain_cornelia': VYX_TIER_2,
-  'aquamirae:maze_mother': VYX_TIER_2,
-  'bosses_of_mass_destruction:lich': VYX_TIER_2,
-  'block_factorys_bosses:sandworm': VYX_TIER_2,
-  'block_factorys_bosses:kraken': VYX_TIER_2,
-  'graveyard:lich': VYX_TIER_2,
-  'born_in_chaos_v1:lord_pumpkinhead': VYX_TIER_2,
-  'born_in_chaos_v1:krampus': VYX_TIER_2,
-  'twilightforest:knight_phantom': VYX_TIER_2,
-  'twilightforest:hydra': VYX_TIER_2,
-  'twilightforest:ur_ghast': VYX_TIER_2,
-  'twilightforest:alpha_yeti': VYX_TIER_2,
-  'twilightforest:snow_queen': VYX_TIER_2,
-  'aether:valkyrie_queen': VYX_TIER_2,
-  'aether:sun_spirit': VYX_TIER_2,
-  'deep_aether:eots_controller': VYX_TIER_2,
-  'legendary_monsters:frostbitten_golem': VYX_TIER_2,
-  'legendary_monsters:overgrown_colossus': VYX_TIER_2,
-  'legendary_monsters:ancient_guardian': VYX_TIER_2,
-  'legendary_monsters:posessed_paladin': VYX_TIER_2,
-  'legendary_monsters:warped_fungussus': VYX_TIER_2,
-  'cataclysm:netherite_monstrosity': VYX_TIER_2,
+// Tamed dragons are pets and dragon corpses are loot: neither gets boss stats, caps or party scaling.
+function vyxIsPetOrCorpse(entity) {
+  return !entity.isAlive() || vyxEchoIsExcluded(entity)
+}
 
-  // === TIER 3: Under-Realms, Starlight & Heavy Raid Bosses ===
-  'undergarden:forgotten_guardian': VYX_TIER_3,
-  'eternal_starlight:starlight_golem': VYX_TIER_3,
-  'eternal_starlight:lunar_monstrosity': VYX_TIER_3,
-  'eternal_starlight:permafrost': VYX_TIER_3,
-  'bosses_of_mass_destruction:gauntlet': VYX_TIER_3,
-  'block_factorys_bosses:underworld_knight': VYX_TIER_3,
-  'block_factorys_bosses:infernal_dragon': VYX_TIER_3,
-  'darkdoppelganger:dark_doppelganger': VYX_TIER_3,
-  'legendary_monsters:withered_abomination': VYX_TIER_3,
-  'legendary_monsters:lava_eater': VYX_TIER_3,
-  'legendary_monsters:shulker_mimic': VYX_TIER_3,
-  'cataclysm:ancient_remnant': VYX_TIER_3,
-  'cataclysm:maledictus': VYX_TIER_3,
-  'cataclysm:the_leviathan': VYX_TIER_3,
-  'cataclysm:scylla': VYX_TIER_3,
+// A dragon that was scaled while wild and tamed later goes back to its own stats.
+function vyxClearBossScaling(entity) {
+  let pdata = entity.persistentData
+  if (!pdata.getBoolean('vyx_boss_v2')) return
+  let ids = ['minecraft:generic.max_health', 'minecraft:generic.attack_damage', 'minecraft:generic.armor']
+  for (let i = 0; i < ids.length; i++) {
+    let attr = entity.getAttribute(ids[i])
+    if (attr) attr['removeModifier(net.minecraft.resources.ResourceLocation)'](VYX_BOSS_MOD_ID)
+  }
+  if (Number(entity.getHealth()) > Number(entity.getMaxHealth())) entity.setHealth(entity.getMaxHealth())
+  pdata.putDouble('vyx_overflow', 1.0)
+  pdata.putBoolean('vyx_party_locked', false)
+  pdata.putBoolean('vyx_boss_v2', false)
+}
 
-  // === TIER 3 SPECIAL: Pre-scaled / AI-overhauled Bosses ===
-  // Wither Reincarnated overhauls minecraft:wither AI/lifesteal; I&F Dragons already scale by Stage 1-5
-  'minecraft:wither': VYX_TIER_3_SPECIAL,
-  'iceandfire:fire_dragon': VYX_TIER_3_SPECIAL,
-  'iceandfire:ice_dragon': VYX_TIER_3_SPECIAL,
-  'iceandfire:lightning_dragon': VYX_TIER_3_SPECIAL,
+function vyxSchedulePartyResetCheck(entity) {
+  let server = entity.server
+  if (!server) return
+  server.scheduleInTicks(100, () => {
+    try {
+      if (!entity || !entity.isAlive() || entity.isRemoved()) return
+      let pdata = entity.persistentData
+      if (!pdata.getBoolean('vyx_party_locked')) return
 
-  // === TIER 4: Abyss, Void & Apex Calamities ===
-  'minecraft:warden': VYX_TIER_4,
-  'minecraft:ender_dragon': VYX_TIER_4,
-  'bosses_of_mass_destruction:obsidilith': VYX_TIER_4,
-  'cataclysm:the_harbinger': VYX_TIER_4,
-  'legendary_monsters:the_obliterator': VYX_TIER_4,
-  'legendary_monsters:endersent': VYX_TIER_4,
+      if (Number(entity.getHealth()) >= Number(entity.getMaxHealth()) - 0.5) {
+        if (vyxCountNearbySurvivalPlayers(entity) === 0) {
+          pdata.putBoolean('vyx_party_locked', false)
+          pdata.putDouble('vyx_party_mult', 1.0)
+          let baseOv = Number(pdata.getDouble('vyx_base_overflow'))
+          if (!baseOv || baseOv < 1.0) baseOv = 1.0
+          pdata.putDouble('vyx_overflow', baseOv)
+          return
+        }
+      }
+      vyxSchedulePartyResetCheck(entity)
+    } catch (e) {
+      vyxBossErr('partyResetCheck', e)
+    }
+  })
+}
 
-  // === TIER 5: Pinnacle, Space & Chaos Finale ===
-  'cataclysm:ignis': VYX_TIER_5,
-  'cataclysm:ender_guardian': VYX_TIER_5,
-  'stellaris:cheese_boss': VYX_TIER_5,
-  'draconicevolution:draconic_guardian': VYX_CHAOS_OVERRIDE,
+function vyxApplyBossScaling(entity, preserveHpRatio) {
+  let pdata = entity.persistentData
+  // Legacy bosses from the old base-inflating script are left untouched.
+  if (pdata.getBoolean('vyx_scaled') && !pdata.getBoolean('vyx_boss_v2')) return false
+
+  let target = global.vyxGetBossTarget(String(entity.type))
+  if (!target) return false
+
+  let prevMax = Number(entity.getMaxHealth())
+  let prevHp = Number(entity.getHealth())
+  let hpRatio = prevMax > 0 ? Math.min(1.0, Math.max(0.0, prevHp / prevMax)) : 1.0
+
+  // 1. Max Health (closed-loop against live L2Hostility modifiers; overflow above 1024)
+  let hpAttr = entity.getAttribute('minecraft:generic.max_health')
+  if (hpAttr) {
+    let info = vyxInspectAttr(hpAttr)
+    if (info.stockVal > 0 && info.withL2Val > 0) {
+      let wantedHp = info.stockVal * target.hp
+      let desiredAttrHp = Math.min(1024.0, wantedHp)
+      let baseOverflow = wantedHp > 1024.0 ? (wantedHp / 1024.0) : 1.0
+      let modAmt = Math.max(-0.95, (desiredAttrHp / info.withL2Val) - 1.0)
+      vyxSetBossMod(hpAttr, modAmt, VyxAttrOp.ADD_MULTIPLIED_TOTAL)
+
+      pdata.putDouble('vyx_base_overflow', baseOverflow)
+      let partyMult = pdata.getBoolean('vyx_party_locked')
+        ? Math.max(1.0, Number(pdata.getDouble('vyx_party_mult')) || 1.0)
+        : 1.0
+      pdata.putDouble('vyx_overflow', baseOverflow * partyMult)
+    }
+  }
+
+  // 2. Attack Damage (closed-loop against live L2Hostility modifiers)
+  let dmgAttr = entity.getAttribute('minecraft:generic.attack_damage')
+  if (dmgAttr) {
+    let dInfo = vyxInspectAttr(dmgAttr)
+    if (dInfo.stockVal > 0 && dInfo.withL2Val > 0) {
+      let wantedDmg = dInfo.stockVal * target.dmg
+      let dModAmt = Math.max(-0.95, (wantedDmg / dInfo.withL2Val) - 1.0)
+      vyxSetBossMod(dmgAttr, dModAmt, VyxAttrOp.ADD_MULTIPLIED_TOTAL)
+    }
+  }
+
+  // 3. Armor (additive only — never reduces a boss's stock armor)
+  let armorAttr = entity.getAttribute('minecraft:generic.armor')
+  if (armorAttr && target.armorAdd > 0) {
+    vyxSetBossMod(armorAttr, target.armorAdd, VyxAttrOp.ADD_VALUE)
+  }
+
+  let newMax = Number(entity.getMaxHealth())
+  if (newMax > 0) {
+    if (preserveHpRatio) {
+      let restored = Math.min(newMax, Math.max(1.0, newMax * hpRatio))
+      entity.setHealth(restored)
+      pdata.putDouble('vyx_expected_hp', restored)
+    } else {
+      entity.setHealth(newMax)
+      pdata.putDouble('vyx_expected_hp', newMax)
+    }
+  }
+
+  pdata.putBoolean('vyx_boss_v2', true)
+  return true
+}
+
+// Register party-lock hook called inside the single beforeHurt pipeline in vyx_damage_unification.js.
+// Only a real fighter locks it in: a mob, lava or a creative player must not fix a boss at solo strength.
+global.vyxCombatHooks.partyLock = function (target, source, attacker) {
+  try {
+    if (!attacker || attacker.isCreative() || attacker.isSpectator()) return
+    let pdata = target.persistentData
+    if (pdata.getBoolean('vyx_scaled') && !pdata.getBoolean('vyx_boss_v2')) return
+    if (pdata.getBoolean('vyx_party_locked')) return
+
+    let count = Math.max(1, vyxCountNearbySurvivalPlayers(target))
+    let partyMult = global.vyxPartyFactor(count)
+    pdata.putDouble('vyx_party_mult', partyMult)
+    pdata.putBoolean('vyx_party_locked', true)
+
+    let baseOv = Number(pdata.getDouble('vyx_base_overflow'))
+    if (!baseOv || baseOv < 1.0) baseOv = 1.0
+    pdata.putDouble('vyx_overflow', baseOv * partyMult)
+
+    vyxSchedulePartyResetCheck(target)
+  } catch (e) {
+    vyxBossErr('partyLock', e)
+  }
 }
 
 EntityEvents.spawned(event => {
   try {
     let entity = event.entity
     if (!entity || !entity.isLiving()) return
+    let level = event.level
+    if (!level || level.isClientSide()) return
 
     let entityId = String(entity.type)
-    let cfg = VYX_BOSS_TIERS[entityId]
-    if (!cfg) return
+    if (!global.VYX_BOSSES || !global.VYX_BOSSES[entityId]) return
+    if (vyxIsPetOrCorpse(entity)) {
+      if (entity.isAlive()) vyxClearBossScaling(entity)
+      return
+    }
 
     let pdata = entity.persistentData
-    if (pdata.getBoolean('vyx_scaled')) return
+    if (pdata.getBoolean('vyx_scaled') && !pdata.getBoolean('vyx_boss_v2')) return
 
-    let dimId = ''
-    try { dimId = String(event.level.dimension) } catch (e) {}
-    let dimBase = VYX_L2_DIM_BASE[dimId] || 0
-    let entL2 = VYX_L2_ENTITY_CFG[entityId]
-    let expectedLv = dimBase + (entL2 ? entL2.base : 0)
-    let l2HpScale = entL2 ? entL2.hpScale : 1.0
-    let l2AtkScale = entL2 ? entL2.atkScale : 1.0
+    let alreadyScaled = pdata.getBoolean('vyx_boss_v2')
+    if (!vyxApplyBossScaling(entity, alreadyScaled)) return
 
-    let expectedL2Hp = 1.0 + expectedLv * VYX_L2_HP_FACTOR * l2HpScale
-    let expectedL2Dmg = 1.0 + expectedLv * VYX_L2_DMG_FACTOR * l2AtkScale
-
-    // Compensate base multipliers so (baseMult * L2Hostility) hits our exact tier target
-    let appliedHpMult = Math.max(1.0, cfg.hp / expectedL2Hp)
-    let appliedDmgMult = Math.max(1.0, cfg.dmg / expectedL2Dmg)
-
-    let hpAttr = entity.getAttribute('minecraft:generic.max_health')
-    if (hpAttr && appliedHpMult > 1.001) {
-      hpAttr.setBaseValue(Math.round(hpAttr.baseValue * appliedHpMult))
+    if (pdata.getBoolean('vyx_party_locked')) {
+      vyxSchedulePartyResetCheck(entity)
     }
 
-    let dmgAttr = entity.getAttribute('minecraft:generic.attack_damage')
-    if (dmgAttr && appliedDmgMult > 1.001) {
-      dmgAttr.setBaseValue(Math.round(dmgAttr.baseValue * appliedDmgMult * 10.0) / 10.0)
+    // Re-check a few times while undamaged so L2Hostility and dragon stage setup are compensated.
+    let server = entity.server
+    if (server && (!alreadyScaled || Number(entity.getHealth()) >= Number(entity.getMaxHealth()) - 0.5)) {
+      for (let i = 0; i < VYX_RECHECK_TICKS.length; i++) {
+        let delay = VYX_RECHECK_TICKS[i]
+        server.scheduleInTicks(delay, () => {
+          try {
+            if (!entity || entity.isRemoved() || vyxIsPetOrCorpse(entity)) return
+            let expectedHp = Number(entity.persistentData.getDouble('vyx_expected_hp'))
+            let curMax = Number(entity.getMaxHealth())
+            let undamagedFloor = expectedHp > 0 ? Math.min(expectedHp, curMax) : curMax
+            if (Number(entity.getHealth()) < undamagedFloor - 0.5) return
+            vyxApplyBossScaling(entity, false)
+          } catch (e) {
+            vyxBossErr('recheck', e)
+          }
+        })
+      }
     }
-
-    let armorAttr = entity.getAttribute('minecraft:generic.armor')
-    if (armorAttr) {
-      let baseArmor = armorAttr.baseValue
-      let nextArmor = baseArmor > 0
-        ? Math.min(baseArmor * cfg.armorMult, cfg.armorCap)
-        : cfg.armorFloor
-      armorAttr.setBaseValue(nextArmor)
-    }
-
-    entity.setHealth(entity.getMaxHealth())
-    pdata.putBoolean('vyx_scaled', true)
   } catch (e) {
-    // Never interrupt entity spawning
+    vyxBossErr('spawned', e)
   }
 })

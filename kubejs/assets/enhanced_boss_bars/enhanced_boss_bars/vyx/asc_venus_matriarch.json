@@ -1,0 +1,20 @@
+{
+  "author": "Vyx",
+  "key": "bossbar.vyx.venus_matriarch",
+  "type": "translation",
+  "mod_id": "kubejs",
+  "health_background_texture": "vyx:textures/gui/bossbar/bar_yellow_bg.png",
+  "health_color_texture": "vyx:textures/gui/bossbar/bar_yellow_fg.png",
+  "overlay_texture": "vyx:textures/gui/bossbar/asc_venus_matriarch.png",
+  "second_phase_health_background_texture": "vyx:textures/gui/bossbar/bar_green_bg.png",
+  "second_phase_health_color_texture": "vyx:textures/gui/bossbar/bar_green_fg.png",
+  "second_phase_overlay_texture": "vyx:textures/gui/bossbar/asc_venus_matriarch_p2.png",
+  "health_bar_width": 182,
+  "health_bar_height": 5,
+  "health_offset_y": 14,
+  "overlay_width": 224,
+  "overlay_height": 41,
+  "second_phase_overlay_width": 224,
+  "second_phase_overlay_height": 41,
+  "threshold_phase": 0.5
+}

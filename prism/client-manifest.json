@@ -1856,6 +1856,12 @@
       "size": 3540
     },
     {
+      "path": "config/block_factorys_bosses-client.toml",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/block_factorys_bosses-client.toml",
+      "sha256": "1fa50341ca45d4b00d141c9796e4ff6253854326b475660a5ef2253eec78cb0d",
+      "size": 2597
+    },
+    {
       "path": "config/block_factorys_bosses-server.toml",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/block_factorys_bosses-server.toml",
       "sha256": "13e4f5e8b3cfe8cef1239227f9e792bc2f344c051d40f68e7e6e39cf8f6bae7a",
@@ -1892,10 +1898,16 @@
       "size": 626
     },
     {
+      "path": "config/defaultoptions/keybindings.txt",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/defaultoptions/keybindings.txt",
+      "sha256": "6b1c33d64bb6d043c76391c4aa357cb41017eb213c0e813678dd16975c820ed4",
+      "size": 6169
+    },
+    {
       "path": "config/defaultoptions/options.txt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/defaultoptions/options.txt",
-      "sha256": "11d3a8066464f54acfc8b66729b802a16e8365b75c0660f1f93242c2afc61831",
-      "size": 407
+      "sha256": "ffa13b1135c51438878981856649ca1934e0de3b5bd8a23e24465c16485b06b6",
+      "size": 578
     },
     {
       "path": "config/eccentrictome-common.toml",
@@ -1996,164 +2008,182 @@
     {
       "path": "config/ftbquests/quests/chapters/00_main_campaign.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/00_main_campaign.snbt",
-      "sha256": "f850377d8381f9345772fed032133cc5bf503436b191db04f4de41a0e82484d0",
-      "size": 103378
+      "sha256": "fea5bdff8f07a756b0b26810cf82b70575ed9460d5e8e9dfa2f8f7f66dda107f",
+      "size": 103800
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_ae2_storage_processing.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_ae2_storage_processing.snbt",
-      "sha256": "a662dfbcdf5e3fe6a0cebec8b9ad3cb7391c2e713dc7256863f47668b526f47e",
-      "size": 32340
+      "sha256": "509077a2ddad6f251f4b472bd433f6f4919c659e70139449f6172d7430021e14",
+      "size": 32341
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_apotheosis_mastery.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_apotheosis_mastery.snbt",
-      "sha256": "f39dbccd2d8a95ac880aa049be381457ad16af46bb761eb353b083af7d498efb",
+      "sha256": "1f005a110b7868809f7841b0f28fb2d790deee0bfa46f3eb00be9b7fa762fe72",
       "size": 27731
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_ars_nouveau.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_ars_nouveau.snbt",
-      "sha256": "cca115139a10b7d4db34d349a44760e2990b682d5296423457f61e29f564497b",
+      "sha256": "9c55ebfd7a1845b16f42678fe9bf200d17523a680e9b26401788f351844dc14e",
       "size": 34837
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_arsenal_combat.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_arsenal_combat.snbt",
-      "sha256": "e34245d5f832698dfda9550c967c9a2d8d874bc9c66f1495f44a297732cc2507",
+      "sha256": "72b9941757fb4b7b364123d210ed22d94e0f37a09ec7d8e3e91d78ee1fc64396",
       "size": 30971
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/guide_ascendants.snbt",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_ascendants.snbt",
+      "sha256": "bb974f7004267efe5ca6259c7f61e8f55cddb1dfd74bb6000ad5aff551df5559",
+      "size": 22471
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/guide_combat_mastery.snbt",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_combat_mastery.snbt",
+      "sha256": "db5b0c6663f568db13caa730d6996ea2c3dd8ab1db00fc0a34eca1ae60b18abc",
+      "size": 11578
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_create_production.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_create_production.snbt",
-      "sha256": "6101b18bc901917ef4bc6e3d2be55a6741b0a74898f2d7b8e0b1cd23f3213988",
-      "size": 32686
+      "sha256": "2dd7ca1d04483eb8b2733201c1c3ebb59f3125bb2147aad6a977c4d2be2cff34",
+      "size": 32687
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_crossmod_bridges.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_crossmod_bridges.snbt",
-      "sha256": "148ec8450c458c305c9136afc66901d0b1faadeecd032c1deb962acad484af3d",
-      "size": 38481
+      "sha256": "bee2cd6caa3cad0e3a8128af67bf46f336ba9c782962f560873bf226f022304b",
+      "size": 38467
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_dragons_mythos.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_dragons_mythos.snbt",
-      "sha256": "11895db29511f733d4b6d675209995a186a3ce63fb498e8ae0fb8b352990f28b",
-      "size": 35608
+      "sha256": "b8aa518a827dbc70d7cf8e67c31cade447c94d6652dc935566f0cf2539e75eb8",
+      "size": 35579
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_enchanting.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_enchanting.snbt",
-      "sha256": "bd80df30434fd74a8162c40bbb246132203797ead31c630bdf0aabd313095dc5",
+      "sha256": "2b349e9986598e561afb20c0ead9ca2ae9181ff6594534ca1d7ac7a1f5351bb1",
       "size": 29798
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_fusion.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_fusion.snbt",
-      "sha256": "1a11c7cf2b36c8fd867696bde4795236ff10060ca0eda83efb36685386602c4f",
+      "sha256": "dbd133053745c678f6692ce6a4494db20f78c4b872b03c5d6cbdf484681342e6",
       "size": 46077
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_hnn_transport.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hnn_transport.snbt",
-      "sha256": "a8edfeef667f6dac59010e96b4f7e4b19192cd9c36d22ef803a289b650a85530",
+      "sha256": "ad0c85e6174152355c0d477a7b61cfad9d270d8f8456c3e5efa95f89b403bdec",
       "size": 29070
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_irons_spellbooks.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_irons_spellbooks.snbt",
-      "sha256": "b039357b49adf336a65beb6df58743b3f94d50fbef139e5808eb73bc5c20499d",
-      "size": 39203
+      "sha256": "3507a7c4862a12bc7bdd28b385ad2ec8de3f2aff75db266aef0d912e60bed8eb",
+      "size": 39055
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_malum_evilcraft.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_malum_evilcraft.snbt",
-      "sha256": "47bf618df5ba77d6831c7648ecb02d94451545eda49e634619b7c567c376b1af",
+      "sha256": "6963284d32ba63beb2a41dc5173c3c9b254328b496bc9a5635c88475fc2635b0",
       "size": 30357
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_mekanism_atomic.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_mekanism_atomic.snbt",
-      "sha256": "93879865bc48e21cb87901a81c674049c7c87154104b8f8421c161b0d721af2d",
+      "sha256": "d4fbf06dd7d069eaa8f2c8065c246133104524d1c56b44092d8b2ff99eb41d01",
       "size": 44446
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_minecolonies_frontier.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_minecolonies_frontier.snbt",
-      "sha256": "17d97ca50e327fd906679f2b01c0383dd9b41933cd3f44f13bdc2256dd6108d7",
+      "sha256": "457a332bd7c20c77734fb05eb3ddf77845c139a1b54f3599abfc6c6905329e35",
       "size": 35880
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_neovitae_sanguine.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_neovitae_sanguine.snbt",
-      "sha256": "ba785e9e2b287ecd3d7a214eb994b5cec1353ea14a08dc93e6f575e2be6a7b6b",
+      "sha256": "37f11bed3441fa3fea8dd7f2b2cf87862c52a37cdfde3cb93fb60693d68f0d1e",
       "size": 37132
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_occultism.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_occultism.snbt",
-      "sha256": "5d2a5f6328d8c573455e4ba87eb906ecef8d9ccdec07c2ed32ee8b13e462e977",
+      "sha256": "b6a4f58dff6798105dc77b6f13f8fb284f4659733a9e5350178f8eb572c3ad19",
       "size": 25930
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_powah_oritech_power.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_powah_oritech_power.snbt",
-      "sha256": "a1a428345e3add36c007bce035a439051a3a899bc80310b3a35dd2a97f1ecc89",
+      "sha256": "6d86c7060c0d336b21e59d43f995c3257282cb1aa1a6b54ada718847b36b7d74",
       "size": 32348
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_realms_t2.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_realms_t2.snbt",
-      "sha256": "4b8d0954c48895b18831531b607bf9d74102b8a9dc986e1ca4c702a37481ab69",
+      "sha256": "373472bf6ad3e7f198fff05cd47417bcb6b944c5b65fa8b8ac2e002f7cddfa18",
       "size": 27648
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_realms_t3.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_realms_t3.snbt",
-      "sha256": "f0f746d6383221e98461467626e5f50636032c75ff7365e9a3ef66db1762e82b",
+      "sha256": "5e82c5b67b0a00475a96a6772f0b78e2cea5748310297f0d772e2c9750aace97",
       "size": 26743
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_realms_t4.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_realms_t4.snbt",
-      "sha256": "7aa0233fc8d77c2b3032eb7741d952aeefc5a5a312f71746b24008976b4307fe",
+      "sha256": "ad9407876faf6fa8ab7e6af313c7a0b6c62e1ba313bcd5d1416ddc4ad033385f",
       "size": 29704
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_relics_artifacts.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_relics_artifacts.snbt",
-      "sha256": "fffca9d7db269ca30f8e04aa64ca63cbf02e63d20b0a326bb5685ca4eddce3f0",
+      "sha256": "ea45488a6e51d362ff3f232c76310d7de110dae2be840769f0c16f780a544e22",
       "size": 33741
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_rpg_adventure.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_rpg_adventure.snbt",
-      "sha256": "3ddc5f2b80560c8d830e4da9d3dbf5d28740d7ab2cbabed09802ec017770f4d1",
+      "sha256": "85be9f3b41c4149119a0270aec08c4ffb455ab99a82280c2e6b9b0c42b84c4c3",
       "size": 25495
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_silent_gear_forging.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_silent_gear_forging.snbt",
-      "sha256": "d891a1cb25ecea29852382b5b384b4ca97c3a3d14938bfea89a8f1cd4acec02e",
-      "size": 46215
+      "sha256": "528f201a2997d508ae3e7f470916b32c027dfbf82d30515692c505b3ce65c497",
+      "size": 46171
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_stellaris.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_stellaris.snbt",
-      "sha256": "957b625ad9d1a53ceb7001bfd403ed8d31f8c5caa1679a76a5364a2df2d420f1",
-      "size": 40866
+      "sha256": "d420060ed32d56305c5d48a3ed5dc2625ec91175d9f34186e6579c93356e720b",
+      "size": 40860
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_thaumaturge_arcanus.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_thaumaturge_arcanus.snbt",
-      "sha256": "7162a8901b2e5c4b8da8bf486eb2572ff19660edb8ceda20ef81cb6cfd1a6fbb",
-      "size": 31738
+      "sha256": "a3480c587a010a036832f97336384c76c60691cc5f9970ce38d85674b5aafaf7",
+      "size": 31745
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_tombstone_necromancy.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_tombstone_necromancy.snbt",
-      "sha256": "0036b7f9dc788fb14202d0361616789e5cbc81511696ceff41766794d36bc787",
-      "size": 31540
+      "sha256": "08c92fcbe1592bf3e1c3e47c8e20b5f6fae36ddaf1fd175f69b20d73d6c8ec04",
+      "size": 31514
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/guide_wild_hunts.snbt",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_wild_hunts.snbt",
+      "sha256": "42849f78042d3c84282267a9e12d7af4ce6533ef7e063033cd282919f53a4ba6",
+      "size": 30585
     },
     {
       "path": "config/ftbquests/quests/data.snbt",
@@ -2164,8 +2194,8 @@
     {
       "path": "config/ftbquests/quests/lang/en_us.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/lang/en_us.snbt",
-      "sha256": "6cdc7bd1c1b19be7d8736bd142f1c8807ddecab9a37303e18c52704df4181375",
-      "size": 874634
+      "sha256": "8257d6e28a13f929c430bbb481cb1ddb0b912eb1a8b62482df120db046314ca8",
+      "size": 924706
     },
     {
       "path": "config/iceandfire/iaf-client.json",
@@ -2392,8 +2422,8 @@
     {
       "path": "config/jade/jade.json",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/jade/jade.json",
-      "sha256": "7dd7ba057c934293795acca3324f5d7f9db2cc59171e73fda0e2fc1298c02d1e",
-      "size": 1092
+      "sha256": "c751c618be984bbeaf7e11c5d247d13fa8274663f18e2e85d808c96518c4dd79",
+      "size": 1093
     },
     {
       "path": "config/jade/plugins.json",
@@ -4394,6 +4424,438 @@
       "size": 57
     },
     {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/amethyst_crab.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/amethyst_crab.json",
+      "sha256": "7cd87062f822bf95e1b815d5cbbafc601d14e7aafd390caba16955de251392f0",
+      "size": 462
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/ancient_guardian.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/ancient_guardian.json",
+      "sha256": "485b6123dcf5c9fc243e256d836583779ec934193e702332c6288e50da3994aa",
+      "size": 482
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/aptrgangr.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/aptrgangr.json",
+      "sha256": "0e26a29718d639086447126ad8dc9481b620e3a9cf3a1e454d256df4c2873464",
+      "size": 450
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/asc_briar_king.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/asc_briar_king.json",
+      "sha256": "72a1dfbcc854cdd74933bf2765d27cc2dc907ff9a8cdf824769197a7f7fc0897",
+      "size": 798
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/asc_cinderlord.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/asc_cinderlord.json",
+      "sha256": "c79685ceb193cf6e7f6623c5605873650bdb04a4d282a6587f8e14a691f46c05",
+      "size": 796
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/asc_convergence.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/asc_convergence.json",
+      "sha256": "d0e28636fad096d6d87de03936c8751724ae22745a1829b4865ce56c173ea485",
+      "size": 805
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/asc_drowned_regent.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/asc_drowned_regent.json",
+      "sha256": "7c7a1e46d68a17b29e2049c1df933373db7552669908f57602d83497b66d2a38",
+      "size": 812
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/asc_fallen_constellation.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/asc_fallen_constellation.json",
+      "sha256": "401b725346f39fdc40d6437e03873d88adf85885177673f7a805da2780dda9d0",
+      "size": 832
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/asc_hollow_choir.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/asc_hollow_choir.json",
+      "sha256": "618276bc8b476fab1218ce44bc8694b306dec5c1909b21b811b0d591f15f0049",
+      "size": 806
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/asc_jupiter_storm.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/asc_jupiter_storm.json",
+      "sha256": "6ceaa6cba0d67e5510c24914cd04b1b48a37ef449188fad77906bfb974e6870b",
+      "size": 811
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/asc_mars_broodmother.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/asc_mars_broodmother.json",
+      "sha256": "e5a85544d96e1a4b644f817063d57b5c3c25247f3561eb4e6466e79ab7d7284a",
+      "size": 814
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/asc_mercury_courier.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/asc_mercury_courier.json",
+      "sha256": "85c02464287cbf0648dfc0fff0f90cc161159ad86ffab8b4ac0aa3e6867c5599",
+      "size": 819
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/asc_outer_warden.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/asc_outer_warden.json",
+      "sha256": "442dde099719f88d92b3ab29a76e43829227d17d22b4a9d237d925eaf63ef46a",
+      "size": 808
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/asc_rotking.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/asc_rotking.json",
+      "sha256": "3b260be74e84c9321dd7346210dd1731397e080e94a989575719cc09025f54fa",
+      "size": 795
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/asc_sanguine_sovereign.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/asc_sanguine_sovereign.json",
+      "sha256": "62eb03534a73789907d13959d6a82d7e85642a22432c4708b3e4441ae8f7e8a0",
+      "size": 824
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/asc_tempest_wyrm.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/asc_tempest_wyrm.json",
+      "sha256": "f7285f5720f8e513963d329c095d12c3adec4da76fa7d848c56eb3072e6dc7c6",
+      "size": 806
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/asc_venus_matriarch.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/asc_venus_matriarch.json",
+      "sha256": "abaaad03713d14f9732e70fce94bc0cf7a52081c0536ee5b55320b7f28d11557",
+      "size": 819
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/asc_void_herald.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/asc_void_herald.json",
+      "sha256": "5c807ec4b9ede337ed075f4a0fb10b59c846c1c85377507c712e4f9ae5815250",
+      "size": 805
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/automaton.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/automaton.json",
+      "sha256": "9c0d1f1590347693930fc90d17509c15760c2b5e9d943735d468329474b6a9ee",
+      "size": 470
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/basilisk.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/basilisk.json",
+      "sha256": "38228c02ba519965a42f525e28982bf7137d12366d52569d34228f9f6e099ce8",
+      "size": 466
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/cheese_boss.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/cheese_boss.json",
+      "sha256": "4616383087eebac283eba2985e76aa0409afea3d3c4a5a9c6ec7bddcecddb4d3",
+      "size": 456
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/clawdian.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/clawdian.json",
+      "sha256": "ccb7de47aa40faa88e79165cebb340cd66c1a9e467cbdc340f8313cb17c199a2",
+      "size": 448
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/coralssus.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/coralssus.json",
+      "sha256": "e053519dbffa9f7172285d153244d273086286eb3ab8175e6d8331f1e60eb535",
+      "size": 450
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/cruncher.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/cruncher.json",
+      "sha256": "c535567883e1d10d110220a0a2755542302b1b368638f43c23e37b8cdb6398ed",
+      "size": 441
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/cultist_leader.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/cultist_leader.json",
+      "sha256": "503cbbf08c350244dab926b090251e4400666a65b050108f687c7e988c3187df",
+      "size": 462
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/cultist_portal_greater.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/cultist_portal_greater.json",
+      "sha256": "c4b3478617d32c87a51e94a4649624e4f8a2dbaa49e041741430835c5fb64237",
+      "size": 478
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/cyclops.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/cyclops.json",
+      "sha256": "794db74a6654453b959515898e6a20a237d6f656f1aea68afef4a21a4fc2e098",
+      "size": 452
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/daemonium_doloris.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/daemonium_doloris.json",
+      "sha256": "eac650a2f407c8feaa9cb9a801ecc060d20c62c1d8891b811851aea741c0c570",
+      "size": 462
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/daemonium_doloris_foreman.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/daemonium_doloris_foreman.json",
+      "sha256": "53ce21c587bee9e0179283d9b8a581a00ad7378c388d28b4b32b0437b9df9da8",
+      "size": 478
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/dune_sentinel.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/dune_sentinel.json",
+      "sha256": "6e92b9dd764b9d4281653a12e126ef67e3e8a2bf4f9344e7bdfbc19aedcf58a8",
+      "size": 480
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/eldritch_golem.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/eldritch_golem.json",
+      "sha256": "2d5941851b45dd89137a056a86d0adc4b1c03d4d83fef14550f93c5fb276f0c3",
+      "size": 468
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/eldritch_hierophant.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/eldritch_hierophant.json",
+      "sha256": "b8905d3a52e2d7e137347c5d17864e67a2c05a673921b86e8f4653c5e4810b4b",
+      "size": 478
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/eldritch_warden.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/eldritch_warden.json",
+      "sha256": "d9ab86ce6b945ce47265f8c5af49a91aed85614104b4aecace3638cb9faa3e71",
+      "size": 470
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/ender_golem.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/ender_golem.json",
+      "sha256": "d64bcb0af9821bb18adb36007c273d948f70def0f17d349acfb5786c8c0081d5",
+      "size": 458
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/endersent.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/endersent.json",
+      "sha256": "5b40ec7ce21e797e1bc095284ae88da49bc1bc79845e452e1a7451deeae7709a",
+      "size": 472
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/eots_controller.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/eots_controller.json",
+      "sha256": "253d27b181ba552d778ac1f35127a900a32dfc231157315f8e58595d9cdfbede",
+      "size": 445
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/fire_dragon.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/fire_dragon.json",
+      "sha256": "462627887320a6a699ce4f4fee06ffc54ed61929e560f316ecd1c86aa4df9e46",
+      "size": 456
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/forgotten_guardian.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/forgotten_guardian.json",
+      "sha256": "ebf0497ef403ebdf4acd8e34a3ed5ca1ff64e58adcb0eb488237259279805979",
+      "size": 474
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/frostbitten_golem.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/frostbitten_golem.json",
+      "sha256": "a576bba78c41e957a4f3c58080214da1d14b2507e06b364f1bc1e5adc551b29d",
+      "size": 484
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/gorgon.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/gorgon.json",
+      "sha256": "2653f5f5ac72d9a071a61afcf19751ea3a587401792ad1906af66a92f8b893e5",
+      "size": 448
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/graveyard_lich.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/graveyard_lich.json",
+      "sha256": "4bd6a6162b13017a58a6f1568a67222fdd16d2e4e398add0a2874f2812479161",
+      "size": 452
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/iaf_hydra.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/iaf_hydra.json",
+      "sha256": "6ec4c719e08ed9839f689c8fbd570558114fec23c59e2a83136257f17ef23d36",
+      "size": 450
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/ice_dragon.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/ice_dragon.json",
+      "sha256": "6e83c720f71999842c13802f6c362ca920b93700219f62fa7a4a2a957985d93b",
+      "size": 454
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/invoker.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/invoker.json",
+      "sha256": "f0d159a001a195f917e68b197f6dcaf50060a4c912a210467d2f3cd80c935cad",
+      "size": 462
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/kobolediator.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/kobolediator.json",
+      "sha256": "9354257c83c4d51f23680f9b190dfe30eca6acc7d384a91a778c1f165735fc16",
+      "size": 460
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/krampus.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/krampus.json",
+      "sha256": "de4432c5576b0d0edb8e1186c3cdfe56aa034dfd9e9e2092f0e06b29226176e8",
+      "size": 458
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/lava_eater.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/lava_eater.json",
+      "sha256": "e3d12b10d5ce2c821fa28df564afc8d94e07f74ddd96cd3a0bae1e844a9b8eeb",
+      "size": 470
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/lightning_dragon.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/lightning_dragon.json",
+      "sha256": "1c79c94a7bbbed030c7e6392f0fc860ebed71430e0bb19aa107c4ad7db7d8a59",
+      "size": 470
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/lord_pumpkinhead.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/lord_pumpkinhead.json",
+      "sha256": "622ffdbba5a055a5b4c8fa210f7f0ff12e34e106b2c5ff0c8ac3af8fbb2111ce",
+      "size": 480
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/marid_unbound.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/marid_unbound.json",
+      "sha256": "7a84ce18eb08e9761f3986f805482d77161ed057b4514d6d7d6de843e867663b",
+      "size": 458
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/maze_mother.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/maze_mother.json",
+      "sha256": "9c80f2294bcd4e52ef59aa3adca2c4e668201c19d37fecdebd7cadc8ddcffa5a",
+      "size": 454
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/missioner.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/missioner.json",
+      "sha256": "69b041c2d7e1405cc9e7f767518491c16e1989aba2fb0e31fc962266152624f4",
+      "size": 468
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/mother_spider.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/mother_spider.json",
+      "sha256": "39dc16b4ea60289779906e01d0d497afc2795655c31ab15453a825dfc8bc193b",
+      "size": 470
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/mutant_creeper.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/mutant_creeper.json",
+      "sha256": "84ea71254cd107c76f2dcc44871f4be8f57c613ed843b910a84c64c3167d1fd2",
+      "size": 472
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/mutant_enderman.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/mutant_enderman.json",
+      "sha256": "b418efdc16e55db49577bb5ad792bfa09e47dfe29b3cf763c1cc526a5105ebde",
+      "size": 476
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/mutant_skeleton.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/mutant_skeleton.json",
+      "sha256": "67e4b9328f9d5266de5a9b4df668d6464ddf8ad224a1851395150575e25cc0c2",
+      "size": 474
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/mutant_zombie.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/mutant_zombie.json",
+      "sha256": "b7f0690f87b574dda54cfbecb433e45627a4d0a8004ae1e6c3a8513dfad3593e",
+      "size": 470
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/overgrown_colossus.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/overgrown_colossus.json",
+      "sha256": "0b3a209bd6fbf1dd5699d35b963908c2156b6ecf3d12655561c7a39be78a4343",
+      "size": 488
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/permafrost.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/permafrost.json",
+      "sha256": "064b55370be3d3aa996134f974438829343810fb169fb7743ac2b9cd46b1464d",
+      "size": 468
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/pirate_captain.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/pirate_captain.json",
+      "sha256": "ba26b23d9b189de2fe025c6e0178096d46e53242b23025cb9654b69118f4e978",
+      "size": 482
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/possessed_warden.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/possessed_warden.json",
+      "sha256": "1216a6abfce3183238e91ae25ea26e6dc16748f08ac2a53d443e2697d26afe10",
+      "size": 464
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/shulker_mimic.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/shulker_mimic.json",
+      "sha256": "1013a66c51e5e1f488bf1b47cd25f247fcad72b91297ec84c9855f996d264f71",
+      "size": 476
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/sir_pumpkinhead.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/sir_pumpkinhead.json",
+      "sha256": "4288500e85bb8885725c2f88d56af5823976c6fa35db3f654f866e8152d61c68",
+      "size": 480
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/skeletosaurus.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/skeletosaurus.json",
+      "sha256": "c7db441c7f13930f324784c92ad623b34f17788ba93786651d4ac98fff4af115",
+      "size": 478
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/stalker.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/stalker.json",
+      "sha256": "4ce982afeefc7edde92139577af4c212f764f038d63f6711f82defb1b7f09fa2",
+      "size": 452
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/taintacle_giant.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/taintacle_giant.json",
+      "sha256": "1ee59a35d7c53a255f7c50dcc49d90d4e8a344090a0ee1225c460eee0ad1cf9a",
+      "size": 470
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/the_prowler.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/the_prowler.json",
+      "sha256": "d5af46ac9d4ceee7c89134bd0f809a0400f7d81ae69ba7358d251d5ebcce1069",
+      "size": 452
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/wadjet.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/wadjet.json",
+      "sha256": "4df1b889416f9b5bf1dde31d3cf742fd8d53745ca9e804edbcce3d8682c046f4",
+      "size": 448
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/warped_fungussus.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/warped_fungussus.json",
+      "sha256": "81fe36a5d0143856d59ec12e8ca5e91553217055acd98ab10e54b6bdc55b35f7",
+      "size": 482
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/wilden_boss.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/wilden_boss.json",
+      "sha256": "89952b91351c4789ce9d0e3de95f665a11b3643ba78f679476b67683b0a305a3",
+      "size": 462
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/wildfire.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/wildfire.json",
+      "sha256": "9aaed8d414e17de6b783c21694ad632c3408b35ce479e0475dc4e66f3f0c0645",
+      "size": 458
+    },
+    {
+      "path": "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/withered_abomination.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/withered_abomination.json",
+      "sha256": "b1cddb508024e81aaa44d611978147bdc71c2ba3b3cae0c03da051a27cd4b14f",
+      "size": 494
+    },
+    {
       "path": "kubejs/assets/malum/lang/en_us.json",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/malum/lang/en_us.json",
       "sha256": "4945c8b3567b56656ba33228c42b2dd034ae526fb961dfc811ac7d1f1d3b8723",
@@ -4464,6 +4926,834 @@
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/species/lang/en_us.json",
       "sha256": "9b3eee9688742dbea513606feb21a246035e4ef2bfede01c230f7699762b53e6",
       "size": 58
+    },
+    {
+      "path": "kubejs/assets/vyx/lang/en_us.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/lang/en_us.json",
+      "sha256": "715f05d15922ae8f9f2d6b740a80cb0aa78a1093ddad6fab3862b9ef8d771e4d",
+      "size": 900
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/asc_briar_king.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/asc_briar_king.png",
+      "sha256": "7dc218b438ccb639952db54b53b88d9918f3c1d3f64ce3f9ddfefa28699b7e5a",
+      "size": 2003
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/asc_briar_king_p2.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/asc_briar_king_p2.png",
+      "sha256": "763be3f7928f7fe1c048a50510845894b8ebce07685a746c3a57b746e70f9f66",
+      "size": 2307
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/asc_cinderlord.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/asc_cinderlord.png",
+      "sha256": "a3067d84cbbb43169e87b114df247b6f9d6d1c04be836f2c37ad30d71392ccab",
+      "size": 1783
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/asc_cinderlord_p2.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/asc_cinderlord_p2.png",
+      "sha256": "a983a1a034d59306abaea441b7782eca4a943d60fa5c5445a0598e98e9c8f60c",
+      "size": 2116
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/asc_convergence.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/asc_convergence.png",
+      "sha256": "a29c13be025b75e1cbaf4ec919ca66b979d29219c71cfa703933077774ed1e6e",
+      "size": 1821
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/asc_convergence_p2.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/asc_convergence_p2.png",
+      "sha256": "31640c93bb11a76c948d7a0a253159fb5f294660072297c0c30239b452ba202e",
+      "size": 2061
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/asc_drowned_regent.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/asc_drowned_regent.png",
+      "sha256": "db5e452471af844e486cf42e8e7ef6f03c5146362d369b9a30416b9630ced62e",
+      "size": 2049
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/asc_drowned_regent_p2.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/asc_drowned_regent_p2.png",
+      "sha256": "88221dce33fbc24a1da4854aaa478f17cb77a63bc2a0905dc639d50c9e3c3c79",
+      "size": 2456
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/asc_fallen_constellation.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/asc_fallen_constellation.png",
+      "sha256": "fee71c55176df97022f0975a37d2b3b965f61997c203a6bbf8159dc54604f814",
+      "size": 1896
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/asc_fallen_constellation_p2.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/asc_fallen_constellation_p2.png",
+      "sha256": "1d9bd1f7f4545bbcf17c78f5970f1d27ee3a8589760929e63d08bef333982902",
+      "size": 2274
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/asc_hollow_choir.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/asc_hollow_choir.png",
+      "sha256": "14bdfb2d382a18bb2c24b27eb33b330f02f2ca90a46be8f31ca6a299c66fefde",
+      "size": 1750
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/asc_hollow_choir_p2.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/asc_hollow_choir_p2.png",
+      "sha256": "c560468aa6b9b2e70bd66d5fa192eac5071b1128d79d37caf7e4e83723798334",
+      "size": 2207
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/asc_jupiter_storm.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/asc_jupiter_storm.png",
+      "sha256": "b7db682ff550c3f4b0bdf2cf148f5df4bc997b3d0d49582755b0e300ea04a322",
+      "size": 2037
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/asc_jupiter_storm_p2.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/asc_jupiter_storm_p2.png",
+      "sha256": "cb491a2eee5b0cc77a18eed63aca730c0d2e0e9a59c8631f5836028c71f176e8",
+      "size": 2390
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/asc_mars_broodmother.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/asc_mars_broodmother.png",
+      "sha256": "bcd7c59b794ab94364a50e5190052e27986818cb06b28de31981d78d5336f7fa",
+      "size": 1921
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/asc_mars_broodmother_p2.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/asc_mars_broodmother_p2.png",
+      "sha256": "75d6fae830d5826fd95a3da153b852ed4525e3d04d978e341f69b1884c323ee6",
+      "size": 2354
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/asc_mercury_courier.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/asc_mercury_courier.png",
+      "sha256": "ed71a59e5c58bb3276c78824cefcafb69430b092cefe8e44e12f297df2d6b9c4",
+      "size": 2075
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/asc_mercury_courier_p2.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/asc_mercury_courier_p2.png",
+      "sha256": "ae26536cf831aaee344506dd36054e3a7ccaf14eefabd6510154742c1cc1e8bd",
+      "size": 2392
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/asc_outer_warden.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/asc_outer_warden.png",
+      "sha256": "a9f55b7d14433d17a1644faf7f908d518b9e5b5e6273b4401875b498e38a4304",
+      "size": 1887
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/asc_outer_warden_p2.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/asc_outer_warden_p2.png",
+      "sha256": "1b2ca0ee786cc7b32051f830ce9c2ac718232a9df964169a9e8f183d7be5aa16",
+      "size": 2312
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/asc_rotking.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/asc_rotking.png",
+      "sha256": "16651f4363d874a4adaf493907464fa141c52ed28264d77fad47a2d6d7b90213",
+      "size": 1826
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/asc_rotking_p2.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/asc_rotking_p2.png",
+      "sha256": "91971251b67138318ac106c18a58040b4142cd761c1f61a423623a46826dcda8",
+      "size": 2302
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/asc_sanguine_sovereign.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/asc_sanguine_sovereign.png",
+      "sha256": "c8a998f9adfea51000b9d20002375f8642aeb6b4ac1647515605ca861cdcc79b",
+      "size": 2049
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/asc_sanguine_sovereign_p2.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/asc_sanguine_sovereign_p2.png",
+      "sha256": "bf0d27a4ffe7b96c86bed86dc3ab884f1b373579d8e2e98dd34f07d801aad41b",
+      "size": 2314
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/asc_tempest_wyrm.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/asc_tempest_wyrm.png",
+      "sha256": "bc186faad03b4d03662c30fa3aa088e6b810cce8eeef9c8249dc3882335b4334",
+      "size": 2063
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/asc_tempest_wyrm_p2.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/asc_tempest_wyrm_p2.png",
+      "sha256": "bbb1f9aea584c20de99736d0f42906ce45dd75c72cc159ca390b9b14b3e5d82e",
+      "size": 2497
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/asc_venus_matriarch.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/asc_venus_matriarch.png",
+      "sha256": "2d3b4e1bc03cfc284328f4586cd95f92a62274f90ec1d9dfd1b329242ca9e583",
+      "size": 2068
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/asc_venus_matriarch_p2.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/asc_venus_matriarch_p2.png",
+      "sha256": "749db7b04a9a28a8972ecbfb887dcf293878f2861a348bd3ef6e063f72f37d64",
+      "size": 2515
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/asc_void_herald.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/asc_void_herald.png",
+      "sha256": "90cd4f28d5ba652e6865b431dadd8254ed9f5b14907dead941ae2648413e082a",
+      "size": 1860
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/asc_void_herald_p2.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/asc_void_herald_p2.png",
+      "sha256": "088cf17579cba1aeabdafd4145e9648e6ffaa7905262b9cf7ad2089fe3723919",
+      "size": 2134
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/bar_blue_bg.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/bar_blue_bg.png",
+      "sha256": "32c750010c7632d77da6b70e08ea07fac251e70f8553463e2883a41245a387dd",
+      "size": 125
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/bar_blue_fg.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/bar_blue_fg.png",
+      "sha256": "21d5ad3825b2827f0366d318a6e6f64bd986daf4a0d44903c4854103f8ea7e24",
+      "size": 172
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/bar_cherry_bg.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/bar_cherry_bg.png",
+      "sha256": "194e38f87aa8072ab9e91967dbf71d2271047a71f02e0232cf619e9bb58f4b4a",
+      "size": 125
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/bar_cherry_fg.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/bar_cherry_fg.png",
+      "sha256": "61dd3252d972d2cc60cf3d103ebe6f2a1d58f82f970bb553d16189f938a1c245",
+      "size": 173
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/bar_fire_bg.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/bar_fire_bg.png",
+      "sha256": "5d5ba09e6175f98fa0e757f60a308209e5d0d04540208efe46ec6e52b70641c0",
+      "size": 125
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/bar_fire_fg.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/bar_fire_fg.png",
+      "sha256": "7b983e65de8d65080b6e0eb5a6ea0a0e26b6d0f365faa89dc31fca76d3d2d435",
+      "size": 176
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/bar_green_bg.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/bar_green_bg.png",
+      "sha256": "cf1124ebe9e46b41bc3213c7e72f01db53eb7294ec1f25ef14f617ace66423d2",
+      "size": 125
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/bar_green_fg.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/bar_green_fg.png",
+      "sha256": "91d04b77e4a703ed75805b4e6b8529f2efd9ef9564fe8ef75c803d9863ffd50c",
+      "size": 176
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/bar_pink_bg.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/bar_pink_bg.png",
+      "sha256": "b470d8cd8aff43f4d6caf9733b2b1f58f24d8e10fb5a1adfe947a34db3fa961f",
+      "size": 125
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/bar_pink_fg.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/bar_pink_fg.png",
+      "sha256": "7ae8fe785560e0b4fdbe6b2ed6b9eb81cd2552eb6a75e8b9672143d1b7507559",
+      "size": 174
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/bar_purple_bg.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/bar_purple_bg.png",
+      "sha256": "c25abde853f0b959ad2c962efb3e48bbe6b7859cd89ec0fa2da6a453a6a39a45",
+      "size": 125
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/bar_purple_fg.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/bar_purple_fg.png",
+      "sha256": "269d0a175b256b31602e0c3a0dcab79fde68a9174e3c8824f9e903a7650a39f6",
+      "size": 172
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/bar_red_bg.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/bar_red_bg.png",
+      "sha256": "03cf5b5feeed9da76af0fde5d1ee8aa52caf5923877e26d87efe1b3f2153d636",
+      "size": 125
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/bar_red_fg.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/bar_red_fg.png",
+      "sha256": "69f7238a85cd0ebf9770813929204d85ecc83a772aa0377c13d7c104b02f3afe",
+      "size": 170
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/bar_white_bg.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/bar_white_bg.png",
+      "sha256": "6d8bbe8c5dc069f2c63839127ef4db5ae14e09c073845215d3fd2adf47625426",
+      "size": 125
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/bar_white_fg.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/bar_white_fg.png",
+      "sha256": "e6001107d6b8697cc34abdc6037410cf673133ae1e960f08574f3e415f5a44a2",
+      "size": 163
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/bar_yellow_bg.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/bar_yellow_bg.png",
+      "sha256": "c6c339785d994dfcabcd7b33128713e4f916e8b6a7239d7425885c451382926a",
+      "size": 125
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/bar_yellow_fg.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/bar_yellow_fg.png",
+      "sha256": "6e872d553eb98296f50d566318b6a6ec0601662272100b7c409b5850f9507b26",
+      "size": 173
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_amethyst_crab.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_amethyst_crab.png",
+      "sha256": "5811be6b8d1b83a229c32a22864f6289a40001c56332113a7f7447d3bf5986c5",
+      "size": 1854
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_ancient_guardian.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_ancient_guardian.png",
+      "sha256": "f5eb9556e5c7d068336d02e069b2cd09ffa03c2b019a11d74df7a044f8d66b28",
+      "size": 1789
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_aptrgangr.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_aptrgangr.png",
+      "sha256": "915aedd2ec91c3967007c81eebb4012d5ae42032ba1fcfd98979fa7e5fdfd7db",
+      "size": 1600
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_automaton.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_automaton.png",
+      "sha256": "68644e1059b930db5f75b17c64e475e1d13e8351e48eedcc3b58547a4c41b729",
+      "size": 1512
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_basilisk.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_basilisk.png",
+      "sha256": "a1a1f2a394ec85862725dff939a53be93752cb9b1ba30e73ba8d800d205b3d53",
+      "size": 1762
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_cheese_boss.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_cheese_boss.png",
+      "sha256": "0524b639e4c5149f52cd09827ade9733d7df0f3415a2db903ffd3940d9438ad2",
+      "size": 1623
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_clawdian.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_clawdian.png",
+      "sha256": "de0a80872c0ced3d03d21707363804bab1796d5c825116c84987bd835fd4f32e",
+      "size": 1672
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_coralssus.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_coralssus.png",
+      "sha256": "7eda762a52791c8b9520271c2e55fd40c8f1a16dbccc19c905893f91568530c2",
+      "size": 1703
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_cruncher.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_cruncher.png",
+      "sha256": "d83a7dc0fd11e25cc65eb102afe6f4cc90f59493df92a360e069ba107245034b",
+      "size": 1689
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_cultist_leader.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_cultist_leader.png",
+      "sha256": "a45c38134e45f5e09289d5fd62507047e6d5cbb1ff991c09ab41115a8aee4686",
+      "size": 1714
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_cultist_portal_greater.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_cultist_portal_greater.png",
+      "sha256": "d60ed02b87aeabeffe1d1b8c4823aa6be5937e90dd79e87f712ef447fe012207",
+      "size": 1803
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_cyclops.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_cyclops.png",
+      "sha256": "a97c9584807594f191896a973207b731cabd689ffab05b4ca739f83840749ce1",
+      "size": 1728
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_daemonium_doloris.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_daemonium_doloris.png",
+      "sha256": "98d12d1033c0f6e4bfd3bfe1296cf9c0b0671d591dc016e396aeba02a4f35a88",
+      "size": 1700
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_daemonium_doloris_foreman.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_daemonium_doloris_foreman.png",
+      "sha256": "c019d83967764e62553f41399c45399007f8b8aaf2a4c8894be442b8ab6b855c",
+      "size": 1660
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_dune_sentinel.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_dune_sentinel.png",
+      "sha256": "27864fbc8a0df7d3387d4613910fb3875d0f66d04a23f6953a87205e483c6af7",
+      "size": 1779
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_eldritch_golem.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_eldritch_golem.png",
+      "sha256": "851c31370716de298d079dcdc6811ee1f56453a8ebca64fd217826a823e19d7b",
+      "size": 1877
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_eldritch_hierophant.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_eldritch_hierophant.png",
+      "sha256": "99fbaebd83748d15e44c2cb22db93a7d53f93f9d30713c5602978cb5a0a7c92e",
+      "size": 2047
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_eldritch_warden.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_eldritch_warden.png",
+      "sha256": "329fb531539d8eff10cdcba5b88e5f6610edffa9e224b5a74ba42670d2f4004f",
+      "size": 1892
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_ender_golem.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_ender_golem.png",
+      "sha256": "e5b99f4cabacd572870b9cf5353fc900deaa33c3d088e7784696ffc5b73d2974",
+      "size": 1788
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_endersent.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_endersent.png",
+      "sha256": "818584b59aaed0a1cf14ffce5bf2764d4e08ab3eee5b3d82add1ad911a425b81",
+      "size": 1747
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_eots_controller.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_eots_controller.png",
+      "sha256": "d7150fd9e42cafbd72665bb1d4703fac8f4c5b06b0a3ead05a252dc5950b994a",
+      "size": 1818
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_fire_dragon.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_fire_dragon.png",
+      "sha256": "11b29a68dc1463f31a0efaed40af1551911acb1fb8c29db67247f53e2bb2f418",
+      "size": 1723
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_forgotten_guardian.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_forgotten_guardian.png",
+      "sha256": "c8cc32365d91e5c448945aac912b274fced4f8ce37fc002aa5d5df21d967850c",
+      "size": 1957
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_frostbitten_golem.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_frostbitten_golem.png",
+      "sha256": "784ea2fa02aad8c9f1223a50f4ed82b409fd76eb59324319184bf29124fbe906",
+      "size": 1667
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_gorgon.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_gorgon.png",
+      "sha256": "668ed7e68632dba8ff4f7f007cc1cd11c2cfb2ae8e65a44fa34d9e08191df381",
+      "size": 1765
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_graveyard_lich.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_graveyard_lich.png",
+      "sha256": "37d31a7185e147c46e50e415ddb9be4715693e7475fe9c4f841852cfdc7468d8",
+      "size": 1787
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_iaf_hydra.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_iaf_hydra.png",
+      "sha256": "8dd0266f87df0313e81a667366c924400a141e727b03b5ed7af3918bd2a08884",
+      "size": 1770
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_ice_dragon.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_ice_dragon.png",
+      "sha256": "6b7390a222b03bfbe3a037bd501f33b24ed6f133b0b5ec739696348d94a249db",
+      "size": 1587
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_invoker.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_invoker.png",
+      "sha256": "f20c8194677a12ea2c91bd110a6fe5d97d7eef8269cd3cab16706eafc77ebad4",
+      "size": 1757
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_kobolediator.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_kobolediator.png",
+      "sha256": "bfdd75620633e663cad78b23a6a4a2bd12b1c9514680e2d68a28caf32841651d",
+      "size": 1776
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_krampus.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_krampus.png",
+      "sha256": "7da7737f8fb970eae438c3a2a9c6c3c763631a46acdc8761268726fe2f2158b6",
+      "size": 1608
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_lava_eater.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_lava_eater.png",
+      "sha256": "88b6c2f000b3f4e7ae340e42738692ae3652ebe49cf5904abe56063f36aeb54a",
+      "size": 1693
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_lightning_dragon.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_lightning_dragon.png",
+      "sha256": "f4740df6c0795c7a11eae9d7444aa9789f57be84a65381a5f61113802726aef1",
+      "size": 1774
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_lord_pumpkinhead.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_lord_pumpkinhead.png",
+      "sha256": "258d8a9090fbbfafc1b7b9bb93cd321c17aac4708b00dd9d1544dfe8c09f7014",
+      "size": 1879
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_marid_unbound.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_marid_unbound.png",
+      "sha256": "c79d5839b1e00966cd7549460d876a20662606e93c85e8417c72eb07dcd90e18",
+      "size": 1731
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_maze_mother.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_maze_mother.png",
+      "sha256": "0cce42cb55bd342531b234a189b9e999197347615a51387c9a7b16212e2fda88",
+      "size": 1731
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_missioner.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_missioner.png",
+      "sha256": "fe3ba79795febd7dcf007ef7a268a6c889432edfae8c7ef7d82987307b0855f9",
+      "size": 1764
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_mother_spider.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_mother_spider.png",
+      "sha256": "a1d760576a20990e5a6e2a8740c044316f9b75356442b187552ae7ac7aeeaaab",
+      "size": 1703
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_mutant_creeper.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_mutant_creeper.png",
+      "sha256": "08185f5397aaefe74c99764ee0028fcbe9b0adfbdadc37d36b1553f68ee0ae6c",
+      "size": 1767
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_mutant_enderman.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_mutant_enderman.png",
+      "sha256": "a15c6bc7b00c8d55fc65726061fa04f969ec1e9e1d5ca2fbd764f4742f085035",
+      "size": 1833
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_mutant_skeleton.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_mutant_skeleton.png",
+      "sha256": "70ca999bfae8d8289af167be5bab6166c900e72610cbb28190b52a6b1542dc1f",
+      "size": 1699
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_mutant_zombie.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_mutant_zombie.png",
+      "sha256": "aeba56123790031873971e265e5e916f97112c9f846820f7fe64a9013182010d",
+      "size": 1892
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_overgrown_colossus.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_overgrown_colossus.png",
+      "sha256": "5fdf673c35d3c89dc1eb398622b7cf53098d565f500451e948aad391e8c7fcea",
+      "size": 1956
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_permafrost.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_permafrost.png",
+      "sha256": "19416b7ea0a8220093bd395c108842517c96088b6e32c0667aa2bf0440c6ef77",
+      "size": 1623
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_pirate_captain.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_pirate_captain.png",
+      "sha256": "45719a9df58e6f7c7aa926eef86261f272f370c045c5235687a9b1d999c3c98d",
+      "size": 1716
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_possessed_warden.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_possessed_warden.png",
+      "sha256": "5d4b27527b7205df50e7872de31387ad618821aebef41aa7a38ba0cd0dbadcca",
+      "size": 1793
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_shulker_mimic.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_shulker_mimic.png",
+      "sha256": "82000e0909fecaf16c0c9c3862fe211963e82bd8bb356af64123e96db882df12",
+      "size": 1787
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_sir_pumpkinhead.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_sir_pumpkinhead.png",
+      "sha256": "7aa261a7dfbcfe2d65e9b83da7a1e9021548eabe528880a2aa15a427e4d622e9",
+      "size": 1892
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_skeletosaurus.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_skeletosaurus.png",
+      "sha256": "821228789b4391aa34bc5fe2cc31a92deda3496564642a62c77178dc6561575e",
+      "size": 1673
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_stalker.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_stalker.png",
+      "sha256": "d332d53cbc5bab0b2cae833251748ef85cfff0e3b0b9013a1a78cc0b5273d9af",
+      "size": 1666
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_taintacle_giant.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_taintacle_giant.png",
+      "sha256": "64a7ae8b436a84052cb8293eb3d7ae1cba8b3652d527f317f5c11d95cf7ebca1",
+      "size": 1897
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_the_prowler.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_the_prowler.png",
+      "sha256": "6ad1eb0d1a7076939198c8ebfd348f93f50535789863611ab61d8efb4280157d",
+      "size": 1654
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_wadjet.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_wadjet.png",
+      "sha256": "003300afa2e690204c76e5d90f81ee14cdd856a0c560e295c7c0ab157fa70442",
+      "size": 1710
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_warped_fungussus.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_warped_fungussus.png",
+      "sha256": "5a23ce4b5549f9bdec8ddac6a334a6c40709a8905564b767486d3b09068b2697",
+      "size": 1838
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_wilden_boss.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_wilden_boss.png",
+      "sha256": "d9ab8875f573a0ce5e0f8f6e3d72214038ee556b64394506a515479aceb5d3b8",
+      "size": 1878
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_wildfire.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_wildfire.png",
+      "sha256": "5603782afe1b9ffdc6574e0e278eb5f93539067f5ffa45f7947320abe4071eb7",
+      "size": 1632
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/gui/bossbar/boss_withered_abomination.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/gui/bossbar/boss_withered_abomination.png",
+      "sha256": "752306ed784af904316293b59c3dc39cbdf139bffbeb7e1aed80ed671b410174",
+      "size": 1933
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/item/remembrance_briar_king.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/item/remembrance_briar_king.png",
+      "sha256": "0b9e6dc50dbf166b808c6a10c13fc22c02acac932c2ebef302b21263165d7c44",
+      "size": 294
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/item/remembrance_cinderlord.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/item/remembrance_cinderlord.png",
+      "sha256": "d5112af05499ef69d0240acdb04035121c2d8625d065e968742de644de48e827",
+      "size": 236
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/item/remembrance_convergence.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/item/remembrance_convergence.png",
+      "sha256": "4756d9d005bb7455a8f558cf657a0c659993fbf1d5ff7a36fa4556d722a2fa0b",
+      "size": 232
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/item/remembrance_drowned_regent.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/item/remembrance_drowned_regent.png",
+      "sha256": "edf8d9b3123cf54739f3766fcfbe769129048db74c39d268b0641e9f9c3a3776",
+      "size": 245
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/item/remembrance_fallen_constellation.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/item/remembrance_fallen_constellation.png",
+      "sha256": "8adf86a8e535c44c2fb6a0d76bb1069bee2fa91c9bf5e08185455457f064e0bc",
+      "size": 234
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/item/remembrance_hollow_choir.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/item/remembrance_hollow_choir.png",
+      "sha256": "50191d72ec9b87d1f324175ed58c01332e726d63084c5d9d1d598d2e7b06a0d8",
+      "size": 260
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/item/remembrance_jupiter_storm.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/item/remembrance_jupiter_storm.png",
+      "sha256": "1673eab388dab80520153269edc9e79c3ff9895fd23d022d6191780c1016e20c",
+      "size": 335
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/item/remembrance_mars_broodmother.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/item/remembrance_mars_broodmother.png",
+      "sha256": "597c2c8a521d21f26df667726aa2310d668827822a822b3c319c258c48d4c866",
+      "size": 262
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/item/remembrance_mercury_courier.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/item/remembrance_mercury_courier.png",
+      "sha256": "d941f9e258227056bb7afd11769c08bf60404683e80cecd2883cb48f6eebb9ee",
+      "size": 250
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/item/remembrance_outer_warden.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/item/remembrance_outer_warden.png",
+      "sha256": "541a80a310bce77166afa2fb10f91116dc506b26436ac07e01f0c8eccdb5f13e",
+      "size": 276
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/item/remembrance_rotking.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/item/remembrance_rotking.png",
+      "sha256": "ac9f078c238dd642075c3d9482336fb6b5fdd8f0a470fd83d1c6f4d7138b374f",
+      "size": 259
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/item/remembrance_sanguine_sovereign.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/item/remembrance_sanguine_sovereign.png",
+      "sha256": "0c112fb09914ad87767e6d17ed59e0d278eabd9b6f740966db7e3a9a69e7d4b4",
+      "size": 223
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/item/remembrance_tempest_wyrm.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/item/remembrance_tempest_wyrm.png",
+      "sha256": "9dcd590064ad31c81212c3009d26c3595ecce59af739fa949423dec4bb49d05b",
+      "size": 249
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/item/remembrance_venus_matriarch.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/item/remembrance_venus_matriarch.png",
+      "sha256": "ec84c83e307466c792e8d85fe0feb09c13ec0cb12beafd428020bdf443964985",
+      "size": 237
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/item/remembrance_void_herald.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/item/remembrance_void_herald.png",
+      "sha256": "85bd6ec85aa2452628320893d9a3a2fe8241cd8da9871106f2bbf879dc544510",
+      "size": 275
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/item/seal_of_cosmos.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/item/seal_of_cosmos.png",
+      "sha256": "1efc09993f03954cb516163d14045a56e5385192fbd585ad7198ba0f69441c09",
+      "size": 327
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/item/seal_of_realms.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/item/seal_of_realms.png",
+      "sha256": "1183347272b6a86e5848e4f2c5a0b844cebdddfd4f5e92a7b77023e328e81f32",
+      "size": 325
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/item/sigil_briar_king.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/item/sigil_briar_king.png",
+      "sha256": "10bd12cdb1395294b1eae7e92d4906d3770f298da0c6a83abe8f9198faff44d6",
+      "size": 350
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/item/sigil_cinderlord.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/item/sigil_cinderlord.png",
+      "sha256": "901b47e29c485d35838971adc075c60f3a8e4341f632830a70f8de0f06480f60",
+      "size": 327
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/item/sigil_convergence.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/item/sigil_convergence.png",
+      "sha256": "dd859eca9dcdcce619d29f8688ab0110280654f28176b6205b8f79dbee322abf",
+      "size": 366
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/item/sigil_drowned_regent.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/item/sigil_drowned_regent.png",
+      "sha256": "ef73368589a541772cf826d83f1b89b8d1cb1bdd6b9e7e28d8c0087a94c7bac5",
+      "size": 319
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/item/sigil_fallen_constellation.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/item/sigil_fallen_constellation.png",
+      "sha256": "f38a93a9f26e8bf628b3d64bfe67793c3ec83cc83c50de33a49c66a75e62675a",
+      "size": 344
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/item/sigil_hollow_choir.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/item/sigil_hollow_choir.png",
+      "sha256": "5a4674e705ddbc6841939cf0ade6ee3ec89f8a868e4abb1b3889e2e11134c46b",
+      "size": 316
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/item/sigil_jupiter_storm.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/item/sigil_jupiter_storm.png",
+      "sha256": "6d8d33c53ba4160a176a8033eb32d7142aa841239985137a4e8ccd41ca3beab6",
+      "size": 330
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/item/sigil_mars_broodmother.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/item/sigil_mars_broodmother.png",
+      "sha256": "f880e8ce0f3eecc3c1b0597101c3bbae823bc46e157aae72a458524b7c6e0a7e",
+      "size": 331
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/item/sigil_mercury_courier.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/item/sigil_mercury_courier.png",
+      "sha256": "f007c6e9845f96340c37f10269076fb5b19cf817113eab31de9a6856dbc3ad97",
+      "size": 342
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/item/sigil_outer_warden.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/item/sigil_outer_warden.png",
+      "sha256": "3954fe09ac9caa2ead1774cf6c2b2eef72981c0863c3441f2d7b60192cabec09",
+      "size": 336
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/item/sigil_rotking.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/item/sigil_rotking.png",
+      "sha256": "e6cbc8d83eb667e140aaab6310e40dc99a130791d101d27b5421d44dca2aa2f2",
+      "size": 356
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/item/sigil_sanguine_sovereign.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/item/sigil_sanguine_sovereign.png",
+      "sha256": "760c9a4e5543fc9924435e2f4fa01b7b1640853b38550507f0f73ac39383877f",
+      "size": 312
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/item/sigil_tempest_wyrm.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/item/sigil_tempest_wyrm.png",
+      "sha256": "ba56d5613d6d461e08a28d6e5980296d9e5bf2f4ddd245e73e22f960d2e1b020",
+      "size": 317
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/item/sigil_venus_matriarch.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/item/sigil_venus_matriarch.png",
+      "sha256": "ea6fecffe95c8c9a4012e761d45a040685941337857e7a26bcfe2a029dcdae12",
+      "size": 327
+    },
+    {
+      "path": "kubejs/assets/vyx/textures/item/sigil_void_herald.png",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/item/sigil_void_herald.png",
+      "sha256": "f96c78f7b3a045d6b870914789d30073781a992aa4b03324aa61001609c60b5f",
+      "size": 332
     },
     {
       "path": "kubejs/assets/vyx/textures/item/tier_1_catalyst.png",
@@ -4640,6 +5930,36 @@
       "size": 1231
     },
     {
+      "path": "kubejs/data/vyx/neoforge/biome_modifier/add_mars_plutonium_ore.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/data/vyx/neoforge/biome_modifier/add_mars_plutonium_ore.json",
+      "sha256": "42032296dfbcccf228e4f42d7bbdcddf37d26823c69ec65a43d83b77dda4a749",
+      "size": 146
+    },
+    {
+      "path": "kubejs/data/vyx/worldgen/configured_feature/mars_plutonium_ore.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/data/vyx/worldgen/configured_feature/mars_plutonium_ore.json",
+      "sha256": "c30fb2e1ea9b79c27b843cd63383c263f3d9b94466fb392eb750226786d74039",
+      "size": 304
+    },
+    {
+      "path": "kubejs/data/vyx/worldgen/placed_feature/mars_plutonium_ore.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/data/vyx/worldgen/placed_feature/mars_plutonium_ore.json",
+      "sha256": "ada4fe3d1a5e703430904e1c6e6c607f906327a6d27a128cd237ae0d78ab3ba4",
+      "size": 392
+    },
+    {
+      "path": "kubejs/server_scripts/vyx_ascendant_recipes.js",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_ascendant_recipes.js",
+      "sha256": "f632ae7138c5b5de17c14d5aa1702435a86ef73ae1f796991d74697f482ae05a",
+      "size": 13384
+    },
+    {
+      "path": "kubejs/server_scripts/vyx_ascendants.js",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_ascendants.js",
+      "sha256": "46d34dfa3e10e97190155c213389435f6a42dd93f5e773a30dc98b54d410f658",
+      "size": 105689
+    },
+    {
       "path": "kubejs/server_scripts/vyx_base_protection.js",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_base_protection.js",
       "sha256": "ab4f48fe619f9015c2a348be937a1b36c4b35de45a4d3baabd2d0b61d268b3b4",
@@ -4652,16 +5972,28 @@
       "size": 3720
     },
     {
+      "path": "kubejs/server_scripts/vyx_boss_bars.js",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_boss_bars.js",
+      "sha256": "b6687de8949be07a1ae3422e317de313beb850ef1bdef1a95ed9399132aee9ee",
+      "size": 12076
+    },
+    {
+      "path": "kubejs/server_scripts/vyx_boss_echoes.js",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_boss_echoes.js",
+      "sha256": "7d787920cdeb659f318a994bdca11f1339e9d8c9244c353ec4e4efdaf2ffebab",
+      "size": 21983
+    },
+    {
       "path": "kubejs/server_scripts/vyx_boss_scaling.js",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_boss_scaling.js",
-      "sha256": "a1a4d546e3c3456fcb1fc3ac38fead702d22dfc4cdcded7aa66cf9c2368ca562",
-      "size": 9976
+      "sha256": "54b3bcf2354580a345aa161e69cd06d11789f99c8a8797a019b60361d4bf7baa",
+      "size": 10197
     },
     {
       "path": "kubejs/server_scripts/vyx_damage_unification.js",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_damage_unification.js",
-      "sha256": "12e7ad21c628bc057ff8bdec46c0b531cf8836079f9d24585acdd24053702180",
-      "size": 12309
+      "sha256": "a7e6741848cefa2b8f46245c8d1e92c12c365e1f52d01378972dd875d7c7e071",
+      "size": 9927
     },
     {
       "path": "kubejs/server_scripts/vyx_dimension_gates.js",
@@ -4672,8 +6004,8 @@
     {
       "path": "kubejs/server_scripts/vyx_dungeon_difficulty.js",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_dungeon_difficulty.js",
-      "sha256": "56636affd4abbe7c40286d7082bded31ccd3e555140f410f44583fa106ada9b8",
-      "size": 5374
+      "sha256": "8512cdd9448413c58bf285c197f9c98071dc4bb6cdc44057efbe923413e0e949",
+      "size": 6081
     },
     {
       "path": "kubejs/server_scripts/vyx_enchantable_tags.js",
@@ -4690,8 +6022,8 @@
     {
       "path": "kubejs/server_scripts/vyx_grand_integrations.js",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_grand_integrations.js",
-      "sha256": "127d781a59bc3a8a3e5b1436eeab377808b787e679ce87a31398563395e4573c",
-      "size": 30022
+      "sha256": "d1b55813be1dc18d680fe474ad96142dae6f09ef197112e41f8148a7ead01dfa",
+      "size": 30030
     },
     {
       "path": "kubejs/server_scripts/vyx_intertwined_recipes.js",
@@ -4708,8 +6040,8 @@
     {
       "path": "kubejs/server_scripts/vyx_loot_tables.js",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_loot_tables.js",
-      "sha256": "3b22d6258a8b8276c5befa2531759a4c3cffe4dee30a77f018730c43df1d5ac2",
-      "size": 13770
+      "sha256": "096f51b85265f36cebc96fd471a62cf7ece107b25debb0280fa28c48f4b634cb",
+      "size": 12958
     },
     {
       "path": "kubejs/server_scripts/vyx_materials.js",
@@ -4720,14 +6052,14 @@
     {
       "path": "kubejs/server_scripts/vyx_mob_targeting.js",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_mob_targeting.js",
-      "sha256": "dfc76b2d50212a207186d3e18d1ea44a3b5f32c3ce18bc6079db0e0a764aed66",
-      "size": 5639
+      "sha256": "dbef0de7faa3bcff87eff05efe74f4cbe1f143f3388124e638a69db399def60f",
+      "size": 6429
     },
     {
       "path": "kubejs/server_scripts/vyx_ranged_scaling.js",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_ranged_scaling.js",
-      "sha256": "93214cd1e277e37fa4ffca6ff0c19505f3097b42ab87dc2da9b952fe9f831251",
-      "size": 8296
+      "sha256": "22c0309dce08a780da049bc9b85ef8c6dc879c5ad0091b51a8e4d61d091e7e56",
+      "size": 7239
     },
     {
       "path": "kubejs/server_scripts/vyx_recipe_conflicts.js",
@@ -4742,10 +6074,22 @@
       "size": 5881
     },
     {
+      "path": "kubejs/server_scripts/vyx_resonance.js",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_resonance.js",
+      "sha256": "5473df36904771a4aef1e73d9be24820ab0e79f365a086d07775d9498e080043",
+      "size": 17769
+    },
+    {
       "path": "kubejs/server_scripts/vyx_starter_chest.js",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_starter_chest.js",
       "sha256": "835ec2860504a82a6b7bb5e95be8dfa0da6f8399aacbcba41f0e8d894586055f",
       "size": 9034
+    },
+    {
+      "path": "kubejs/server_scripts/vyx_surges.js",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_surges.js",
+      "sha256": "c21fdcf66a6d249fb1c43dd15a373359fc6bafcfa241bfaffa4a7561a00bfe97",
+      "size": 47766
     },
     {
       "path": "kubejs/server_scripts/vyx_synergies.js",
@@ -4756,8 +6100,8 @@
     {
       "path": "kubejs/server_scripts/vyx_tags.js",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_tags.js",
-      "sha256": "23fc9139b10f6404666cc4383130788e79b94ab71f530ec8dbc7409f9a01dc39",
-      "size": 10058
+      "sha256": "8d0d34cbbc16979f35146ae4eec164e0bb1bd4b83e31bbda9fb64b9f1736f925",
+      "size": 10424
     },
     {
       "path": "kubejs/server_scripts/vyx_world_rules.js",
@@ -4766,16 +6110,52 @@
       "size": 225
     },
     {
+      "path": "kubejs/startup_scripts/vyx_ascendant_data.js",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/startup_scripts/vyx_ascendant_data.js",
+      "sha256": "9967318b12193a10aee5b68f5d899c12251c5fa26e48c21419d8a72584273aff",
+      "size": 19485
+    },
+    {
+      "path": "kubejs/startup_scripts/vyx_ascendant_items.js",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/startup_scripts/vyx_ascendant_items.js",
+      "sha256": "469c5be69e90e6cfe65a79c98ee208a25b943665c593aeb1427e338ac74bbefa",
+      "size": 6360
+    },
+    {
+      "path": "kubejs/startup_scripts/vyx_boss_registry.js",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/startup_scripts/vyx_boss_registry.js",
+      "sha256": "3ce4bb307887f5d91c609e192ac5383299a98833903f58ea376453fcb0bc4d3c",
+      "size": 7949
+    },
+    {
       "path": "kubejs/startup_scripts/vyx_combat_balance.js",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/startup_scripts/vyx_combat_balance.js",
       "sha256": "341a4af8642ba6805b1360cb8087142c041b3cbc3aae5d7f31ffae6e8cc70c6b",
       "size": 9739
     },
     {
+      "path": "kubejs/startup_scripts/vyx_combat_lib.js",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/startup_scripts/vyx_combat_lib.js",
+      "sha256": "1c82566c138d6ed38dd525682cfc8f5be00c266f1f70b2e1871342d8db1274b9",
+      "size": 5868
+    },
+    {
       "path": "kubejs/startup_scripts/vyx_items.js",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/startup_scripts/vyx_items.js",
       "sha256": "6d9ec0be1e9685b292e3adafe9a1cd14405f37e876c9b5d0687e4d9e3be065df",
       "size": 1535
+    },
+    {
+      "path": "kubejs/startup_scripts/vyx_resonance_data.js",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/startup_scripts/vyx_resonance_data.js",
+      "sha256": "32e22242cc227a4892e03127de6ff3e0f5d41e9d93c21c124970afb148aa6a87",
+      "size": 24311
+    },
+    {
+      "path": "kubejs/startup_scripts/vyx_surge_data.js",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/startup_scripts/vyx_surge_data.js",
+      "sha256": "c3c4259b456a6f47b918baf0f0ae77ae21ff9821decc25a783fc216a77a86923",
+      "size": 15947
     },
     {
       "path": "shaderpacks/ComplementaryUnbound_r5.10.1.zip.txt",
@@ -4798,14 +6178,14 @@
     {
       "path": "vyx-auto-update.ps1",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/vyx-auto-update.ps1",
-      "sha256": "89b00cff5f0ebba10be0a18c4050d0677a7b1fef6544b79ba59a204180d9e136",
-      "size": 9190
+      "sha256": "ff1fc57ba9721ae4bd16eb4a4b6111caefa18d7c3544a65be14da091242ae875",
+      "size": 24401
     },
     {
       "path": "vyx-auto-update.sh",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/vyx-auto-update.sh",
-      "sha256": "0b4f8d8aa701ad58f55b5bdf307a9404d0edf99a564c42523449ab8c1bfd7c6e",
-      "size": 3719
+      "sha256": "1119f9da5cd438ac6f00326cfa923b774ce8377c22b8ae0a22e86bb2cdbf62a0",
+      "size": 18176
     }
   ]
 }

@@ -6,7 +6,7 @@
 	autofocus_id: "5FCC8F22D7281B8A"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 20
+	order_index: 22
 	quest_links: [
 		{
 			id: "6F1E69D6EF5527EB"
@@ -781,7 +781,7 @@
 		}
 		{
 			id: "24EDDD745001809E"
-			icon: { id: "tombstone:engraved_grave_plate" }
+			icon: { id: "tombstone:grave_plate" }
 			x: 15.0d
 			y: -5.0d
 			shape: "circle"
@@ -795,7 +795,7 @@
 				}
 				{
 					type: "item"
-					item: { id: "tombstone:engraved_grave_plate", count: 1 }
+					item: { id: "tombstone:grave_plate", count: 1 }
 					count: 1
 					id: "5EABB3AB76D01EB3"
 				}
@@ -1364,7 +1364,7 @@
 				{ type: "xp", xp: 240, id: "17C00B4B2FEB50C9" }
 				{
 					type: "item"
-					item: { id: "tombstone:ancient_magic_scroll", count: 1 }
+					item: { id: "tombstone:magic_scroll", count: 1 }
 					count: 1
 					id: "5D5120AF396744B5"
 				}

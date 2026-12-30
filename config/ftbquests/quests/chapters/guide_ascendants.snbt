@@ -1,0 +1,1100 @@
+{
+	id: "3ED639720152CBD1"
+	filename: "guide_ascendants"
+	group: "186030DF3A070411"
+	icon: { id: "vyx:sigil_convergence" }
+	autofocus_id: "19C88FA818894CD1"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 30
+	quest_links: [
+		{
+			id: "5FCE5420B5389C40"
+			linked_quest: "27A888C397DF9193"
+			x: -3.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "19C88FA818894CD1"
+			icon: { id: "vyx:sigil_briar_king" }
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [ { type: "checkmark", id: "3167B04A03036E0B" } ]
+			rewards: [
+				{ type: "xp", xp: 30, id: "147D04D4BE914462" }
+				{
+					type: "item"
+					item: { id: "minecraft:golden_carrot", count: 1 }
+					count: 6
+					id: "6199EEB23044C5EA"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:torch", count: 1 }
+					count: 16
+					id: "272B028DD6348996"
+				}
+			]
+			dependencies: [ "27A888C397DF9193" ]
+		}
+		{
+			id: "14147244E516AB38"
+			icon: { id: "vyx:sigil_briar_king" }
+			x: 3.0d
+			y: -4.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:sigil_briar_king", count: 1 }
+					count: 1
+					id: "40004BD18B6775EC"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 60, id: "5FDE4D4F5E652FE3" }
+				{
+					type: "item"
+					item: { id: "twilightforest:torchberries", count: 1 }
+					count: 12
+					id: "4E8AAE2BD60D0478"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_carrot", count: 1 }
+					count: 4
+					id: "2EBB614E6F23AA6C"
+				}
+			]
+			dependencies: [ "19C88FA818894CD1" ]
+		}
+		{
+			id: "22DD2D3D542873F5"
+			icon: { id: "vyx:remembrance_briar_king" }
+			x: 5.5d
+			y: -4.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:remembrance_briar_king", count: 1 }
+					count: 1
+					id: "1DA2FD0F9A8A7364"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 180, id: "16E4DBACEAC95674" }
+				{
+					type: "item"
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 2
+					id: "4D45689061655C08"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 8
+					id: "1C3D0C53C97C8B6B"
+				}
+			]
+			dependencies: [ "14147244E516AB38" ]
+		}
+		{
+			id: "2CC956C28DAB9A3C"
+			icon: { id: "vyx:sigil_tempest_wyrm" }
+			x: 3.0d
+			y: -1.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:sigil_tempest_wyrm", count: 1 }
+					count: 1
+					id: "159B247749E2F4CC"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 60, id: "4440D8CE3FF4CA84" }
+				{
+					type: "item"
+					item: { id: "aether:ambrosium_shard", count: 1 }
+					count: 12
+					id: "3B72E2ED11B314F5"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:cooked_beef", count: 1 }
+					count: 6
+					id: "47373976F0E5F6DA"
+				}
+			]
+			dependencies: [ "19C88FA818894CD1" ]
+		}
+		{
+			id: "72D63520992F6E23"
+			icon: { id: "vyx:remembrance_tempest_wyrm" }
+			x: 5.5d
+			y: -1.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:remembrance_tempest_wyrm", count: 1 }
+					count: 1
+					id: "3D2996393BB2B17F"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 180, id: "6419DC004773C276" }
+				{
+					type: "item"
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 2
+					id: "2B413DD4EFC4A91E"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 8
+					id: "150521A14B24B5C4"
+				}
+			]
+			dependencies: [ "2CC956C28DAB9A3C" ]
+		}
+		{
+			id: "4FCE0444B4B021B6"
+			icon: { id: "vyx:sigil_cinderlord" }
+			x: 3.0d
+			y: 1.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:sigil_cinderlord", count: 1 }
+					count: 1
+					id: "5D89A05B548EC843"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 60, id: "5982724E84B206E1" }
+				{
+					type: "item"
+					item: { id: "minecraft:blaze_powder", count: 1 }
+					count: 8
+					id: "3BFE3E8549436FF3"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_carrot", count: 1 }
+					count: 6
+					id: "5EC4FF7DD0BCE3C4"
+				}
+			]
+			dependencies: [ "19C88FA818894CD1" ]
+		}
+		{
+			id: "1A87270BA76C2061"
+			icon: { id: "vyx:remembrance_cinderlord" }
+			x: 5.5d
+			y: 1.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:remembrance_cinderlord", count: 1 }
+					count: 1
+					id: "18C981895F8844C0"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 180, id: "1621FF07A5DCD4E4" }
+				{
+					type: "item"
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 2
+					id: "69FC3758656A4F8E"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 8
+					id: "4188A175F23E6F6F"
+				}
+			]
+			dependencies: [ "4FCE0444B4B021B6" ]
+		}
+		{
+			id: "1A40356EC7D7AF9E"
+			icon: { id: "vyx:sigil_drowned_regent" }
+			x: 3.0d
+			y: 4.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:sigil_drowned_regent", count: 1 }
+					count: 1
+					id: "35171A46D6C58DA0"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 60, id: "74CA64DAFAB082B3" }
+				{
+					type: "item"
+					item: { id: "minecraft:prismarine_crystals", count: 1 }
+					count: 8
+					id: "64B1B03AA7ACDFF4"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:cooked_salmon", count: 1 }
+					count: 8
+					id: "3DAE5EE472F02392"
+				}
+			]
+			dependencies: [ "19C88FA818894CD1" ]
+		}
+		{
+			id: "7E63CD3D7D1CEBF1"
+			icon: { id: "vyx:remembrance_drowned_regent" }
+			x: 5.5d
+			y: 4.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:remembrance_drowned_regent", count: 1 }
+					count: 1
+					id: "1BC1DE82513CD5BA"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 180, id: "670D1C363C2401AA" }
+				{
+					type: "item"
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 2
+					id: "67AE71A62D4F128E"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 8
+					id: "43F1EE4815F1DEE8"
+				}
+			]
+			dependencies: [ "1A40356EC7D7AF9E" ]
+		}
+		{
+			id: "24EBA92FDC04EDB4"
+			icon: { id: "vyx:sigil_rotking" }
+			x: 8.5d
+			y: -3.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:sigil_rotking", count: 1 }
+					count: 1
+					id: "630C5B8C3E8D1721"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 90, id: "74CE3A4366B75864" }
+				{
+					type: "item"
+					item: { id: "undergarden:cloggrum_ingot", count: 1 }
+					count: 6
+					id: "662A047D12F1B33E"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_carrot", count: 1 }
+					count: 6
+					id: "4EA5511219154BEC"
+				}
+			]
+			hide_dependency_lines: true
+			dependencies: [ "19C88FA818894CD1" ]
+		}
+		{
+			id: "5A829D0C914AF8A1"
+			icon: { id: "vyx:remembrance_rotking" }
+			x: 11.0d
+			y: -3.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:remembrance_rotking", count: 1 }
+					count: 1
+					id: "789B579597A3276F"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 260, id: "11D0590E62C66798" }
+				{
+					type: "item"
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 3
+					id: "39B3584955685AC7"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 12
+					id: "1555EEFCBDAFF3A6"
+				}
+			]
+			dependencies: [ "24EBA92FDC04EDB4" ]
+		}
+		{
+			id: "437E3F7A375450A4"
+			icon: { id: "vyx:sigil_fallen_constellation" }
+			x: 8.5d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:sigil_fallen_constellation", count: 1 }
+					count: 1
+					id: "22F5D8104FFAAE30"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 90, id: "22ADB75344D5A2BD" }
+				{
+					type: "item"
+					item: { id: "eternal_starlight:aethersent_ingot", count: 1 }
+					count: 4
+					id: "780C67FA680AA4BD"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_carrot", count: 1 }
+					count: 6
+					id: "1FB7D966972D7808"
+				}
+			]
+			hide_dependency_lines: true
+			dependencies: [ "19C88FA818894CD1" ]
+		}
+		{
+			id: "6D677429279C1308"
+			icon: { id: "vyx:remembrance_fallen_constellation" }
+			x: 11.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:remembrance_fallen_constellation", count: 1 }
+					count: 1
+					id: "51F47B4536ED79F3"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 260, id: "142064EF4F165AB0" }
+				{
+					type: "item"
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 3
+					id: "1DB867A7D1ABD7C9"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 12
+					id: "3A34240740E423F2"
+				}
+			]
+			dependencies: [ "437E3F7A375450A4" ]
+		}
+		{
+			id: "428FE9B10FC44268"
+			icon: { id: "vyx:sigil_sanguine_sovereign" }
+			x: 8.5d
+			y: 3.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:sigil_sanguine_sovereign", count: 1 }
+					count: 1
+					id: "278C9FBC8CCD5E20"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 90, id: "27B7DFC69F916659" }
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:arcane_essence", count: 1 }
+					count: 8
+					id: "7DB41A35599FF3ED"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_carrot", count: 1 }
+					count: 6
+					id: "3F1CFD41CE030A22"
+				}
+			]
+			hide_dependency_lines: true
+			dependencies: [ "19C88FA818894CD1" ]
+		}
+		{
+			id: "3F8928B13B658A49"
+			icon: { id: "vyx:remembrance_sanguine_sovereign" }
+			x: 11.0d
+			y: 3.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:remembrance_sanguine_sovereign", count: 1 }
+					count: 1
+					id: "297105B70F906B81"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 260, id: "4ABDC4498EA7DB7E" }
+				{
+					type: "item"
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 3
+					id: "27D3ED127ADF2890"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 12
+					id: "1A39F40BABD74067"
+				}
+			]
+			dependencies: [ "428FE9B10FC44268" ]
+		}
+		{
+			id: "66A05422407080F3"
+			icon: { id: "vyx:seal_of_realms" }
+			x: 13.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:seal_of_realms", count: 1 }
+					count: 1
+					id: "62080DC51EABF21B"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 350, id: "3F58F7807664230B" }
+				{
+					type: "item"
+					item: { id: "minecraft:diamond", count: 1 }
+					count: 4
+					id: "54C8A4894CF99822"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 16
+					id: "23596DF853FAAF08"
+				}
+			]
+			hide_dependency_lines: true
+			dependencies: [
+				"22DD2D3D542873F5"
+				"72D63520992F6E23"
+				"1A87270BA76C2061"
+				"7E63CD3D7D1CEBF1"
+				"5A829D0C914AF8A1"
+				"6D677429279C1308"
+				"3F8928B13B658A49"
+			]
+		}
+		{
+			id: "132A79B8EE77058B"
+			icon: { id: "vyx:sigil_outer_warden" }
+			x: 16.5d
+			y: -3.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:sigil_outer_warden", count: 1 }
+					count: 1
+					id: "43A5DA03D9364019"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 130, id: "59CDD9C79056DB35" }
+				{
+					type: "item"
+					item: { id: "oritech:fluxite", count: 1 }
+					count: 4
+					id: "20FA9B32AC629AEE"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 2
+					id: "64F673E10F27FDD6"
+				}
+			]
+			hide_dependency_lines: true
+			dependencies: [ "19C88FA818894CD1" ]
+		}
+		{
+			id: "7F51EEAB264487D3"
+			icon: { id: "vyx:remembrance_outer_warden" }
+			x: 19.0d
+			y: -3.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:remembrance_outer_warden", count: 1 }
+					count: 1
+					id: "2FDC20CAE1E34335"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 360, id: "7ACA54F06BA3ADC1" }
+				{
+					type: "item"
+					item: { id: "minecraft:diamond", count: 1 }
+					count: 3
+					id: "2C9A327B4F26B19D"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 16
+					id: "2C3392EEC7162D0A"
+				}
+			]
+			dependencies: [ "132A79B8EE77058B" ]
+		}
+		{
+			id: "652DEC4A9EB3F14E"
+			icon: { id: "vyx:sigil_hollow_choir" }
+			x: 16.5d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:sigil_hollow_choir", count: 1 }
+					count: 1
+					id: "5E0F48F953E81318"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 130, id: "628E632A998713A9" }
+				{
+					type: "item"
+					item: { id: "deeperdarker:reinforced_echo_shard", count: 1 }
+					count: 2
+					id: "1139C8F9858ADC27"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 2
+					id: "11E356ECCF948F9C"
+				}
+			]
+			hide_dependency_lines: true
+			dependencies: [ "19C88FA818894CD1" ]
+		}
+		{
+			id: "19853D21F4199D95"
+			icon: { id: "vyx:remembrance_hollow_choir" }
+			x: 19.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:remembrance_hollow_choir", count: 1 }
+					count: 1
+					id: "48E2DB8C687B82F8"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 360, id: "10EB2AC38D849F4F" }
+				{
+					type: "item"
+					item: { id: "minecraft:diamond", count: 1 }
+					count: 3
+					id: "18AB4FF4E994BAC0"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 16
+					id: "17975B4C3543CC0E"
+				}
+			]
+			dependencies: [ "652DEC4A9EB3F14E" ]
+		}
+		{
+			id: "26DE7582205DC956"
+			icon: { id: "vyx:sigil_void_herald" }
+			x: 16.5d
+			y: 3.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:sigil_void_herald", count: 1 }
+					count: 1
+					id: "3BDA22371E4B5A8B"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 130, id: "5912887D65DB5A73" }
+				{
+					type: "item"
+					item: { id: "minecraft:ender_pearl", count: 1 }
+					count: 8
+					id: "64E0F23A061C6A19"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 2
+					id: "38B5EEC4558374FD"
+				}
+			]
+			hide_dependency_lines: true
+			dependencies: [ "19C88FA818894CD1" ]
+		}
+		{
+			id: "57E374FF842E2C05"
+			icon: { id: "vyx:remembrance_void_herald" }
+			x: 19.0d
+			y: 3.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:remembrance_void_herald", count: 1 }
+					count: 1
+					id: "2B1D0E64FD9D9768"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 360, id: "2851FB7C9E699A8C" }
+				{
+					type: "item"
+					item: { id: "minecraft:diamond", count: 1 }
+					count: 3
+					id: "7C3E8FB082B4F596"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 16
+					id: "4E604AD22EF4F8E4"
+				}
+			]
+			dependencies: [ "26DE7582205DC956" ]
+		}
+		{
+			id: "25891A11815F4DBB"
+			icon: { id: "vyx:sigil_mars_broodmother" }
+			x: 22.0d
+			y: -4.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:sigil_mars_broodmother", count: 1 }
+					count: 1
+					id: "6B96863F1F1F4F2D"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 180, id: "56C3070C15402AA9" }
+				{
+					type: "item"
+					item: { id: "stellaris:desh_ingot", count: 1 }
+					count: 6
+					id: "768501C7B33E947B"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 3
+					id: "718A3C9D916C5B26"
+				}
+			]
+			hide_dependency_lines: true
+			dependencies: [ "19C88FA818894CD1" ]
+		}
+		{
+			id: "262DE6594DF535B3"
+			icon: { id: "vyx:remembrance_mars_broodmother" }
+			x: 24.5d
+			y: -4.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:remembrance_mars_broodmother", count: 1 }
+					count: 1
+					id: "411BE2F2B3597A4C"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 480, id: "120EF5814FC3A9D0" }
+				{
+					type: "item"
+					item: { id: "minecraft:netherite_scrap", count: 1 }
+					count: 2
+					id: "665590607B3B2D55"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 20
+					id: "20F6ABBD677CDEDC"
+				}
+			]
+			dependencies: [ "25891A11815F4DBB" ]
+		}
+		{
+			id: "4CA4C032747A48DB"
+			icon: { id: "vyx:sigil_venus_matriarch" }
+			x: 22.0d
+			y: -1.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:sigil_venus_matriarch", count: 1 }
+					count: 1
+					id: "168C7E0CB7FDFAF1"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 180, id: "62CB6933D3343A0C" }
+				{
+					type: "item"
+					item: { id: "powah:crystal_nitro", count: 1 }
+					count: 2
+					id: "4748FFD5BD565B61"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 3
+					id: "66A305FDED6FD40C"
+				}
+			]
+			hide_dependency_lines: true
+			dependencies: [ "19C88FA818894CD1" ]
+		}
+		{
+			id: "2E538E0A5777B1AF"
+			icon: { id: "vyx:remembrance_venus_matriarch" }
+			x: 24.5d
+			y: -1.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:remembrance_venus_matriarch", count: 1 }
+					count: 1
+					id: "1DCDBFE0A44C5654"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 480, id: "59F7C81EFB1A267E" }
+				{
+					type: "item"
+					item: { id: "minecraft:netherite_scrap", count: 1 }
+					count: 2
+					id: "4E891B6B4972D57D"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 20
+					id: "1D17C401A92D09FB"
+				}
+			]
+			dependencies: [ "4CA4C032747A48DB" ]
+		}
+		{
+			id: "7983F0829FB9C23A"
+			icon: { id: "vyx:sigil_mercury_courier" }
+			x: 22.0d
+			y: 1.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:sigil_mercury_courier", count: 1 }
+					count: 1
+					id: "19237AAD6D47E8A3"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 180, id: "131D852E34829075" }
+				{
+					type: "item"
+					item: { id: "stellaris:uranium_ingot", count: 1 }
+					count: 4
+					id: "28E51C955448F163"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 3
+					id: "6349B119ED8D7652"
+				}
+			]
+			hide_dependency_lines: true
+			dependencies: [ "19C88FA818894CD1" ]
+		}
+		{
+			id: "76FB0D2DEBF3BC18"
+			icon: { id: "vyx:remembrance_mercury_courier" }
+			x: 24.5d
+			y: 1.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:remembrance_mercury_courier", count: 1 }
+					count: 1
+					id: "61CDA6C56AF21F4A"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 480, id: "411DDE495761EB42" }
+				{
+					type: "item"
+					item: { id: "minecraft:netherite_scrap", count: 1 }
+					count: 2
+					id: "64CE19A085D5C6B7"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 20
+					id: "3082FA830BD54034"
+				}
+			]
+			dependencies: [ "7983F0829FB9C23A" ]
+		}
+		{
+			id: "2EC6D384811B51F2"
+			icon: { id: "vyx:sigil_jupiter_storm" }
+			x: 22.0d
+			y: 4.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:sigil_jupiter_storm", count: 1 }
+					count: 1
+					id: "1C4629C2D86F3133"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 180, id: "4EB27DA37583638F" }
+				{
+					type: "item"
+					item: { id: "mekanism:alloy_atomic", count: 1 }
+					count: 4
+					id: "70F383C4F1BEE4BE"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 3
+					id: "6C6613DB040CA269"
+				}
+			]
+			hide_dependency_lines: true
+			dependencies: [ "19C88FA818894CD1" ]
+		}
+		{
+			id: "3BD911B1E3322B64"
+			icon: { id: "vyx:remembrance_jupiter_storm" }
+			x: 24.5d
+			y: 4.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:remembrance_jupiter_storm", count: 1 }
+					count: 1
+					id: "310D0A663ACE3DB2"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 500, id: "51EB4B992ABCCCDB" }
+				{
+					type: "item"
+					item: { id: "minecraft:netherite_scrap", count: 1 }
+					count: 2
+					id: "61A9A5DF805423BA"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 20
+					id: "622EE18A08C431FC"
+				}
+			]
+			dependencies: [ "2EC6D384811B51F2" ]
+		}
+		{
+			id: "5E69AA846517A4B2"
+			icon: { id: "vyx:seal_of_cosmos" }
+			x: 27.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:seal_of_cosmos", count: 1 }
+					count: 1
+					id: "2C94289471D41068"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 500, id: "15F9D8B675309BEE" }
+				{
+					type: "item"
+					item: { id: "minecraft:netherite_ingot", count: 1 }
+					count: 2
+					id: "68A5F6DB689F42BA"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 24
+					id: "340FE48F69CC57C2"
+				}
+			]
+			hide_dependency_lines: true
+			dependencies: [
+				"7F51EEAB264487D3"
+				"19853D21F4199D95"
+				"57E374FF842E2C05"
+				"262DE6594DF535B3"
+				"2E538E0A5777B1AF"
+				"76FB0D2DEBF3BC18"
+				"3BD911B1E3322B64"
+			]
+		}
+		{
+			id: "7DF60C33219E08AC"
+			icon: { id: "vyx:sigil_convergence" }
+			x: 29.5d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:sigil_convergence", count: 1 }
+					count: 1
+					id: "2D455DD2E4D48DDE"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 400, id: "26ABA52E64B6FF28" }
+				{
+					type: "item"
+					item: { id: "minecraft:enchanted_golden_apple", count: 1 }
+					count: 1
+					id: "1E73B22047E75894"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 24
+					id: "1DAB0E4FAAC04001"
+				}
+			]
+			dependencies: [ "66A05422407080F3", "5E69AA846517A4B2" ]
+		}
+		{
+			id: "26AEBD333A211D23"
+			icon: { id: "vyx:remembrance_convergence" }
+			x: 32.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:remembrance_convergence", count: 1 }
+					count: 1
+					id: "73F67004DC1EBBEC"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 600, id: "2BCBB0E6D8011797" }
+				{
+					type: "item"
+					item: { id: "minecraft:beacon", count: 1 }
+					count: 1
+					id: "67A5D8F40A02AF0F"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:enchanted_golden_apple", count: 1 }
+					count: 2
+					id: "10D1E41BDF5BEEEF"
+				}
+			]
+			dependencies: [ "7DF60C33219E08AC" ]
+		}
+	]
+}

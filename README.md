@@ -1,11 +1,11 @@
 # Vyx-Craft
 
-**Minecraft `1.21.1` · NeoForge `21.1.269` · 288 Mods · One shared questbook · 1,422 quests · 28 tabs · 6 groups · 12 paths · 8 Branching Realms · 36+ Scaled Bosses**
+**Minecraft `1.21.1` · NeoForge `21.1.269` · 288 Mods · One shared questbook · 1,521 quests · 31 tabs · 6 groups · 12 paths · 8 Branching Realms · 80 Scaled Bosses · 15 Ascendants**
 
 ## Recommended RAM, Java & Shaders
 - **Java:** **Java 21** (required for both client and server)
 - **Client (Prism Launcher):** **6–10 GB RAM** (`Min: 6144 MiB`, `Max: 10240 MiB`) with Java 21 **tuned low-pause G1GC** — ready-to-paste settings in [`prism/client-ram.cfg`](prism/client-ram.cfg)
-- **Shaders, Distant Horizons & PBR Textures:** Ships with **Eclipse Shader `Unstable`** (default, Balanced + Shader Grass + LabPBR/POM) + **Moderate Distant Horizons (`128` chunks, CPU-safe 2-thread / low-priority `SURFACE_ONLY`)** + **Pixlli V58 [3D Foliage] (128x LabPBR)** + **Vyx-Craft Pixlli Complete PBR (`resourcepacks/Vyx-Craft-Pixlli-Complete.zip`)** + 4 alternate shaders (**Complementary Unbound `r5.10.1`**, **Photon `v1.4`**, **Solas `V3.10`**, **Rethinking Voxels `r0.1-beta9`** — press **`K`** to toggle or **`O`** to switch shaders)
+- **Shaders, Distant Horizons & PBR Textures:** Ships with **Eclipse Shader `Unstable`** (default, Balanced + Shader Grass + LabPBR/POM) + **Moderate Distant Horizons (`128` chunks, CPU-safe 2-thread / low-priority `SURFACE_ONLY`)** + **Pixlli V58 [3D Foliage] (128x LabPBR)** + **Vyx-Craft Pixlli Complete PBR (`resourcepacks/Vyx-Craft-Pixlli-Complete.zip`)** + 4 alternate shaders (**Complementary Unbound `r5.10.1`**, **Photon `v1.4`**, **Solas `V3.10`**, **Rethinking Voxels `r0.1-beta9`** — press **`Ctrl+O`** to toggle or **`Shift+O`** to switch shaders)
 - **Dedicated Server:** **10–12 GB RAM** (`-Xms10G -Xmx12G`, pre-configured in [`server/user_jvm_args.txt`](server/user_jvm_args.txt); `8G` minimum for 2–4 players, `14G–16G` for 10+)
 
 ## Quickstart
@@ -20,9 +20,11 @@
 - **Install/update dedicated server (auto-downloads exact NeoForge server version):** see [`server/README.md`](server/README.md)
 - **Deep-Dive Design Docs:** [`docs/PROGRESSION.md`](docs/PROGRESSION.md) · [`docs/PLAYSTYLES.md`](docs/PLAYSTYLES.md)
 
+- **Default keybinds (one cheat sheet, Shift/Ctrl/Alt families):** [`docs/KEYBINDS.md`](docs/KEYBINDS.md)
+
 ## Questbook and recipes
 
-Start at **Welcome to Vyx-Craft** on the Campaign Map. To win, conquer **all 25 boss contracts** on the Hunt Board (**Master Hunter**) **and** complete the campaign to defeat **The Chaos Guardian** and recover a Chaos Shard. Return to **Champions of Vyx-Craft** below the starting quest for your victory reward. All 22 mod guides and 12 playstyle paths are optional.
+Start at **Welcome to Vyx-Craft** on the Campaign Map. To win, conquer **all 36 boss contracts** on the Hunt Board (**Master Hunter**) **and** complete the campaign to defeat **The Chaos Guardian** and recover a Chaos Shard. Return to **Champions of Vyx-Craft** below the starting quest for your victory reward. All 22 mod guides and 12 playstyle paths are optional.
 
 Open [the shared map guide](docs/VYX_CRAFT_PLAYBOOK.md#7-one-questbook-twelve-paths) for path locations, milestone rewards and optional joint projects. The [materials guide](docs/VYX_CRAFT_PLAYBOOK.md#shared-materials-and-recipe-changes) covers interchangeable ingredients and changed crafting patterns.
 

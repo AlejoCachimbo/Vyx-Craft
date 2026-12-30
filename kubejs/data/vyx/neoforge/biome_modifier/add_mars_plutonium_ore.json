@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#stellaris:mars_biomes",
+  "features": "vyx:mars_plutonium_ore",
+  "step": "underground_ores"
+}

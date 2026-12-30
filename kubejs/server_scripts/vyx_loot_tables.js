@@ -1,83 +1,19 @@
 // Vyx-Craft Tiered Boss Drops, Anti-Endgame-Leak Guard & 4-Tier Dungeon Chest Loot
 // (LootJS 3.7.0 · NeoForge 1.21.1 — applies cleanly to all Lootr per-player chests!)
 
-const VYX_LOOT_BOSS_T1 = [
-  'mowziesmobs:ferrous_wroughtnaut',
-  'mowziesmobs:umvuthi',
-  'mobs_of_mythology:automaton',
-  'bosses_of_mass_destruction:void_blossom',
-  'block_factorys_bosses:pirate_captain',
-  'block_factorys_bosses:yeti',
-  'twilightforest:naga',
-  'twilightforest:lich',
-  'twilightforest:minoshroom',
-  'aether:slider',
-  'eternal_starlight:the_gatekeeper',
-  'legendary_monsters:cloud_golem',
-  'legendary_monsters:skeletosaurus',
-  'legendary_monsters:dune_sentinel',
-]
+// Boss ids and tiers come from startup_scripts/vyx_boss_registry.js so a new boss gets loot automatically.
+function vyxLootBosses(tier, mini) {
+  return Object.keys(global.VYX_BOSSES).filter(id => {
+    let boss = global.VYX_BOSSES[id]
+    return boss.tier === tier && !!boss.mini === mini
+  })
+}
 
-const VYX_LOOT_BOSS_T2 = [
-  'mowziesmobs:frostmaw',
-  'mowziesmobs:sculptor',
-  'aquamirae:captain_cornelia',
-  'aquamirae:maze_mother',
-  'bosses_of_mass_destruction:lich',
-  'block_factorys_bosses:sandworm',
-  'block_factorys_bosses:kraken',
-  'graveyard:lich',
-  'born_in_chaos_v1:lord_pumpkinhead',
-  'born_in_chaos_v1:krampus',
-  'twilightforest:knight_phantom',
-  'twilightforest:hydra',
-  'twilightforest:ur_ghast',
-  'twilightforest:alpha_yeti',
-  'twilightforest:snow_queen',
-  'aether:valkyrie_queen',
-  'aether:sun_spirit',
-  'deep_aether:eots_controller',
-  'legendary_monsters:frostbitten_golem',
-  'legendary_monsters:overgrown_colossus',
-  'legendary_monsters:ancient_guardian',
-  'legendary_monsters:posessed_paladin',
-  'cataclysm:netherite_monstrosity',
-]
-
-const VYX_LOOT_BOSS_T3 = [
-  'undergarden:forgotten_guardian',
-  'eternal_starlight:starlight_golem',
-  'eternal_starlight:lunar_monstrosity',
-  'eternal_starlight:permafrost',
-  'bosses_of_mass_destruction:gauntlet',
-  'block_factorys_bosses:underworld_knight',
-  'block_factorys_bosses:infernal_dragon',
-  'darkdoppelganger:dark_doppelganger',
-  'legendary_monsters:withered_abomination',
-  'legendary_monsters:lava_eater',
-  'legendary_monsters:shulker_mimic',
-  'cataclysm:ancient_remnant',
-  'cataclysm:maledictus',
-  'cataclysm:the_leviathan',
-  'cataclysm:scylla',
-  'minecraft:wither',
-  'iceandfire:fire_dragon',
-  'iceandfire:ice_dragon',
-  'iceandfire:lightning_dragon',
-]
-
-const VYX_LOOT_BOSS_T4 = [
-  'minecraft:warden',
-  'minecraft:ender_dragon',
-  'bosses_of_mass_destruction:obsidilith',
-  'cataclysm:the_harbinger',
-]
-
-const VYX_LOOT_BOSS_T5 = [
-  'cataclysm:ignis',
-  'cataclysm:ender_guardian',
-  'draconicevolution:draconic_guardian',
-]
+const VYX_LOOT_BOSS_T1 = vyxLootBosses(1, false)
+const VYX_LOOT_BOSS_T2 = vyxLootBosses(2, false)
+const VYX_LOOT_BOSS_T3 = vyxLootBosses(3, false)
+const VYX_LOOT_BOSS_T4 = vyxLootBosses(4, false)
+const VYX_LOOT_BOSS_T5 = vyxLootBosses(5, false)
 
 // =========================================================================
 // CHEST TABLE TIER REGEXES (Matches Vanilla, YUNG's, Towns & Towers,
@@ -142,6 +78,16 @@ LootJS.modifiers(event => {
     .addLoot(LootEntry.of('draconicevolution:draconium_ingot').setCount([4, 8]))
     .addLoot(LootEntry.of('relics:relic_experience_bottle').setCount([8, 12]))
 
+  // Mini-bosses: a chance at their tier's catalyst, not a guarantee, because they respawn naturally
+  for (let tier = 1; tier <= 4; tier++) {
+    let minis = vyxLootBosses(tier, true)
+    if (minis.length === 0) continue
+    event.addEntityModifier(minis)
+      .addLoot(LootEntry.of('vyx:tier_' + tier + '_catalyst').randomChance(0.12))
+      .addLoot(LootEntry.of('apotheosis:gem_dust').setCount([1, tier + 1]))
+      .addLoot(LootEntry.of('relics:relic_experience_bottle').setCount([1, tier]).randomChance(0.40))
+  }
+
   // Mod-specific boss drop guarantees
   event.addEntityModifier('graveyard:lich')
     .addLoot(LootEntry.of('graveyard:corruption').setCount([2, 4]))
@@ -151,6 +97,12 @@ LootJS.modifiers(event => {
 
   event.addEntityModifier('deep_aether:eots_controller')
     .addLoot(LootEntry.of('deep_aether:skyjade').setCount([3, 6]))
+
+  // The Gauntlet leaves its reward in a chest, so entity modifiers never reach it
+  event.addTableModifier('bosses_of_mass_destruction:chests/gauntlet')
+    .addLoot(LootEntry.of('vyx:tier_3_catalyst'))
+    .addLoot(LootEntry.of('apotheosis:gem_dust').setCount([4, 8]))
+    .addLoot(LootEntry.of('relics:relic_experience_bottle').setCount([2, 5]))
 
   event.addEntityModifier('mobs_of_mythology:automaton')
     .addLoot(LootEntry.of('mobs_of_mythology:automaton_head'))

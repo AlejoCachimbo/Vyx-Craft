@@ -738,8 +738,8 @@ ServerEvents.recipes(function (event) {
     uses: 80,
   }).id('vyx:gi_sanguine_catalyst_tier3')
 
-  // 56. Sanguine + AE2 + Neo Vitae -> 2x Hostile Neural Networks Blank Data Model
-  event.shaped('2x hostilenetworks:blank_data_model', [
+  // 56. Sanguine + AE2 + Neo Vitae -> Hostile Neural Networks Blank Data Model (max stack 1)
+  event.shaped('hostilenetworks:blank_data_model', [
     'GTG',
     'PCP',
     'GBG',

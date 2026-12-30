@@ -6,7 +6,7 @@
 	autofocus_id: "22E6E82E534CE37D"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 26
+	order_index: 28
 	quest_links: [
 		{
 			id: "57642A6FBCA5F369"
@@ -1471,7 +1471,7 @@
 		}
 		{
 			id: "52BB1B2153EE71A8"
-			icon: { id: "stellaris:fuel_rocket_motor" }
+			icon: { id: "stellaris:rocket_engine" }
 			x: 10.0d
 			y: 5.0d
 			shape: "gear"
@@ -1479,7 +1479,7 @@
 			tasks: [
 				{
 					type: "item"
-					item: { id: "stellaris:fuel_rocket_motor", count: 1 }
+					item: { id: "stellaris:rocket_engine", count: 1 }
 					count: 1
 					id: "1E677A1D3B55731D"
 				}
@@ -1523,7 +1523,7 @@
 				}
 				{
 					type: "item"
-					item: { id: "stellaris:position_module", count: 1 }
+					item: { id: "stellaris:oil_finder_module", count: 1 }
 					count: 1
 					id: "7888BA322E704A49"
 				}

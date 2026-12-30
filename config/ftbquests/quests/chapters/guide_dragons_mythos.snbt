@@ -6,7 +6,7 @@
 	autofocus_id: "38B77B4BC0E2D4B3"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 24
+	order_index: 26
 	quest_links: [
 		{
 			id: "61B8D17B963B8034"
@@ -1449,8 +1449,8 @@
 				{ type: "xp", xp: 195, id: "6F24BBB66177DABA" }
 				{
 					type: "item"
-					item: { id: "mowziesmobs:frostmaw_plushie", count: 1 }
-					count: 1
+					item: { id: "minecraft:blue_ice", count: 1 }
+					count: 8
 					id: "76C097C282DA25DE"
 				}
 				{
@@ -1688,7 +1688,7 @@
 		}
 		{
 			id: "4F328552499F7401"
-			icon: { id: "mobs_of_mythology:mythical_guide_book" }
+			icon: { id: "mobs_of_mythology:bronze_ingot" }
 			x: 22.5d
 			y: 7.5d
 			shape: "diamond"
@@ -1696,7 +1696,7 @@
 			tasks: [
 				{
 					type: "item"
-					item: { id: "mobs_of_mythology:mythical_guide_book", count: 1 }
+					item: { id: "mobs_of_mythology:bronze_ingot", count: 1 }
 					count: 1
 					id: "660473C17BAEC258"
 				}
@@ -1705,8 +1705,8 @@
 				{ type: "xp", xp: 215, id: "1D45BC1CCF8B6910" }
 				{
 					type: "item"
-					item: { id: "mobs_of_mythology:drake_egg", count: 1 }
-					count: 1
+					item: { id: "mobs_of_mythology:gear", count: 1 }
+					count: 4
 					id: "296BDC078BD9C995"
 				}
 				{

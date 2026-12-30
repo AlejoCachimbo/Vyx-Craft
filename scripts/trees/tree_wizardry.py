@@ -910,7 +910,7 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.2,
                 "xp": 75,
-                "reward": "irons_spellbooks:gold_spell_book irons_spellbooks:casters_tea*2",
+                "reward": "irons_spellbooks:gold_spell_book irons_spellbooks:oakskin_elixir*2",
                 "desc": [
                     "Craft a Copper Spell Book (Flimsy Journal, 5 slots) from copper, string, and paper, then upgrade to an Iron Spell Book (Ironbound Tome, 6 slots) with chains and leather. Always place your book in the dedicated Curios Spell Book slot—holding it in your hotbar will not open the spell wheel!",
                     "Hold your spell wheel key (default R) to pick an inscribed spell and press your cast key (default V) to cast while keeping weapons or shields ready in both hands.",
@@ -1560,8 +1560,8 @@ TREES = [
                 "x": 12.5,
                 "y": 5.0,
                 "deps": ["flamberge_hellrazor"],
-                "item": "cataclysm_spellbooks:murasama_blade cataclysm_spellbooks:monstrous_flamberge",
-                "icon": "cataclysm_spellbooks:murasama_blade",
+                "item": "cataclysm_spellbooks:monstrous_flamberge",
+                "icon": "cataclysm_spellbooks:monstrous_flamberge",
                 "shape": "diamond",
                 "xp": 240,
                 "reward": "cataclysm_spellbooks:monstrous_wizard_hat irons_spellbooks:epic_ink*2",
@@ -1656,7 +1656,7 @@ TREES = [
                 "shape": "gear",
                 "size": 1.2,
                 "xp": 410,
-                "reward": "cataclysm_spellbooks:technomancy_rune*4 cataclysm_spellbooks:engineers_power_glove",
+                "reward": "cataclysm_spellbooks:technomancy_rune*4 cataclysm_spellbooks:arcane_cog*4",
                 "desc": [
                     "Craft the Disc Driver spellbook and enter the high-tech Technomancy school—fusing laser barrages, tactical missiles, and cybernetic shields directly into Iron's casting system.",
                     "In Vyx-Craft, the Technomancy Upgrade Orb is deeply intertwined across magic and engineering: surround an Empty Upgrade Orb with four Eternal Starlight Aethersent Ingots, two Harbinger Witherite Ingots, and two Tier 3 Tech components!",
@@ -1675,7 +1675,7 @@ TREES = [
                 "shape": "octagon",
                 "size": 1.3,
                 "xp": 480,
-                "reward": "cataclysm_spellbooks:gauntlet_of_power cataclysm_spellbooks:excel_upgrade_cooldown",
+                "reward": "cataclysm_spellbooks:technomancy_upgrade_orb cataclysm_spellbooks:arcane_cog*4",
                 "desc": [
                     "Assemble the Excelsius Power Exosuit (Power Visors, Power Chestplate, Leggings, and Greaves) from Harbinger mechanical parts, Witherite, and Technomancy components—or swap its modular visor and chest core to Speed or Resist variants to match any encounter.",
                     "Socket Technomancy Upgrade Orbs, Cooldown Orbs, and the rewarded Excelsius Cooldown module alongside the Gauntlet of Power to turn yourself into a flying, spell-slinging magitech juggernaut.",

@@ -6,7 +6,7 @@
 	autofocus_id: "2F81EA342E05A7E3"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 18
+	order_index: 20
 	quest_links: [
 		{
 			id: "4556536E43563F16"
@@ -587,7 +587,7 @@
 				}
 				{
 					type: "item"
-					item: { id: "thaumaturge:nitor", count: 1 }
+					item: { id: "thaumaturge:nitor_yellow", count: 1 }
 					count: 2
 					id: "7867D3049FEA2949"
 				}

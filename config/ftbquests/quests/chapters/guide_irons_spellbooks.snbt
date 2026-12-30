@@ -6,7 +6,7 @@
 	autofocus_id: "6F2B14F2E4CCEE1D"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 15
+	order_index: 17
 	quest_links: [
 		{
 			id: "734C7586D1399727"
@@ -152,7 +152,7 @@
 				}
 				{
 					type: "item"
-					item: { id: "irons_spellbooks:casters_tea", count: 1 }
+					item: { id: "irons_spellbooks:oakskin_elixir", count: 1 }
 					count: 2
 					id: "3D904A64CF0FF4E2"
 				}
@@ -1531,7 +1531,7 @@
 		}
 		{
 			id: "6DE6F013B47ECD65"
-			icon: { id: "cataclysm_spellbooks:murasama_blade" }
+			icon: { id: "cataclysm_spellbooks:monstrous_flamberge" }
 			x: 12.5d
 			y: 5.0d
 			shape: "diamond"
@@ -1539,15 +1539,9 @@
 			tasks: [
 				{
 					type: "item"
-					item: { id: "cataclysm_spellbooks:murasama_blade", count: 1 }
-					count: 1
-					id: "740F44FD22208823"
-				}
-				{
-					type: "item"
 					item: { id: "cataclysm_spellbooks:monstrous_flamberge", count: 1 }
 					count: 1
-					id: "74DB59BF1C92A260"
+					id: "740F44FD22208823"
 				}
 			]
 			rewards: [
@@ -1756,8 +1750,8 @@
 				}
 				{
 					type: "item"
-					item: { id: "cataclysm_spellbooks:engineers_power_glove", count: 1 }
-					count: 1
+					item: { id: "cataclysm_spellbooks:arcane_cog", count: 1 }
+					count: 4
 					id: "5B0AA2E05163E06D"
 				}
 			]
@@ -1800,14 +1794,14 @@
 				{ type: "xp", xp: 480, id: "7A696E834E0D1B27" }
 				{
 					type: "item"
-					item: { id: "cataclysm_spellbooks:gauntlet_of_power", count: 1 }
+					item: { id: "cataclysm_spellbooks:technomancy_upgrade_orb", count: 1 }
 					count: 1
 					id: "328A547100ADA54B"
 				}
 				{
 					type: "item"
-					item: { id: "cataclysm_spellbooks:excel_upgrade_cooldown", count: 1 }
-					count: 1
+					item: { id: "cataclysm_spellbooks:arcane_cog", count: 1 }
+					count: 4
 					id: "1B4F5C610BBF6287"
 				}
 			]

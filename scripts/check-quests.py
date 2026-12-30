@@ -4,10 +4,25 @@ from itertools import combinations
 from math import dist
 from pathlib import Path
 import json
+import os
+import re
 import runpy
+import sys
 
-CATALOG_PATH = Path("/tmp/vyx-book-tools/catalog_262.json")
-CATALOG = set(json.loads(CATALOG_PATH.read_text())) if CATALOG_PATH.exists() else None
+ITEM_CATALOG_PATH = Path(os.environ.get("VYX_ITEM_CATALOG", "/home/alejo/.cache/vyx-testserver/item_catalog.json"))
+ENTITY_CATALOG_PATH = Path(os.environ.get("VYX_ENTITY_CATALOG", "/home/alejo/.cache/vyx-testserver/entity_catalog.json"))
+
+if ITEM_CATALOG_PATH.exists():
+    ITEM_CATALOG = set(json.loads(ITEM_CATALOG_PATH.read_text(encoding="utf-8")))
+else:
+    ITEM_CATALOG = None
+    print(f"WARNING: Item catalog not found at {ITEM_CATALOG_PATH} — item ID checks are SKIPPED!", file=sys.stderr)
+
+if ENTITY_CATALOG_PATH.exists():
+    ENTITY_CATALOG = set(json.loads(ENTITY_CATALOG_PATH.read_text(encoding="utf-8")))
+else:
+    ENTITY_CATALOG = None
+    print(f"WARNING: Entity catalog not found at {ENTITY_CATALOG_PATH} — entity ID checks are SKIPPED!", file=sys.stderr)
 
 g = runpy.run_path(str(Path(__file__).with_name("generate-quests.py")))
 chapters, lang, chapter_groups = g["build"]()
@@ -24,14 +39,18 @@ for q in quests:
     assert all(lang[key + "." + part] for part in ("title", "quest_subtitle", "quest_desc"))
     ids.extend(e["id"] for e in [q, *q["tasks"], *q["rewards"]])
     assert q["tasks"] and {r["type"] for r in q["rewards"]} == {"item", "xp"}
+    if ITEM_CATALOG is not None:
+        assert q["icon"]["id"] in ITEM_CATALOG, f"Unknown quest icon {q['icon']['id']} in {lang[key + '.title']}"
     for t in q["tasks"]:
-        if t["type"] == "item" and CATALOG is not None:
-            assert t["item"]["id"] in CATALOG, f"Unknown task item {t['item']['id']}"
+        if t["type"] == "item" and ITEM_CATALOG is not None:
+            assert t["item"]["id"] in ITEM_CATALOG, f"Unknown task item {t['item']['id']} in {lang[key + '.title']}"
+        elif t["type"] == "kill" and ENTITY_CATALOG is not None:
+            assert t["entity"] in ENTITY_CATALOG, f"Unknown kill entity {t['entity']} in {lang[key + '.title']}"
     for r in q["rewards"]:
         if r["type"] == "item":
             assert 1 <= r["count"] <= 64
-            if CATALOG is not None:
-                assert r["item"]["id"] in CATALOG, f"Unknown reward item {r['item']['id']}"
+            if ITEM_CATALOG is not None:
+                assert r["item"]["id"] in ITEM_CATALOG, f"Unknown reward item {r['item']['id']} in {lang[key + '.title']}"
         else:
             assert 0 < r["xp"] <= 1000
     deps = q.get("dependencies", [])
@@ -43,8 +62,8 @@ for i, c in enumerate(chapters):
     assert c["order_index"] == i and lang[f"chapter.{c['id']}.title"]
     assert c["group"] in group_id_set
     assert c["autofocus_id"] in {q["id"] for q in c["quests"]}
-    if CATALOG is not None:
-        assert c["icon"]["id"] in CATALOG, f"Unknown chapter icon {c['icon']['id']}"
+    if ITEM_CATALOG is not None:
+        assert c["icon"]["id"] in ITEM_CATALOG, f"Unknown chapter icon {c['icon']['id']} in {c['filename']}"
     for link in c["quest_links"]:
         ids.append(link["id"])
         assert link["linked_quest"] in by_id
@@ -61,7 +80,7 @@ for c in guides:
         deps = q.get("dependencies", [])
         assert len(deps) >= 1 and set(deps) <= (chap_ids | {home}), f"Invalid guide deps in {c['filename']}"
         assert len(lang[f"quest.{q['id']}.quest_desc"]) >= 2
-        assert q["tasks"][0]["type"] == "item"
+        assert q["tasks"][0]["type"] in ("item", "checkmark", "kill")
 
 
 def reachable(skip=(), strict=False):
@@ -95,7 +114,7 @@ assert "min_required_dependencies" not in by_id[victory]
 assert set(by_id[victory]["dependencies"]) == {master, campaign("t5_chaos")}
 skip_guides = {q["id"] for c in guides for q in c["quests"]}
 skip_story = {q["id"] for q in chapter["quests"]} - {home, victory}
-# Victory requires BOTH all 25 bosses (master_hunter) AND the Chaos Guardian (t5_chaos).
+# Victory requires BOTH all 36 bosses (master_hunter) AND the Chaos Guardian (t5_chaos).
 assert victory not in reachable(skip_story | skip_guides)
 assert victory not in reachable({campaign("t5_chaos")})
 assert victory not in reachable({master})
@@ -124,7 +143,6 @@ for a, b, _, _, item, count, _, _ in g["PROJECTS"]:
     assert len(q["dependencies"]) == 2 and "min_required_dependencies" not in q
     assert q["tasks"][0]["count"] == count and q["tasks"][0]["item"]["id"] == item
 
-import json, re
 for snbt_file in (g["BOOK"] / "lang/en_us.snbt", g["BOOK"] / "chapter_groups.snbt"):
     raw = snbt_file.read_text(encoding="utf-8")
     for m in re.finditer(r'"([^"\\]*(?:\\.[^"\\]*)*)"', raw):
@@ -138,5 +156,5 @@ for file, text in g["render"]().items():
 
 print(
     f"{len(quests)} reachable quests across {len(chapters)} tabs ({len(chapter_groups)} chapter groups), "
-    f"{len(ids)} unique IDs, {len(guides)} branching guide trees, 12 campaign routes and all 25 hunt requirements passed!"
+    f"{len(ids)} unique IDs, {len(guides)} branching guide trees, 12 campaign routes and all {len(contracts)} hunt requirements passed!"
 )

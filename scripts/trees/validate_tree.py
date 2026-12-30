@@ -1,17 +1,29 @@
 #!/usr/bin/env python3
-"""Validate one or more scripts/trees/tree_*.py modules against catalog_262.json."""
+"""Validate one or more scripts/trees/tree_*.py modules against item & entity catalogs."""
 import json
 import math
+import os
 import runpy
 import sys
 from itertools import combinations
 from pathlib import Path
 
-CATALOG_PATH = Path("/tmp/vyx-book-tools/live_catalog.json")
-if not CATALOG_PATH.exists():
-    CATALOG_PATH = Path("/tmp/vyx-book-tools/catalog_262.json")
-CATALOG = set(json.load(open(CATALOG_PATH)))
-VALID_GROUPS = {"rpg", "engineering", "magic", "realms", "endgame"}
+ITEM_CATALOG_PATH = Path(os.environ.get("VYX_ITEM_CATALOG", "/home/alejo/.cache/vyx-testserver/item_catalog.json"))
+ENTITY_CATALOG_PATH = Path(os.environ.get("VYX_ENTITY_CATALOG", "/home/alejo/.cache/vyx-testserver/entity_catalog.json"))
+
+if ITEM_CATALOG_PATH.exists():
+    CATALOG = set(json.loads(ITEM_CATALOG_PATH.read_text(encoding="utf-8")))
+else:
+    CATALOG = None
+    print(f"WARNING: Item catalog not found at {ITEM_CATALOG_PATH} — item ID checks are SKIPPED!", file=sys.stderr)
+
+if ENTITY_CATALOG_PATH.exists():
+    ENTITY_CATALOG = set(json.loads(ENTITY_CATALOG_PATH.read_text(encoding="utf-8")))
+else:
+    ENTITY_CATALOG = None
+    print(f"WARNING: Entity catalog not found at {ENTITY_CATALOG_PATH} — entity ID checks are SKIPPED!", file=sys.stderr)
+
+VALID_GROUPS = {"core", "rpg", "engineering", "magic", "realms", "endgame"}
 VALID_SHAPES = {"circle", "hexagon", "square", "diamond", "gear", "pentagon", "octagon", "rsquare"}
 
 
@@ -20,8 +32,8 @@ def check_item_spec(spec: str, ctx: str, errors: list[str]):
         iid, _, cnt = part.partition("*")
         if ":" not in iid:
             iid = "minecraft:" + iid
-        if iid not in CATALOG:
-            errors.append(f"{ctx}: item '{iid}' not in catalog_262.json")
+        if CATALOG is not None and iid not in CATALOG:
+            errors.append(f"{ctx}: item '{iid}' not in {ITEM_CATALOG_PATH.name}")
         if cnt:
             try:
                 n = int(cnt)
@@ -48,8 +60,8 @@ def validate_module(path: Path) -> tuple[int, int, list[str]]:
         if t.get("group") not in VALID_GROUPS:
             errors.append(f"{slug}: invalid group '{t.get('group')}'")
         icon = t.get("icon", "")
-        if icon not in CATALOG:
-            errors.append(f"{slug}: chapter icon '{icon}' not in catalog_262.json")
+        if CATALOG is not None and icon not in CATALOG:
+            errors.append(f"{slug}: chapter icon '{icon}' not in {ITEM_CATALOG_PATH.name}")
         qs = t.get("quests", [])
         if len(qs) < 15:
             errors.append(f"{slug}: only {len(qs)} quests (expected rich branching tree >= 15)")
@@ -70,7 +82,18 @@ def validate_module(path: Path) -> tuple[int, int, list[str]]:
             xp = q.get("xp", 0)
             if not (10 <= xp <= 600):
                 errors.append(f"{slug}/{qid}: xp {xp} out of 10..600")
-            check_item_spec(q.get("item", ""), f"{slug}/{qid}.item", errors)
+            task = q.get("item", "")
+            if isinstance(task, dict):
+                if task.get("type") == "kill":
+                    ent = task.get("entity", "")
+                    if ENTITY_CATALOG is not None and ent not in ENTITY_CATALOG:
+                        errors.append(f"{slug}/{qid}.entity: '{ent}' not in {ENTITY_CATALOG_PATH.name}")
+                elif task.get("type") != "checkmark":
+                    errors.append(f"{slug}/{qid}.item: unsupported dict task {task}")
+                if not q.get("icon"):
+                    errors.append(f"{slug}/{qid}: dict task requires explicit icon")
+            else:
+                check_item_spec(task, f"{slug}/{qid}.item", errors)
             if q.get("icon"):
                 check_item_spec(q["icon"], f"{slug}/{qid}.icon", errors)
             check_item_spec(q.get("reward", ""), f"{slug}/{qid}.reward", errors)

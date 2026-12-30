@@ -1,17 +1,27 @@
 // Vyx-Craft 5-Tier Ranged Weapon Damage Scaling & Arrow-Damage Bridge (NeoForge 1.21.1 · KubeJS 7)
-// Keeps bows, crossbows, muskets, slingshots, potato cannons, throwing weapons, lasers,
-// Silent Gear ranged gear, and tridents scaling smoothly alongside melee across Tiers 1-5.
-// Also bridges apothic_attributes:arrow_damage onto non-AbstractArrow modded projectiles
-// (which Apothic Attributes skips natively) without double-dipping real arrows.
+// Registers into global.vyxCombatHooks.rangedBonus so it runs inside the single
+// beforeHurt pipeline in vyx_damage_unification.js (before boss hit cap and overflow divisor).
 
 let VyxAbstractArrow = null
 let VyxSgGearData = null
 let VyxSgGearProperties = null
-try { VyxAbstractArrow = Java.loadClass('net.minecraft.world.entity.projectile.AbstractArrow') } catch (e) {}
+try { VyxAbstractArrow = Java.loadClass('net.minecraft.world.entity.projectile.AbstractArrow') } catch (e) {
+  console.error('[Vyx RangedScaling] AbstractArrow unavailable: ' + e)
+}
 try {
   VyxSgGearData = Java.loadClass('net.silentchaos512.gear.util.GearData')
   VyxSgGearProperties = Java.loadClass('net.silentchaos512.gear.setup.gear.GearProperties')
-} catch (e) {}
+} catch (e) {
+  console.error('[Vyx RangedScaling] SilentGear classes unavailable: ' + e)
+}
+
+let vyxRangedLogOnce = false
+function vyxRangedErr(msg, e) {
+  if (!vyxRangedLogOnce) {
+    vyxRangedLogOnce = true
+    console.error('[Vyx RangedScaling] ' + msg + ': ' + e)
+  }
+}
 
 const VYX_RANGED_TIER_MULT = [
   // === Tier 5 (Cosmic / Pinnacle) ===
@@ -57,8 +67,6 @@ const VYX_RANGED_TIER_MULT = [
   { match: /^l2weaponry:(netherite|totemic_gold|poseidite|fiery|knightmetal|ironwood|steeleaf)_/, mult: 1.28 },
 ]
 
-// Fallback projectile-entity patterns for thrown consumables/boomerangs/daggers where
-// the hand slot may already be empty or switched by the time the projectile lands.
 const VYX_PROJ_FALLBACK_MULT = [
   { match: /^cataclysm:/, mult: 1.45 },
   { match: /^neovitae:.*dagger/, mult: 1.40 },
@@ -70,32 +78,20 @@ const VYX_PROJ_FALLBACK_MULT = [
   { match: /^create:potato_projectile$/, mult: 1.28 },
 ]
 
-// Pure magic spell damage sources are scaled in vyx_damage_unification.js and should
-// NOT receive the non-arrow apothic_attributes:arrow_damage bridge.
 function vyxIsPureSpellDamage(source) {
-  try {
-    let holder = source.typeHolder()
-    if (holder) {
-      let keyOpt = holder.unwrapKey()
-      if (keyOpt && keyOpt.isPresent()) {
-        let id = String(keyOpt.get().location()).toLowerCase()
-        if (
-          id.indexOf('irons_spellbooks:') === 0 ||
-          id.indexOf('cataclysm_spellbooks:') === 0 ||
-          id.indexOf('ars_nouveau:') === 0 ||
-          id.indexOf('thaumaturge:') === 0 ||
-          id.indexOf('malum:') === 0 ||
-          id.indexOf('evilcraft:') === 0 ||
-          id.indexOf('neovitae:') === 0 ||
-          id === 'minecraft:magic' ||
-          id === 'minecraft:indirect_magic'
-        ) {
-          return true
-        }
-      }
-    }
-  } catch (e) {}
-  return false
+  let id = global.vyxGetDamageTypeId(source)
+  if (!id) return false
+  return (
+    id.indexOf('irons_spellbooks:') === 0 ||
+    id.indexOf('cataclysm_spellbooks:') === 0 ||
+    id.indexOf('ars_nouveau:') === 0 ||
+    id.indexOf('thaumaturge:') === 0 ||
+    id.indexOf('malum:') === 0 ||
+    id.indexOf('evilcraft:') === 0 ||
+    id.indexOf('neovitae:') === 0 ||
+    id === 'minecraft:magic' ||
+    id === 'minecraft:indirect_magic'
+  )
 }
 
 function vyxSilentGearRangedMult(stack) {
@@ -115,6 +111,7 @@ function vyxSilentGearRangedMult(stack) {
       }
     }
   } catch (e) {
+    vyxRangedErr('silentGear', e)
     stat = 2.0
   }
 
@@ -144,17 +141,10 @@ function vyxProjFallbackMult(projId) {
   return 1.0
 }
 
-EntityEvents.beforeHurt(event => {
+global.vyxCombatHooks.rangedBonus = function (target, source, attacker, dmg) {
   try {
-    let source = event.source
-    if (!source) return
-    let attacker = source.player
-    if (!attacker) return
     let direct = source.immediate
-    // Only scale player-fired projectiles (immediate entity != player)
-    if (!direct || direct === attacker) return
-    let target = event.entity
-    if (!target || target.isPlayer()) return
+    if (!direct || direct === attacker) return dmg
 
     let mult = vyxRangedMult(attacker.mainHandItem)
     if (mult <= 1.0) mult = vyxRangedMult(attacker.offHandItem)
@@ -163,9 +153,6 @@ EntityEvents.beforeHurt(event => {
       mult = vyxProjFallbackMult(projId)
     }
 
-    // Bridge apothic_attributes:arrow_damage onto non-AbstractArrow modded projectiles
-    // (muskets, slingshots, potato cannons, throwing daggers, Cataclysm/Oritech ranged)
-    // without double-dipping real AbstractArrow projectiles or pure magic spells.
     let arrowBridgeMult = 1.0
     if (VyxAbstractArrow && !(direct instanceof VyxAbstractArrow) && !vyxIsPureSpellDamage(source)) {
       let arrowAttr = attacker.getAttribute('apothic_attributes:arrow_damage')
@@ -178,14 +165,9 @@ EntityEvents.beforeHurt(event => {
     }
 
     let totalMult = mult * arrowBridgeMult
-    if (totalMult > 1.0) {
-      let nextDmg = event.damage * totalMult
-      if (global.vyxCapBossHit) {
-        nextDmg = global.vyxCapBossHit(target, nextDmg, attacker, source)
-      }
-      event.setDamage(nextDmg)
-    }
+    return totalMult > 1.0 ? dmg * totalMult : dmg
   } catch (e) {
-    // Never interrupt entity damage ticking
+    vyxRangedErr('rangedBonus', e)
+    return dmg
   }
-})
+}

@@ -1,8 +1,8 @@
 # Vyx-Craft Master Playbook & Player Guide
 
-**Minecraft `1.21.1` · NeoForge `21.1.269` · 288 Mods · 1,422 quests · 28 tabs · 6 groups · 12 Playstyles · 8 Branching Realms · 36+ Scaled Bosses**
+**Minecraft `1.21.1` · NeoForge `21.1.269` · 288 Mods · 1,521 quests · 31 tabs · 6 groups · 12 Playstyles · 8 Branching Realms · 80 Scaled Bosses · 15 Ascendants**
 
-**How to win** — Open FTB Quests and check **Welcome to Vyx-Craft**. Conquer **both** victory pillars: defeat all **25 boss contracts** on the Hunt Board (**Master Hunter**) **and** finish the space campaign to defeat **The Chaos Guardian** in the End and recover a Chaos Shard. Then check **Champions of Vyx-Craft** just below Welcome to claim your victory reward. You can keep playing after winning.
+**How to win** — Open FTB Quests and check **Welcome to Vyx-Craft**. Conquer **both** victory pillars: defeat all **36 boss contracts** on the Hunt Board (**Master Hunter**) **and** finish the space campaign to defeat **The Chaos Guardian** in the End and recover a Chaos Shard. Then check **Champions of Vyx-Craft** just below Welcome to claim your victory reward. You can keep playing after winning.
 
 ---
 
@@ -13,7 +13,7 @@
 2. **Java:** Java 21 (Temurin or Zulu recommended).
 3. **Client RAM & GC:** `6144–10240 MiB` (`6–10 GB`) with Java 21 **tuned low-pause G1GC** (`-XX:+UseG1GC -XX:MaxGCPauseMillis=50`, preset in [`prism/client-ram.cfg`](../prism/client-ram.cfg)) for smooth frametimes without Generational ZGC crashes.
 4. **Default Shader, Distant Horizons & Pixlli PBR (Pre-Tuned):**
-   - **Default Shader:** **Eclipse Shader `Unstable`** pre-configured on **Balanced (Medium)** + **3D Shader Grass ON** (Medium density/quality, `32.5` range) + **LabPBR 1.3 / POM** + **Distant Horizons** fading/AO/SSR (entity shadows disabled for FPS, player shadow kept). Alternate shaders (**Complementary Unbound `r5.10.1`**, **Photon `v1.4`**, **Solas `V3.10`**, **Rethinking Voxels `r0.1-beta9`**) are included — press **`K`** to toggle or **`O`** to switch.
+   - **Default Shader:** **Eclipse Shader `Unstable`** pre-configured on **Balanced (Medium)** + **3D Shader Grass ON** (Medium density/quality, `32.5` range) + **LabPBR 1.3 / POM** + **Distant Horizons** fading/AO/SSR (entity shadows disabled for FPS, player shadow kept). Alternate shaders (**Complementary Unbound `r5.10.1`**, **Photon `v1.4`**, **Solas `V3.10`**, **Rethinking Voxels `r0.1-beta9`**) are included — press **`Ctrl+O`** to toggle or **`Shift+O`** to switch.
    - **Moderate Distant Horizons (`config/DistantHorizons.toml`):** Active by default at **`128`-chunk radius**, `MEDIUM` horizontal/vertical quality, **`SURFACE_ONLY`** background generation capped at **2 low-priority threads (`threadPriority = 2`, `50%` duty cycle)**, with non-terrain pocket/orbit dimensions ignored and DH clouds/SSAO handed off to Eclipse so your CPU never pegs at 100%.
    - **PBR Resource Packs:** Includes **Pixlli `V58` [3D Foliage] (128x LabPBR/POM)** plus **`Vyx-Craft-Pixlli-Complete.zip`** (17,617 additional modded + missing vanilla 1.21.1 LabPBR 1.3 textures across 97 namespaces, zero overlap — enable both in *Options → Resource Packs*).
 5. **Custom Start Screen:** FancyMenu v3 displays pack version, RAM/shader tips, and multiplayer features cleanly on the title screen with Realms clutter hidden.
@@ -25,6 +25,7 @@
 
 ### Co-op Party & Base Protection Rules
 - **Map & Waypoints:** **Xaero's Minimap**, **Xaero's World Map**, and **XaeroPlus** handle minimap, fullscreen world mapping, cave mode, and cross-dimension boss/Waystone waypoints (FTB Chunks' built-in minimap HUD is pre-disabled in [`config/ftbchunks-client.snbt`](../config/ftbchunks-client.snbt) so there is zero HUD overlap while keeping FTB Chunks base claiming & force-loading active).
+- **Keybinds:** the pack ships one conflict-checked layout with Shift/Ctrl/Alt families. See [`KEYBINDS.md`](KEYBINDS.md) or the **Controls & Keybinds** quest next to Welcome. Keys you changed yourself are kept.
 - **FTB Teams:** Click the top-left inventory icon (or run `/ftbteams party create`) to form a Party. Party members share quest progress across the entire map and can work on different paths. Each member claims their own rewards.
 - **Lootr & Starter Sovereign Pack:** Every dungeon, structure, and stronghold chest generates **private per-player loot**—nobody steals your party's early Relics, Spellbooks, or End Remastered Eyes. Every player automatically receives their own unique **✦ Vyx-Craft Sovereign Pack ✦** on first join (120-slot / 7-upgrade Astral Obsidian & Cyan Netherite Backpack, pre-fitted with Everlasting, 4× Stack, Crafting, and Sleeping upgrades, and pre-packed with every essential mod guidebook, compasses, Waystones, starter tools, and rations).
 - **Smart Monsters, Zero Base Griefing:**
@@ -78,17 +79,60 @@ Even though you can skip dimensions on your **Main Campaign** route, **every sin
 
 ## 4. Five-Tier Scaled Boss Encyclopedia & Custom Loot Tables
 
-All **26+ major bosses** are scaled cleanly by Danger Tier in [`kubejs/server_scripts/vyx_boss_scaling.js`](../kubejs/server_scripts/vyx_boss_scaling.js) (**difficult, tactical, and doable**—never bullet-sponge nonsense) and inject guaranteed progression loot via [`kubejs/server_scripts/vyx_loot_tables.js`](../kubejs/server_scripts/vyx_loot_tables.js).
+All **80 major bosses** and **23 mini-bosses** are listed once in [`vyx_boss_registry.js`](../kubejs/startup_scripts/vyx_boss_registry.js) and scaled by Danger Tier in [`vyx_boss_scaling.js`](../kubejs/server_scripts/vyx_boss_scaling.js) (**difficult, tactical, and doable**—never bullet-sponge nonsense) and inject guaranteed progression loot via [`kubejs/server_scripts/vyx_loot_tables.js`](../kubejs/server_scripts/vyx_loot_tables.js).
 
 ### Tier Multipliers & Guaranteed LootJS Drops
-| Tier | HP | Damage | Armor (Mult / Cap) | Guaranteed & Bonus Boss Drops (LootJS) |
+| Tier | HP | Damage | Armor / biggest single hit | Guaranteed & Bonus Boss Drops (LootJS) |
 |---|---|---|---|---|
-| **Tier 1** *(Frontier)* | `1.20×` | `1.15×` | `1.10×` (cap 10) | `1× Tier 1 Catalyst`, `2–4 Gem Dust`, `1–2 Relic XP (75%)`, `3–6 Arcane Essence (65%)`, `2–4 Warp Dust (50%)` |
-| **Tier 2** *(Sky & Fire)* | `1.35×` | `1.25×` | `1.20×` (cap 14) | `1× Tier 2 Catalyst`, `4–6 Gem Dust`, `1× Sigil of Socketing (60%)`, `2–4 Relic XP (85%)`, `1× Runic Tablet (45%)`, `1–2 Epic Ink (50%)` |
-| **Tier 3** *(Under-Realms)* | `1.55×` | `1.35×` | `1.25×` (cap 18) | `1× Tier 3 Catalyst`, `1–2 Sigils`, `4–6 Relic XP`, `1–2 Runic Tablets (75%)`, `1–2 Legendary Ink (70%)`, `1× Stellarite (35%)` |
-| **Tier 3 Special** *(Wither & I&F Dragons)* | `1.30×` | `1.20×` | `1.15×` (cap 16) | Same as Tier 3 *(lighter multiplier because Wither: Reincarnated has overhauled AI and Dragons scale Stages 1–5)* |
-| **Tier 4** *(Abyss & Void)* | `1.85×` | `1.50×` | `1.30×` (cap 22) | `1× Tier 4 Catalyst`, `1× Godforged Pearl (85%)`, `2–3 Legendary Ink`, `1× Upgrade Orb (55%)`, `6–8 Relic XP`, `2× Runic Tablets (80%)` |
-| **Tier 5** *(Pinnacle)* | `2.10×` | `1.65×` | `1.35×` (cap 26) | `1× Tier 5 Catalyst`, `2–3 Godforged Pearls`, `1× Eldritch Manuscript (60%)`, `4–8 Draconium Ingots`, `8–12 Relic XP` *(Chaos Guardian uses `1.25×` HP override for fair shield pacing)* |
+| **Tier 1** *(Frontier)* | `1.20×` | `1.12×` | `+2` / no limit | `1× Tier 1 Catalyst`, `2–4 Gem Dust`, `1–2 Relic XP (75%)`, `3–6 Arcane Essence (65%)`, `2–4 Warp Dust (50%)` |
+| **Tier 2** *(Sky & Fire)* | `1.85×` | `1.45×` | `+4` / no limit | `1× Tier 2 Catalyst`, `4–6 Gem Dust`, `1× Sigil of Socketing (60%)`, `2–4 Relic XP (85%)`, `1× Runic Tablet (45%)`, `1–2 Epic Ink (50%)` |
+| **Tier 3** *(Under-Realms)* | `2.75×` | `1.80×` | `+6` / 20% of max HP | `1× Tier 3 Catalyst`, `1–2 Sigils`, `4–6 Relic XP`, `1–2 Runic Tablets (75%)`, `1–2 Legendary Ink (70%)`, `1× Stellarite (35%)` |
+| **Tier 4** *(Abyss & Void)* | `3.85×` | `2.15×` | `+8` / 15% of max HP | `1× Tier 4 Catalyst`, `1× Godforged Pearl (85%)`, `2–3 Legendary Ink`, `1× Upgrade Orb (55%)`, `6–8 Relic XP`, `2× Runic Tablets (80%)` |
+| **Tier 5** *(Pinnacle)* | `5.00×` | `2.55×` | `+10` / 12% of max HP | `1× Tier 5 Catalyst`, `2–3 Godforged Pearls`, `1× Eldritch Manuscript (60%)`, `4–8 Draconium Ingots`, `8–12 Relic XP` |
+
+### Boss bars, party scaling & hit limits
+- **Every major boss has its own themed bar** with its name at the top of the screen. Mini-bosses show one only while they fight.
+- **Party scaling:** each extra player nearby adds `+30%` boss HP, up to `+120%`.
+- **Hit limit:** from Tier 3 up, one hit can remove only part of a boss's HP (see the table), so endgame gear still means a fight. Tier 1–2 bosses have no limit.
+
+### The 15 Ascendants
+Custom bosses you summon yourself. Craft the **Sigil** (cross-mod recipe around that tier's catalyst), go to the listed dimension, and right-click with it. The ritual takes 5 seconds and only then uses up the sigil. Everyone who took part gets their own **Remembrance** and loot. If your party dies or leaves for 45 seconds, the boss departs and the sigil drops back at the altar (or goes straight to the summoner if everyone is too far away). Friends who join late still count for party scaling and loot. Read the ground: every big attack draws its area before it lands.
+
+| Tier | Ascendant | Where | Base HP |
+|---|---|---|---|
+| T2 | Oberyx, the Briar King | Twilight Forest | 600 |
+| T2 | Zephyrion, the Tempest Wyrm | The Aether | 600 |
+| T2 | Cinderlord Azhgar | The Nether | 600 |
+| T2 | Thalassor, the Drowned Regent | Overworld | 600 |
+| T3 | Morgrath, the Rotking | The Undergarden | 1,000 |
+| T3 | Astraea, the Fallen Constellation | Eternal Starlight | 1,000 |
+| T3 | Haemarch, the Sanguine Sovereign | Neo Vitae Dungeon or Overworld | 1,000 |
+| T4 | Yth'agul, Warden Between | Outer Lands | 1,800 |
+| T4 | The Hollow Choir | The Otherside | 1,800 |
+| T4 | Vesper, Herald of the Void | The End | 1,800 |
+| T5 | Ares Prime, the Red Brood | Mars | 3,000 |
+| T5 | Ishtar, Matriarch of Sulphur | Venus | 3,000 |
+| T5 | Hermaion, the Ashen Courier | Mercury | 3,000 |
+| T5 | Jove, the Unending Storm | Jupiter | 3,000 |
+| T6 | VYX, the Convergence | The End | 5,000 |
+
+### Elemental Resonance: combine two mods' damage
+Your hit marks the target with its element for 6 seconds. A hit of another element sets off a reaction. It is `50%` stronger when a **different player** triggers it. Area effects only touch hostile mobs.
+
+| Reaction | Combine | Effect |
+|---|---|---|
+| Thermal Shock | Fire + Frost | Burst damage, target loses 4 armor for 5 s |
+| Superconduct | Lightning + Frost | Chains to 3 more enemies |
+| Wildfire | Fire + Nature | Burning explosion |
+| Judgement | Soul + Holy | Big hit, `+50%` against undead |
+| Exsanguinate | Blood + Soul | Heals you |
+| Shatter | Any element, then a steel weapon | Heavy physical burst |
+| Overload | Tech + any other | Short stun, charges your energy items |
+| Overcharge | Arcane + any other | Restores Iron's and Ars mana and Thaumaturge vis |
+
+### Boss Echoes & Dimensional Surges
+- **Boss Echoes:** a boss kill also feeds the mods each participant uses, such as energy items, mana, Neo Vitae blood, Relics experience, and food for your MineColonies citizens.
+- **Dimensional Surges:** every 3–5 in-game days, one dimension gets a 20-minute event with waves away from your base, better drops and a cache for those who joined. Ten types, from **Blood Moon** and **Colony Festival** in the Overworld to **Solar Flare** in space. `/vyxsurge` shows the current one, `/vyxsurge off` opts you out.
 
 *Dungeon & Lootr Chests are strictly tiered across **4 Dungeon Difficulty Tiers** ([`vyx_dungeon_difficulty.js`](../kubejs/server_scripts/vyx_dungeon_difficulty.js) + [`vyx_loot_tables.js`](../kubejs/server_scripts/vyx_loot_tables.js) + [`config/lootr-common.toml`](../config/lootr-common.toml)) so early Overworld Lootr chests NEVER leak Netherite, Runic Tablets, Godforged Pearls, or Legendary Ink:*
 
@@ -168,7 +212,7 @@ Every melee weapon across all 262 mods (including **Simply Swords**, **Simply Sw
 
 **Campaign Map** holds your milestones and all twelve paths. Start at **Welcome to Vyx-Craft** in the center. Follow the story to the right or use the shortcuts to the left to open your hunts. The links on the other tabs share the original quests and rewards.
 
-**Hunt Board** opens all 25 diamonds together when you check **The hunt board**. Do this before fighting the Warden or Ender Dragon so those kills count. The other 23 contracts check items you hold. Pick up the Skor Gauntlet, Brass Dungeon Key and Gauntlet of Guard before using them. Check **Master Hunter** after all five rows are complete.
+**Hunt Board** opens all 36 diamonds together when you check **The hunt board**. Do this before fighting the Warden or Ender Dragon so those kills count. The other contracts check items you hold. Pick up the Skor Gauntlet, Brass Dungeon Key and Gauntlet of Guard before using them. Check **Master Hunter** after all six rows are complete.
 
 **Mod guides** contain 125 optional steps. A guide opens after Welcome. Start on its first hexagon and follow the arrows, reading the next step before placing or spending a target item. Each guide has its own progress. If you already built a machine, pick it back up when the step unlocks.
 

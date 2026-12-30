@@ -24,6 +24,175 @@ if (-not $TargetDir) {
 }
 $TargetDir = $TargetDir.Trim().Trim('"').TrimEnd('\')
 
+$utf8NoBom = New-Object System.Text.UTF8Encoding($false)
+
+function Write-TextAtomicUtf8NoBom {
+    param(
+        [string]$Path,
+        [string]$Content
+    )
+    $tmpPath = "$Path.vyx-tmp"
+    [System.IO.File]::WriteAllText($tmpPath, $Content, $utf8NoBom)
+    if ([System.IO.File]::Exists($Path)) {
+        # Replace swaps in one step, so an interruption can never leave the player without options.txt.
+        # Some network and FAT drives do not support it: overwrite in place there, keeping the temp file until done.
+        try {
+            [System.IO.File]::Replace($tmpPath, $Path, [NullString]::Value)
+        } catch {
+            [System.IO.File]::Copy($tmpPath, $Path, $true)
+            [System.IO.File]::Delete($tmpPath)
+        }
+    } else {
+        [System.IO.File]::Move($tmpPath, $Path)
+    }
+}
+
+# Downloads to a temp file, checks the hash, then moves it into place. Returns $false instead of stopping the launch.
+function Get-VyxVerifiedFile {
+    param([string]$Url, [string]$Dest, [string]$Tmp, [string]$Algorithm, [string]$Hash, [string]$Label)
+    try {
+        if (Test-Path -LiteralPath $Tmp) { Remove-Item -LiteralPath $Tmp -Force }
+        Invoke-WebRequest -Uri $Url -OutFile $Tmp -UseBasicParsing -Headers @{ "User-Agent" = "Vyx-Craft-AutoUpdate/1.0" }
+        if ((Get-FileHash -LiteralPath $Tmp -Algorithm $Algorithm).Hash -ne $Hash) { throw "checksum mismatch" }
+        if (Test-Path -LiteralPath $Dest) { [System.IO.File]::Delete($Dest) }
+        [System.IO.File]::Move($Tmp, $Dest)
+        return $true
+    } catch {
+        Remove-Item -LiteralPath $Tmp -Force -ErrorAction SilentlyContinue
+        Write-Host "[Vyx-Craft] WARNING: could not update $Label ($($_.Exception.Message))."
+        return $false
+    }
+}
+
+function Invoke-VyxOneTimeMigrations {
+    param([string]$Dir)
+
+    # One-time A: Enable Pixlli resource packs in options.txt (UTF-8 without BOM, preserves line endings)
+    try {
+        $pixlliMarker = Join-Path $Dir ".vyx-pixlli-enabled"
+        if (-not (Test-Path -LiteralPath $pixlliMarker)) {
+            $optFile = Join-Path $Dir "options.txt"
+            $defaultOpt = Join-Path $Dir "config\defaultoptions\options.txt"
+            $pixlliPacks = @(
+                "file/Vyx-Craft-Pixlli-Complete.zip",
+                "file/Pixlli V58 [3D Foliage] 26.3-1.13 128x.zip"
+            )
+            if (-not (Test-Path -LiteralPath $optFile) -and (Test-Path -LiteralPath $defaultOpt)) {
+                Copy-Item -LiteralPath $defaultOpt -Destination $optFile -Force
+            } elseif (Test-Path -LiteralPath $optFile) {
+                $rawText = [System.IO.File]::ReadAllText($optFile, $utf8NoBom)
+                if ($rawText.Length -gt 0 -and [int]$rawText[0] -eq 0xFEFF) {
+                    $rawText = $rawText.Substring(1)
+                }
+                $eol = if ($rawText.Contains("`r`n")) { "`r`n" } else { "`n" }
+                $hasTrailing = $rawText.EndsWith("`n")
+                $lines = [System.Collections.Generic.List[string]]::new()
+                foreach ($ln in ($rawText -split "`r?`n")) { $lines.Add($ln) }
+                if ($hasTrailing -and $lines.Count -gt 0 -and $lines[$lines.Count - 1] -eq "") {
+                    $lines.RemoveAt($lines.Count - 1)
+                }
+                $foundLine = $false
+                $changed = $false
+                for ($i = 0; $i -lt $lines.Count; $i++) {
+                    if ($lines[$i].StartsWith("resourcePacks:")) {
+                        $foundLine = $true
+                        $jsonRaw = $lines[$i].Substring("resourcePacks:".Length).Trim()
+                        $parsed = $jsonRaw | ConvertFrom-Json
+                        $arr = [System.Collections.Generic.List[string]]::new()
+                        foreach ($x in $parsed) { $arr.Add([string]$x) }
+                        foreach ($p in $pixlliPacks) {
+                            if (-not $arr.Contains($p)) {
+                                $arr.Add($p)
+                                $changed = $true
+                            }
+                        }
+                        if ($changed) {
+                            $lines[$i] = "resourcePacks:" + (ConvertTo-Json -InputObject $arr.ToArray() -Compress)
+                        }
+                        break
+                    }
+                }
+                if (-not $foundLine) {
+                    $rpArr = @("vanilla", "mod_resources") + $pixlliPacks
+                    $rpJson = ConvertTo-Json -InputObject $rpArr -Compress
+                    $lines.Add("resourcePacks:" + $rpJson)
+                    $changed = $true
+                }
+                if ($changed) {
+                    $outText = [string]::Join($eol, $lines) + $(if ($hasTrailing) { $eol } else { "" })
+                    Write-TextAtomicUtf8NoBom -Path $optFile -Content $outText
+                    Write-Host "[Vyx-Craft] Enabled Pixlli PBR resource packs in options.txt."
+                }
+            }
+            [System.IO.File]::WriteAllText($pixlliMarker, "1", $utf8NoBom)
+        }
+    } catch {
+        Write-Host "[Vyx-Craft] Note: could not auto-enable Pixlli in options.txt ($($_.Exception.Message))."
+    }
+
+    # One-time B: Clean default keybinds migration v1 (preserves user customizations, UTF-8 without BOM)
+    try {
+        $kbMarker = Join-Path $Dir ".vyx-keybinds-v1"
+        $optFile = Join-Path $Dir "options.txt"
+        if (-not (Test-Path -LiteralPath $kbMarker) -and (Test-Path -LiteralPath $optFile)) {
+# BEGIN VYX-KEYBINDS-V1 TABLE
+$keybindMigrationJson = @'
+{"artifacts.key.charm_of_shrinking.toggle":{"orig":"key.keyboard.unknown","target":"key.keyboard.p:SHIFT"},"artifacts.key.charm_of_sinking.toggle":{"orig":"key.keyboard.unknown","target":"key.keyboard.p:CONTROL"},"artifacts.key.helium_flamingo.activate":{"orig":"key.keyboard.unknown","target":"key.keyboard.p:ALT"},"artifacts.key.night_vision_goggles.toggle":{"orig":"key.keyboard.unknown","target":"key.keyboard.u:SHIFT"},"artifacts.key.scarf_of_invisibility.toggle":{"orig":"key.keyboard.unknown","target":"key.keyboard.u:ALT"},"artifacts.key.universal_attractor.toggle":{"orig":"key.keyboard.unknown","target":"key.keyboard.u:CONTROL"},"create.keyinfo.toolbelt":{"orig":"key.keyboard.left.alt","target":"key.keyboard.t:ALT"},"create.keyinfo.toolmenu":{"orig":"key.keyboard.left.alt","target":"key.keyboard.t:SHIFT"},"gui.xaero_enlarge_map":{"orig":"key.keyboard.z","target":"key.keyboard.m:ALT"},"gui.xaero_instant_waypoint":{"orig":"key.keyboard.keypad.add","target":"key.keyboard.n:SHIFT"},"gui.xaero_minimap_settings":{"orig":"key.keyboard.y","target":"key.keyboard.m:CONTROL"},"gui.xaero_new_waypoint":{"orig":"key.keyboard.b","target":"key.keyboard.n"},"gui.xaero_open_settings":{"orig":"key.keyboard.right.bracket","target":"key.keyboard.n:CONTROL"},"gui.xaero_waypoints_key":{"orig":"key.keyboard.u","target":"key.keyboard.m:SHIFT"},"iris.keybind.reload":{"orig":"key.keyboard.r","target":"key.keyboard.o:ALT"},"iris.keybind.shaderPackSelection":{"orig":"key.keyboard.o","target":"key.keyboard.o:SHIFT"},"iris.keybind.toggleShaders":{"orig":"key.keyboard.keypad.subtract","target":"key.keyboard.o:CONTROL"},"justzoom.keybinds.keybind.open_options":{"orig":"key.keyboard.b","target":"key.keyboard.unknown"},"justzoom.keybinds.keybind.zoom":{"orig":"key.keyboard.z","target":"key.keyboard.c"},"key.ae2.wireless_terminal":{"orig":"key.keyboard.unknown","target":"key.keyboard.o"},"key.aether.invisibility_toggle.desc":{"orig":"key.keyboard.v","target":"key.keyboard.unknown"},"key.aether.open_accessories.desc":{"orig":"key.keyboard.i","target":"key.keyboard.unknown"},"key.apotheosis.toggle_radial_mining":{"orig":"key.keyboard.o:CONTROL","target":"key.keyboard.k:ALT"},"key.ars_nouveau.head_curio_hotkey":{"orig":"key.keyboard.g","target":"key.keyboard.unknown"},"key.ars_nouveau.open_book":{"orig":"key.keyboard.c","target":"key.keyboard.right.bracket"},"key.ars_nouveau.previous_slot":{"orig":"key.keyboard.z","target":"key.keyboard.left.bracket"},"key.ars_nouveau.selection_hud":{"orig":"key.keyboard.v","target":"key.keyboard.semicolon"},"key.block_factorys_bosses.dodge_roll":{"orig":"key.keyboard.z","target":"key.keyboard.unknown"},"key.cataclysm.ability":{"orig":"key.keyboard.v","target":"key.keyboard.z"},"key.cataclysm.boots_ability":{"orig":"key.keyboard.v","target":"key.keyboard.comma"},"key.cataclysm.chestplate_ability":{"orig":"key.keyboard.y","target":"key.keyboard.apostrophe"},"key.cataclysm.helmet_ability":{"orig":"key.keyboard.c","target":"key.keyboard.z"},"key.deep_aether.slider_eye_ability":{"orig":"key.keyboard.left.alt","target":"key.keyboard.c:ALT"},"key.deep_aether.stratus_dash_ability.desc":{"orig":"key.keyboard.r","target":"key.keyboard.z"},"key.deep_aether.toggle_skyjade_transparency":{"orig":"key.keyboard.v","target":"key.keyboard.unknown"},"key.deeperdarker.boost":{"orig":"key.keyboard.b","target":"key.keyboard.z"},"key.deeperdarker.transmit":{"orig":"key.keyboard.v","target":"key.keyboard.unknown"},"key.draconicevolution.place_item":{"orig":"key.keyboard.p","target":"key.keyboard.unknown"},"key.draconicevolution.toggle_flight":{"orig":"key.keyboard.unknown","target":"key.keyboard.y:SHIFT"},"key.draconicevolution.toggle_magnet":{"orig":"key.keyboard.unknown","target":"key.keyboard.y:CONTROL"},"key.draconicevolution.tool_config":{"orig":"key.keyboard.c","target":"key.keyboard.y"},"key.draconicevolution.tool_modules":{"orig":"key.keyboard.c:SHIFT","target":"key.keyboard.y:ALT"},"key.dungeonconfig.open":{"orig":"key.keyboard.k","target":"key.keyboard.unknown"},"key.evilcraft.exaltedCrafting":{"orig":"key.keyboard.c","target":"key.keyboard.unknown"},"key.evilcraft.fart":{"orig":"key.keyboard.p","target":"key.keyboard.unknown"},"key.fieldguide.open":{"orig":"key.keyboard.b","target":"key.keyboard.unknown"},"key.ftbchunks.claim_manager":{"orig":"key.keyboard.unknown","target":"key.keyboard.j:CONTROL"},"key.ftbchunks.map":{"orig":"key.keyboard.m","target":"key.keyboard.unknown"},"key.ftbquests.cycle_pinned_tracker":{"orig":"key.keyboard.unknown","target":"key.keyboard.j:ALT"},"key.ftbquests.quests":{"orig":"key.keyboard.unknown","target":"key.keyboard.j"},"key.ftbteams.open_gui":{"orig":"key.keyboard.unknown","target":"key.keyboard.j:SHIFT"},"key.hostilenetworks.open_deep_learner":{"orig":"key.keyboard.u","target":"key.keyboard.h:SHIFT"},"key.irons_spellbooks.spell_quick_cast_1":{"orig":"key.keyboard.unknown","target":"key.keyboard.1:ALT"},"key.irons_spellbooks.spell_quick_cast_2":{"orig":"key.keyboard.unknown","target":"key.keyboard.2:ALT"},"key.irons_spellbooks.spell_quick_cast_3":{"orig":"key.keyboard.unknown","target":"key.keyboard.3:ALT"},"key.irons_spellbooks.spell_quick_cast_4":{"orig":"key.keyboard.unknown","target":"key.keyboard.4:ALT"},"key.irons_spellbooks.spell_quick_cast_5":{"orig":"key.keyboard.unknown","target":"key.keyboard.5:ALT"},"key.irons_spellbooks.spell_wheel":{"orig":"key.keyboard.r","target":"key.keyboard.v:ALT"},"key.kubejs.kubedex":{"orig":"key.keyboard.keypad.subtract","target":"key.keyboard.unknown"},"key.l2mods.swap":{"orig":"key.keyboard.r","target":"key.keyboard.unknown"},"key.l2mods.wheel":{"orig":"key.keyboard.x","target":"key.keyboard.unknown"},"key.legendary_monsters.fiery_boots_ability":{"orig":"key.keyboard.x","target":"key.keyboard.x:ALT"},"key.legendary_monsters.helmet_ability":{"orig":"key.keyboard.c","target":"key.keyboard.z"},"key.legendary_monsters.mossy_chestplate_ability":{"orig":"key.keyboard.r","target":"key.keyboard.z:ALT"},"key.legendary_monsters.roar_ability":{"orig":"key.keyboard.r","target":"key.keyboard.unknown"},"key.mekanism.chest_mode":{"orig":"key.keyboard.g","target":"key.keyboard.i:CONTROL"},"key.mekanism.feet_mode":{"orig":"key.keyboard.b","target":"key.keyboard.l:CONTROL"},"key.mekanism.head_mode":{"orig":"key.keyboard.v","target":"key.keyboard.i:SHIFT"},"key.mekanism.key_hud":{"orig":"key.keyboard.h","target":"key.keyboard.h:CONTROL"},"key.mekanism.legs_mode":{"orig":"key.keyboard.j","target":"key.keyboard.l:SHIFT"},"key.mekanism.mode":{"orig":"key.keyboard.n","target":"key.keyboard.i"},"key.mekanism.module_tweaker":{"orig":"key.keyboard.backslash","target":"key.keyboard.i:ALT"},"key.neovitae.edit_hud":{"orig":"key.keyboard.h","target":"key.keyboard.unknown"},"key.neovitae.lex_mode":{"orig":"key.keyboard.period","target":"key.keyboard.unknown"},"key.occultism.backpack":{"orig":"key.keyboard.b","target":"key.keyboard.b:CONTROL"},"key.occultism.ender_bag":{"orig":"key.keyboard.v","target":"key.keyboard.b:ALT"},"key.occultism.storage_remote":{"orig":"key.keyboard.n","target":"key.keyboard.n:ALT"},"key.oracle_index.open":{"orig":"key.keyboard.h","target":"key.keyboard.h:ALT"},"key.oritech.augment_screen":{"orig":"key.keyboard.g","target":"key.keyboard.backslash"},"key.relics.active_abilities_list":{"orig":"key.keyboard.left.alt","target":"key.keyboard.u"},"key.shouldersurfing.free_look":{"orig":"key.keyboard.left.alt","target":"key.keyboard.f:ALT"},"key.shouldersurfing.swap_shoulder":{"orig":"key.keyboard.u","target":"key.keyboard.l:ALT"},"key.simplyswords.mainhand_ability":{"orig":"key.keyboard.unknown","target":"key.keyboard.g"},"key.simplyswords.offhand_ability":{"orig":"key.keyboard.unknown","target":"key.keyboard.g:ALT"},"key.simplytooltips.capture_gif":{"orig":"key.keyboard.h","target":"key.keyboard.unknown"},"key.sophisticatedbackpacks.inventory_interaction":{"orig":"key.keyboard.c","target":"key.keyboard.unknown"},"key.sophisticatedbackpacks.toggle_upgrade_1":{"orig":"key.keyboard.z:ALT","target":"key.keyboard.unknown"},"key.sophisticatedbackpacks.toggle_upgrade_2":{"orig":"key.keyboard.x:ALT","target":"key.keyboard.unknown"},"key.sophisticatedbackpacks.tool_swap":{"orig":"key.keyboard.unknown","target":"key.keyboard.b:SHIFT"},"key.spartan_weaponry_unofficial.access_quiver":{"orig":"key.keyboard.i","target":"key.keyboard.unknown"},"key.species.disguise_action":{"orig":"key.keyboard.g","target":"key.keyboard.unknown"},"key.stellaris.freeze_planet_menu":{"orig":"key.keyboard.x","target":"key.keyboard.unknown"},"key.stellaris.jetsuit_mode":{"orig":"key.keyboard.v","target":"key.keyboard.unknown"},"key.stellaris.tablet_info":{"orig":"key.keyboard.n","target":"key.keyboard.unknown"},"key.thaumaturge.change_focus":{"orig":"key.keyboard.f","target":"key.keyboard.unknown"},"key.thaumaturge.misc_toggle":{"orig":"key.keyboard.g","target":"key.keyboard.unknown"},"key.thaumaturge.thaumonomicon":{"orig":"key.keyboard.n","target":"key.keyboard.unknown"},"key.thaumaturge.toggle_hover":{"orig":"key.keyboard.h","target":"key.keyboard.unknown"},"key.twilightforest.item_display_map_cycle":{"orig":"key.keyboard.c","target":"key.keyboard.unknown"},"key.twilightforest.swap_hotbar":{"orig":"key.keyboard.v","target":"key.keyboard.unknown"},"key.twilightforest.zoom":{"orig":"key.keyboard.z","target":"key.keyboard.unknown"},"placebo.toggleTrails":{"orig":"key.keyboard.keypad.9","target":"key.keyboard.unknown"},"placebo.toggleWings":{"orig":"key.keyboard.keypad.8","target":"key.keyboard.unknown"},"tombstone.message.knowledge_of_death":{"orig":"key.keyboard.unknown","target":"key.keyboard.k:SHIFT"},"treechop.key.open_settings_overlay":{"orig":"key.keyboard.n","target":"key.keyboard.unknown"}}
+'@
+# END VYX-KEYBINDS-V1 TABLE
+            $migObj = $keybindMigrationJson | ConvertFrom-Json
+            $migMap = @{}
+            foreach ($prop in $migObj.PSObject.Properties) {
+                $migMap[$prop.Name] = $prop.Value
+            }
+
+            $rawText = [System.IO.File]::ReadAllText($optFile, $utf8NoBom)
+            if ($rawText.Length -gt 0 -and [int]$rawText[0] -eq 0xFEFF) {
+                $rawText = $rawText.Substring(1)
+            }
+            $eol = if ($rawText.Contains("`r`n")) { "`r`n" } else { "`n" }
+            $hasTrailing = $rawText.EndsWith("`n")
+            $lines = [System.Collections.Generic.List[string]]::new()
+            foreach ($ln in ($rawText -split "`r?`n")) { $lines.Add($ln) }
+            if ($hasTrailing -and $lines.Count -gt 0 -and $lines[$lines.Count - 1] -eq "") {
+                $lines.RemoveAt($lines.Count - 1)
+            }
+
+            $migratedCount = 0
+            for ($i = 0; $i -lt $lines.Count; $i++) {
+                $ln = $lines[$i]
+                if ($ln.StartsWith("key_")) {
+                    $colonIdx = $ln.IndexOf(":")
+                    if ($colonIdx -gt 4) {
+                        $kid = $ln.Substring(4, $colonIdx - 4)
+                        if ($migMap.ContainsKey($kid)) {
+                            $curVal = $ln.Substring($colonIdx + 1)
+                            $entry = $migMap[$kid]
+                            if ($curVal -eq $entry.orig) {
+                                $lines[$i] = "key_" + $kid + ":" + $entry.target
+                                $migratedCount++
+                            }
+                        }
+                    }
+                }
+            }
+
+            $backupFile = Join-Path $Dir "options.txt.vyx-keybinds-backup"
+            if (-not (Test-Path -LiteralPath $backupFile)) {
+                Copy-Item -LiteralPath $optFile -Destination $backupFile -Force
+            }
+            if ($migratedCount -gt 0) {
+                $outText = [string]::Join($eol, $lines) + $(if ($hasTrailing) { $eol } else { "" })
+                Write-TextAtomicUtf8NoBom -Path $optFile -Content $outText
+                Write-Host "[Vyx-Craft] Migrated $migratedCount default keybinds in options.txt (backup: options.txt.vyx-keybinds-backup)."
+            }
+            [System.IO.File]::WriteAllText($kbMarker, "1", $utf8NoBom)
+        }
+    } catch {
+        Write-Host "[Vyx-Craft] Note: keybind migration skipped ($($_.Exception.Message))."
+    }
+}
+
 $shaUrl = "$BaseUrl/client-manifest.sha256"
 $manifestUrl = "$BaseUrl/client-manifest.json"
 $localShaFile = Join-Path $TargetDir ".vyx-client-manifest.sha256"
@@ -35,11 +204,13 @@ try {
     $remoteSha = (Invoke-WebRequest -Uri $shaUrl -UseBasicParsing -TimeoutSec 6 -Headers @{ "User-Agent" = "Vyx-Craft-AutoUpdate/1.0" }).Content.Trim().ToLower()
 } catch {
     Write-Host "[Vyx-Craft] Offline or GitHub unreachable ($($_.Exception.Message)) — launching with existing files."
+    Invoke-VyxOneTimeMigrations -Dir $TargetDir
     exit 0
 }
 
 if (-not ($remoteSha -match '^[0-9a-f]{64}$')) {
     Write-Host "[Vyx-Craft] Unexpected manifest hash response — skipping update."
+    Invoke-VyxOneTimeMigrations -Dir $TargetDir
     exit 0
 }
 
@@ -47,6 +218,7 @@ if (Test-Path -LiteralPath $localShaFile) {
     $localSha = (Get-Content -LiteralPath $localShaFile -Raw).Trim().ToLower()
     if ($localSha -eq $remoteSha) {
         Write-Host "[Vyx-Craft] Up to date ($($remoteSha.Substring(0,8))) — launching!"
+        Invoke-VyxOneTimeMigrations -Dir $TargetDir
         exit 0
     }
 }
@@ -57,6 +229,7 @@ try {
     $manifest = $manifestText | ConvertFrom-Json
 } catch {
     Write-Host "[Vyx-Craft] Failed to fetch client manifest ($($_.Exception.Message)) — launching with existing files."
+    Invoke-VyxOneTimeMigrations -Dir $TargetDir
     exit 0
 }
 
@@ -72,6 +245,7 @@ $currentManaged = New-Object System.Collections.Generic.HashSet[string]([System.
 # 2. Sync mods, shaders, and resource packs (SHA-1 verified, bracket-safe)
 $dlCount = 0
 $skipCount = 0
+$failCount = 0
 foreach ($item in $manifest.files) {
     $null = $currentManaged.Add($item.path)
     $relWin = $item.path -replace '/', '\'
@@ -89,18 +263,8 @@ foreach ($item in $manifest.files) {
         }
     }
     if ($need) {
-        $dlCount++
         Write-Host ("[Vyx-Craft] Downloading {0}" -f $item.path)
-        if (Test-Path -LiteralPath $tmpFile) { Remove-Item -LiteralPath $tmpFile -Force }
-        Invoke-WebRequest -Uri $item.url -OutFile $tmpFile -UseBasicParsing -Headers @{ "User-Agent" = "Vyx-Craft-AutoUpdate/1.0" }
-        $gotSha1 = (Get-FileHash -LiteralPath $tmpFile -Algorithm SHA1).Hash.ToLower()
-        if ($gotSha1 -ne $item.sha1.ToLower()) {
-            Remove-Item -LiteralPath $tmpFile -Force -ErrorAction SilentlyContinue
-            Write-Host "[Vyx-Craft] WARNING: SHA-1 mismatch on $($item.path) — skipping file."
-            continue
-        }
-        if (Test-Path -LiteralPath $dest) { [System.IO.File]::Delete($dest) }
-        [System.IO.File]::Move($tmpFile, $dest)
+        if (Get-VyxVerifiedFile -Url $item.url -Dest $dest -Tmp $tmpFile -Algorithm SHA1 -Hash $item.sha1 -Label $item.path) { $dlCount++ } else { $failCount++ }
     }
 }
 
@@ -122,11 +286,7 @@ foreach ($ov in $manifest.overrides) {
             continue
         }
     }
-    if (Test-Path -LiteralPath $tmpFile) { Remove-Item -LiteralPath $tmpFile -Force }
-    Invoke-WebRequest -Uri $ov.url -OutFile $tmpFile -UseBasicParsing -Headers @{ "User-Agent" = "Vyx-Craft-AutoUpdate/1.0" }
-    if (Test-Path -LiteralPath $dest) { [System.IO.File]::Delete($dest) }
-    [System.IO.File]::Move($tmpFile, $dest)
-    $ovCount++
+    if (Get-VyxVerifiedFile -Url $ov.url -Dest $dest -Tmp $tmpFile -Algorithm SHA256 -Hash $ov.sha256 -Label $ov.path) { $ovCount++ } else { $failCount++ }
 }
 
 # 4. Remove retired pack-managed files (never touches user-added mods, saves, options.txt, or waypoints)
@@ -153,56 +313,17 @@ foreach ($rq in $retiredQuestChapters) {
     }
 }
 
-# 5. One-time default enable of Pixlli resource packs in options.txt (respects manual changes afterwards)
-$pixlliMarker = Join-Path $TargetDir ".vyx-pixlli-enabled"
-if (-not (Test-Path -LiteralPath $pixlliMarker)) {
-    $optFile = Join-Path $TargetDir "options.txt"
-    $defaultOpt = Join-Path $TargetDir "config\defaultoptions\options.txt"
-    $pixlliPacks = @(
-        "file/Vyx-Craft-Pixlli-Complete.zip",
-        "file/Pixlli V58 [3D Foliage] 26.3-1.13 128x.zip"
-    )
-    if (-not (Test-Path -LiteralPath $optFile) -and (Test-Path -LiteralPath $defaultOpt)) {
-        Copy-Item -LiteralPath $defaultOpt -Destination $optFile -Force
-    } elseif (Test-Path -LiteralPath $optFile) {
-        try {
-            $optLines = Get-Content -LiteralPath $optFile
-            $foundLine = $false
-            for ($i = 0; $i -lt $optLines.Count; $i++) {
-                if ($optLines[$i] -like "resourcePacks:*") {
-                    $foundLine = $true
-                    $jsonRaw = $optLines[$i].Substring("resourcePacks:".Length).Trim()
-                    $arr = @($jsonRaw | ConvertFrom-Json)
-                    $changed = $false
-                    foreach ($p in $pixlliPacks) {
-                        if ($arr -notcontains $p) {
-                            $arr += $p
-                            $changed = $true
-                        }
-                    }
-                    if ($changed) {
-                        $optLines[$i] = "resourcePacks:" + ($arr | ConvertTo-Json -Compress)
-                        Set-Content -LiteralPath $optFile -Value $optLines -Encoding UTF8
-                        Write-Host "[Vyx-Craft] Enabled Pixlli PBR resource packs in options.txt."
-                    }
-                    break
-                }
-            }
-            if (-not $foundLine) {
-                $rpJson = (@("vanilla", "mod_resources") + $pixlliPacks) | ConvertTo-Json -Compress
-                Add-Content -LiteralPath $optFile -Value ("resourcePacks:" + $rpJson) -Encoding UTF8
-            }
-        } catch {
-            Write-Host "[Vyx-Craft] Note: could not auto-enable Pixlli in options.txt ($($_.Exception.Message))."
-        }
-    }
-    Set-Content -LiteralPath $pixlliMarker -Value "1" -NoNewline
-}
+# 5. Run one-time migrations (Pixlli + keybinds v1)
+Invoke-VyxOneTimeMigrations -Dir $TargetDir
 
 # 6. Record synced manifest state
 $sortedFiles = @($currentManaged | Sort-Object)
-@{ files = $sortedFiles } | ConvertTo-Json -Depth 3 | Set-Content -LiteralPath $stateFile -Encoding UTF8
-Set-Content -LiteralPath $localShaFile -Value $remoteSha -NoNewline
+Write-TextAtomicUtf8NoBom -Path $stateFile -Content ((@{ files = $sortedFiles } | ConvertTo-Json -Depth 3) + "`n")
+if ($failCount -gt 0) {
+    Write-Host "[Vyx-Craft] $failCount file(s) could not be updated — will retry next launch."
+} else {
+    [System.IO.File]::WriteAllText($localShaFile, $remoteSha, $utf8NoBom)
+}
 
 Write-Host "[Vyx-Craft] Synced v$($manifest.version): $dlCount mods/packs downloaded ($skipCount unchanged), $ovCount configs/scripts updated ($ovSkip unchanged), $rmCount retired removed."
 exit 0

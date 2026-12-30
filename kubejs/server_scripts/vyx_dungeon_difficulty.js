@@ -6,7 +6,17 @@
 //   - Tier 3 (Perilous):  Hard Dungeons Arise, Undergarden, Starlight, Bastions, Bosses' Rise -> 2.00x HP / 1.50x DMG / +6 Armor
 //   - Tier 4 (Abyssal):   Ancient Cities, The Otherside, End Cities/Enderscape, Cataclysm Citadels -> 2.75x HP / 1.80x DMG / +9 Armor
 //   - Tier 5 (Cosmic):    Stellaris Space (Moon, Mars, Venus, Mercury) -> 3.60x HP / 2.15x DMG / +12 Armor
-// Skips bosses already scaled by vyx_boss_scaling.js and skips non-hostile mobs/villagers/colony citizens.
+// Skips every registry boss (global.VYX_BOSSES) and skips non-hostile mobs/villagers/colony citizens.
+
+const VYX_REG_STRUCTURE = Java.loadClass('net.minecraft.core.registries.Registries').STRUCTURE
+
+let vyxDungeonLogOnce = false
+function vyxDungeonErr(msg, e) {
+  if (!vyxDungeonLogOnce) {
+    vyxDungeonLogOnce = true
+    console.error('[Vyx DungeonDifficulty] ' + msg + ': ' + e)
+  }
+}
 
 const VYX_DUNGEON_TIERS = {
   2: { hp: 1.45, dmg: 1.25, armorAdd: 3, armorCap: 14 },
@@ -99,66 +109,80 @@ function vyxMatchPrefix(id, list) {
 }
 
 EntityEvents.spawned(event => {
-  let entity = event.entity
-  if (!entity || !entity.isLiving() || !entity.isMonster()) return
-
-  let pdata = entity.persistentData
-  if (pdata.getBoolean('vyx_scaled') || pdata.getBoolean('vyx_dungeon_scaled')) return
-
-  let level = event.level
-  if (!level || level.isClientSide()) return
-
-  // 1. Baseline tier from Dimension
-  let dimId = String(level.dimension)
-  let tier = VYX_DIM_BASE_TIER[dimId] || 1
-
-  // 2. Check enclosing Structure(s) via NeoForge StructureManager (safe fallback if unloaded)
   try {
-    let sm = level.structureManager()
-    let reg = level.registryAccess().registryOrThrow(
-      Java.loadClass('net.minecraft.core.registries.Registries').STRUCTURE
-    )
-    let all = sm.getAllStructuresAt(entity.blockPosition())
-    if (all && !all.isEmpty()) {
-      let it = all.keySet().iterator()
-      while (it.hasNext()) {
-        let key = reg.getKey(it.next())
-        if (!key) continue
-        let sid = String(key)
-        if (vyxMatchPrefix(sid, VYX_STRUCT_TIER_4)) {
-          if (tier < 4) tier = 4
-        } else if (vyxMatchPrefix(sid, VYX_STRUCT_TIER_3)) {
-          if (tier < 3) tier = 3
-        } else if (vyxMatchPrefix(sid, VYX_STRUCT_TIER_2)) {
-          if (tier < 2) tier = 2
+    let entity = event.entity
+    if (!entity || !entity.isLiving() || !entity.isMonster()) return
+
+    // Always skip every registry boss regardless of scaling flag state.
+    if (global.VYX_BOSSES && global.VYX_BOSSES[String(entity.type)]) return
+
+    let pdata = entity.persistentData
+    if (
+      pdata.getBoolean('vyx_scaled') ||
+      pdata.getBoolean('vyx_boss_v2') ||
+      pdata.getBoolean('vyx_dungeon_scaled')
+    ) {
+      return
+    }
+
+    let level = event.level
+    if (!level || level.isClientSide()) return
+
+    // 1. Baseline tier from Dimension
+    let dimId = String(level.dimension)
+    let tier = VYX_DIM_BASE_TIER[dimId] || 1
+
+    // 2. Check enclosing Structure(s) via NeoForge StructureManager (skip if already T4+ or unloaded)
+    if (tier < 4) {
+      try {
+        let sm = level.structureManager()
+        let all = sm.getAllStructuresAt(entity.blockPosition())
+        if (all && !all.isEmpty()) {
+          let reg = level.registryAccess().registryOrThrow(VYX_REG_STRUCTURE)
+          let it = all.keySet().iterator()
+          while (it.hasNext()) {
+            let key = reg.getKey(it.next())
+            if (!key) continue
+            let sid = String(key)
+            if (vyxMatchPrefix(sid, VYX_STRUCT_TIER_4)) {
+              if (tier < 4) tier = 4
+            } else if (vyxMatchPrefix(sid, VYX_STRUCT_TIER_3)) {
+              if (tier < 3) tier = 3
+            } else if (vyxMatchPrefix(sid, VYX_STRUCT_TIER_2)) {
+              if (tier < 2) tier = 2
+            }
+          }
         }
+      } catch (err) {
+        vyxDungeonErr('structureLookup', err)
       }
     }
-  } catch (err) {
-    // Fallback gracefully to dimension baseline if structure lookup is unavailable
-  }
 
-  if (tier <= 1) {
+    if (tier <= 1) {
+      pdata.putBoolean('vyx_dungeon_scaled', true)
+      return
+    }
+
+    let cfg = VYX_DUNGEON_TIERS[tier]
+    let hpAttr = entity.getAttribute('minecraft:generic.max_health')
+    if (hpAttr) {
+      hpAttr.setBaseValue(Math.min(1024.0, hpAttr.baseValue * cfg.hp))
+    }
+
+    let dmgAttr = entity.getAttribute('minecraft:generic.attack_damage')
+    if (dmgAttr) {
+      dmgAttr.setBaseValue(dmgAttr.baseValue * cfg.dmg)
+    }
+
+    let armorAttr = entity.getAttribute('minecraft:generic.armor')
+    if (armorAttr) {
+      let curArmor = armorAttr.baseValue
+      armorAttr.setBaseValue(Math.max(curArmor, Math.min(curArmor + cfg.armorAdd, cfg.armorCap)))
+    }
+
+    entity.setHealth(entity.getMaxHealth())
     pdata.putBoolean('vyx_dungeon_scaled', true)
-    return
+  } catch (e) {
+    vyxDungeonErr('spawned', e)
   }
-
-  let cfg = VYX_DUNGEON_TIERS[tier]
-  let hpAttr = entity.getAttribute('minecraft:generic.max_health')
-  if (hpAttr) {
-    hpAttr.setBaseValue(hpAttr.baseValue * cfg.hp)
-  }
-
-  let dmgAttr = entity.getAttribute('minecraft:generic.attack_damage')
-  if (dmgAttr) {
-    dmgAttr.setBaseValue(dmgAttr.baseValue * cfg.dmg)
-  }
-
-  let armorAttr = entity.getAttribute('minecraft:generic.armor')
-  if (armorAttr) {
-    armorAttr.setBaseValue(Math.min(armorAttr.baseValue + cfg.armorAdd, cfg.armorCap))
-  }
-
-  entity.setHealth(entity.getMaxHealth())
-  pdata.putBoolean('vyx_dungeon_scaled', true)
 })

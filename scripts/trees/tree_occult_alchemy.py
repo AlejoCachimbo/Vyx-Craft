@@ -1685,7 +1685,7 @@ TREES = [
                 "icon": "thaumaturge:crucible",
                 "shape": "hexagon",
                 "xp": 100,
-                "reward": "thaumaturge:essentia_crystal*6 thaumaturge:nitor*2",
+                "reward": "thaumaturge:essentia_crystal*6 thaumaturge:nitor_yellow*2",
                 "desc": [
                     "Place a vanilla Cauldron over a heat source (like Nitor, campfire, or lava), fill it with water, and sprinkle Salis Mundus on it to create a Crucible. Toss aspect-rich items into the boiling water, then throw a catalyst (like coal for Alumentum) to complete the alchemy.",
                     "Never leave leftover Essentia boiling in the Crucible—dissolved leftovers evaporate into purple Flux that can spawn Taint rifts! Toss Quartz Slivers in to crystallize excess Essentia safely.",

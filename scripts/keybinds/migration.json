@@ -1,0 +1,422 @@
+{
+  "artifacts.key.charm_of_shrinking.toggle": {
+    "orig": "key.keyboard.unknown",
+    "target": "key.keyboard.p:SHIFT"
+  },
+  "artifacts.key.charm_of_sinking.toggle": {
+    "orig": "key.keyboard.unknown",
+    "target": "key.keyboard.p:CONTROL"
+  },
+  "artifacts.key.helium_flamingo.activate": {
+    "orig": "key.keyboard.unknown",
+    "target": "key.keyboard.p:ALT"
+  },
+  "artifacts.key.night_vision_goggles.toggle": {
+    "orig": "key.keyboard.unknown",
+    "target": "key.keyboard.u:SHIFT"
+  },
+  "artifacts.key.scarf_of_invisibility.toggle": {
+    "orig": "key.keyboard.unknown",
+    "target": "key.keyboard.u:ALT"
+  },
+  "artifacts.key.universal_attractor.toggle": {
+    "orig": "key.keyboard.unknown",
+    "target": "key.keyboard.u:CONTROL"
+  },
+  "create.keyinfo.toolbelt": {
+    "orig": "key.keyboard.left.alt",
+    "target": "key.keyboard.t:ALT"
+  },
+  "create.keyinfo.toolmenu": {
+    "orig": "key.keyboard.left.alt",
+    "target": "key.keyboard.t:SHIFT"
+  },
+  "gui.xaero_enlarge_map": {
+    "orig": "key.keyboard.z",
+    "target": "key.keyboard.m:ALT"
+  },
+  "gui.xaero_instant_waypoint": {
+    "orig": "key.keyboard.keypad.add",
+    "target": "key.keyboard.n:SHIFT"
+  },
+  "gui.xaero_minimap_settings": {
+    "orig": "key.keyboard.y",
+    "target": "key.keyboard.m:CONTROL"
+  },
+  "gui.xaero_new_waypoint": {
+    "orig": "key.keyboard.b",
+    "target": "key.keyboard.n"
+  },
+  "gui.xaero_open_settings": {
+    "orig": "key.keyboard.right.bracket",
+    "target": "key.keyboard.n:CONTROL"
+  },
+  "gui.xaero_waypoints_key": {
+    "orig": "key.keyboard.u",
+    "target": "key.keyboard.m:SHIFT"
+  },
+  "iris.keybind.reload": {
+    "orig": "key.keyboard.r",
+    "target": "key.keyboard.o:ALT"
+  },
+  "iris.keybind.shaderPackSelection": {
+    "orig": "key.keyboard.o",
+    "target": "key.keyboard.o:SHIFT"
+  },
+  "iris.keybind.toggleShaders": {
+    "orig": "key.keyboard.keypad.subtract",
+    "target": "key.keyboard.o:CONTROL"
+  },
+  "justzoom.keybinds.keybind.open_options": {
+    "orig": "key.keyboard.b",
+    "target": "key.keyboard.unknown"
+  },
+  "justzoom.keybinds.keybind.zoom": {
+    "orig": "key.keyboard.z",
+    "target": "key.keyboard.c"
+  },
+  "key.ae2.wireless_terminal": {
+    "orig": "key.keyboard.unknown",
+    "target": "key.keyboard.o"
+  },
+  "key.aether.invisibility_toggle.desc": {
+    "orig": "key.keyboard.v",
+    "target": "key.keyboard.unknown"
+  },
+  "key.aether.open_accessories.desc": {
+    "orig": "key.keyboard.i",
+    "target": "key.keyboard.unknown"
+  },
+  "key.apotheosis.toggle_radial_mining": {
+    "orig": "key.keyboard.o:CONTROL",
+    "target": "key.keyboard.k:ALT"
+  },
+  "key.ars_nouveau.head_curio_hotkey": {
+    "orig": "key.keyboard.g",
+    "target": "key.keyboard.unknown"
+  },
+  "key.ars_nouveau.open_book": {
+    "orig": "key.keyboard.c",
+    "target": "key.keyboard.right.bracket"
+  },
+  "key.ars_nouveau.previous_slot": {
+    "orig": "key.keyboard.z",
+    "target": "key.keyboard.left.bracket"
+  },
+  "key.ars_nouveau.selection_hud": {
+    "orig": "key.keyboard.v",
+    "target": "key.keyboard.semicolon"
+  },
+  "key.block_factorys_bosses.dodge_roll": {
+    "orig": "key.keyboard.z",
+    "target": "key.keyboard.unknown"
+  },
+  "key.cataclysm.ability": {
+    "orig": "key.keyboard.v",
+    "target": "key.keyboard.z"
+  },
+  "key.cataclysm.boots_ability": {
+    "orig": "key.keyboard.v",
+    "target": "key.keyboard.comma"
+  },
+  "key.cataclysm.chestplate_ability": {
+    "orig": "key.keyboard.y",
+    "target": "key.keyboard.apostrophe"
+  },
+  "key.cataclysm.helmet_ability": {
+    "orig": "key.keyboard.c",
+    "target": "key.keyboard.z"
+  },
+  "key.deep_aether.slider_eye_ability": {
+    "orig": "key.keyboard.left.alt",
+    "target": "key.keyboard.c:ALT"
+  },
+  "key.deep_aether.stratus_dash_ability.desc": {
+    "orig": "key.keyboard.r",
+    "target": "key.keyboard.z"
+  },
+  "key.deep_aether.toggle_skyjade_transparency": {
+    "orig": "key.keyboard.v",
+    "target": "key.keyboard.unknown"
+  },
+  "key.deeperdarker.boost": {
+    "orig": "key.keyboard.b",
+    "target": "key.keyboard.z"
+  },
+  "key.deeperdarker.transmit": {
+    "orig": "key.keyboard.v",
+    "target": "key.keyboard.unknown"
+  },
+  "key.draconicevolution.place_item": {
+    "orig": "key.keyboard.p",
+    "target": "key.keyboard.unknown"
+  },
+  "key.draconicevolution.toggle_flight": {
+    "orig": "key.keyboard.unknown",
+    "target": "key.keyboard.y:SHIFT"
+  },
+  "key.draconicevolution.toggle_magnet": {
+    "orig": "key.keyboard.unknown",
+    "target": "key.keyboard.y:CONTROL"
+  },
+  "key.draconicevolution.tool_config": {
+    "orig": "key.keyboard.c",
+    "target": "key.keyboard.y"
+  },
+  "key.draconicevolution.tool_modules": {
+    "orig": "key.keyboard.c:SHIFT",
+    "target": "key.keyboard.y:ALT"
+  },
+  "key.dungeonconfig.open": {
+    "orig": "key.keyboard.k",
+    "target": "key.keyboard.unknown"
+  },
+  "key.evilcraft.exaltedCrafting": {
+    "orig": "key.keyboard.c",
+    "target": "key.keyboard.unknown"
+  },
+  "key.evilcraft.fart": {
+    "orig": "key.keyboard.p",
+    "target": "key.keyboard.unknown"
+  },
+  "key.fieldguide.open": {
+    "orig": "key.keyboard.b",
+    "target": "key.keyboard.unknown"
+  },
+  "key.ftbchunks.claim_manager": {
+    "orig": "key.keyboard.unknown",
+    "target": "key.keyboard.j:CONTROL"
+  },
+  "key.ftbchunks.map": {
+    "orig": "key.keyboard.m",
+    "target": "key.keyboard.unknown"
+  },
+  "key.ftbquests.cycle_pinned_tracker": {
+    "orig": "key.keyboard.unknown",
+    "target": "key.keyboard.j:ALT"
+  },
+  "key.ftbquests.quests": {
+    "orig": "key.keyboard.unknown",
+    "target": "key.keyboard.j"
+  },
+  "key.ftbteams.open_gui": {
+    "orig": "key.keyboard.unknown",
+    "target": "key.keyboard.j:SHIFT"
+  },
+  "key.hostilenetworks.open_deep_learner": {
+    "orig": "key.keyboard.u",
+    "target": "key.keyboard.h:SHIFT"
+  },
+  "key.irons_spellbooks.spell_quick_cast_1": {
+    "orig": "key.keyboard.unknown",
+    "target": "key.keyboard.1:ALT"
+  },
+  "key.irons_spellbooks.spell_quick_cast_2": {
+    "orig": "key.keyboard.unknown",
+    "target": "key.keyboard.2:ALT"
+  },
+  "key.irons_spellbooks.spell_quick_cast_3": {
+    "orig": "key.keyboard.unknown",
+    "target": "key.keyboard.3:ALT"
+  },
+  "key.irons_spellbooks.spell_quick_cast_4": {
+    "orig": "key.keyboard.unknown",
+    "target": "key.keyboard.4:ALT"
+  },
+  "key.irons_spellbooks.spell_quick_cast_5": {
+    "orig": "key.keyboard.unknown",
+    "target": "key.keyboard.5:ALT"
+  },
+  "key.irons_spellbooks.spell_wheel": {
+    "orig": "key.keyboard.r",
+    "target": "key.keyboard.v:ALT"
+  },
+  "key.kubejs.kubedex": {
+    "orig": "key.keyboard.keypad.subtract",
+    "target": "key.keyboard.unknown"
+  },
+  "key.l2mods.swap": {
+    "orig": "key.keyboard.r",
+    "target": "key.keyboard.unknown"
+  },
+  "key.l2mods.wheel": {
+    "orig": "key.keyboard.x",
+    "target": "key.keyboard.unknown"
+  },
+  "key.legendary_monsters.fiery_boots_ability": {
+    "orig": "key.keyboard.x",
+    "target": "key.keyboard.x:ALT"
+  },
+  "key.legendary_monsters.helmet_ability": {
+    "orig": "key.keyboard.c",
+    "target": "key.keyboard.z"
+  },
+  "key.legendary_monsters.mossy_chestplate_ability": {
+    "orig": "key.keyboard.r",
+    "target": "key.keyboard.z:ALT"
+  },
+  "key.legendary_monsters.roar_ability": {
+    "orig": "key.keyboard.r",
+    "target": "key.keyboard.unknown"
+  },
+  "key.mekanism.chest_mode": {
+    "orig": "key.keyboard.g",
+    "target": "key.keyboard.i:CONTROL"
+  },
+  "key.mekanism.feet_mode": {
+    "orig": "key.keyboard.b",
+    "target": "key.keyboard.l:CONTROL"
+  },
+  "key.mekanism.head_mode": {
+    "orig": "key.keyboard.v",
+    "target": "key.keyboard.i:SHIFT"
+  },
+  "key.mekanism.key_hud": {
+    "orig": "key.keyboard.h",
+    "target": "key.keyboard.h:CONTROL"
+  },
+  "key.mekanism.legs_mode": {
+    "orig": "key.keyboard.j",
+    "target": "key.keyboard.l:SHIFT"
+  },
+  "key.mekanism.mode": {
+    "orig": "key.keyboard.n",
+    "target": "key.keyboard.i"
+  },
+  "key.mekanism.module_tweaker": {
+    "orig": "key.keyboard.backslash",
+    "target": "key.keyboard.i:ALT"
+  },
+  "key.neovitae.edit_hud": {
+    "orig": "key.keyboard.h",
+    "target": "key.keyboard.unknown"
+  },
+  "key.neovitae.lex_mode": {
+    "orig": "key.keyboard.period",
+    "target": "key.keyboard.unknown"
+  },
+  "key.occultism.backpack": {
+    "orig": "key.keyboard.b",
+    "target": "key.keyboard.b:CONTROL"
+  },
+  "key.occultism.ender_bag": {
+    "orig": "key.keyboard.v",
+    "target": "key.keyboard.b:ALT"
+  },
+  "key.occultism.storage_remote": {
+    "orig": "key.keyboard.n",
+    "target": "key.keyboard.n:ALT"
+  },
+  "key.oracle_index.open": {
+    "orig": "key.keyboard.h",
+    "target": "key.keyboard.h:ALT"
+  },
+  "key.oritech.augment_screen": {
+    "orig": "key.keyboard.g",
+    "target": "key.keyboard.backslash"
+  },
+  "key.relics.active_abilities_list": {
+    "orig": "key.keyboard.left.alt",
+    "target": "key.keyboard.u"
+  },
+  "key.shouldersurfing.free_look": {
+    "orig": "key.keyboard.left.alt",
+    "target": "key.keyboard.f:ALT"
+  },
+  "key.shouldersurfing.swap_shoulder": {
+    "orig": "key.keyboard.u",
+    "target": "key.keyboard.l:ALT"
+  },
+  "key.simplyswords.mainhand_ability": {
+    "orig": "key.keyboard.unknown",
+    "target": "key.keyboard.g"
+  },
+  "key.simplyswords.offhand_ability": {
+    "orig": "key.keyboard.unknown",
+    "target": "key.keyboard.g:ALT"
+  },
+  "key.simplytooltips.capture_gif": {
+    "orig": "key.keyboard.h",
+    "target": "key.keyboard.unknown"
+  },
+  "key.sophisticatedbackpacks.inventory_interaction": {
+    "orig": "key.keyboard.c",
+    "target": "key.keyboard.unknown"
+  },
+  "key.sophisticatedbackpacks.toggle_upgrade_1": {
+    "orig": "key.keyboard.z:ALT",
+    "target": "key.keyboard.unknown"
+  },
+  "key.sophisticatedbackpacks.toggle_upgrade_2": {
+    "orig": "key.keyboard.x:ALT",
+    "target": "key.keyboard.unknown"
+  },
+  "key.sophisticatedbackpacks.tool_swap": {
+    "orig": "key.keyboard.unknown",
+    "target": "key.keyboard.b:SHIFT"
+  },
+  "key.spartan_weaponry_unofficial.access_quiver": {
+    "orig": "key.keyboard.i",
+    "target": "key.keyboard.unknown"
+  },
+  "key.species.disguise_action": {
+    "orig": "key.keyboard.g",
+    "target": "key.keyboard.unknown"
+  },
+  "key.stellaris.freeze_planet_menu": {
+    "orig": "key.keyboard.x",
+    "target": "key.keyboard.unknown"
+  },
+  "key.stellaris.jetsuit_mode": {
+    "orig": "key.keyboard.v",
+    "target": "key.keyboard.unknown"
+  },
+  "key.stellaris.tablet_info": {
+    "orig": "key.keyboard.n",
+    "target": "key.keyboard.unknown"
+  },
+  "key.thaumaturge.change_focus": {
+    "orig": "key.keyboard.f",
+    "target": "key.keyboard.unknown"
+  },
+  "key.thaumaturge.misc_toggle": {
+    "orig": "key.keyboard.g",
+    "target": "key.keyboard.unknown"
+  },
+  "key.thaumaturge.thaumonomicon": {
+    "orig": "key.keyboard.n",
+    "target": "key.keyboard.unknown"
+  },
+  "key.thaumaturge.toggle_hover": {
+    "orig": "key.keyboard.h",
+    "target": "key.keyboard.unknown"
+  },
+  "key.twilightforest.item_display_map_cycle": {
+    "orig": "key.keyboard.c",
+    "target": "key.keyboard.unknown"
+  },
+  "key.twilightforest.swap_hotbar": {
+    "orig": "key.keyboard.v",
+    "target": "key.keyboard.unknown"
+  },
+  "key.twilightforest.zoom": {
+    "orig": "key.keyboard.z",
+    "target": "key.keyboard.unknown"
+  },
+  "placebo.toggleTrails": {
+    "orig": "key.keyboard.keypad.9",
+    "target": "key.keyboard.unknown"
+  },
+  "placebo.toggleWings": {
+    "orig": "key.keyboard.keypad.8",
+    "target": "key.keyboard.unknown"
+  },
+  "tombstone.message.knowledge_of_death": {
+    "orig": "key.keyboard.unknown",
+    "target": "key.keyboard.k:SHIFT"
+  },
+  "treechop.key.open_settings_overlay": {
+    "orig": "key.keyboard.n",
+    "target": "key.keyboard.unknown"
+  }
+}

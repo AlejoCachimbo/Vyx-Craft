@@ -5,7 +5,7 @@
 		"Check this box to begin. To win Vyx-Craft, your team must defeat ALL 36 bosses on the Hunt Board AND conquer the Chaos Guardian in the End, then claim Champions of Vyx-Craft just below this quest."
 		"Campaign • Follow the hexagons to the right. Reach the Moon, visit Mars or build the Fusion Crafting Core, then defeat the Chaos Guardian in the End and recover a Chaos Shard."
 		"Hunt Board • Open the Hunt Board tab and check The hunt board before fighting. Complete all 36 boss contracts in any order and check Master Hunter."
-		"Your twelve paths and the 26 mod guide tabs are optional. Follow the large hexagons for milestones, circles for side projects and diamonds for joint projects. Use EMI to look up each target."
+		"Your twelve paths, Wild Hunts, The Ascendants, Combat Mastery, and the 26 mod guide tabs are optional. Follow the large hexagons for milestones, circles for side projects and diamonds for joint projects. Use EMI to look up each target."
 		"Hold items before placing or spending them. Your team shares progress. Each player claims rewards separately."
 	]
 	quest.5C674D8B5FA1E7B7.title: "A shared workbench"
@@ -19,6 +19,13 @@
 	quest.19D206D1E475CE2B.quest_subtitle: "Materials • Building supplies"
 	quest.19D206D1E475CE2B.quest_desc: [
 		"Try combining stone, andesite and granite below an iron ingot to make a stonecutter. Solid stones also work in computers and repeaters. For pistons and levers, use the stone crafting materials shown in EMI."
+	]
+	quest.3F113D3C8CCC97C0.title: "Controls \\& Keybinds"
+	quest.3F113D3C8CCC97C0.quest_subtitle: "Getting started • Clean 60% \\& full keyboard layout"
+	quest.3F113D3C8CCC97C0.quest_desc: [
+		"Combat keys use plain letters or Left Alt only (never Shift or Ctrl) so sprinting and sneaking never trigger abilities: R Dodge Roll, G / Alt+G Simply Swords weapon abilities, V Cast Iron’s spell (Alt+V wheel, Alt+1..5 quick cast), X / [ / ] / ; Ars Nouveau spells \\& book, Z / ' / , armour abilities, and C Zoom."
+		"Out-of-combat tools group into Shift / Ctrl / Alt families on one base key: B Bags \\& Satchels, H Accessories \\& HUD, J Quests / Teams / Claims, K Skills / Knowledge of Death / Apotheosis, M World Map \\& Minimap, N Waypoints, I Mekanism Modes, O AE2 \\& Shaders, U Relics \\& Artifacts, Y Draconic, and \\ Oritech Implants."
+		"Raw-key mods (Ars Nouveau, Cataclysm, Oritech) stay on plain keys. Open Options -> Controls -> Key Binds in-game to rebind anything or assign rare keys left unbound by default (see docs/KEYBINDS.md for the full reference)."
 	]
 	quest.409803776D0A1541.title: "Pack your gear"
 	quest.409803776D0A1541.quest_subtitle: "Getting started • Storage"
@@ -1333,6 +1340,276 @@
 		"Use these ingots in wizardry slots for Upgrade Orbs and Source Acceptors."
 		"Check EMI for the shapeless batch recipe. Collect 2 at once by any method. The quest leaves the batch in your inventory."
 	]
+	quest.703819DC5C3CEBCE.title: "Wild Hunts"
+	quest.703819DC5C3CEBCE.quest_subtitle: "Optional Hunts • 44 extra bosses grouped by tier"
+	quest.703819DC5C3CEBCE.quest_desc: [
+		"Check this box to open all 44 Wild Hunts—every major non-mini boss in Vyx-Craft outside the 36 main Hunt Board contracts. Rows are arranged from Tier 1 at the top to Tier 5 at the bottom."
+		"Most hunts track a direct kill. Two duel bosses (The Gatekeeper and Tongbi, the Sculptor) surrender instead of dying, so their contracts check their unique duel rewards instead. Wild Hunts are completely optional and never required for Champions of Vyx-Craft."
+	]
+	quest.4399E002D598CD2B.title: "Pirate Captain"
+	quest.4399E002D598CD2B.quest_subtitle: "Tier 1 Wild Hunt • Kill"
+	quest.4399E002D598CD2B.quest_desc: [
+		"Sail Overworld oceans to find a Kraken Ship, where the Pirate Captain spawns with his crew on deck."
+		"Bring a shield and clear deck pirates first so you can duel the captain cleanly. Drops a Pirate Saber and coin loot."
+	]
+	quest.2F503CE0663198A0.title: "Naga"
+	quest.2F503CE0663198A0.quest_subtitle: "Tier 1 Wild Hunt • Kill"
+	quest.2F503CE0663198A0.quest_desc: [
+		"Find a stone-walled Naga Courtyard in the Twilight Forest using a Magic Map."
+		"Block its head-down charge with a shield to stun it and punish. Defeating it lifts the barrier on Lich Towers."
+	]
+	quest.3E52776542B5A848.title: "Twilight Lich"
+	quest.3E52776542B5A848.quest_subtitle: "Tier 1 Wild Hunt • Kill"
+	quest.3E52776542B5A848.quest_desc: [
+		"Climb a Lich Tower in the Twilight Forest after defeating the Naga."
+		"Knock the Lich's glowing ender pearls back to break all five shields before finishing it in melee."
+	]
+	quest.57DA0B47BEECA3FA.title: "Minoshroom"
+	quest.57DA0B47BEECA3FA.quest_subtitle: "Tier 1 Wild Hunt • Kill"
+	quest.57DA0B47BEECA3FA.quest_desc: [
+		"Descend into the second floor of a Labyrinth beneath the Twilight Swamp after defeating the Twilight Lich."
+		"Bring a shield for its axe charges and eat the Meef Stroganoff it drops to unlock the Fire Swamp."
+	]
+	quest.34AAC8A5F6AD0322.title: "Slider"
+	quest.34AAC8A5F6AD0322.quest_subtitle: "Tier 1 Wild Hunt • Kill"
+	quest.34AAC8A5F6AD0322.quest_desc: [
+		"Locate a Bronze Dungeon entrance carved into the side of an Aether island and wake the stone Slider inside."
+		"Only pickaxes deal real damage to the Slider. Sidestep its straight-line slides and claim the Bronze Dungeon Key."
+	]
+	quest.1572A557D1953991.title: "The Gatekeeper"
+	quest.1572A557D1953991.quest_subtitle: "Tier 1 Wild Hunt • Duel reward (Orb of Prophecy)"
+	quest.1572A557D1953991.quest_desc: [
+		"Find a Portal Ruin in the Overworld (use a Seeking Eye or explore surface ruins) and speak with The Gatekeeper to accept a duel."
+		"The Gatekeeper surrenders instead of dying in a standard duel, so this hunt checks the Orb of Prophecy from the victory loot chest."
+	]
+	quest.7D8759787A28A62C.title: "Cumulonimbus"
+	quest.7D8759787A28A62C.quest_subtitle: "Tier 1 Wild Hunt • Kill"
+	quest.7D8759787A28A62C.quest_desc: [
+		"Craft an Eye of Air (check EMI) to locate a Cloudy Temple in the Overworld skies."
+		"Bring Slow Falling or water buckets for knockback near the temple edges. Drops Air Runes and Atmospheric Boots."
+	]
+	quest.1753548D1E7E3BD0.title: "Skeletosaurus"
+	quest.1753548D1E7E3BD0.quest_subtitle: "Tier 1 Wild Hunt • Kill"
+	quest.1753548D1E7E3BD0.quest_desc: [
+		"Craft an Eye of Bones (check EMI) to locate a Skeletosaurus Nest in the Overworld."
+		"Bring sturdy melee gear and a shield to weather its lunges and tail swings. Drops Dinosaur Bones."
+	]
+	quest.7861F5096DD6B4C1.title: "Dune Sentinel"
+	quest.7861F5096DD6B4C1.quest_subtitle: "Tier 1 Wild Hunt • Kill"
+	quest.7861F5096DD6B4C1.quest_desc: [
+		"Craft an Eye of Sandstorm (check EMI) to track down a Ruined Pyramid in desert biomes."
+		"Watch for sandstorm knockback and melee slams inside the pyramid. Drops the Crystal of Sandstorm."
+	]
+	quest.59AAE9DE96E1AF10.title: "Tongbi, the Sculptor"
+	quest.59AAE9DE96E1AF10.quest_subtitle: "Tier 2 Wild Hunt • Duel reward (Earthrend Gauntlet)"
+	quest.59AAE9DE96E1AF10.quest_desc: [
+		"Search mountain peaks in the Overworld for a Monastery and speak with Tongbi, the Sculptor to begin his trial."
+		"Tongbi yields rather than dying in his test of strength, so this hunt checks the Earthrend Gauntlet awarded when you pass."
+	]
+	quest.4FA840D56D526E01.title: "Maze Mother"
+	quest.4FA840D56D526E01.quest_subtitle: "Tier 2 Wild Hunt • Kill"
+	quest.4FA840D56D526E01.quest_desc: [
+		"Dive beneath frozen ocean Ice Maze biomes to encounter the Maze Mother patrolling the icy water."
+		"Pack Water Breathing, Depth Strider, and frost protection. Drops Abyssal Amethyst and Sharp Bones."
+	]
+	quest.7C0A88619A028287.title: "Knight Phantom"
+	quest.7C0A88619A028287.quest_subtitle: "Tier 2 Wild Hunt • Kill"
+	quest.7C0A88619A028287.quest_desc: [
+		"Place any Twilight Forest trophy on the pedestal in the Dark Forest to unlock the Goblin Knight Stronghold."
+		"Defeat the spectral Knight Phantoms in the burial chamber to lift the barrier protecting the Dark Tower."
+	]
+	quest.5DD999FAAB6B19A3.title: "Hydra"
+	quest.5DD999FAAB6B19A3.quest_subtitle: "Tier 2 Wild Hunt • Kill"
+	quest.5DD999FAAB6B19A3.quest_desc: [
+		"Enter the Fire Swamp in the Twilight Forest after eating Meef Stroganoff and locate the hollow Hydra Lair."
+		"Bring Fire Resistance and strike its open mouths or knock back its mortar bombs. Drops Fiery Blood and Hydra Chops."
+	]
+	quest.42DAB7C841F117B3.title: "Alpha Yeti"
+	quest.42DAB7C841F117B3.quest_subtitle: "Tier 2 Wild Hunt • Kill"
+	quest.42DAB7C841F117B3.quest_desc: [
+		"Find a square ice Yeti Lair in the Twilight Forest's Snowy Forest after defeating the Twilight Lich."
+		"Keep moving to dodge falling ice blocks and punish it when it tires after tantrums. Drops Alpha Yeti Fur and lifts the Glacier curse."
+	]
+	quest.5A06C0000F38EA26.title: "Frostbitten Golem"
+	quest.5A06C0000F38EA26.quest_subtitle: "Tier 2 Wild Hunt • Kill"
+	quest.5A06C0000F38EA26.quest_desc: [
+		"Craft an Eye of Frost (check EMI) to locate a Frostbitten Temple in snowy Overworld biomes."
+		"Bring fire weapons and mobility to dodge its frost slams. Drops Frozen Runes."
+	]
+	quest.68D7E38E8769BB0E.title: "Overgrown Colossus"
+	quest.68D7E38E8769BB0E.quest_subtitle: "Tier 2 Wild Hunt • Kill"
+	quest.68D7E38E8769BB0E.quest_desc: [
+		"Craft an Eye of Moss (check EMI) to find a Mossy Temple in lush Overworld biomes."
+		"Watch for heavy ground slams and vine attacks inside the temple arena. Drops a Nature Crystal."
+	]
+	quest.73A01D37CA8778D8.title: "Ancient Guardian"
+	quest.73A01D37CA8778D8.quest_subtitle: "Tier 2 Wild Hunt • Kill"
+	quest.73A01D37CA8778D8.quest_desc: [
+		"Craft an Eye of Many Ribs (check EMI) to locate an Ancient Stronghold or ocean monument-style ruin."
+		"Pack Water Breathing, Depth Strider, and solid burst damage. Drops an Anchor Handle."
+	]
+	quest.7299FBF70FDA802A.title: "Warped Fungussus"
+	quest.7299FBF70FDA802A.quest_subtitle: "Tier 2 Wild Hunt • Kill"
+	quest.7299FBF70FDA802A.quest_desc: [
+		"Explore Warped Forests in the Nether to find a Warped Fungussus Nest."
+		"Bring knockback resistance and ranged or quick melee strikes to handle its spore attacks. Drops Warped Mushroom Cap Parts."
+	]
+	quest.70B3014E53F5F911.title: "Netherite Monstrosity"
+	quest.70B3014E53F5F911.quest_subtitle: "Tier 2 Wild Hunt • Kill"
+	quest.70B3014E53F5F911.quest_desc: [
+		"Use an Eye of Monstrous (check EMI) in the Nether to locate the Soul Blacksmith."
+		"Pack Fire Resistance and clear the lava pits so it cannot refill its lava bombs. Drops the Infernal Forge and Monstrous Horn."
+	]
+	quest.3B83F4C76C150FD7.title: "The Dead King"
+	quest.3B83F4C76C150FD7.quest_subtitle: "Tier 2 Wild Hunt • Kill"
+	quest.3B83F4C76C150FD7.quest_desc: [
+		"Explore underground Overworld Catacombs until you reach the throne room holding the slumbering Dead King."
+		"Bring Smite or Holy magic and watch for its blood and eldritch spells across both phases. Drops the Blood Staff and Necronomicon."
+	]
+	quest.7B163093965962E8.title: "Invoker"
+	quest.7B163093965962E8.quest_subtitle: "Tier 2 Wild Hunt • Kill"
+	quest.7B163093965962E8.quest_desc: [
+		"Assault an Illager Fort or late-wave Raid in the Overworld to face the Invoker."
+		"Keep moving through its fang barrages and summoned vexes. Drops Primal Essence."
+	]
+	quest.2B966F3453C2B4CE.title: "Wilden Chimera"
+	quest.2B966F3453C2B4CE.quest_subtitle: "Tier 2 Wild Hunt • Kill"
+	quest.2B966F3453C2B4CE.quest_desc: [
+		"Use a Ritual Brazier with a Tablet of Summon Wilden augmented with a Wilden Horn, Spike, and Wing to summon the Wilden Chimera."
+		"Fight in an open arena away from your base—its dive bombs and spikes break terrain. Drops the Wilden Tribute."
+	]
+	quest.3C32DFD08CC0773E.title: "Cruncher"
+	quest.3C32DFD08CC0773E.quest_subtitle: "Tier 2 Wild Hunt • Kill"
+	quest.3C32DFD08CC0773E.quest_desc: [
+		"Search Overworld biomes for a Species Paleontology Dig Site or check EMI for Cruncher Egg / pellet clues."
+		"Bring strong armor and food before picking a fight with a full-grown Cruncher."
+	]
+	quest.6B285AD203EF4F86.title: "Greater Crimson Portal"
+	quest.6B285AD203EF4F86.quest_subtitle: "Tier 2 Wild Hunt • Kill"
+	quest.6B285AD203EF4F86.quest_desc: [
+		"Seek out Crimson Cult gatherings near Thaumaturge Eldritch Obelisks or consult the Thaumonomicon for portal triggers."
+		"Focus down the portal quickly while controlling the Crimson Knights and Clerics it summons. Drops a Primordial Pearl."
+	]
+	quest.1702BF609BBD81A5.title: "Forgotten Guardian"
+	quest.1702BF609BBD81A5.quest_subtitle: "Tier 3 Wild Hunt • Kill"
+	quest.1702BF609BBD81A5.quest_desc: [
+		"Explore Catacombs deep inside the Undergarden to confront the Forgotten Guardian."
+		"It is immune to arrows and hits hard in melee—use Froststeel or Utherium weapons and circle-strafe. Drops Forgotten Nuggets."
+	]
+	quest.696EEED0FDEE6546.title: "Starlight Golem"
+	quest.696EEED0FDEE6546.quest_subtitle: "Tier 3 Wild Hunt • Kill"
+	quest.696EEED0FDEE6546.quest_desc: [
+		"Locate a Golem Forge in Eternal Starlight and awaken the immobile Starlight Golem inside."
+		"Its shield blocks normal hits until it overheats—dodge its beams and punish during its cooldown window."
+	]
+	quest.3B1473977E9A00C7.title: "Lunar Monstrosity"
+	quest.3B1473977E9A00C7.quest_subtitle: "Tier 3 Wild Hunt • Kill"
+	quest.3B1473977E9A00C7.quest_desc: [
+		"Search Eternal Starlight for a Cursed Garden to find the Lunar Monstrosity."
+		"Bring Fire Aspect or fire spells—scorching its tough shell softens its defense and exposes it to full damage."
+	]
+	quest.35646E5FB0A4C551.title: "Permafrost"
+	quest.35646E5FB0A4C551.quest_subtitle: "Tier 3 Wild Hunt • Kill"
+	quest.35646E5FB0A4C551.quest_desc: [
+		"Explore cold Eternal Starlight biomes and Golem Forge permafrost chambers to challenge Permafrost."
+		"Watch for chilling clouds and frost projectiles; fire damage and mobility boots keep the fight clean."
+	]
+	quest.38A67B4E3916D081.title: "Lava Eater"
+	quest.38A67B4E3916D081.quest_subtitle: "Tier 3 Wild Hunt • Kill"
+	quest.38A67B4E3916D081.quest_desc: [
+		"Craft an Eye of Magma (check EMI) in the Nether to track down a Lava Eater Spawn."
+		"Bring Fire Resistance and solid armor against its molten lunges. Drops Lava Eater's Skin."
+	]
+	quest.7F1ED998FCFFA43C.title: "Shulker Mimic"
+	quest.7F1ED998FCFFA43C.quest_subtitle: "Tier 3 Wild Hunt • Kill"
+	quest.7F1ED998FCFFA43C.quest_desc: [
+		"Craft an Eye of Shulker (check EMI) in The End to locate a Shulker Tower."
+		"Bring Slow Falling or Ender Pearls for levitation hazards and burst it down when its shell opens. Drops Large Shulker Shells."
+	]
+	quest.394479892BB43218.title: "Maledictus"
+	quest.394479892BB43218.quest_subtitle: "Tier 3 Wild Hunt • Kill"
+	quest.394479892BB43218.quest_desc: [
+		"Use an Eye of Curse (check EMI) in snowy Overworld biomes to find the Frosted Prison and awaken Maledictus."
+		"Watch his halberd grabs and phantom arrows; dodge roll through his sweeping combos. Drops Cursium Ingots."
+	]
+	quest.5E4EEDB42AE19C80.title: "Ice Dragon"
+	quest.5E4EEDB42AE19C80.quest_subtitle: "Tier 3 Wild Hunt • Kill"
+	quest.5E4EEDB42AE19C80.quest_desc: [
+		"Search frozen plains, snowy mountains, and underground ice caverns for wild Ice Dragon roosts and dens."
+		"Bring fire weapons, ranged damage, and cold resistance. Harvest the corpse afterward for scales, blood, and its Ice Dragon Heart."
+	]
+	quest.42DE8F1FB858070B.title: "Lightning Dragon"
+	quest.42DE8F1FB858070B.quest_subtitle: "Tier 3 Wild Hunt • Kill"
+	quest.42DE8F1FB858070B.quest_desc: [
+		"Explore savannas, jungles, badlands, and deep underground caverns for wild Lightning Dragon roosts and dens."
+		"Stay mobile to avoid lightning chains and bring strong ranged burst. Harvest the corpse afterward for its Lightning Dragon Heart."
+	]
+	quest.3DB277A285DC6A46.title: "Echo of Tyros, First Flamebearer"
+	quest.3DB277A285DC6A46.quest_subtitle: "Tier 3 Wild Hunt • Kill"
+	quest.3DB277A285DC6A46.quest_desc: [
+		"Explore the Nether to find Iron's Spellbooks' Citadel and challenge the Echo of Tyros inside."
+		"Pack Fire Resistance and high-burst frost or ranged spells to counter his fiery slashes. Drops Cinder Essence and the Decrepit Scythe."
+	]
+	quest.2C9998702278C823.title: "The Foreman (Daemonium Doloris)"
+	quest.2C9998702278C823.quest_subtitle: "Tier 3 Wild Hunt • Kill"
+	quest.2C9998702278C823.quest_desc: [
+		"Enter Neo Vitae's Endless Realm Demon Dungeon and unlock the Foreman's chamber with a Mine Entrance Key."
+		"Bring strong armor and sustain for tight dungeon quarters. Drops Frozen Marrow Shards and Raw Demonite."
+	]
+	quest.43096B86AC2BA85B.title: "Unbound Marid"
+	quest.43096B86AC2BA85B.quest_subtitle: "Tier 3 Wild Hunt • Kill"
+	quest.43096B86AC2BA85B.quest_desc: [
+		"Perform the Occultism Unbound Marid summoning ritual in a prepared pentacle (see the Dictionary of Spirits)."
+		"Clear space around the pentacle and bring healing and ranged or melee burst. Drops Marid Essence."
+	]
+	quest.6705FFFEA04A917D.title: "The Obliterator"
+	quest.6705FFFEA04A917D.quest_subtitle: "Tier 4 Wild Hunt • Kill"
+	quest.6705FFFEA04A917D.quest_desc: [
+		"Craft an Eye of Annihilation (check EMI) to locate the Space Station structure."
+		"Prepare late-game armor, shield timing, and mobility for its heavy energy attacks. Drops Portal Shards."
+	]
+	quest.6AB00DEC29AC8851.title: "Chorusent"
+	quest.6AB00DEC29AC8851.quest_subtitle: "Tier 4 Wild Hunt • Kill"
+	quest.6AB00DEC29AC8851.quest_desc: [
+		"Craft an Eye of Chorus (check EMI) in The End to locate Ancient Tower Remains."
+		"Bring Ender Pearls or flight so knockback cannot push you into the void. Drops Chorus Crystals."
+	]
+	quest.43DFBE5832D34FB4.title: "Stalker"
+	quest.43DFBE5832D34FB4.quest_subtitle: "Tier 4 Wild Hunt • Kill"
+	quest.43DFBE5832D34FB4.quest_desc: [
+		"Explore the Otherside's Ancient Temples and break Ancient Vases until a Stalker emerges."
+		"Fight in a lit corridor with clear footing and high sustain. Drops Soul Crystals."
+	]
+	quest.775AADA071773A23.title: "Eldritch Warden"
+	quest.775AADA071773A23.quest_subtitle: "Tier 4 Wild Hunt • Kill"
+	quest.775AADA071773A23.quest_desc: [
+		"Open an Eldritch Obelisk portal into Thaumaturge's Outer Lands and breach its boss chamber."
+		"Bring magic protection and burst damage to break through its eldritch spells. Drops a Primordial Pearl."
+	]
+	quest.281B1917B806E2D8.title: "The Eldritch Hierophant"
+	quest.281B1917B806E2D8.quest_subtitle: "Tier 4 Wild Hunt • Kill"
+	quest.281B1917B806E2D8.quest_desc: [
+		"Venture deep into Thaumaturge's Outer Lands (consult the Thaumonomicon's Eldritch chapter for the seal awakening) to face The Eldritch Hierophant."
+		"Bring top Tier 4 armor, magic defense, and steady healing for its multi-stage eldritch barrage."
+	]
+	quest.1B05DFAD7534F065.title: "Eldritch Golem"
+	quest.1B05DFAD7534F065.quest_subtitle: "Tier 4 Wild Hunt • Kill"
+	quest.1B05DFAD7534F065.quest_desc: [
+		"Explore boss vaults inside Thaumaturge's Outer Lands to encounter the Eldritch Golem."
+		"Watch for heavy shockwaves and armor-shredding slams; keep moving and punish between swings. Drops a Primordial Pearl."
+	]
+	quest.3FA44FEA7437C4F7.title: "Cheese Boss"
+	quest.3FA44FEA7437C4F7.quest_subtitle: "Tier 5 Wild Hunt • Kill"
+	quest.3FA44FEA7437C4F7.quest_desc: [
+		"Launch to the Moon with Stellaris and descend into a Moon Dungeon to challenge the Cheese Boss."
+		"Pack full oxygen tanks, gravity-ready mobility, and endgame weapons for the cramped dungeon chamber."
+	]
+	quest.4DF8FBC55EA6A21B.title: "Chaos Guardian"
+	quest.4DF8FBC55EA6A21B.quest_subtitle: "Tier 5 Wild Hunt • Kill"
+	quest.4DF8FBC55EA6A21B.quest_desc: [
+		"Fly 10,000 blocks along an axis in The End to reach a Chaos Island. Break its shielded crystals before burning down the Guardian."
+		"This optional Wild Hunt tracks the direct kill; claiming Champions of Vyx-Craft still requires holding a Chaos Shard on the Campaign Map."
+	]
 	quest.53D9D96789B8FE13.title: "Campfire \\& First Rations"
 	quest.53D9D96789B8FE13.quest_subtitle: "Establish a frontier camp and prepare for Tier 1 survival"
 	quest.53D9D96789B8FE13.quest_desc: [
@@ -1830,6 +2107,126 @@
 	quest.134B5F5900DEEAC9.quest_desc: [
 		"Forge the Bulwark of the Flame from Ignitium Ingots and a Netherite Shield after conquering Ignis. Blocking absorbs ferocious boss strikes, and sneaking while raising the Bulwark unleashes a fiery shield-bash charge that slams enemies skyward."
 		"Pair the Bulwark of the Flame with Ignitium Armor or Starcharged Tyrian Steel Silent Gear to stand unshaken in front of Tier 5 calamities—completing your mastery of defense across Vyx-Craft."
+	]
+	quest.4A8D4E6EC14FD71F.title: "Boss Rules \\& Scaling"
+	quest.4A8D4E6EC14FD71F.quest_subtitle: "Boss Bars • Hit-caps \\& party scaling"
+	quest.4A8D4E6EC14FD71F.quest_desc: [
+		"Every major boss (plus wild Stage 3+ dragons and active mini-bosses) shows a themed boss bar within 56 blocks, and bosses gain +30% effective health per extra nearby player within 64 blocks (capped at +120% at 5+ players). Tier 3, 4, and 5 bosses also enforce a single-hit damage cap (20%, 15%, and 12% of effective max HP per hit, Chaos Guardian exempt) so fights reward steady play instead of one-shots."
+		"Use the three branches on this tab to master Vyx-Craft's combat systems: Elemental Resonance (upper wing), Boss Echoes (middle wing), and Dimensional Surges (lower wing)."
+	]
+	quest.7EF88F555F37365A.title: "Elemental Resonance"
+	quest.7EF88F555F37365A.quest_subtitle: "Cross-Mod Combos • Mark and detonate"
+	quest.7EF88F555F37365A.quest_desc: [
+		"Elemental hits leave a 6-second elemental mark on a target. Hitting that marked target with a different elemental school from a different mod family—or from a different player—detonates the mark for bonus magic damage and a reaction effect (1.5-second cooldown per mob)."
+		"Heavy physical hits (Steel: >=85% melee charge or projectiles) never leave a mark, but they detonate any existing mark into Shatter. Bosses and Ascendants cap Resonance debuffs at 50% strength."
+	]
+	quest.76F116C181CF3655.title: "Thermal Shock"
+	quest.76F116C181CF3655.quest_subtitle: "Fire + Frost • Armor shred"
+	quest.76F116C181CF3655.quest_desc: [
+		"Combine Fire and Frost to trigger Thermal Shock, dealing burst magic damage and stripping 4 armor for 5 seconds (-2 armor max on bosses)."
+		"Example cross-mod pairs: Ice \\& Fire Fire Dragonsteel Sword + Simply Swords Frostfall; Cataclysm The Incinerator + Ice \\& Fire Ice Dragonbone Sword; or Iron's Spellbooks Fire magic + Ars Nouveau Frost glyph."
+	]
+	quest.27952563028C344F.title: "Superconduct"
+	quest.27952563028C344F.quest_subtitle: "Lightning + Frost • Chain lightning"
+	quest.27952563028C344F.quest_desc: [
+		"Combine Lightning and Frost to trigger Superconduct, chaining 75% of the reaction damage to up to 3 additional mobs within 6 blocks."
+		"Example cross-mod pairs: Simply Swords Mjolnir + Ice \\& Fire Ice Dragonsteel Sword; Cataclysm Ceraunus + Simply Swords Icewhisper; or Ice \\& Fire Lightning Dragonbone Sword + Iron's Spellbooks Ice magic."
+	]
+	quest.4D806FAA1847C727.title: "Wildfire"
+	quest.4D806FAA1847C727.quest_subtitle: "Fire + Nature • Safe AoE burn"
+	quest.4D806FAA1847C727.quest_desc: [
+		"Combine Fire and Nature to trigger Wildfire, unleashing a 4.5-block AoE pulse (65% reaction damage) and a 4-second burn that never places fire blocks."
+		"Example cross-mod pairs: Ice \\& Fire Fire Dragonbone Sword + Simply Swords Bramblethorn; Cataclysm The Incinerator + Simply Swords Hiveheart; or Iron's Spellbooks Fire magic + Malum Rot or Eternal Starlight Poison."
+	]
+	quest.53E5ABC490520430.title: "Judgement"
+	quest.53E5ABC490520430.quest_subtitle: "Soul + Holy • Undead execution"
+	quest.53E5ABC490520430.quest_desc: [
+		"Combine Soul and Holy to trigger Judgement, hitting for high burst damage that scales to 1.5x total reaction damage against Undead."
+		"Example cross-mod pairs: Malum Soul-Stained Steel Scythe + Simply Swords Caelestis; Cataclysm Soul Render + Iron's Spellbooks Holy magic; or Thaumaturge Void Sword + Simply Swords Righteous Relic."
+	]
+	quest.341FB1CB10F794A5.title: "Exsanguinate"
+	quest.341FB1CB10F794A5.quest_subtitle: "Blood + Soul • Lifesteal burst"
+	quest.341FB1CB10F794A5.quest_desc: [
+		"Combine Blood and Soul to trigger Exsanguinate, healing the attacker for 25% of the reaction damage (up to 6 HP solo, or 9 HP on Duo Resonance)."
+		"Example cross-mod pairs: EvilCraft Vein Sword + Malum Crude Scythe; Thaumaturge Crimson Blade + Cataclysm Void Forge; or Simply Swords Bloodwake + EvilCraft Necromancer Staff."
+	]
+	quest.25CC1C6C5730EA41.title: "Overcharge"
+	quest.25CC1C6C5730EA41.quest_subtitle: "Arcane + Any • Mana \\& Vis refund"
+	quest.25CC1C6C5730EA41.quest_desc: [
+		"Combine Arcane with any other elemental school to trigger Overcharge, refunding +25 Iron's Mana, +25 Ars Nouveau Mana, and +4.0 Thaumaturge chunk Vis (while holding Thaumaturge gear)."
+		"Example cross-mod pairs: Thaumaturge Thaumium Sword + Ice \\& Fire Fire Dragonbone Sword; Simply Swords Arcanethyst + Malum Soul-Stained Steel Scythe; or Ars Nouveau Spell + Iron's Spellbooks Lightning magic."
+	]
+	quest.5F4E87239C6ADC1B.title: "Overload"
+	quest.5F4E87239C6ADC1B.quest_subtitle: "Tech + Any • Stun \\& FE recharge"
+	quest.5F4E87239C6ADC1B.quest_desc: [
+		"Combine Tech with any other elemental school to trigger Overload, briefly stunning the mob (1.0s Slowness VII + Weakness III; 0.5s Slowness III on bosses) and charging held or worn FE gear up to 5,000 FE (7,500 FE Duo)."
+		"Example cross-mod pairs: Oritech Chainsaw + Simply Swords Emberblade; Mekanism Atomic Disassembler + Ice \\& Fire Ice Dragonbone Sword; or Draconic Evolution Wyvern Sword + Malum Soul-Stained Steel Scythe."
+	]
+	quest.4442A1B591279F0B.title: "Shatter"
+	quest.4442A1B591279F0B.quest_subtitle: "Steel + Any • Heavy finisher"
+	quest.4442A1B591279F0B.quest_desc: [
+		"Detonate any elemental mark with Steel—a charged melee strike (>=85% attack charge) or a projectile (arrow, trident, musket bullet, Spartan thrown weapon)—to trigger Shatter for a heavy physical-scaled burst."
+		"Example cross-mod pairs: Iron's Spellbooks Fire magic + a charged Vanilla sword swing; Malum Scythe magic + a Bow or Crossbow; or Ars Nouveau Frost glyph + a Trident or Musket."
+	]
+	quest.5BDB410882B0D727.title: "Duo Resonance"
+	quest.5BDB410882B0D727.quest_subtitle: "Co-op Bonus • +50% power for both players"
+	quest.5BDB410882B0D727.quest_desc: [
+		"When one teammate applies an elemental mark and a different teammate detonates it with another school, Duo Resonance triggers—even if both players use the same mod."
+		"Duo Resonance deals 1.5x reaction damage and secondary effects (such as 9 HP Exsanguinate healing or 7,500 FE Overload charge), and BOTH players receive the heal, mana, FE, and actionbar feedback."
+	]
+	quest.5D40D82C7811B5EB.title: "Boss Echoes"
+	quest.5D40D82C7811B5EB.quest_subtitle: "Co-op Kill Rewards • Automatic progression feed"
+	quest.5D40D82C7811B5EB.quest_desc: [
+		"Every survival player within 64 blocks of a defeated boss—or who damaged it—receives Boss Echoes automatically: universal XP and 5 seconds of Regeneration I, plus system-specific rewards for the mods you actively carry."
+		"Rewards scale by boss tier (0.5x for mini-bosses, 1.0x for full bosses, 1.25x for Ascendants) with a 60-second cooldown per player and boss type. Tamed mobs and dragon carcasses never trigger echoes."
+	]
+	quest.6F16F0FB8A7F32FA.title: "Magic \\& Occult Echoes"
+	quest.6F16F0FB8A7F32FA.quest_subtitle: "What to Carry • Blood, Spirits, Mana \\& Knowledge"
+	quest.6F16F0FB8A7F32FA.quest_desc: [
+		"Carry or wear an item from your magic mod during boss kills to feed its progression directly: EvilCraft fluid container fills with Blood; any Neo Vitae item (or existing Anima network) adds LP; any Malum item grants boss-themed Spirits (auto-stored in a Soulwoven Pouch)."
+		"Ars Nouveau and Iron's Spellbooks items refill a large share of your max mana (plus Mana Regen for Ars); Thaumaturge gear grants Auromancy or Eldritch Observation points; and any Corail Tombstone item (or existing Knowledge) awards Knowledge of Death."
+	]
+	quest.24A3D8D81B21F996.title: "Gear, Relics \\& Tech Echoes"
+	quest.24A3D8D81B21F996.quest_subtitle: "What to Carry • Relic XP, Gems, FE \\& Colonies"
+	quest.24A3D8D81B21F996.quest_desc: [
+		"Equipped Relics (up to 4 across Accessories, hands, and armor) gain Relic XP on every boss kill. Carrying or wearing any FE-storing item (Powah, Oritech, Mekanism, Draconic, Create Additions) charges your gear with 40,000 x tier x scale FE."
+		"On Tier 4 and Tier 5 non-mini bosses, carrying Apotheosis gear or socketed/affix equipment awards a Flawless (T4) or Perfect (T5) Apotheosis Gem. Colony owners and members also refill every citizen's saturation to full."
+	]
+	quest.5A2B9296F83ED3A5.title: "Dimensional Surges"
+	quest.5A2B9296F83ED3A5.quest_subtitle: "World Events • /vyxsurge \\& base safety"
+	quest.5A2B9296F83ED3A5.quest_desc: [
+		"Every 3 to 5 in-game days while players are online, a Dimensional Surge opens in a dimension your world has already visited and lasts 1 full in-game day (20 minutes). Surges grant ambient buffs, 22% bonus drops on hostile kills, and 3 to 4 combat waves ending in a mini-boss that drops a once-per-player Surge Cache."
+		"Waves NEVER spawn inside claimed FTB Chunks, inside MineColonies colonies, or within 48 blocks of a player's respawn point. Run /vyxsurge to check the active surge and timer, or /vyxsurge off and /vyxsurge on to opt out or back in."
+	]
+	quest.49A554C6EAF6E0F2.title: "Overworld Surges"
+	quest.49A554C6EAF6E0F2.quest_subtitle: "Tier 1 • Blood Moon \\& Colony Festival"
+	quest.49A554C6EAF6E0F2.quest_desc: [
+		"Blood Moon (Overworld): grants Night Vision and Speed I while spawning undead, werewolves, and Born in Chaos nightmares, ending with Sir Pumpkinhead. Bonus drops include Condensed Blood, Dark Gems, Ethereal Spirits, and Wicked Spirits; the cache pays Dark Gems, Source Gems, Brass, Gem Dust, and Warp Dust."
+		"Colony Festival (Overworld, Peaceful): spawns zero combat waves and grants Hero of the Village I, Haste I, and Regeneration I. After 2 minutes you receive a Festival Gift Cache with an Ancient Tome, Honey Glazed Ham, Precision Mechanism, Arcane Essence, and Emeralds."
+	]
+	quest.5FB62234BF567D0D.title: "Tier 2 Realm Surges"
+	quest.5FB62234BF567D0D.quest_subtitle: "Infernal Tide • Fae Hunt • Gale Front"
+	quest.5FB62234BF567D0D.quest_desc: [
+		"Infernal Tide (Nether): Fire Resistance \\& Strength I, waves ending in Wildfire, dropping Cinder Essence, Crimson Iron, and Blazing Crystals. Fae Hunt (Twilight Forest): Speed I, Jump Boost I, \\& Night Vision, ending in an Elder Fae Troll, dropping Steeleaf, Ironwood, and Source Gems."
+		"Gale Front (The Aether): Slow Falling \\& Speed I, ending in a Gale Valkyrie, dropping Zanite, Ambrosium, Skyjade, and Arcane Essence. Each final boss awards a matching Tier 2 Surge Cache."
+	]
+	quest.54C85EC42A71938F.title: "Tier 3 Realm Surges"
+	quest.54C85EC42A71938F.quest_subtitle: "Rotfall • Starfall"
+	quest.54C85EC42A71938F.quest_desc: [
+		"Rotfall (Undergarden): Haste II \\& Night Vision, rot waves ending in a Rotfall Champion, dropping Cloggrum, Froststeel, Utherium, and Soul-Stained Steel, plus a cache with Utherium, Froststeel, Reinforced Alloys, and a Sigil of Socketing."
+		"Starfall (Eternal Starlight): Night Vision \\& Mana Regen I, starlight waves ending in an Amethyst Crab, dropping Aethersent, Starlit Diamonds, Arcane Essence, and Niotic Crystals, plus a cache with Legendary Ink and Relic XP Bottles."
+	]
+	quest.1C0D0BB715481CCA.title: "Tier 4 Abyssal Surges"
+	quest.1C0D0BB715481CCA.quest_subtitle: "Echo Storm • Void Rift"
+	quest.1C0D0BB715481CCA.quest_desc: [
+		"Echo Storm (Otherside): Night Vision \\& Resistance I, sculk waves ending in a Possessed Warden, dropping Reinforced Echo Shards, Soul Crystals, Echo Shards, and Fluxite, plus a cache with Atomic Alloys, an Upgrade Orb, and a Godforged Pearl."
+		"Void Rift (The End): Slow Falling \\& Strength I, End waves ending in an Ender Golem, dropping Nebulite, Ancient/Corrupted Pearls, and Fluix Pearls, plus a cache with Spirited Crystals, Runic Tablets, and a Godforged Pearl."
+	]
+	quest.447361A6E9DB9491.title: "Solar Flare Surge"
+	quest.447361A6E9DB9491.quest_subtitle: "Tier 5 • Moon, Mars, Venus \\& Mercury"
+	quest.447361A6E9DB9491.quest_desc: [
+		"Solar Flare strikes Stellaris planets (Moon, Mars, Venus, or Mercury), granting Haste II, Speed I, and +2,000 FE/s passive charging to FE items in your inventory."
+		"Alien waves end with The Prowler mini-boss; hostile kills can drop Desh, Heavy Metal, Draconium, and Nitro Crystals, and the Surge Cache adds Ultimate Control Circuits and an Eldritch Manuscript."
 	]
 	quest.1F580C2320966BCF.title: "Blueprint Package \\& Modular Gear"
 	quest.1F580C2320966BCF.quest_subtitle: "Unpack your starter blueprints and begin modular smithing"
@@ -8901,6 +9298,205 @@
 		"Hold two Chaotic Cores and a Chaotic Energy Core to complete the Draconic Evolution guide—signifying mastery over both atomic engineering and void combat."
 		"Make sure all 36 bosses on the Hunt Board are complete for Master Hunter, then return to the Campaign Map to claim Champions of Vyx-Craft!"
 	]
+	quest.19C88FA818894CD1.title: "The Ascendant Ritual"
+	quest.19C88FA818894CD1.quest_subtitle: "Optional Boss Ladder • How sigils and remembrances work"
+	quest.19C88FA818894CD1.quest_desc: [
+		"Ascendants are 15 optional multi-phase bosses across Vyx-Craft's dimensions. Craft a boss's Sigil, travel to its home dimension, and right-click a solid block with a clear 3x3x3 space above it. You cannot summon inside another team's claimed chunk or within 96 blocks of another active Ascendant."
+		"Keep the Sigil in your inventory during the 5-second summoning ritual—it is only consumed when the boss appears, so an interruption never wastes it. If every fighter dies or leaves beyond 64 blocks for 45 seconds, the Ascendant departs and drops your glowing Sigil back at the altar with no despawn timer."
+		"Every player within 64 blocks or who damaged the boss receives their own Remembrance and spoils on victory (queued until respawn or login if you fell). Ascendants are completely optional and never block Champions of Vyx-Craft."
+	]
+	quest.14147244E516AB38.title: "Sigil of the Briar King"
+	quest.14147244E516AB38.quest_subtitle: "Tier 2 Sigil • Twilight Forest + Ars Nouveau"
+	quest.14147244E516AB38.quest_desc: [
+		"Craft the Sigil of the Briar King from Steeleaf Ingots, Carminite, Source Gems, and a Tier 2 Catalyst."
+		"Carry it into the Twilight Forest and clear a wide flat patch of ground before activating the ritual."
+	]
+	quest.22DD2D3D542873F5.title: "Oberyx, the Briar King"
+	quest.22DD2D3D542873F5.quest_subtitle: "Tier 2 Ascendant • Twilight Forest"
+	quest.22DD2D3D542873F5.quest_desc: [
+		"Summon Oberyx anywhere in the Twilight Forest with clear ground. Jump over its expanding shockwave rings, step out of marked ground eruptions and green briar snares, and pull the boss out of its healing pollen pools (walking through a pool while on fire burns it away). In Phase 3, Overgrowth Maze rings the arena—follow the glowing white corridor gap."
+		"Bring mobility boots, ranged pressure, and fire or burst weapons to punish openings. Spend the Remembrance with Steeleaf and Source Gems for four Source Gem Blocks, or with Gem Dust and Carminite for two Sigils of Socketing, or save one for the Seal of the Seven Realms."
+	]
+	quest.2CC956C28DAB9A3C.title: "Sigil of the Tempest Wyrm"
+	quest.2CC956C28DAB9A3C.quest_subtitle: "Tier 2 Sigil • Aether + Create"
+	quest.2CC956C28DAB9A3C.quest_desc: [
+		"Craft the Sigil of the Tempest Wyrm from Enchanted Gravitite, Skyjade, Precision Mechanisms, and a Tier 2 Catalyst."
+		"Bring it to a large Aether island far from steep drops so knockback cannot toss you into the void."
+	]
+	quest.72D63520992F6E23.title: "Zephyrion, the Tempest Wyrm"
+	quest.72D63520992F6E23.quest_subtitle: "Tier 2 Ascendant • The Aether"
+	quest.72D63520992F6E23.quest_desc: [
+		"Summon Zephyrion on a wide Aether island. Crouch during Cyclone Pull to avoid levitation, dodge sparkling lightning columns and expanding gale gusts, and weave between the three cloud lanes during Phase 3's Skyfall Corridor. Every second ability, Zephyrion swoops low for a short melee punish window."
+		"Bring Slow Falling potions, Ender Pearls, a bow or spells, and knockback resistance. Spend the Remembrance with Enchanted Gravitite and Brass for four Precision Mechanisms, or with Skyjade and Arcane Essence for two Upgrade Orbs, or save one for the Seal of the Seven Realms."
+	]
+	quest.4FCE0444B4B021B6.title: "Sigil of the Cinderlord"
+	quest.4FCE0444B4B021B6.quest_subtitle: "Tier 2 Sigil • Nether + Iron's Spellbooks \\& Powah"
+	quest.4FCE0444B4B021B6.quest_desc: [
+		"Craft the Sigil of the Cinderlord from Blaze Rods, Blazing Crystals, Cinder Essence, and a Tier 2 Catalyst."
+		"Take it into the Nether and clear a flat basalt or netherrack floor away from open lava lakes."
+	]
+	quest.1A87270BA76C2061.title: "Cinderlord Azhgar"
+	quest.1A87270BA76C2061.quest_subtitle: "Tier 2 Ascendant • The Nether"
+	quest.1A87270BA76C2061.quest_desc: [
+		"Summon Cinderlord Azhgar on flat Nether ground. Sidestep the flame-telegraphed Magma Cross lanes and dash cleaves, and immediately destroy any glowing Ember Totems it spawns—while a totem lives, Azhgar takes half damage. In Phase 3, Rotating Fire Wall sweeps around the boss; stand inside the glowing white safe gap at mid-range."
+		"Bring Fire Resistance potions, a shield, and crisp single-target damage for totems. Spend the Remembrance with Cinder Essence and Energized Steel for six Blazing Crystals, or with Crimson Iron and Blaze Powder for six Crimson Steel Ingots, or save one for the Seal of the Seven Realms."
+	]
+	quest.1A40356EC7D7AF9E.title: "Sigil of the Drowned Regent"
+	quest.1A40356EC7D7AF9E.quest_subtitle: "Tier 2 Sigil • Ocean + Apotheosis"
+	quest.1A40356EC7D7AF9E.quest_desc: [
+		"Craft the Sigil of the Drowned Regent from Prismarine Crystals, Abyssal Amethyst, Gem Dust, and a Tier 2 Catalyst."
+		"To activate it, you must be in the Overworld in an ocean, beach, or river biome and click a block in or directly beside water."
+	]
+	quest.7E63CD3D7D1CEBF1.title: "Thalassor, the Drowned Regent"
+	quest.7E63CD3D7D1CEBF1.quest_subtitle: "Tier 2 Ascendant • Overworld Waters"
+	quest.7E63CD3D7D1CEBF1.quest_desc: [
+		"Summon Thalassor in or beside water in an Overworld ocean, beach, or river biome. Step out of its six radiating trident lanes, swim back out of Undertow Well's pull, and jump its shockwave rings. In Phase 3, Rising Tide floods the arena—rush into one of the glowing bubble rings marked by white vertical beams."
+		"Bring Depth Strider boots, Water Breathing, and a melee or ranged setup that works cleanly in shallow water. Spend the Remembrance with Abyssal Amethyst and a Diamond for two Runic Tablets, or with Fin and Warp Dust for a Warp Stone, or save one for the Seal of the Seven Realms."
+	]
+	quest.24EBA92FDC04EDB4.title: "Sigil of the Rotking"
+	quest.24EBA92FDC04EDB4.quest_subtitle: "Tier 3 Sigil • Undergarden + Malum"
+	quest.24EBA92FDC04EDB4.quest_desc: [
+		"Craft the Sigil of the Rotking from Utherium Crystals, Froststeel Ingots, Soul-Stained Steel Ingots, and a Tier 3 Catalyst."
+		"Bring it into the Undergarden and pick an open cavern floor with room to move around spore pools."
+	]
+	quest.5A829D0C914AF8A1.title: "Morgrath, the Rotking"
+	quest.5A829D0C914AF8A1.quest_subtitle: "Tier 3 Ascendant • The Undergarden"
+	quest.5A829D0C914AF8A1.quest_desc: [
+		"Summon Morgrath in the Undergarden. During Blight Nova, stand in the safe middle band between the inner and outer slime rings; kite the boss out of its green rot pools so it cannot heal, and clear summoned Rotlings. In Phase 3, Miasma Collapse closes in—gather inside the white sanctuary ring."
+		"Bring poison resistance or milk, torches, and strong area damage for adds. Spend the Remembrance with Utherium and Hex Ash for six Soul-Stained Steel Ingots, or with Froststeel and Fluxite for four Biosteel Ingots, or save one for the Seal of the Seven Realms."
+	]
+	quest.437E3F7A375450A4.title: "Sigil of the Fallen Constellation"
+	quest.437E3F7A375450A4.quest_subtitle: "Tier 3 Sigil • Eternal Starlight + Forbidden \\& Arcanus"
+	quest.437E3F7A375450A4.quest_desc: [
+		"Craft the Sigil of the Fallen Constellation from Aethersent Ingots, Starlit Diamonds, Arcane Crystals, and a Tier 3 Catalyst."
+		"Take it to Eternal Starlight and clear an open meadow so you can read the starlight beams clearly."
+	]
+	quest.6D677429279C1308.title: "Astraea, the Fallen Constellation"
+	quest.6D677429279C1308.quest_subtitle: "Tier 3 Ascendant • Eternal Starlight"
+	quest.6D677429279C1308.quest_desc: [
+		"Summon Astraea in Eternal Starlight. Step clear of five-point Starfall rings and lightning columns, and shatter the glowing Astral Prism shulkers as soon as they appear—while a prism lives, Astraea takes half damage. In Phase 3, Zodiac Beams fire two staggered waves of starlight chords; stand in the gaps between lines."
+		"Bring ranged weapons for prisms, speed boots, and steady healing. Spend the Remembrance with Aethersent and Mundabitur Dust for two Stellarite Pieces, or with Starlit Diamond and Energized Steel for six Niotic Crystals, or save one for the Seal of the Seven Realms."
+	]
+	quest.428FE9B10FC44268.title: "Sigil of the Sanguine Sovereign"
+	quest.428FE9B10FC44268.quest_subtitle: "Tier 3 Sigil • Neo Vitae + Iron's Spellbooks"
+	quest.428FE9B10FC44268.quest_desc: [
+		"Craft the Sigil of the Sanguine Sovereign from Weak Blood Shards, Demonite Fragments, Arcane Ingots, and a Tier 3 Catalyst."
+		"Summon Haemarch in the Overworld at night, or at any hour inside the Neo Vitae Demon Realm dungeon."
+	]
+	quest.3F8928B13B658A49.title: "Haemarch, the Sanguine Sovereign"
+	quest.3F8928B13B658A49.quest_subtitle: "Tier 3 Ascendant • Overworld (Night) or Demon Realm"
+	quest.3F8928B13B658A49.quest_desc: [
+		"Summon Haemarch at night in the Overworld or anytime in the Demon Realm dungeon. Break line of sight or run beyond 18 blocks to snap Blood Tether before it drains your health, step across the shrinking Hemorrhage Rings, and dodge its dash cleaves. In Phase 3, Crimson Ritual marks everyone—step inside the white sanctum ring to cleanse it."
+		"Bring a few pillars for quick line-of-sight breaks, strong sustain, and melee or burst spells. Spend the Remembrance with Weak Blood Shards and Hallowed Gold for six Malignant Pewter Ingots, or with Demonite and Netherite for four Fire Dragonsteel Ingots, or save one for the Seal of the Seven Realms."
+	]
+	quest.66A05422407080F3.title: "Seal of the Seven Realms"
+	quest.66A05422407080F3.quest_subtitle: "Convergence Gate 1/2 • All 7 Tier 2 \\& Tier 3 Remembrances"
+	quest.66A05422407080F3.quest_desc: [
+		"Combine all seven Tier 2 and Tier 3 Ascendant Remembrances with a Tier 3 Catalyst to forge the Seal of the Seven Realms."
+		"Keep this seal safe—you will pair it with the Seal of the Seven Cosmos to craft the Sigil of the Convergence."
+	]
+	quest.132A79B8EE77058B.title: "Sigil of the Outer Warden"
+	quest.132A79B8EE77058B.quest_subtitle: "Tier 4 Sigil • Thaumaturge + Oritech"
+	quest.132A79B8EE77058B.quest_desc: [
+		"Craft the Sigil of the Outer Warden from Void Metal Ingots, Eldritch Curios, Fluxite, and a Tier 4 Catalyst."
+		"Travel to Thaumaturge's Outer Lands and find a wide room or courtyard with clear sightlines."
+	]
+	quest.7F51EEAB264487D3.title: "Yth'agul, Warden Between"
+	quest.7F51EEAB264487D3.quest_subtitle: "Tier 4 Ascendant • Outer Lands"
+	quest.7F51EEAB264487D3.quest_desc: [
+		"Summon Yth'agul in Thaumaturge's Outer Lands. Sidestep the purple Eldritch Gaze beam corridor, sprint out of Gravity Well before its blast, and tap Mirrored Decoys once to pop them cleanly. In Phase 3, Reality Split divides the arena along a white north-south meridian—stand East while West detonates, then cross West before East blows."
+		"Bring high mobility, Night Vision or Darkness mitigation, and ranged options. Spend the Remembrance with Eldritch Curio and Legendary Ink for three Eldritch Manuscripts, or with Void Metal and Fluxite for six Adamant Ingots, or save one for the Seal of the Seven Cosmos."
+	]
+	quest.652DEC4A9EB3F14E.title: "Sigil of the Hollow Choir"
+	quest.652DEC4A9EB3F14E.quest_subtitle: "Tier 4 Sigil • Deeper \\& Darker + Mekanism"
+	quest.652DEC4A9EB3F14E.quest_desc: [
+		"Craft the Sigil of the Hollow Choir from Reinforced Echo Shards, Soul Crystals, Atomic Alloys, and a Tier 4 Catalyst."
+		"Carry it into the Otherside and clear a flat arena where you can easily start or stop moving on cue."
+	]
+	quest.19853D21F4199D95.title: "The Hollow Choir"
+	quest.19853D21F4199D95.quest_subtitle: "Tier 4 Ascendant • The Otherside"
+	quest.19853D21F4199D95.quest_desc: [
+		"Summon The Hollow Choir in the Otherside and watch chat cues closely. On Verse of Hush, crouch or stand completely still; on Verse of Crescendo, keep moving without crouching. In Phase 3, Silent Requiem fires three sonic pulses that punish sprinting or fast running—walk or crouch calmly through all three."
+		"Bring top Tier 4 armor, clean footing, and instant healing. Spend the Remembrance with Reinforced Echo Shards and Reinforced Alloy for six Atomic Alloys, or with Soul Crystal and Gem Dust for two Godforged Pearls, or save one for the Seal of the Seven Cosmos."
+	]
+	quest.26DE7582205DC956.title: "Sigil of the Void Herald"
+	quest.26DE7582205DC956.quest_subtitle: "Tier 4 Sigil • The End + AE2"
+	quest.26DE7582205DC956.quest_desc: [
+		"Craft the Sigil of the Void Herald from Ancient Pearls, Corrupted Pearls, Fluix Pearls, and a Tier 4 Catalyst."
+		"Take it to a broad End island with guardrails or flat ground away from the void edge."
+	]
+	quest.57E374FF842E2C05.title: "Vesper, Herald of the Void"
+	quest.57E374FF842E2C05.quest_subtitle: "Tier 4 Ascendant • The End"
+	quest.57E374FF842E2C05.quest_desc: [
+		"Summon Vesper in The End. Roll out of the purple portal ring before Void Blink Strike lands, step out of the beam corridor linking Rift Anchors, and escape Gravity Well's pull. In Phase 3, Void Checkerboard splits the floor into four quadrants—NW and SE blast first, then NE and SW, so cross into a safe quadrant each beat."
+		"Bring Ender Pearls or flight, Slow Falling, and strong burst damage. Spend the Remembrance with Ancient Pearl and Fluix Pearl for two Quantum Entangled Singularities, or with Corrupted Pearl and Ender Core for six Spirited Crystals, or save one for the Seal of the Seven Cosmos."
+	]
+	quest.25891A11815F4DBB.title: "Sigil of Ares Prime"
+	quest.25891A11815F4DBB.quest_subtitle: "Tier 5 Sigil • Mars + Draconic Evolution"
+	quest.25891A11815F4DBB.quest_desc: [
+		"Craft the Sigil of Ares Prime from Desh Ingots, Heavy Metal Ingots, Draconium Ingots, and a Tier 5 Catalyst."
+		"Pack oxygen and land on an open Mars plain before starting the ritual."
+	]
+	quest.262DE6594DF535B3.title: "Ares Prime, the Red Brood"
+	quest.262DE6594DF535B3.quest_subtitle: "Tier 5 Ascendant • Mars"
+	quest.262DE6594DF535B3.quest_desc: [
+		"Summon Ares Prime on Mars. Roll out of its flame-ringed Brood Pounce and Meteor Barrage craters (which launch you high in Mars gravity), and watch for dash cleaves. In Phase 3, Red Stampede telegraphs three parallel crimson charge lanes—sidestep into the clear strips between them."
+		"Bring a stocked oxygen suit, fall-damage protection or flight, and endgame weapons. Spend the Remembrance with Desh and Draconium Core for two Wyvern Cores, or with Heavy Metal and Netherite for four Ignitium Ingots, or save one for the Seal of the Seven Cosmos."
+	]
+	quest.4CA4C032747A48DB.title: "Sigil of Ishtar"
+	quest.4CA4C032747A48DB.quest_subtitle: "Tier 5 Sigil • Venus + Powah"
+	quest.4CA4C032747A48DB.quest_desc: [
+		"Craft the Sigil of Ishtar from Plutonium Ingots, Heavy Metal Ingots, Nitro Crystals, and a Tier 5 Catalyst."
+		"Bring oxygen and heat-ready space gear to a flat stretch of Venus."
+	]
+	quest.2E538E0A5777B1AF.title: "Ishtar, Matriarch of Sulphur"
+	quest.2E538E0A5777B1AF.quest_subtitle: "Tier 5 Ascendant • Venus"
+	quest.2E538E0A5777B1AF.quest_desc: [
+		"Summon Ishtar on Venus. Sidestep the line of Sulphur Geysers aimed at you, and rush into the white vertical beacon ring during Acid Rain Cloud. In Phase 3, Sulphur Caldera scorches both the center and far outside—stand in the glowing outer donut band between the two white rings."
+		"Bring oxygen, poison/weakness cleanses, and reliable mobility. Spend the Remembrance with Plutonium and Atomic Alloy for four Polonium Pellets, or with Heavy Metal and Spirited Crystal for six Nitro Crystals, or save one for the Seal of the Seven Cosmos."
+	]
+	quest.7983F0829FB9C23A.title: "Sigil of Hermaion"
+	quest.7983F0829FB9C23A.quest_subtitle: "Tier 5 Sigil • Mercury + Oritech"
+	quest.7983F0829FB9C23A.quest_desc: [
+		"Craft the Sigil of Hermaion from Uranium Ingots, Solerium, Prometheum Ingots, and a Tier 5 Catalyst."
+		"Land on an open Mercury crater floor with oxygen and fire protection ready."
+	]
+	quest.76FB0D2DEBF3BC18.title: "Hermaion, the Ashen Courier"
+	quest.76FB0D2DEBF3BC18.quest_subtitle: "Tier 5 Ascendant • Mercury"
+	quest.76FB0D2DEBF3BC18.quest_desc: [
+		"Summon Hermaion on Mercury. Jump over Solar Flare Sweep's low flame ring, step away from the three sparking Quicksilver Afterimage circles, and dodge fast dash cleaves. In Phase 3, Solar Terminator marches three flaming walls across the arena—slip through the glowing white shadow pocket in each wall."
+		"Bring oxygen, Fire Resistance, and high-tempo movement or dodge rolls. Spend the Remembrance with Uranium and Duratium for six Prometheum Ingots, or with Solerium and Azure Silver for six Azure Electrum Ingots, or save one for the Seal of the Seven Cosmos."
+	]
+	quest.2EC6D384811B51F2.title: "Sigil of Jove"
+	quest.2EC6D384811B51F2.quest_subtitle: "Tier 5 Sigil • Jupiter + Mekanism"
+	quest.2EC6D384811B51F2.quest_desc: [
+		"Craft the Sigil of Jove from Corronium Ingots, Neptunium Ingots, Ultimate Control Circuits, and a Tier 5 Catalyst."
+		"Launch a Space Station to Jupiter (rockets cannot land there) and widen its platform with plenty of horizontal space for breaking lightning tethers."
+	]
+	quest.3BD911B1E3322B64.title: "Jove, the Unending Storm"
+	quest.3BD911B1E3322B64.quest_subtitle: "Tier 5 Ascendant • Jupiter"
+	quest.3BD911B1E3322B64.quest_desc: [
+		"Summon Jove on Jupiter. Step inside the white beacon ring during Storm Eye, avoid Orbital Vortex's knock-up ring, and escape Gravity Well before it detonates. In Phase 3, Storm Tether links two players (or you and Jove when solo) with sparks—sprint more than 10 blocks apart to snap the arc before it strikes."
+		"Bring oxygen, flight or fall protection, and fast sprint or dash tools. Spend the Remembrance with Corronium and Wyvern Core for two Awakened Cores, or with Neptunium and a Godforged Pearl for a Void Core, or save one for the Seal of the Seven Cosmos."
+	]
+	quest.5E69AA846517A4B2.title: "Seal of the Seven Cosmos"
+	quest.5E69AA846517A4B2.quest_subtitle: "Convergence Gate 2/2 • All 7 Tier 4 \\& Tier 5 Remembrances"
+	quest.5E69AA846517A4B2.quest_desc: [
+		"Combine all seven Tier 4 and Tier 5 Ascendant Remembrances with a Tier 5 Catalyst to forge the Seal of the Seven Cosmos."
+		"Pair the Seal of the Seven Cosmos with the Seal of the Seven Realms, a Tier 5 Catalyst, a Nether Star, and Dragon's Breath to craft the final Sigil."
+	]
+	quest.7DF60C33219E08AC.title: "Sigil of the Convergence"
+	quest.7DF60C33219E08AC.quest_subtitle: "Finale Sigil • Both Seals + Tier 5 Catalyst"
+	quest.7DF60C33219E08AC.quest_desc: [
+		"Craft the Sigil of the Convergence from the Seal of the Seven Realms, Seal of the Seven Cosmos, a Tier 5 Catalyst, a Nether Star, and Dragon's Breath."
+		"Carry it to a wide, flat arena in The End and coordinate your party before triggering the 5-second ritual."
+	]
+	quest.26AEBD333A211D23.title: "VYX, the Convergence"
+	quest.26AEBD333A211D23.quest_subtitle: "Optional Pinnacle Ascendant • The End"
+	quest.26AEBD333A211D23.quest_desc: [
+		"Summon VYX, the Convergence in The End. Across four phases it combines earlier Ascendant mechanics—jump Convergence Collapse rings, snap Blood Tethers, obey Verse of Hush, and step into Storm Eye rings. In Phase 3, Convergence Echoes chains Rising Tide, Reality Split, Verse of Hush, and Storm Tether back-to-back; below 10% HP, Singularity Finale demands you stand inside the white starlight ring."
+		"Bring your strongest endgame armor, flight, sustain, and Resonant elemental pairs. Spend the Remembrance with Awakened Draconium and Polonium for four Antimatter Pellets, or with Awakened Core and Sigil of Socketing for eight Godforged Pearls."
+	]
 	chapter_group.5BB6A61242A7C52C.title: "Campaign \\& Hunts"
 	chapter_group.145E2F7FE663A288.title: "RPG, Gear \\& Enchanting"
 	chapter_group.63F82C86E9599879.title: "Engineering \\& Automation"
@@ -8909,8 +9505,10 @@
 	chapter_group.186030DF3A070411.title: "Endgame \\& Cosmos"
 	chapter.27F72F3EB316F236.title: "Campaign Map"
 	chapter.1635192A86F6D1EF.title: "Hunt Board"
+	chapter.19EA495C45BEF5E3.title: "Wild Hunts"
 	chapter.5CF440D96D605578.title: "RPG • Skills, Bounties \\& Survival"
 	chapter.635A1BDA49AED820.title: "Arsenal • Melee, Ranged \\& Silent Gear"
+	chapter.6C51970375F9A04B.title: "Combat Mastery"
 	chapter.255369A7876159A1.title: "Master Forging • Silent Gear \\& Arsenal"
 	chapter.5DFFF34FEDF397B6.title: "Apotheosis • World Tiers, Affixes \\& Gems"
 	chapter.136AE849CDF3F834.title: "Enchanting • Shelves, Infusion \\& Libraries"
@@ -8935,4 +9533,5 @@
 	chapter.5FD74F82EFA4ECFC.title: "MineColonies • Towns, Cooking \\& Storage"
 	chapter.2CF78806528F5718.title: "Stellaris • Rockets, Planets \\& Space Bases"
 	chapter.2D0E6AEF29DB6F18.title: "Draconic Evolution • Fusion, Reactors \\& Chaos"
+	chapter.3ED639720152CBD1.title: "The Ascendants"
 }

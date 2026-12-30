@@ -6,7 +6,7 @@
 	autofocus_id: "11F7FAB49EE2F8D4"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 13
+	order_index: 15
 	quest_links: [
 		{
 			id: "620E4D19D2938B89"
@@ -1700,14 +1700,14 @@
 				{ type: "xp", xp: 440, id: "14B178B9C3BFCE4E" }
 				{
 					type: "item"
-					item: { id: "cataclysm_spellbooks:excel_upgrade_mana", count: 1 }
-					count: 1
+					item: { id: "cataclysm_spellbooks:technomancy_rune", count: 1 }
+					count: 2
 					id: "1114DD7D06EE3E94"
 				}
 				{
 					type: "item"
-					item: { id: "cataclysm_spellbooks:excel_upgrade_cooldown", count: 1 }
-					count: 1
+					item: { id: "cataclysm_spellbooks:arcane_cog", count: 1 }
+					count: 2
 					id: "1754102777824F6B"
 				}
 			]

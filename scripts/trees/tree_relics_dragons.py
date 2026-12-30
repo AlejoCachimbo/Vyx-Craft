@@ -1720,7 +1720,7 @@ TREES = [
                 "deps": ["dm_mowzie_wrought"],
                 "item": "mowziesmobs:ice_crystal",
                 "icon": "mowziesmobs:ice_crystal",
-                "reward": "mowziesmobs:frostmaw_plushie minecraft:packed_ice*16",
+                "reward": "minecraft:blue_ice*8 minecraft:packed_ice*16",
                 "xp": 195,
                 "shape": "circle",
                 "desc": [
@@ -1857,9 +1857,9 @@ TREES = [
                 "x": 22.5,
                 "y": 7.5,
                 "deps": ["dm_naturalist_wilder"],
-                "item": "mobs_of_mythology:mythical_guide_book",
-                "icon": "mobs_of_mythology:mythical_guide_book",
-                "reward": "mobs_of_mythology:drake_egg mobs_of_mythology:kobold_spear",
+                "item": "mobs_of_mythology:bronze_ingot",
+                "icon": "mobs_of_mythology:bronze_ingot",
+                "reward": "mobs_of_mythology:gear*4 mobs_of_mythology:kobold_spear",
                 "xp": 215,
                 "shape": "diamond",
                 "desc": [

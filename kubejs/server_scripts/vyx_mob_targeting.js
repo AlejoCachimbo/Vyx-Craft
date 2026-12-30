@@ -8,6 +8,28 @@
 
 var VyxMobClass = Java.loadClass('net.minecraft.world.entity.Mob')
 
+// Current target of any mob, or null. Use this instead of `mob.target`: some mods (Legendary Monsters)
+// add their own target() method that hides the property, and brain-driven mobs answer null to getTarget().
+function vyxTargetOf(mob) {
+  if (!mob) return null
+  var t = typeof mob.getTarget === 'function' ? mob.getTarget() : null
+  if (t) return t
+  t = mob.target
+  return t && typeof t !== 'function' ? t : null
+}
+
+// ServerLevel.getGameTime() is not reachable from KubeJS; the level data has the same counter.
+function vyxGameTime(level) {
+  return Number(level.getLevelData().getGameTime())
+}
+
+var vyxTargetingErrors = {}
+function vyxTargetingErr(where, e) {
+  if (vyxTargetingErrors[where]) return
+  vyxTargetingErrors[where] = true
+  console.error('[Vyx Mob Targeting] ' + where + ': ' + e)
+}
+
 function vyxIsValidPlayerTarget(player) {
   if (!player || !player.isPlayer()) return false
   if (!player.isAlive()) return false
@@ -35,7 +57,7 @@ EntityEvents.afterHurt(function (event) {
     if (!entity || !(entity instanceof VyxMobClass)) return
     if (!entity.isAlive() || vyxIsTamedMob(entity)) return
 
-    var current = entity.getTarget()
+    var current = vyxTargetOf(entity)
     if (!current || !current.isPlayer()) return
 
     var source = event.source
@@ -52,7 +74,7 @@ EntityEvents.afterHurt(function (event) {
     var attackerDistSq = entity.distanceToSqr(attacker)
     if (attackerDistSq > maxSwitchDist * maxSwitchDist) return
 
-    var now = level.getGameTime()
+    var now = vyxGameTime(level)
     var pdata = entity.getPersistentData()
     var lastSwitch = pdata.getLong('vyx_retarget_tick')
     var currentInvalid = !vyxIsValidPlayerTarget(current) || current.level !== level
@@ -75,7 +97,7 @@ EntityEvents.afterHurt(function (event) {
       pdata.putLong('vyx_retarget_tick', now)
     }
   } catch (e) {
-    // Never interrupt entity hurt handling
+    vyxTargetingErr('afterHurt', e)
   }
 })
 
@@ -85,10 +107,10 @@ LevelEvents.tick(function (event) {
     var level = event.level
     if (!level || level.isClientSide()) return
 
-    var now = level.getGameTime()
+    var now = vyxGameTime(level)
     if (now % 20 !== 0) return
 
-    var players = level.players()
+    var players = level.players
     if (!players || players.isEmpty()) return
 
     var validPlayers = []
@@ -105,7 +127,7 @@ LevelEvents.tick(function (event) {
       if (!(entity instanceof VyxMobClass)) continue
       if (!entity.isAlive() || vyxIsTamedMob(entity)) continue
 
-      var target = entity.getTarget()
+      var target = vyxTargetOf(entity)
       if (!target || !target.isPlayer()) continue
 
       var isBoss = vyxIsBossMob(entity)
@@ -158,6 +180,6 @@ LevelEvents.tick(function (event) {
       }
     }
   } catch (e) {
-    // Never interrupt level ticking
+    vyxTargetingErr('leash', e)
   }
 })

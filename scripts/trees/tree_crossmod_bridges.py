@@ -902,7 +902,7 @@ TREES = [
                 "deps": ["cm_cs_spellbooks_staffs"],
                 "item": "cataclysm_spellbooks:excelsius_power_chestplate",
                 "icon": "cataclysm_spellbooks:excelsius_power_chestplate",
-                "reward": "cataclysm_spellbooks:excel_upgrade_mana cataclysm_spellbooks:excel_upgrade_cooldown",
+                "reward": "cataclysm_spellbooks:technomancy_rune*2 cataclysm_spellbooks:arcane_cog*2",
                 "xp": 440,
                 "shape": "circle",
                 "desc": [

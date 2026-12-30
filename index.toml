@@ -53,6 +53,10 @@ file = "config/bettercombat/fallback_compatibility.json"
 hash = "f4407b4f46858cb47454e6f938364e9473c5837f3c1fae99c8809b65632afd65"
 
 [[files]]
+file = "config/block_factorys_bosses-client.toml"
+hash = "1fa50341ca45d4b00d141c9796e4ff6253854326b475660a5ef2253eec78cb0d"
+
+[[files]]
 file = "config/block_factorys_bosses-server.toml"
 hash = "13e4f5e8b3cfe8cef1239227f9e792bc2f344c051d40f68e7e6e39cf8f6bae7a"
 
@@ -77,8 +81,12 @@ file = "config/defaultoptions-common.toml"
 hash = "954e33ef7c78847c990ecea9619d23f8c5ff34a4378c6ada7306537462df8a7e"
 
 [[files]]
+file = "config/defaultoptions/keybindings.txt"
+hash = "6b1c33d64bb6d043c76391c4aa357cb41017eb213c0e813678dd16975c820ed4"
+
+[[files]]
 file = "config/defaultoptions/options.txt"
-hash = "11d3a8066464f54acfc8b66729b802a16e8365b75c0660f1f93242c2afc61831"
+hash = "ffa13b1135c51438878981856649ca1934e0de3b5bd8a23e24465c16485b06b6"
 
 [[files]]
 file = "config/eccentrictome-common.toml"
@@ -146,111 +154,123 @@ hash = "a767338ef34e54f83d66ff946d71650313ebc52f9c20bb8d3642657ebce93594"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/00_main_campaign.snbt"
-hash = "f850377d8381f9345772fed032133cc5bf503436b191db04f4de41a0e82484d0"
+hash = "fea5bdff8f07a756b0b26810cf82b70575ed9460d5e8e9dfa2f8f7f66dda107f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_ae2_storage_processing.snbt"
-hash = "a662dfbcdf5e3fe6a0cebec8b9ad3cb7391c2e713dc7256863f47668b526f47e"
+hash = "509077a2ddad6f251f4b472bd433f6f4919c659e70139449f6172d7430021e14"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_apotheosis_mastery.snbt"
-hash = "f39dbccd2d8a95ac880aa049be381457ad16af46bb761eb353b083af7d498efb"
+hash = "1f005a110b7868809f7841b0f28fb2d790deee0bfa46f3eb00be9b7fa762fe72"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_ars_nouveau.snbt"
-hash = "cca115139a10b7d4db34d349a44760e2990b682d5296423457f61e29f564497b"
+hash = "9c55ebfd7a1845b16f42678fe9bf200d17523a680e9b26401788f351844dc14e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_arsenal_combat.snbt"
-hash = "e34245d5f832698dfda9550c967c9a2d8d874bc9c66f1495f44a297732cc2507"
+hash = "72b9941757fb4b7b364123d210ed22d94e0f37a09ec7d8e3e91d78ee1fc64396"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guide_ascendants.snbt"
+hash = "bb974f7004267efe5ca6259c7f61e8f55cddb1dfd74bb6000ad5aff551df5559"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guide_combat_mastery.snbt"
+hash = "db5b0c6663f568db13caa730d6996ea2c3dd8ab1db00fc0a34eca1ae60b18abc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_create_production.snbt"
-hash = "6101b18bc901917ef4bc6e3d2be55a6741b0a74898f2d7b8e0b1cd23f3213988"
+hash = "2dd7ca1d04483eb8b2733201c1c3ebb59f3125bb2147aad6a977c4d2be2cff34"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_crossmod_bridges.snbt"
-hash = "148ec8450c458c305c9136afc66901d0b1faadeecd032c1deb962acad484af3d"
+hash = "bee2cd6caa3cad0e3a8128af67bf46f336ba9c782962f560873bf226f022304b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_dragons_mythos.snbt"
-hash = "11895db29511f733d4b6d675209995a186a3ce63fb498e8ae0fb8b352990f28b"
+hash = "b8aa518a827dbc70d7cf8e67c31cade447c94d6652dc935566f0cf2539e75eb8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_enchanting.snbt"
-hash = "bd80df30434fd74a8162c40bbb246132203797ead31c630bdf0aabd313095dc5"
+hash = "2b349e9986598e561afb20c0ead9ca2ae9181ff6594534ca1d7ac7a1f5351bb1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_fusion.snbt"
-hash = "1a11c7cf2b36c8fd867696bde4795236ff10060ca0eda83efb36685386602c4f"
+hash = "dbd133053745c678f6692ce6a4494db20f78c4b872b03c5d6cbdf484681342e6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_hnn_transport.snbt"
-hash = "a8edfeef667f6dac59010e96b4f7e4b19192cd9c36d22ef803a289b650a85530"
+hash = "ad0c85e6174152355c0d477a7b61cfad9d270d8f8456c3e5efa95f89b403bdec"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_irons_spellbooks.snbt"
-hash = "b039357b49adf336a65beb6df58743b3f94d50fbef139e5808eb73bc5c20499d"
+hash = "3507a7c4862a12bc7bdd28b385ad2ec8de3f2aff75db266aef0d912e60bed8eb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_malum_evilcraft.snbt"
-hash = "47bf618df5ba77d6831c7648ecb02d94451545eda49e634619b7c567c376b1af"
+hash = "6963284d32ba63beb2a41dc5173c3c9b254328b496bc9a5635c88475fc2635b0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_mekanism_atomic.snbt"
-hash = "93879865bc48e21cb87901a81c674049c7c87154104b8f8421c161b0d721af2d"
+hash = "d4fbf06dd7d069eaa8f2c8065c246133104524d1c56b44092d8b2ff99eb41d01"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_minecolonies_frontier.snbt"
-hash = "17d97ca50e327fd906679f2b01c0383dd9b41933cd3f44f13bdc2256dd6108d7"
+hash = "457a332bd7c20c77734fb05eb3ddf77845c139a1b54f3599abfc6c6905329e35"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_neovitae_sanguine.snbt"
-hash = "ba785e9e2b287ecd3d7a214eb994b5cec1353ea14a08dc93e6f575e2be6a7b6b"
+hash = "37f11bed3441fa3fea8dd7f2b2cf87862c52a37cdfde3cb93fb60693d68f0d1e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_occultism.snbt"
-hash = "5d2a5f6328d8c573455e4ba87eb906ecef8d9ccdec07c2ed32ee8b13e462e977"
+hash = "b6a4f58dff6798105dc77b6f13f8fb284f4659733a9e5350178f8eb572c3ad19"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_powah_oritech_power.snbt"
-hash = "a1a428345e3add36c007bce035a439051a3a899bc80310b3a35dd2a97f1ecc89"
+hash = "6d86c7060c0d336b21e59d43f995c3257282cb1aa1a6b54ada718847b36b7d74"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_realms_t2.snbt"
-hash = "4b8d0954c48895b18831531b607bf9d74102b8a9dc986e1ca4c702a37481ab69"
+hash = "373472bf6ad3e7f198fff05cd47417bcb6b944c5b65fa8b8ac2e002f7cddfa18"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_realms_t3.snbt"
-hash = "f0f746d6383221e98461467626e5f50636032c75ff7365e9a3ef66db1762e82b"
+hash = "5e82c5b67b0a00475a96a6772f0b78e2cea5748310297f0d772e2c9750aace97"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_realms_t4.snbt"
-hash = "7aa0233fc8d77c2b3032eb7741d952aeefc5a5a312f71746b24008976b4307fe"
+hash = "ad9407876faf6fa8ab7e6af313c7a0b6c62e1ba313bcd5d1416ddc4ad033385f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_relics_artifacts.snbt"
-hash = "fffca9d7db269ca30f8e04aa64ca63cbf02e63d20b0a326bb5685ca4eddce3f0"
+hash = "ea45488a6e51d362ff3f232c76310d7de110dae2be840769f0c16f780a544e22"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_rpg_adventure.snbt"
-hash = "3ddc5f2b80560c8d830e4da9d3dbf5d28740d7ab2cbabed09802ec017770f4d1"
+hash = "85be9f3b41c4149119a0270aec08c4ffb455ab99a82280c2e6b9b0c42b84c4c3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_silent_gear_forging.snbt"
-hash = "d891a1cb25ecea29852382b5b384b4ca97c3a3d14938bfea89a8f1cd4acec02e"
+hash = "528f201a2997d508ae3e7f470916b32c027dfbf82d30515692c505b3ce65c497"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_stellaris.snbt"
-hash = "957b625ad9d1a53ceb7001bfd403ed8d31f8c5caa1679a76a5364a2df2d420f1"
+hash = "d420060ed32d56305c5d48a3ed5dc2625ec91175d9f34186e6579c93356e720b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_thaumaturge_arcanus.snbt"
-hash = "7162a8901b2e5c4b8da8bf486eb2572ff19660edb8ceda20ef81cb6cfd1a6fbb"
+hash = "a3480c587a010a036832f97336384c76c60691cc5f9970ce38d85674b5aafaf7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_tombstone_necromancy.snbt"
-hash = "0036b7f9dc788fb14202d0361616789e5cbc81511696ceff41766794d36bc787"
+hash = "08c92fcbe1592bf3e1c3e47c8e20b5f6fae36ddaf1fd175f69b20d73d6c8ec04"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guide_wild_hunts.snbt"
+hash = "42849f78042d3c84282267a9e12d7af4ce6533ef7e063033cd282919f53a4ba6"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -258,7 +278,7 @@ hash = "168e94a18516f450af8b6a946585858ee76388ad3adde14274a12b272db869ab"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "6cdc7bd1c1b19be7d8736bd142f1c8807ddecab9a37303e18c52704df4181375"
+hash = "8257d6e28a13f929c430bbb481cb1ddb0b912eb1a8b62482df120db046314ca8"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -410,7 +430,7 @@ hash = "3c50708680c4552817198be750ff46ea57bc6d2a15221bfe0a5a1c1ae728922f"
 
 [[files]]
 file = "config/jade/jade.json"
-hash = "7dd7ba057c934293795acca3324f5d7f9db2cc59171e73fda0e2fc1298c02d1e"
+hash = "c751c618be984bbeaf7e11c5d247d13fa8274663f18e2e85d808c96518c4dd79"
 
 [[files]]
 file = "config/jade/plugins.json"
@@ -1745,6 +1765,294 @@ file = "kubejs/assets/enderscape/lang/en_us.json"
 hash = "6603b9f8119ef78dfdc72a0c85185fd7c5279331ef067b05f07caf48ceeb69dc"
 
 [[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/amethyst_crab.json"
+hash = "7cd87062f822bf95e1b815d5cbbafc601d14e7aafd390caba16955de251392f0"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/ancient_guardian.json"
+hash = "485b6123dcf5c9fc243e256d836583779ec934193e702332c6288e50da3994aa"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/aptrgangr.json"
+hash = "0e26a29718d639086447126ad8dc9481b620e3a9cf3a1e454d256df4c2873464"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/asc_briar_king.json"
+hash = "72a1dfbcc854cdd74933bf2765d27cc2dc907ff9a8cdf824769197a7f7fc0897"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/asc_cinderlord.json"
+hash = "c79685ceb193cf6e7f6623c5605873650bdb04a4d282a6587f8e14a691f46c05"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/asc_convergence.json"
+hash = "d0e28636fad096d6d87de03936c8751724ae22745a1829b4865ce56c173ea485"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/asc_drowned_regent.json"
+hash = "7c7a1e46d68a17b29e2049c1df933373db7552669908f57602d83497b66d2a38"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/asc_fallen_constellation.json"
+hash = "401b725346f39fdc40d6437e03873d88adf85885177673f7a805da2780dda9d0"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/asc_hollow_choir.json"
+hash = "618276bc8b476fab1218ce44bc8694b306dec5c1909b21b811b0d591f15f0049"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/asc_jupiter_storm.json"
+hash = "6ceaa6cba0d67e5510c24914cd04b1b48a37ef449188fad77906bfb974e6870b"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/asc_mars_broodmother.json"
+hash = "e5a85544d96e1a4b644f817063d57b5c3c25247f3561eb4e6466e79ab7d7284a"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/asc_mercury_courier.json"
+hash = "85c02464287cbf0648dfc0fff0f90cc161159ad86ffab8b4ac0aa3e6867c5599"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/asc_outer_warden.json"
+hash = "442dde099719f88d92b3ab29a76e43829227d17d22b4a9d237d925eaf63ef46a"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/asc_rotking.json"
+hash = "3b260be74e84c9321dd7346210dd1731397e080e94a989575719cc09025f54fa"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/asc_sanguine_sovereign.json"
+hash = "62eb03534a73789907d13959d6a82d7e85642a22432c4708b3e4441ae8f7e8a0"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/asc_tempest_wyrm.json"
+hash = "f7285f5720f8e513963d329c095d12c3adec4da76fa7d848c56eb3072e6dc7c6"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/asc_venus_matriarch.json"
+hash = "abaaad03713d14f9732e70fce94bc0cf7a52081c0536ee5b55320b7f28d11557"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/asc_void_herald.json"
+hash = "5c807ec4b9ede337ed075f4a0fb10b59c846c1c85377507c712e4f9ae5815250"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/automaton.json"
+hash = "9c0d1f1590347693930fc90d17509c15760c2b5e9d943735d468329474b6a9ee"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/basilisk.json"
+hash = "38228c02ba519965a42f525e28982bf7137d12366d52569d34228f9f6e099ce8"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/cheese_boss.json"
+hash = "4616383087eebac283eba2985e76aa0409afea3d3c4a5a9c6ec7bddcecddb4d3"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/clawdian.json"
+hash = "ccb7de47aa40faa88e79165cebb340cd66c1a9e467cbdc340f8313cb17c199a2"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/coralssus.json"
+hash = "e053519dbffa9f7172285d153244d273086286eb3ab8175e6d8331f1e60eb535"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/cruncher.json"
+hash = "c535567883e1d10d110220a0a2755542302b1b368638f43c23e37b8cdb6398ed"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/cultist_leader.json"
+hash = "503cbbf08c350244dab926b090251e4400666a65b050108f687c7e988c3187df"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/cultist_portal_greater.json"
+hash = "c4b3478617d32c87a51e94a4649624e4f8a2dbaa49e041741430835c5fb64237"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/cyclops.json"
+hash = "794db74a6654453b959515898e6a20a237d6f656f1aea68afef4a21a4fc2e098"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/daemonium_doloris.json"
+hash = "eac650a2f407c8feaa9cb9a801ecc060d20c62c1d8891b811851aea741c0c570"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/daemonium_doloris_foreman.json"
+hash = "53ce21c587bee9e0179283d9b8a581a00ad7378c388d28b4b32b0437b9df9da8"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/dune_sentinel.json"
+hash = "6e92b9dd764b9d4281653a12e126ef67e3e8a2bf4f9344e7bdfbc19aedcf58a8"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/eldritch_golem.json"
+hash = "2d5941851b45dd89137a056a86d0adc4b1c03d4d83fef14550f93c5fb276f0c3"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/eldritch_hierophant.json"
+hash = "b8905d3a52e2d7e137347c5d17864e67a2c05a673921b86e8f4653c5e4810b4b"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/eldritch_warden.json"
+hash = "d9ab86ce6b945ce47265f8c5af49a91aed85614104b4aecace3638cb9faa3e71"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/ender_golem.json"
+hash = "d64bcb0af9821bb18adb36007c273d948f70def0f17d349acfb5786c8c0081d5"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/endersent.json"
+hash = "5b40ec7ce21e797e1bc095284ae88da49bc1bc79845e452e1a7451deeae7709a"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/eots_controller.json"
+hash = "253d27b181ba552d778ac1f35127a900a32dfc231157315f8e58595d9cdfbede"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/fire_dragon.json"
+hash = "462627887320a6a699ce4f4fee06ffc54ed61929e560f316ecd1c86aa4df9e46"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/forgotten_guardian.json"
+hash = "ebf0497ef403ebdf4acd8e34a3ed5ca1ff64e58adcb0eb488237259279805979"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/frostbitten_golem.json"
+hash = "a576bba78c41e957a4f3c58080214da1d14b2507e06b364f1bc1e5adc551b29d"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/gorgon.json"
+hash = "2653f5f5ac72d9a071a61afcf19751ea3a587401792ad1906af66a92f8b893e5"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/graveyard_lich.json"
+hash = "4bd6a6162b13017a58a6f1568a67222fdd16d2e4e398add0a2874f2812479161"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/iaf_hydra.json"
+hash = "6ec4c719e08ed9839f689c8fbd570558114fec23c59e2a83136257f17ef23d36"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/ice_dragon.json"
+hash = "6e83c720f71999842c13802f6c362ca920b93700219f62fa7a4a2a957985d93b"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/invoker.json"
+hash = "f0d159a001a195f917e68b197f6dcaf50060a4c912a210467d2f3cd80c935cad"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/kobolediator.json"
+hash = "9354257c83c4d51f23680f9b190dfe30eca6acc7d384a91a778c1f165735fc16"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/krampus.json"
+hash = "de4432c5576b0d0edb8e1186c3cdfe56aa034dfd9e9e2092f0e06b29226176e8"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/lava_eater.json"
+hash = "e3d12b10d5ce2c821fa28df564afc8d94e07f74ddd96cd3a0bae1e844a9b8eeb"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/lightning_dragon.json"
+hash = "1c79c94a7bbbed030c7e6392f0fc860ebed71430e0bb19aa107c4ad7db7d8a59"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/lord_pumpkinhead.json"
+hash = "622ffdbba5a055a5b4c8fa210f7f0ff12e34e106b2c5ff0c8ac3af8fbb2111ce"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/marid_unbound.json"
+hash = "7a84ce18eb08e9761f3986f805482d77161ed057b4514d6d7d6de843e867663b"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/maze_mother.json"
+hash = "9c80f2294bcd4e52ef59aa3adca2c4e668201c19d37fecdebd7cadc8ddcffa5a"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/missioner.json"
+hash = "69b041c2d7e1405cc9e7f767518491c16e1989aba2fb0e31fc962266152624f4"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/mother_spider.json"
+hash = "39dc16b4ea60289779906e01d0d497afc2795655c31ab15453a825dfc8bc193b"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/mutant_creeper.json"
+hash = "84ea71254cd107c76f2dcc44871f4be8f57c613ed843b910a84c64c3167d1fd2"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/mutant_enderman.json"
+hash = "b418efdc16e55db49577bb5ad792bfa09e47dfe29b3cf763c1cc526a5105ebde"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/mutant_skeleton.json"
+hash = "67e4b9328f9d5266de5a9b4df668d6464ddf8ad224a1851395150575e25cc0c2"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/mutant_zombie.json"
+hash = "b7f0690f87b574dda54cfbecb433e45627a4d0a8004ae1e6c3a8513dfad3593e"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/overgrown_colossus.json"
+hash = "0b3a209bd6fbf1dd5699d35b963908c2156b6ecf3d12655561c7a39be78a4343"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/permafrost.json"
+hash = "064b55370be3d3aa996134f974438829343810fb169fb7743ac2b9cd46b1464d"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/pirate_captain.json"
+hash = "ba26b23d9b189de2fe025c6e0178096d46e53242b23025cb9654b69118f4e978"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/possessed_warden.json"
+hash = "1216a6abfce3183238e91ae25ea26e6dc16748f08ac2a53d443e2697d26afe10"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/shulker_mimic.json"
+hash = "1013a66c51e5e1f488bf1b47cd25f247fcad72b91297ec84c9855f996d264f71"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/sir_pumpkinhead.json"
+hash = "4288500e85bb8885725c2f88d56af5823976c6fa35db3f654f866e8152d61c68"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/skeletosaurus.json"
+hash = "c7db441c7f13930f324784c92ad623b34f17788ba93786651d4ac98fff4af115"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/stalker.json"
+hash = "4ce982afeefc7edde92139577af4c212f764f038d63f6711f82defb1b7f09fa2"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/taintacle_giant.json"
+hash = "1ee59a35d7c53a255f7c50dcc49d90d4e8a344090a0ee1225c460eee0ad1cf9a"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/the_prowler.json"
+hash = "d5af46ac9d4ceee7c89134bd0f809a0400f7d81ae69ba7358d251d5ebcce1069"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/wadjet.json"
+hash = "4df1b889416f9b5bf1dde31d3cf742fd8d53745ca9e804edbcce3d8682c046f4"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/warped_fungussus.json"
+hash = "81fe36a5d0143856d59ec12e8ca5e91553217055acd98ab10e54b6bdc55b35f7"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/wilden_boss.json"
+hash = "89952b91351c4789ce9d0e3de95f665a11b3643ba78f679476b67683b0a305a3"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/wildfire.json"
+hash = "9aaed8d414e17de6b783c21694ad632c3408b35ce479e0475dc4e66f3f0c0645"
+
+[[files]]
+file = "kubejs/assets/enhanced_boss_bars/enhanced_boss_bars/vyx/withered_abomination.json"
+hash = "b1cddb508024e81aaa44d611978147bdc71c2ba3b3cae0c03da051a27cd4b14f"
+
+[[files]]
 file = "kubejs/assets/malum/lang/en_us.json"
 hash = "4945c8b3567b56656ba33228c42b2dd034ae526fb961dfc811ac7d1f1d3b8723"
 
@@ -1791,6 +2099,558 @@ hash = "7ccd9cbf5af1a1aedae5f9e094b023affb7bbc38bf4c78a8218c5a7e9e11c5a2"
 [[files]]
 file = "kubejs/assets/species/lang/en_us.json"
 hash = "9b3eee9688742dbea513606feb21a246035e4ef2bfede01c230f7699762b53e6"
+
+[[files]]
+file = "kubejs/assets/vyx/lang/en_us.json"
+hash = "715f05d15922ae8f9f2d6b740a80cb0aa78a1093ddad6fab3862b9ef8d771e4d"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/asc_briar_king.png"
+hash = "7dc218b438ccb639952db54b53b88d9918f3c1d3f64ce3f9ddfefa28699b7e5a"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/asc_briar_king_p2.png"
+hash = "763be3f7928f7fe1c048a50510845894b8ebce07685a746c3a57b746e70f9f66"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/asc_cinderlord.png"
+hash = "a3067d84cbbb43169e87b114df247b6f9d6d1c04be836f2c37ad30d71392ccab"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/asc_cinderlord_p2.png"
+hash = "a983a1a034d59306abaea441b7782eca4a943d60fa5c5445a0598e98e9c8f60c"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/asc_convergence.png"
+hash = "a29c13be025b75e1cbaf4ec919ca66b979d29219c71cfa703933077774ed1e6e"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/asc_convergence_p2.png"
+hash = "31640c93bb11a76c948d7a0a253159fb5f294660072297c0c30239b452ba202e"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/asc_drowned_regent.png"
+hash = "db5e452471af844e486cf42e8e7ef6f03c5146362d369b9a30416b9630ced62e"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/asc_drowned_regent_p2.png"
+hash = "88221dce33fbc24a1da4854aaa478f17cb77a63bc2a0905dc639d50c9e3c3c79"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/asc_fallen_constellation.png"
+hash = "fee71c55176df97022f0975a37d2b3b965f61997c203a6bbf8159dc54604f814"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/asc_fallen_constellation_p2.png"
+hash = "1d9bd1f7f4545bbcf17c78f5970f1d27ee3a8589760929e63d08bef333982902"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/asc_hollow_choir.png"
+hash = "14bdfb2d382a18bb2c24b27eb33b330f02f2ca90a46be8f31ca6a299c66fefde"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/asc_hollow_choir_p2.png"
+hash = "c560468aa6b9b2e70bd66d5fa192eac5071b1128d79d37caf7e4e83723798334"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/asc_jupiter_storm.png"
+hash = "b7db682ff550c3f4b0bdf2cf148f5df4bc997b3d0d49582755b0e300ea04a322"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/asc_jupiter_storm_p2.png"
+hash = "cb491a2eee5b0cc77a18eed63aca730c0d2e0e9a59c8631f5836028c71f176e8"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/asc_mars_broodmother.png"
+hash = "bcd7c59b794ab94364a50e5190052e27986818cb06b28de31981d78d5336f7fa"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/asc_mars_broodmother_p2.png"
+hash = "75d6fae830d5826fd95a3da153b852ed4525e3d04d978e341f69b1884c323ee6"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/asc_mercury_courier.png"
+hash = "ed71a59e5c58bb3276c78824cefcafb69430b092cefe8e44e12f297df2d6b9c4"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/asc_mercury_courier_p2.png"
+hash = "ae26536cf831aaee344506dd36054e3a7ccaf14eefabd6510154742c1cc1e8bd"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/asc_outer_warden.png"
+hash = "a9f55b7d14433d17a1644faf7f908d518b9e5b5e6273b4401875b498e38a4304"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/asc_outer_warden_p2.png"
+hash = "1b2ca0ee786cc7b32051f830ce9c2ac718232a9df964169a9e8f183d7be5aa16"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/asc_rotking.png"
+hash = "16651f4363d874a4adaf493907464fa141c52ed28264d77fad47a2d6d7b90213"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/asc_rotking_p2.png"
+hash = "91971251b67138318ac106c18a58040b4142cd761c1f61a423623a46826dcda8"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/asc_sanguine_sovereign.png"
+hash = "c8a998f9adfea51000b9d20002375f8642aeb6b4ac1647515605ca861cdcc79b"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/asc_sanguine_sovereign_p2.png"
+hash = "bf0d27a4ffe7b96c86bed86dc3ab884f1b373579d8e2e98dd34f07d801aad41b"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/asc_tempest_wyrm.png"
+hash = "bc186faad03b4d03662c30fa3aa088e6b810cce8eeef9c8249dc3882335b4334"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/asc_tempest_wyrm_p2.png"
+hash = "bbb1f9aea584c20de99736d0f42906ce45dd75c72cc159ca390b9b14b3e5d82e"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/asc_venus_matriarch.png"
+hash = "2d3b4e1bc03cfc284328f4586cd95f92a62274f90ec1d9dfd1b329242ca9e583"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/asc_venus_matriarch_p2.png"
+hash = "749db7b04a9a28a8972ecbfb887dcf293878f2861a348bd3ef6e063f72f37d64"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/asc_void_herald.png"
+hash = "90cd4f28d5ba652e6865b431dadd8254ed9f5b14907dead941ae2648413e082a"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/asc_void_herald_p2.png"
+hash = "088cf17579cba1aeabdafd4145e9648e6ffaa7905262b9cf7ad2089fe3723919"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/bar_blue_bg.png"
+hash = "32c750010c7632d77da6b70e08ea07fac251e70f8553463e2883a41245a387dd"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/bar_blue_fg.png"
+hash = "21d5ad3825b2827f0366d318a6e6f64bd986daf4a0d44903c4854103f8ea7e24"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/bar_cherry_bg.png"
+hash = "194e38f87aa8072ab9e91967dbf71d2271047a71f02e0232cf619e9bb58f4b4a"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/bar_cherry_fg.png"
+hash = "61dd3252d972d2cc60cf3d103ebe6f2a1d58f82f970bb553d16189f938a1c245"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/bar_fire_bg.png"
+hash = "5d5ba09e6175f98fa0e757f60a308209e5d0d04540208efe46ec6e52b70641c0"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/bar_fire_fg.png"
+hash = "7b983e65de8d65080b6e0eb5a6ea0a0e26b6d0f365faa89dc31fca76d3d2d435"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/bar_green_bg.png"
+hash = "cf1124ebe9e46b41bc3213c7e72f01db53eb7294ec1f25ef14f617ace66423d2"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/bar_green_fg.png"
+hash = "91d04b77e4a703ed75805b4e6b8529f2efd9ef9564fe8ef75c803d9863ffd50c"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/bar_pink_bg.png"
+hash = "b470d8cd8aff43f4d6caf9733b2b1f58f24d8e10fb5a1adfe947a34db3fa961f"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/bar_pink_fg.png"
+hash = "7ae8fe785560e0b4fdbe6b2ed6b9eb81cd2552eb6a75e8b9672143d1b7507559"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/bar_purple_bg.png"
+hash = "c25abde853f0b959ad2c962efb3e48bbe6b7859cd89ec0fa2da6a453a6a39a45"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/bar_purple_fg.png"
+hash = "269d0a175b256b31602e0c3a0dcab79fde68a9174e3c8824f9e903a7650a39f6"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/bar_red_bg.png"
+hash = "03cf5b5feeed9da76af0fde5d1ee8aa52caf5923877e26d87efe1b3f2153d636"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/bar_red_fg.png"
+hash = "69f7238a85cd0ebf9770813929204d85ecc83a772aa0377c13d7c104b02f3afe"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/bar_white_bg.png"
+hash = "6d8bbe8c5dc069f2c63839127ef4db5ae14e09c073845215d3fd2adf47625426"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/bar_white_fg.png"
+hash = "e6001107d6b8697cc34abdc6037410cf673133ae1e960f08574f3e415f5a44a2"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/bar_yellow_bg.png"
+hash = "c6c339785d994dfcabcd7b33128713e4f916e8b6a7239d7425885c451382926a"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/bar_yellow_fg.png"
+hash = "6e872d553eb98296f50d566318b6a6ec0601662272100b7c409b5850f9507b26"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_amethyst_crab.png"
+hash = "5811be6b8d1b83a229c32a22864f6289a40001c56332113a7f7447d3bf5986c5"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_ancient_guardian.png"
+hash = "f5eb9556e5c7d068336d02e069b2cd09ffa03c2b019a11d74df7a044f8d66b28"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_aptrgangr.png"
+hash = "915aedd2ec91c3967007c81eebb4012d5ae42032ba1fcfd98979fa7e5fdfd7db"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_automaton.png"
+hash = "68644e1059b930db5f75b17c64e475e1d13e8351e48eedcc3b58547a4c41b729"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_basilisk.png"
+hash = "a1a1f2a394ec85862725dff939a53be93752cb9b1ba30e73ba8d800d205b3d53"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_cheese_boss.png"
+hash = "0524b639e4c5149f52cd09827ade9733d7df0f3415a2db903ffd3940d9438ad2"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_clawdian.png"
+hash = "de0a80872c0ced3d03d21707363804bab1796d5c825116c84987bd835fd4f32e"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_coralssus.png"
+hash = "7eda762a52791c8b9520271c2e55fd40c8f1a16dbccc19c905893f91568530c2"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_cruncher.png"
+hash = "d83a7dc0fd11e25cc65eb102afe6f4cc90f59493df92a360e069ba107245034b"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_cultist_leader.png"
+hash = "a45c38134e45f5e09289d5fd62507047e6d5cbb1ff991c09ab41115a8aee4686"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_cultist_portal_greater.png"
+hash = "d60ed02b87aeabeffe1d1b8c4823aa6be5937e90dd79e87f712ef447fe012207"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_cyclops.png"
+hash = "a97c9584807594f191896a973207b731cabd689ffab05b4ca739f83840749ce1"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_daemonium_doloris.png"
+hash = "98d12d1033c0f6e4bfd3bfe1296cf9c0b0671d591dc016e396aeba02a4f35a88"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_daemonium_doloris_foreman.png"
+hash = "c019d83967764e62553f41399c45399007f8b8aaf2a4c8894be442b8ab6b855c"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_dune_sentinel.png"
+hash = "27864fbc8a0df7d3387d4613910fb3875d0f66d04a23f6953a87205e483c6af7"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_eldritch_golem.png"
+hash = "851c31370716de298d079dcdc6811ee1f56453a8ebca64fd217826a823e19d7b"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_eldritch_hierophant.png"
+hash = "99fbaebd83748d15e44c2cb22db93a7d53f93f9d30713c5602978cb5a0a7c92e"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_eldritch_warden.png"
+hash = "329fb531539d8eff10cdcba5b88e5f6610edffa9e224b5a74ba42670d2f4004f"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_ender_golem.png"
+hash = "e5b99f4cabacd572870b9cf5353fc900deaa33c3d088e7784696ffc5b73d2974"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_endersent.png"
+hash = "818584b59aaed0a1cf14ffce5bf2764d4e08ab3eee5b3d82add1ad911a425b81"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_eots_controller.png"
+hash = "d7150fd9e42cafbd72665bb1d4703fac8f4c5b06b0a3ead05a252dc5950b994a"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_fire_dragon.png"
+hash = "11b29a68dc1463f31a0efaed40af1551911acb1fb8c29db67247f53e2bb2f418"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_forgotten_guardian.png"
+hash = "c8cc32365d91e5c448945aac912b274fced4f8ce37fc002aa5d5df21d967850c"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_frostbitten_golem.png"
+hash = "784ea2fa02aad8c9f1223a50f4ed82b409fd76eb59324319184bf29124fbe906"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_gorgon.png"
+hash = "668ed7e68632dba8ff4f7f007cc1cd11c2cfb2ae8e65a44fa34d9e08191df381"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_graveyard_lich.png"
+hash = "37d31a7185e147c46e50e415ddb9be4715693e7475fe9c4f841852cfdc7468d8"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_iaf_hydra.png"
+hash = "8dd0266f87df0313e81a667366c924400a141e727b03b5ed7af3918bd2a08884"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_ice_dragon.png"
+hash = "6b7390a222b03bfbe3a037bd501f33b24ed6f133b0b5ec739696348d94a249db"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_invoker.png"
+hash = "f20c8194677a12ea2c91bd110a6fe5d97d7eef8269cd3cab16706eafc77ebad4"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_kobolediator.png"
+hash = "bfdd75620633e663cad78b23a6a4a2bd12b1c9514680e2d68a28caf32841651d"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_krampus.png"
+hash = "7da7737f8fb970eae438c3a2a9c6c3c763631a46acdc8761268726fe2f2158b6"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_lava_eater.png"
+hash = "88b6c2f000b3f4e7ae340e42738692ae3652ebe49cf5904abe56063f36aeb54a"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_lightning_dragon.png"
+hash = "f4740df6c0795c7a11eae9d7444aa9789f57be84a65381a5f61113802726aef1"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_lord_pumpkinhead.png"
+hash = "258d8a9090fbbfafc1b7b9bb93cd321c17aac4708b00dd9d1544dfe8c09f7014"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_marid_unbound.png"
+hash = "c79d5839b1e00966cd7549460d876a20662606e93c85e8417c72eb07dcd90e18"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_maze_mother.png"
+hash = "0cce42cb55bd342531b234a189b9e999197347615a51387c9a7b16212e2fda88"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_missioner.png"
+hash = "fe3ba79795febd7dcf007ef7a268a6c889432edfae8c7ef7d82987307b0855f9"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_mother_spider.png"
+hash = "a1d760576a20990e5a6e2a8740c044316f9b75356442b187552ae7ac7aeeaaab"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_mutant_creeper.png"
+hash = "08185f5397aaefe74c99764ee0028fcbe9b0adfbdadc37d36b1553f68ee0ae6c"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_mutant_enderman.png"
+hash = "a15c6bc7b00c8d55fc65726061fa04f969ec1e9e1d5ca2fbd764f4742f085035"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_mutant_skeleton.png"
+hash = "70ca999bfae8d8289af167be5bab6166c900e72610cbb28190b52a6b1542dc1f"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_mutant_zombie.png"
+hash = "aeba56123790031873971e265e5e916f97112c9f846820f7fe64a9013182010d"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_overgrown_colossus.png"
+hash = "5fdf673c35d3c89dc1eb398622b7cf53098d565f500451e948aad391e8c7fcea"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_permafrost.png"
+hash = "19416b7ea0a8220093bd395c108842517c96088b6e32c0667aa2bf0440c6ef77"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_pirate_captain.png"
+hash = "45719a9df58e6f7c7aa926eef86261f272f370c045c5235687a9b1d999c3c98d"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_possessed_warden.png"
+hash = "5d4b27527b7205df50e7872de31387ad618821aebef41aa7a38ba0cd0dbadcca"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_shulker_mimic.png"
+hash = "82000e0909fecaf16c0c9c3862fe211963e82bd8bb356af64123e96db882df12"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_sir_pumpkinhead.png"
+hash = "7aa261a7dfbcfe2d65e9b83da7a1e9021548eabe528880a2aa15a427e4d622e9"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_skeletosaurus.png"
+hash = "821228789b4391aa34bc5fe2cc31a92deda3496564642a62c77178dc6561575e"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_stalker.png"
+hash = "d332d53cbc5bab0b2cae833251748ef85cfff0e3b0b9013a1a78cc0b5273d9af"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_taintacle_giant.png"
+hash = "64a7ae8b436a84052cb8293eb3d7ae1cba8b3652d527f317f5c11d95cf7ebca1"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_the_prowler.png"
+hash = "6ad1eb0d1a7076939198c8ebfd348f93f50535789863611ab61d8efb4280157d"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_wadjet.png"
+hash = "003300afa2e690204c76e5d90f81ee14cdd856a0c560e295c7c0ab157fa70442"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_warped_fungussus.png"
+hash = "5a23ce4b5549f9bdec8ddac6a334a6c40709a8905564b767486d3b09068b2697"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_wilden_boss.png"
+hash = "d9ab8875f573a0ce5e0f8f6e3d72214038ee556b64394506a515479aceb5d3b8"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_wildfire.png"
+hash = "5603782afe1b9ffdc6574e0e278eb5f93539067f5ffa45f7947320abe4071eb7"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/gui/bossbar/boss_withered_abomination.png"
+hash = "752306ed784af904316293b59c3dc39cbdf139bffbeb7e1aed80ed671b410174"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/remembrance_briar_king.png"
+hash = "0b9e6dc50dbf166b808c6a10c13fc22c02acac932c2ebef302b21263165d7c44"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/remembrance_cinderlord.png"
+hash = "d5112af05499ef69d0240acdb04035121c2d8625d065e968742de644de48e827"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/remembrance_convergence.png"
+hash = "4756d9d005bb7455a8f558cf657a0c659993fbf1d5ff7a36fa4556d722a2fa0b"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/remembrance_drowned_regent.png"
+hash = "edf8d9b3123cf54739f3766fcfbe769129048db74c39d268b0641e9f9c3a3776"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/remembrance_fallen_constellation.png"
+hash = "8adf86a8e535c44c2fb6a0d76bb1069bee2fa91c9bf5e08185455457f064e0bc"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/remembrance_hollow_choir.png"
+hash = "50191d72ec9b87d1f324175ed58c01332e726d63084c5d9d1d598d2e7b06a0d8"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/remembrance_jupiter_storm.png"
+hash = "1673eab388dab80520153269edc9e79c3ff9895fd23d022d6191780c1016e20c"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/remembrance_mars_broodmother.png"
+hash = "597c2c8a521d21f26df667726aa2310d668827822a822b3c319c258c48d4c866"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/remembrance_mercury_courier.png"
+hash = "d941f9e258227056bb7afd11769c08bf60404683e80cecd2883cb48f6eebb9ee"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/remembrance_outer_warden.png"
+hash = "541a80a310bce77166afa2fb10f91116dc506b26436ac07e01f0c8eccdb5f13e"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/remembrance_rotking.png"
+hash = "ac9f078c238dd642075c3d9482336fb6b5fdd8f0a470fd83d1c6f4d7138b374f"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/remembrance_sanguine_sovereign.png"
+hash = "0c112fb09914ad87767e6d17ed59e0d278eabd9b6f740966db7e3a9a69e7d4b4"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/remembrance_tempest_wyrm.png"
+hash = "9dcd590064ad31c81212c3009d26c3595ecce59af739fa949423dec4bb49d05b"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/remembrance_venus_matriarch.png"
+hash = "ec84c83e307466c792e8d85fe0feb09c13ec0cb12beafd428020bdf443964985"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/remembrance_void_herald.png"
+hash = "85bd6ec85aa2452628320893d9a3a2fe8241cd8da9871106f2bbf879dc544510"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/seal_of_cosmos.png"
+hash = "1efc09993f03954cb516163d14045a56e5385192fbd585ad7198ba0f69441c09"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/seal_of_realms.png"
+hash = "1183347272b6a86e5848e4f2c5a0b844cebdddfd4f5e92a7b77023e328e81f32"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/sigil_briar_king.png"
+hash = "10bd12cdb1395294b1eae7e92d4906d3770f298da0c6a83abe8f9198faff44d6"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/sigil_cinderlord.png"
+hash = "901b47e29c485d35838971adc075c60f3a8e4341f632830a70f8de0f06480f60"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/sigil_convergence.png"
+hash = "dd859eca9dcdcce619d29f8688ab0110280654f28176b6205b8f79dbee322abf"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/sigil_drowned_regent.png"
+hash = "ef73368589a541772cf826d83f1b89b8d1cb1bdd6b9e7e28d8c0087a94c7bac5"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/sigil_fallen_constellation.png"
+hash = "f38a93a9f26e8bf628b3d64bfe67793c3ec83cc83c50de33a49c66a75e62675a"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/sigil_hollow_choir.png"
+hash = "5a4674e705ddbc6841939cf0ade6ee3ec89f8a868e4abb1b3889e2e11134c46b"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/sigil_jupiter_storm.png"
+hash = "6d8d33c53ba4160a176a8033eb32d7142aa841239985137a4e8ccd41ca3beab6"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/sigil_mars_broodmother.png"
+hash = "f880e8ce0f3eecc3c1b0597101c3bbae823bc46e157aae72a458524b7c6e0a7e"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/sigil_mercury_courier.png"
+hash = "f007c6e9845f96340c37f10269076fb5b19cf817113eab31de9a6856dbc3ad97"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/sigil_outer_warden.png"
+hash = "3954fe09ac9caa2ead1774cf6c2b2eef72981c0863c3441f2d7b60192cabec09"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/sigil_rotking.png"
+hash = "e6cbc8d83eb667e140aaab6310e40dc99a130791d101d27b5421d44dca2aa2f2"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/sigil_sanguine_sovereign.png"
+hash = "760c9a4e5543fc9924435e2f4fa01b7b1640853b38550507f0f73ac39383877f"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/sigil_tempest_wyrm.png"
+hash = "ba56d5613d6d461e08a28d6e5980296d9e5bf2f4ddd245e73e22f960d2e1b020"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/sigil_venus_matriarch.png"
+hash = "ea6fecffe95c8c9a4012e761d45a040685941337857e7a26bcfe2a029dcdae12"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/sigil_void_herald.png"
+hash = "f96c78f7b3a045d6b870914789d30073781a992aa4b03324aa61001609c60b5f"
 
 [[files]]
 file = "kubejs/assets/vyx/textures/item/tier_1_catalyst.png"
@@ -1909,6 +2769,26 @@ file = "kubejs/data/treechop/tags/block/leaves_like.json"
 hash = "1b615efdf2f6ff8d51b08f8e84db566277d30841f576284cd019113697da872c"
 
 [[files]]
+file = "kubejs/data/vyx/neoforge/biome_modifier/add_mars_plutonium_ore.json"
+hash = "42032296dfbcccf228e4f42d7bbdcddf37d26823c69ec65a43d83b77dda4a749"
+
+[[files]]
+file = "kubejs/data/vyx/worldgen/configured_feature/mars_plutonium_ore.json"
+hash = "c30fb2e1ea9b79c27b843cd63383c263f3d9b94466fb392eb750226786d74039"
+
+[[files]]
+file = "kubejs/data/vyx/worldgen/placed_feature/mars_plutonium_ore.json"
+hash = "ada4fe3d1a5e703430904e1c6e6c607f906327a6d27a128cd237ae0d78ab3ba4"
+
+[[files]]
+file = "kubejs/server_scripts/vyx_ascendant_recipes.js"
+hash = "f632ae7138c5b5de17c14d5aa1702435a86ef73ae1f796991d74697f482ae05a"
+
+[[files]]
+file = "kubejs/server_scripts/vyx_ascendants.js"
+hash = "46d34dfa3e10e97190155c213389435f6a42dd93f5e773a30dc98b54d410f658"
+
+[[files]]
 file = "kubejs/server_scripts/vyx_base_protection.js"
 hash = "ab4f48fe619f9015c2a348be937a1b36c4b35de45a4d3baabd2d0b61d268b3b4"
 
@@ -1917,12 +2797,20 @@ file = "kubejs/server_scripts/vyx_blood_energy_compat.js"
 hash = "be5fe8740e748cd21a7d5a6faf2037d80974c7415f14eb494c35f7c837da84da"
 
 [[files]]
+file = "kubejs/server_scripts/vyx_boss_bars.js"
+hash = "b6687de8949be07a1ae3422e317de313beb850ef1bdef1a95ed9399132aee9ee"
+
+[[files]]
+file = "kubejs/server_scripts/vyx_boss_echoes.js"
+hash = "7d787920cdeb659f318a994bdca11f1339e9d8c9244c353ec4e4efdaf2ffebab"
+
+[[files]]
 file = "kubejs/server_scripts/vyx_boss_scaling.js"
-hash = "a1a4d546e3c3456fcb1fc3ac38fead702d22dfc4cdcded7aa66cf9c2368ca562"
+hash = "54b3bcf2354580a345aa161e69cd06d11789f99c8a8797a019b60361d4bf7baa"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_damage_unification.js"
-hash = "12e7ad21c628bc057ff8bdec46c0b531cf8836079f9d24585acdd24053702180"
+hash = "a7e6741848cefa2b8f46245c8d1e92c12c365e1f52d01378972dd875d7c7e071"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_dimension_gates.js"
@@ -1930,7 +2818,7 @@ hash = "f52ca2c3b9c9c1a5834e451c107f2b0a924c90027c18445438afa9df38a640c5"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_dungeon_difficulty.js"
-hash = "56636affd4abbe7c40286d7082bded31ccd3e555140f410f44583fa106ada9b8"
+hash = "8512cdd9448413c58bf285c197f9c98071dc4bb6cdc44057efbe923413e0e949"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_enchantable_tags.js"
@@ -1942,7 +2830,7 @@ hash = "c3b128e05b06601ab443181d13394ac82d939e02acacadbddc3505b98bca5e8d"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_grand_integrations.js"
-hash = "127d781a59bc3a8a3e5b1436eeab377808b787e679ce87a31398563395e4573c"
+hash = "d1b55813be1dc18d680fe474ad96142dae6f09ef197112e41f8148a7ead01dfa"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_intertwined_recipes.js"
@@ -1954,7 +2842,7 @@ hash = "e5a756e8b35e28e3360e4a840b76d2e7871a44eebbcf843fa67ef74f2761605d"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_loot_tables.js"
-hash = "3b22d6258a8b8276c5befa2531759a4c3cffe4dee30a77f018730c43df1d5ac2"
+hash = "096f51b85265f36cebc96fd471a62cf7ece107b25debb0280fa28c48f4b634cb"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_materials.js"
@@ -1962,11 +2850,11 @@ hash = "ae641b018aa7d4b850253486df1988a0fa1236dbd4e036d9da0a3aa371171c02"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_mob_targeting.js"
-hash = "dfc76b2d50212a207186d3e18d1ea44a3b5f32c3ce18bc6079db0e0a764aed66"
+hash = "dbef0de7faa3bcff87eff05efe74f4cbe1f143f3388124e638a69db399def60f"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_ranged_scaling.js"
-hash = "93214cd1e277e37fa4ffca6ff0c19505f3097b42ab87dc2da9b952fe9f831251"
+hash = "22c0309dce08a780da049bc9b85ef8c6dc879c5ad0091b51a8e4d61d091e7e56"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_recipe_conflicts.js"
@@ -1977,8 +2865,16 @@ file = "kubejs/server_scripts/vyx_remembrances.js"
 hash = "2589aee6c13f5e6306d3aaceaf29e294ea5cd0a9db7ab1ebbabd9a93cacf9ed9"
 
 [[files]]
+file = "kubejs/server_scripts/vyx_resonance.js"
+hash = "5473df36904771a4aef1e73d9be24820ab0e79f365a086d07775d9498e080043"
+
+[[files]]
 file = "kubejs/server_scripts/vyx_starter_chest.js"
 hash = "835ec2860504a82a6b7bb5e95be8dfa0da6f8399aacbcba41f0e8d894586055f"
+
+[[files]]
+file = "kubejs/server_scripts/vyx_surges.js"
+hash = "c21fdcf66a6d249fb1c43dd15a373359fc6bafcfa241bfaffa4a7561a00bfe97"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_synergies.js"
@@ -1986,19 +2882,43 @@ hash = "1b54a80b8396671805df3cd417cba3d4c12d47174e19663daa7767857844b159"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_tags.js"
-hash = "23fc9139b10f6404666cc4383130788e79b94ab71f530ec8dbc7409f9a01dc39"
+hash = "8d0d34cbbc16979f35146ae4eec164e0bb1bd4b83e31bbda9fb64b9f1736f925"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_world_rules.js"
 hash = "e431be5f96e9da0dfe92be8fa322ece612b721c2f57ec85405afe3cf37eb389e"
 
 [[files]]
+file = "kubejs/startup_scripts/vyx_ascendant_data.js"
+hash = "9967318b12193a10aee5b68f5d899c12251c5fa26e48c21419d8a72584273aff"
+
+[[files]]
+file = "kubejs/startup_scripts/vyx_ascendant_items.js"
+hash = "469c5be69e90e6cfe65a79c98ee208a25b943665c593aeb1427e338ac74bbefa"
+
+[[files]]
+file = "kubejs/startup_scripts/vyx_boss_registry.js"
+hash = "3ce4bb307887f5d91c609e192ac5383299a98833903f58ea376453fcb0bc4d3c"
+
+[[files]]
 file = "kubejs/startup_scripts/vyx_combat_balance.js"
 hash = "341a4af8642ba6805b1360cb8087142c041b3cbc3aae5d7f31ffae6e8cc70c6b"
 
 [[files]]
+file = "kubejs/startup_scripts/vyx_combat_lib.js"
+hash = "1c82566c138d6ed38dd525682cfc8f5be00c266f1f70b2e1871342d8db1274b9"
+
+[[files]]
 file = "kubejs/startup_scripts/vyx_items.js"
 hash = "6d9ec0be1e9685b292e3adafe9a1cd14405f37e876c9b5d0687e4d9e3be065df"
+
+[[files]]
+file = "kubejs/startup_scripts/vyx_resonance_data.js"
+hash = "32e22242cc227a4892e03127de6ff3e0f5d41e9d93c21c124970afb148aa6a87"
+
+[[files]]
+file = "kubejs/startup_scripts/vyx_surge_data.js"
+hash = "c3c4259b456a6f47b918baf0f0ae77ae21ff9821decc25a783fc216a77a86923"
 
 [[files]]
 file = "mods/3dskinlayers.pw.toml"
@@ -3489,8 +4409,8 @@ metafile = true
 
 [[files]]
 file = "vyx-auto-update.ps1"
-hash = "89b00cff5f0ebba10be0a18c4050d0677a7b1fef6544b79ba59a204180d9e136"
+hash = "ff1fc57ba9721ae4bd16eb4a4b6111caefa18d7c3544a65be14da091242ae875"
 
 [[files]]
 file = "vyx-auto-update.sh"
-hash = "0b4f8d8aa701ad58f55b5bdf307a9404d0edf99a564c42523449ab8c1bfd7c6e"
+hash = "1119f9da5cd438ac6f00326cfa923b774ce8377c22b8ae0a22e86bb2cdbf62a0"

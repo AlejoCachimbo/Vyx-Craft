@@ -1,0 +1,14 @@
+{
+  "author": "Vyx",
+  "key": "entity.thaumaturge.eldritch_warden",
+  "type": "translation",
+  "mod_id": "thaumaturge",
+  "health_background_texture": "vyx:textures/gui/bossbar/bar_purple_bg.png",
+  "health_color_texture": "vyx:textures/gui/bossbar/bar_purple_fg.png",
+  "overlay_texture": "vyx:textures/gui/bossbar/boss_eldritch_warden.png",
+  "health_bar_width": 182,
+  "health_bar_height": 5,
+  "health_offset_y": 14,
+  "overlay_width": 224,
+  "overlay_height": 39
+}

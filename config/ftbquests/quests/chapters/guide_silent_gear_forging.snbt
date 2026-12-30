@@ -6,7 +6,7 @@
 	autofocus_id: "1F580C2320966BCF"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 4
+	order_index: 6
 	quest_links: [
 		{
 			id: "52D1B908E7C0AE64"
@@ -1706,7 +1706,7 @@
 		}
 		{
 			id: "1CEF7878A97F9ACA"
-			icon: { id: "simplybows:cosmic_bow/cosmic_bow" }
+			icon: { id: "simplybows:echo_bow/echo_bow" }
 			x: 10.0d
 			y: 7.5d
 			shape: "diamond"
@@ -1714,7 +1714,7 @@
 			tasks: [
 				{
 					type: "item"
-					item: { id: "simplybows:cosmic_bow/cosmic_bow", count: 1 }
+					item: { id: "simplybows:echo_bow/echo_bow", count: 1 }
 					count: 1
 					id: "6929D55A63E2A79C"
 				}
@@ -1960,7 +1960,7 @@
 		}
 		{
 			id: "63EEA8E3E4FD7DC8"
-			icon: { id: "apotheosis:gems/core/breach" }
+			icon: { id: "apotheosis:gem" }
 			x: 17.5d
 			y: -5.0d
 			shape: "circle"
@@ -1992,7 +1992,7 @@
 		}
 		{
 			id: "7F4C51E69073FE13"
-			icon: { id: "apotheosis:gems/the_nether/blood_lord" }
+			icon: { id: "apotheosis:gem" }
 			x: 20.0d
 			y: -5.0d
 			shape: "circle"

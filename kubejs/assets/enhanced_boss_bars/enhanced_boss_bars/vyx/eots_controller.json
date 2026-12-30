@@ -1,0 +1,14 @@
+{
+  "author": "Vyx",
+  "key": "Eye of the Storm",
+  "type": "contains",
+  "mod_id": "deep_aether",
+  "health_background_texture": "vyx:textures/gui/bossbar/bar_blue_bg.png",
+  "health_color_texture": "vyx:textures/gui/bossbar/bar_blue_fg.png",
+  "overlay_texture": "vyx:textures/gui/bossbar/boss_eots_controller.png",
+  "health_bar_width": 182,
+  "health_bar_height": 5,
+  "health_offset_y": 14,
+  "overlay_width": 224,
+  "overlay_height": 40
+}

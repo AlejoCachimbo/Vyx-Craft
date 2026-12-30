@@ -26,6 +26,10 @@ ServerEvents.tags('item', event => {
     'bosses_of_mass_destruction:obsidian_heart',
     'aquamirae:abyssal_amethyst',
     'block_factorys_bosses:underworld_arena_key',
+    'vyx:remembrance_briar_king',
+    'vyx:remembrance_tempest_wyrm',
+    'vyx:remembrance_cinderlord',
+    'vyx:remembrance_drowned_regent',
   ])
   event.add('vyx:boss_t3', [
     'iceandfire:fire_dragon_heart',
@@ -37,6 +41,9 @@ ServerEvents.tags('item', event => {
     'block_factorys_bosses:dragon_skull',
     'bosses_of_mass_destruction:ancient_anima',
     'minecraft:nether_star',
+    'vyx:remembrance_rotking',
+    'vyx:remembrance_fallen_constellation',
+    'vyx:remembrance_sanguine_sovereign',
   ])
   event.add('vyx:boss_t4', [
     'deeperdarker:heart_of_the_deep',
@@ -44,6 +51,9 @@ ServerEvents.tags('item', event => {
     'cataclysm:witherite_ingot',
     'cataclysm:void_core',
     'cataclysm:cursium_ingot',
+    'vyx:remembrance_outer_warden',
+    'vyx:remembrance_hollow_choir',
+    'vyx:remembrance_void_herald',
   ])
 
   // === TECH DOMAIN TAGS (any advanced Tech mod in the tier works) ===
