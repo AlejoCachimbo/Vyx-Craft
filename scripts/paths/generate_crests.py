@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""16x16 pixel art for the 24 subspecialization Crests.
+"""16x16 pixel art for the 24 Advanced Specialization Crests.
 
 A Crest is a cut shield-shaped rune stone, split along a diagonal: the top-left half of the frame
 carries the colours of the first parent's main path, the bottom-right half those of the second.

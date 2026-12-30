@@ -1,0 +1,8 @@
+name = "Vyx Veil Patch Fix"
+filename = "vyx-veil-patch-fix-1.0.0-1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.4/vyx-veil-patch-fix-1.0.0-1.21.1.jar"
+hash-format = "sha512"
+hash = "ffc98461af931507dff9e19888715a637a87659a44450a9ac4cc6f6399a8711ece39f23f1b19da9a4ab9e5f2afc0fd74e4c70f6541a95094ea6445e56660efd8"

@@ -3,23 +3,16 @@
     "conditions": [],
     "entries": [
         {
-            "chance": 0.10,
+            "chance": 0.08,
             "pattern": {
-                "domain": "minecraft",
-                "path_regex": "chests.*"
+                "path_regex": "chests/(?!village[/_]|fd_village_|inject/).+"
             }
         },
         {
             "chance": 0.08,
             "pattern": {
-                "path_regex": "chests.*"
-            }
-        },
-        {
-            "chance": 0.10,
-            "pattern": {
                 "domain": "twilightforest",
-                "path_regex": "structures.*"
+                "path_regex": "[^/]+"
             }
         }
     ]

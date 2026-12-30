@@ -1,4 +1,4 @@
-// Vyx-Craft Subspecialization Crests — Attunement, Always-On Bonuses & Traits (NeoForge 1.21.1 · KubeJS 7)
+// Vyx-Craft Advanced Specialization Crests — Attunement, Always-On Bonuses & Traits (NeoForge 1.21.1 · KubeJS 7)
 // Reads global.VYX_CRESTS / global.VYX_CREST_MOD_IDS from startup_scripts/vyx_crests.js.
 // All damage modifications run inside the single beforeHurt pipeline in vyx_damage_unification.js
 // via global.vyxCombatHooks — never registers a second beforeHurt handler.

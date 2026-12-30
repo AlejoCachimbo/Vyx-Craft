@@ -1,0 +1,88 @@
+{
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "gem",
+      "advanced"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "item": "divinerpg:bloodgem"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FFE76587",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "translate": "material.vyx.bloodgem"
+    },
+    "name_prefix": ""
+  },
+  "properties": {
+    "silentgear:main": {
+      "armor": 19,
+      "armor/boots": 3,
+      "armor/chestplate": 7,
+      "armor/helmet": 3,
+      "armor/leggings": 6,
+      "armor_durability": 37,
+      "magic_armor": 12,
+      "armor_toughness": 5,
+      "attack_damage": 5.75,
+      "attack_speed": 0.0,
+      "charging_value": 1.1,
+      "draw_speed": 0.0,
+      "durability": 1660,
+      "enchantment_value": 21,
+      "harvest_speed": 12.0,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "minecraft:incorrect_for_netherite_tool",
+        "level_hint": "4",
+        "name": "netherite"
+      },
+      "magic_damage": 5,
+      "projectile_accuracy": 1.2,
+      "projectile_speed": 1.0,
+      "ranged_damage": 2.88,
+      "rarity": 65,
+      "traits": [
+        {
+          "conditions": [
+            {"type": "silentgear:material_ratio", "ratio": 0.5}
+          ],
+          "level": 2,
+          "trait": "silentgear:jagged"
+        },
+        {
+          "conditions": [
+            {"type": "silentgear:material_ratio", "ratio": 0.5}
+          ],
+          "level": 1,
+          "trait": "silentgear:renew"
+        }
+      ]
+    },
+    "silentgear:setting": {
+      "traits": [
+        {"conditions": [], "level": 1, "trait": "silentgear:cure_poison"}
+      ]
+    },
+    "silentgear:tip": {
+      "armor_durability": {"operation": "ADD", "value": 7},
+      "durability": {"operation": "ADD", "value": 237},
+      "harvest_speed": {"operation": "ADD", "value": 2},
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "minecraft:incorrect_for_netherite_tool",
+        "level_hint": "4",
+        "name": "netherite"
+      },
+      "traits": [
+        {"conditions": [], "level": 2, "trait": "silentgear:jagged"}
+      ],
+      "attack_damage": {"operation": "ADD", "value": 1}
+    }
+  }
+}

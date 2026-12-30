@@ -1,8 +1,8 @@
 # Vyx-Craft Master Playbook & Player Guide
 
-**Minecraft `1.21.1` · NeoForge `21.1.269` · 412 Mods · One shared questbook · 2,718 quests · 111 tabs · 15 groups · 5 main paths · 30 specialized paths · 24 subspecializations · 147 Scaled Bosses · 15 Ascendants**
+**Minecraft `1.21.1` · NeoForge `21.1.269` · 414 Mods · One shared questbook · 2,725 quests · 81 tabs · 10 groups · 5 Main Paths · 30 Specializations · 24 Advanced Specializations · 147 Scaled Bosses · 15 Ascendants**
 
-**How to win** — Open FTB Quests and check **Welcome to Vyx-Craft**. Conquer **both** victory pillars: defeat all **36 boss contracts** on the Hunt Board (**Master Hunter**) **and** finish the space campaign to defeat **The Chaos Guardian** in the End and recover a Chaos Shard. Then check **Champions of Vyx-Craft** just below Welcome to claim your victory reward. You can keep playing after winning.
+**How to win** — Check **Welcome to Vyx-Craft** in FTB Quests. Complete the [15 Main Story Boss contracts across Tiers 1–5](PROGRESSION.md#main-story-bosses) and finish the space campaign by defeating **The Chaos Guardian** in the End and recovering a Chaos Shard. Claim **Champions of Vyx-Craft** just below Welcome. You can keep playing after winning.
 
 ---
 
@@ -48,7 +48,7 @@
 5. Reach the Moon and either visit Mars or make the Fusion Crafting Core. For help, open **Stellaris • First launch** or **Draconic Evolution • Fusion**. Both branches lead to the outer End. The Otherside route delays the End trip until the finale.
 6. Defeat the Chaos Guardian, mine the Chaos Crystal and escape the island. Hold a Chaos Shard to complete **The Chaos Guardian**. The book checks possession of the shard, so a teammate can bring it back. Return to **Champions of Vyx-Craft** on the Campaign Map.
 
-Both the **Chaos Guardian** (space/fusion finale) **and** **Master Hunter** (all 36 Hunt Board boss contracts) are required to unlock **Champions of Vyx-Craft**.
+The Chaos Guardian is separate from the 42 Hunt Board contracts. Only the 15 Main Story Bosses count toward the victory requirement on the board.
 
 ### Main Progression Gate Keys
 | Transition | Gate Item | Recipe Requirement |
@@ -245,22 +245,22 @@ Every melee weapon in the pack (including **Simply Swords**, **Simply Swords: Ca
 
 **Campaign Map** holds the story. Start at **Welcome to Vyx-Craft**. Follow the story to the right or use the shortcuts to open your hunts and paths. The links on every page jump to related pages and share the same progress.
 
-**Hunt Board** opens all 36 diamonds together when you check **The hunt board**. Do this before fighting the Warden or Ender Dragon so those kills count. The other contracts check items you hold. Pick up the Skor Gauntlet, Brass Dungeon Key and Gauntlet of Guard before using them. Check **Master Hunter** after all six rows are complete.
+Check **The hunt board** before fighting the Warden or Ender Dragon so those kills count. Hold quest items such as the Skor Gauntlet, Brass Dungeon Key and Gauntlet of Guard before using them. Alongside the 15 Main Story Bosses, the board offers **27 Optional Bosses**, including The Ender Keeper and Lady Luna. Pursue them for specific endgame unlocks and Specializations. Clear all 42 contracts for **Master Hunter**, the optional 100% Hunt Board badge.
 
 The book has four layers. The full list with every bonus is in **[Paths](PATHS.md)**.
 
 | Layer | What the pages hold |
 |---|---|
-| **5 main paths** | Engineer, Archmage, Occultist, Warrior, Voyager. What each path is about, with links to its six specialized paths. |
-| **30 specialized paths** | The major accomplishments of one focus and how its mods feed each other. Finishing one gives its Emblem. |
-| **24 subspecializations** | Two specialized paths joined, such as Thaumic Warrior, Blood Knight or Technomancer. Craft the Crest, right-click it, and get its bonus. One Crest at a time. |
+| **5 Main Paths** | Engineer, Archmage, Occultist, Warrior and Voyager each have a single quest tree with six connected Specialization branches. |
+| **30 Specializations** | Follow a branch on its Main Path tree to learn how its mods work together and earn its Emblem. |
+| **24 Advanced Specializations** | Combine two Specializations across Main Paths. Network Architect + Source Weaver leads to Technomancer. Craft the Crest from both branches’ materials and right-click to attune it. Only one Crest can be active. |
 | **Mod pages** | One detailed page per big mod, from its first item to its endgame. Links under the page show which paths use it. |
 
-**Crossroads** holds the 12 keystones and the shared projects. A keystone is crafted from a pairing of mods and late recipes of those mods need it. If you skip one of the mods, craft the keystone from Tier 4 boss materials instead: four catalysts, a Tier 4 trophy, a Nether Star and one vanilla item. It costs more, but nothing is locked.
+**Crossroads** holds the 12 keystones and the shared projects. A keystone is crafted from a pairing of mods and late recipes of those mods need it. If you skip one of the mods, craft the keystone from Tier 4 boss materials instead: four catalysts, a Tier 4 trophy, a Nether Star and one vanilla item. This route costs more.
 
-Nothing is locked. Work on any number of paths, and hold each target before placing or using it. Item checks leave it in your inventory.
+Work on any number of paths, and hold each target before placing or using it. Item checks leave it in your inventory.
 
-**Rewards.** Claim rewards individually, even on a team. The welcome quest gives bread and torches. Both Master Hunter and The Chaos Guardian award a beacon and 1,000 XP, and completing both unlocks the shared victory quest (**Champions of Vyx-Craft**, paying a dragon head and 500 XP once per player). The head can go on display or into a Draconic Endshelf.
+**Rewards.** Claim rewards individually, even on a team. The welcome quest gives bread and torches. Master Hunter and The Chaos Guardian each award a beacon and 1,000 XP. **Champions of Vyx-Craft** pays a dragon head and 500 XP once per player. The head can go on display or into a Draconic Endshelf.
 
 **Shared projects.** You find them on the Crossroads page. The recipes work at any time and the quest accepts items from any source.
 

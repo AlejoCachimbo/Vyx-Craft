@@ -1,4 +1,4 @@
-"""Subspecialization (hybrid) quest pages, batch 1 of 4:
+"""Advanced Specialization (hybrid) quest pages, batch 1 of 4:
 hybrid_technomancer, hybrid_spellwright, hybrid_soulmachinist,
 hybrid_bloodengineer, hybrid_siegemaster, hybrid_powertrooper.
 """

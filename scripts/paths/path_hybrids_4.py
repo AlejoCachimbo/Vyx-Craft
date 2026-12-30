@@ -1,4 +1,4 @@
-"""Questbook HYBRID pages (batch 4): Rocketeer, Rail Magnate, Hearth Witch,
+"""Advanced Specialization pages (batch 4): Rocketeer, Rail Magnate, Hearth Witch,
 Sky Raider, Godslayer, and Treasure Hunter.
 """
 

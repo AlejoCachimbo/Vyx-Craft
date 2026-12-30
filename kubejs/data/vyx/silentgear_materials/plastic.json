@@ -1,0 +1,80 @@
+{
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "sheet",
+      "advanced"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "c:plates/plastic"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FFC4CCCC",
+    "main_texture_type": "LOW_CONTRAST",
+    "name": {
+      "translate": "material.vyx.plastic"
+    },
+    "name_prefix": ""
+  },
+  "properties": {
+    "silentgear:main": {
+      "armor": 13,
+      "armor/boots": 2,
+      "armor/chestplate": 5,
+      "armor/helmet": 2,
+      "armor/leggings": 4,
+      "armor_durability": 20,
+      "magic_armor": 6,
+      "attack_damage": 2.0,
+      "attack_speed": 0.1,
+      "charging_value": 0.7,
+      "draw_speed": 0.1,
+      "durability": 480,
+      "enchantment_value": 11,
+      "harvest_speed": 7.0,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "silentgear:incorrect_for_diamond_tools",
+        "level_hint": "3",
+        "name": "diamond"
+      },
+      "magic_damage": 1,
+      "projectile_accuracy": 1.1,
+      "projectile_speed": 1.1,
+      "ranged_damage": 1.0,
+      "rarity": 41,
+      "traits": [
+        {
+          "conditions": [
+            {"type": "silentgear:material_ratio", "ratio": 0.5}
+          ],
+          "level": 2,
+          "trait": "silentgear:light"
+        },
+        {
+          "conditions": [
+            {"type": "silentgear:material_ratio", "ratio": 0.5}
+          ],
+          "level": 3,
+          "trait": "silentgear:flexible"
+        }
+      ]
+    },
+    "silentgear:rod": {
+      "traits": [
+        {"conditions": [], "level": 3, "trait": "silentgear:flexible"}
+      ],
+      "attack_speed": {"operation": "ADD", "value": 0.05}
+    },
+    "silentgear:binding": {
+      "repair_efficiency": {"operation": "MULTIPLY_BASE", "value": 0.05},
+      "traits": [
+        {"conditions": [], "level": 2, "trait": "silentgear:flexible"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "metal",
+      "advanced"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "c:ingots/nethersteel"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FF796662",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "translate": "material.vyx.nethersteel"
+    },
+    "name_prefix": ""
+  },
+  "properties": {
+    "silentgear:main": {
+      "armor": 20,
+      "armor/boots": 3,
+      "armor/chestplate": 8,
+      "armor/helmet": 3,
+      "armor/leggings": 6,
+      "armor_durability": 35,
+      "magic_armor": 7,
+      "armor_toughness": 6,
+      "attack_damage": 4.75,
+      "attack_speed": -0.15,
+      "charging_value": 0.9,
+      "draw_speed": -0.15,
+      "durability": 1510,
+      "enchantment_value": 13,
+      "harvest_speed": 9.0,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "silentgear:incorrect_for_diamond_tools",
+        "level_hint": "3",
+        "name": "diamond"
+      },
+      "magic_damage": 3,
+      "projectile_accuracy": 1.1,
+      "projectile_speed": 1.0,
+      "ranged_damage": 2.38,
+      "rarity": 43,
+      "traits": [
+        {
+          "conditions": [
+            {"type": "silentgear:material_ratio", "ratio": 0.5}
+          ],
+          "level": 3,
+          "trait": "silentgear:heat_resistant"
+        },
+        {
+          "conditions": [
+            {"type": "silentgear:material_ratio", "ratio": 0.5}
+          ],
+          "level": 2,
+          "trait": "silentgear:hard"
+        }
+      ]
+    },
+    "silentgear:rod": {
+      "traits": [
+        {"conditions": [], "level": 3, "trait": "silentgear:malleable"}
+      ],
+      "durability": {"operation": "MULTIPLY_BASE", "value": 0.1}
+    }
+  }
+}

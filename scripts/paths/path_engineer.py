@@ -1,21 +1,19 @@
-"""Main path and six specialized paths for The Engineer."""
+"""The Engineer trunk and its six Specialization branches."""
 
 TREES = [
-    # =========================================================================
-    # MAIN PATH: THE ENGINEER (12 quests, 6 specialized path links)
-    # =========================================================================
     {
         "slug": "main_engineer",
         "group": "main",
         "title": "The Engineer",
         "icon": "vyx:emblem_engineer",
-        "links": [
-            {"to": "path_contraption", "x": 2.5, "y": -4.5},
-            {"to": "path_railbaron", "x": 5.5, "y": -4.5},
-            {"to": "path_industrialist", "x": 6.0, "y": 4.5},
-            {"to": "path_atomic", "x": 9.0, "y": 4.5},
-            {"to": "path_network", "x": 8.5, "y": -4.5},
-            {"to": "path_pressure", "x": 11.5, "y": -4.5},
+        # Specialization, trunk prerequisite, branch origin (x, y).
+        "branches": [
+            ("contraption", "eng_intro", -11, -19),
+            ("railbaron", "eng_branch_kinetic", 11, -19),
+            ("network", "eng_branch_digital", 36, -19),
+            ("industrialist", "eng_intro", -12, 21),
+            ("atomic", "eng_andesite", 11, 21),
+            ("pressure", "eng_andesite", 32, 21),
         ],
         "quests": [
             {
@@ -34,6 +32,7 @@ TREES = [
                     "The Engineer splits into six specializations. Pick Contraption Engineer for kinetic Create factories and vein drills, or Rail Baron for trains, stock networks, and colony freight.",
                     "Pick Heavy Industrialist for Immersive Engineering multiblocks, diesel power, and Oritech plants, or Atomic Scientist for Mekanism ore chains, lasers, reactors, and Powah grids.",
                     "Pick Network Architect for AE2 storage, Ender IO conduits, Pipez, and CC: Tweaked automation, or Pressure Technician for PneumaticCraft air grids, drones, and mob simulation. You can mix all six freely.",
+                    "Follow any of the six branches on this page. The Crest links at each branch’s end open Advanced Specializations. Combine two Specializations from different Main Paths to forge a Crest, then right-click it to attune.",
                 ],
             },
             {
@@ -86,7 +85,7 @@ TREES = [
                 "shape": "circle",
                 "desc": [
                     "Build a Steam Engine on a heated Fluid Tank for high-capacity rotational power, and press Train Tracks to connect distant outposts.",
-                    "Use the two hexagon links above to open Contraption Engineer for kinetic factories and moving machines, or Rail Baron for trains and package logistics.",
+                    "Follow the branches on this page. Choose Contraption Engineer for kinetic factories and moving machines, or Rail Baron for trains and package logistics.",
                 ],
             },
             {
@@ -122,7 +121,7 @@ TREES = [
                 "legacy": "05_techno_arcanist:l2",
                 "desc": [
                     "Craft an Engineer's Hammer to form Immersive Engineering multiblocks and a Metallurgic Infuser to make Mekanism Infused Alloys.",
-                    "Use the two hexagon links below to open Heavy Industrialist for steel, diesel, and Oritech plants, or Atomic Scientist for ore chains, fission, and Powah reactors.",
+                    "Follow the branches on this page. Choose Heavy Industrialist for steel, diesel, and Oritech plants, or Atomic Scientist for ore chains, fission, and Powah reactors.",
                 ],
             },
             {
@@ -156,7 +155,7 @@ TREES = [
                 "shape": "circle",
                 "desc": [
                     "Build an Ender IO Alloy Smelter for conduit alloys and compress Iron Ingots with TNT or a Pressure Chamber to enter PneumaticCraft.",
-                    "Use the two hexagon links above to open Network Architect for AE2, Ender IO, and CC: Tweaked, or Pressure Technician for air grids, drones, and HNN.",
+                    "Follow the branches on this page. Choose Network Architect for AE2, Ender IO, and CC: Tweaked, or Pressure Technician for air grids, drones, and HNN.",
                 ],
             },
             {
@@ -257,7 +256,6 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_contraption",
-        "group": "p_engineer",
         "title": "Contraption Engineer",
         "icon": "vyx:emblem_contraption",
         "links": [
@@ -517,7 +515,6 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_railbaron",
-        "group": "p_engineer",
         "title": "Rail Baron",
         "icon": "vyx:emblem_railbaron",
         "links": [
@@ -702,10 +699,11 @@ TREES = [
             },
             {
                 "id": "rb_navigator",
+                "hide": True,
                 "title": "Live Timetables & Accelerators",
                 "subtitle": "Show semaphore-driven schedules and speed up hub sorting",
                 "x": 7.5,
-                "y": 2.5,
+                "y": 5.0,
                 "deps": ["rb_controls", "rb_switches"],
                 "item": "createrailwaysnavigator:navigator createrailwaysnavigator:advanced_display createadditionallogistics:package_accelerator",
                 "icon": "createrailwaysnavigator:navigator",
@@ -761,7 +759,6 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_industrialist",
-        "group": "p_engineer",
         "title": "Heavy Industrialist",
         "icon": "vyx:emblem_industrialist",
         "links": [
@@ -1025,7 +1022,6 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_atomic",
-        "group": "p_engineer",
         "title": "Atomic Scientist",
         "icon": "vyx:emblem_atomic",
         "links": [
@@ -1213,6 +1209,7 @@ TREES = [
             },
             {
                 "id": "at_fusion",
+                "hide": True,
                 "title": "D-T Fusion Reactor",
                 "subtitle": "Ignite self-sustaining Deuterium-Tritium fusion power",
                 "x": 10.0,
@@ -1292,7 +1289,6 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_network",
-        "group": "p_engineer",
         "title": "Network Architect",
         "icon": "vyx:emblem_network",
         "links": [
@@ -1481,6 +1477,7 @@ TREES = [
             },
             {
                 "id": "nw_megacells",
+                "hide": True,
                 "title": "MEGA Cells & Stack Compression",
                 "subtitle": "Forge Sky Steel for million-item storage cells and crafting CPUs",
                 "x": 10.0,
@@ -1576,7 +1573,6 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_pressure",
-        "group": "p_engineer",
         "title": "Pressure Technician",
         "icon": "vyx:emblem_pressure",
         "links": [
@@ -1765,8 +1761,8 @@ TREES = [
                 "id": "pt_drones",
                 "title": "Programmed Drones & Sentry Defense",
                 "subtitle": "Automate base logistics and turret defense with Drones",
-                "x": 10.0,
-                "y": 2.5,
+                "x": 12.5,
+                "y": 4.5,
                 "deps": ["pt_pcb", "pt_hnn_loot"],
                 "item": "pneumaticcraft:programmer pneumaticcraft:drone pneumaticcraft:sentry_turret",
                 "icon": "pneumaticcraft:drone",

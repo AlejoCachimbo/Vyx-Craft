@@ -1,0 +1,30 @@
+{
+  "requires": ["goety"],
+  "content": {
+    "goety_necro_brazier": {"type": "item", "content": "goety:necro_brazier", "amount": {"min": 1, "max": 1}, "unitWorth": 1000},
+    "goety_haunted_glass": {"type": "item", "content": "goety:haunted_glass", "amount": {"min": 1, "max": 1}, "unitWorth": 1000},
+    "goety_haunted_glass_tinted": {"type": "item", "content": "goety:haunted_glass_tinted", "amount": {"min": 1, "max": 1}, "unitWorth": 1000},
+    "goety_haunted_glass_mob": {"type": "item", "content": "goety:haunted_glass_mob", "amount": {"min": 1, "max": 1}, "unitWorth": 1000},
+    "goety_freezing_lamp": {"type": "item", "content": "goety:freezing_lamp", "amount": {"min": 1, "max": 1}, "unitWorth": 1000},
+    "goety_haunted_glass_mob_tinted": {"type": "item", "content": "goety:haunted_glass_mob_tinted", "amount": {"min": 1, "max": 1}, "unitWorth": 1000},
+    "goety_apparition_door": {"type": "item", "content": "goety:apparition_door", "amount": {"min": 1, "max": 1}, "unitWorth": 1000},
+    "goety_wayfarers_belt": {"type": "item", "content": "goety:wayfarers_belt", "amount": {"min": 1, "max": 1}, "unitWorth": 4000, "rarity": "RARE", "weightMult": 0.25},
+    "goety_alarming_charm": {"type": "item", "content": "goety:alarming_charm", "amount": {"min": 1, "max": 1}, "unitWorth": 4000, "rarity": "RARE", "weightMult": 0.25},
+    "goety_feline_amulet": {"type": "item", "content": "goety:feline_amulet", "amount": {"min": 1, "max": 1}, "unitWorth": 4000, "rarity": "RARE", "weightMult": 0.25},
+    "goety_sea_amulet": {"type": "item", "content": "goety:sea_amulet", "amount": {"min": 1, "max": 1}, "unitWorth": 4000, "rarity": "RARE", "weightMult": 0.25},
+    "goety_warlock_sash": {"type": "item", "content": "goety:warlock_sash", "amount": {"min": 1, "max": 1}, "unitWorth": 4000, "rarity": "RARE", "weightMult": 0.25},
+    "goety_warlock_robe_dark": {"type": "item", "content": "goety:warlock_robe_dark", "amount": {"min": 1, "max": 1}, "unitWorth": 1000},
+    "goety_warlock_robe": {"type": "item", "content": "goety:warlock_robe", "amount": {"min": 1, "max": 1}, "unitWorth": 4000, "rarity": "RARE", "weightMult": 0.25},
+    "goety_dark_robe": {"type": "item", "content": "goety:dark_robe", "amount": {"min": 1, "max": 1}, "unitWorth": 4000, "rarity": "RARE", "weightMult": 0.25},
+    "goety_witch_robe": {"type": "item", "content": "goety:witch_robe", "amount": {"min": 1, "max": 1}, "unitWorth": 4000, "rarity": "RARE", "weightMult": 0.25},
+    "goety_witch_robe_hedge": {"type": "item", "content": "goety:witch_robe_hedge", "amount": {"min": 1, "max": 1}, "unitWorth": 1000},
+    "goety_witch_hat_hedge": {"type": "item", "content": "goety:witch_hat_hedge", "amount": {"min": 1, "max": 1}, "unitWorth": 1000},
+    "goety_witch_hat": {"type": "item", "content": "goety:witch_hat", "amount": {"min": 1, "max": 1}, "unitWorth": 1000},
+    "goety_dark_hat": {"type": "item", "content": "goety:dark_hat", "amount": {"min": 1, "max": 1}, "unitWorth": 1000},
+    "goety_targeting_monocle": {"type": "item", "content": "goety:targeting_monocle", "amount": {"min": 1, "max": 1}, "unitWorth": 4000, "rarity": "RARE", "weightMult": 0.25},
+    "goety_brew_bag": {"type": "item", "content": "goety:brew_bag", "amount": {"min": 1, "max": 1}, "unitWorth": 1000},
+    "goety_focus_bag": {"type": "item", "content": "goety:focus_bag", "amount": {"min": 1, "max": 1}, "unitWorth": 1000},
+    "goety_treasure_pouch": {"type": "item", "content": "goety:treasure_pouch", "amount": {"min": 1, "max": 1}, "unitWorth": 1000},
+    "goety_ring_of_want": {"type": "item", "content": "goety:ring_of_want", "amount": {"min": 1, "max": 1}, "unitWorth": 4000, "rarity": "RARE", "weightMult": 0.25}
+  }
+}

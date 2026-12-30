@@ -1,0 +1,88 @@
+{
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "gem",
+      "advanced"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "item": "astralsorcery:resonating_gem"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FF007FB1",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "translate": "material.vyx.resonating_gem"
+    },
+    "name_prefix": ""
+  },
+  "properties": {
+    "silentgear:main": {
+      "armor": 16,
+      "armor/boots": 3,
+      "armor/chestplate": 6,
+      "armor/helmet": 2,
+      "armor/leggings": 5,
+      "armor_durability": 23,
+      "magic_armor": 12,
+      "armor_toughness": 1,
+      "attack_damage": 3.25,
+      "attack_speed": 0.0,
+      "charging_value": 1.1,
+      "draw_speed": 0.0,
+      "durability": 825,
+      "enchantment_value": 22,
+      "harvest_speed": 10.0,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "silentgear:incorrect_for_diamond_tools",
+        "level_hint": "3",
+        "name": "diamond"
+      },
+      "magic_damage": 5,
+      "projectile_accuracy": 1.1,
+      "projectile_speed": 1.0,
+      "ranged_damage": 1.62,
+      "rarity": 45,
+      "traits": [
+        {
+          "conditions": [
+            {"type": "silentgear:material_ratio", "ratio": 0.5}
+          ],
+          "level": 2,
+          "trait": "silentgear:synergistic"
+        },
+        {
+          "conditions": [
+            {"type": "silentgear:material_ratio", "ratio": 0.5}
+          ],
+          "level": 1,
+          "trait": "silentgear:lustrous"
+        }
+      ]
+    },
+    "silentgear:setting": {
+      "traits": [
+        {"conditions": [], "level": 2, "trait": "silentgear:lucky"}
+      ]
+    },
+    "silentgear:tip": {
+      "armor_durability": {"operation": "ADD", "value": 4},
+      "durability": {"operation": "ADD", "value": 117},
+      "harvest_speed": {"operation": "ADD", "value": 1.5},
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "silentgear:incorrect_for_diamond_tools",
+        "level_hint": "3",
+        "name": "diamond"
+      },
+      "traits": [
+        {"conditions": [], "level": 1, "trait": "silentgear:refractive"}
+      ],
+      "magic_damage": {"operation": "ADD", "value": 1}
+    }
+  }
+}

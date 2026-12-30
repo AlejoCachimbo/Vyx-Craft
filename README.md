@@ -1,6 +1,6 @@
 # Vyx-Craft
 
-**Minecraft `1.21.1` · NeoForge `21.1.269` · 412 Mods · One shared questbook · 2,718 quests · 111 tabs · 15 groups · 5 main paths · 30 specialized paths · 24 subspecializations · 147 Scaled Bosses · 15 Ascendants**
+**Minecraft `1.21.1` · NeoForge `21.1.269` · 414 Mods · One shared questbook · 2,725 quests · 81 tabs · 10 groups · 5 Main Paths · 30 Specializations · 24 Advanced Specializations · 147 Scaled Bosses · 15 Ascendants**
 
 ## Recommended RAM, Java & Shaders
 - **Java:** **Java 21** (required for both client and server)
@@ -24,7 +24,11 @@
 
 ## Questbook and recipes
 
-Start at **Welcome to Vyx-Craft** on the Campaign Map. To win, conquer **all 36 boss contracts** on the Hunt Board (**Master Hunter**) **and** complete the campaign to defeat **The Chaos Guardian** and recover a Chaos Shard. Return to **Champions of Vyx-Craft** below the starting quest for your victory reward. The 5 main paths, 30 specialized paths, 24 subspecializations and all mod pages are optional. See [Paths](docs/PATHS.md).
+Start at **Welcome to Vyx-Craft** on the Campaign Map. To win, complete the [15 Main Story Boss contracts across Tiers 1–5](docs/PROGRESSION.md#main-story-bosses), then defeat **The Chaos Guardian** and recover a Chaos Shard. Claim **Champions of Vyx-Craft** below Welcome.
+
+The Hunt Board has **42 contracts**. The **27 Optional Bosses**, including The Ender Keeper and Lady Luna, support specific endgame unlocks and Specializations. Complete all 42 for **Master Hunter**, the optional 100% Hunt Board badge.
+
+Each of the **5 Main Paths** has **6 Specializations** branching directly from the same quest tree. The **24 Advanced Specializations** each combine two Specializations from different Main Paths. Craft your Crest with materials from both branches and right-click to attune it. Explore [Paths](docs/PATHS.md) for combinations, **Crossroads** for shared projects and the mod pages for detailed guides.
 
 Open [the shared map guide](docs/VYX_CRAFT_PLAYBOOK.md#7-one-questbook-five-paths) for path locations, milestone rewards and optional joint projects. The [materials guide](docs/VYX_CRAFT_PLAYBOOK.md#shared-materials-and-recipe-changes) covers interchangeable ingredients and changed crafting patterns.
 

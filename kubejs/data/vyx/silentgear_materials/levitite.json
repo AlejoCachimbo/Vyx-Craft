@@ -1,0 +1,94 @@
+{
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "gem",
+      "advanced"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "item": "aeronautics:levitite"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FF72B98F",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "translate": "material.vyx.levitite"
+    },
+    "name_prefix": ""
+  },
+  "properties": {
+    "silentgear:main": {
+      "armor": 15,
+      "armor/boots": 2,
+      "armor/chestplate": 6,
+      "armor/helmet": 2,
+      "armor/leggings": 5,
+      "armor_durability": 22,
+      "magic_armor": 8,
+      "armor_toughness": 1,
+      "attack_damage": 3.0,
+      "attack_speed": 0.1,
+      "charging_value": 0.9,
+      "draw_speed": 0.1,
+      "durability": 680,
+      "enchantment_value": 14,
+      "harvest_speed": 10.5,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "silentgear:incorrect_for_diamond_tools",
+        "level_hint": "3",
+        "name": "diamond"
+      },
+      "magic_damage": 3,
+      "projectile_accuracy": 1.1,
+      "projectile_speed": 1.1,
+      "ranged_damage": 1.5,
+      "rarity": 43,
+      "traits": [
+        {
+          "conditions": [
+            {"type": "silentgear:material_ratio", "ratio": 0.5}
+          ],
+          "level": 3,
+          "trait": "silentgear:flutter"
+        },
+        {
+          "conditions": [
+            {"type": "silentgear:material_ratio", "ratio": 0.5}
+          ],
+          "level": 2,
+          "trait": "silentgear:light"
+        }
+      ]
+    },
+    "silentgear:setting": {
+      "traits": [
+        {"conditions": [], "level": 1, "trait": "silentgear:moonwalker"}
+      ]
+    },
+    "silentgear:tip": {
+      "armor_durability": {"operation": "ADD", "value": 4},
+      "durability": {"operation": "ADD", "value": 97},
+      "harvest_speed": {"operation": "ADD", "value": 1.5},
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "silentgear:incorrect_for_diamond_tools",
+        "level_hint": "3",
+        "name": "diamond"
+      },
+      "traits": [
+        {"conditions": [], "level": 1, "trait": "silentgear:accelerate"}
+      ],
+      "attack_damage": {"operation": "ADD", "value": 1}
+    },
+    "silentgear:rod": {
+      "attack_speed": {"operation": "ADD", "value": 0.05},
+      "traits": [
+        {"conditions": [], "level": 2, "trait": "silentgear:flexible"}
+      ]
+    }
+  }
+}

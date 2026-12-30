@@ -1,0 +1,81 @@
+{
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "metal",
+      "endgame"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "c:ingots/ostrum"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FFA86C73",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "translate": "material.vyx.ostrum"
+    },
+    "name_prefix": ""
+  },
+  "properties": {
+    "silentgear:main": {
+      "armor": 25,
+      "armor/boots": 4,
+      "armor/chestplate": 9,
+      "armor/helmet": 5,
+      "armor/leggings": 7,
+      "armor_durability": 79,
+      "magic_armor": 12,
+      "armor_toughness": 12,
+      "attack_damage": 7.5,
+      "attack_speed": -0.15,
+      "charging_value": 1.1,
+      "draw_speed": -0.15,
+      "durability": 3600,
+      "enchantment_value": 17,
+      "harvest_speed": 15.0,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "minecraft:incorrect_for_netherite_tool",
+        "level_hint": "4",
+        "name": "netherite"
+      },
+      "magic_damage": 5,
+      "projectile_accuracy": 1.2,
+      "projectile_speed": 1.0,
+      "ranged_damage": 3.75,
+      "rarity": 105,
+      "traits": [
+        {
+          "conditions": [
+            {"type": "silentgear:material_ratio", "ratio": 0.5}
+          ],
+          "level": 2,
+          "trait": "silentgear:sturdy"
+        },
+        {
+          "conditions": [
+            {"type": "silentgear:material_ratio", "ratio": 0.5}
+          ],
+          "level": 3,
+          "trait": "silentgear:heat_resistant"
+        }
+      ]
+    },
+    "silentgear:rod": {
+      "traits": [
+        {"conditions": [], "level": 2, "trait": "silentgear:sturdy"}
+      ],
+      "durability": {"operation": "MULTIPLY_BASE", "value": 0.15}
+    },
+    "silentgear:coating": {
+      "armor_durability": {"operation": "ADD", "value": 6},
+      "traits": [
+        {"conditions": [], "level": 2, "trait": "silentgear:heat_resistant"}
+      ]
+    }
+  }
+}

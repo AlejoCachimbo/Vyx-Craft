@@ -1,0 +1,75 @@
+{
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "organic",
+      "cloth",
+      "advanced"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "item": "werewolves:dark_pelt"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FF403C42",
+    "main_texture_type": "LOW_CONTRAST",
+    "name": {
+      "translate": "material.vyx.dark_pelt"
+    },
+    "name_prefix": ""
+  },
+  "properties": {
+    "silentgear:main": {
+      "armor": 13,
+      "armor/boots": 2,
+      "armor/chestplate": 5,
+      "armor/helmet": 2,
+      "armor/leggings": 4,
+      "armor_durability": 23,
+      "magic_armor": 9,
+      "durability": 0,
+      "enchantment_value": 15,
+      "charging_value": 0.9,
+      "rarity": 40,
+      "traits": [
+        {
+          "conditions": [
+            {"type": "silentgear:material_ratio", "ratio": 0.5}
+          ],
+          "level": 2,
+          "trait": "silentgear:light"
+        },
+        {
+          "conditions": [
+            {"type": "silentgear:material_ratio", "ratio": 0.5}
+          ],
+          "level": 1,
+          "trait": "silentgear:kitty_vision"
+        }
+      ]
+    },
+    "silentgear:lining": {
+      "magic_armor": {"operation": "ADD", "value": 2},
+      "traits": [
+        {"conditions": [], "level": 1, "trait": "silentgear:light"}
+      ]
+    },
+    "silentgear:binding": {
+      "repair_efficiency": {"operation": "MULTIPLY_BASE", "value": 0.05},
+      "traits": [
+        {"conditions": [], "level": 3, "trait": "silentgear:flexible"}
+      ]
+    },
+    "silentgear:grip": {
+      "harvest_speed": {"operation": "MULTIPLY_BASE", "value": 0.1},
+      "attack_speed": {"operation": "ADD", "value": 0.1},
+      "traits": [
+        {"conditions": [], "level": 2, "trait": "silentgear:flexible"}
+      ]
+    }
+  }
+}

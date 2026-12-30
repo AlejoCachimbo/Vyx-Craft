@@ -1,0 +1,74 @@
+{
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "rock",
+      "advanced"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "c:ingots/hop_graphite"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FF393841",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "translate": "material.vyx.hop_graphite"
+    },
+    "name_prefix": ""
+  },
+  "properties": {
+    "silentgear:main": {
+      "armor": 14,
+      "armor/boots": 2,
+      "armor/chestplate": 6,
+      "armor/helmet": 2,
+      "armor/leggings": 4,
+      "armor_durability": 18,
+      "magic_armor": 6,
+      "attack_damage": 3.0,
+      "attack_speed": 0.1,
+      "charging_value": 0.8,
+      "draw_speed": 0.1,
+      "durability": 620,
+      "enchantment_value": 12,
+      "harvest_speed": 11.0,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "silentgear:incorrect_for_diamond_tools",
+        "level_hint": "3",
+        "name": "diamond"
+      },
+      "magic_damage": 2,
+      "projectile_accuracy": 1.1,
+      "projectile_speed": 1.1,
+      "ranged_damage": 1.5,
+      "rarity": 42,
+      "traits": [
+        {
+          "conditions": [
+            {"type": "silentgear:material_ratio", "ratio": 0.5}
+          ],
+          "level": 2,
+          "trait": "silentgear:brittle"
+        },
+        {
+          "conditions": [
+            {"type": "silentgear:material_ratio", "ratio": 0.5}
+          ],
+          "level": 2,
+          "trait": "silentgear:light"
+        }
+      ]
+    },
+    "silentgear:rod": {
+      "traits": [
+        {"conditions": [], "level": 2, "trait": "silentgear:accelerate"}
+      ],
+      "harvest_speed": {"operation": "ADD", "value": 1}
+    }
+  }
+}

@@ -18,8 +18,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "7135916C61CE2942"
-			linked_quest: "16BA679E6BC42452"
+			id: "50B7952C1552FD25"
+			linked_quest: "46B77E91720C9E54"
 			x: -7.0d
 			y: 0.0d
 			shape: "hexagon"
@@ -247,8 +247,8 @@
 		{
 			id: "411CE78612A69430"
 			icon: { id: "relics:relic_experience_bottle" }
-			x: -3.75d
-			y: -2.0d
+			x: 3.0d
+			y: -11.0d
 			shape: "circle"
 			size: 1.0d
 			tasks: [
@@ -795,7 +795,7 @@
 				}
 			]
 			hide_dependency_lines: true
-			dependencies: [ "68EC3488CA3A1184", "16BA679E6BC42452" ]
+			dependencies: [ "68EC3488CA3A1184", "46B77E91720C9E54" ]
 		}
 	]
 }

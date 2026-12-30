@@ -1,0 +1,68 @@
+{
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "organic",
+      "cloth",
+      "intermediate"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "item": "immersiveengineering:hemp_fabric"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FFCCBD9F",
+    "main_texture_type": "LOW_CONTRAST",
+    "name": {
+      "translate": "material.vyx.hemp_fabric"
+    },
+    "name_prefix": ""
+  },
+  "properties": {
+    "silentgear:main": {
+      "armor": 7,
+      "armor/boots": 1,
+      "armor/chestplate": 3,
+      "armor/helmet": 1,
+      "armor/leggings": 2,
+      "armor_durability": 10,
+      "magic_armor": 6,
+      "durability": 0,
+      "enchantment_value": 11,
+      "charging_value": 0.9,
+      "rarity": 20,
+      "traits": [
+        {
+          "conditions": [
+            {"type": "silentgear:material_ratio", "ratio": 0.5}
+          ],
+          "level": 2,
+          "trait": "silentgear:flexible"
+        }
+      ]
+    },
+    "silentgear:lining": {
+      "magic_armor": {"operation": "ADD", "value": 1},
+      "traits": [
+        {"conditions": [], "level": 2, "trait": "silentgear:flexible"}
+      ]
+    },
+    "silentgear:binding": {
+      "repair_efficiency": {"operation": "MULTIPLY_BASE", "value": 0.05},
+      "traits": [
+        {"conditions": [], "level": 1, "trait": "silentgear:flexible"}
+      ]
+    },
+    "silentgear:grip": {
+      "harvest_speed": {"operation": "MULTIPLY_BASE", "value": 0.1},
+      "attack_speed": {"operation": "ADD", "value": 0.05},
+      "traits": [
+        {"conditions": [], "level": 2, "trait": "silentgear:flexible"}
+      ]
+    }
+  }
+}

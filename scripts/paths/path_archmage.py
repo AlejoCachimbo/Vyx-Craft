@@ -1,21 +1,19 @@
-"""Path pages for The Archmage and its 6 specialized paths."""
+"""The Archmage trunk and its six Specialization branches."""
 
 TREES = [
-    # =========================================================================
-    # MAIN PATH: THE ARCHMAGE (12 Quests + 6 Branch Links)
-    # =========================================================================
     {
         "slug": "main_archmage",
         "group": "main",
         "title": "The Archmage",
         "icon": "vyx:emblem_archmage",
-        "links": [
-            {"to": "path_battlemage", "x": 3.0, "y": -5.5},
-            {"to": "path_enchanter", "x": 6.0, "y": -5.5},
-            {"to": "path_sourceweaver", "x": 9.0, "y": -5.5},
-            {"to": "path_stargazer", "x": 12.0, "y": -5.5},
-            {"to": "path_thaumic", "x": 6.0, "y": 5.5},
-            {"to": "path_witch", "x": 9.0, "y": 5.5},
+        # Specialization, trunk prerequisite, branch origin (x, y).
+        "branches": [
+            ("stargazer", "arch_welcome", -12, -19),
+            ("battlemage", "arch_branch_combat", 11, -19),
+            ("sourceweaver", "arch_branch_source", 36, -19),
+            ("witch", "arch_welcome", -11, 19),
+            ("thaumic", "arch_welcome", 11, 19),
+            ("enchanter", "arch_welcome", 36, 19),
         ],
         "quests": [
             {
@@ -34,6 +32,7 @@ TREES = [
                 "desc": [
                     "The Archmage splits into six specializations. Battlemage fits players who want melee weapons and Iron's Spellbooks casting in the same fight. Source Weaver suits builders who like custom Ars Nouveau glyphs, familiars, and automated Source networks. Thaumic Scholar is for players who enjoy Thaumaturge research, Occultism spirit pacts, Malum, EvilCraft, and Forbidden & Arcanus altars.",
                     "Stargazer fits players who want Astral Sorcery constellations, Applied Energistics 2 starlight automation, Eternal Starlight expeditions, and space domes. Hedge Witch suits herbalists who brew in Hexerei, Hexalia, Farmer's Delight, and Goety cauldrons. Grand Enchanter is for crafters who optimize Apotheosis affixes, gems, Ender IO book crafting, and Create Enchantment Industry printing.",
+                    "Follow any of the six branches on this page. The Crest links at each branch’s end open Advanced Specializations. Combine two Specializations from different Main Paths to forge a Crest, then right-click it to attune.",
                 ],
             },
             {
@@ -131,7 +130,7 @@ TREES = [
             {
                 "id": "arch_branch_combat",
                 "title": "Arms & Enchanting Wing",
-                "subtitle": "Open the Battlemage and Grand Enchanter specializations",
+                "subtitle": "Explore the Battlemage and Grand Enchanter branches",
                 "x": 3.0,
                 "y": -3.0,
                 "deps": ["arch_welcome"],
@@ -141,14 +140,14 @@ TREES = [
                 "xp": 60,
                 "shape": "circle",
                 "desc": [
-                    "Craft an Ironbound Tome and a Simply Swords weapon to begin mixing steel with spellcraft. Follow the Battlemage hexagon above for spellblades, Cataclysm grimoires, and Create Wizardry machines.",
-                    "Follow the Grand Enchanter hexagon beside it to scale weapon affixes, Apothic Gems, and automated Create Enchantment Industry libraries.",
+                    "Craft an Ironbound Tome and a Simply Swords weapon to begin mixing steel with spellcraft. Follow the Battlemage branch on this page for spellblades, Cataclysm grimoires, and Create Wizardry machines.",
+                    "Follow the Grand Enchanter branch on this page to scale weapon affixes, Apothic Gems, and automated Create Enchantment Industry libraries.",
                 ],
             },
             {
                 "id": "arch_branch_source",
                 "title": "Source & Starlight Wing",
-                "subtitle": "Open the Source Weaver and Stargazer specializations",
+                "subtitle": "Explore the Source Weaver and Stargazer branches",
                 "x": 9.0,
                 "y": -3.0,
                 "deps": ["arch_reagents"],
@@ -159,15 +158,15 @@ TREES = [
                 "xp": 75,
                 "shape": "circle",
                 "desc": [
-                    "Place an Imbuement Chamber and a Source Jar to start storing ambient magic. Follow the Source Weaver hexagon above to connect Ars Nouveau with Create, Ender IO conduits, Malum, and Applied Energistics 2.",
-                    "Follow the Stargazer hexagon beside it to build Astral Sorcery altars, explore Eternal Starlight, and automate starlight through Applied Astral.",
+                    "Place an Imbuement Chamber and a Source Jar to start storing ambient magic. Follow the Source Weaver branch on this page to connect Ars Nouveau with Create, Ender IO conduits, Malum, and Applied Energistics 2.",
+                    "Follow the Stargazer branch on this page to build Astral Sorcery altars, explore Eternal Starlight, and automate starlight through Applied Astral.",
                 ],
             },
             {
                 "id": "arch_cross_supply",
                 "title": "Source, Ink & Affix Loops",
                 "subtitle": "See how Battlemage, Source Weaver, and Grand Enchanter feed each other",
-                "x": 12.0,
+                "x": 6.0,
                 "y": -3.0,
                 "deps": ["arch_branch_source", "arch_branch_combat"],
                 "item": "ars_nouveau:source_gem_block apotheosis:gem_fused_slate",
@@ -183,8 +182,8 @@ TREES = [
             {
                 "id": "arch_branch_ritual",
                 "title": "Research & Coven Wing",
-                "subtitle": "Open the Thaumic Scholar and Hedge Witch specializations",
-                "x": 6.0,
+                "subtitle": "Explore the Thaumic Scholar and Hedge Witch branches",
+                "x": 9.0,
                 "y": 3.0,
                 "deps": ["arch_welcome"],
                 "item": "thaumaturge:salis_mundus hexerei:mixing_cauldron",
@@ -193,8 +192,8 @@ TREES = [
                 "xp": 65,
                 "shape": "circle",
                 "desc": [
-                    "Craft Salis Mundus to awaken Thaumaturge workstations and forge a Hexerei Mixing Cauldron for herbal brews. Follow the Thaumic Scholar hexagon below to join Thaumaturge research with Occultism spirits, Malum, EvilCraft, and Forbidden & Arcanus.",
-                    "Follow the Hedge Witch hexagon beside it to combine Hexerei, Hexalia, Farmer's Delight, Goety, and ward gardening.",
+                    "Craft Salis Mundus to awaken Thaumaturge workstations and forge a Hexerei Mixing Cauldron for herbal brews. Follow the Thaumic Scholar branch on this page to join Thaumaturge research with Occultism spirits, Malum, EvilCraft, and Forbidden & Arcanus.",
+                    "Follow the Hedge Witch branch on this page to combine Hexerei, Hexalia, Farmer's Delight, Goety, and ward gardening.",
                 ],
             },
             {
@@ -258,7 +257,6 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_battlemage",
-        "group": "p_archmage",
         "title": "Battlemage",
         "icon": "vyx:emblem_battlemage",
         "links": [
@@ -399,6 +397,7 @@ TREES = [
             },
             {
                 "id": "bm_create_mana",
+                "hide": True,
                 "title": "Create Wizardry Mana Plumbing",
                 "subtitle": "Draw and pump liquid mana with Create Wizardry",
                 "x": 5.0,
@@ -418,8 +417,8 @@ TREES = [
                 "id": "bm_blaze_caster",
                 "title": "Blaze Caster & Channeler",
                 "subtitle": "Automate spellcasting and lightning fluids with Create contraptions",
-                "x": 7.5,
-                "y": 2.5,
+                "x": 10.0,
+                "y": 4.5,
                 "deps": ["bm_create_mana"],
                 "item": "create_wizardry:blaze_caster create_wizardry:channeler",
                 "icon": "create_wizardry:blaze_caster",
@@ -469,6 +468,7 @@ TREES = [
             },
             {
                 "id": "bm_cataclysm_tomes",
+                "hide": True,
                 "title": "Cataclysm Grimoires & Technomancy",
                 "subtitle": "Claim Ignis and Harbinger spellbook upgrades",
                 "x": 10.0,
@@ -565,7 +565,6 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_sourceweaver",
-        "group": "p_archmage",
         "title": "Source Weaver",
         "icon": "vyx:emblem_sourceweaver",
         "links": [
@@ -670,6 +669,7 @@ TREES = [
             },
             {
                 "id": "sw_drygmy_wixie",
+                "hide": True,
                 "title": "Drygmy, Wixie & Filtered Storage",
                 "subtitle": "Sort passive mob drops and autocrafts through Sophisticated Storage",
                 "x": 7.5,
@@ -763,7 +763,7 @@ TREES = [
                 "title": "Hallowed Ritual Brazier & Wilden Trial",
                 "subtitle": "Anchor Ars rituals with Malum Hallowed Gold and summon the Chimera",
                 "x": 10.0,
-                "y": 0.0,
+                "y": -2.5,
                 "deps": ["sw_turrets", "sw_drygmy_wixie"],
                 "item": "ars_nouveau:ritual_brazier malum:hallowed_gold_ingot*3",
                 "icon": "ars_nouveau:ritual_brazier",
@@ -778,10 +778,11 @@ TREES = [
             },
             {
                 "id": "sw_multicast_relics",
+                "hide": True,
                 "title": "Multicast Glyph & Archwood Feasts",
                 "subtitle": "Learn Reliquified Ars Multicast and bake Mendosteen Pie",
                 "x": 10.0,
-                "y": -2.5,
+                "y": 0.0,
                 "deps": ["sw_turrets", "sw_drygmy_wixie"],
                 "item": "reliquified_ars_nouveau:glyph_multicast arsdelight:mendosteen_pie",
                 "icon": "reliquified_ars_nouveau:glyph_multicast",
@@ -815,8 +816,8 @@ TREES = [
                 "id": "sw_hunt_wilden",
                 "title": "Slay the Wilden Chimera",
                 "subtitle": "Summon and defeat the Wilden Chimera at your Ritual Brazier",
-                "x": 12.5,
-                "y": 2.5,
+                "x": 10.0,
+                "y": -5.0,
                 "deps": ["sw_ritual_brazier"],
                 "item": {"type": "kill", "entity": "ars_nouveau:wilden_boss", "value": 1},
                 "icon": "ars_nouveau:wilden_tribute",
@@ -836,7 +837,6 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_thaumic",
-        "group": "p_archmage",
         "title": "Thaumic Scholar",
         "icon": "vyx:emblem_thaumic",
         "links": [
@@ -992,6 +992,7 @@ TREES = [
             },
             {
                 "id": "th_hephaestus",
+                "hide": True,
                 "title": "Hephaestus Forge & Goety Dark Altar",
                 "subtitle": "Run Forbidden & Arcanus and Goety rituals in one sanctum",
                 "x": 7.5,
@@ -1156,7 +1157,6 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_stargazer",
-        "group": "p_archmage",
         "title": "Stargazer",
         "icon": "vyx:emblem_stargazer",
         "links": [
@@ -1380,6 +1380,7 @@ TREES = [
             },
             {
                 "id": "sg_keystone",
+                "hide": True,
                 "title": "Celestial Circuit Keystone",
                 "subtitle": "Forge the Astral Sorcery and AE2 keystone",
                 "x": 12.5,
@@ -1418,8 +1419,8 @@ TREES = [
                 "id": "sg_visit_starlight",
                 "title": "Step Into Eternal Starlight",
                 "subtitle": "Cross the Starlight portal to study its skies",
-                "x": 5.0,
-                "y": -7.5,
+                "x": 3.0,
+                "y": -8.0,
                 "deps": ["sg_starlight_realm"],
                 "item": {"type": "dimension", "dimension": "eternal_starlight:starlight"},
                 "icon": "eternal_starlight:seeking_eye",
@@ -1435,8 +1436,8 @@ TREES = [
                 "id": "sg_visit_end",
                 "title": "Chart the Outer End",
                 "subtitle": "Enter the End to survey Nebulite and dark-sky ruins",
-                "x": 15.0,
-                "y": -2.5,
+                "x": 14.0,
+                "y": 2.5,
                 "deps": ["sg_starmetal_infuser"],
                 "item": {"type": "dimension", "dimension": "minecraft:the_end"},
                 "icon": "enderscape:nebulite",
@@ -1456,13 +1457,12 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_witch",
-        "group": "p_archmage",
         "title": "Hedge Witch",
         "icon": "vyx:emblem_witch",
         "links": [
-            {"to": "hexerei", "x": 0.0, "y": -2.5},
+            {"to": "hexerei", "x": -2.5, "y": -2.5},
             {"to": "vampirism", "x": 0.0, "y": -5.0},
-            {"to": "path_vampire", "x": 2.5, "y": -5.0},
+            {"to": "path_vampire", "x": -2.5, "y": -5.0},
             {"to": "hexalia", "x": 5.0, "y": -5.0},
             {"to": "path_necromancer", "x": 10.0, "y": -5.0},
             {"to": "tombstone_necromancy", "x": 12.5, "y": -5.0},
@@ -1576,6 +1576,7 @@ TREES = [
             },
             {
                 "id": "wi_drying_sage",
+                "hide": True,
                 "title": "Drying Racks & Sage Burning",
                 "subtitle": "Cure wild herbs and burn sage to protect your sanctuary",
                 "x": 5.0,
@@ -1663,10 +1664,11 @@ TREES = [
             },
             {
                 "id": "wi_goety_coven",
+                "hide": True,
                 "title": "Goety Witch's Cauldron & Rustic Bottles",
                 "subtitle": "Channel soul energy into Goety's custom multi-effect Witch's Brews",
                 "x": 10.0,
-                "y": 0.0,
+                "y": 4.5,
                 "deps": ["wi_hexalia_rituals", "wi_broom_flight"],
                 "item": "goety:witch_cauldron hexalia:rustic_bottle*2",
                 "icon": "goety:witch_cauldron",
@@ -1757,7 +1759,6 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_enchanter",
-        "group": "p_archmage",
         "title": "Grand Enchanter",
         "icon": "vyx:emblem_enchanter",
         "links": [

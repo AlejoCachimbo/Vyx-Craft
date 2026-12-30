@@ -1,4 +1,4 @@
-"""The 5 main paths, their 30 specialized paths, 24 subspecializations and the 12 keystones.
+"""The 5 Main Paths, their 30 Specializations, 24 Advanced Specializations and the 12 keystones.
 
 Slugs are permanent: quest ids, item ids (vyx:emblem_<slug>, vyx:crest_<slug>) and textures use them.
 """
@@ -65,7 +65,7 @@ KEYSTONES = {
     "keystone_beast": ("Beastheart", "Werewolves + Ice and Fire"),
 }
 
-# Subspecializations: each joins two specialized paths into one play style with its own page (hybrid_<slug>)
+# Advanced Specializations: each combines two Specializations from different Main Paths into one play style with its own page (hybrid_<slug>)
 # and a Crest (vyx:crest_<slug>). Attune to one Crest at a time for its bonus.
 # slug: (title, path a, path b, how it plays, always-on bonus, trait)
 HYBRIDS = {

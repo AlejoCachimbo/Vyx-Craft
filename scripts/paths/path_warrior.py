@@ -1,31 +1,19 @@
-"""Questbook PATH pages for the Warrior main path and its 6 specialized paths.
-
-Pages:
-  - main_warrior      (group: main)
-  - path_bladeforged  (group: p_warrior)
-  - path_ranger       (group: p_warrior)
-  - path_artillerist  (group: p_warrior)
-  - path_dragonlord   (group: p_warrior)
-  - path_relichunter  (group: p_warrior)
-  - path_slayer       (group: p_warrior)
-"""
+"""The Warrior trunk and its six Specialization branches."""
 
 TREES = [
-    # =========================================================================
-    # MAIN PATH: THE WARRIOR (12 Quests + 6 Path Links)
-    # =========================================================================
     {
         "slug": "main_warrior",
         "group": "main",
         "title": "The Warrior",
         "icon": "vyx:emblem_warrior",
-        "links": [
-            {"to": "path_bladeforged", "x": 3.0, "y": -6.0},
-            {"to": "path_ranger", "x": 6.0, "y": -6.0},
-            {"to": "path_artillerist", "x": 9.0, "y": -6.0},
-            {"to": "path_relichunter", "x": 6.0, "y": 6.0},
-            {"to": "path_dragonlord", "x": 9.0, "y": 6.0},
-            {"to": "path_slayer", "x": 12.0, "y": 6.0},
+        # Specialization, trunk prerequisite, branch origin (x, y).
+        "branches": [
+            ("ranger", "war_intro", -7, -21),
+            ("bladeforged", "war_martial", 15, -21),
+            ("artillerist", "war_martial", 38, -20),
+            ("slayer", "war_intro", -12, 19),
+            ("dragonlord", "war_arms", 10, 19),
+            ("relichunter", "war_curios", 36, 19),
         ],
         "quests": [
             {
@@ -44,6 +32,7 @@ TREES = [
                 "desc": [
                     "The Warrior path splits into six focused disciplines. Blade-Forged Knight suits front-line duelists who forge Silent Gear, Spartan polearms, L2 Weaponry, and Simply Swords. Ranger suits mobile scouts who combine longbows, heavy crossbows, quivers, coastal diving gear, and wildlife fieldcraft. Artillerist suits builders who bring muskets, Create Big Cannons, radar targeting, PneumaticCraft turrets, and Immersive Engineering firearms.",
                     "Dragonlord suits players who hunt, tame, and forge Ice and Fire dragons into Draconic Evolution endgame gear. Relic Hunter suits loot seekers who stack Relics, Artifacts, Sophisticated Backpacks, and socketed Jewelry across every Accessories slot. Boss Slayer suits arena fighters chasing all five boss tiers and the 15 optional Ascendants.",
+                    "Follow any of the six branches on this page. The Crest links at each branch’s end open Advanced Specializations. Combine two Specializations from different Main Paths to forge a Crest, then right-click it to attune.",
                 ],
             },
             {
@@ -77,7 +66,7 @@ TREES = [
                 "shape": "circle",
                 "desc": [
                     "Wrap sticks in leather or wool to make Spartan Handles and Poles. Use them to craft longbows, javelins, rapiers, and halberds that give you safe spacing against Tier 1 bosses.",
-                    "Follow the links above to dive into Blade-Forged Knight for melee mastery or Ranger for bows, crossbows, and wildlife tracking.",
+                    "Follow the branches on this page. Choose Blade-Forged Knight for melee mastery or Ranger for bows, crossbows, and wildlife tracking.",
                 ],
             },
             {
@@ -129,7 +118,7 @@ TREES = [
                 "shape": "square",
                 "desc": [
                     "Craft a Jeweler's Kit to forge stat-boosting rings and necklaces from mined gems, and collect Relic Experience Bottles to level up Relics you find in chests.",
-                    "In Vyx-Craft you can also brew six Relic Experience Bottles in a Create Mixer using a Tier 1 Catalyst and a Tier 1 boss trophy. Open the Relic Hunter link below to build a full Accessories set.",
+                    "In Vyx-Craft you can also brew six Relic Experience Bottles in a Create Mixer using a Tier 1 Catalyst and a Tier 1 boss trophy. Follow the Relic Hunter branch on this page to build a full Accessories set.",
                 ],
             },
             {
@@ -146,7 +135,7 @@ TREES = [
                 "shape": "hexagon",
                 "desc": [
                     "Slay a wild Fire, Ice, or Lightning dragon (Tier 3) or loot a desert skeleton to gather Dragon Bones. Dragonbone weapons and bows outclass vanilla diamond and feed directly into Vyx-Craft cross-mod recipes.",
-                    "Dragonbone is required for Simply Bows Reinforced Bow-Frames, Chaos Rune Etchings, Draconic Basic Fusion Injectors, Create superheated Dragonsteel, and Apotheosis Sigils of Enhancement.",
+                    "Follow the Dragonlord branch on this page for taming and dragonsteel. Dragonbone is required for Simply Bows Reinforced Bow-Frames, Chaos Rune Etchings, Draconic Basic Fusion Injectors, Create superheated Dragonsteel, and Apotheosis Sigils of Enhancement.",
                 ],
             },
             {
@@ -163,7 +152,7 @@ TREES = [
                 "shape": "square",
                 "desc": [
                     "Craft a Musket for high-impact single shots while mobile, and build a Cannon Mount powered by Create rotation for fixed emplacement firepower.",
-                    "Follow the Artillerist link above to cast cannon barrels, wire Create Radar and ComputerCraft targeting, deploy PneumaticCraft turrets, and craft the Ballistic Core keystone.",
+                    "Follow the Artillerist branch on this page to cast cannon barrels, wire Create Radar and ComputerCraft targeting, deploy PneumaticCraft turrets, and craft the Ballistic Core keystone.",
                 ],
             },
             {
@@ -206,7 +195,7 @@ TREES = [
                 "title": "Eyes of the Arena",
                 "subtitle": "Craft an Eye of Flame and a Tier 3 Catalyst for endgame hunts",
                 "x": 12.0,
-                "y": 3.0,
+                "y": 0.0,
                 "deps": ["war_dragonbone"],
                 "item": "cataclysm:flame_eye vyx:tier_3_catalyst",
                 "icon": "cataclysm:flame_eye",
@@ -215,7 +204,7 @@ TREES = [
                 "shape": "square",
                 "desc": [
                     "Craft Cataclysm locator eyes like the Eye of Flame to track down major boss arenas, and keep Tier Catalysts stocked for summoning Ascendant Sigils.",
-                    "Open the Boss Slayer link below to climb all five boss tiers and challenge VYX, the Convergence.",
+                    "Follow the Boss Slayer branch on this page to climb all five boss tiers and challenge VYX, the Convergence.",
                 ],
             },
             {
@@ -264,7 +253,6 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_bladeforged",
-        "group": "p_warrior",
         "title": "Blade-Forged Knight",
         "icon": "vyx:emblem_bladeforged",
         "links": [
@@ -583,7 +571,6 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_ranger",
-        "group": "p_warrior",
         "title": "Ranger",
         "icon": "vyx:emblem_ranger",
         "links": [
@@ -882,7 +869,6 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_artillerist",
-        "group": "p_warrior",
         "title": "Artillerist",
         "icon": "vyx:emblem_artillerist",
         "links": [
@@ -1051,6 +1037,7 @@ TREES = [
             },
             {
                 "id": "art_ie_revolver",
+                "hide": True,
                 "title": "Revolver & AP Cartridges",
                 "subtitle": "Assemble an Immersive Engineering Revolver and Armor-Piercing rounds",
                 "x": 9.0,
@@ -1103,6 +1090,7 @@ TREES = [
             },
             {
                 "id": "art_cbc_at",
+                "hide": True,
                 "title": "APDS Rounds & Fire Controller",
                 "subtitle": "Pair CBC Advanced Technology APDS rounds with a Radar Fire Controller",
                 "x": 12.0,
@@ -1198,7 +1186,6 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_dragonlord",
-        "group": "p_warrior",
         "title": "Dragonlord",
         "icon": "vyx:emblem_dragonlord",
         "links": [
@@ -1517,7 +1504,6 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_relichunter",
-        "group": "p_warrior",
         "title": "Relic Hunter",
         "icon": "vyx:emblem_relichunter",
         "links": [
@@ -1527,7 +1513,7 @@ TREES = [
             {"to": "apotheosis_mastery", "x": 3.0, "y": 6.0},
             {"to": "path_enchanter", "x": 6.0, "y": -6.0},
             {"to": "ars_nouveau", "x": 9.0, "y": -6.0},
-            {"to": "path_slayer", "x": 9.0, "y": 6.0},
+            {"to": "path_slayer", "x": 9.0, "y": 9.0},
             {"to": "path_realmwalker", "x": 15.0, "y": 6.0},
         ],
         "quests": [
@@ -1619,6 +1605,7 @@ TREES = [
             },
             {
                 "id": "rh_field_pack",
+                "hide": True,
                 "title": "Field Anvil & Gem Cutting",
                 "subtitle": "Install a Backpack Anvil Upgrade and build an Apotheosis Gem Cutting Table",
                 "x": 6.0,
@@ -1636,6 +1623,7 @@ TREES = [
             },
             {
                 "id": "rh_ars_relic",
+                "hide": True,
                 "title": "Reliquified Ars Emblems",
                 "subtitle": "Level a Reliquified Ars Nouveau Emblem of Assault with Relic XP",
                 "x": 9.0,
@@ -1704,6 +1692,7 @@ TREES = [
             },
             {
                 "id": "rh_netherite_jewel",
+                "hide": True,
                 "title": "Netherite-Forged Jewelry",
                 "subtitle": "Upgrade Ruby and Citrine jewelry to Netherite tiers",
                 "x": 12.0,
@@ -1817,13 +1806,12 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_slayer",
-        "group": "p_warrior",
         "title": "Boss Slayer",
         "icon": "vyx:emblem_slayer",
         "links": [
             {"to": "wild_hunts", "x": 0.0, "y": -3.0},
             {"to": "ascendants", "x": 0.0, "y": 3.0},
-            {"to": "path_divine", "x": 3.0, "y": -6.0},
+            {"to": "path_divine", "x": -3.0, "y": -6.0},
             {"to": "divinerpg", "x": 3.0, "y": 6.0},
             {"to": "path_relichunter", "x": 6.0, "y": 6.0},
             {"to": "combat_mastery", "x": 9.0, "y": -3.0},

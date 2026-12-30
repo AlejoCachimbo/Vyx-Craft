@@ -1,16 +1,16 @@
 # Vyx-Craft Playstyles: How to Pick a Path
 
-Vyx-Craft does not lock you into a class. The shared questbook has **5 main paths**, **30 specialized paths**, and **24 subspecializations**. You can follow several paths at once, switch at any time, and team up on different specialties in one party.
+Open any of the **5 Main Paths** to see its **6 Specializations** as connected branches on the same quest tree. You can follow several branches at once, switch freely or split the work with your party. Open **Crossroads** for shared projects and the mod pages for step-by-step guides.
 
-For the full tables of every specialized path, subspecialization, Crest, and Keystone, see **[Paths](PATHS.md)**. For realm gates and tier milestones, see **[Progression](PROGRESSION.md)** and the **[Playbook](VYX_CRAFT_PLAYBOOK.md)**.
+To win **Champions of Vyx-Craft**, complete the [15 Main Story Boss contracts across Tiers 1–5](PROGRESSION.md#main-story-bosses) and **The Chaos Guardian**. The Hunt Board’s **27 Optional Bosses** include The Ender Keeper and Lady Luna. Hunt them for specific endgame unlocks and Specializations, or clear all 42 contracts for the optional **Master Hunter** badge.
 
 ---
 
 ## How Paths, Emblems, Crests, and Keystones Work
 
-- **Main paths (5):** Broad pillars in the questbook — **The Engineer**, **The Archmage**, **The Occultist**, **The Warrior**, and **The Voyager**. Finishing one awards its main Emblem (`vyx:emblem_engineer`, `vyx:emblem_archmage`, `vyx:emblem_occultist`, `vyx:emblem_warrior`, `vyx:emblem_voyager`).
-- **Specialized paths (30):** Six focuses under each main path. Each focuses on a tight set of mods and awards its own Emblem (`vyx:emblem_<slug>`).
-- **Subspecializations and Crests (24):** Each joins two specialized paths into one hybrid playstyle. Craft its **Crest** (`vyx:crest_<slug>`) from items across both paths plus `vyx:tier_3_catalyst`, then right-click to attune. You can keep **one Crest active at a time** (with a 60-second cooldown when switching; right-click again to remove). Every Crest gives always-on stats, a unique trait, and `+15%` Elemental Resonance damage with its favored school.
+- **Main Paths (5):** Broad pillars in the questbook — **The Engineer**, **The Archmage**, **The Occultist**, **The Warrior**, and **The Voyager**. Finishing one awards its main Emblem (`vyx:emblem_engineer`, `vyx:emblem_archmage`, `vyx:emblem_occultist`, `vyx:emblem_warrior`, `vyx:emblem_voyager`).
+- **Specializations (30):** Each branch covers a related set of mods and awards its own Emblem (`vyx:emblem_<slug>`).
+- **Advanced Specializations (24):** Combine two Specializations from different Main Paths. For example, **Network Architect** (Engineer) and **Source Weaver** (Archmage) lead to **Technomancer**. Craft its **Crest** (`vyx:crest_<slug>`) from items across both paths plus `vyx:tier_3_catalyst`, then right-click to attune. You can keep **one Crest active at a time** (with a 60-second cooldown when switching; right-click again to remove). Every Crest gives always-on stats, a unique trait, and `+15%` Elemental Resonance damage with its favored school.
 - **Keystones (12):** Cross-mod crafting bridges (`vyx:keystone_*`) needed for late upgrades across paired mods. If you skip one side of a pairing, craft the Keystone from Tier 4 boss materials instead (four `#vyx:tier_4_catalyst`, one `#vyx:boss_t4`, a Nether Star, and a vanilla item).
 - **Tier Catalysts:** Every realm gate accepts `#vyx:tier_1_catalyst` through `#vyx:tier_5_catalyst`, satisfied either by dropped/crafted catalysts (`vyx:tier_1_catalyst` through `vyx:tier_5_catalyst`) or by domain milestones from any path.
 
@@ -80,6 +80,6 @@ Start with **Stellaris**, **Ad Astra**, **Create Aeronautics**, **Immersive Airc
 
 ## Next Steps
 
-- See **[Paths](PATHS.md)** for the complete list of all 30 specialized paths, all 24 subspecializations with exact Crest stats, and all 12 Keystones.
+- See **[Paths](PATHS.md)** for the complete list of all 30 Specializations, all 24 Advanced Specializations with exact Crest stats, and all 12 Keystones.
 - See **[Progression](PROGRESSION.md)** for how the five paths move through Tiers 1–5 and unlock every dimension.
 - Open the questbook (`J`) and check **Welcome to Vyx-Craft** to view the paths in game.

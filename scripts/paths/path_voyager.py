@@ -1,21 +1,19 @@
-"""Questbook PATH pages for The Voyager (main_voyager + 6 specialized paths)."""
+"""The Voyager trunk and its six Specialization branches."""
 
 TREES = [
-    # =========================================================================
-    # 1. MAIN PATH: THE VOYAGER (12 Quests, 6 Links to Specialized Paths)
-    # =========================================================================
     {
         "slug": "main_voyager",
         "group": "main",
         "title": "The Voyager",
         "icon": "vyx:emblem_voyager",
-        "links": [
-            {"to": "path_skycaptain", "x": 5.5, "y": -6.0},
-            {"to": "path_starpath", "x": 8.5, "y": -6.0},
-            {"to": "path_realmwalker", "x": 5.5, "y": 2.5},
-            {"to": "path_divine", "x": 8.5, "y": 2.5},
-            {"to": "path_chef", "x": 5.5, "y": 8.0},
-            {"to": "path_governor", "x": 8.5, "y": 8.0},
+        # Specialization, trunk prerequisite, branch origin (x, y).
+        "branches": [
+            ("starpath", "voy_start", -18, -19),
+            ("realmwalker", "voy_waystone", 12, -19),
+            ("skycaptain", "voy_flight", 36, -19),
+            ("governor", "voy_start", -11, 19),
+            ("divine", "voy_waystone", 14, 19),
+            ("chef", "voy_hearth", 36, 19),
         ],
         "quests": [
             {
@@ -33,6 +31,7 @@ TREES = [
                 "desc": [
                     "The Voyager covers travel, exploration, colonies and kitchens. Pick one specialization or mix all six: Star Path Astronaut suits spacefarers moving from Astral Sorcery and Eternal Starlight through Stellaris to Ad Astra's Glacio; Sky Captain suits builders of Immersive Aircraft, Create Aeronautics airships, ships and submarines.",
                     "Realm Walker suits explorers clearing Twilight Forest, Aether, Undergarden, the Otherside and Enderscape; Divine Champion suits fighters pushing DivineRPG portals alongside Draconic Evolution; Colony Governor suits town builders running MineColonies and Bountiful boards; Grand Chef suits cooks feeding the party with multi-mod feasts.",
+                    "Follow any of the six branches on this page. The Crest links at each branch’s end open Advanced Specializations. Combine two Specializations from different Main Paths to forge a Crest, then right-click it to attune.",
                 ],
             },
             {
@@ -57,7 +56,7 @@ TREES = [
                 "id": "voy_warp",
                 "title": "Portable Return Flight",
                 "subtitle": "Carry a Warp Stone for safe retreats from expeditions",
-                "x": 2.5,
+                "x": 0.0,
                 "y": 3.0,
                 "deps": ["voy_waystone"],
                 "item": "waystones:warp_stone",
@@ -74,9 +73,9 @@ TREES = [
             {
                 "id": "voy_flight",
                 "title": "Take to the Skies",
-                "subtitle": "Build an Airship to open the Sky Captain branch",
-                "x": 5.5,
-                "y": -3.5,
+                "subtitle": "Build an Airship for the Sky Captain branch",
+                "x": 9.0,
+                "y": -5.0,
                 "deps": ["voy_waystone"],
                 "item": "immersive_aircraft:airship",
                 "icon": "immersive_aircraft:airship",
@@ -85,15 +84,15 @@ TREES = [
                 "shape": "hexagon",
                 "desc": [
                     "Assemble an Immersive Aircraft Airship from Hulls, Sails, an Engine and a Propeller. Fuel it with coal or blaze rods to cross oceans and mountain ranges early.",
-                    "Open the Sky Captain hexagon above this quest to expand into biplanes, warships, Create Aeronautics physics ships, submarines and deck cannons.",
+                    "Follow the Sky Captain branch on this page to expand into biplanes, warships, Create Aeronautics physics ships, submarines and deck cannons.",
                 ],
             },
             {
                 "id": "voy_cosmos",
                 "title": "Orbital Ambition",
-                "subtitle": "Build a Rocket Station to open the Star Path branch",
-                "x": 8.5,
-                "y": -3.5,
+                "subtitle": "Build a Rocket Station for the Star Path branch",
+                "x": 12.0,
+                "y": -5.0,
                 "deps": ["voy_flight"],
                 "item": "stellaris:rocket_station",
                 "icon": "stellaris:rocket_station",
@@ -102,13 +101,13 @@ TREES = [
                 "shape": "hexagon",
                 "desc": [
                     "Craft the Stellaris Rocket Station from Steel, Astral Sorcery Starmetal and Resonating Gem, a Tier 4 Catalyst, two Tier 4 realm materials, a Tier 4 boss trophy and a Crafting Table.",
-                    "Follow the Star Path Astronaut hexagon above to trace the single cosmic journey from Astral Sorcery and Eternal Starlight through Stellaris planets to Ad Astra's Glacio.",
+                    "Follow the Star Path Astronaut branch on this page to trace the single cosmic journey from Astral Sorcery and Eternal Starlight through Stellaris planets to Ad Astra's Glacio.",
                 ],
             },
             {
                 "id": "voy_realms",
                 "title": "Step Beyond the Overworld",
-                "subtitle": "Forge a Twilight Key to open the Realm Walker branch",
+                "subtitle": "Forge a Twilight Key for the Realm Walker branch",
                 "x": 5.5,
                 "y": 0.0,
                 "deps": ["voy_waystone"],
@@ -119,13 +118,13 @@ TREES = [
                 "shape": "hexagon",
                 "desc": [
                     "Combine a Tier 1 boss trophy, a Tier 1 Catalyst, a Diamond and two Ender Pearls into a Twilight Key, then drop it into a 2x2 water pool ringed with flowers.",
-                    "Open the Realm Walker hexagon below to chart Twilight Forest, the Aether, the Undergarden, the Otherside and Enderscape, whose metals feed every other path.",
+                    "Follow the Realm Walker branch on this page to chart Twilight Forest, the Aether, the Undergarden, the Otherside and Enderscape, whose metals feed every other path.",
                 ],
             },
             {
                 "id": "voy_divine",
                 "title": "The Twin Gates",
-                "subtitle": "Craft a Mysterious Clock to summon the Ancient Entity and open the Divine Champion branch",
+                "subtitle": "Craft a Mysterious Clock to summon the Ancient Entity and follow the Divine Champion branch",
                 "x": 8.5,
                 "y": 0.0,
                 "deps": ["voy_realms"],
@@ -136,14 +135,14 @@ TREES = [
                 "shape": "hexagon",
                 "desc": [
                     "Gather Hellstone and Corrupted Stones in DivineRPG to craft a Mysterious Clock. Use it in open ground well away from your base: it summons the Ancient Entity boss (Tier 2), not a portal.",
-                    "Defeat the Ancient Entity for Divine Shards to build a Divine Rock portal frame and craft a Divine Stone (gated behind Tier 2 materials in EMI). Drop a Divine Stone into fire to create Divine Flame and enter Eden, then open the Divine Champion hexagon below.",
+                    "Defeat the Ancient Entity for Divine Shards to build a Divine Rock portal frame and craft a Divine Stone (gated behind Tier 2 materials in EMI). Drop a Divine Stone into fire to create Divine Flame and enter Eden, then continue along the Divine Champion branch on this page.",
                 ],
             },
             {
                 "id": "voy_hearth",
                 "title": "Field Kitchen",
-                "subtitle": "Set up a Cooking Pot to open the Grand Chef branch",
-                "x": 5.5,
+                "subtitle": "Set up a Cooking Pot for the Grand Chef branch",
+                "x": 8.5,
                 "y": 5.5,
                 "deps": ["voy_waystone"],
                 "item": "farmersdelight:cooking_pot",
@@ -153,15 +152,15 @@ TREES = [
                 "shape": "hexagon",
                 "desc": [
                     "Place a Farmer's Delight Cooking Pot over a Stove or campfire to turn crops and mob drops into meals that grant Comfort and Nourishment.",
-                    "Open the Grand Chef hexagon below to automate prep with Create Central Kitchen and Slice & Dice, and cook realm feasts from Twilight Forest, Ars Nouveau, the Aether and beyond.",
+                    "Follow the Grand Chef branch on this page to automate prep with Create Central Kitchen and Slice & Dice, and cook realm feasts from Twilight Forest, Ars Nouveau, the Aether and beyond.",
                 ],
             },
             {
                 "id": "voy_colony",
                 "title": "Raise a Settlement",
-                "subtitle": "Place a Town Hall to open the Colony Governor branch",
-                "x": 8.5,
-                "y": 5.5,
+                "subtitle": "Place a Town Hall for the Colony Governor branch",
+                "x": 11.0,
+                "y": 3.0,
                 "deps": ["voy_hearth"],
                 "item": "minecolonies:blockhuttownhall",
                 "icon": "minecolonies:blockhuttownhall",
@@ -170,15 +169,15 @@ TREES = [
                 "shape": "hexagon",
                 "desc": [
                     "Deploy a Supply Camp to receive your Build Tool and Town Hall block, then claim a town site with room for builders, warehouses and guard towers.",
-                    "Open the Colony Governor hexagon below to connect MineColonies with Bountiful contracts, Create freight lines, guard armories and Ancient Tome crafting.",
+                    "Follow the Colony Governor branch on this page to connect MineColonies with Bountiful contracts, Create freight lines, guard armories and Ancient Tome crafting.",
                 ],
             },
             {
                 "id": "voy_frontier_exchange",
                 "title": "Realms to Orbit",
                 "subtitle": "See how Realm Walker, Star Path and Divine Champion feed each other",
-                "x": 11.5,
-                "y": -3.5,
+                "x": 13.0,
+                "y": -2.0,
                 "deps": ["voy_cosmos", "voy_divine"],
                 "min": 1,
                 "item": "twilightforest:fiery_ingot*2 aether:enchanted_gravitite*2 astralsorcery:starmetal_ingot*2",
@@ -195,7 +194,7 @@ TREES = [
                 "id": "voy_supply_web",
                 "title": "Colony, Kitchen and Fleet",
                 "subtitle": "See how Grand Chef, Colony Governor and Sky Captain trade",
-                "x": 11.5,
+                "x": 14.0,
                 "y": 5.5,
                 "deps": ["voy_hearth", "voy_colony"],
                 "min": 1,
@@ -213,7 +212,7 @@ TREES = [
                 "id": "voy_capstone",
                 "title": "Master of Sky and Shore",
                 "subtitle": "Unite Starlight metal, colony scholarship and party feasts",
-                "x": 14.0,
+                "x": 17.0,
                 "y": 0.0,
                 "deps": ["voy_frontier_exchange", "voy_supply_web", "voy_cosmos", "voy_divine", "voy_colony"],
                 "min": 2,
@@ -231,7 +230,7 @@ TREES = [
                 "id": "voy_legend",
                 "title": "Legend of the Voyager",
                 "subtitle": "Optional Tier 5 trial • Bring back Desh from the Moon and Ostrum from Mars",
-                "x": 16.5,
+                "x": 20.0,
                 "y": 0.0,
                 "deps": ["voy_capstone"],
                 "item": "stellaris:desh_ingot*4 ad_astra:ostrum_ingot*2",
@@ -255,7 +254,6 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_starpath",
-        "group": "p_voyager",
         "title": "Star Path Astronaut",
         "icon": "vyx:emblem_starpath",
         "links": [
@@ -307,8 +305,8 @@ TREES = [
                 "id": "sp_attunement",
                 "title": "Constellations & Starlight AE2",
                 "subtitle": "Attune a Celestial Crystal and press an Aberrant Processor",
-                "x": 5.0,
-                "y": -2.5,
+                "x": 6.5,
+                "y": -3.5,
                 "deps": ["sp_starmetal"],
                 "item": "astralsorcery:attunement_altar astralsorcery:celestial_crystal appliedas:astral_processor",
                 "icon": "astralsorcery:celestial_crystal",
@@ -478,8 +476,8 @@ TREES = [
                 "id": "sp_adastra_tier3_4",
                 "title": "Ostrum, Calorite & Energizer",
                 "subtitle": "Build an Energizer with Stellaris Heavy Metal and mine Calorite",
-                "x": 20.0,
-                "y": 2.0,
+                "x": 19.5,
+                "y": 1.0,
                 "deps": ["sp_adastra_tier1_2"],
                 "item": "ad_astra:ostrum_ingot*4 ad_astra:calorite_ingot*4 ad_astra:energizer stellaris:heavy_metal_ingot*2",
                 "icon": "ad_astra:calorite_ingot",
@@ -496,7 +494,7 @@ TREES = [
                 "title": "Starbound Alloy",
                 "subtitle": "Unite Astral Sorcery, Stellaris, Ad Astra and AppliedAS",
                 "x": 20.0,
-                "y": -2.0,
+                "y": -3.5,
                 "deps": ["sp_attunement", "sp_stellaris_inner_outer", "sp_adastra_tier3_4"],
                 "item": "vyx:keystone_starbound appliedas:lumen_cell_housing stellaris:heavy_metal_ingot*4",
                 "icon": "vyx:keystone_starbound",
@@ -546,8 +544,8 @@ TREES = [
                 "id": "sp_visit_adastra_moon",
                 "title": "Ad Astra Lunar Landing",
                 "subtitle": "Set foot on the Ad Astra Moon to open your deep-space fleet",
-                "x": 20.0,
-                "y": 4.5,
+                "x": 17.5,
+                "y": 6.5,
                 "deps": ["sp_adastra_workbench"],
                 "item": {"type": "dimension", "dimension": "ad_astra:moon"},
                 "icon": "ad_astra:tier_1_rocket",
@@ -570,7 +568,6 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_skycaptain",
-        "group": "p_voyager",
         "title": "Sky Captain",
         "icon": "vyx:emblem_skycaptain",
         "links": [
@@ -641,8 +638,8 @@ TREES = [
                 "id": "sc_warship",
                 "title": "Warship & Ground Rig",
                 "subtitle": "Pair an armed Warship with an Immersive Machinery Tunnel Digger",
-                "x": 7.5,
-                "y": -2.5,
+                "x": 10.0,
+                "y": -4.0,
                 "deps": ["sc_retrofit"],
                 "item": "immersive_aircraft:warship immersive_machinery:tunnel_digger",
                 "icon": "immersive_aircraft:warship",
@@ -872,14 +869,13 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_realmwalker",
-        "group": "p_voyager",
         "title": "Realm Walker",
         "icon": "vyx:emblem_realmwalker",
         "links": [
             {"to": "realms_t2", "x": 0.0, "y": -2.5},
             {"to": "path_chef", "x": 5.0, "y": 5.0},
             {"to": "realms_t3", "x": 7.5, "y": -5.0},
-            {"to": "path_starpath", "x": 10.0, "y": 0.0},
+            {"to": "path_starpath", "x": 14.5, "y": -2.0},
             {"to": "realms_t4", "x": 7.5, "y": 5.0},
             {"to": "path_relichunter", "x": 12.5, "y": 5.0},
         ],
@@ -1168,7 +1164,6 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_divine",
-        "group": "p_voyager",
         "title": "Divine Champion",
         "icon": "vyx:emblem_divine",
         "links": [
@@ -1177,7 +1172,7 @@ TREES = [
             {"to": "apotheosis_mastery", "x": 0.0, "y": 5.0},
             {"to": "silent_gear_forging", "x": 2.5, "y": -5.0},
             {"to": "fusion", "x": 2.5, "y": 5.0},
-            {"to": "path_dragonlord", "x": 5.0, "y": 2.5},
+            {"to": "path_dragonlord", "x": 7.5, "y": 5.0},
             {"to": "irons_spellbooks", "x": 5.0, "y": 5.0},
             {"to": "path_slayer", "x": 10.0, "y": 5.0},
         ],
@@ -1466,7 +1461,6 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_governor",
-        "group": "p_voyager",
         "title": "Colony Governor",
         "icon": "vyx:emblem_governor",
         "links": [
@@ -1737,7 +1731,6 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_chef",
-        "group": "p_voyager",
         "title": "Grand Chef",
         "icon": "vyx:emblem_chef",
         "links": [

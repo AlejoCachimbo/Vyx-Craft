@@ -1,0 +1,75 @@
+{
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "metal",
+      "advanced"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "c:ingots/pulsating_alloy"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FF61E6A3",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "translate": "material.vyx.pulsating_alloy"
+    },
+    "name_prefix": ""
+  },
+  "properties": {
+    "silentgear:main": {
+      "armor": 17,
+      "armor/boots": 3,
+      "armor/chestplate": 6,
+      "armor/helmet": 3,
+      "armor/leggings": 5,
+      "armor_durability": 26,
+      "magic_armor": 9,
+      "armor_toughness": 2,
+      "attack_damage": 3.5,
+      "attack_speed": 0.0,
+      "charging_value": 0.9,
+      "draw_speed": 0.0,
+      "durability": 870,
+      "enchantment_value": 18,
+      "harvest_speed": 10.0,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "silentgear:incorrect_for_diamond_tools",
+        "level_hint": "3",
+        "name": "diamond"
+      },
+      "magic_damage": 3,
+      "projectile_accuracy": 1.1,
+      "projectile_speed": 1.0,
+      "ranged_damage": 1.75,
+      "rarity": 43,
+      "traits": [
+        {
+          "conditions": [
+            {"type": "silentgear:material_ratio", "ratio": 0.5}
+          ],
+          "level": 2,
+          "trait": "silentgear:magnetic"
+        },
+        {
+          "conditions": [
+            {"type": "silentgear:material_ratio", "ratio": 0.5}
+          ],
+          "level": 1,
+          "trait": "silentgear:synergistic"
+        }
+      ]
+    },
+    "silentgear:rod": {
+      "traits": [
+        {"conditions": [], "level": 1, "trait": "silentgear:magnetic"}
+      ],
+      "harvest_speed": {"operation": "ADD", "value": 1}
+    }
+  }
+}

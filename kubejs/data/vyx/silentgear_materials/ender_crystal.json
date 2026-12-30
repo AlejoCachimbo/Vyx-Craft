@@ -1,0 +1,88 @@
+{
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "gem",
+      "advanced"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "c:gems/ender_crystal"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FF5AFFCA",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "translate": "material.vyx.ender_crystal"
+    },
+    "name_prefix": ""
+  },
+  "properties": {
+    "silentgear:main": {
+      "armor": 19,
+      "armor/boots": 3,
+      "armor/chestplate": 7,
+      "armor/helmet": 3,
+      "armor/leggings": 6,
+      "armor_durability": 37,
+      "magic_armor": 14,
+      "armor_toughness": 5,
+      "attack_damage": 5.0,
+      "attack_speed": 0.0,
+      "charging_value": 1.2,
+      "draw_speed": 0.0,
+      "durability": 1510,
+      "enchantment_value": 22,
+      "harvest_speed": 13.0,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "minecraft:incorrect_for_netherite_tool",
+        "level_hint": "4",
+        "name": "netherite"
+      },
+      "magic_damage": 6,
+      "projectile_accuracy": 1.2,
+      "projectile_speed": 1.0,
+      "ranged_damage": 2.5,
+      "rarity": 66,
+      "traits": [
+        {
+          "conditions": [
+            {"type": "silentgear:material_ratio", "ratio": 0.5}
+          ],
+          "level": 2,
+          "trait": "silentgear:ancient"
+        },
+        {
+          "conditions": [
+            {"type": "silentgear:material_ratio", "ratio": 0.5}
+          ],
+          "level": 2,
+          "trait": "silentgear:magnetic"
+        }
+      ]
+    },
+    "silentgear:setting": {
+      "traits": [
+        {"conditions": [], "level": 2, "trait": "silentgear:reach"}
+      ]
+    },
+    "silentgear:tip": {
+      "armor_durability": {"operation": "ADD", "value": 7},
+      "durability": {"operation": "ADD", "value": 215},
+      "harvest_speed": {"operation": "ADD", "value": 2},
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "minecraft:incorrect_for_netherite_tool",
+        "level_hint": "4",
+        "name": "netherite"
+      },
+      "traits": [
+        {"conditions": [], "level": 2, "trait": "silentgear:magnetic"}
+      ],
+      "magic_damage": {"operation": "ADD", "value": 1}
+    }
+  }
+}

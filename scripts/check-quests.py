@@ -25,6 +25,8 @@ else:
     print(f"WARNING: Entity catalog not found at {ENTITY_CATALOG_PATH} — entity ID checks are SKIPPED!", file=sys.stderr)
 
 g = runpy.run_path(str(Path(__file__).with_name("generate-quests.py")))
+from paths.registry import MAIN_PATHS, SPECIAL, KEYSTONES, HYBRIDS
+
 chapters, lang, chapter_groups = g["build"]()
 chapter, board, *guides = chapters
 quests = [q for c in chapters for q in c["quests"]]
@@ -103,50 +105,186 @@ def campaign(key):
     return g["uid"]("quest:00_main_campaign:" + key)
 
 
-victory = campaign("victory")
-master = campaign("master_hunter")
-contracts = set(by_id[master]["dependencies"])
-assert len(contracts) == 36
-assert contracts == {q["id"] for q in board["quests"][1:-1]}
-assert {by_id[q]["tasks"][0]["entity"] for q in contracts
-        if by_id[q]["tasks"][0]["type"] == "kill"} == {"minecraft:warden", "minecraft:ender_dragon"}
-assert "min_required_dependencies" not in by_id[victory]
-assert set(by_id[victory]["dependencies"]) == {master, campaign("t5_chaos")}
-skip_guides = {q["id"] for c in guides for q in c["quests"]}
-skip_story = {q["id"] for q in chapter["quests"]} - {home, victory}
-# Victory requires BOTH all 36 bosses (master_hunter) AND the Chaos Guardian (t5_chaos).
-assert victory not in reachable(skip_story | skip_guides)
-assert victory not in reachable({campaign("t5_chaos")})
-assert victory not in reachable({master})
-for missing in contracts:
-    assert victory not in reachable({missing})
+def hunt_id(key):
+    section = "00_boss_bounties_revised" if key in {"b_yeti", "b_eots", "b_ender_guardian"} else "00_boss_bounties"
+    return g["uid"](f"quest:{section}:{key}")
 
-# No specific first realm, End eye, or playstyle should be mandatory for the finale.
+
+def targets(page):
+    return {link["linked_quest"] for link in page["quest_links"]}
+
+
+victory, chaos, master = map(campaign, ("victory", "t5_chaos", "master_hunter"))
+champion = hunt_id("story_champion")
+expected_story = (
+    ("wroughtnaut", "void_blossom", "ur_ghast"),
+    ("valkyrie_queen", "vizier", "ancient_entity"),
+    ("wither", "fire_dragon", "apostle"),
+    ("warden", "dragon", "harbinger", "twilight_demon"),
+    ("ignis", "ender_guardian"),
+)
+story = [hunt_id("b_" + boss) for tier in expected_story for boss in tier]
+contracts = {hunt_id(key) for key in g["BOUNTIES"]}
+optional = contracts - set(story)
+assert len(contracts) == 42 and len(story) == 15 and len(optional) == 27
+assert {q["id"] for q in board["quests"]} == {hunt_id("intro"), champion, master, *contracts}
+assert champion in targets(chapter) and victory in targets(board)
+assert by_id[champion]["dependencies"] == story
+assert set(by_id[master]["dependencies"]) == contracts
+assert set(by_id[victory]["dependencies"]) == {champion, chaos}
+assert by_id[chaos]["tasks"][0]["item"]["id"] == "draconicevolution:chaos_shard"
+assert by_id[champion]["shape"] == "hexagon" and by_id[champion]["size"] == 1.5
+assert by_id[champion]["hide_dependency_lines"]
+for milestone in (master, champion, victory):
+    assert "min_required_dependencies" not in by_id[milestone]
+    assert by_id[milestone]["tasks"][0]["type"] == "checkmark"
+for tier, names in enumerate(expected_story, 1):
+    for name in names:
+        key = hunt_id("b_" + name)
+        assert by_id[key]["shape"] == "rsquare" and by_id[key]["y"] < by_id[champion]["y"]
+        assert lang[f"quest.{key}.quest_subtitle"].startswith(f"Story Boss {story.index(key)+1}/15 • T{tier} •")
+for key in optional:
+    assert by_id[key]["shape"] == "diamond" and by_id[key]["y"] > by_id[champion]["y"]
+    assert lang[f"quest.{key}.quest_subtitle"].startswith("Optional Hunt •")
+assert {by_id[q]["tasks"][0]["entity"] for q in contracts if by_id[q]["tasks"][0]["type"] == "kill"} == {
+    "minecraft:warden", "minecraft:ender_dragon", "goety:vizier", "goety:apostle", "goety:ender_keeper",
+    "divinerpg:ancient_entity", "divinerpg:twilight_demon", "divinerpg:lady_luna",
+}
+for key in contracts:
+    assert by_id[key]["dependencies"] == [hunt_id("intro")]
+    task, = by_id[key]["tasks"]
+    if task["type"] == "kill":
+        assert task["value"] == 1
+        mod = task["entity"].split(":")[0]
+        if mod in {"goety", "divinerpg"}:
+            guide = next(c for c in guides if c["filename"] == "guide_" + mod)
+            assert any(q["icon"] == by_id[key]["icon"] and q["tasks"][0].get("entity") == task["entity"]
+                       for q in guide["quests"]), task
+    assert len(lang[f"quest.{key}.quest_desc"]) == 2
+    done = reachable({key})
+    assert master not in done
+    assert (victory in done) == (key in optional)
+for key in (chaos, champion):
+    assert victory not in reachable({key})
+skip_guides = {q["id"] for c in guides for q in c["quests"]}
+# Even the narrowest valid campaign route works without any optional hunt or guide.
 for pair in combinations(["t1_tf_dim", "t2_nether", "t2_aether"], 2):
     for realm in ("t4_end", "t4_otherside"):
         for final in ("t5_mars", "t5_draconic"):
-            assert victory in reachable(skip_guides | {campaign(k) for k in (*pair, realm, final)})
+            assert victory in reachable(skip_guides | optional | {master} | {campaign(k) for k in (*pair, realm, final)})
 assert not any(t.get("item", {}).get("id", "").startswith("endrem:") for q in quests for t in q["tasks"])
 
-sys.path.insert(0, str(Path(__file__).parent))
-from paths.registry import MAIN_PATHS, SPECIAL, KEYSTONES, HYBRIDS
-pages = {t["slug"]: t for t in g["ALL_TREES"]}
-assert len(MAIN_PATHS) == 5 and len(SPECIAL) >= 25
-for slug in MAIN_PATHS:
-    assert {h["to"] for h in pages["main_" + slug]["links"]} >= {"path_" + s[0] for s in MAIN_PATHS[slug][2]}, slug
-for slug, (main, *_) in SPECIAL.items():
-    page = pages["path_" + slug]
-    assert page["group"] == "p_" + main and page.get("links"), slug
-    assert any(f"vyx:emblem_{slug}" in q["reward"] for q in page["quests"]), f"{slug} never gives its emblem"
-    mods = {i.split(":")[0] for q in page["quests"] if isinstance(q["item"], str) for i in q["item"].split() if ":" in i}
-    assert len(mods - {"minecraft", "vyx"}) >= 5, f"{slug} only uses {mods}"
-    assert any(h["to"].startswith("path_") for h in page["links"]), f"{slug} links to no allied path"
+
+def check_layout(page):
+    """Check that visible dependency lines connect every quest and never cross a node or another line."""
+    nodes = {q["id"]: q for q in page["quests"]}
+    edges = [(nodes[d], q) for q in nodes.values() if not q.get("hide_dependency_lines")
+             for d in q["dependencies"] if d in nodes]
+    connected = {page["autofocus_id"]}
+    while True:
+        before = len(connected)
+        for a, b in edges:
+            if a["id"] in connected or b["id"] in connected:
+                connected.update((a["id"], b["id"]))
+        if len(connected) == before:
+            break
+    assert connected == nodes.keys(), f"Visually disconnected quests in {page['filename']}: {nodes.keys() - connected}"
+
+    def side(a, b, p):
+        return (b["x"] - a["x"]) * (p["y"] - a["y"]) - (b["y"] - a["y"]) * (p["x"] - a["x"])
+
+    for (a, b), (c, d) in combinations(edges, 2):
+        assert not (side(a, b, c) * side(a, b, d) < 0 and side(c, d, a) * side(c, d, b) < 0), (
+            f"Crossed lines in {page['filename']} at {b['id']} and {d['id']}"
+        )
+    for a, b in edges:
+        dx, dy = b["x"] - a["x"], b["y"] - a["y"]
+        length_sq = dx * dx + dy * dy
+        for p in page["quests"] + page["quest_links"]:
+            projection = (p["x"] - a["x"]) * dx + (p["y"] - a["y"]) * dy
+            if 0 < projection < length_sq:
+                assert side(a, b, p) ** 2 >= length_sq * (p["size"] / 2 + 0.1) ** 2, (
+                    f"Line to {b['id']} passes through {p['id']} in {page['filename']}"
+                )
+
+
+def guide_id(slug, q):
+    seed = q.get("legacy", f"guide_{slug}:{q['id']}")
+    return g["uid"]("quest:" + seed)
+
+
+pages = {c["filename"].removeprefix("guide_"): c for c in guides}
+groups = {cg["title"]: cg["id"] for cg in chapter_groups}
+assert len(MAIN_PATHS) == 5 and len(SPECIAL) == 30 and len(HYBRIDS) == 24
+assert {t for t in pages if t.startswith("main_")} == {"main_" + m for m in MAIN_PATHS}
+assert not set(pages).intersection(g["BRANCHES"])
+assert not any(k.startswith("p_") for k, _ in g["CHAPTER_GROUPS"])
+assert {s for s, c in pages.items() if c["group"] == groups["Advanced Specializations"]} == {
+    "hybrid_" + h for h in HYBRIDS}
+entries = {s: c["autofocus_id"] for s, c in pages.items()}
+entries.update({s: guide_id(s, t["quests"][0]) for s, t in g["BRANCHES"].items()})
+for tree in g["PATH_TREES"]:
+    if "branches" not in tree:
+        continue
+    slug = tree["slug"]
+    page = pages[slug]
+    assert page["group"] == groups["The Five Paths"]
+    check_layout(page)
+    trunk = {q["id"]: guide_id(slug, q) for q in tree["quests"]}
+    expected_ids = set(trunk.values())
+    expected_specs = {s for s, data in SPECIAL.items() if "main_" + data[0] == slug}
+    assert len(expected_specs) == len(tree["branches"]) == 6
+    assert {s for s, *_ in tree["branches"]} == expected_specs
+    zones = {-1: [], 1: []}
+    for spec, anchor, dx, dy in tree["branches"]:
+        name = "path_" + spec
+        fragment = g["BRANCHES"][name]
+        branch = [by_id[guide_id(name, q)] for q in fragment["quests"]]
+        expected_ids.update(q["id"] for q in branch)
+        assert branch[0]["dependencies"] == [trunk[anchor]] and not branch[0].get("hide_dependency_lines")
+        assert any(r.get("item", {}).get("id") == f"vyx:emblem_{spec}" for q in branch for r in q["rewards"])
+        mods = {task["item"]["id"].split(":")[0] for q in branch for task in q["tasks"] if task["type"] == "item"}
+        assert len(mods - {"minecraft", "vyx"}) >= 5, f"{spec} only uses {mods}"
+        for src, q in zip(fragment["quests"], branch):
+            assert (q["x"], q["y"]) == (src["x"] + dx, src["y"] + dy)
+        combos = {"hybrid_" + h for h, data in HYBRIDS.items() if spec in data[1:3]}
+        assert combos
+        links = [link for link in page["quest_links"] if link["linked_quest"] in {entries[h] for h in combos}]
+        assert {link["linked_quest"] for link in links} == {entries[h] for h in combos}
+        assert len(links) == len(combos) and all(link["shape"] == "hexagon" for link in links)
+        assert all(link["x"] > max(q["x"] for q in branch) and abs(link["y"] - dy) <= 3 for link in links)
+        zone = branch + links + [dict(x=l["x"] + dx, y=l["y"] + dy) for l in fragment["links"]]
+        sign = 1 if dy > 0 else -1
+        assert min(sign * n["y"] for n in zone) >= max(sign * by_id[k]["y"] for k in trunk.values()) + 4
+        zones[sign].append((min(n["x"] for n in zone), max(n["x"] for n in zone), by_id[trunk[anchor]]["x"]))
+    assert expected_ids == {q["id"] for q in page["quests"]}
+    for row in zones.values():
+        assert len(row) == 3
+        row.sort()
+        for left, right in zip(row, row[1:]):
+            assert right[0] - left[1] >= 4 and left[2] <= right[2], (slug, row)
+
+extra_links = g["cross_links"]()
+for tree in g["ALL_TREES"]:
+    page = pages[tree["slug"]]
+    links = {(l["x"], l["y"]): l["linked_quest"] for l in page["quest_links"]}
+    for hop in tree.get("links", []) + extra_links[tree["slug"]]:
+        assert links[hop["x"], hop["y"]] == entries[hop["to"]], (tree["slug"], hop)
+    if ITEM_CATALOG is not None:
+        assert set(tree.get("crest", [])) <= ITEM_CATALOG, tree["slug"]
 for slug, (_, a, b, *_) in HYBRIDS.items():
     page = pages["hybrid_" + slug]
-    assert page["group"] == "hybrids" and {"path_" + a, "path_" + b} <= {h["to"] for h in page["links"]}, slug
-    assert any(isinstance(q["item"], str) and f"vyx:crest_{slug}" in q["item"].split() for q in page["quests"]), slug
+    assert SPECIAL[a][0] != SPECIAL[b][0]
+    assert {entries["path_" + a], entries["path_" + b]} <= targets(page), slug
+    assert by_id[page["autofocus_id"]]["icon"]["id"] == f"vyx:crest_{slug}"
+    assert any(t.get("item", {}).get("id") == f"vyx:crest_{slug}" for q in page["quests"] for t in q["tasks"]), slug
 used = {i.split("*")[0] for t in g["ALL_TREES"] for q in t["quests"] if isinstance(q["item"], str) for i in q["item"].split()}
 assert {"vyx:" + k for k in KEYSTONES} <= used, "Keystones without a quest: " + str({"vyx:" + k for k in KEYSTONES} - used)
+
+if ITEM_CATALOG is not None:
+    for _, _, _, title, output, _, inputs, _ in g["PROJECTS"]:
+        items = {i for i in inputs.split() if not i.startswith("#")} | {output}
+        assert items <= ITEM_CATALOG, (title, items - ITEM_CATALOG)
 
 for snbt_file in (g["BOOK"] / "lang/en_us.snbt", g["BOOK"] / "chapter_groups.snbt"):
     raw = snbt_file.read_text(encoding="utf-8")
@@ -155,11 +293,12 @@ for snbt_file in (g["BOOK"] / "lang/en_us.snbt", g["BOOK"] / "chapter_groups.snb
         assert not re.search(r"(?<!\\)&", val), f"Unescaped '&' in {snbt_file}: {val!r}"
         assert "{" not in val, f"Unescaped '{{' in {snbt_file}: {val!r}"
 
-assert {p.stem for p in (g["BOOK"] / "chapters").glob("*.snbt")} == {c["filename"] for c in chapters}
+assert set((g["BOOK"] / "chapters").rglob("*.snbt")) == {g["BOOK"] / "chapters" / (c["filename"] + ".snbt") for c in chapters}
 for file, text in g["render"]().items():
-    assert file.read_text(encoding="utf-8") == text, f"Stale {file}, run generate-quests.py"
+    assert file.read_bytes() == text.encode("utf-8"), f"Stale {file}, run generate-quests.py"
 
 print(
     f"{len(quests)} reachable quests across {len(chapters)} tabs ({len(chapter_groups)} chapter groups), "
-    f"{len(ids)} unique IDs, {len(guides)} branching guide trees, {len(SPECIAL)} specialized paths and all {len(contracts)} hunt requirements passed!"
+    f"{len(ids)} unique IDs, {len(SPECIAL)} Specializations, {len(HYBRIDS)} Advanced Specializations, "
+    f"{len(story)} Story Bosses and {len(optional)} optional hunts. All checks passed!"
 )

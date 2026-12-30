@@ -1,4 +1,4 @@
-"""Subspecialization (hybrid) quest pages, part 2.
+"""Advanced Specialization (hybrid) quest pages, part 2.
 
 Pages:
 - hybrid_thaumicwarrior (Thaumic Scholar + Blade-Forged Knight)

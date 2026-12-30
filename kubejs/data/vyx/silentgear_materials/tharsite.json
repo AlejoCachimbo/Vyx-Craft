@@ -1,0 +1,75 @@
+{
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "metal",
+      "endgame"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "item": "stellaris:tharsite_ingot"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FFFB801A",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "translate": "material.vyx.tharsite"
+    },
+    "name_prefix": ""
+  },
+  "properties": {
+    "silentgear:main": {
+      "armor": 22,
+      "armor/boots": 4,
+      "armor/chestplate": 8,
+      "armor/helmet": 4,
+      "armor/leggings": 6,
+      "armor_durability": 63,
+      "magic_armor": 13,
+      "armor_toughness": 9,
+      "attack_damage": 7.25,
+      "attack_speed": 0.0,
+      "charging_value": 1.2,
+      "draw_speed": 0.0,
+      "durability": 3020,
+      "enchantment_value": 20,
+      "harvest_speed": 18.0,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "minecraft:incorrect_for_netherite_tool",
+        "level_hint": "4",
+        "name": "netherite"
+      },
+      "magic_damage": 6,
+      "projectile_accuracy": 1.2,
+      "projectile_speed": 1.0,
+      "ranged_damage": 3.62,
+      "rarity": 106,
+      "traits": [
+        {
+          "conditions": [
+            {"type": "silentgear:material_ratio", "ratio": 0.5}
+          ],
+          "level": 2,
+          "trait": "silentgear:accelerate"
+        },
+        {
+          "conditions": [
+            {"type": "silentgear:material_ratio", "ratio": 0.5}
+          ],
+          "level": 3,
+          "trait": "silentgear:heat_resistant"
+        }
+      ]
+    },
+    "silentgear:rod": {
+      "traits": [
+        {"conditions": [], "level": 2, "trait": "silentgear:accelerate"}
+      ],
+      "magic_damage": {"operation": "ADD", "value": 1}
+    }
+  }
+}

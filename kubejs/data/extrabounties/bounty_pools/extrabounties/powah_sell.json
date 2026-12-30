@@ -1,0 +1,30 @@
+{
+  "requires": ["powah"],
+  "content": {
+    "powah_energy_cable_blazing": {"type": "item", "content": "powah:energy_cable_blazing", "amount": {"min": 1, "max": 1}, "unitWorth": 4000, "rarity": "RARE", "weightMult": 0.25},
+    "powah_energizing_rod_blazing": {"type": "item", "content": "powah:energizing_rod_blazing", "amount": {"min": 1, "max": 1}, "unitWorth": 4000, "rarity": "RARE", "weightMult": 0.25},
+    "powah_energy_cable_starter": {"type": "item", "content": "powah:energy_cable_starter", "amount": {"min": 1, "max": 1}, "unitWorth": 1000},
+    "powah_energy_cable_basic": {"type": "item", "content": "powah:energy_cable_basic", "amount": {"min": 1, "max": 1}, "unitWorth": 1000},
+    "powah_energy_cable_hardened": {"type": "item", "content": "powah:energy_cable_hardened", "amount": {"min": 1, "max": 1}, "unitWorth": 4000, "rarity": "RARE", "weightMult": 0.25},
+    "powah_player_transmitter_starter": {"type": "item", "content": "powah:player_transmitter_starter", "amount": {"min": 1, "max": 1}, "unitWorth": 1000},
+    "powah_player_transmitter_basic": {"type": "item", "content": "powah:player_transmitter_basic", "amount": {"min": 1, "max": 1}, "unitWorth": 1000},
+    "powah_energizing_rod_starter": {"type": "item", "content": "powah:energizing_rod_starter", "amount": {"min": 1, "max": 1}, "unitWorth": 1000},
+    "powah_player_transmitter_hardened": {"type": "item", "content": "powah:player_transmitter_hardened", "amount": {"min": 1, "max": 1}, "unitWorth": 4000, "rarity": "RARE", "weightMult": 0.25},
+    "powah_energizing_rod_basic": {"type": "item", "content": "powah:energizing_rod_basic", "amount": {"min": 1, "max": 1}, "unitWorth": 1000},
+    "powah_player_transmitter_blazing": {"type": "item", "content": "powah:player_transmitter_blazing", "amount": {"min": 1, "max": 1}, "unitWorth": 4000, "rarity": "RARE", "weightMult": 0.25},
+    "powah_energizing_rod_hardened": {"type": "item", "content": "powah:energizing_rod_hardened", "amount": {"min": 1, "max": 1}, "unitWorth": 4000, "rarity": "RARE", "weightMult": 0.25},
+    "powah_energy_cell_starter": {"type": "item", "content": "powah:energy_cell_starter", "amount": {"min": 1, "max": 1}, "unitWorth": 1000},
+    "powah_energy_cell_hardened": {"type": "item", "content": "powah:energy_cell_hardened", "amount": {"min": 1, "max": 1}, "unitWorth": 4000, "rarity": "RARE", "weightMult": 0.25},
+    "powah_thermo_generator_blazing": {"type": "item", "content": "powah:thermo_generator_blazing", "amount": {"min": 1, "max": 1}, "unitWorth": 4000, "rarity": "RARE", "weightMult": 0.25},
+    "powah_energy_cell_basic": {"type": "item", "content": "powah:energy_cell_basic", "amount": {"min": 1, "max": 1}, "unitWorth": 1000},
+    "powah_energy_cell_blazing": {"type": "item", "content": "powah:energy_cell_blazing", "amount": {"min": 1, "max": 1}, "unitWorth": 4000, "rarity": "RARE", "weightMult": 0.25},
+    "powah_thermo_generator_hardened": {"type": "item", "content": "powah:thermo_generator_hardened", "amount": {"min": 1, "max": 1}, "unitWorth": 4000, "rarity": "RARE", "weightMult": 0.25},
+    "powah_thermo_generator_basic": {"type": "item", "content": "powah:thermo_generator_basic", "amount": {"min": 1, "max": 1}, "unitWorth": 1000},
+    "powah_thermo_generator_starter": {"type": "item", "content": "powah:thermo_generator_starter", "amount": {"min": 1, "max": 1}, "unitWorth": 1000},
+    "powah_solar_panel_blazing": {"type": "item", "content": "powah:solar_panel_blazing", "amount": {"min": 1, "max": 1}, "unitWorth": 4000, "rarity": "RARE", "weightMult": 0.25},
+    "powah_solar_panel_hardened": {"type": "item", "content": "powah:solar_panel_hardened", "amount": {"min": 1, "max": 1}, "unitWorth": 4000, "rarity": "RARE", "weightMult": 0.25},
+    "powah_solar_panel_basic": {"type": "item", "content": "powah:solar_panel_basic", "amount": {"min": 1, "max": 1}, "unitWorth": 1000},
+    "powah_solar_panel_starter": {"type": "item", "content": "powah:solar_panel_starter", "amount": {"min": 1, "max": 1}, "unitWorth": 1000},
+    "powah_energizing_orb": {"type": "item", "content": "powah:energizing_orb", "amount": {"min": 1, "max": 1}, "unitWorth": 4000, "rarity": "RARE", "weightMult": 0.25}
+  }
+}

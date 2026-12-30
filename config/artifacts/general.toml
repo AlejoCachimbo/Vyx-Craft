@@ -14,7 +14,7 @@ entityEquipmentChance = 0.001
 	# Whether campsites can contain blocks that emit light
 	allowLightSources = true
 	# How many times a campsite will attempt to generate per chunk
-	campsiteCount = 18
+	campsiteCount = 12
 	# The maximum height campsites can spawn at
 	maxY = 40
 	# The probability that a campsite has a mimic instead of a chest

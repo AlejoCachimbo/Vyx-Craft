@@ -1,9 +1,36 @@
-"""Verified boss hunt metadata for scripts/generate-quests.py.
+"""Hunt Board contracts as (title, target, two paragraphs separated by "|").
 
-Keys match the 36 bounty quests in scripts/generate-quests.py.
-Each value is (title, target, note) with two paragraphs split by "|".
-Only b_warden and b_dragon are entity kill tasks. All other entries are item checks.
+KILL_ICONS maps entity hunts to their display items. Other contracts check trophies.
 """
+
+STORY_TIERS = (
+    ("b_wroughtnaut", "b_void_blossom", "b_ur_ghast"),
+    ("b_valkyrie_queen", "b_vizier", "b_ancient_entity"),
+    ("b_wither", "b_fire_dragon", "b_apostle"),
+    ("b_warden", "b_dragon", "b_harbinger", "b_twilight_demon"),
+    ("b_ignis", "b_ender_guardian"),
+)
+
+OPTIONAL_TIERS = (
+    ("b_automaton", "b_yeti", "b_umvuthi", "b_chaos_night"),
+    ("b_graveyard_lich", "b_night_lich", "b_eots", "b_cornelia", "b_frostmaw",
+     "b_sun_spirit", "b_snow_queen", "b_sandworm", "b_kraken", "b_lord_pumpkinhead", "b_krampus"),
+    ("b_gauntlet", "b_infernal_dragon", "b_doppelganger", "b_legendary", "b_remnant",
+     "b_leviathan", "b_underworld_knight", "b_withered_abomination", "b_scylla"),
+    ("b_obsidilith", "b_ender_keeper"),
+    ("b_lady_luna",),
+)
+
+KILL_ICONS = {
+    "b_warden": "minecraft:sculk_shrieker",
+    "b_dragon": "minecraft:dragon_head",
+    "b_vizier": "goety:soul_ruby",
+    "b_apostle": "goety:unholy_blood",
+    "b_ender_keeper": "goety:void_shard",
+    "b_ancient_entity": "divinerpg:mysterious_clock",
+    "b_twilight_demon": "divinerpg:twilight_demon_crystal",
+    "b_lady_luna": "divinerpg:moon_clock",
+}
 
 HUNTS = {
     "b_wroughtnaut": (
@@ -145,13 +172,13 @@ HUNTS = {
         "Fight the Ender Guardian and recover the Gauntlet of Guard. Keep the Void Core from the smaller Ender Golem for a separate Wyvern Core recipe with Witherite.",
     ),
     "b_warden": (
-        "Silence in the deep",
+        "The Warden",
         "minecraft:warden",
         "Sneak into an Ancient City in the deep dark with plenty of wool, silent escape routes, and top armor or potions. Avoid triggering extra shriekers until your party is ready to fight in an open corridor.|"
         "Your team must kill the Warden. Its sonic boom passes through cover, so keep an escape route clear. Save a Heart of the Deep for the Otherside portal.",
     ),
     "b_dragon": (
-        "Clear the central island",
+        "Ender Dragon",
         "minecraft:ender_dragon",
         "Fill the End portal frame with any twelve distinct End Remastered Eyes, then bring water buckets, slow falling, a bow, blocks, and empty glass bottles. Destroy the End crystals first so the dragon cannot heal during the fight.|"
         "Your team must kill the Ender Dragon. Bottle dragon breath from the purple clouds before the final blow. If you missed credit, summon the dragon again with four End crystals around the exit portal.",
@@ -221,5 +248,41 @@ HUNTS = {
         "cataclysm:essence_of_the_storm",
         "Craft an Eye of Storm with prismarine shards, a water bucket, and an eye of ender (check EMI) to locate the towering Acropolis suspended high above deep oceans. Bring reliable flight or elytra, mobility, and top late-game armor.|"
         "Weather Scylla's hurricane lunges, lightning volleys, and Ceraunus throws across the storm-swept sky arena. Hold an Essence of the Storm from her guaranteed drop to seal mastery over Cataclysm's tempest queen.",
+    ),
+    "b_vizier": (
+        "The Vizier",
+        "goety:vizier",
+        "Craft a Dark Scroll with black dye, Magic Fabric and a Totem of Undying. Use it inside a Woodland Mansion to call the Vizier. Clear a room first so you have space to dodge sword charges and snapping fangs.|"
+        "Shoot the flying Irks before the Vizier can drain them to heal. Close in after a charge and finish the fight for kill credit. Save the Soul Ruby for Goety gear.",
+    ),
+    "b_apostle": (
+        "The Apostle",
+        "goety:apostle",
+        "Set up Goety’s Sabbath Ritual around a Dark Altar with 16 obsidian, eight crying obsidian and four soul fires. Check the Black Book for offerings and activate with a netherite ingot. The Nether fight is harder but can also earn a Night Beacon.|"
+        "Keep moving through arrows and Hell Blasts, and save healing for the meteor barrage when the Apostle recovers at half health. Defeat both phases for credit and keep the Unholy Blood for Lichdom or Unholy Regalia.",
+    ),
+    "b_ender_keeper": (
+        "The Ender Keeper",
+        "goety:ender_keeper",
+        "Find a Final Terminal in the End. Use Void Keys on the arena frames and defeat the summoned guards for Void Shards. Insert four shards into the Void Shrine on the roof to call the Keeper.|"
+        "Recall servants before the Keeper can draw them in and drain their health. Blink away from the pull and the explosion that follows. After the kill, check the shrine for a Shrouded Blueprint.",
+    ),
+    "b_ancient_entity": (
+        "Ancient Entity",
+        "divinerpg:ancient_entity",
+        "Combine a Hellstone Ingot, three Corrupted Stones and a clock to craft a Mysterious Clock. Use it in a wide clearing in the Overworld, well away from your base.|"
+        "The Ancient Entity launches you into the air on melee hits. Bring Slow Falling and circle at bow range. Kill it for credit and save Divine Shards for the Divine Rock frame and Divine Stone that open Eden.",
+    ),
+    "b_twilight_demon": (
+        "Twilight Demon",
+        "divinerpg:twilight_demon",
+        "Save two Wildwood Souls on the way to Mortum. Combine them with two Mortum Souls and a Base Spawn Crystal to make the Twilight Demon Crystal. Use it in Mortum to summon the boss.|"
+        "Dodge the ranged attacks to avoid harmful effects and leave room to back away from melee swings. Kill the Twilight Demon for credit and look for a Mortum Heart or Halite armor among the drops.",
+    ),
+    "b_lady_luna": (
+        "Lady Luna",
+        "divinerpg:lady_luna",
+        "Climb to the fourth layer of Vethea and find a Lunic Altar. Equip a melee weapon, a ranged weapon and an arcana weapon before using a Moon Clock at the altar.|"
+        "Match your damage to Lady Luna’s color. Use melee against red, ranged attacks against green and arcana against blue. Defeat her for credit and collect the Ever-series weapons.",
     ),
 }

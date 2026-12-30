@@ -1,5 +1,5 @@
-// Vyx-Craft Subspecialization Crests (NeoForge 1.21.1 · KubeJS 7)
-// Registers the 24 hybrid subspecialization Crests from scripts/paths/registry.py (HYBRIDS).
+// Vyx-Craft Advanced Specialization Crests (NeoForge 1.21.1 · KubeJS 7)
+// Registers the 24 Advanced Specialization Crests from scripts/paths/registry.py (HYBRIDS).
 // Textures live at kubejs/assets/vyx/textures/item/crest_<slug>.png (default KubeJS model path).
 
 global.VYX_CREST_MOD_IDS = {
@@ -347,6 +347,39 @@ global.VYX_CREST_HOOKS = {
 }
 
 StartupEvents.registry('item', event => {
+  // Specialization titles from scripts/paths/registry.py, keyed by parent slug.
+  var titles = {
+    contraption: 'Contraption Engineer',
+    railbaron: 'Rail Baron',
+    industrialist: 'Heavy Industrialist',
+    atomic: 'Atomic Scientist',
+    network: 'Network Architect',
+    pressure: 'Pressure Technician',
+    battlemage: 'Battlemage',
+    sourceweaver: 'Source Weaver',
+    thaumic: 'Thaumic Scholar',
+    stargazer: 'Stargazer',
+    witch: 'Hedge Witch',
+    enchanter: 'Grand Enchanter',
+    vampire: 'Vampire Lord',
+    werewolf: 'Alpha Werewolf',
+    necromancer: 'Necromancer',
+    bloodmage: 'Blood Mage',
+    reaper: 'Soul Reaper',
+    demonologist: 'Demonologist',
+    bladeforged: 'Blade-Forged Knight',
+    ranger: 'Ranger',
+    artillerist: 'Artillerist',
+    dragonlord: 'Dragonlord',
+    relichunter: 'Relic Hunter',
+    slayer: 'Boss Slayer',
+    starpath: 'Star Path Astronaut',
+    skycaptain: 'Sky Captain',
+    realmwalker: 'Realm Walker',
+    divine: 'Divine Champion',
+    governor: 'Colony Governor',
+    chef: 'Grand Chef',
+  }
   var slugs = Object.keys(global.VYX_CRESTS)
   for (var i = 0; i < slugs.length; i++) {
     var slug = slugs[i]
@@ -360,6 +393,7 @@ StartupEvents.registry('item', event => {
       .tooltip('§b' + c.bonusText)
       .tooltip('§6' + c.traitText)
       .tooltip('§d+15% Resonance damage with ' + c.school.charAt(0).toUpperCase() + c.school.slice(1))
+      .tooltip('§7Advanced Specialization: ' + titles[c.parents[0]] + ' + ' + titles[c.parents[1]])
       .tooltip('§8Right-click to attune. One Crest at a time.')
   }
 })

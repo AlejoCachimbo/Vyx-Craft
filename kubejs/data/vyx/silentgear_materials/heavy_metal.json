@@ -1,0 +1,75 @@
+{
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "metal",
+      "intermediate"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "c:ingots/heavy_metal"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FF767178",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "translate": "material.vyx.heavy_metal"
+    },
+    "name_prefix": ""
+  },
+  "properties": {
+    "silentgear:main": {
+      "armor": 16,
+      "armor/boots": 3,
+      "armor/chestplate": 6,
+      "armor/helmet": 2,
+      "armor/leggings": 5,
+      "armor_durability": 17,
+      "magic_armor": 4,
+      "armor_toughness": 1,
+      "attack_damage": 2.25,
+      "attack_speed": -0.15,
+      "charging_value": 0.7,
+      "draw_speed": -0.15,
+      "durability": 290,
+      "enchantment_value": 10,
+      "harvest_speed": 5.5,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "silentgear:incorrect_for_iron_tools",
+        "level_hint": "2",
+        "name": "iron"
+      },
+      "magic_damage": 1,
+      "projectile_accuracy": 1.1,
+      "projectile_speed": 1.0,
+      "ranged_damage": 1.12,
+      "rarity": 21,
+      "traits": [
+        {
+          "conditions": [
+            {"type": "silentgear:material_ratio", "ratio": 0.5}
+          ],
+          "level": 1,
+          "trait": "silentgear:heavy"
+        },
+        {
+          "conditions": [
+            {"type": "silentgear:material_ratio", "ratio": 0.5}
+          ],
+          "level": 3,
+          "trait": "silentgear:malleable"
+        }
+      ]
+    },
+    "silentgear:rod": {
+      "traits": [
+        {"conditions": [], "level": 2, "trait": "silentgear:malleable"}
+      ],
+      "durability": {"operation": "MULTIPLY_BASE", "value": 0.1}
+    }
+  }
+}

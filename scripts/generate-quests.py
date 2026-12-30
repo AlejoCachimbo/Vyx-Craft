@@ -9,10 +9,9 @@ import sys
 
 sys.dont_write_bytecode = True
 from quest_paths import PATHS
-from hunt_notes import HUNTS as BOUNTIES
+from hunt_notes import HUNTS as BOUNTIES, KILL_ICONS, OPTIONAL_TIERS, STORY_TIERS
 from paths.registry import HYBRIDS, KEYSTONES, MAIN_PATHS, SPECIAL
 
-# Every tree_*.py (one page per mod or topic) and path_*.py (main and specialized paths) is a page.
 HERE = Path(__file__).resolve().parent
 
 
@@ -26,8 +25,7 @@ def load_trees(folder, pattern):
 CHAPTER_GROUPS = [
     ("core", "Campaign & Hunts"),
     ("main", "The Five Paths"),
-    *((f"p_{slug}", f"Paths • {title.removeprefix('The ')}") for slug, (title, _, _) in MAIN_PATHS.items()),
-    ("hybrids", "Subspecializations"),
+    ("hybrids", "Advanced Specializations"),
     ("engineering", "Mods • Technology"),
     ("transport", "Mods • Vehicles & Create"),
     ("magic", "Mods • Magic"),
@@ -37,21 +35,51 @@ CHAPTER_GROUPS = [
     ("endgame", "Mods • Endgame & Cosmos"),
 ]
 
-ALL_TREES = load_trees("paths", "path_*.py") + load_trees("trees", "tree_*.py")
+PATH_TREES = load_trees("paths", "path_*.py")
+# Old page slugs remain valid link targets and save seeds.
+BRANCHES = {p["slug"]: p for p in PATH_TREES if p["slug"].removeprefix("path_") in SPECIAL}
+
+
+def merge_branches(tree):
+    """Translate each branch as a unit, keeping its dependencies and original FTB seeds.
+
+    A few internal joins use hide to suppress crossing lines. Each branch stays
+    visibly connected to the trunk, and all prerequisite checks still apply.
+    """
+    quests = list(tree["quests"])
+    links = []
+    for spec, anchor, dx, dy in tree["branches"]:
+        slug = "path_" + spec
+        branch = BRANCHES[slug]
+        for i, q in enumerate(branch["quests"]):
+            deps = [slug + "/" + dep for dep in q["deps"]] or [anchor]
+            quests.append(dict(q, id=slug + "/" + q["id"], deps=deps,
+                               title=q["title"] if i else f"{branch['title']} • {q['title']}",
+                               x=dx + q["x"], y=dy + q["y"],
+                               legacy=q.get("legacy", f"guide_{slug}:{q['id']}")))
+        for hop in branch["links"]:
+            links.append(dict(hop, x=dx + hop["x"], y=dy + hop["y"], origin=slug))
+        # The outermost column of each zone is reserved for that branch's Crests.
+        right = dx + max(n["x"] for n in branch["quests"] + branch["links"]) + 2.5
+        combos = [name for name, data in HYBRIDS.items() if spec in data[1:3]]
+        for i, name in enumerate(combos):
+            links.append(dict(to="hybrid_" + name, x=right, y=dy + 2.5 * (i - (len(combos) - 1) / 2),
+                              origin=slug))
+    return dict(tree, quests=quests, links=links)
+
+
+ALL_TREES = [merge_branches(t) if "branches" in t else t for t in PATH_TREES if t["slug"] not in BRANCHES]
+ALL_TREES += load_trees("trees", "tree_*.py")
+
 
 def cross_links():
-    """Rows of jump links under each page: a path to its subspecializations, a mod page to the paths that use it."""
+    """Return links from mod guides to the specific branches and Crest pages using them."""
     pages = {t["slug"]: t for t in ALL_TREES}
     extra = {slug: [] for slug in pages}
-    for slug, (_, a, b, *_) in HYBRIDS.items():
-        if "hybrid_" + slug in pages:
-            extra["path_" + a].append("hybrid_" + slug)
-            extra["path_" + b].append("hybrid_" + slug)
-    for slug, page in pages.items():
-        if slug.startswith(("path_", "hybrid_")):
-            for hop in page.get("links", []):
-                if not hop["to"].startswith(("path_", "main_", "hybrid_")):
-                    extra[hop["to"]].append(slug)
+    for page in PATH_TREES:
+        for hop in page.get("links", []):
+            if not hop["to"].startswith(("path_", "main_", "hybrid_")):
+                extra[hop["to"]].append(page["slug"])
     out = {}
     for slug, targets in extra.items():
         page = pages[slug]
@@ -64,6 +92,7 @@ def cross_links():
 
 
 RETIRED_GUIDES = (
+    *("guide_path_" + slug for slug in SPECIAL),
     "guide_silent_gear_combat",
     "guide_immersive_aircraft_flight",
     # Split into one page per mod.
@@ -134,7 +163,7 @@ def build():
         if isinstance(target, str):
             tasks = [stack(t) for t in target.split()]
         else:
-            tasks = [target]
+            tasks = [target.copy()]
         rewards = [{"type": "xp", "xp": xp}] + [stack(s) for s in supply.split()]
         for kind, entries in (("task", tasks), ("reward", rewards)):
             for idx, entry in enumerate(entries):
@@ -151,11 +180,10 @@ def build():
         lang[f"quest.{qid}.quest_subtitle"] = subtitle
         lang[f"quest.{qid}.quest_desc"] = note.split("|")
 
-    add("welcome", "Welcome to Vyx-Craft", "Start here • Conquer all bosses & the Chaos Guardian",
-        "Check this box to begin. To win Vyx-Craft, defeat all 36 Hunt Board bosses AND the Chaos Guardian in the End, then claim Champions of Vyx-Craft below.|"
-        "Campaign • Follow the hexagons right. Reach the Stellaris Moon, visit Mars or build the Fusion Crafting Core, then claim a Chaos Shard in the End.|"
-        "Hunt Board • Open the Hunt Board tab, check The hunt board, complete all 36 contracts in any order, and check Master Hunter.|"
-        "Paths & Mods • Explore The Five Paths or any mod page freely. Nothing locks you in. Hold items before spending them.",
+    add("welcome", "Welcome to Vyx-Craft", "Start here • 15 Story Bosses and the Chaos Guardian",
+        "Check here, then open the Hunt Board before your first fight. Complete the 15 rounded squares and check Story Champion. The 27 diamonds are optional and count toward Master Hunter.|"
+        "Follow the Campaign Map to the Stellaris Moon. Visit Mars or build the Fusion Crafting Core, defeat the Chaos Guardian in the End and hold a Chaos Shard. With both victories, claim Champions of Vyx-Craft here.|"
+        "Explore The Five Paths and the mod guides freely. Hold quest items before spending them.",
         0, 0, "", {"type": "checkmark"}, 5, "bread*3 torch*8", section=HOME,
         icon="vyx:tier_5_catalyst", shape="hexagon", size=1.7)
     add("materials", "A shared workbench", "Materials • Check EMI for variations",
@@ -191,13 +219,13 @@ def build():
         icon="minecraft:red_bed", shape="square")
     add("world_systems", "How this world works", "Getting started • Pack systems overview",
         "Progression runs across five tiers (T1–T5) linked by Tier Catalysts (dropped by bosses or craftable as a backup in EMI). Cross-mod or teammate elemental hits trigger Elemental Resonance combos.|"
-        "Finish a Subspecialization page and right-click its Crest to attune one passive build at a time. Boss kills trigger Boss Echoes that feed the mod gear you carry, and 15 optional Ascendants wait on their own ladder.|"
+        "Follow a Crest link at the end of a branch to an Advanced Specialization. Combine two Specializations from different paths, forge the Crest and right-click it to attune. Only one Crest can be active. Boss kills trigger Boss Echoes that feed the mod gear you carry, and 15 optional Ascendants wait on their own ladder.|"
         "Dimensional Surges strike visited realms, plus a 1 in 8 Blood Moon chance each Overworld night after day 3. Sleep to end a Blood Moon, or run /vyxsurge off to opt out.",
         -5.0, -5, "welcome", {"type": "checkmark"}, 15, "experience_bottle*4 torch*8", section=HOME,
         icon="vyx:tier_1_catalyst", shape="square")
     add("relic_training", "Relic training", "Optional • Hunt supplies",
         "Collect a Relic Experience Bottle. Claim it before spending it on a relic. A Frostmaw crystal can make eight bottles.",
-        -3.75, -2, "intro", "relics:relic_experience_bottle", 25, "lapis_lazuli*4", section=HUNTS)
+        3, -11, "intro", "relics:relic_experience_bottle", 25, "lapis_lazuli*4", section=HUNTS)
     add("compasses", "Chart the frontier", "Getting started • Navigation",
         "Use Nature’s Compass to find biomes. Share dangerous locations with your party and mark them on Xaero’s map.",
         0, 5, "welcome", "naturescompass:naturescompass", 20, "paper*12", section=HOME)
@@ -257,52 +285,62 @@ def build():
     add("t5_draconic", "Awaken the forge", "Campaign • Fusion",
         "Use space metals and a T4 trophy for the Wyvern Core. Add a second trophy and T4 realm materials to make the Fusion Crafting Core.",
         25, 2, "t5_moon", "draconicevolution:crafting_core", 400, "experience_bottle*24", shape="hexagon")
-    add("t5_chaos", "The Chaos Guardian", "Finale • Mars or fusion",
-        "After Mars or fusion, enter the End even if you took the Otherside route to space. Prepare reliable flight, charged gear, ranged damage and a return plan. Mark a safe point well away from the Chaos Island.|Break the Guardian’s crystal defenses and defeat it. Mine the exposed Chaos Crystal at the island center and escape the implosion. Hold a Chaos Shard for team credit. Once Master Hunter (all 36 boss hunts) is also complete, check Champions of Vyx-Craft on the Campaign Map.",
+    add("t5_chaos", "The Chaos Guardian", "Victory pillar • Hold a Chaos Shard after Mars or fusion",
+        "After Mars or fusion, enter the End even if you took the Otherside route to space. Bring reliable flight, charged gear and a ranged weapon. Mark a safe return point well away from the Chaos Island.|"
+        "Break the Guardian’s crystal defenses and defeat it. Mine the Chaos Crystal at the island center and escape the implosion. Hold a Chaos Shard for team credit.|"
+        "Claim Story Champion for the 15 Main Story Bosses, then check Champions of Vyx-Craft. The other 27 hunts are optional.",
         28, 0, "t5_draconic t5_mars", "draconicevolution:chaos_shard", 1000, "beacon", minimum=1, shape="hexagon", size=1.6)
 
-    # Keep the original identities when moving hunts to their own chapter.
-    total_hunts = len(BOUNTIES)
-    add("intro", "The hunt board", f"Victory pillar • Open all {total_hunts} boss contracts",
-        f"Check here before your first fight. All {total_hunts} boss contracts open together. Read each target carefully. The Warden and Ender Dragon require kills. Hold the other {total_hunts - 2} trophies before using them.|"
-        "Mark dangerous lairs and come back with better gear. Difficulty estimates and crafting tiers can differ. Complete all six rows and check Master Hunter here — required alongside The Chaos Guardian to claim Champions of Vyx-Craft.",
-        0, -9.0, "welcome", {"type": "checkmark"}, 5, "arrow*8", section=HUNTS,
+    add("intro", "The Hunt Board", "15 Main Story Bosses • 27 optional hunts",
+        "Check here to open all 42 contracts at once. The three rows of rounded squares above Story Champion are the 15 Main Story Bosses. Complete them in any order. Check each contract for a kill or a trophy to hold before spending it.|"
+        "Claim Story Champion and defeat the Chaos Guardian on the Campaign Map to win. Story tiers suggest an order and can differ from combat difficulty.|"
+        "The 27 diamonds below are optional. Many supply gear or materials for specific Specializations. Finish all 42 contracts for the Master Hunter badge.",
+        0, -11, "welcome", {"type": "checkmark"}, 5, "arrow*8", section=HUNTS,
         icon="minecraft:crossbow", shape="hexagon", size=1.3)
-    boss_tier_map = {
-        "b_fire_dragon": 2, "b_wither": 2, "b_ignis": 4, "b_ender_guardian": 4,
-        "b_valkyrie_queen": 1, "b_sun_spirit": 1, "b_ur_ghast": 1, "b_snow_queen": 1,
-        "b_sandworm": 1, "b_kraken": 1, "b_lord_pumpkinhead": 1, "b_krampus": 1,
-        "b_underworld_knight": 2, "b_withered_abomination": 2, "b_scylla": 2,
-    }
-    for i, (key, (name, item, note)) in enumerate(BOUNTIES.items()):
-        row, col = divmod(i, 6)
-        kill = key in ("b_warden", "b_dragon")
-        icon = {"b_warden": "minecraft:sculk_shrieker", "b_dragon": "minecraft:dragon_head"}.get(key)
-        target = {"type": "kill", "entity": item, "value": 1} if kill else item
-        level = boss_tier_map.get(key, min(4, i // 6))
-        gift = ("farmersdelight:chicken_sandwich*2", "golden_carrot*6", "experience_bottle*8",
-                "golden_apple*2", "diamond*3")[level]
-        section = HUNTS + "_revised" if key in {"b_yeti", "b_eots", "b_ender_guardian"} else HUNTS
-        add(key, name, f"Hunt {i+1}/{total_hunts} • " + ("Defeat the boss" if kill else "Hold the trophy"), note,
-            (col - 2.5) * 2.5, (row - 2.5) * 2.5, "intro", target,
-            (50, 90, 145, 230, 340)[level], gift, section=section, icon=icon,
-            shape="diamond", hide=True)
-    add("master_hunter", "Master Hunter", f"Victory pillar • All {total_hunts} boss contracts",
-        f"Check this after all {total_hunts} boss contracts. If one is missing, look for an unfinished diamond and check its exact trophy or kill requirement.|"
-        "Once you have also defeated The Chaos Guardian on the Campaign Map, check Champions of Vyx-Craft to claim victory.",
-        0, 9.0, " ".join(BOUNTIES), {"type": "checkmark"}, 1000, "beacon",
+
+    def contracts(tiers, story):
+        keys = []
+        columns, top = (5, -8) if story else (9, 3)
+        for tier, row_keys in enumerate(tiers, 1):
+            for key in row_keys:
+                name, item, note = BOUNTIES[key]
+                row, col = divmod(len(keys), columns)
+                keys.append(key)
+                icon = KILL_ICONS.get(key)
+                target = {"type": "kill", "entity": item, "value": 1} if icon else item
+                label = f"Story Boss {len(keys)}/15" if story else "Optional Hunt"
+                subtitle = f"{label} • T{tier} • " + ("Defeat the boss" if icon else "Hold the trophy")
+                gift = ("farmersdelight:chicken_sandwich*2", "golden_carrot*6", "experience_bottle*8",
+                        "golden_apple*2", "diamond*3")[tier - 1]
+                # These three contracts received replacement IDs in an earlier release.
+                section = HUNTS + "_revised" if key in {"b_yeti", "b_eots", "b_ender_guardian"} else HUNTS
+                add(key, name, subtitle, note, (col - (columns - 1) / 2) * 2.5, top + row * 2.5,
+                    "intro", target, (50, 90, 145, 230, 340)[tier - 1], gift, section=section,
+                    icon=icon, shape="rsquare" if story else "diamond", hide=True)
+        return keys
+
+    story = contracts(STORY_TIERS, True)
+    optional = contracts(OPTIONAL_TIERS, False)
+    add("story_champion", "Story Champion", "Victory pillar • All 15 Main Story Bosses",
+        "Check here once all 15 rounded squares above are complete. Follow the link to the Campaign Map and defeat the Chaos Guardian if you still need a Chaos Shard.|"
+        "Claim Champions of Vyx-Craft when both pillars are complete. The 27 diamonds below are optional hunts for Master Hunter.",
+        0, 0, " ".join(story), {"type": "checkmark"}, 500, "golden_apple*4", section=HUNTS,
+        icon="minecraft:golden_helmet", shape="hexagon", size=1.5, hide=True)
+    # Master Hunter keeps its original Campaign seed even though it appears on the Hunt Board.
+    add("master_hunter", "Master Hunter", "Optional • 100% Hunt Board completion",
+        "Complete all 42 contracts to earn this badge. Check the 15 rounded squares and 27 diamonds for any missing kills or trophies.|"
+        "You can claim Champions of Vyx-Craft with Story Champion and the Chaos Guardian alone. Return for this challenge whenever your team is ready.",
+        0, 11, " ".join(BOUNTIES), {"type": "checkmark"}, 1000, "beacon",
         icon="minecraft:dragon_head", shape="hexagon", size=1.6, hide=True)
-    add("victory", "Champions of Vyx-Craft", f"Victory • All {total_hunts} Bosses AND Chaos Guardian",
-        f"True mastery of Vyx-Craft requires conquering BOTH pillars: finish all {total_hunts} boss contracts (Master Hunter on the Hunt Board) AND defeat The Chaos Guardian in the End (Chaos Shard on the right of this map).|"
-        "Check this box once your team has conquered every boss and the Chaos Guardian. Display the dragon head above your base — each teammate claims their own reward, and your worlds remain open.",
-        0, 2.5, "t5_chaos master_hunter", {"type": "checkmark"}, 500, "dragon_head",
+    add("victory", "Champions of Vyx-Craft", "Victory • Story Champion and the Chaos Guardian",
+        "Claim Story Champion on the Hunt Board for all 15 Main Story Bosses. Defeat the Chaos Guardian in the End and hold a Chaos Shard to complete the Campaign Map.|"
+        "Check here to win and display the dragon head above your base. Your world stays open for the 27 optional hunts and the Master Hunter badge.",
+        0, 2.5, "t5_chaos story_champion", {"type": "checkmark"}, 500, "dragon_head",
         icon="minecraft:nether_star", shape="hexagon", size=1.65, hide=True)
 
-    # Build all branching guide, combat, and hunt trees.
-    groups = {HUNTS: ["intro", *BOUNTIES, "master_hunter"]}
+    groups = {HUNTS: ["intro", *story, "story_champion", *optional, "master_hunter"]}
     for tree in ALL_TREES:
         slug = tree["slug"]
-        title = tree["title"]
         group = "guide_" + slug
         groups[group] = []
         for q in tree["quests"]:
@@ -311,7 +349,15 @@ def build():
             deps_str = " ".join(dep_keys) if dep_keys else "welcome"
             shape = q.get("shape", "circle")
             size = 1.35 if (shape == "hexagon" and not q.get("deps")) else (1.2 if shape == "hexagon" else 1.0)
-            note = "|".join(q["desc"])
+            paragraphs = q["desc"]
+            # Keep the two mod-guide references to the campaign in sync with this book.
+            if slug == "wild_hunts" and q["id"] == "wh_intro":
+                paragraphs = ["Open all 44 Wild Hunts here. These extra hunts run from Tier 1 to Tier 5 "
+                              "and do not count toward the 42 Hunt Board contracts.", *paragraphs[1:]]
+            if slug == "fusion" and q["id"] == "de_grand_convergence":
+                paragraphs = [*paragraphs[:-1], "Claim Story Champion for the 15 Main Story Bosses, then "
+                              "return to the Campaign Map with a Chaos Shard for Champions of Vyx-Craft."]
+            note = "|".join(paragraphs)
             add(key, q["title"], q["subtitle"], note, q["x"], q["y"], deps_str,
                 q["item"], q["xp"], q["reward"], section=group,
                 icon=q.get("icon"), shape=shape, size=size, hide=q.get("hide", False),
@@ -339,8 +385,8 @@ def build():
                     default_hide_dependency_lines=False, order_index=order,
                     quest_links=[], quests=[quests[key] for key in keys])
 
-    def link(key, x, y, origin=""):
-        return dict(id=uid("link:" + origin + key), linked_quest=quests[key]["id"], x=float(x), y=float(y),
+    def link(key, x, y, origin="", legacy_key=None):
+        return dict(id=uid("link:" + origin + (legacy_key or key)), linked_quest=quests[key]["id"], x=float(x), y=float(y),
                     shape="hexagon", size=1.3, hide_dependency_lines=True)
 
     separate = {key for keys in groups.values() for key in keys}
@@ -349,25 +395,34 @@ def build():
     board = chapter(HUNTS, "Hunt Board", "minecraft:crossbow", groups[HUNTS], 1, "core")
     main["quest_links"] = [
         link("intro", -3.75, 0),
-        link("master_hunter", -7, 0),
+        link("story_champion", -7, 0),
         link(groups["guide_combat_mastery"][0], -7.5, -5.0, "main:"),
         link(groups["guide_path_crossroads"][0], -7.5, -2.5, "main:"),
         link(groups["guide_ascendants"][0], -5.0, -7.5, "main:"),
     ]
-    board["quest_links"] = [link("welcome", -3, -9.0), link("victory", 3, 9.0)]
+    board["quest_links"] = [link("welcome", -3, -11), link("victory", 3, 0)]
     chapters = [main, board]
     # Order chapters grouped cleanly by CHAPTER_GROUPS order
     group_order = {gk: idx for idx, (gk, _) in enumerate(CHAPTER_GROUPS)}
     # Crossroads joins the five paths, so it comes after them.
     ordered_trees = sorted(ALL_TREES, key=lambda t: (group_order[t["group"]], t["slug"] == "path_crossroads"))
+    entries = {t["slug"]: groups["guide_" + t["slug"]][0] for t in ALL_TREES}
+    old_entries = {}
+    for spec, (parent, *_) in SPECIAL.items():
+        slug = "path_" + spec
+        root = BRANCHES[slug]["quests"][0]["id"]
+        entries[slug] = f"guide_main_{parent}/{slug}/{root}"
+        old_entries[slug] = f"guide_{slug}/{root}"
     more = cross_links()
     for order, tree in enumerate(ordered_trees, 2):
         name = "guide_" + tree["slug"]
         guide = chapter(name, tree["title"], tree["icon"], groups[name], order, tree["group"])
         guide["quest_links"] = [link("welcome", -3.0, 0.0, name + ":")]
-        # Links jump to the first quest of another page: {"to": <page slug>, "x": .., "y": ..}
+        # Several branches can link to the same mod guide from different positions.
         for hop in tree.get("links", []) + more[tree["slug"]]:
-            guide["quest_links"].append(link(groups["guide_" + hop["to"]][0], hop["x"], hop["y"], name + ":"))
+            origin = "guide_" + hop.get("origin", tree["slug"]) + ":"
+            target = hop["to"]
+            guide["quest_links"].append(link(entries[target], hop["x"], hop["y"], origin, old_entries.get(target)))
         chapters.append(guide)
     return chapters, lang, chapter_groups_data
 
@@ -401,20 +456,21 @@ def ftb_escape(value):
 
 
 def paths_doc():
-    """docs/PATHS.md: every path, subspecialization and keystone, straight from the registry."""
+    """Generate the player guide from the path and Crest registry."""
     out = ["# Vyx-Craft paths", "",
-           "Generated by `scripts/generate-quests.py` from `scripts/paths/registry.py`. Each entry has its own page in the questbook.", "",
-           f"Pick one of **{len(MAIN_PATHS)} main paths**, specialize in any of **{len(SPECIAL)} specialized paths**, "
-           f"then join two of them in one of **{len(HYBRIDS)} subspecializations**. Nothing is locked: you can follow several at once and change your mind.", ""]
+           "Generated by `scripts/generate-quests.py` from `scripts/paths/registry.py`.", "",
+           f"Each of the **{len(MAIN_PATHS)} Main Paths** has six Specialization branches on the same page. "
+           f"Explore any of the **{len(SPECIAL)} Specializations** and follow the Crest links at the ends of their branches "
+           f"to discover **{len(HYBRIDS)} Advanced Specializations**.", ""]
     for slug, (title, tagline, specials) in MAIN_PATHS.items():
-        out += [f"## {title}", "", tagline + ".", "", "| Specialized path | Focus | Leads to |", "| :--- | :--- | :--- |"]
+        out += [f"## {title}", "", tagline + ".", "", "| Specialization | Focus | Leads to |", "| :--- | :--- | :--- |"]
         for s_slug, s_title, focus, _ in specials:
             leads = ", ".join(h[0] for h in HYBRIDS.values() if s_slug in h[1:3])
             out.append(f"| **{s_title}** | {focus} | {leads} |")
         out.append("")
-    out += ["## Subspecializations", "",
-            "Finish the page, craft its Crest and right-click it to attune. You can have one Crest active at a time. Right-click it again to remove it.", "",
-            "| Subspecialization | Joins | Play style | Always on | Trait |", "| :--- | :--- | :--- | :--- | :--- |"]
+    out += ["## Advanced Specializations", "",
+            "Combine two Specializations from different Main Paths. Follow their shared page to forge a Crest and right-click it to attune. You can have one Crest active at a time. Right-click it again to remove it.", "",
+            "| Advanced Specialization | Joins | Play style | Always on | Trait |", "| :--- | :--- | :--- | :--- | :--- |"]
     for title, a, b, style, bonus, trait in HYBRIDS.values():
         out.append(f"| **{title}** | {SPECIAL[a][1]} + {SPECIAL[b][1]} | {style} | {bonus} | {trait} |")
     out += ["", "## Keystones", "", "Each keystone is crafted from a pairing of mods, and late recipes of those mods need it. Check EMI for the recipe.", "",
@@ -440,7 +496,7 @@ def render():
         js += [f"  // {title}", f"  event.shapeless('{count}x {output}', ["]
         js += [f"    '{item}'," for item in inputs.split()]
         js.append(f"  ]).id('vyx:joint_{a}_{b}')")
-    crests = ["// Generated by scripts/generate-quests.py from the subspecialization pages.",
+    crests = ["// Generated by scripts/generate-quests.py from the Advanced Specialization pages.",
               "ServerEvents.recipes(event => {"]
     for tree in ALL_TREES:
         if tree["group"] == "hybrids":

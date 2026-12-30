@@ -1,0 +1,29 @@
+{
+  "requires": ["goety"],
+  "content": {
+    "goety_ice_spike_focus": {"type": "item", "content": "goety:ice_spike_focus", "amount": {"min": 1, "max": 1}, "unitWorth": 2000},
+    "goety_scatter_focus": {"type": "item", "content": "goety:scatter_focus", "amount": {"min": 1, "max": 1}, "unitWorth": 2000},
+    "goety_sensing_focus": {"type": "item", "content": "goety:sensing_focus", "amount": {"min": 1, "max": 1}, "unitWorth": 2000},
+    "goety_burrowing_focus": {"type": "item", "content": "goety:burrowing_focus", "amount": {"min": 1, "max": 1}, "unitWorth": 2000},
+    "goety_rotation_focus": {"type": "item", "content": "goety:rotation_focus", "amount": {"min": 1, "max": 1}, "unitWorth": 2000},
+    "goety_pulverize_focus": {"type": "item", "content": "goety:pulverize_focus", "amount": {"min": 1, "max": 1}, "unitWorth": 2000},
+    "goety_teeth_focus": {"type": "item", "content": "goety:teeth_focus", "amount": {"min": 1, "max": 1}, "unitWorth": 2000},
+    "goety_steaming_focus": {"type": "item", "content": "goety:steaming_focus", "amount": {"min": 1, "max": 1}, "unitWorth": 2000},
+    "goety_crafting_focus": {"type": "item", "content": "goety:crafting_focus", "amount": {"min": 1, "max": 1}, "unitWorth": 2000},
+    "goety_chilling_focus": {"type": "item", "content": "goety:chilling_focus", "amount": {"min": 1, "max": 1}, "unitWorth": 2000},
+    "goety_glow_light_focus": {"type": "item", "content": "goety:glow_light_focus", "amount": {"min": 1, "max": 1}, "unitWorth": 2000},
+    "goety_updraft_focus": {"type": "item", "content": "goety:updraft_focus", "amount": {"min": 1, "max": 1}, "unitWorth": 2000},
+    "goety_swarm_focus": {"type": "item", "content": "goety:swarm_focus", "amount": {"min": 1, "max": 1}, "unitWorth": 2000},
+    "goety_ignite_focus": {"type": "item", "content": "goety:ignite_focus", "amount": {"min": 1, "max": 1}, "unitWorth": 2000},
+    "goety_shocking_focus": {"type": "item", "content": "goety:shocking_focus", "amount": {"min": 1, "max": 1}, "unitWorth": 2000},
+    "goety_biting_focus": {"type": "item", "content": "goety:biting_focus", "amount": {"min": 1, "max": 1}, "unitWorth": 2000},
+    "goety_poison_dart_focus": {"type": "item", "content": "goety:poison_dart_focus", "amount": {"min": 1, "max": 1}, "unitWorth": 2000},
+    "goety_command_focus": {"type": "item", "content": "goety:command_focus", "amount": {"min": 1, "max": 1}, "unitWorth": 2000},
+    "goety_fireball_focus": {"type": "item", "content": "goety:fireball_focus", "amount": {"min": 1, "max": 1}, "unitWorth": 2000},
+    "goety_hunting_focus": {"type": "item", "content": "goety:hunting_focus", "amount": {"min": 1, "max": 1}, "unitWorth": 2000},
+    "goety_wind_blast_focus": {"type": "item", "content": "goety:wind_blast_focus", "amount": {"min": 1, "max": 1}, "unitWorth": 2000},
+    "goety_cushion_focus": {"type": "item", "content": "goety:cushion_focus", "amount": {"min": 1, "max": 1}, "unitWorth": 2000},
+    "goety_soul_light_focus": {"type": "item", "content": "goety:soul_light_focus", "amount": {"min": 1, "max": 1}, "unitWorth": 2000},
+    "goety_soul_bolt_focus": {"type": "item", "content": "goety:soul_bolt_focus", "amount": {"min": 1, "max": 1}, "unitWorth": 2000}
+  }
+}

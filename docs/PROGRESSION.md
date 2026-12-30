@@ -1,16 +1,34 @@
 # Vyx-Craft Progression & Cross-Mod Interconnect Design
 
-**Target:** Minecraft `1.21.1` · NeoForge `21.1.269` · 412 Mods  
+**Target:** Minecraft `1.21.1` · NeoForge `21.1.269` · 414 Mods  
 **Paths & Crests:** See [`docs/PLAYSTYLES.md`](./PLAYSTYLES.md) and [`docs/PATHS.md`](./PATHS.md)  
 **Core Pillars:**
-1. **Five Parallel Paths** — *The Engineer*, *The Archmage*, *The Occultist*, *The Warrior*, and *The Voyager* — each offering strong resource gathering and combat at every tier.
-2. **Synergies & Keystones, Never Hard Mod-Locks** — Skipping any individual mod never breaks progression. Base solo routes stay playable, cross-mod shortcuts give higher yields, and every late-game **Keystone** (`vyx:keystone_*`) has a Tier 4 boss-material fallback recipe.
+1. **5 Main Paths** — *The Engineer*, *The Archmage*, *The Occultist*, *The Warrior*, and *The Voyager* — each offering strong resource gathering and combat at every tier.
+2. **Synergies & Keystones** — You can skip one side of a Keystone pairing. Base solo routes stay playable, cross-mod shortcuts give higher yields, and every late-game **Keystone** (`vyx:keystone_*`) has a Tier 4 boss-material fallback recipe.
 3. **Zero Obsolescence** — Earlier systems (Create, Immersive Engineering, MineColonies, Silent Gear, Ars Nouveau, Astral Sorcery, Occultism, Malum, Thaumaturge, Hexerei) keep feeding Tier 4–5 recipes.
 4. **Tag-Based Branching Dimension Gates** — Realm gates use tier catalyst tags (`#vyx:tier_1_catalyst` through `#vyx:tier_5_catalyst`), boss trophy tags (`#vyx:boss_t1` through `#vyx:boss_t4`), and realm material tags (`#vyx:realm_t1` through `#vyx:realm_t5`). You can reach the endgame through multiple realm routes without being forced into every dimension.
 
 ---
 
+## Main Story Bosses
+
+Complete these **15 Hunt Board contracts** across Tiers 1–5. The table lists the bosses required for victory, including Goety and DivineRPG encounters.
+
+| Tier | Main Story Bosses |
+| --- | --- |
+| 1 | Ferrous Wroughtnaut, Void Blossom |
+| 2 | Ur-Ghast, Valkyrie Queen, The Vizier (Goety), Ancient Entity (DivineRPG) |
+| 3 | Wither Reincarnated, Fire Dragon, The Apostle (Goety) |
+| 4 | Warden, Ender Dragon, The Harbinger, Twilight Demon (DivineRPG) |
+| 5 | Ignis, Ender Guardian |
+
+For **Champions of Vyx-Craft**, also finish **The Chaos Guardian** by recovering a Chaos Shard in the outer End. This finale is separate from the Hunt Board.
+
+The remaining **27 Optional Bosses**, including The Ender Keeper and Lady Luna, offer specific endgame unlocks and Specialization objectives. Complete all **42 contracts** for **Master Hunter**, the optional 100% Hunt Board badge.
+
 ## 1. The Five Paths & Cross-Mod Bridges
+
+Each of the **5 Main Paths** has six connected branches on its quest tree, for **30 Specializations** in total. The **24 Advanced Specializations** each combine two Specializations from different Main Paths. Gather materials from both branches, craft the Crest and right-click to attune it. Visit **Crossroads** for Keystones and shared projects, or open a mod page for detailed instructions.
 
 > **Implementation rule:** Base recipes stay accessible (or keep a boss/realm fallback). Combining sibling mods rewards you with 2×–8× batch shortcuts (`vyx_synergies.js`), boss remembrances (`vyx_remembrances.js`), and the 12 path Keystones (`vyx_new_integrations.js`).
 

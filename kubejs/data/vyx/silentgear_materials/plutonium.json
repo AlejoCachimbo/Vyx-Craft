@@ -1,0 +1,75 @@
+{
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "metal",
+      "endgame"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "c:ingots/plutonium"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FFD45F0A",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "translate": "material.vyx.plutonium"
+    },
+    "name_prefix": ""
+  },
+  "properties": {
+    "silentgear:main": {
+      "armor": 23,
+      "armor/boots": 4,
+      "armor/chestplate": 9,
+      "armor/helmet": 4,
+      "armor/leggings": 6,
+      "armor_durability": 67,
+      "magic_armor": 15,
+      "armor_toughness": 10,
+      "attack_damage": 7.75,
+      "attack_speed": -0.05,
+      "charging_value": 1.3,
+      "draw_speed": -0.05,
+      "durability": 3080,
+      "enchantment_value": 18,
+      "harvest_speed": 16.0,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "minecraft:incorrect_for_netherite_tool",
+        "level_hint": "4",
+        "name": "netherite"
+      },
+      "magic_damage": 7,
+      "projectile_accuracy": 1.2,
+      "projectile_speed": 1.0,
+      "ranged_damage": 3.88,
+      "rarity": 107,
+      "traits": [
+        {
+          "conditions": [
+            {"type": "silentgear:material_ratio", "ratio": 0.5}
+          ],
+          "level": 2,
+          "trait": "silentgear:venom"
+        },
+        {
+          "conditions": [
+            {"type": "silentgear:material_ratio", "ratio": 0.5}
+          ],
+          "level": 1,
+          "trait": "silentgear:fireproof"
+        }
+      ]
+    },
+    "silentgear:rod": {
+      "traits": [
+        {"conditions": [], "level": 1, "trait": "silentgear:venom"}
+      ],
+      "durability": {"operation": "MULTIPLY_BASE", "value": 0.15}
+    }
+  }
+}

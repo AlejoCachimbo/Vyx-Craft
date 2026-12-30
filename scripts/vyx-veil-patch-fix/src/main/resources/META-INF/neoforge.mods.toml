@@ -1,0 +1,24 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "vyx_veil_patch_fix"
+version = "1.0.0"
+displayName = "Vyx Veil Patch Fix"
+description = "Restore the default OpenGL patch size after Veil draws tessellated geometry."
+
+[[mixins]]
+config = "vyx_veil_patch_fix.mixins.json"
+
+[[dependencies.vyx_veil_patch_fix]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+side = "CLIENT"
+
+[[dependencies.vyx_veil_patch_fix]]
+modId = "veil"
+type = "required"
+versionRange = "[4.6.0]"
+side = "CLIENT"

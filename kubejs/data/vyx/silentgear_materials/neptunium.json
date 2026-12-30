@@ -1,0 +1,81 @@
+{
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "metal",
+      "endgame"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "c:ingots/neptunium"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FF617777",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "translate": "material.vyx.neptunium"
+    },
+    "name_prefix": ""
+  },
+  "properties": {
+    "silentgear:main": {
+      "armor": 24,
+      "armor/boots": 4,
+      "armor/chestplate": 9,
+      "armor/helmet": 4,
+      "armor/leggings": 7,
+      "armor_durability": 75,
+      "magic_armor": 13,
+      "armor_toughness": 11,
+      "attack_damage": 7.75,
+      "attack_speed": -0.1,
+      "charging_value": 1.2,
+      "draw_speed": -0.1,
+      "durability": 3490,
+      "enchantment_value": 18,
+      "harvest_speed": 15.5,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "minecraft:incorrect_for_netherite_tool",
+        "level_hint": "4",
+        "name": "netherite"
+      },
+      "magic_damage": 6,
+      "projectile_accuracy": 1.2,
+      "projectile_speed": 1.0,
+      "ranged_damage": 3.88,
+      "rarity": 106,
+      "traits": [
+        {
+          "conditions": [
+            {"type": "silentgear:material_ratio", "ratio": 0.5}
+          ],
+          "level": 2,
+          "trait": "silentgear:sturdy"
+        },
+        {
+          "conditions": [
+            {"type": "silentgear:material_ratio", "ratio": 0.5}
+          ],
+          "level": 3,
+          "trait": "silentgear:magnetic"
+        }
+      ]
+    },
+    "silentgear:rod": {
+      "traits": [
+        {"conditions": [], "level": 2, "trait": "silentgear:magnetic"}
+      ],
+      "durability": {"operation": "MULTIPLY_BASE", "value": 0.15}
+    },
+    "silentgear:coating": {
+      "armor_toughness": {"operation": "ADD", "value": 2},
+      "traits": [
+        {"conditions": [], "level": 1, "trait": "silentgear:magnetic"}
+      ]
+    }
+  }
+}

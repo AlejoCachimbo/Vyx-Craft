@@ -1,4 +1,4 @@
-"""Hybrid subspecialization pages (batch 3):
+"""Advanced Specialization pages (batch 3):
 Blood Knight, Beast Rider, Grave Hunter, Lich Regent, Void Pilgrim, Dragonsmith.
 """
 

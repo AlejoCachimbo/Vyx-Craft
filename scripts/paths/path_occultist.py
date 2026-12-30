@@ -1,21 +1,19 @@
-"""Path pages for The Occultist main path and its 6 specialized paths."""
+"""The Occultist trunk and its six Specialization branches."""
 
 TREES = [
-    # =========================================================================
-    # MAIN PATH: THE OCCULTIST (12 Quests, 6 Specialized Path Links)
-    # =========================================================================
     {
         "slug": "main_occultist",
         "group": "main",
         "title": "The Occultist",
         "icon": "vyx:emblem_occultist",
-        "links": [
-            {"to": "path_vampire", "x": 3.0, "y": -6.5},
-            {"to": "path_werewolf", "x": 6.0, "y": -6.5},
-            {"to": "path_bloodmage", "x": 9.0, "y": -1.5},
-            {"to": "path_necromancer", "x": 9.0, "y": 1.5},
-            {"to": "path_reaper", "x": 3.0, "y": 6.5},
-            {"to": "path_demonologist", "x": 6.0, "y": 6.5},
+        # Specialization, trunk prerequisite, branch origin (x, y).
+        "branches": [
+            ("bloodmage", "oc_intro", -12, -19),
+            ("vampire", "oc_fang", 13, -19),
+            ("werewolf", "oc_pelt", 38, -19),
+            ("necromancer", "oc_intro", -11, 22),
+            ("reaper", "oc_spirit_start", 14, 22),
+            ("demonologist", "oc_chalk_start", 40, 21),
         ],
         "quests": [
             {
@@ -34,13 +32,14 @@ TREES = [
                 "desc": [
                     "Choose from six dark arts: Vampire Lord (blood and minions), Alpha Werewolf (beast forms), Necromancer (undead army), Blood Mage (altars and blood spells), Soul Reaper (scythes and spirits), and Demonologist (bound spirit pacts).",
                     "Warning: Vampire and Werewolf transform you and cannot be mixed. Vampires burn in sun; werewolves fear silver and lose armor in beast form. Drink milk before turning. Cure with an Altar of Cleansing (vampire) or Strange Injection at an Injection Chair (werewolf).",
+                    "Follow any of the six branches on this page. The Crest links at each branch’s end open Advanced Specializations. Combine two Specializations from different Main Paths to forge a Crest, then right-click it to attune.",
                 ],
             },
             # --- Upper branch: Night & Fang (Vampire + Werewolf) ---
             {
                 "id": "oc_fang",
                 "title": "First Blood of the Night",
-                "subtitle": "Claim Vampire Fangs and open the Vampire Lord branch",
+                "subtitle": "Claim Vampire Fangs and follow the Vampire Lord branch",
                 "x": 3.0,
                 "y": -4.0,
                 "deps": ["oc_intro"],
@@ -51,13 +50,13 @@ TREES = [
                 "shape": "square",
                 "desc": [
                     "Hunt vampires at night or explore a Vampire Forest to collect a Vampire Fang. Eating a fang or using a Sanguinare Injection starts Sanguinare Vampiris, which turns you into a vampire unless you drink milk.",
-                    "If you want to stay human, keep the fang for crafting an Altar of Cleansing or Hunter gear instead. Open the Vampire Lord path above to follow Vampirism, Vampire's Delight, Create Vampirism, Graveyard, EvilCraft, and NeoVitae.",
+                    "If you want to stay human, keep the fang for crafting an Altar of Cleansing or Hunter gear instead. Follow the Vampire Lord branch on this page to explore Vampirism, Vampire's Delight, Create Vampirism, Graveyard, EvilCraft, and NeoVitae.",
                 ],
             },
             {
                 "id": "oc_pelt",
                 "title": "Scent of the Pack",
-                "subtitle": "Gather Werewolf Pelt and open the Alpha Werewolf branch",
+                "subtitle": "Gather Werewolf Pelt and follow the Alpha Werewolf branch",
                 "x": 6.0,
                 "y": -4.0,
                 "deps": ["oc_fang"],
@@ -68,7 +67,7 @@ TREES = [
                 "shape": "square",
                 "desc": [
                     "Track werewolves in dark forests to gather Pelts. Getting scratched can inflict Lupus Sanguinem, which turns you into a werewolf the next time you sleep unless you drink milk first.",
-                    "Silver ingots deal heavy bonus damage to werewolves and craft Hunter bolts and swords. Open the Alpha Werewolf path above to master Beast, Survivalist, and Human forms alongside Vampirism, Ice and Fire, Hexerei, and Hexalia.",
+                    "Silver ingots deal heavy bonus damage to werewolves and craft Hunter bolts and swords. Follow the Alpha Werewolf branch on this page to master Beast, Survivalist, and Human forms alongside Vampirism, Ice and Fire, Hexerei, and Hexalia.",
                 ],
             },
             {
@@ -121,7 +120,7 @@ TREES = [
                 "shape": "hexagon",
                 "desc": [
                     "Convert blood freely between EvilCraft Blood Buckets, NeoVitae Essentia Vitae Buckets, and Iron's Spellbooks Blood Vials in your crafting grid or a Create Mechanical Mixer.",
-                    "This bridge lets one mob farm or Ara Vitae power EvilCraft infusion, NeoVitae rituals, and Iron's blood spells at the same time. Follow the Blood Mage link to the right for full progression.",
+                    "This bridge lets one mob farm or Ara Vitae power EvilCraft infusion, NeoVitae rituals, and Iron's blood spells at the same time. Follow the Blood Mage branch on this page for full progression.",
                 ],
             },
             # --- Mid-lower branch: Necromancer ---
@@ -156,14 +155,14 @@ TREES = [
                 "shape": "hexagon",
                 "desc": [
                     "Build a Goety Dark Altar for Necroturgy rituals and place Decorative Tombstones on natural ground so wandering Grave Souls gather around your base.",
-                    "Goety gives you an army of undead servants while Corail Tombstone protects your gear with graves, Soul Receptacles, and Knowledge of Death perks. Open the Necromancer link to the right.",
+                    "Goety gives you an army of undead servants while Corail Tombstone protects your gear with graves, Soul Receptacles, and Knowledge of Death perks. Follow the Necromancer branch on this page.",
                 ],
             },
             # --- Lower branch: Soul Reaper + Demonologist ---
             {
                 "id": "oc_spirit_start",
                 "title": "Reap the First Spirits",
-                "subtitle": "Craft a Malum Crude Scythe and open the Soul Reaper path",
+                "subtitle": "Craft a Malum Crude Scythe and follow the Soul Reaper branch",
                 "x": 3.0,
                 "y": 4.0,
                 "deps": ["oc_intro"],
@@ -174,13 +173,13 @@ TREES = [
                 "shape": "square",
                 "desc": [
                     "Craft a Crude Scythe to cleave elemental spirits out of slain mobs. Different mobs yield Sacred, Wicked, Arcane, Eldritch, Aerial, Aqueous, Earthen, and Infernal spirits.",
-                    "Malum spirits fuel Spirit Altars, EvilCraft crossovers, and deterministic Grave's Dust recipes in Vyx-Craft. Follow the Soul Reaper link below to master Malum, EvilCraft, Forbidden and Arcanus, and Corail Tombstone.",
+                    "Malum spirits fuel Spirit Altars, EvilCraft crossovers, and deterministic Grave's Dust recipes in Vyx-Craft. Follow the Soul Reaper branch on this page to master Malum, EvilCraft, Forbidden and Arcanus, and Corail Tombstone.",
                 ],
             },
             {
                 "id": "oc_chalk_start",
                 "title": "Third Eye and Chalk",
-                "subtitle": "Draw Occultism pentacles and open the Demonologist path",
+                "subtitle": "Draw Occultism pentacles and follow the Demonologist branch",
                 "x": 6.0,
                 "y": 4.0,
                 "deps": ["oc_spirit_start"],
@@ -191,7 +190,7 @@ TREES = [
                 "shape": "square",
                 "desc": [
                     "Craft the Dictionary of Spirits and White Chalk. Eat Demon's Dream fruit to gain Third Eye, break Otherworld Trees, and burn materials in Spiritfire for Otherstone and Otherworld Ashes.",
-                    "Occultism pentacles summon Foliots, Djinni, Afrits, and Marids for ore crushing and dimensional storage. Follow the Demonologist link below to connect Occultism, Goety, Thaumaturge, and digital spirit vaults.",
+                    "Occultism pentacles summon Foliots, Djinni, Afrits, and Marids for ore crushing and dimensional storage. Follow the Demonologist branch on this page to connect Occultism, Goety, Thaumaturge, and digital spirit vaults.",
                 ],
             },
             {
@@ -258,7 +257,6 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_vampire",
-        "group": "p_occultist",
         "title": "Vampire Lord",
         "icon": "vyx:emblem_vampire",
         "links": [
@@ -485,8 +483,8 @@ TREES = [
                 "id": "vp_sanguine_keystone",
                 "title": "Sanguine Silver",
                 "subtitle": "Forge the Sanguine Silver keystone across the blood mods",
-                "x": 12.0,
-                "y": 3.0,
+                "x": 13.0,
+                "y": 4.0,
                 "deps": ["vp_blood_spell"],
                 "item": "vyx:keystone_sanguine",
                 "icon": "vyx:keystone_sanguine",
@@ -522,8 +520,8 @@ TREES = [
                 "id": "vp_hunt_hunters",
                 "title": "Break the Hunter Patrols",
                 "subtitle": "Eliminate three Advanced Hunters defending hunter camps",
-                "x": 15.0,
-                "y": 3.0,
+                "x": 14.0,
+                "y": 2.0,
                 "deps": ["vp_lord"],
                 "item": {"type": "kill", "entity": "vampirism:advanced_hunter", "value": 3},
                 "icon": "vampirism:vampire_fang",
@@ -545,7 +543,6 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_werewolf",
-        "group": "p_occultist",
         "title": "Alpha Werewolf",
         "icon": "vyx:emblem_werewolf",
         "links": [
@@ -559,7 +556,7 @@ TREES = [
             {"to": "wild_hunts", "x": 9.0, "y": 5.5},
             {"to": "iceandfire", "x": 12.0, "y": 5.5},
             {"to": "path_dragonlord", "x": 15.0, "y": 5.5},
-            {"to": "malum", "x": 12.0, "y": 3.0},
+            {"to": "malum", "x": 12.0, "y": 2.0},
         ],
         "quests": [
             {
@@ -757,8 +754,8 @@ TREES = [
                 "id": "ww_mutants",
                 "title": "Hunt the Mutants",
                 "subtitle": "Test your werewolf forms against a Mutant Zombie",
-                "x": 9.0,
-                "y": 3.0,
+                "x": 8.5,
+                "y": 2.0,
                 "deps": ["ww_wild_hunt"],
                 "item": {"type": "kill", "entity": "mutantmonsters:mutant_zombie", "value": 1},
                 "icon": "mutantmonsters:hulk_hammer",
@@ -817,7 +814,6 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_necromancer",
-        "group": "p_occultist",
         "title": "Necromancer",
         "icon": "vyx:emblem_necromancer",
         "links": [
@@ -873,8 +869,8 @@ TREES = [
                 "id": "nc_ankh",
                 "title": "Graves and Ankh of Prayer",
                 "subtitle": "Attract Grave Souls and unlock Knowledge of Death perks",
-                "x": 6.0,
-                "y": -3.0,
+                "x": 3.0,
+                "y": -4.0,
                 "deps": ["nc_altar"],
                 "item": "tombstone:ankh_of_prayer tombstone:decorative_tombstone",
                 "icon": "tombstone:ankh_of_prayer",
@@ -1048,8 +1044,8 @@ TREES = [
                 "id": "nc_spirit_chambers",
                 "title": "Ethereal Ectoplasm and Pentacles",
                 "subtitle": "Convert Born in Chaos spirits and link Occultism spirit gems",
-                "x": 12.0,
-                "y": 3.0,
+                "x": 13.5,
+                "y": 4.0,
                 "deps": ["nc_cataclysm"],
                 "item": "occultism:spirit_attuned_gem*2 born_in_chaos_v1:ethereal_spirit*2 goety:ectoplasm*4",
                 "icon": "occultism:spirit_attuned_gem",
@@ -1084,8 +1080,8 @@ TREES = [
                 "id": "nc_hunt_bonescallers",
                 "title": "Silence Rival Bonescallers",
                 "subtitle": "Defeat three Born in Chaos Bonescallers at night",
-                "x": 3.0,
-                "y": -3.0,
+                "x": 4.0,
+                "y": -2.0,
                 "deps": ["nc_army"],
                 "item": {"type": "kill", "entity": "born_in_chaos_v1:bonescaller", "value": 3},
                 "icon": "born_in_chaos_v1:bonescaller_staff",
@@ -1101,8 +1097,8 @@ TREES = [
                 "id": "nc_hunt_apostle",
                 "title": "Defeat the Apostle",
                 "subtitle": "Summon and conquer Goety's Nether Apostle",
-                "x": 18.0,
-                "y": 3.0,
+                "x": 14.0,
+                "y": 2.0,
                 "deps": ["nc_mender"],
                 "item": {"type": "kill", "entity": "goety:apostle", "value": 1},
                 "icon": "goety:ectoplasm",
@@ -1124,7 +1120,6 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_bloodmage",
-        "group": "p_occultist",
         "title": "Blood Mage",
         "icon": "vyx:emblem_bloodmage",
         "links": [
@@ -1412,7 +1407,7 @@ TREES = [
                 "title": "Trial of Daemonium Doloris",
                 "subtitle": "Open the Demon Realm and defeat the Foreman (Daemonium Doloris)",
                 "x": 15.0,
-                "y": 0.0,
+                "y": -1.0,
                 "deps": ["bm_orb"],
                 "item": {"type": "kill", "entity": "neovitae:daemonium_doloris", "value": 1},
                 "icon": "neovitae:sentient_sword",
@@ -1434,7 +1429,6 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_reaper",
-        "group": "p_occultist",
         "title": "Soul Reaper",
         "icon": "vyx:emblem_reaper",
         "links": [
@@ -1723,7 +1717,7 @@ TREES = [
                 "title": "Reap the Corrupted Champion",
                 "subtitle": "Defeat the Graveyard Lich in its prison",
                 "x": 15.0,
-                "y": 0.0,
+                "y": -1.0,
                 "deps": ["rp_pewter"],
                 "item": {"type": "kill", "entity": "graveyard:lich", "value": 1},
                 "icon": "malum:soul_stained_steel_ingot",
@@ -1745,7 +1739,6 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_demonologist",
-        "group": "p_occultist",
         "title": "Demonologist",
         "icon": "vyx:emblem_demonologist",
         "links": [
@@ -1925,8 +1918,8 @@ TREES = [
                 "id": "dm_spirit_vault",
                 "title": "Digital Spirit Storage",
                 "subtitle": "Bridge Occultism Storage Accessors with Sophisticated Storage and AE2",
-                "x": 15.0,
-                "y": 0.0,
+                "x": 13.5,
+                "y": -1.5,
                 "deps": ["dm_marid"],
                 "item": "occultism:storage_remote sophisticatedstorage:controller ae2:storage_bus",
                 "icon": "occultism:storage_remote",
@@ -2022,7 +2015,7 @@ TREES = [
                 "xp": 190,
                 "shape": "octagon",
                 "desc": [
-                    "Storm a Woodland Mansion and defeat the Goety Vizier (Tier 2). Clear his vexes and guard spikes so you can close the gap cleanly.",
+                    "Use a Dark Scroll inside a Woodland Mansion to summon the Goety Vizier (Tier 2). Shoot the Irks before he can drain them to heal and dodge the fangs underfoot.",
                     "Defeating the Vizier drops Soul Ruby materials that expand your dark ritual arsenal.",
                 ],
             },
@@ -2030,8 +2023,8 @@ TREES = [
                 "id": "dm_hunt_marid",
                 "title": "Subdue an Unbound Marid",
                 "subtitle": "Summon and defeat an Unbound Marid in your pentacle",
-                "x": 18.0,
-                "y": 3.0,
+                "x": 15.0,
+                "y": 0.5,
                 "deps": ["dm_spirit_vault"],
                 "item": {"type": "kill", "entity": "occultism:marid_unbound", "value": 1},
                 "icon": "occultism:book_of_binding_marid",

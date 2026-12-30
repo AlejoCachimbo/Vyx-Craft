@@ -1,0 +1,11 @@
+{
+  "requires": ["mowziesmobs"],
+  "content": {
+    "mowziesmobs_gong": {"type": "item", "content": "mowziesmobs:gong", "amount": {"min": 1, "max": 1}, "unitWorth": 1000},
+    "mowziesmobs_foliaath_seed": {"type": "item", "content": "mowziesmobs:foliaath_seed", "amount": {"min": 1, "max": 1}, "unitWorth": 1000},
+    "mowziesmobs_sand_rake": {"type": "item", "content": "mowziesmobs:sand_rake", "amount": {"min": 1, "max": 1}, "unitWorth": 1000},
+    "mowziesmobs_bluff_rod": {"type": "item", "content": "mowziesmobs:bluff_rod", "amount": {"min": 1, "max": 1}, "unitWorth": 1000},
+    "mowziesmobs_music_disc_petiole": {"type": "item", "content": "mowziesmobs:music_disc_petiole", "amount": {"min": 1, "max": 1}, "unitWorth": 1000},
+    "mowziesmobs_captured_grottol": {"type": "item", "content": "mowziesmobs:captured_grottol", "amount": {"min": 1, "max": 1}, "unitWorth": 1000}
+  }
+}
