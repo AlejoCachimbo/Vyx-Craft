@@ -61,7 +61,22 @@ try { VyxEchoColonyMgr = Java.loadClass('com.minecolonies.api.colony.IColonyMana
 try { VyxEchoAccessories = Java.loadClass('io.wispforest.accessories.api.AccessoriesCapability') } catch (e) {}
 
 var VYX_ECHO_COOLDOWN_TICKS = 1200 // 60 s per boss type per player
-var vyxEchoBossDamagers = new Map() // bossUuid -> Set<playerUuid>
+var VyxEchoGoetySouls = null
+var VyxEchoGoetyTotem = null
+var VyxEchoAirCap = null
+var VyxEchoVampire = null
+var VyxEchoDrinkCtx = null
+try {
+  VyxEchoGoetySouls = Java.loadClass('com.Polarice3.Goety.utils.SEHelper')
+  VyxEchoGoetyTotem = Java.loadClass('com.Polarice3.Goety.utils.TotemFinder')
+} catch (e) {}
+try { VyxEchoAirCap = Java.loadClass('me.desht.pneumaticcraft.api.PNCCapabilities').AIR_HANDLER_ITEM } catch (e) {}
+try {
+  VyxEchoVampire = Java.loadClass('de.teamlapen.vampirism.entity.player.vampire.VampirePlayer')
+  VyxEchoDrinkCtx = Java.loadClass('de.teamlapen.vampirism.entity.vampire.DrinkBloodContext')
+} catch (e) {}
+
+var vyxEchoBossDamagers = new Map() // bossUuid -> { tick, players: Set<playerUuid> }
 var vyxEchoPaidBosses = new Map()   // bossUuid -> paidAtTick
 var vyxEchoPlayerTypeCd = new Map() // playerUuid + '|' + bossKey -> readyAtTick
 var vyxEchoErrContexts = {}
@@ -83,7 +98,7 @@ function vyxEchoGetBossMeta(entity) {
     return { key: 'asc:' + (ascId || String(entity.type)), name: ascName, tier: ascTier, mini: false, scale: 1.25 }
   }
   var typeId = String(entity.type)
-  var boss = global.VYX_BOSSES && global.VYX_BOSSES[typeId]
+  var boss = global.vyxGetBossDef(entity)
   if (!boss) return null
   var mini = !!boss.mini
   var name = String(entity.displayName.getString())
@@ -108,6 +123,7 @@ function vyxEchoScanPlayerGear(player) {
     mods: {},
     evilFluidStacks: [],
     feStacks: [],
+    airStacks: [],
     malumPouch: null,
     relicStacks: [],
     hasApothGear: false,
@@ -134,6 +150,11 @@ function vyxEchoScanPlayerGear(player) {
       try {
         var ecap = stack.getCapability(VyxEchoEnergyCap)
         if (ecap && ecap.canReceive()) gear.feStacks.push(stack)
+      } catch (e) {}
+    }
+    if (modId === 'pneumaticcraft' && VyxEchoAirCap) {
+      try {
+        if (stack.getCapability(VyxEchoAirCap)) gear.airStacks.push(stack)
       } catch (e) {}
     }
     if (isEquipped && VyxEchoIRelic && gear.relicStacks.length < 4) {
@@ -434,7 +455,54 @@ function vyxEchoGrantToPlayer(player, meta) {
     }
   }
 
-  // 11. MineColonies: invigorate citizens of the player's colony
+  // 11. Goety: soul energy for a carried soul totem or a bound Arca
+  if (VyxEchoGoetySouls) {
+    try {
+      var totem = VyxEchoGoetyTotem.FindTotem(player)
+      if (VyxEchoGoetySouls.getSEActive(player) || (totem && !totem.isEmpty())) {
+        var souls = Math.max(25, Math.round(tier * 100 * scale))
+        VyxEchoGoetySouls.increaseSouls(player, souls)
+        parts.push('+' + souls + ' Soul Energy')
+      }
+    } catch (e) {
+      vyxEchoErr('goety', e)
+    }
+  }
+
+  // 12. PneumaticCraft: compressed air for carried tools, canisters and armor
+  if (gear.airStacks.length > 0) {
+    try {
+      var airTotal = 0
+      for (var ai = 0; ai < gear.airStacks.length; ai++) {
+        if (Number(gear.airStacks[ai].getCount()) > 1) continue
+        var air = gear.airStacks[ai].getCapability(VyxEchoAirCap)
+        var airRoom = Math.floor((Number(air.maxPressure()) - Number(air.getPressure())) * Number(air.getVolume()))
+        var airAdd = Math.min(airRoom, Math.round(tier * 5000 * scale))
+        if (airAdd > 0) {
+          air.addAir(airAdd)
+          airTotal += airAdd
+        }
+      }
+      if (airTotal > 0) parts.push('+' + vyxEchoFormatNum(airTotal) + ' mL Air')
+    } catch (e) {
+      vyxEchoErr('pneumaticcraft', e)
+    }
+  }
+
+  // 13. Vampirism: the kill feeds vampires
+  if (VyxEchoVampire && !isFake) {
+    try {
+      var vamp = VyxEchoVampire.get(player)
+      if (vamp && Number(vamp.getLevel()) > 0) {
+        vamp.drinkBlood(Math.max(2, Math.round(tier * 3 * scale)), 1.0, false, VyxEchoDrinkCtx.none())
+        parts.push('Blood thirst sated')
+      }
+    } catch (e) {
+      vyxEchoErr('vampirism', e)
+    }
+  }
+
+  // 14. MineColonies: invigorate citizens of the player's colony
   if (VyxEchoColonyMgr) {
     try {
       var mgr = VyxEchoColonyMgr.getInstance()
@@ -490,26 +558,50 @@ EntityEvents.afterHurt(function (event) {
 
     var bUuid = String(target.uuid)
     var set = vyxEchoBossDamagers.get(bUuid)
+    var hitTick = Number(target.level.server.tickCount)
     if (!set) {
-      set = new Set()
+      set = { tick: hitTick, players: new Set() }
       vyxEchoBossDamagers.set(bUuid, set)
+      // Bosses that leave without dying never clear their entry: drop old ones.
+      if (vyxEchoBossDamagers.size > 256) {
+        vyxEchoBossDamagers.forEach(function (rec, id) {
+          if (hitTick - rec.tick > 12000) vyxEchoBossDamagers.delete(id)
+        })
+      }
     }
-    set.add(String(source.player.uuid))
+    set.tick = hitTick
+    set.players.add(String(source.player.uuid))
   } catch (e) {
     vyxEchoErr('trackDamager', e)
   }
 })
 
 // Echoes earned while on the death screen, paid on respawn (items and charge given to a dead player are lost).
-var vyxEchoPending = new Map()
+// Kept in the save, so logging out or a restart never loses them.
+function vyxEchoAddPending(server, pId, meta) {
+  var key = 'vyx_echo_pending_' + pId
+  var pd = server.persistentData
+  var list = pd.contains(key) ? JSON.parse(String(pd.getString(key))) : []
+  list.push({ key: String(meta.key), name: String(meta.name), tier: Number(meta.tier), mini: !!meta.mini, scale: Number(meta.scale) })
+  pd.putString(key, JSON.stringify(list))
+}
 
-PlayerEvents.respawned(function (event) {
-  var pId = String(event.player.uuid)
-  var metas = vyxEchoPending.get(pId)
-  if (!metas) return
-  vyxEchoPending.delete(pId)
-  for (var i = 0; i < metas.length; i++) vyxEchoGrantToPlayer(event.player, metas[i])
-})
+function vyxEchoPayPending(player) {
+  try {
+    if (!player.isAlive()) return
+    var key = 'vyx_echo_pending_' + String(player.uuid)
+    var pd = player.server.persistentData
+    if (!pd.contains(key)) return
+    var metas = JSON.parse(String(pd.getString(key)))
+    pd.remove(key)
+    for (var i = 0; i < metas.length; i++) vyxEchoGrantToPlayer(player, metas[i])
+  } catch (e) {
+    vyxEchoErr('payPending', e)
+  }
+}
+
+PlayerEvents.respawned(function (event) { vyxEchoPayPending(event.player) })
+PlayerEvents.loggedIn(function (event) { vyxEchoPayPending(event.player) })
 
 EntityEvents.death(function (event) {
   try {
@@ -535,7 +627,8 @@ EntityEvents.death(function (event) {
       })
     }
 
-    var damagers = vyxEchoBossDamagers.get(bUuid)
+    var damagerRec = vyxEchoBossDamagers.get(bUuid)
+    var damagers = damagerRec ? damagerRec.players : null
     vyxEchoBossDamagers.delete(bUuid)
 
     // Collect participants: survival/adventure players within 64 blocks, or anyone online who damaged it
@@ -568,8 +661,7 @@ EntityEvents.death(function (event) {
       if (player.isAlive()) {
         vyxEchoGrantToPlayer(player, meta)
       } else {
-        if (!vyxEchoPending.has(pId)) vyxEchoPending.set(pId, [])
-        vyxEchoPending.get(pId).push(meta)
+        vyxEchoAddPending(server, pId, meta)
       }
     })
   } catch (e) {

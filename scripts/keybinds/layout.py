@@ -79,6 +79,7 @@ RAW_KEY_PREFIXES: tuple[str, ...] = (
     "key.aether.",
     "key.clientsort.",
     "key.spartan_weaponry_unofficial.",
+    "railways.keyinfo.",
 )
 
 # GUI-only prefixes/IDs verified via bytecode (do not conflict with IN_GAME binds).
@@ -93,6 +94,7 @@ GUI_ONLY_PREFIXES: tuple[str, ...] = (
     "key.sophisticatedcore.",
     "key.simplytooltips.",
     "legendarytooltips.key.",
+    "key.extendedae.",
 )
 
 GUI_ONLY_IDS: frozenset[str] = frozenset({
@@ -103,6 +105,7 @@ GUI_ONLY_IDS: frozenset[str] = frozenset({
     "key.ponder.ponder",
     "key.ars_nouveau.open_documentation",
     "key.relics.research_relic",
+    "deployer.key.value_edit_box",
 })
 
 # Explicit overlap whitelist for IN_GAME / UNIVERSAL binds (Rule 3).
@@ -116,7 +119,7 @@ OVERLAP_WHITELIST: dict[tuple[str, str], dict[str, object]] = {
             "key.deep_aether.stratus_dash_ability.desc",
             "key.deeperdarker.boost",
         }),
-        "reason": "Mutually exclusive armour/set abilities (cannot wear two helmets/sets simultaneously; Cataclysm reads raw keys so stays plain Z).",
+        "reason": "Mutually exclusive armor/set abilities (cannot wear two helmets/sets simultaneously; Cataclysm reads raw keys so stays plain Z).",
     },
     ("key.keyboard.c", "NONE"): {
         "ids": frozenset({
@@ -133,13 +136,38 @@ OVERLAP_WHITELIST: dict[tuple[str, str], dict[str, object]] = {
         }),
         "reason": "loadToolbarActivator is Creative-only; dragon_down only fires while riding an Ice & Fire dragon.",
     },
+    ("key.keyboard.q", "ALT"): {
+        "ids": frozenset({
+            "keys.vampirism.suck",
+            "keys.werewolves.bite",
+        }),
+        "reason": "Mutually exclusive Vampirism factions (a player cannot be both a Vampire and a Werewolf).",
+    },
+    ("key.keyboard.e", "ALT"): {
+        "ids": frozenset({
+            "keys.werewolves.leap",
+            "keys.vampirism.vision",
+        }),
+        "reason": "Mutually exclusive Vampirism factions (Werewolf Leap vs Vampire Switch Vision).",
+    },
     ("key.keyboard.r", "NONE"): {
         "ids": frozenset({
             "keybinds.combat_roll.roll",
             "key.dragon_fireAttack",
             "key.immersive_aircraft.dismount",
+            "key.createbigcannons.pitch_mode",
+            "key.hexerei.broomActivate",
+            "key.goety.mount.roar",
+            "key.ad_astra.open_radio",
         }),
-        "reason": "Combat Roll is on foot; dragon_fireAttack and immersive_aircraft.dismount only fire while mounted/piloting.",
+        "reason": "Combat Roll is on foot only; the rest only fire while riding/piloting a mutually exclusive mount, vehicle, cannon carriage, or broom.",
+    },
+    ("key.keyboard.s", "NONE"): {
+        "ids": frozenset({
+            "key.back",
+            "key.immersiveengineering.magnetEquip",
+        }),
+        "reason": "Immersive Engineering intentionally uses double-tap S via a custom conflict context to equip the Magnetic Shield Glove without blocking walking backward.",
     },
     ("key.keyboard.g", "NONE"): {
         "ids": frozenset({
@@ -180,8 +208,26 @@ OVERLAP_WHITELIST: dict[tuple[str, str], dict[str, object]] = {
         "ids": frozenset({
             "key.jump",
             "key.aether.gravitite_jump_ability.desc",
+            "pneumaticcraft.boots.jet_boots",
+            "key.hexerei.broomUp",
+            "key.create_sa.flying",
         }),
-        "reason": "Gravitite jump augments vanilla Jump only when wearing a full Gravitite armour set.",
+        "reason": "Vanilla Jump augmented by mutually exclusive flight/mount-ascend controls (Gravitite set, Pneumatic Jet Boots, Create SA Jetpack, Hexerei Broom).",
+    },
+    ("key.keyboard.f12", "NONE"): {
+        "ids": frozenset({
+            "railways.keyinfo.bogey_menu",
+            "railways.keyinfo.cycle_menu",
+        }),
+        "reason": "Mutually exclusive Steam 'n' Rails held-item radial menus (Train Track/Bogey vs cyclable blocks); CRKeys reads raw keys so both stay plain on modifier-free F12.",
+    },
+    ("key.mouse.left", "NONE"): {
+        "ids": frozenset({
+            "key.attack",
+            "key.createbigcannons.fire_controlled_cannon",
+            "create_radar.key.binocular.fire",
+        }),
+        "reason": "Melee attack is suppressed while piloting a controlled cannon or scoping Radar Binoculars; cannon and binoculars cannot be active simultaneously.",
     },
     ("key.mouse.right", "NONE"): {
         "ids": frozenset({
@@ -190,14 +236,22 @@ OVERLAP_WHITELIST: dict[tuple[str, str], dict[str, object]] = {
         }),
         "reason": "Blood Shield only activates while holding the NeoVitae Orb of Vitae.",
     },
+    ("key.mouse.middle", "NONE"): {
+        "ids": frozenset({
+            "key.pickItem",
+            "key.immersiveengineering.railgunZoom",
+        }),
+        "reason": "IE ItemKeybindConflictContext restricts Railgun Zoom to when holding a scoped Railgun, separate from Pick Block.",
+    },
     ("key.keyboard.left.alt", "NONE"): {
         "ids": frozenset({
             "key.irons_spellbooks.spell_bar_modifier",
             "create.keyinfo.alt_modifier",
             "key.l2mods.alt",
             "key.immersive_aircraft.free_look",
+            "keyinfo.copycats.fill_copycat",
         }),
-        "reason": "Pure modifier / scroll / tooltip hold keys and aircraft-only free look; none open GUIs or disrupt Alt+key combos.",
+        "reason": "Pure modifier / scroll / tooltip / copycat hold keys and vehicle-only holds; none open GUIs or disrupt Alt+key combos.",
     },
     ("key.keyboard.left.shift", "NONE"): {
         "ids": frozenset({
@@ -208,8 +262,10 @@ OVERLAP_WHITELIST: dict[tuple[str, str], dict[str, object]] = {
             "key.mekanism.details",
             "key.ae2.mouse_wheel_item_modifier",
             "key.l2mods.shift",
+            "key.hexerei.broomDismount",
+            "key.aeroworks.joystick.free_camera",
         }),
-        "reason": "Passive hold/tooltip modifiers alongside vanilla sneak/sprint (user may swap Shift/Ctrl).",
+        "reason": "Passive hold/tooltip modifiers alongside vanilla sneak/sprint, plus context-exclusive dismount/escape/camera holds (Hexerei Broom, Aeroworks Joystick).",
     },
     ("key.keyboard.left.control", "NONE"): {
         "ids": frozenset({
@@ -218,8 +274,9 @@ OVERLAP_WHITELIST: dict[tuple[str, str], dict[str, object]] = {
             "create.keyinfo.ctrl_modifier",
             "key.ae2.part_placement_opposite",
             "key.mekanism.key_boost",
+            "key.hexerei.broomDown",
         }),
-        "reason": "Passive hold/placement/boost modifiers alongside vanilla sneak/sprint.",
+        "reason": "Passive hold/placement/boost modifiers alongside vanilla sneak/sprint, plus Broom descend while riding a Hexerei Broom.",
     },
     ("key.keyboard.up", "NONE"): {
         "ids": frozenset({
@@ -227,8 +284,9 @@ OVERLAP_WHITELIST: dict[tuple[str, str], dict[str, object]] = {
             "key.shouldersurfing.adjust_camera_in",
             "key.l2mods.up",
             "key.extend",
+            "key.create_sa.increase_reach",
         }),
-        "reason": "Context-exclusive arrow keys: Structurize build preview, third-person Shoulder Surfing, L2 overlay, Species Springling.",
+        "reason": "Context-exclusive arrow keys: Structurize build preview, third-person Shoulder Surfing, L2 overlay, Species Springling, Create SA Drone reach.",
     },
     ("key.keyboard.down", "NONE"): {
         "ids": frozenset({
@@ -236,8 +294,9 @@ OVERLAP_WHITELIST: dict[tuple[str, str], dict[str, object]] = {
             "key.shouldersurfing.adjust_camera_out",
             "key.l2mods.down",
             "key.retract",
+            "key.create_sa.decrease_reach",
         }),
-        "reason": "Context-exclusive arrow keys: Structurize build preview, third-person Shoulder Surfing, L2 overlay, Species Springling.",
+        "reason": "Context-exclusive arrow keys: Structurize build preview, third-person Shoulder Surfing, L2 overlay, Species Springling, Create SA Drone reach.",
     },
     ("key.keyboard.left", "NONE"): {
         "ids": frozenset({
@@ -297,25 +356,25 @@ LAYOUT: list[Bind] = [
     Bind("key.ars_nouveau.selection_hud", "key.keyboard.semicolon", "NONE", "key.keyboard.v", "NONE",
          "Spell Selection Radial HUD", "Ars Nouveau", "Ars Nouveau", "Plain ; (Ars ignores modifiers; moved off V)."),
 
-    # --- Armour Abilities (Z family; Cataclysm is raw-key so stays plain) ---
+    # --- Armor Abilities (Z family; Cataclysm is raw-key so stays plain) ---
     Bind("key.cataclysm.ability", "key.keyboard.z", "NONE", "key.keyboard.v", "NONE",
-         "Cataclysm Ability", "Armour Abilities", "L_Ender's Cataclysm", "Plain Z (Cataclysm reads raw keys; moved off V)."),
+         "Cataclysm Ability", "Armor Abilities", "L_Ender's Cataclysm", "Plain Z (Cataclysm reads raw keys; moved off V)."),
     Bind("key.cataclysm.helmet_ability", "key.keyboard.z", "NONE", "key.keyboard.c", "NONE",
-         "Cataclysm Helmet Ability", "Armour Abilities", "L_Ender's Cataclysm", "Plain Z (mutually exclusive helmet family)."),
+         "Cataclysm Helmet Ability", "Armor Abilities", "L_Ender's Cataclysm", "Plain Z (mutually exclusive helmet family)."),
     Bind("key.cataclysm.chestplate_ability", "key.keyboard.apostrophe", "NONE", "key.keyboard.y", "NONE",
-         "Cataclysm Chestplate Ability", "Armour Abilities", "L_Ender's Cataclysm", "Plain ' (raw-key safe; separate from helmet/boots)."),
+         "Cataclysm Chestplate Ability", "Armor Abilities", "L_Ender's Cataclysm", "Plain ' (raw-key safe; separate from helmet/boots)."),
     Bind("key.cataclysm.boots_ability", "key.keyboard.comma", "NONE", "key.keyboard.v", "NONE",
-         "Cataclysm Boots Ability", "Armour Abilities", "L_Ender's Cataclysm", "Plain , (raw-key safe; separate from helmet/chestplate)."),
+         "Cataclysm Boots Ability", "Armor Abilities", "L_Ender's Cataclysm", "Plain , (raw-key safe; separate from helmet/chestplate)."),
     Bind("key.legendary_monsters.helmet_ability", "key.keyboard.z", "NONE", "key.keyboard.c", "NONE",
-         "Legendary Monsters Helmet Ability", "Armour Abilities", "Legendary Monsters", "Plain Z (mutually exclusive helmet family)."),
+         "Legendary Monsters Helmet Ability", "Armor Abilities", "Legendary Monsters", "Plain Z (mutually exclusive helmet family)."),
     Bind("key.deep_aether.stratus_dash_ability.desc", "key.keyboard.z", "NONE", "key.keyboard.r", "NONE",
-         "Stratus Armour Dash", "Armour Abilities", "Deep Aether", "Plain Z (mutually exclusive full-set ability; moved off R)."),
+         "Stratus Armor Dash", "Armor Abilities", "Deep Aether", "Plain Z (mutually exclusive full-set ability; moved off R)."),
     Bind("key.deeperdarker.boost", "key.keyboard.z", "NONE", "key.keyboard.b", "NONE",
-         "Soul Elytra Boost", "Armour Abilities", "Deeper and Darker", "Plain Z (mutually exclusive chestplate boost; moved off B)."),
+         "Soul Elytra Boost", "Armor Abilities", "Deeper and Darker", "Plain Z (mutually exclusive chestplate boost; moved off B)."),
     Bind("key.legendary_monsters.mossy_chestplate_ability", "key.keyboard.z", "ALT", "key.keyboard.r", "NONE",
-         "Mossy Chestplate Ability", "Armour Abilities", "Legendary Monsters", "Alt+Z (modifier-safe; moved off R)."),
+         "Mossy Chestplate Ability", "Armor Abilities", "Legendary Monsters", "Alt+Z (modifier-safe; moved off R)."),
     Bind("key.legendary_monsters.fiery_boots_ability", "key.keyboard.x", "ALT", "key.keyboard.x", "NONE",
-         "Fiery Boots Ability", "Armour Abilities", "Legendary Monsters", "Alt+X (modifier-safe; moved off plain X)."),
+         "Fiery Boots Ability", "Armor Abilities", "Legendary Monsters", "Alt+X (modifier-safe; moved off plain X)."),
 
     # --- Bags & Storage (B family) ---
     Bind("key.sophisticatedbackpacks.open_backpack", "key.keyboard.b", "NONE", "key.keyboard.b", "NONE",
@@ -514,6 +573,223 @@ LAYOUT: list[Bind] = [
          "Placebo Supporter Wings", "Unbound (Rare / Duplicate)", "Placebo", "Cosmetic; removes Numpad clutter."),
     Bind("placebo.toggleTrails", UNBOUND, "NONE", "key.keyboard.keypad.9", "NONE",
          "Placebo Supporter Trails", "Unbound (Rare / Duplicate)", "Placebo", "Cosmetic; removes Numpad clutter."),
+
+    # --- Vampirism & Werewolves (Alt+Q/E/R combat + Alt+6..0 / Shift+0 / Ctrl+0) ---
+    Bind("keys.vampirism.suck", "key.keyboard.q", "ALT", "key.keyboard.v", "NONE",
+         "Vampire Feed (Suck Blood)", "Vampirism & Werewolves", "Vampirism", "Combat-safe Alt+Q; shares with Werewolf Bite (mutually exclusive factions)."),
+    Bind("keys.werewolves.bite", "key.keyboard.q", "ALT", "key.keyboard.v", "NONE",
+         "Werewolf Bite", "Vampirism & Werewolves", "Werewolves", "Combat-safe Alt+Q; shares with Vampire Feed (mutually exclusive factions)."),
+    Bind("keys.werewolves.leap", "key.keyboard.e", "ALT", "key.keyboard.left.control", "NONE",
+         "Werewolf Leap", "Vampirism & Werewolves", "Werewolves", "Combat-safe Alt+E (moved off Left Ctrl); shares with Vampire Vision (mutually exclusive factions)."),
+    Bind("keys.vampirism.vision", "key.keyboard.e", "ALT", "key.keyboard.n", "NONE",
+         "Vampire Switch Vision", "Vampirism & Werewolves", "Vampirism", "Combat-safe Alt+E (moved off N); shares with Werewolf Leap (mutually exclusive factions)."),
+    Bind("keys.vampirism.action", "key.keyboard.r", "ALT", "key.keyboard.r", "NONE",
+         "Faction Action Wheel", "Vampirism & Werewolves", "Vampirism", "Combat-safe Alt+R (moved off plain R Combat Roll); opens Vampire/Werewolf/Hunter action wheel."),
+    Bind("keys.vampirism.action1", "key.keyboard.6", "ALT", "key.keyboard.1", "ALT",
+         "Faction Quick Action 1", "Vampirism & Werewolves", "Vampirism", "Moved off Alt+1 (Iron's Spellbooks Quick Cast 1) onto combat-safe Alt+6."),
+    Bind("keys.vampirism.action2", "key.keyboard.7", "ALT", "key.keyboard.2", "ALT",
+         "Faction Quick Action 2", "Vampirism & Werewolves", "Vampirism", "Moved off Alt+2 (Iron's Spellbooks Quick Cast 2) onto combat-safe Alt+7."),
+    Bind("keys.vampirism.action3", "key.keyboard.8", "ALT", "key.keyboard.3", "ALT",
+         "Faction Quick Action 3", "Vampirism & Werewolves", "Vampirism", "Moved off Alt+3 (Iron's Spellbooks Quick Cast 3) onto combat-safe Alt+8."),
+    Bind("keys.vampirism.minion_task", "key.keyboard.9", "ALT", UNBOUND, "NONE",
+         "Minion Task Wheel", "Vampirism & Werewolves", "Vampirism", "Combat-safe Alt+9 right after Faction Quick Actions 1-3."),
+    Bind("keys.vampirism.select_ammo", "key.keyboard.0", "ALT", "key.keyboard.c", "NONE",
+         "Hunter Select Arrow Type", "Vampirism & Werewolves", "Vampirism", "Combat-safe Alt+0 (moved off C Zoom)."),
+    Bind("keys.vampirism.select_skills", "key.keyboard.0", "SHIFT", "key.keyboard.p", "NONE",
+         "Vampirism Menu", "Vampirism & Werewolves", "Vampirism", "Shift+0 in 0 family (moved off P Social Interactions)."),
+    Bind("keys.vampirism.skill_screen", "key.keyboard.0", "CONTROL", UNBOUND, "NONE",
+         "Vampirism Skill Screen", "Vampirism & Werewolves", "Vampirism", "Ctrl+0 paired with Vampirism Menu on Shift+0."),
+
+    # --- Goety (. Wand/Focus family, / Servants & Brew family, - Lich family, R Ravager Mount) ---
+    Bind("key.goety.focusCircle", "key.keyboard.period", "NONE", "key.keyboard.x", "NONE",
+         "Open Focus Wheel", "Goety", "Goety", "Plain . (single-press combat-safe radial; moved off X Ars Next Slot)."),
+    Bind("key.goety.activate_curio", "key.keyboard.period", "ALT", "key.keyboard.g", "NONE",
+         "Activate Goety Curio", "Goety", "Goety", "Combat-safe Alt+. in Goety . family (moved off G)."),
+    Bind("key.goety.wand", "key.keyboard.period", "SHIFT", "key.keyboard.z", "NONE",
+         "Open Wand Focus Slot", "Goety", "Goety", "Shift+. in Goety . family (moved off Z Armor Abilities)."),
+    Bind("key.goety.bag", "key.keyboard.period", "CONTROL", "key.keyboard.c", "NONE",
+         "Open Focus Bag", "Goety", "Goety", "Ctrl+. in Goety . family (moved off C Zoom)."),
+    Bind("key.goety.ceaseFire", "key.keyboard.slash", "ALT", "key.keyboard.b", "NONE",
+         "Servants Ceasefire / Attack", "Goety", "Goety", "Combat-safe Alt+/ right beside Goety . family (moved off B Backpack)."),
+    Bind("key.goety.dismiss", "key.keyboard.slash", "SHIFT", "key.keyboard.keypad.decimal", "NONE",
+         "Dismiss Temporary Servants", "Goety", "Goety", "Shift+/ paired with Ceasefire (moved off Numpad . for 60% keyboards)."),
+    Bind("key.goety.witch.brewCircle", "key.keyboard.slash", "CONTROL", "key.keyboard.j", "NONE",
+         "Open Brew Wheel", "Goety", "Goety", "Ctrl+/ in Goety / family (moved off J Quests)."),
+    Bind("key.goety.lich.lichForm", "key.keyboard.minus", "ALT", "key.keyboard.n", "NONE",
+         "Toggle Lich Form", "Goety", "Goety", "Alt+- in Goety Lich - family (moved off N Waypoint)."),
+    Bind("key.goety.lich.nightVision", "key.keyboard.minus", "SHIFT", "key.keyboard.m", "NONE",
+         "Lich Night Vision", "Goety", "Goety", "Shift+- in Goety Lich - family (moved off M Map)."),
+    Bind("key.goety.lich.magnet", "key.keyboard.minus", "CONTROL", "key.keyboard.r", "NONE",
+         "Lich Magnet", "Goety", "Goety", "Ctrl+- in Goety Lich - family (moved off R Roll)."),
+    Bind("key.goety.mount.roar", "key.keyboard.r", "NONE", "key.keyboard.r", "NONE",
+         "Ravager Mount Roar", "Goety", "Goety", "Plain R (mod default; only fires while riding a Goety Ravager)."),
+
+    # --- PneumaticCraft Armor (0 Kick + F6 family + Space Jet Boots) ---
+    Bind("pneumaticcraft.boots.jet_boots", "key.keyboard.space", "NONE", "key.keyboard.space", "NONE",
+         "Pneumatic Jet Boots Thrust", "Armor & Flight", "PneumaticCraft", "Space (mod default; augments Jump only while wearing Pneumatic Jet Boots)."),
+    Bind("pneumaticcraft.boots.kick", "key.keyboard.0", "NONE", "key.keyboard.x", "CONTROL",
+         "Pneumatic Boots Kick", "Armor & Flight", "PneumaticCraft", "Plain 0 (direct 60% combat-safe key; moved off illegal Ctrl+X)."),
+    Bind("pneumaticcraft.armor.options", "key.keyboard.f6", "NONE", "key.keyboard.u", "NONE",
+         "Pneumatic Armor Options", "Armor & Flight", "PneumaticCraft", "Primary Pneumatic Armor menu on F6 (moved off U Relics)."),
+    Bind("pneumaticcraft.chestplate.launcher", "key.keyboard.f6", "ALT", "key.keyboard.c", "CONTROL",
+         "Pneumatic Chestplate Launcher", "Armor & Flight", "PneumaticCraft", "Combat-safe Alt+F6 in F6 family (moved off illegal Ctrl+C)."),
+    Bind("pneumaticcraft.helmet.hack", "key.keyboard.f6", "SHIFT", "key.keyboard.h", "NONE",
+         "Pneumatic Helmet Hacking", "Armor & Flight", "PneumaticCraft", "Shift+F6 in F6 family (moved off H Accessories)."),
+    Bind("pneumaticcraft.helmet.debugging.drone", "key.keyboard.f6", "CONTROL", "key.keyboard.y", "NONE",
+         "Pneumatic Drone Debugging", "Armor & Flight", "PneumaticCraft", "Ctrl+F6 in F6 family (moved off Y Draconic)."),
+
+    # --- Ad Astra & Jetpacks (Ctrl+` + F10 family + Space/Arrows) ---
+    Bind("key.ad_astra.toggle_suit_flight", "key.keyboard.grave.accent", "CONTROL", "key.keyboard.v", "NONE",
+         "Toggle Space Suit Flight", "Armor & Flight", "Ad Astra", "Ctrl+` direct 60% flight toggle (moved off V Iron's Cast)."),
+    Bind("key.create_sa.flying", "key.keyboard.space", "NONE", "key.keyboard.space", "NONE",
+         "Create SA Jetpack Thrust", "Armor & Flight", "Create Stuff 'N Additions", "Space (mod default; only fires while wearing a Create SA Jetpack)."),
+
+    # --- Ender IO, Immersive Engineering & Mekanism Add-ons (` family, = family, IE item-exclusive) ---
+    Bind("key.enderio.travel_staff", "key.keyboard.grave.accent", "ALT", "key.keyboard.g", "NONE",
+         "Staff of Travelling Blink", "Ender IO, IE & Mekanism Add-ons", "Ender IO", "Combat-safe left-hand Alt+` (moved off G Simply Swords)."),
+    Bind("key.enderio.toggle_magnet", "key.keyboard.grave.accent", "SHIFT", "key.keyboard.m", "NONE",
+         "Toggle Electromagnet", "Ender IO, IE & Mekanism Add-ons", "Ender IO", "Shift+` paired with Staff of Travelling (moved off M Map)."),
+    Bind("key.immersiveengineering.magnetEquip", "key.keyboard.s", "NONE", "key.keyboard.s", "NONE",
+         "Magnetic Shield Glove (Double-Tap)", "Ender IO, IE & Mekanism Add-ons", "Immersive Engineering", "Double-tap S (mod default; custom IE conflict context safely shares S with Walk Back)."),
+    Bind("key.immersiveengineering.railgunZoom", "key.mouse.middle", "NONE", "key.mouse.middle", "NONE",
+         "Railgun Scope Zoom", "Ender IO, IE & Mekanism Add-ons", "Immersive Engineering", "Mouse Middle (mod default; ItemKeybindConflictContext only activates while holding scoped Railgun)."),
+    Bind("key.immersiveengineering.chemthrowerSwitch", "key.keyboard.f10", "CONTROL", UNBOUND, "NONE",
+         "Switch Chemthrower Tanks", "Ender IO, IE & Mekanism Add-ons", "Immersive Engineering", "Ctrl+F10 engineering tool toggle."),
+    Bind("key.mekanismcurios.quickteleport", "key.keyboard.equal", "ALT", "key.keyboard.i", "NONE",
+         "Mekanism Quick-Teleport", "Ender IO, IE & Mekanism Add-ons", "Mekanism Curios", "Alt+= in = family (moved off I Mekanism Mode)."),
+    Bind("key.mekanismcurios.portableteleporter", "key.keyboard.equal", "SHIFT", "key.keyboard.u", "NONE",
+         "Open Portable Teleporter", "Ender IO, IE & Mekanism Add-ons", "Mekanism Curios", "Shift+= in = family (moved off U Relics)."),
+    Bind("key.mekanismcurios.protableqio", "key.keyboard.equal", "CONTROL", "key.keyboard.y", "NONE",
+         "Open Portable QIO", "Ender IO, IE & Mekanism Add-ons", "Mekanism Curios", "Ctrl+= in = family (moved off Y Draconic; note upstream typo 'protableqio')."),
+
+    # --- Vehicles, Brooms, Cannons & Create Add-ons (F8/F9/F12 + context-exclusive) ---
+    Bind("create_mobile_packages.keyinfo.open_portable_stock_ticker", "key.keyboard.f8", "NONE", "key.keyboard.g", "NONE",
+         "Open Portable Stock Ticker", "Vehicles, Brooms & Create Add-ons", "Create Mobile Packages", "Plain F8 in Create F8 family (moved off G Simply Swords)."),
+    Bind("create_mobile_packages.keyinfo.open_player_networks_screen", "key.keyboard.f8", "SHIFT", "key.keyboard.h", "NONE",
+         "Mobile Packages Networks", "Vehicles, Brooms & Create Add-ons", "Create Mobile Packages", "Shift+F8 paired with Stock Ticker (moved off H Accessories)."),
+    Bind("simulated.keyinfo.rotate_mode", "key.keyboard.f9", "NONE", "key.keyboard.tab", "NONE",
+         "Physics Staff Rotate Mode", "Vehicles, Brooms & Create Add-ons", "Create Aeronautics / Simulated", "Plain F9 in Vehicles F9 family (moved off Tab Player List)."),
+    Bind("create_radar.key.binocular.use", "key.keyboard.f9", "ALT", "key.keyboard.v", "NONE",
+         "Radar Binocular Designate", "Vehicles, Brooms & Create Add-ons", "Create Radar", "Alt+F9 in Vehicles F9 family (moved off V Iron's Cast)."),
+    Bind("key.tracks.open_tuning", "key.keyboard.f9", "SHIFT", "key.keyboard.j", "NONE",
+         "Open Tracks Tuning", "Vehicles, Brooms & Create Add-ons", "Tracks", "Shift+F9 in Vehicles F9 family (moved off J Quests)."),
+    Bind("key.aero_cam_sync.toggle", "key.keyboard.f9", "CONTROL", "key.keyboard.i", "NONE",
+         "Toggle Vehicle Camera Tilt", "Vehicles, Brooms & Create Add-ons", "Aero Cam Sync", "Ctrl+F9 in Vehicles F9 family (moved off I Mekanism Mode)."),
+    Bind("railways.keyinfo.bogey_menu", "key.keyboard.f12", "NONE", "key.keyboard.left.alt", "NONE",
+         "Open Bogey Menu", "Vehicles, Brooms & Create Add-ons", "Steam 'n' Rails", "Plain F12 (raw-key safe via CRKeys; moved off Left Alt; shares F12 with Cycle Menu)."),
+    Bind("railways.keyinfo.cycle_menu", "key.keyboard.f12", "NONE", "key.keyboard.left.alt", "NONE",
+         "Open Block Cycle Menu", "Vehicles, Brooms & Create Add-ons", "Steam 'n' Rails", "Plain F12 (raw-key safe via CRKeys; moved off Left Alt; mutually exclusive item with Bogey Menu)."),
+    Bind("key.createbigcannons.fire_controlled_cannon", "key.mouse.left", "NONE", "key.mouse.left", "NONE",
+         "Fire Controlled Cannon", "Vehicles, Brooms & Create Add-ons", "Create Big Cannons", "Mouse Left (mod default; only fires while controlling a cannon)."),
+    Bind("key.createbigcannons.pitch_mode", "key.keyboard.r", "NONE", "key.keyboard.c", "NONE",
+         "Cannon Carriage Pitch Mode", "Vehicles, Brooms & Create Add-ons", "Create Big Cannons", "Plain R mount/vehicle family (moved off C Zoom; only fires on a cannon carriage)."),
+    Bind("create_radar.key.binocular.fire", "key.mouse.left", "NONE", "key.mouse.left", "NONE",
+         "Radar Binocular Fire", "Vehicles, Brooms & Create Add-ons", "Create Radar", "Mouse Left (mod default; only fires while scoping Radar Binoculars)."),
+    Bind("key.hexerei.broomUp", "key.keyboard.space", "NONE", "key.keyboard.space", "NONE",
+         "Broom Ascend", "Vehicles, Brooms & Create Add-ons", "Hexerei", "Space (mod default; only fires while riding a Hexerei Broom)."),
+    Bind("key.hexerei.broomDown", "key.keyboard.left.control", "NONE", "key.keyboard.left.control", "NONE",
+         "Broom Descend", "Vehicles, Brooms & Create Add-ons", "Hexerei", "Left Ctrl (mod default; only fires while riding a Hexerei Broom)."),
+    Bind("key.hexerei.broomDismount", "key.keyboard.left.shift", "NONE", "key.keyboard.left.shift", "NONE",
+         "Broom Dismount", "Vehicles, Brooms & Create Add-ons", "Hexerei", "Left Shift (mod default; matches vanilla dismount while riding a Broom)."),
+    Bind("key.hexerei.broomActivate", "key.keyboard.r", "NONE", "key.keyboard.g", "NONE",
+         "Broom Activate / Brush", "Vehicles, Brooms & Create Add-ons", "Hexerei", "Plain R mount/vehicle family (moved off G Simply Swords; only fires while riding a Broom)."),
+    Bind("key.ad_astra.open_radio", "key.keyboard.r", "NONE", "key.keyboard.r", "NONE",
+         "Rover / Vehicle Radio", "Vehicles, Brooms & Create Add-ons", "Ad Astra", "Plain R mount/vehicle family (mod default; only fires while riding an Ad Astra vehicle)."),
+    Bind("key.aeroworks.joystick.free_camera", "key.keyboard.left.shift", "NONE", "key.keyboard.left.shift", "NONE",
+         "Joystick Free Camera", "Vehicles, Brooms & Create Add-ons", "Aeroworks", "Left Shift (mod default; JOYSTICK_ACTIVE_CONTEXT only fires at an Aeroworks Joystick)."),
+    Bind("keyinfo.copycats.fill_copycat", "key.keyboard.left.alt", "NONE", "key.keyboard.left.alt", "NONE",
+         "Fill Copycat (Hold + Right-Click)", "Vehicles, Brooms & Create Add-ons", "Copycats+", "Left Alt (mod default; passive hold modifier when right-clicking a multistate copycat)."),
+    Bind("key.create_sa.increase_reach", "key.keyboard.up", "NONE", "key.keyboard.up", "NONE",
+         "Drone Increase Reach", "Vehicles, Brooms & Create Add-ons", "Create Stuff 'N Additions", "Up Arrow (mod default; context-exclusive drone control)."),
+    Bind("key.create_sa.decrease_reach", "key.keyboard.down", "NONE", "key.keyboard.down", "NONE",
+         "Drone Decrease Reach", "Vehicles, Brooms & Create Add-ons", "Create Stuff 'N Additions", "Down Arrow (mod default; context-exclusive drone control)."),
+
+    # --- GUI-Only New Mod Defaults (kept unchanged; skipped by IN_GAME conflict checks) ---
+    Bind("key.extendedae.viewpattern", "key.keyboard.p", "NONE", "key.keyboard.p", "NONE",
+         "View Pattern (GUI)", "GUI-Only Defaults", "ExtendedAE", "GUI-only (KeyConflictContext.GUI); kept at mod default P."),
+    Bind("key.extendedae.set_amount", "key.mouse.middle", "NONE", "key.mouse.middle", "NONE",
+         "Set Pattern Amount (GUI)", "GUI-Only Defaults", "ExtendedAE", "GUI-only (KeyConflictContext.GUI); kept at mod default Mouse Middle."),
+    Bind("deployer.key.value_edit_box", "key.mouse.middle", "NONE", "key.mouse.middle", "NONE",
+         "Open Value Edit Box (GUI)", "GUI-Only Defaults", "Deployer", "GUI-only (ValueSettingsScreenMixin); kept at mod default Mouse Middle."),
+
+    # --- Intentionally Unbound (New Mods: Rare / Cosmetic / Duplicate / Settings) ---
+    Bind("key.goety.lich.laugh", UNBOUND, "NONE", "key.keyboard.k", "NONE",
+         "Goety Lich Laugh", "Unbound (Rare / Duplicate)", "Goety", "Cosmetic emote; conflicted with Skill Tree on K."),
+    Bind("key.goety.witch.brewBag", UNBOUND, "NONE", "key.keyboard.h", "NONE",
+         "Goety Open Brew Bag", "Unbound (Rare / Duplicate)", "Goety", "Rare witch bag; Brew Wheel is on Ctrl+/, conflicted with Accessories on H."),
+    Bind("key.goety.witch.robe", UNBOUND, "NONE", "key.keyboard.v", "NONE",
+         "Goety Open Witches Robe", "Unbound (Rare / Duplicate)", "Goety", "Rare robe slot; conflicted with Iron's Cast on V."),
+    Bind("key.goety.witch.extractPotions", UNBOUND, "NONE", "key.keyboard.g", "NONE",
+         "Goety Extract Potions", "Unbound (Rare / Duplicate)", "Goety", "Rare witch action; conflicted with Simply Swords on G."),
+    Bind("key.goety.mount.freeRoam", UNBOUND, "NONE", "key.keyboard.h", "NONE",
+         "Goety Mount Autonomous", "Unbound (Rare / Duplicate)", "Goety", "Rare mount toggle; conflicted with Accessories on H."),
+    Bind("key.hexerei.glasses_zoom", UNBOUND, "NONE", "key.keyboard.z", "NONE",
+         "Hexerei Glasses Zoom", "Unbound (Rare / Duplicate)", "Hexerei", "Duplicate of Just Zoom on C."),
+    Bind("key.hexerei.book_hovering_recipe", UNBOUND, "NONE", "key.keyboard.r", "NONE",
+         "Hexerei Book Hover Recipe", "Unbound (Rare / Duplicate)", "Hexerei", "Raw-key in-world altar lookup; conflicted with Combat Roll on R (use JEI R)."),
+    Bind("key.hexerei.book_hovering_uses", UNBOUND, "NONE", "key.keyboard.u", "NONE",
+         "Hexerei Book Hover Uses", "Unbound (Rare / Duplicate)", "Hexerei", "Raw-key in-world altar lookup; conflicted with Relics on U (use JEI U)."),
+    Bind("key.createrailwaysnavigator.route_overlay_options", UNBOUND, "NONE", "key.keyboard.r", "NONE",
+         "Train Route Overlay Settings", "Unbound (Rare / Duplicate)", "Create Railways Navigator", "Rare HUD overlay settings; conflicted with Combat Roll on R."),
+    Bind("key.dragonlib.overlay_interaction_mode", UNBOUND, "NONE", UNBOUND, "NONE",
+         "DragonLib Overlay Interaction", "Unbound (Rare / Duplicate)", "DragonLib", "Rare HUD overlay settings toggle; mod default unbound."),
+    Bind("key.aero_cam_sync.open_config", UNBOUND, "NONE", UNBOUND, "NONE",
+         "Aero Cam Sync Config", "Unbound (Rare / Duplicate)", "Aero Cam Sync", "Mod settings screen; mod default unbound."),
+    Bind("key.aero_cam_sync.add_mainhand_item_client", UNBOUND, "NONE", UNBOUND, "NONE",
+         "Aero Cam Sync Blacklist Item", "Unbound (Rare / Duplicate)", "Aero Cam Sync", "Rare item blacklist settings key; mod default unbound."),
+    Bind("simulated.keyinfo.scroll_up", UNBOUND, "NONE", UNBOUND, "NONE",
+         "Physics Staff Scroll Up", "Unbound (Rare / Duplicate)", "Create Aeronautics / Simulated", "Keyboard fallback for mouse wheel; mod default unbound."),
+    Bind("simulated.keyinfo.scroll_down", UNBOUND, "NONE", UNBOUND, "NONE",
+         "Physics Staff Scroll Down", "Unbound (Rare / Duplicate)", "Create Aeronautics / Simulated", "Keyboard fallback for mouse wheel; mod default unbound."),
+
+    # --- Optional Extra Slots & Per-Upgrade Toggles (Mod Default Unbound) ---
+    *(
+        Bind(f"keys.vampirism.action{i}", UNBOUND, "NONE", UNBOUND, "NONE",
+             f"Faction Quick Action {i}", "Unbound (Optional Slots)", "Vampirism",
+             "Optional extra faction quick slot; Action Wheel is on Alt+R and Quick Actions 1-3 on Alt+6..8.")
+        for i in range(4, 10)
+    ),
+    *(
+        Bind(uid, UNBOUND, "NONE", UNBOUND, "NONE",
+             ulabel, "Unbound (Optional Slots)", umod,
+             "Optional Pneumatic Armor per-upgrade toggle; managed inside Pneumatic Armor Options (F6).")
+        for uid, ulabel, umod in (
+            ("pneumaticcraft.armor.upgrade.ad_astra_giselle_addon.acid_rain_proof", "Pneumatic Upgrade: Acid Rain Proof", "Ad Astra Giselle Addon"),
+            ("pneumaticcraft.armor.upgrade.ad_astra_giselle_addon.gravity_normalizing", "Pneumatic Upgrade: Gravity Normalizing", "Ad Astra Giselle Addon"),
+            ("pneumaticcraft.armor.upgrade.ad_astra_giselle_addon.space_breathing", "Pneumatic Upgrade: Space Breathing", "Ad Astra Giselle Addon"),
+            ("pneumaticcraft.armor.upgrade.ad_astra_giselle_addon.space_fire_proof", "Pneumatic Upgrade: Space Fire Proof", "Ad Astra Giselle Addon"),
+            ("pneumaticcraft.armor.upgrade.air_conditioning", "Pneumatic Upgrade: Air Conditioning", "PneumaticCraft"),
+            ("pneumaticcraft.armor.upgrade.block_tracker", "Pneumatic Upgrade: Block Tracker", "PneumaticCraft"),
+            ("pneumaticcraft.armor.upgrade.block_tracker.module.end_portal", "Pneumatic Block Tracker: End Portals", "PneumaticCraft"),
+            ("pneumaticcraft.armor.upgrade.block_tracker.module.energy", "Pneumatic Block Tracker: Energy", "PneumaticCraft"),
+            ("pneumaticcraft.armor.upgrade.block_tracker.module.fluids", "Pneumatic Block Tracker: Fluids", "PneumaticCraft"),
+            ("pneumaticcraft.armor.upgrade.block_tracker.module.hackables", "Pneumatic Block Tracker: Hackables", "PneumaticCraft"),
+            ("pneumaticcraft.armor.upgrade.block_tracker.module.inventories", "Pneumatic Block Tracker: Inventories", "PneumaticCraft"),
+            ("pneumaticcraft.armor.upgrade.block_tracker.module.misc", "Pneumatic Block Tracker: Misc", "PneumaticCraft"),
+            ("pneumaticcraft.armor.upgrade.block_tracker.module.spawner", "Pneumatic Block Tracker: Spawners", "PneumaticCraft"),
+            ("pneumaticcraft.armor.upgrade.charging", "Pneumatic Upgrade: Auto-Charger", "PneumaticCraft"),
+            ("pneumaticcraft.armor.upgrade.coordinate_tracker", "Pneumatic Upgrade: Coordinate Tracker", "PneumaticCraft"),
+            ("pneumaticcraft.armor.upgrade.core_components", "Pneumatic Upgrade: Core Components", "PneumaticCraft"),
+            ("pneumaticcraft.armor.upgrade.elytra", "Pneumatic Upgrade: Elytra", "PneumaticCraft"),
+            ("pneumaticcraft.armor.upgrade.ender_visor", "Pneumatic Upgrade: Ender Visor", "PneumaticCraft"),
+            ("pneumaticcraft.armor.upgrade.entity_tracker", "Pneumatic Upgrade: Entity Tracker", "PneumaticCraft"),
+            ("pneumaticcraft.armor.upgrade.fall_protection", "Pneumatic Upgrade: Fall Protection", "PneumaticCraft"),
+            ("pneumaticcraft.armor.upgrade.jet_boots", "Pneumatic Upgrade: Jet Boots", "PneumaticCraft"),
+            ("pneumaticcraft.armor.upgrade.jet_boots.module.builder_mode", "Pneumatic Jet Boots: Builder Mode", "PneumaticCraft"),
+            ("pneumaticcraft.armor.upgrade.jet_boots.module.flight_stabilizers", "Pneumatic Jet Boots: Flight Stabilizers", "PneumaticCraft"),
+            ("pneumaticcraft.armor.upgrade.jet_boots.module.hover", "Pneumatic Jet Boots: Hover", "PneumaticCraft"),
+            ("pneumaticcraft.armor.upgrade.jet_boots.module.smart_hover", "Pneumatic Jet Boots: Smart Hover", "PneumaticCraft"),
+            ("pneumaticcraft.armor.upgrade.jump_boost", "Pneumatic Upgrade: Jump Boost", "PneumaticCraft"),
+            ("pneumaticcraft.armor.upgrade.magnet", "Pneumatic Upgrade: Magnet", "PneumaticCraft"),
+            ("pneumaticcraft.armor.upgrade.night_vision", "Pneumatic Upgrade: Night Vision", "PneumaticCraft"),
+            ("pneumaticcraft.armor.upgrade.reach_distance", "Pneumatic Upgrade: Reach Boost", "PneumaticCraft"),
+            ("pneumaticcraft.armor.upgrade.run_speed", "Pneumatic Upgrade: Run Speed", "PneumaticCraft"),
+            ("pneumaticcraft.armor.upgrade.scuba", "Pneumatic Upgrade: SCUBA", "PneumaticCraft"),
+            ("pneumaticcraft.armor.upgrade.search", "Pneumatic Upgrade: Item Search", "PneumaticCraft"),
+            ("pneumaticcraft.armor.upgrade.step_assist", "Pneumatic Upgrade: Step Assist", "PneumaticCraft"),
+            ("pneumaticcraft.armor.upgrade.stomp", "Pneumatic Upgrade: Stomp", "PneumaticCraft"),
+        )
+    ),
 ]
 
 
@@ -524,14 +800,21 @@ def _human_key(key: str, modifier: str) -> str:
     names = {
         "left.bracket": "[", "right.bracket": "]", "backslash": "\\",
         "semicolon": ";", "apostrophe": "'", "comma": ",", "period": ".",
-        "grave.accent": "`", "left.alt": "Left Alt", "left.shift": "Left Shift",
-        "left.control": "Left Ctrl", "equal": "=", "minus": "-",
+        "slash": "/", "grave.accent": "`", "left.alt": "Left Alt",
+        "left.shift": "Left Shift", "left.control": "Left Ctrl",
+        "equal": "=", "minus": "-",
     }
     label = names.get(pretty, pretty.upper() if len(pretty) == 1 else pretty.title())
     if modifier == "NONE":
         return label
     mod_name = {"ALT": "Alt", "SHIFT": "Shift", "CONTROL": "Ctrl"}[modifier]
     return f"{mod_name}+{label}"
+
+
+def _md_code(label: str) -> str:
+    if "`" in label:
+        return f"`` {label} ``"
+    return f"`{label}`"
 
 
 def write_keybindings_txt() -> None:
@@ -564,8 +847,10 @@ def _sync_updater_table(path: Path, start_marker: str, end_marker: str, body: st
 
 
 def sync_updaters() -> None:
+    # "v": 2 marks keys added after the first migration, so players who already had that one still get them.
+    v1_keys = set(json.loads((Path(__file__).parent / "v1_keys.json").read_text(encoding="utf-8")))
     table = {
-        b.id: {"orig": b.orig_value(), "target": b.target_value()}
+        b.id: {"orig": b.orig_value(), "target": b.target_value(), **({} if b.id in v1_keys else {"v": 2})}
         for b in LAYOUT
         if b.orig_value() != b.target_value()
     }
@@ -589,21 +874,18 @@ def sync_updaters() -> None:
 
 def write_docs_md() -> None:
     DOCS_OUT.parent.mkdir(parents=True, exist_ok=True)
-    groups_order = [
-        "Combat & Weapons",
-        "Iron's Spellbooks",
-        "Ars Nouveau",
-        "Armour Abilities",
-        "Bags & Storage",
-        "Accessories & Gear",
-        "Quests, Party & Claims",
-        "Character & Progression",
-        "Maps & Waypoints",
-        "Tech & Modes",
-        "AE2 & Shaders",
-        "Relics & Artifacts",
-        "Draconic Evolution",
-        "Create & Camera",
+    # Group player-facing tables by situation so the cheat sheet stays short and scannable.
+    situations: list[tuple[str, tuple[str, ...]]] = [
+        ("Combat & Weapons", ("Combat & Weapons",)),
+        ("Magic: Iron's Spellbooks & Ars Nouveau", ("Iron's Spellbooks", "Ars Nouveau")),
+        ("Magic: Goety", ("Goety",)),
+        ("Factions: Vampirism & Werewolves", ("Vampirism & Werewolves",)),
+        ("Armor & Flight", ("Armor Abilities", "Armor & Flight")),
+        ("Bags, Accessories, Quests & Skills", ("Bags & Storage", "Accessories & Gear", "Quests, Party & Claims", "Character & Progression")),
+        ("Maps & Waypoints", ("Maps & Waypoints",)),
+        ("Tech, Energy & Logistics", ("Tech & Modes", "AE2 & Shaders", "Draconic Evolution", "Ender IO, IE & Mekanism Add-ons")),
+        ("Create, Vehicles & Brooms", ("Create & Camera", "Vehicles, Brooms & Create Add-ons")),
+        ("Relics & Artifacts", ("Relics & Artifacts",)),
     ]
     by_group: dict[str, list[Bind]] = {}
     for b in LAYOUT:
@@ -618,39 +900,40 @@ def write_docs_md() -> None:
         "",
         "```text",
         "  `   1   2   3   4   5   6   7   8   9   0   -   =",
-        " Dig [Alt+1..5: Iron's Quick Cast 1-5]      Zoom-/+",
+        " Dig [Alt+1..5: Iron's] [Alt+6..9: Vamp] Kick Lich MekC",
         "",
         "      Q    W    E    R    T    Y    U    I    O    P    [    ]    \\",
         "     Drop  ^   Inv Roll Chat Drac Relc Mode AE2  Soc  Ars- ArsB Orit",
-        "          Move     Dodge     Tool Actv Mek  Term      Prev Book Augm",
+        "    [A:Fd]Move[A:Lp]A:Act     Tool Actv Mek  Term      Prev Book Augm",
         "",
         "      A    S    D    F    G    H    J    K    L    ;    '",
         "     <--  \\/   --> Offh Wepn Accs Qsts Skil Adv  Ars  Cat",
         "          Move     Hand Abil      Book Tree      HUD  Chst",
         "",
         "      Z    X    C    V    B    N    M    ,    .    /",
-        "     Armr Ars+ Zoom Cast Bag  New  Map  Cat  ---  Cmd",
-        "     Abil Next      Iron Back Wpt  Wrld Boot",
+        "     Armr Ars+ Zoom Cast Bag  New  Map  Cat Goet Cmd",
+        "     Abil Next      Iron Back Wpt  Wrld Boot Focs Srvt",
         "",
-        "  [Shift/Ctrl: Sprint & Sneak]   [Left Alt: Modifier / Spell Scroll]",
+        "  [F6: Pneumatic Armor]  [F8: Create Logistics]  [F9: Vehicles/Aero]",
+        "  [Ctrl+F10: IE Chem]     [F12: Steam 'n' Rails]  [Left Alt: Modifier]",
         "```",
         "",
-        "- **Shift / Ctrl / Alt families (out of combat):** `B` Bags, `H` Accessories, `J` Quests/Teams/Claims, `K` Skills/Progression, `M` Maps, `N` Waypoints, `I` Mekanism Modes, `O` AE2/Shaders, `U` Relics/Artifacts, `Y` Draconic.",
-        "- **GUI-only keys unchanged:** EMI/JEI (`R` Recipe, `U` Uses, `A` Bookmark, `Ctrl+F` Search, `Ctrl+O` Toggle Overlay), Crafting Tweaks, ClientSort (`Middle Click`), FTB Quests GUI.",
-        "- **Raw-key mods:** Ars Nouveau (`X`, `[`, `]`, `;`), Cataclysm (`Z`, `'`, `,`), and Oritech (`\\`) read raw keys without modifiers, so they stay on plain keys.",
+        "- **Shift / Ctrl / Alt families:** `B` Bags, `H` Accessories, `J` Quests/Claims, `K` Skills/Apotheosis, `M` Maps, `N` Waypoints, `I`/`L` Mekanism, `O` AE2/Shaders, `U`/`P` Relics/Artifacts, `Y` Draconic, `` ` `` Ender IO/Ad Astra, `.` / `/` / `-` Goety, `=` Mekanism Curios, `0` Vampirism, `F6` PneumaticCraft, `F8` Create Logistics, `F9` Vehicles/Aero, `Ctrl+F10` IE Chemthrower.",
+        "- **GUI-only keys unchanged:** EMI/JEI (`R` Recipe, `U` Uses, `A` Bookmark, `Ctrl+F` Search, `Ctrl+O` Overlay), ExtendedAE (`P` Pattern, `Middle Click` Amount), Deployer (`Middle Click` Value Box), Crafting Tweaks, ClientSort (`Middle Click`), FTB Quests GUI.",
+        "- **Raw-key mods:** Ars Nouveau (`X`, `[`, `]`, `;`), Cataclysm (`Z`, `'`, `,`), Oritech (`\\`), and Steam 'n' Rails (`F12`) read raw keys without modifiers, so they stay on plain keys.",
         "",
     ]
 
-    for g in groups_order:
-        items = by_group.get(g, [])
+    for title, groups in situations:
+        items = [b for g in groups for b in by_group.get(g, [])]
         if not items:
             continue
-        out.append(f"## {g}")
+        out.append(f"## {title}")
         out.append("")
         out.append("| Key | Action | Mod |")
         out.append("| --- | --- | --- |")
         for b in items:
-            out.append(f"| `{_human_key(b.key, b.modifier)}` | {b.label} | {b.mod} |")
+            out.append(f"| {_md_code(_human_key(b.key, b.modifier))} | {b.label} | {b.mod} |")
         out.append("")
 
     out.append("## Allowed Context Overlaps")
@@ -658,18 +941,27 @@ def write_docs_md() -> None:
     out.append("These keys intentionally share a bind because they cannot activate in the same situation:")
     out.append("")
     for (k, m), info in OVERLAP_WHITELIST.items():
-        out.append(f"- **`{_human_key(k, m)}`**: {info['reason']}")
+        out.append(f"- **{_md_code(_human_key(k, m))}**: {info['reason']}")
     out.append("")
 
     unbound = by_group.get("Unbound (Rare / Duplicate)", [])
-    if unbound:
+    opt_unbound = by_group.get("Unbound (Optional Slots)", [])
+    if unbound or opt_unbound:
         out.append("## Unbound by Default (Bind Manually if Needed)")
         out.append("")
-        out.append("| Action | Mod | Reason |")
-        out.append("| --- | --- | --- |")
-        for b in unbound:
-            out.append(f"| {b.label} (`{b.id}`) | {b.mod} | {b.reason} |")
-        out.append("")
+        if opt_unbound:
+            out.append(
+                f"Also left unbound at mod default ({len(opt_unbound)} optional keys): "
+                "Vampirism Quick Actions 4–9 (use Action Wheel `Alt+R` or Quick Actions 1–3 `Alt+6..8`) "
+                "and PneumaticCraft's 34 individual armor upgrade toggles (toggle inside Pneumatic Armor Options `F6`)."
+            )
+            out.append("")
+        if unbound:
+            out.append("| Action | Mod | Reason |")
+            out.append("| --- | --- | --- |")
+            for b in unbound:
+                out.append(f"| {b.label} (`{b.id}`) | {b.mod} | {b.reason} |")
+            out.append("")
 
     DOCS_OUT.write_text("\n".join(out), encoding="utf-8", newline="\n")
 

@@ -128,7 +128,7 @@ TREES = [
                 "xp": 110,
                 "reward": "apotheosis:arcane_sands*4 apotheosis:sigil_of_rebirth*4",
                 "desc": [
-                    "Upgrade your Simple Reforging Table with Netherite Ingots, Arcane Sands, and Nether Bricks to forge the full Reforging Table. This unlocks both Epic (purple) and Mythic (orange) reforges on any compatible weapon, tool, or armor piece.",
+                    "Upgrade your Simple Reforging Table using Netherite Ingots, Arcane Sands, and Silent Gear Blaze Gold Ingots (instead of Nether Bricks — press R in EMI for the exact recipe). This unlocks both Epic (purple) and Mythic (orange) reforges on compatible gear.",
                     "Load Sigils of Rebirth and your chosen Rarity Material (Arcane Sands for Epic, Godforged Pearls for Mythic), then inspect the three seeded options. If none fit your build, pick the cheapest roll to advance your reforging seed and try again.",
                     "Reforging preserves existing enchantments and durability, so you can safely upgrade an already-enchanted weapon or L2Complements armor set to Mythic.",
                 ],
@@ -233,7 +233,7 @@ TREES = [
                 "reward": "apotheosis:godforged_pearl*2 apotheosis:sigil_of_supremacy apotheosis:sigil_of_socketing*4",
                 "desc": [
                     "Obtain and master the Godforged Pearl — the Mythic material required for top-tier Reforging, Augmenting Tables, Sigils of Enhancement, and Pinnacle Spawner Upgrades.",
-                    "In Vyx-Craft, Godforged Pearls can be salvaged from Mythic drops, won from Pinnacle/endgame bosses, crafted via the intertwined endgame recipe (Stellaris Heavy Metal, Tier 4 Boss Trophy, Bruiser Tier 3, Sigil of Socketing), or doubled via the Cataclysm Ignis Remembrance (Ignitium + Heavy Metal + Gem Dust + Ender Pearl).",
+                    "In Vyx-Craft, Godforged Pearls can be salvaged from Mythic drops, won from Pinnacle/endgame bosses, crafted via the intertwined endgame recipe (Desh, Tier 4 Boss Trophy, Bruiser Tier 3, Sigil of Socketing), or doubled via the Cataclysm Ignis Remembrance (Ignitium + Heavy Metal + Gem Dust + Ender Pearl).",
                     "With Mythic affixes, maxed Augment rolls, and Perfect socketed gems across your entire loadout, you are ready for Pinnacle Invaders, Cataclysm apex bosses, and Lv.300 L2Hostility encounters.",
                 ],
             },
@@ -422,19 +422,19 @@ TREES = [
             },
             {
                 "id": "boss_summoner",
-                "title": "Apothic Invader Summoner",
-                "subtitle": "Call Down Named Invaders On Demand",
+                "title": "Sigil of Rebirth & Invader Hunts",
+                "subtitle": "Craft a Sigil of Rebirth to reroll affixes on Invader drops",
                 "x": 15.0,
                 "y": -5.0,
                 "shape": "diamond",
                 "deps": ["tier_ascent"],
-                "item": "apotheosis:boss_summoner",
+                "item": "apotheosis:sigil_of_rebirth",
                 "xp": 140,
-                "reward": "apotheosis:boss_summoner apotheosis:arcane_sands*3",
+                "reward": "apotheosis:sigil_of_rebirth apotheosis:arcane_sands*3",
                 "desc": [
-                    "Tired of waiting for random lightning strikes? Craft an Apothic Invader Summoner and right-click an open arena to summon a World-Tier-scaled Apothic Invader immediately.",
-                    "Build a dedicated walled combat arena lit with torches and clear of fragile machinery before activating a Summoner — Vyx-Craft also includes Iron's Spells Apothic Invaders capable of casting deadly high-tier spells!",
-                    "Farming summoned Invaders in Ascent, Summit, and Pinnacle is the fastest reliable source of Epic/Mythic salvage materials and high-purity gems.",
+                    "Craft a Sigil of Rebirth to reroll the affix pool on high-rarity weapons and armor you claim from Apothic Invaders in Ascent tier.",
+                    "Watch for lightning strikes and chat warnings when roaming at Ascent, Summit, and Pinnacle tiers. Vyx-Craft also includes Iron's Spells Apothic Invaders that cast high-tier spells.",
+                    "Hunting roaming Invaders and salvaging spare Epic or Mythic drops feeds your Reforging Table and gem upgrades cleanly.",
                 ],
             },
             {
@@ -464,7 +464,7 @@ TREES = [
                 "deps": ["tier_summit"],
                 "item": "apotheosis:ender_gem_case",
                 "xp": 320,
-                "reward": "apotheosis:godforged_pearl apotheosis:sigil_of_enhancement*2",
+                "reward": "apotheosis:arcane_sands*4 apotheosis:sigil_of_enhancement*2",
                 "desc": [
                     "Ascend to Pinnacle — the fifth and final World Tier of Apotheosis. Pinnacle maximizes Mythic affixed drop rates, enables Perfect gems to drop directly from foes, and transforms every Invader into a true endgame duel.",
                     "Craft the Gem Case of House Fabergé (Ender Gem Case) to store your Pinnacle gem haul and feed Godforged Pearls straight into your Capstone loadout and Pinnacle Spawner Upgrades.",
@@ -503,7 +503,7 @@ TREES = [
                 "desc": [
                     "Craft a blank Spawner Rune from Spawner Chains, Gem Dust, and Gem-Fused Slate. In NeoForge 1.21.1 Apotheosis, classic raw spawner modifiers are forged into dedicated Spawner Runes and Tier Upgrade Runes!",
                     "Right-click any placed Mob Spawner with a crafted Spawner Rune to apply its upgrade permanently. Made a mistake or want to remove a toggle? Hold Nether Quartz in your offhand while applying the same rune to invert and revert its effect!",
-                    "Check JEI on any Spawner Rune to see exact stat changes, caps, and offhand inversion rules before tuning a high-speed mob farm.",
+                    "Check EMI on any Spawner Rune to see exact stat changes, caps, and offhand inversion rules before tuning a high-speed mob farm.",
                 ],
             },
             {
@@ -651,7 +651,7 @@ TREES = [
                 "deps": ["spawner_defiance_echo", "tier_summit"],
                 "item": "apotheosis:summit_spawner_upgrade_rune",
                 "xp": 280,
-                "reward": "apotheosis:arcane_sands*4 minecraft:nether_star",
+                "reward": "apotheosis:arcane_sands*4 apotheosis:sigil_of_rebirth*4",
                 "desc": [
                     "Forge the Mountaineer's (Summit) Spawner Upgrade Rune from Arcane Sands, an Infused Spawner Rune, Phantom Membrane, Sigil of Malice, and Warden Tendril to reach 50–200 tick spawns, 13 count, and 24 nearby cap.",
                     "For the ultimate endgame farm, craft the Thundering (Pinnacle) Spawner Upgrade Rune using a Perfect Endersurge Gem, Nether Star, Godforged Pearl, Infused Dragon's Breath, and Infused Spawner Rune — locking delay to 20–20 ticks (1 full wave per second!), 16 mobs per wave, 32 nearby cap, and 48-block range!",
@@ -677,7 +677,7 @@ TREES = [
             {
                 "id": "l2_hostility_endgame",
                 "title": "Miracle & Chaos Gear Synergy",
-                "subtitle": "Unite Apotheosis Gems With L2Hostility Curios",
+                "subtitle": "Unite Apotheosis Gems With L2Hostility Accessories",
                 "x": 27.5,
                 "y": 5.0,
                 "shape": "pentagon",
@@ -687,8 +687,8 @@ TREES = [
                 "xp": 380,
                 "reward": "l2hostility:hostility_essence*8 l2hostility:ring_of_healing",
                 "desc": [
-                    "Forge Miracle Ingots (and later Chaos Ingots) from L2Hostility drops to unlock top-end Curios like the Ring of Divinity, Ring of Life, Ring of Reflection, and Charm of Looting.",
-                    "When combined with Augmented Mythic Apotheosis armor, Perfect Endersurge/Royal Family gems, and over-capped enchants from your Library of Alexandria, Miracle Curios let you tank and shred Lv.300 bosses, Pinnacle Invaders, and Cataclysm apex encounters.",
+                    "Forge Miracle Ingots (and later Chaos Ingots) from L2Hostility drops to unlock top-end accessories like the Ring of Divinity, Ring of Life, Ring of Reflection, and Charm of Looting.",
+                    "When combined with Augmented Mythic Apotheosis armor, Perfect Endersurge/Royal Family gems, and over-capped enchants from your Library of Alexandria, Miracle accessories let you tank and shred Lv.300 bosses, Pinnacle Invaders, and Cataclysm apex encounters.",
                 ],
             },
         ],
@@ -752,7 +752,7 @@ TREES = [
                 "xp": 65,
                 "reward": "apothic_enchanting:infused_hellshelf*2 minecraft:lapis_lazuli*16",
                 "desc": [
-                    "Infusion Enchanting transforms items straight inside the Enchanting Table once your setup meets the minimum (and optional maximum!) Eterna, Quanta, and Arcana stats listed in JEI. Insert the item + 3 Lapis and click the lit third slot.",
+                    "Infusion Enchanting transforms items straight inside the Enchanting Table once your setup meets the minimum (and optional maximum!) Eterna, Quanta, and Arcana stats listed in EMI. Insert the item + 3 Lapis and click the lit third slot.",
                     "Infuse a Hellshelf at Eterna 45 and Quanta 30+ to create an Infused Hellshelf (+5 Eterna, +5 Quanta, max Eterna 60). If your Quanta is short of 30, drop a couple of Skeleton or Wither Skeleton Skulls within shelf range.",
                     "Replacing regular Hellshelves with Infused Hellshelves quickly frees up space around your table for utility shelves like Sight, Stability, or Filtration.",
                 ],
@@ -1172,7 +1172,7 @@ TREES = [
                 "reward": "ars_nouveau:arcane_pedestal*4 ars_nouveau:source_gem*8",
                 "desc": [
                     "Build Ars Nouveau's deterministic enchanting station by placing an Enchanting Apparatus directly atop an Arcane Core, surrounded by Arcane Pedestals and a filled Source Jar within range.",
-                    "Place the JEI-listed reagents on the pedestals and right-click the Apparatus with your target gear to apply the exact enchantment you want with zero Enchanting Table randomness — supporting core vanilla enchants, Ars enchants, and L2Complements specialty enchants!",
+                    "Place the EMI-listed reagents on the pedestals and right-click the Apparatus with your target gear to apply the exact enchantment you want with zero Enchanting Table randomness — supporting core vanilla enchants, Ars enchants, and L2Complements specialty enchants!",
                 ],
             },
             {
@@ -1203,7 +1203,7 @@ TREES = [
                 "xp": 115,
                 "reward": "evilcraft:bucket_blood*2 evilcraft:blook*4",
                 "desc": [
-                    "Craft a Purifier from Hardened Blood Shards, Dark Gems, a Dark Block, and a Blood Infusion Core. Load 1 bucket of Blood to cleanse negative curses (such as curses inflicted by a Blood Chest) straight off your gear without touching an anvil.",
+                    "Craft a Purifier using Apotheosis Gem-Fused Slate (instead of a Dark Block) with Hardened Blood Shards, Dark Gems, and a Blood Infusion Core — press R in EMI for the exact recipe. Load 1 bucket of Blood to cleanse curses off your gear without an anvil.",
                     "Fill the Purifier completely with Blood and insert an enchanted item alongside a Blook to pull one random enchantment off the item onto the Blook for 3 buckets of Blood — leaving the gear intact! The Purifier can also bottle potion effects from mobs standing inside.",
                 ],
             },
@@ -1302,7 +1302,7 @@ TREES = [
                 "xp": 125,
                 "reward": "l2complements:captured_wind*2 ars_nouveau:source_gem*6",
                 "desc": [
-                    "In Vyx-Craft, L2Complements routes its craftable specialty enchantments through the Ars Nouveau Enchanting Apparatus! Check JEI for the exact pedestal ingredients and Source cost of each specialty book.",
+                    "In Vyx-Craft, L2Complements routes its craftable specialty enchantments through the Ars Nouveau Enchanting Apparatus! Check EMI for the exact pedestal ingredients and Source cost of each specialty book.",
                     "Upgrade your excavation tools with deterministic mining enchants: Planar Mining and Smart Planar Mining (3x3+ face clearing), Vein Mining (ore chains), Drilling (tunnel depth), Cubic Mining, Smelt Touch (auto-smelt), Void Touch, and Ender Transport (teleports mined drops straight into your inventory).",
                 ],
             },

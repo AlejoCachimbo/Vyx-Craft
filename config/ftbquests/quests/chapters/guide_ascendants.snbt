@@ -6,13 +6,40 @@
 	autofocus_id: "19C88FA818894CD1"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 30
+	order_index: 108
 	quest_links: [
 		{
 			id: "5FCE5420B5389C40"
 			linked_quest: "27A888C397DF9193"
 			x: -3.0d
 			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "34DB23711F1D5BC1"
+			linked_quest: "5281D747FAE9F2ED"
+			x: 0.0d
+			y: 7.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "3C5F0E2E9AB968B9"
+			linked_quest: "1F9F5F4999A6228E"
+			x: 2.5d
+			y: 7.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "1C4A1EFA41A7DFAC"
+			linked_quest: "36159BF5FAF4BD6A"
+			x: 5.0d
+			y: 7.5d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -880,7 +907,7 @@
 				{ type: "xp", xp: 180, id: "131D852E34829075" }
 				{
 					type: "item"
-					item: { id: "stellaris:uranium_ingot", count: 1 }
+					item: { id: "mekanism:ingot_uranium", count: 1 }
 					count: 4
 					id: "28E51C955448F163"
 				}

@@ -3,23 +3,55 @@
 ServerEvents.recipes(event => {
   const drop = id => event.remove({ id: id })
   for (let id of [
-    // Keep Create for copper and brass, Occultism for silver, Oritech for steel/raw uranium, Mekanism for bronze/steel nuggets/uranium ingots.
-    'iceandfire:copper_ingot_to_nuggets', 'iceandfire:copper_nuggets_to_ingot',
-    'twilightforest:copper_ingot_to_nuggets', 'twilightforest:copper_nuggets_to_ingot',
-    'thaumaturge:ingot_brass_from_block', 'thaumaturge:metal_brass',
-    'thaumaturge:nugget_brass', 'thaumaturge:nugget_brass_from_nuggets',
-    'iceandfire:silver_ingot_to_silver_block', 'iceandfire:silver_ingot_to_silver_nugget',
-    'iceandfire:silver_nugget_to_silver_ingot', 'iceandfire:silver_block_to_silver_ingot',
-    'iceandfire:raw_silver_block_to_raw_silver', 'iceandfire:raw_silver_to_raw_silver_block',
-    'stellaris:misc/raw_uranium_block', 'stellaris:misc/raw_uranium_ingot',
-    'stellaris:misc/steel_block', 'stellaris:misc/steel_ingot',
-    'stellaris:misc/steel_nugget', 'stellaris:misc/steel_nugget_to_steel_ingot',
-    'stellaris:misc/uranium_block', 'stellaris:misc/uranium_ingot',
+    // Almost Unified runs first and already merges identical block/ingot/nugget/raw/dust recipes into one.
+    // Never list a recipe here unless another one still makes the same conversion, or both copies disappear.
+    'iceandfire:copper_nuggets_to_ingot',
+    'twilightforest:copper_nuggets_to_ingot',
+    'iceandfire:silver_ingot_to_silver_block',
+    'iceandfire:silver_nugget_to_silver_ingot',
+    'iceandfire:raw_silver_to_raw_silver_block',
+    'stellaris:misc/raw_uranium_block',
+    'stellaris:misc/steel_nugget_to_steel_ingot',
+    'stellaris:misc/uranium_block',
     'mobs_of_mythology:bronze_block',
+    // Four crafting grids for the same steel block. The Stellaris one stays.
+    'immersiveengineering:crafting/ingot_steel_to_storage_steel', 'mekanism:storage_blocks/steel', 'createbigcannons:steel_block',
     'mekanism:processing/uranium/raw_storage_blocks/from_raw',
-    'mekanism:processing/uranium/raw/from_raw_block',
-    'mekanism:storage_blocks/steel',
-    'mekanism:processing/steel/ingot/from_block',
+
+    // Duplicate ingot/block/nugget/raw conversions from newly added mods (keep canonical owners:
+    // Create copper/brass, CreateAddition electrum, Oritech steel/nickel/raw_uranium, Mekanism lead/uranium/bronze/steel_nuggets,
+    // Occultism silver, Immersive Engineering aluminum/constantan, Stellaris desh block/ingot/raw, Ad Astra ostrum/calorite/desh_nugget).
+
+    'werewolves:raw_silver_block_from_raw_silver_ingot',
+    'werewolves:silver_block_from_silver_ingot',
+    'werewolves:silver_ingot_from_nuggets',
+    'mekmm:processing/silver/ingot/from_nuggets',
+    'mekmm:processing/silver/raw_storage_blocks/from_raw', 'mekmm:processing/silver/storage_blocks/from_ingots',
+    'moremekanismprocessing:processing/aluminum/ingot/from_nugget', 'moremekanismprocessing:processing/aluminum/nugget/from_ingot',
+    'moremekanismprocessing:processing/azure_silver/ingot/from_nugget', 'moremekanismprocessing:processing/azure_silver/nugget/from_ingot',
+    'moremekanismprocessing:processing/desh/nugget/from_ingot',
+    'moremekanismprocessing:processing/nickel/ingot/from_nugget',
+    'moremekanismprocessing:processing/silver/ingot/from_nugget',
+    'createbigcannons:bronze_block',
+    'createbigcannons:bronze_ingot_from_nuggets',
+    'createbigcannons:steel_ingot_from_nuggets',
+    'ad_astra:steel_block', 'ad_astra:steel_ingot',
+    'ad_astra:desh_block', 'ad_astra:desh_ingot_from_desh_block', 'ad_astra:raw_desh', 'ad_astra:raw_desh_block',
+    'immersiveengineering:crafting/ingot_electrum_to_nugget_electrum', 'immersiveengineering:crafting/ingot_electrum_to_storage_electrum',
+    'immersiveengineering:crafting/nugget_electrum_to_ingot_electrum', 'immersiveengineering:crafting/storage_electrum_to_ingot_electrum',
+    'immersiveengineering:crafting/ingot_lead_to_storage_lead',
+    'immersiveengineering:crafting/nugget_lead_to_ingot_lead',
+    'immersiveengineering:crafting/raw_lead_to_raw_block_lead',
+    'immersiveengineering:crafting/ingot_nickel_to_storage_nickel',
+    'immersiveengineering:crafting/nugget_nickel_to_ingot_nickel',
+    'immersiveengineering:crafting/raw_nickel_to_raw_block_nickel',
+    'immersiveengineering:crafting/ingot_silver_to_storage_silver',
+    'immersiveengineering:crafting/nugget_silver_to_ingot_silver',
+    'immersiveengineering:crafting/raw_silver_to_raw_block_silver',
+    'immersiveengineering:crafting/nugget_steel_to_ingot_steel',
+    'immersiveengineering:crafting/ingot_uranium_to_storage_uranium',
+    'immersiveengineering:crafting/nugget_uranium_to_ingot_uranium',
+    'immersiveengineering:crafting/raw_uranium_to_raw_block_uranium',
 
     // Mirrored stairs/chalk and redundant building recipes.
     'legendary_monsters:ancient_dripstone_brick_stairs_left',
@@ -139,7 +171,6 @@ ServerEvents.recipes(event => {
 ServerEvents.recipes(event => {
   // Occultism's recipes already accept both mods through c:ores and c:raw_materials.
   for (let id of [
-    'iceandfire:silver_ingot_from_blasting_raw_silver', 'iceandfire:silver_ingot_from_smelting_raw_silver',
     'iceandfire:furnace/deepslate_silver_ingot', 'iceandfire:furnace/deepslate_silver_ingot_blasting',
     'iceandfire:furnace/silver_ingot', 'iceandfire:furnace/silver_ingot_blasting',
     'malum:natural_quartz_from_smelting', 'malum:natural_quartz_from_deepslate_smelting',
@@ -148,13 +179,20 @@ ServerEvents.recipes(event => {
     'naturalist:cooked_egg', 'naturalist:cooked_egg_from_smoking', 'naturalist:cooked_egg_from_campfire_cooking',
     'cataclysm:stonecutting/azure_seastone_wall_from_stonecutting',
     'cataclysm_spellbooks:smithing/abyssal_warloock_leggings_smithing',
+    // Duplicate dust/raw smelting & blasting from newly added mods
+
+    'mekmm:processing/silver/ingot/from_dust_smelting', 'mekmm:processing/silver/ingot/from_dust_blasting',
+    'immersiveengineering:smelting/ingot_lead_from_dust', 'immersiveengineering:smelting/ingot_lead_from_dust_from_blasting',
+    'immersiveengineering:smelting/ingot_nickel3', 'immersiveengineering:smelting/ingot_nickel_from_blasting3',
+    'immersiveengineering:smelting/ingot_nickel_from_dust', 'immersiveengineering:smelting/ingot_nickel_from_dust_from_blasting',
+    'immersiveengineering:smelting/ingot_silver_from_dust', 'immersiveengineering:smelting/ingot_silver_from_dust_from_blasting',
+    'immersiveengineering:smelting/ingot_steel_from_dust', 'immersiveengineering:smelting/ingot_steel_from_dust_from_blasting',
+    'immersiveengineering:smelting/ingot_uranium3', 'immersiveengineering:smelting/ingot_uranium_from_blasting3',
+    'immersiveengineering:smelting/ingot_uranium_from_dust', 'immersiveengineering:smelting/ingot_uranium_from_dust_from_blasting',
+    'immersiveengineering:smelting/ingot_electrum_from_dust', 'immersiveengineering:smelting/ingot_electrum_from_dust_from_blasting',
+    'ad_astra:smelting/desh_ingot_from_smelting_raw_desh', 'ad_astra:blasting/desh_ingot_from_blasting_raw_desh',
   ]) event.remove({ id: id })
   for (let method of ['smelting', 'blasting']) {
-    for (let metal of ['iron', 'gold', 'copper']) {
-      event.remove({ id: 'oritech:' + metal + '_ingot_from_' + method + '_' + metal + '_dust' })
-      event.remove({ id: 'mekanism:processing/' + metal + '/ingot/from_dust_' + method })
-    }
-    event.remove({ id: 'mekanism:processing/netherite/ingot_from_dust_' + method })
     event.remove({ id: 'stellaris:misc/uranium_from_' + method })
     event.remove({ id: 'stellaris:misc/uranium_from_' + method + '_raw_uranium' })
     event.remove({ id: 'mekanism:processing/uranium/ingot/from_ore_' + method })

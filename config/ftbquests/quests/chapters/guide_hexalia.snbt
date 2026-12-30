@@ -1,0 +1,1374 @@
+{
+	id: "21FADA837C43A7F2"
+	filename: "guide_hexalia"
+	group: "156BD10D14857930"
+	icon: { id: "hexalia:ritual_table" }
+	autofocus_id: "731D001EFC93BBED"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 78
+	quest_links: [
+		{
+			id: "2A039FFA04B2E425"
+			linked_quest: "27A888C397DF9193"
+			x: -3.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "6CF80C5058F98C5B"
+			linked_quest: "122F5CE56938AD98"
+			x: -3.0d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "5D3CED01E12E00F8"
+			linked_quest: "2D797929FD5933F2"
+			x: 20.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "79EFCE8BA663355C"
+			linked_quest: "12F7A39B7BEA4E96"
+			x: 20.0d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "28D66923283E593C"
+			linked_quest: "158D27A383F584E7"
+			x: 20.0d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "20F17490550D5FB0"
+			linked_quest: "6A88423E4728C582"
+			x: 20.0d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "666500CE3D41D3C0"
+			linked_quest: "5410EB0FB2BD9B0D"
+			x: -3.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "78856C86FBF17817"
+			linked_quest: "784F4CD417AFC4BD"
+			x: -0.5d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2AD7D81C79930519"
+			linked_quest: "33376FC64D560177"
+			x: 2.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "1D5AADD795BCA8CF"
+			linked_quest: "3A8D91C03D7C2A94"
+			x: 4.5d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "731D001EFC93BBED"
+			icon: { id: "hexalia:hex_focus" }
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "hexalia:hex_focus", count: 1 }
+					count: 1
+					id: "65A39E81A80649D7"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 30, id: "5DE61EC1426BFF99" }
+				{
+					type: "item"
+					item: { id: "hexalia:verdant_grimoire", count: 1 }
+					count: 1
+					id: "76B5F6C39C592F31"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:amethyst_shard", count: 1 }
+					count: 4
+					id: "21A64BC3137AACC1"
+				}
+			]
+			dependencies: [ "27A888C397DF9193" ]
+		}
+		{
+			id: "4E826724ACF28EEE"
+			icon: { id: "hexalia:mortar_and_pestle" }
+			x: 2.5d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "hexalia:mortar_and_pestle", count: 1 }
+					count: 1
+					id: "76EF70E51B4EFB76"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 45, id: "7DE7C37592A4389E" }
+				{
+					type: "item"
+					item: { id: "hexalia:spirit_bloom", count: 1 }
+					count: 2
+					id: "560313398FC1C007"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:ghost_fern", count: 1 }
+					count: 2
+					id: "1F3CBB366ADC4C91"
+				}
+			]
+			dependencies: [ "731D001EFC93BBED" ]
+		}
+		{
+			id: "43A046735CBD8D9A"
+			icon: { id: "hexalia:salt" }
+			x: 5.0d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "hexalia:salt", count: 1 }
+					count: 1
+					id: "1C8AA4773695E5E8"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:ritual_brazier", count: 1 }
+					count: 1
+					id: "4889C6940C984779"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 65, id: "3CA7F6F0553977F5" }
+				{
+					type: "item"
+					item: { id: "hexalia:salt", count: 1 }
+					count: 16
+					id: "656D9CC26FF2B4FA"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:ritual_brazier", count: 1 }
+					count: 3
+					id: "6A89E617217FAF8E"
+				}
+			]
+			dependencies: [ "4E826724ACF28EEE" ]
+		}
+		{
+			id: "49EEF192217863AF"
+			icon: { id: "hexalia:ritual_table" }
+			x: 7.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "hexalia:ritual_table", count: 1 }
+					count: 1
+					id: "692D89DE8C993676"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 95, id: "70C5781E19E9944E" }
+				{
+					type: "item"
+					item: { id: "hexalia:infused_dirt", count: 1 }
+					count: 8
+					id: "196DFB9A27FC0B42"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:amethyst_shard", count: 1 }
+					count: 4
+					id: "7A8926C08CBB25B7"
+				}
+			]
+			dependencies: [ "43A046735CBD8D9A" ]
+		}
+		{
+			id: "1D75F02ACD02C1AD"
+			icon: { id: "hexalia:water_node" }
+			x: 10.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "hexalia:water_node", count: 1 }
+					count: 1
+					id: "1A98814CE1A60628"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:air_node", count: 1 }
+					count: 1
+					id: "2299D8027194ADA2"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:fire_node", count: 1 }
+					count: 1
+					id: "45B0C51E786A1121"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:earth_node", count: 1 }
+					count: 1
+					id: "71D9F2176FE9ECA4"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 135, id: "6C17272FFC36DA81" }
+				{
+					type: "item"
+					item: { id: "minecraft:amethyst_shard", count: 1 }
+					count: 8
+					id: "20CCF40B85B9EBAB"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:salt", count: 1 }
+					count: 16
+					id: "5AA968B77B91B907"
+				}
+			]
+			dependencies: [ "49EEF192217863AF" ]
+		}
+		{
+			id: "6DC6CB07E67037C8"
+			icon: { id: "hexalia:celestial_crystal" }
+			x: 12.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "hexalia:celestial_crystal", count: 1 }
+					count: 1
+					id: "49A3AC7028570E7E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 180, id: "2DA318AF9E84AC98" }
+				{
+					type: "item"
+					item: { id: "hexalia:celestial_crystal", count: 1 }
+					count: 3
+					id: "1922373EE750BD91"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 12
+					id: "6D172CFA79E12F6B"
+				}
+			]
+			dependencies: [ "1D75F02ACD02C1AD", "2E081670A632C6D5" ]
+		}
+		{
+			id: "55A2E818978942AF"
+			icon: { id: "hexalia:moonweave_mantle" }
+			x: 15.0d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "hexalia:moonweave_hood", count: 1 }
+					count: 1
+					id: "2D5ADF4F25682C6E"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:moonweave_mantle", count: 1 }
+					count: 1
+					id: "229263A449510C31"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:moonweave_bindings", count: 1 }
+					count: 1
+					id: "4CCAD83AC9D88729"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:moonweave_footwraps", count: 1 }
+					count: 1
+					id: "3BA1D8419B9950F0"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 300, id: "15D8BFE5DB0E66FA" }
+				{
+					type: "item"
+					item: { id: "hexalia:celestial_crystal", count: 1 }
+					count: 4
+					id: "5BCCFBD0329C3D11"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 20
+					id: "51992FF3A304877B"
+				}
+			]
+			min_required_dependencies: 3
+			dependencies: [
+				"6DC6CB07E67037C8"
+				"40FCA9CF0B05C4A3"
+				"70A32E25E5951B0B"
+				"2A6070B47E0D6753"
+			]
+		}
+		{
+			id: "71B765D925DBA285"
+			icon: { id: "hexalia:athame" }
+			x: 0.0d
+			y: -2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "hexalia:athame", count: 1 }
+					count: 1
+					id: "193EF43F69FAE914"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 40, id: "5A77A5D7ADB2DA49" }
+				{
+					type: "item"
+					item: { id: "hexalia:tree_resin", count: 1 }
+					count: 6
+					id: "49C3B4202A61AF1E"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:lotus_blossom", count: 1 }
+					count: 4
+					id: "40DCB1D62EC90A5F"
+				}
+			]
+			dependencies: [ "731D001EFC93BBED" ]
+		}
+		{
+			id: "44757F7E75819E66"
+			icon: { id: "hexalia:spirit_bloom" }
+			x: 2.5d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "hexalia:spirit_powder", count: 1 }
+					count: 1
+					id: "6C3FEB85F85B4792"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:ghost_powder", count: 1 }
+					count: 1
+					id: "3DC392984720B567"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:siren_paste", count: 1 }
+					count: 1
+					id: "1466881748A39678"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:dream_paste", count: 1 }
+					count: 1
+					id: "62783AFF3BB7A746"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 65, id: "3ECEF60626CF43A7" }
+				{
+					type: "item"
+					item: { id: "hexalia:herb_jar", count: 1 }
+					count: 2
+					id: "468FBB466E2CC4F7"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:spirit_powder", count: 1 }
+					count: 4
+					id: "626F964B1B01CC42"
+				}
+			]
+			dependencies: [ "4E826724ACF28EEE" ]
+		}
+		{
+			id: "5BC5DCD4B1EFD89E"
+			icon: { id: "hexalia:mandrake" }
+			x: 5.0d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "hexalia:mandrake", count: 1 }
+					count: 1
+					id: "78D1BA909A193672"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:sunfire_tomato", count: 1 }
+					count: 1
+					id: "1D25C72027C3C5A4"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:rabbage", count: 1 }
+					count: 1
+					id: "69DB3F6699E2CC1E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 75, id: "53464788EDFEE3C5" }
+				{
+					type: "item"
+					item: { id: "hexalia:earplugs", count: 1 }
+					count: 1
+					id: "1F05A2392DA39C79"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:infused_dirt", count: 1 }
+					count: 8
+					id: "3B3E137959AD1B4C"
+				}
+			]
+			dependencies: [ "4E826724ACF28EEE" ]
+		}
+		{
+			id: "2E081670A632C6D5"
+			icon: { id: "hexalia:mutavis" }
+			x: 2.5d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "hexalia:mutavis", count: 1 }
+					count: 1
+					id: "212C0C2B1C41955D"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 85, id: "622D2A4782446312" }
+				{
+					type: "item"
+					item: { id: "hexalia:mutavis", count: 1 }
+					count: 4
+					id: "33E9242B01266601"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:celestial_bloom", count: 1 }
+					count: 2
+					id: "5D95E3973EB2C15F"
+				}
+			]
+			dependencies: [ "44757F7E75819E66", "71B765D925DBA285" ]
+		}
+		{
+			id: "52D67B10FA73C8B8"
+			icon: { id: "hexalia:morphora" }
+			x: 5.0d
+			y: -5.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "hexalia:morphora", count: 1 }
+					count: 1
+					id: "23FA23634C08D5DC"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 135, id: "53621BE0BF2E9762" }
+				{
+					type: "item"
+					item: { id: "hexalia:mutavis", count: 1 }
+					count: 4
+					id: "5AB44693F709FA35"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:poppy", count: 1 }
+					count: 4
+					id: "6F0FBFE7BEEE86BB"
+				}
+			]
+			dependencies: [ "2E081670A632C6D5", "1D75F02ACD02C1AD" ]
+		}
+		{
+			id: "2A6070B47E0D6753"
+			icon: { id: "hexalia:astrylis" }
+			x: 7.5d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "hexalia:aegiflora", count: 1 }
+					count: 1
+					id: "2C0FCFCE553BAAC6"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:astrylis", count: 1 }
+					count: 1
+					id: "5ED7D4B8281D9F8C"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:windsong", count: 1 }
+					count: 1
+					id: "6DFFC38D3BEB1C24"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 165, id: "5CA1C489F0C870E4" }
+				{
+					type: "item"
+					item: { id: "hexalia:salt", count: 1 }
+					count: 16
+					id: "4BEF47D733F78602"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:dispenser", count: 1 }
+					count: 2
+					id: "257D7401A48F094E"
+				}
+			]
+			dependencies: [ "1D75F02ACD02C1AD", "6DC6CB07E67037C8" ]
+		}
+		{
+			id: "73131F6466D5A13E"
+			icon: { id: "hexalia:veilroot" }
+			x: 10.0d
+			y: -5.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "hexalia:veilroot", count: 1 }
+					count: 1
+					id: "1E2C6411A1110B2D"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:waylock", count: 1 }
+					count: 1
+					id: "1FD9B534486471D9"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 180, id: "46FFA03E0121D7D5" }
+				{
+					type: "item"
+					item: { id: "minecraft:ender_pearl", count: 1 }
+					count: 4
+					id: "591AC0873B0F2E90"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:silk_fiber", count: 1 }
+					count: 6
+					id: "16C87EEC74E8C182"
+				}
+			]
+			dependencies: [ "2A6070B47E0D6753" ]
+		}
+		{
+			id: "4D52FB7445D0401A"
+			icon: { id: "hexalia:brambleguard_salve" }
+			x: 10.0d
+			y: -2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "hexalia:menders_salve", count: 1 }
+					count: 1
+					id: "2F5559FC289D8C02"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:brambleguard_salve", count: 1 }
+					count: 1
+					id: "2A37862F454E0AD5"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:brineglow_salve", count: 1 }
+					count: 1
+					id: "2211B6D1ADAE65C1"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 90, id: "5CE0A37A116687ED" }
+				{
+					type: "item"
+					item: { id: "hexalia:menders_salve", count: 1 }
+					count: 2
+					id: "6AEAD7B234E13D2C"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:brineglow_salve", count: 1 }
+					count: 2
+					id: "119E135DA876BF0F"
+				}
+			]
+			dependencies: [ "44757F7E75819E66" ]
+		}
+		{
+			id: "558DF7288D3501CC"
+			icon: { id: "hexalia:censer" }
+			x: 12.5d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "hexalia:censer", count: 1 }
+					count: 1
+					id: "662C44E7E613A343"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 85, id: "4A1C5D3855D3E7E4" }
+				{
+					type: "item"
+					item: { id: "minecraft:flint_and_steel", count: 1 }
+					count: 1
+					id: "5ED8AF0C2D9D799B"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:spirit_bloom", count: 1 }
+					count: 4
+					id: "13288BC297EE3835"
+				}
+			]
+			dependencies: [ "44757F7E75819E66" ]
+		}
+		{
+			id: "3BF56AEDB1EA93CD"
+			icon: { id: "hexalia:dreamcatcher" }
+			x: 15.0d
+			y: -2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "hexalia:dreamcatcher", count: 1 }
+					count: 1
+					id: "125C2DDF8F1D6A61"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:salt_lamp", count: 1 }
+					count: 1
+					id: "72948B89AEC06DE2"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 100, id: "2A435ECE2E9F7DE1" }
+				{
+					type: "item"
+					item: { id: "hexalia:fire_node", count: 1 }
+					count: 1
+					id: "170D6D14B2167854"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:salt_lamp", count: 1 }
+					count: 2
+					id: "2838C524665834C1"
+				}
+			]
+			dependencies: [ "1D75F02ACD02C1AD" ]
+		}
+		{
+			id: "28E5FC3F0C6CCD3D"
+			icon: { id: "hexalia:foul_sac" }
+			x: 17.5d
+			y: -2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "hexalia:foul_sac", count: 1 }
+					count: 1
+					id: "3CBB9D49330FFA5E"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:purifying_sac", count: 1 }
+					count: 1
+					id: "42064A101FB2593D"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:gale_sac", count: 1 }
+					count: 1
+					id: "4985275D4E6F70D9"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 95, id: "3053423400228B5D" }
+				{
+					type: "item"
+					item: { id: "hexalia:searing_sac", count: 1 }
+					count: 2
+					id: "7B00C68D90DCDA8C"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:frost_sac", count: 1 }
+					count: 2
+					id: "4E15B624C722C2CE"
+				}
+			]
+			dependencies: [ "44757F7E75819E66" ]
+		}
+		{
+			id: "18E53F501AF4010B"
+			icon: { id: "hexalia:small_cauldron" }
+			x: 0.0d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "hexalia:small_cauldron", count: 1 }
+					count: 1
+					id: "4E2EA8DE59DE9959"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:ladle", count: 1 }
+					count: 1
+					id: "252E7C0437B33429"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 55, id: "747810553A5175B6" }
+				{
+					type: "item"
+					item: { id: "hexalia:rustic_bottle", count: 1 }
+					count: 4
+					id: "3D1E44286791215C"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:campfire", count: 1 }
+					count: 1
+					id: "2C46C7E1CEC3E61E"
+				}
+			]
+			dependencies: [ "731D001EFC93BBED" ]
+		}
+		{
+			id: "635DA0DA3EF39E78"
+			icon: { id: "hexalia:rustic_bottle" }
+			x: 2.5d
+			y: 2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "hexalia:rustic_bottle", count: 1 }
+					count: 1
+					id: "14C6B6E2A4CF7443"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:shelf", count: 1 }
+					count: 1
+					id: "55680441E8657646"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 60, id: "1CADBA260DA47EBB" }
+				{
+					type: "item"
+					item: { id: "hexalia:rustic_bottle", count: 1 }
+					count: 6
+					id: "648DD6913CEFA189"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:shelf", count: 1 }
+					count: 1
+					id: "79CEC07AF66ABBE2"
+				}
+			]
+			dependencies: [ "18E53F501AF4010B" ]
+		}
+		{
+			id: "24FCCDC2290BECD9"
+			icon: { id: "hexalia:brew_of_homestead" }
+			x: 5.0d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "hexalia:brew_of_homestead", count: 1 }
+					count: 1
+					id: "4B6D17695317FA24"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:brew_of_siphon", count: 1 }
+					count: 1
+					id: "470947C1E1AEF289"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:brew_of_slimewalker", count: 1 }
+					count: 1
+					id: "1F129F182DC64624"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 115, id: "11966D83B8DC675D" }
+				{
+					type: "item"
+					item: { id: "hexalia:brew_of_daybloom", count: 1 }
+					count: 1
+					id: "109BFE6790AAAEA3"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:rustic_bottle", count: 1 }
+					count: 4
+					id: "52111495EF2463E2"
+				}
+			]
+			dependencies: [ "635DA0DA3EF39E78" ]
+		}
+		{
+			id: "70A32E25E5951B0B"
+			icon: { id: "hexalia:brew_of_bloodlust" }
+			x: 5.0d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "hexalia:brew_of_bloodlust", count: 1 }
+					count: 1
+					id: "1F864A2ED872AFAE"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:brew_of_spikeskin", count: 1 }
+					count: 1
+					id: "192D820ED9AAD6F6"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:brew_of_arachnid_grace", count: 1 }
+					count: 1
+					id: "425E825233B48D06"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:brew_of_hollow_silence", count: 1 }
+					count: 1
+					id: "3A4B0D6E499D2AC4"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 150, id: "50916B512FB5F38D" }
+				{
+					type: "item"
+					item: { id: "hexalia:brew_of_gravebloom", count: 1 }
+					count: 1
+					id: "4AA1B9EC6DBE18F1"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:brew_of_fading_veil", count: 1 }
+					count: 1
+					id: "5F4B6B1811887B28"
+				}
+			]
+			dependencies: [ "24FCCDC2290BECD9" ]
+		}
+		{
+			id: "58994E6E503FB346"
+			icon: { id: "hexalia:mandrake_stew" }
+			x: 2.5d
+			y: 5.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "hexalia:mandrake_stew", count: 1 }
+					count: 1
+					id: "4CE1242BA084410A"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:chillberry_pie", count: 1 }
+					count: 1
+					id: "23EC35CE2E2D959E"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:galeberries_cookie", count: 1 }
+					count: 1
+					id: "44B71E8F3751A0C0"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 80, id: "60940C897DA084BE" }
+				{
+					type: "item"
+					item: { id: "hexalia:spicy_sandwich", count: 1 }
+					count: 2
+					id: "5C79D4246934700A"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:galeberries_cookie", count: 1 }
+					count: 4
+					id: "17DDB657193BB597"
+				}
+			]
+			dependencies: [ "5BC5DCD4B1EFD89E" ]
+		}
+		{
+			id: "23B7970A44FA3CFC"
+			icon: { id: "hexalia:silk_fiber" }
+			x: 7.5d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "hexalia:nesting_block", count: 1 }
+					count: 1
+					id: "1269FB68FC0D6FB1"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:silk_fiber", count: 1 }
+					count: 1
+					id: "3694A05DD55CC28D"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 100, id: "1035FD342E9A15FC" }
+				{
+					type: "item"
+					item: { id: "hexalia:silk_fiber", count: 1 }
+					count: 8
+					id: "18F8392AE24FA130"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:nesting_block", count: 1 }
+					count: 1
+					id: "4C14AD70D315DB77"
+				}
+			]
+			dependencies: [ "49EEF192217863AF" ]
+		}
+		{
+			id: "2BDE28BF69F40A3D"
+			icon: { id: "hexalia:galeberries_cookie" }
+			x: 7.5d
+			y: 5.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "hexalia:galeberries_cookie", count: 1 }
+					count: 1
+					id: "5CA7EB8A2985BD22"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 105, id: "1FDE2534075AA00C" }
+				{
+					type: "item"
+					item: { id: "hexalia:spirit_powder", count: 1 }
+					count: 4
+					id: "2DC8E85D4A59C6BD"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:cocoa_beans", count: 1 }
+					count: 8
+					id: "33097874A25320D3"
+				}
+			]
+			dependencies: [ "49EEF192217863AF", "58994E6E503FB346" ]
+		}
+		{
+			id: "10F81590FF50C488"
+			icon: { id: "hexalia:purity_idol" }
+			x: 10.0d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "hexalia:silk_idol", count: 1 }
+					count: 1
+					id: "7FB90E39910BBD8F"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:purity_idol", count: 1 }
+					count: 1
+					id: "5BDC8235DBD9FB41"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 120, id: "10485F6CD2D74A3C" }
+				{
+					type: "item"
+					item: { id: "hexalia:silk_idol", count: 1 }
+					count: 2
+					id: "6933DEE275559C02"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:salt", count: 1 }
+					count: 12
+					id: "206B2A24983A2900"
+				}
+			]
+			dependencies: [ "23B7970A44FA3CFC", "43A046735CBD8D9A" ]
+		}
+		{
+			id: "15DDD91ED04531F6"
+			icon: { id: "hexalia:tempest_idol" }
+			x: 10.0d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "hexalia:rainfall_idol", count: 1 }
+					count: 1
+					id: "532BEFD4068CF005"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:clarity_idol", count: 1 }
+					count: 1
+					id: "7C3D970F252C9C8A"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:tempest_idol", count: 1 }
+					count: 1
+					id: "14FED5B245C4CEF2"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 160, id: "2F84CFB5090DCE06" }
+				{
+					type: "item"
+					item: { id: "hexalia:silk_idol", count: 1 }
+					count: 2
+					id: "253E0BAF16C4A2F0"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:celestial_crystal", count: 1 }
+					count: 2
+					id: "211FAF18E393D284"
+				}
+			]
+			dependencies: [ "10F81590FF50C488", "6DC6CB07E67037C8" ]
+		}
+		{
+			id: "40FCA9CF0B05C4A3"
+			icon: { id: "hexalia:silkweave_mantle" }
+			x: 12.5d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "hexalia:silkweave_hood", count: 1 }
+					count: 1
+					id: "72ED14620AE1C221"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:silkweave_mantle", count: 1 }
+					count: 1
+					id: "424D7F5AB196FFB2"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:silkweave_bindings", count: 1 }
+					count: 1
+					id: "3347FE0125D52507"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:silkweave_footwraps", count: 1 }
+					count: 1
+					id: "1991DF66206AFE59"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 135, id: "57714D897D0FDF53" }
+				{
+					type: "item"
+					item: { id: "hexalia:ghostveil", count: 1 }
+					count: 1
+					id: "18BF899293D5B6A4"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:bogshade_boots", count: 1 }
+					count: 1
+					id: "540F74BCDB1D066A"
+				}
+			]
+			dependencies: [ "23B7970A44FA3CFC" ]
+		}
+		{
+			id: "686404D77A68448D"
+			icon: { id: "hexalia:kelpweave_blade" }
+			x: 12.5d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "hexalia:kelpweave_blade", count: 1 }
+					count: 1
+					id: "1662FE87317D0EA5"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:cinderhew", count: 1 }
+					count: 1
+					id: "6A674391EFEEFD21"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:rootshaper", count: 1 }
+					count: 1
+					id: "165908B27FB999B0"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:thornbow", count: 1 }
+					count: 1
+					id: "2DC101BB2390826D"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 165, id: "11E9053BB868928B" }
+				{
+					type: "item"
+					item: { id: "hexalia:briar_sickle", count: 1 }
+					count: 1
+					id: "6550899F85FED611"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 10
+					id: "437642E3C9677C5C"
+				}
+			]
+			dependencies: [ "1D75F02ACD02C1AD" ]
+		}
+		{
+			id: "4CBCFAF515FE05BC"
+			icon: { id: "hexalia:sage_pendant" }
+			x: 15.0d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "hexalia:sage_pendant", count: 1 }
+					count: 1
+					id: "766612476BA0F0C3"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:spiritroot_tether", count: 1 }
+					count: 1
+					id: "32E602770E883CE0"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 145, id: "11E98D4344D0F8EB" }
+				{
+					type: "item"
+					item: { id: "hexalia:witchheart_cluster", count: 1 }
+					count: 1
+					id: "5B14895278CE7C43"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:green_omen", count: 1 }
+					count: 1
+					id: "4CB4A501CCBA4CA5"
+				}
+			]
+			dependencies: [ "1D75F02ACD02C1AD" ]
+		}
+		{
+			id: "4D20874F8413E16F"
+			icon: { id: "vyx:keystone_coven" }
+			x: 17.5d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:keystone_coven", count: 1 }
+					count: 1
+					id: "577CCB01E1834F80"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 350, id: "51CC6973C4B61DD5" }
+				{
+					type: "item"
+					item: { id: "hexalia:celestial_crystal", count: 1 }
+					count: 4
+					id: "574AC93CDB9E397C"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 20
+					id: "430328031AEE41C2"
+				}
+			]
+			dependencies: [ "55A2E818978942AF" ]
+		}
+		{
+			id: "13366008E051B646"
+			icon: { id: "hexalia:herb_jar" }
+			x: 17.5d
+			y: 2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "hexalia:herb_jar", count: 1 }
+					count: 1
+					id: "68232DFA354B23EE"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 95, id: "2689287D4FE9F859" }
+				{
+					type: "item"
+					item: { id: "hexalia:herb_jar", count: 1 }
+					count: 2
+					id: "18A156BA501A4B42"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:infused_dirt", count: 1 }
+					count: 8
+					id: "7A56FC87550C69E9"
+				}
+			]
+			dependencies: [ "5BC5DCD4B1EFD89E", "58994E6E503FB346" ]
+		}
+	]
+}

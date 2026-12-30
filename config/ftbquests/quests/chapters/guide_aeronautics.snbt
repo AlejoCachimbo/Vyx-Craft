@@ -1,0 +1,1338 @@
+{
+	id: "5BFAA2C5CAFFBFB8"
+	filename: "guide_aeronautics"
+	group: "24A7FAE85B5CD178"
+	icon: { id: "aeronautics:propeller_bearing" }
+	autofocus_id: "1EE4ECF109925716"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 73
+	quest_links: [
+		{
+			id: "537448CE73023853"
+			linked_quest: "27A888C397DF9193"
+			x: -3.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "26B79BD46531AEEE"
+			linked_quest: "7755266026728F19"
+			x: -3.0d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "1FA43B80DAA72151"
+			linked_quest: "22E5A6C238CFB3E2"
+			x: 22.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "133BF0693EA8936F"
+			linked_quest: "75F654D184F46919"
+			x: 22.5d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "7058A06389C7BF64"
+			linked_quest: "645D1FD8FE0E84D4"
+			x: 15.0d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "772E2073D14AAC51"
+			linked_quest: "2D76F9FEC5A63EE6"
+			x: -3.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "594EECDE75138CDA"
+			linked_quest: "4AD22D1502BDF271"
+			x: -0.5d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "1EE4ECF109925716"
+			icon: { id: "simulated:physics_assembler" }
+			x: 0.0d
+			y: 0.0d
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "simulated:physics_assembler", count: 1 }
+					count: 1
+					id: "4DD4ABE2E3A7EBFA"
+				}
+				{
+					type: "item"
+					item: { id: "simulated:honey_glue", count: 1 }
+					count: 1
+					id: "2E04F2697F44847A"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 35, id: "5D84BB6C4BE60D5C" }
+				{
+					type: "item"
+					item: { id: "simulated:honey_glue", count: 1 }
+					count: 2
+					id: "5659501A17DA2A55"
+				}
+				{
+					type: "item"
+					item: { id: "create:andesite_casing", count: 1 }
+					count: 4
+					id: "19284714FDF48445"
+				}
+			]
+			dependencies: [ "27A888C397DF9193" ]
+		}
+		{
+			id: "697AED66DCCBC469"
+			icon: { id: "simulated:contraption_diagram" }
+			x: 2.5d
+			y: 0.0d
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "simulated:contraption_diagram", count: 1 }
+					count: 1
+					id: "38FDF0BD2C2D2667"
+				}
+				{
+					type: "item"
+					item: { id: "aeronautics:aviators_goggles", count: 1 }
+					count: 1
+					id: "1E787F7B5C06207A"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 45, id: "6C0EE70ADEE0DE64" }
+				{
+					type: "item"
+					item: { id: "simulated:iron_handle", count: 1 }
+					count: 2
+					id: "1B5311CAF00EBECA"
+				}
+				{
+					type: "item"
+					item: { id: "simulated:white_nameplate", count: 1 }
+					count: 1
+					id: "18AD6CDF4A19E48C"
+				}
+			]
+			dependencies: [ "1EE4ECF109925716" ]
+		}
+		{
+			id: "225D8BA5D929A656"
+			icon: { id: "aeronautics:adjustable_burner" }
+			x: 5.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "aeronautics:white_envelope", count: 1 }
+					count: 8
+					id: "34FEDAEFE55A54A2"
+				}
+				{
+					type: "item"
+					item: { id: "aeronautics:adjustable_burner", count: 1 }
+					count: 1
+					id: "418698803DFC433B"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 65, id: "72A7248058AA042A" }
+				{
+					type: "item"
+					item: { id: "aeronautics:white_envelope", count: 1 }
+					count: 16
+					id: "664C48A67568CF99"
+				}
+				{
+					type: "item"
+					item: { id: "aeronautics:white_envelope_encased_shaft", count: 1 }
+					count: 4
+					id: "22D0A5739CA5FAF6"
+				}
+			]
+			dependencies: [ "697AED66DCCBC469" ]
+		}
+		{
+			id: "7F4B49BB98204B07"
+			icon: { id: "aeronautics:andesite_propeller" }
+			x: 7.5d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "aeronautics:andesite_propeller", count: 1 }
+					count: 1
+					id: "702DC23923AEC6DF"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 80, id: "1412BA5B1A5663DB" }
+				{
+					type: "item"
+					item: { id: "aeronautics:andesite_propeller", count: 1 }
+					count: 1
+					id: "43F3CF4F8AB4641B"
+				}
+				{
+					type: "item"
+					item: { id: "create:shaft", count: 1 }
+					count: 8
+					id: "78FBB86B1F40749B"
+				}
+			]
+			dependencies: [ "225D8BA5D929A656" ]
+		}
+		{
+			id: "489DFCBB5281EE36"
+			icon: { id: "simulated:red_portable_engine" }
+			x: 10.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "simulated:engine_assembly", count: 1 }
+					count: 1
+					id: "2B0B8C3384AED1C9"
+				}
+				{
+					type: "item"
+					item: { id: "simulated:red_portable_engine", count: 1 }
+					count: 1
+					id: "12AD291E82A64C41"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 115, id: "3AC6831199839D13" }
+				{
+					type: "item"
+					item: { id: "simulated:engine_assembly", count: 1 }
+					count: 1
+					id: "2E25064FDAA99F0F"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:coal_block", count: 1 }
+					count: 4
+					id: "3A70D4438A47D19A"
+				}
+			]
+			dependencies: [ "7F4B49BB98204B07" ]
+		}
+		{
+			id: "2AE214496BD67F9F"
+			icon: { id: "simulated:gyroscopic_mechanism" }
+			x: 12.5d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "simulated:gyroscopic_mechanism", count: 1 }
+					count: 1
+					id: "4C44B3742E741EC0"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 155, id: "3F16FF91354F0730" }
+				{
+					type: "item"
+					item: { id: "simulated:gyroscopic_mechanism", count: 1 }
+					count: 1
+					id: "1D94628B58DB7BC2"
+				}
+				{
+					type: "item"
+					item: { id: "create:brass_sheet", count: 1 }
+					count: 6
+					id: "1BCEEEDC0C15356B"
+				}
+			]
+			dependencies: [ "489DFCBB5281EE36" ]
+		}
+		{
+			id: "218611A7C194632C"
+			icon: { id: "aeronautics:gyroscopic_propeller_bearing" }
+			x: 15.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "aeronautics:propeller_bearing", count: 1 }
+					count: 1
+					id: "797581A5E275D9C9"
+				}
+				{
+					type: "item"
+					item: { id: "aeronautics:gyroscopic_propeller_bearing", count: 1 }
+					count: 1
+					id: "732F230D64E7A8A1"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 195, id: "787D7DFB0671418C" }
+				{
+					type: "item"
+					item: { id: "create:white_sail", count: 1 }
+					count: 8
+					id: "7E2609701087F2E3"
+				}
+				{
+					type: "item"
+					item: { id: "create:brass_casing", count: 1 }
+					count: 4
+					id: "1A674D3E3EFF2C88"
+				}
+			]
+			dependencies: [ "2AE214496BD67F9F" ]
+		}
+		{
+			id: "3B09340B052EC433"
+			icon: { id: "aeronautics:smart_propeller" }
+			x: 17.5d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "aeronautics:smart_propeller", count: 1 }
+					count: 1
+					id: "4E67D25C3BEEEE86"
+				}
+				{
+					type: "item"
+					item: { id: "aeronautics:steam_vent", count: 1 }
+					count: 1
+					id: "4E0AEAE4803E15EA"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 235, id: "653BE14A398356E7" }
+				{
+					type: "item"
+					item: { id: "aeronautics:smart_propeller", count: 1 }
+					count: 2
+					id: "4EBA477017F5A798"
+				}
+				{
+					type: "item"
+					item: { id: "create:fluid_pipe", count: 1 }
+					count: 8
+					id: "1094D88CBCE60677"
+				}
+			]
+			dependencies: [ "218611A7C194632C" ]
+		}
+		{
+			id: "6C162AD0CB417FC9"
+			icon: { id: "aeronautics:levitite" }
+			x: 20.0d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "aeronautics:end_stone_powder", count: 1 }
+					count: 4
+					id: "5FE0296CC28157AF"
+				}
+				{
+					type: "item"
+					item: { id: "aeronautics:levitite", count: 1 }
+					count: 1
+					id: "23BDB288DE0B8EB4"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 320, id: "16EF0A3A0D540EB4" }
+				{
+					type: "item"
+					item: { id: "aeronautics:end_stone_powder", count: 1 }
+					count: 8
+					id: "437CEBD6D76DF721"
+				}
+				{
+					type: "item"
+					item: { id: "create:zinc_ingot", count: 1 }
+					count: 8
+					id: "1409039A025671C6"
+				}
+			]
+			dependencies: [ "3B09340B052EC433" ]
+		}
+		{
+			id: "2E27A95DB6E5611F"
+			icon: { id: "simulated:steering_wheel" }
+			x: 2.5d
+			y: -2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "simulated:steering_wheel", count: 1 }
+					count: 1
+					id: "2C30D99FB9A3C026"
+				}
+				{
+					type: "item"
+					item: { id: "simulated:throttle_lever", count: 1 }
+					count: 1
+					id: "7C0FC7788F9076AC"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 55, id: "546170CF5AC04C94" }
+				{
+					type: "item"
+					item: { id: "simulated:directional_gearshift", count: 1 }
+					count: 1
+					id: "51E3AFEB88FF386B"
+				}
+				{
+					type: "item"
+					item: { id: "create:redstone_link", count: 1 }
+					count: 2
+					id: "659C3AD3C49EC141"
+				}
+			]
+			dependencies: [ "1EE4ECF109925716" ]
+		}
+		{
+			id: "20432394F52757F5"
+			icon: { id: "simulated:linked_typewriter" }
+			x: 5.0d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "simulated:linked_typewriter", count: 1 }
+					count: 1
+					id: "43F40834F0458431"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 95, id: "2DE687BA6E38EF6A" }
+				{
+					type: "item"
+					item: { id: "create:redstone_link", count: 1 }
+					count: 4
+					id: "2207EE37CF410543"
+				}
+				{
+					type: "item"
+					item: { id: "simulated:modulating_linked_receiver", count: 1 }
+					count: 2
+					id: "538BD20C92910F9E"
+				}
+			]
+			dependencies: [ "2E27A95DB6E5611F" ]
+		}
+		{
+			id: "1F4C21A2822A7379"
+			icon: { id: "simulated:altitude_sensor" }
+			x: 7.5d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "simulated:altitude_sensor", count: 1 }
+					count: 1
+					id: "10714E802A9E6463"
+				}
+				{
+					type: "item"
+					item: { id: "simulated:velocity_sensor", count: 1 }
+					count: 1
+					id: "2EDE64665414528E"
+				}
+				{
+					type: "item"
+					item: { id: "simulated:gimbal_sensor", count: 1 }
+					count: 1
+					id: "44552096A5668E68"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 125, id: "2A26ABD5FA188DBF" }
+				{
+					type: "item"
+					item: { id: "simulated:laser_pointer", count: 1 }
+					count: 1
+					id: "4627083803658B99"
+				}
+				{
+					type: "item"
+					item: { id: "simulated:laser_sensor", count: 1 }
+					count: 1
+					id: "5BF8792624E1A086"
+				}
+			]
+			dependencies: [ "20432394F52757F5" ]
+		}
+		{
+			id: "71218553B276AD16"
+			icon: { id: "simulated:docking_connector" }
+			x: 10.0d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "simulated:navigation_table", count: 1 }
+					count: 1
+					id: "1A90DDAC89468B76"
+				}
+				{
+					type: "item"
+					item: { id: "simulated:docking_connector", count: 1 }
+					count: 1
+					id: "357782EB79D2E2F0"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 160, id: "10F8CD33E28D7BC9" }
+				{
+					type: "item"
+					item: { id: "simulated:docking_connector", count: 1 }
+					count: 2
+					id: "16DD59B5D36736E7"
+				}
+				{
+					type: "item"
+					item: { id: "simulated:redstone_magnet", count: 1 }
+					count: 2
+					id: "27048205D8DEABF3"
+				}
+			]
+			dependencies: [ "1F4C21A2822A7379" ]
+		}
+		{
+			id: "751CC9FB57B8C53F"
+			icon: { id: "aeroworks:control_desk" }
+			x: 12.5d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "aeroworks:control_desk", count: 1 }
+					count: 1
+					id: "3ED66AA95AEBE0F4"
+				}
+				{
+					type: "item"
+					item: { id: "aeroworks:yoke_module", count: 1 }
+					count: 1
+					id: "2CE46EE72EF62E53"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 175, id: "686C6883ED4004F9" }
+				{
+					type: "item"
+					item: { id: "aeroworks:throttle_quadrant_module", count: 1 }
+					count: 1
+					id: "71151A1A096707FB"
+				}
+				{
+					type: "item"
+					item: { id: "aeroworks:pedal_module", count: 1 }
+					count: 1
+					id: "130483C79BDDBD19"
+				}
+			]
+			dependencies: [ "71218553B276AD16" ]
+		}
+		{
+			id: "3E46078D9A740DEB"
+			icon: { id: "aeroworks:mechanical_servo" }
+			x: 15.0d
+			y: -2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "aeroworks:mechanical_servo", count: 1 }
+					count: 1
+					id: "4B3555F482690775"
+				}
+				{
+					type: "item"
+					item: { id: "aeroworks:gyroscope", count: 1 }
+					count: 1
+					id: "7B5CB8249836F9CD"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 210, id: "2241A0BCBE63680A" }
+				{
+					type: "item"
+					item: { id: "aeroworks:stepper_servo", count: 1 }
+					count: 1
+					id: "63D0051743822238"
+				}
+				{
+					type: "item"
+					item: { id: "aeroworks:joystick_module", count: 1 }
+					count: 1
+					id: "58C3CC23A37B6B7C"
+				}
+			]
+			dependencies: [ "751CC9FB57B8C53F", "2AE214496BD67F9F" ]
+		}
+		{
+			id: "20341B9109203E42"
+			icon: { id: "create_avionics:avionics_controller" }
+			x: 17.5d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create_avionics:avionics_controller", count: 1 }
+					count: 1
+					id: "150155C265C37A7B"
+				}
+				{
+					type: "item"
+					item: { id: "create_avionics:radar_mk1", count: 1 }
+					count: 1
+					id: "26BCCB1D3EAA4ACD"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 250, id: "42E4824891B1C2C0" }
+				{
+					type: "item"
+					item: { id: "create_avionics:almanac", count: 1 }
+					count: 1
+					id: "7E05CD0DA59957FA"
+				}
+				{
+					type: "item"
+					item: { id: "create_avionics:barometer", count: 1 }
+					count: 1
+					id: "47676948ABCA88CA"
+				}
+				{
+					type: "item"
+					item: { id: "create_avionics:thermometer", count: 1 }
+					count: 1
+					id: "2A4A9E2F0D9B944F"
+				}
+			]
+			dependencies: [ "3E46078D9A740DEB" ]
+		}
+		{
+			id: "5E2E0697F01137E7"
+			icon: { id: "createpropulsion:copycat_wing" }
+			x: 10.0d
+			y: -5.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createpropulsion:copycat_wing", count: 1 }
+					count: 4
+					id: "144887E0C1BBE018"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 120, id: "299F4A858EE81409" }
+				{
+					type: "item"
+					item: { id: "createpropulsion:copycat_wing", count: 1 }
+					count: 8
+					id: "7F59F4BD25C759C4"
+				}
+				{
+					type: "item"
+					item: { id: "createpropulsion:symmetric_copycat_wing", count: 1 }
+					count: 4
+					id: "117C275E26EBCE7C"
+				}
+			]
+			dependencies: [ "489DFCBB5281EE36" ]
+		}
+		{
+			id: "4C07E3A3CAD22D0B"
+			icon: { id: "createpropulsion:thruster" }
+			x: 12.5d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createpropulsion:stirling_engine", count: 1 }
+					count: 1
+					id: "366F8A540D6465B4"
+				}
+				{
+					type: "item"
+					item: { id: "createpropulsion:thruster", count: 1 }
+					count: 1
+					id: "21ACABAFA4B6422A"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 165, id: "58D60803BD076B03" }
+				{
+					type: "item"
+					item: { id: "createpropulsion:solid_burner", count: 1 }
+					count: 1
+					id: "6984A5A4DE5637BE"
+				}
+				{
+					type: "item"
+					item: { id: "createpropulsion:hydrazine_bucket", count: 1 }
+					count: 1
+					id: "1AE645F5BE58AD0D"
+				}
+			]
+			dependencies: [ "5E2E0697F01137E7" ]
+		}
+		{
+			id: "5E39A6FB1C84F9C9"
+			icon: { id: "createpropulsion:ion_thruster" }
+			x: 15.0d
+			y: -5.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createpropulsion:rcs_thruster", count: 1 }
+					count: 1
+					id: "5C4A3A30A244A24B"
+				}
+				{
+					type: "item"
+					item: { id: "createpropulsion:ion_thruster", count: 1 }
+					count: 1
+					id: "2A9AB7C7644A01E6"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 215, id: "283C1C51E6B55DDB" }
+				{
+					type: "item"
+					item: { id: "createpropulsion:single_rcs_thruster", count: 1 }
+					count: 2
+					id: "6AF9124E18BA78D6"
+				}
+				{
+					type: "item"
+					item: { id: "createpropulsion:cable", count: 1 }
+					count: 8
+					id: "4A1FC6830E31A407"
+				}
+			]
+			dependencies: [ "4C07E3A3CAD22D0B" ]
+		}
+		{
+			id: "14873574E7EAB4C8"
+			icon: { id: "createpropulsion:vector_core" }
+			x: 17.5d
+			y: -5.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "oritech:platinum_ingot", count: 1 }
+					count: 4
+					id: "13B613310A853FF8"
+				}
+				{
+					type: "item"
+					item: { id: "createpropulsion:vector_core", count: 1 }
+					count: 1
+					id: "5EC774C67962268B"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 270, id: "26679E2D13443785" }
+				{
+					type: "item"
+					item: { id: "createpropulsion:platinum_sheet", count: 1 }
+					count: 4
+					id: "34F6B4B73706913F"
+				}
+				{
+					type: "item"
+					item: { id: "createpropulsion:platinum_fluid_tank", count: 1 }
+					count: 2
+					id: "26AA3C414584BA19"
+				}
+			]
+			dependencies: [ "5E39A6FB1C84F9C9", "2AE214496BD67F9F" ]
+		}
+		{
+			id: "29FF2361A960EA76"
+			icon: { id: "createpropulsion:vector_thruster" }
+			x: 20.0d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createpropulsion:vector_thruster", count: 1 }
+					count: 1
+					id: "428175292F7BCBB7"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 330, id: "6AE988BC91C56FB1" }
+				{
+					type: "item"
+					item: { id: "createpropulsion:platinum_casing", count: 1 }
+					count: 4
+					id: "75E086A7399965FB"
+				}
+				{
+					type: "item"
+					item: { id: "createpropulsion:hush_kit", count: 1 }
+					count: 1
+					id: "7B251EA2AD53577A"
+				}
+			]
+			dependencies: [ "14873574E7EAB4C8" ]
+		}
+		{
+			id: "64DD5CD7FE8588AA"
+			icon: { id: "createpropulsion:coral_generator" }
+			x: 22.5d
+			y: -5.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createpropulsion:coral_generator", count: 1 }
+					count: 1
+					id: "777D44B030D9D927"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 410, id: "3719AEB23B01AA03" }
+				{
+					type: "item"
+					item: { id: "createpropulsion:coral_bucket", count: 1 }
+					count: 1
+					id: "5C56F014B7A979A1"
+				}
+				{
+					type: "item"
+					item: { id: "createpropulsion:cable_hub", count: 1 }
+					count: 2
+					id: "1C0690E916C714B3"
+				}
+			]
+			dependencies: [ "29FF2361A960EA76" ]
+		}
+		{
+			id: "14FB97FDB801870C"
+			icon: { id: "simulated:swivel_bearing" }
+			x: 0.0d
+			y: 2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "simulated:rope_winch", count: 1 }
+					count: 1
+					id: "407A9A6DC436322A"
+				}
+				{
+					type: "item"
+					item: { id: "simulated:swivel_bearing", count: 1 }
+					count: 1
+					id: "26427842B5CBCB81"
+				}
+				{
+					type: "item"
+					item: { id: "simulated:spring", count: 1 }
+					count: 2
+					id: "2E8A50D5D64382DF"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 55, id: "6E8EEA0F1DA897CF" }
+				{
+					type: "item"
+					item: { id: "simulated:rope_coupling", count: 1 }
+					count: 2
+					id: "45DC8654720C60F3"
+				}
+				{
+					type: "item"
+					item: { id: "simulated:torsion_spring", count: 1 }
+					count: 2
+					id: "4F33A75A551364EA"
+				}
+			]
+			dependencies: [ "1EE4ECF109925716" ]
+		}
+		{
+			id: "7D0EFA63E194D68D"
+			icon: { id: "offroad:tire" }
+			x: 2.5d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "offroad:wheel_mount", count: 1 }
+					count: 2
+					id: "23415094648AE0FA"
+				}
+				{
+					type: "item"
+					item: { id: "offroad:tire", count: 1 }
+					count: 2
+					id: "23D9E798C2AD3A31"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 75, id: "282E1394960EA5A5" }
+				{
+					type: "item"
+					item: { id: "offroad:wheel_mount", count: 1 }
+					count: 2
+					id: "4F85608071767DE3"
+				}
+				{
+					type: "item"
+					item: { id: "offroad:tire", count: 1 }
+					count: 2
+					id: "7A2F6AF05A7BC210"
+				}
+			]
+			dependencies: [ "14FB97FDB801870C" ]
+		}
+		{
+			id: "483C7D701E9A5870"
+			icon: { id: "offroad:large_tire" }
+			x: 5.0d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "offroad:large_tire", count: 1 }
+					count: 2
+					id: "1ED8773846A58565"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 100, id: "31B998D572389DCC" }
+				{
+					type: "item"
+					item: { id: "offroad:large_tire", count: 1 }
+					count: 2
+					id: "2AA9A8042AF4F10F"
+				}
+				{
+					type: "item"
+					item: { id: "offroad:small_tire", count: 1 }
+					count: 2
+					id: "1BCC2F7C5D443168"
+				}
+			]
+			dependencies: [ "7D0EFA63E194D68D" ]
+		}
+		{
+			id: "3DC2DD92108D6CE6"
+			icon: { id: "tracks:small_track_drive_wheel" }
+			x: 7.5d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "tracks:track_mount", count: 1 }
+					count: 2
+					id: "6E89F4A1B338A147"
+				}
+				{
+					type: "item"
+					item: { id: "tracks:small_track_drive_wheel", count: 1 }
+					count: 1
+					id: "3B68C640AA7C5EA9"
+				}
+				{
+					type: "item"
+					item: { id: "tracks:small_suspension_track", count: 1 }
+					count: 2
+					id: "1DE76D1CDA5DC7D8"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 135, id: "7A22C3A9842E4F67" }
+				{
+					type: "item"
+					item: { id: "tracks:small_suspension_track", count: 1 }
+					count: 4
+					id: "465E06C81FCC4474"
+				}
+				{
+					type: "item"
+					item: { id: "tracks:suspension_key", count: 1 }
+					count: 1
+					id: "513AC26BB8689759"
+				}
+			]
+			dependencies: [ "483C7D701E9A5870" ]
+		}
+		{
+			id: "44BF9A4F9F851908"
+			icon: { id: "create_high_seas:anchor" }
+			x: 2.5d
+			y: 5.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create_high_seas:white_sail", count: 1 }
+					count: 4
+					id: "52D7262A45028A15"
+				}
+				{
+					type: "item"
+					item: { id: "create_high_seas:rudder", count: 1 }
+					count: 1
+					id: "4D228A9B97D7969F"
+				}
+				{
+					type: "item"
+					item: { id: "create_high_seas:anchor", count: 1 }
+					count: 1
+					id: "146EC8E6D06CD25D"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 85, id: "2E04FC26629135AF" }
+				{
+					type: "item"
+					item: { id: "create_high_seas:white_sail", count: 1 }
+					count: 8
+					id: "6BB444F6097EE647"
+				}
+				{
+					type: "item"
+					item: { id: "create_high_seas:wind_vane", count: 1 }
+					count: 1
+					id: "2582E7BCF0F9ED70"
+				}
+				{
+					type: "item"
+					item: { id: "create_high_seas:buoy", count: 1 }
+					count: 2
+					id: "1BA72C0B5DAB1756"
+				}
+			]
+			dependencies: [ "14FB97FDB801870C" ]
+		}
+		{
+			id: "3E224302E5BE5DF7"
+			icon: { id: "create_high_seas:boat_engine" }
+			x: 5.0d
+			y: 5.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create_high_seas:boat_engine", count: 1 }
+					count: 1
+					id: "694914E58147A52D"
+				}
+				{
+					type: "item"
+					item: { id: "create_high_seas:seaglide", count: 1 }
+					count: 1
+					id: "3E4263171CB83513"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 115, id: "6213AC7A1612E127" }
+				{
+					type: "item"
+					item: { id: "create_high_seas:oar_of_boat", count: 1 }
+					count: 1
+					id: "6B0F663688ABA571"
+				}
+				{
+					type: "item"
+					item: { id: "create_submarine:floater", count: 1 }
+					count: 4
+					id: "50AAF2D9BDE19DAB"
+				}
+			]
+			dependencies: [ "44BF9A4F9F851908" ]
+		}
+		{
+			id: "1E810C68111B285F"
+			icon: { id: "create_submarine:ballast_tank" }
+			x: 7.5d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create_submarine:ballast_tank", count: 1 }
+					count: 2
+					id: "1D2298CBF0466BA7"
+				}
+				{
+					type: "item"
+					item: { id: "create_submarine:submarine_propeller", count: 1 }
+					count: 1
+					id: "750A3B559CC6D374"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 150, id: "470D402A772B8B3C" }
+				{
+					type: "item"
+					item: { id: "create_submarine:ballast_vent", count: 1 }
+					count: 2
+					id: "5DDCA67FD8575DBC"
+				}
+				{
+					type: "item"
+					item: { id: "create_submarine:barometer", count: 1 }
+					count: 1
+					id: "1E2ABF809582F503"
+				}
+			]
+			dependencies: [ "3E224302E5BE5DF7" ]
+		}
+		{
+			id: "2D2A446FE61ECFD6"
+			icon: { id: "create_submarine:electrolyzer" }
+			x: 10.0d
+			y: 5.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create_submarine:electrolyzer", count: 1 }
+					count: 1
+					id: "3FA89C87F646B5D0"
+				}
+				{
+					type: "item"
+					item: { id: "create_submarine:oxygene_diffuser", count: 1 }
+					count: 1
+					id: "266A570452CAFF0C"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 185, id: "751E773D2B58CB0E" }
+				{
+					type: "item"
+					item: { id: "create_submarine:copper_pressurizer", count: 1 }
+					count: 4
+					id: "7C60D97F78E3E6BB"
+				}
+				{
+					type: "item"
+					item: { id: "create_submarine:pressure_goggles", count: 1 }
+					count: 1
+					id: "2ACCF34676999E86"
+				}
+			]
+			dependencies: [ "1E810C68111B285F" ]
+		}
+		{
+			id: "2B97FCAB66B7DFA3"
+			icon: { id: "create_submarine:sonar" }
+			x: 12.5d
+			y: 5.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create_submarine:sonar", count: 1 }
+					count: 1
+					id: "274A4BA7661075A2"
+				}
+				{
+					type: "item"
+					item: { id: "create_submarine:water_thruster", count: 1 }
+					count: 1
+					id: "318451C3EA355FAD"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 230, id: "3D44C2A5CAAEC59E" }
+				{
+					type: "item"
+					item: { id: "create_submarine:command_sub", count: 1 }
+					count: 1
+					id: "57471DCB1D277108"
+				}
+				{
+					type: "item"
+					item: { id: "create_submarine:industrial_alarm", count: 1 }
+					count: 1
+					id: "18D2A128B4F79AC6"
+				}
+			]
+			dependencies: [ "2D2A446FE61ECFD6" ]
+		}
+		{
+			id: "278041848F139EE5"
+			icon: { id: "aeronautics:mounted_potato_cannon" }
+			x: 15.0d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "aeronautics:mounted_potato_cannon", count: 1 }
+					count: 1
+					id: "57D4B9E0F0B39D7E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 165, id: "6512587CD75FB0E5" }
+				{
+					type: "item"
+					item: { id: "minecraft:baked_potato", count: 1 }
+					count: 32
+					id: "14D378293F0AF786"
+				}
+				{
+					type: "item"
+					item: { id: "create:brass_ingot", count: 1 }
+					count: 4
+					id: "4666A9BCE91F4B5B"
+				}
+			]
+			dependencies: [ "218611A7C194632C" ]
+		}
+		{
+			id: "5130743A22401A85"
+			icon: { id: "aeroclaims:claim_block" }
+			x: 17.5d
+			y: 2.5d
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "aeroclaims:claim_block", count: 1 }
+					count: 1
+					id: "515A0BFDC3F6EB19"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 180, id: "1AB1D8AC6458DDA6" }
+				{
+					type: "item"
+					item: { id: "aeroclaims:claim_block", count: 1 }
+					count: 1
+					id: "704313E1C16F9100"
+				}
+				{
+					type: "item"
+					item: { id: "create:iron_sheet", count: 1 }
+					count: 8
+					id: "25022E2996825CEC"
+				}
+			]
+			dependencies: [ "278041848F139EE5" ]
+		}
+		{
+			id: "5E7D9F27C42A8D6E"
+			icon: { id: "vyx:keystone_skyforged" }
+			x: 20.0d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [ { type: "checkmark", id: "5C8AE6C557C7C45D" } ]
+			rewards: [
+				{ type: "xp", xp: 350, id: "1944D38FD38861D3" }
+				{
+					type: "item"
+					item: { id: "create:precision_mechanism", count: 1 }
+					count: 2
+					id: "22CD10C6CC900FC2"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 16
+					id: "61DC5346209981A0"
+				}
+			]
+			dependencies: [ "6C162AD0CB417FC9", "5130743A22401A85" ]
+		}
+	]
+}

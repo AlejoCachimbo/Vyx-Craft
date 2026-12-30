@@ -1,18 +1,90 @@
 {
 	id: "21036BD3AFB8B8D2"
 	filename: "guide_occultism"
-	group: "156BD10D14857930"
+	group: "22BDE764FFF8CC62"
 	icon: { id: "occultism:dimensional_mineshaft" }
 	autofocus_id: "7FC9D1C20C03B06B"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 19
+	order_index: 88
 	quest_links: [
 		{
 			id: "50B99E0EC6F45CB5"
 			linked_quest: "27A888C397DF9193"
 			x: -3.0d
 			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "1B5343E6823B2D2D"
+			linked_quest: "611596B9EF6F5BBC"
+			x: 0.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2BCCB7783D94E187"
+			linked_quest: "43BF0DA005FD3AB5"
+			x: 2.5d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "447C13AB09410E08"
+			linked_quest: "17E9C0E9EA682562"
+			x: 5.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "10A02EF21F5B8E6F"
+			linked_quest: "736749CF1F00C74F"
+			x: 7.5d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "4DCFD2C2665F0A2B"
+			linked_quest: "39A98B8E216B36D3"
+			x: 10.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "254210D604114925"
+			linked_quest: "3F9D82B68D9C1A45"
+			x: 12.5d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "15FB09B6E46E935A"
+			linked_quest: "1504ECC47182EC53"
+			x: 15.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "7298DA70FB36351C"
+			linked_quest: "257AB164D8AAF98E"
+			x: 17.5d
+			y: 8.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -222,7 +294,7 @@
 				{ type: "xp", xp: 120, id: "18FD9B5F17B6080C" }
 				{
 					type: "item"
-					item: { id: "occultism:gold_dust", count: 1 }
+					item: { id: "oritech:gold_dust", count: 1 }
 					count: 6
 					id: "597CABF31BE8FA3A"
 				}
@@ -286,7 +358,7 @@
 				{ type: "xp", xp: 175, id: "279ADBE0F458F73F" }
 				{
 					type: "item"
-					item: { id: "occultism:obsidian_dust", count: 1 }
+					item: { id: "create:powdered_obsidian", count: 1 }
 					count: 6
 					id: "454F40DE8E7CBAAC"
 				}

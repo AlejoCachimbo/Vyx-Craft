@@ -6,13 +6,94 @@
 	autofocus_id: "36917625F891BE48"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 7
+	order_index: 92
 	quest_links: [
 		{
 			id: "4E6F9CA6E2941B30"
 			linked_quest: "27A888C397DF9193"
 			x: -3.0d
 			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "5B423CF612CCBB7E"
+			linked_quest: "6D701373AE28C265"
+			x: 0.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "6645C924410DAEA9"
+			linked_quest: "23B16F6B65460E9D"
+			x: 2.5d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "53079379A1010009"
+			linked_quest: "3D84FC6CD143AA40"
+			x: 5.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "1277BDBA915681A4"
+			linked_quest: "17E9C0E9EA682562"
+			x: 7.5d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "641D85C51F8AA089"
+			linked_quest: "5737F2D6244ADF11"
+			x: 10.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "34F8F5D0C64C5DDE"
+			linked_quest: "1D38BE73B57A8374"
+			x: 12.5d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2D2DCD49B2A73B5D"
+			linked_quest: "5DE3B5885240606D"
+			x: 15.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "710B442509C69F9E"
+			linked_quest: "5DFAED126FE382A5"
+			x: 17.5d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "22713C6A3ACB7F79"
+			linked_quest: "627E068B1DCB891F"
+			x: 0.0d
+			y: 10.5d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -801,7 +882,7 @@
 		}
 		{
 			id: "188227D592A5F7A5"
-			icon: { id: "apotheosis:boss_summoner" }
+			icon: { id: "apotheosis:sigil_of_rebirth" }
 			x: 15.0d
 			y: -5.0d
 			shape: "diamond"
@@ -809,7 +890,7 @@
 			tasks: [
 				{
 					type: "item"
-					item: { id: "apotheosis:boss_summoner", count: 1 }
+					item: { id: "apotheosis:sigil_of_rebirth", count: 1 }
 					count: 1
 					id: "71849CA415FD836B"
 				}
@@ -818,7 +899,7 @@
 				{ type: "xp", xp: 140, id: "3463D454E01786ED" }
 				{
 					type: "item"
-					item: { id: "apotheosis:boss_summoner", count: 1 }
+					item: { id: "apotheosis:sigil_of_rebirth", count: 1 }
 					count: 1
 					id: "704E3ADD4B122E20"
 				}
@@ -882,8 +963,8 @@
 				{ type: "xp", xp: 320, id: "1BFF7C22DA33A16C" }
 				{
 					type: "item"
-					item: { id: "apotheosis:godforged_pearl", count: 1 }
-					count: 1
+					item: { id: "apotheosis:arcane_sands", count: 1 }
+					count: 4
 					id: "42CCA05FD2AB270B"
 				}
 				{
@@ -1258,8 +1339,8 @@
 				}
 				{
 					type: "item"
-					item: { id: "minecraft:nether_star", count: 1 }
-					count: 1
+					item: { id: "apotheosis:sigil_of_rebirth", count: 1 }
+					count: 4
 					id: "4959723BE5902F2E"
 				}
 			]

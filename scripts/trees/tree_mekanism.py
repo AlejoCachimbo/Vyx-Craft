@@ -57,7 +57,7 @@ TREES = [
                 "item": "mekanism:steel_casing*2",
                 "icon": "mekanism:steel_casing",
                 "xp": 75,
-                "reward": "mekanism:ingot_steel*8 mekanism:basic_universal_cable*8",
+                "reward": "oritech:steel_ingot*8 mekanism:basic_universal_cable*8",
                 "desc": [
                     "Steel Casings frame almost every mid- and high-tier Mekanism processor. In Vyx-Craft, Steel Casings sit right on the Tier 1 Tech bridge—combine Steel Ingots, Glass, Osmium, and any two Tier 1 Tech materials (#vyx:tech_t1 from Create, Powah!, AE2, or Immersive Aircraft).",
                     "Synergy shortcut: check EMI for Vyx-Craft's Create and Powah! 2x synergy recipe—combining Steel Ingots, Create Brass Casings, Powah! Dielectric Casings, and an Osmium Ingot stamps out 2x Steel Casings at once!",
@@ -853,7 +853,7 @@ TREES = [
                 "xp": 205,
                 "reward": "mekanism:chargepad mekanism:energy_tablet*2",
                 "desc": [
-                    "Forge the Atomic Disassembler from Atomic Alloys, Infused Alloys, Refined Obsidian, and an Energy Tablet. Running purely on FE with zero durability loss, it mines stone, wood, dirt, and obsidian cleanly in one hotbar slot.",
+                    "Forge the Atomic Disassembler using Atomic Alloys, Infused Alloys, Refined Obsidian, an Energy Tablet, and a Pressure Lattice keystone — press R in EMI for the exact recipe. Running purely on FE with zero durability loss, it mines stone, wood, dirt, and obsidian cleanly in one hotbar slot.",
                     "Shift-scroll (or press your Mekanism Item Mode Switch key) to cycle between Normal, Slow, Fast, and Off modes. Step onto a powered Chargepad—or link a Powah! Dimensional Player Transmitter—to keep it topped off automatically.",
                 ],
             },
@@ -871,7 +871,7 @@ TREES = [
                 "reward": "mekanism:module_base*4 mekanism:module_energy_unit*2",
                 "desc": [
                     "Build a powered Modification Station to install and extract Module Units inside the Meka-Tool and MekaSuit without losing modules when reconfiguring. In Vyx-Craft, forging the Meka-Tool requires The Otherside's Reinforced Echo Shard and a Tier 4 Boss trophy alongside Polonium Pellets, Ultimate Circuits, a Configurator, an Atomic Disassembler, and a Basic Induction Cell.",
-                    "Press the Module Tweaker keybind (default backslash) anytime to toggle installed modules on the fly—switching between Fortune, Silk Touch, Vein Mining, Blasting, Farming, and high-damage Combat modes without carrying extra tools.",
+                    "Press the Module Tweaker keybind (default Alt+I) anytime to toggle installed modules on the fly—switching between Fortune, Silk Touch, Vein Mining, Blasting, Farming, and high-damage Combat modes without carrying extra tools.",
                 ],
             },
             {

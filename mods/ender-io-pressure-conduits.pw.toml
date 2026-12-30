@@ -1,0 +1,13 @@
+name = "Ender IO: Pressure Conduits"
+filename = "eio_pressure_conduits-1.0.3-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/3EOJbFm9/versions/wK92J0lJ/eio_pressure_conduits-1.0.3-1.21.1.jar"
+hash-format = "sha512"
+hash = "e02795327eb4eacda1ce1339afd7dd6fff1ee68afe2fd358bf1e19ec0ec1cffc5f08d06a51b072d91c5659efd8c32f4dc230668a8b10f76ecc0acb323c1c4c4a"
+
+[update]
+[update.modrinth]
+mod-id = "3EOJbFm9"
+version = "wK92J0lJ"

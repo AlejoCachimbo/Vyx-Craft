@@ -6,13 +6,76 @@
 	autofocus_id: "18D131FC8DE46434"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 14
+	order_index: 68
 	quest_links: [
 		{
 			id: "435FD9E530869FA9"
 			linked_quest: "27A888C397DF9193"
 			x: -3.0d
 			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "174892F820212A9B"
+			linked_quest: "71808C3A1DB228AE"
+			x: 0.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "4517A462A1303419"
+			linked_quest: "1B08B8F7FFD04B90"
+			x: 2.5d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "229B5A9BE463999E"
+			linked_quest: "203B59DD130E3730"
+			x: 5.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "6C90FA985947DACE"
+			linked_quest: "43BF0DA005FD3AB5"
+			x: 7.5d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "3A2F41ED814DFA9B"
+			linked_quest: "73B9EEEAA6AD2903"
+			x: 10.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "43FA4DC01635A4F7"
+			linked_quest: "1D38BE73B57A8374"
+			x: 12.5d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "5AD4DB6E827409E9"
+			linked_quest: "12C21C713D958CED"
+			x: 15.0d
+			y: 8.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -120,7 +183,7 @@
 				{ type: "xp", xp: 75, id: "7DD8CAC14AF23776" }
 				{
 					type: "item"
-					item: { id: "mekanism:ingot_steel", count: 1 }
+					item: { id: "oritech:steel_ingot", count: 1 }
 					count: 8
 					id: "119EFC9EF4CD78F6"
 				}

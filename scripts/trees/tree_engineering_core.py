@@ -42,7 +42,7 @@ TREES = [
                 "reward": "create:stressometer create:speedometer",
                 "desc": [
                     "Craft the Engineer's Wrench from Golden Sheets, a Cogwheel, and a Stick, and assemble Engineer's Goggles from String, Glass, and a Golden Sheet. Right-click any Create block with the Wrench to rotate it, or Shift-right-click to pick it up cleanly without dropping items.",
-                    "Equip Engineer's Goggles in your helmet or Curios slot to see live RPM, Stress Units (SU) capacity, remaining stress headroom, and fluid tank volumes just by looking at blocks.",
+                    "Equip Engineer's Goggles in your helmet or Accessories slot to see live RPM, Stress Units (SU) capacity, remaining stress headroom, and fluid tank volumes just by looking at blocks.",
                     "Whenever a kinetic network suddenly locks up and overstresses, wearing goggles immediately tells you whether you need more generators or a lower gear ratio."
                 ],
             },
@@ -969,8 +969,8 @@ TREES = [
                 "reward": "ae2:formation_core*2 ae2:annihilation_core*2",
                 "desc": [
                     "Craft a Formation Core and Annihilation Core, combine them with an Illuminated Panel and Logic Processor into an ME Terminal, then upgrade it with a Crafting Table and Calculation Processor to make an ME Crafting Terminal.",
-                    "Snap the Crafting Terminal onto any connected ME Cable face. You can now search every item across your drives and connected chests, click JEI's plus button to auto-fill recipes straight from storage, and craft without juggling inventories.",
-                    "Use the left-hand buttons inside the terminal UI to toggle JEI synchronized search, sort by quantity or name, and set terminal height."
+                    "Snap the Crafting Terminal onto any connected ME Cable face. You can now search every item across your drives and connected chests, click EMI's plus button to auto-fill recipes straight from storage, and craft without juggling inventories.",
+                    "Use the left-hand buttons inside the terminal UI to toggle EMI synchronized search, sort by quantity or name, and set terminal height."
                 ],
             },
             {
@@ -1022,7 +1022,7 @@ TREES = [
                 "xp": 215,
                 "reward": "ae2:blank_pattern*16 ae2:pattern_provider ae2:molecular_assembler",
                 "desc": [
-                    "Upgrade a Crafting Terminal with an Engineering Processor into a Pattern Encoding Terminal, then build Pattern Providers and Molecular Assemblers. Load Blank Patterns into the Encoding Terminal and click JEI recipes to write Crafting Patterns (for table recipes) or Processing Patterns (for machines).",
+                    "Upgrade a Crafting Terminal with an Engineering Processor into a Pattern Encoding Terminal, then build Pattern Providers and Molecular Assemblers. Load Blank Patterns into the Encoding Terminal and click EMI recipes to write Crafting Patterns (for table recipes) or Processing Patterns (for machines).",
                     "Place Crafting Patterns inside a Pattern Provider touching one or more Molecular Assemblers—surround a Provider with up to six Assemblers in a checkerboard cube for blazing parallel crafting.",
                     "For Processing Patterns (smelters, Inscribers, Create Basins, Oritech Foundries), point a Pattern Provider directly into the machine's input face and return the finished output back into the Pattern Provider or an ME Interface."
                 ],
@@ -1058,7 +1058,7 @@ TREES = [
                 "xp": 470,
                 "reward": "ae2:quantum_ring*8 ae2:quantum_link ae2:dense_energy_cell",
                 "desc": [
-                    "Build two 3x3 vertical rings of eight ME Quantum Ring blocks surrounding one ME Quantum Link Chamber at the center. Place one Quantum Bridge at your main base and a second at any distant outpost or dimension—even the Aether, Undergarden, or Enderscape.",
+                    "Build two 3x3 vertical rings of eight ME Quantum Ring blocks (each Ring requires a Celestial Circuit keystone — press R in EMI for the exact recipe) surrounding one ME Quantum Link Chamber at the center. Place one Quantum Bridge at your main base and a second at any distant outpost or dimension.",
                     "In Vyx-Craft, Quantum Entangled Singularities are a major cross-mod milestone forged from Enderscape Nebulite, Tech T3 components, Fluix Pearls, and a Tier 3 Boss Trophy (crafting yields a matched pair of two).",
                     "Drop one Entangled Singularity into each Quantum Link Chamber and supply power to the remote ring (a local Energy Cell or Powah Gate boots it up) to bridge all 32 channels seamlessly across dimensions!"
                 ],
@@ -1099,7 +1099,7 @@ TREES = [
                 "reward": "ae2:speed_card*2 ae2:capacity_card*2",
                 "desc": [
                     "Craft an ME Import Bus (using an Annihilation Core) to continuously suck items or fluids out of adjacent machines into your ME network, and an ME Export Bus (using a Formation Core) to continuously push filtered items or fluids out into furnaces, reactors, or generators.",
-                    "Click any item from your inventory or JEI into the Export Bus filter grid to specify what it pushes. Drop Capacity Cards in its upgrade slots to expand the filter grid, and Acceleration (Speed) Cards to boost transfer rate dramatically.",
+                    "Click any item from your inventory or EMI into the Export Bus filter grid to specify what it pushes. Drop Capacity Cards in its upgrade slots to expand the filter grid, and Acceleration (Speed) Cards to boost transfer rate dramatically.",
                     "Note that Pattern Providers already pull and push for autocrafting—reserve Import and Export Buses for passive continuous loops like keeping a Powah Reactor stocked with Uraninite and Dry Ice."
                 ],
             },
@@ -1302,7 +1302,7 @@ TREES = [
                 "desc": [
                     "Craft a Wireless Terminal from a Wireless Receiver, Terminal, and Dense Energy Cell, then upgrade it with a Crafting Table into a Wireless Crafting Terminal.",
                     "Place the Wireless Crafting Terminal into the top-right linking slot of your Wireless Access Point to bind it permanently to your network, then charge it in a Charger or Powah Player Transmitter.",
-                    "Equip it in a Curios slot and bind a convenient hotkey so one keypress opens your entire warehouse and crafting table from anywhere in your base."
+                    "Equip it in an Accessories slot and bind a convenient hotkey so one keypress opens your entire warehouse and crafting table from anywhere in your base."
                 ],
             },
             {
@@ -1614,7 +1614,7 @@ TREES = [
                 "xp": 310,
                 "reward": "ae2:dense_energy_cell ae2:fluix_smart_dense_cable*8",
                 "desc": [
-                    "Craft an ME Spatial Anchor from Spatial Pylons, Spatial Cell Components, and Engineering Processors, then attach it to your main ME Controller trunk. Once powered, the Spatial Anchor automatically force-loads every chunk touched by your connected ME cables!",
+                    "Craft an ME Spatial Anchor using Spatial Pylons, Spatial Cell Components, Engineering Processors, and a Celestial Circuit keystone — press R in EMI for the exact recipe. Attach it to your main ME Controller trunk to force-load every chunk touched by your connected ME cables!",
                     "This guarantees that your Wireless Access Points, Quantum Network Bridges, and background autocrafting CPUs never stall or disconnect while you explore distant realms.",
                     "Keep an eye on its AE energy consumption with your Network Tool—power draw scales with the number of chunks your cables span, so keep your network footprint tidy and well-buffered with Dense Energy Cells."
                 ],

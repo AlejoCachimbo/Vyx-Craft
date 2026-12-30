@@ -1,0 +1,781 @@
+{
+	id: "7FDAAE53FEA38664"
+	filename: "guide_path_necromancer"
+	group: "2127F2CAD83EE27D"
+	icon: { id: "vyx:emblem_necromancer" }
+	autofocus_id: "3F9D82B68D9C1A45"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 23
+	quest_links: [
+		{
+			id: "6EB1DE3CEAFE2FB7"
+			linked_quest: "27A888C397DF9193"
+			x: -3.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "1A7BCC5DEE41D4EB"
+			linked_quest: "6A88423E4728C582"
+			x: 0.0d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "194EBF7C0E7E71DD"
+			linked_quest: "5FCC8F22D7281B8A"
+			x: 6.0d
+			y: -5.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "3004B5589DF617AB"
+			linked_quest: "158D27A383F584E7"
+			x: 9.0d
+			y: -5.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "1C470C04358BC6D9"
+			linked_quest: "26848BF2E0686D21"
+			x: 12.0d
+			y: -5.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "71FD524BE47943F6"
+			linked_quest: "1504ECC47182EC53"
+			x: 15.0d
+			y: -5.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "47591D0BF4FFB3E9"
+			linked_quest: "6F2B14F2E4CCEE1D"
+			x: 3.0d
+			y: 3.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "50DEAF66FB4C2464"
+			linked_quest: "6D701373AE28C265"
+			x: 6.0d
+			y: 5.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "5F2F57C02BBC4534"
+			linked_quest: "703819DC5C3CEBCE"
+			x: 9.0d
+			y: 5.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "173322755AC0DC7F"
+			linked_quest: "7FC9D1C20C03B06B"
+			x: 12.0d
+			y: 5.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "7B3F870BB96EF2A4"
+			linked_quest: "257AB164D8AAF98E"
+			x: 15.0d
+			y: 5.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "464BFA4B0435596D"
+			linked_quest: "5410EB0FB2BD9B0D"
+			x: 0.0d
+			y: 8.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "544E02CFD3128B5A"
+			linked_quest: "1B3F677DCE7C2931"
+			x: 2.5d
+			y: 8.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "3F9D82B68D9C1A45"
+			icon: { id: "goety:dark_wand" }
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "goety:totem_of_roots", count: 1 }
+					count: 1
+					id: "7035A7B5A480AE2B"
+				}
+				{
+					type: "item"
+					item: { id: "goety:dark_wand", count: 1 }
+					count: 1
+					id: "1A4A16BC5709D6A9"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 45, id: "2B6339AC715BEEC0" }
+				{
+					type: "item"
+					item: { id: "goety:empty_focus", count: 1 }
+					count: 1
+					id: "2C4FFC3362EA06AB"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:lapis_lazuli", count: 1 }
+					count: 8
+					id: "24DD653BD993F375"
+				}
+			]
+			dependencies: [ "27A888C397DF9193" ]
+		}
+		{
+			id: "352C5311434BC4D2"
+			icon: { id: "goety:dark_altar" }
+			x: 3.0d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "goety:cursed_infuser", count: 1 }
+					count: 1
+					id: "7B3E342EC23571C6"
+				}
+				{
+					type: "item"
+					item: { id: "goety:dark_altar", count: 1 }
+					count: 1
+					id: "76B7D0C7C364FC16"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 85, id: "5ABF6483AD1555E1" }
+				{
+					type: "item"
+					item: { id: "goety:pedestal", count: 1 }
+					count: 4
+					id: "604250F32C1DD3A1"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:soul_sand", count: 1 }
+					count: 8
+					id: "288B2C820F98F558"
+				}
+			]
+			dependencies: [ "3F9D82B68D9C1A45" ]
+		}
+		{
+			id: "3F4BC4065A064CF9"
+			icon: { id: "tombstone:ankh_of_prayer" }
+			x: 6.0d
+			y: -3.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "tombstone:ankh_of_prayer", count: 1 }
+					count: 1
+					id: "78E4585C6A7AEDC0"
+				}
+				{
+					type: "item"
+					item: { id: "tombstone:decorative_tombstone", count: 1 }
+					count: 1
+					id: "72A72B6909CD514A"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 115, id: "2D8AC565B72E645C" }
+				{
+					type: "item"
+					item: { id: "tombstone:grave_dust", count: 1 }
+					count: 8
+					id: "2932FA92FF4E55EC"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 8
+					id: "4010BA994CD674BF"
+				}
+			]
+			dependencies: [ "352C5311434BC4D2" ]
+		}
+		{
+			id: "2EE429CEBD9A2E32"
+			icon: { id: "graveyard:ossuary" }
+			x: 9.0d
+			y: -3.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "graveyard:ossuary", count: 1 }
+					count: 1
+					id: "634B74241EF81488"
+				}
+				{
+					type: "item"
+					item: { id: "goetydelight:ectoplasm_jelly", count: 1 }
+					count: 2
+					id: "29DFFA127DFA5F89"
+				}
+				{
+					type: "item"
+					item: { id: "goetydelight:cursed_ingot_knife", count: 1 }
+					count: 1
+					id: "2789C92F737D0F91"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 150, id: "38A80EAC3A797E60" }
+				{
+					type: "item"
+					item: { id: "graveyard:dark_iron_ingot", count: 1 }
+					count: 4
+					id: "668D3592CA80A1DF"
+				}
+				{
+					type: "item"
+					item: { id: "goety:ectoplasm", count: 1 }
+					count: 6
+					id: "677011ABC9772C5D"
+				}
+			]
+			dependencies: [ "3F4BC4065A064CF9" ]
+		}
+		{
+			id: "69D5ED80E55DE552"
+			icon: { id: "tombstone:receptacle_of_soul" }
+			x: 12.0d
+			y: -3.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "tombstone:impregnated_diamond", count: 1 }
+					count: 1
+					id: "787F2E3C23648ED0"
+				}
+				{
+					type: "item"
+					item: { id: "tombstone:receptacle_of_soul", count: 1 }
+					count: 1
+					id: "20026CB63999D126"
+				}
+				{
+					type: "item"
+					item: { id: "malum:wicked_spirit", count: 1 }
+					count: 2
+					id: "149A5C9FC8768345"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 185, id: "6D58414397868B9C" }
+				{
+					type: "item"
+					item: { id: "tombstone:essence_of_undeath", count: 1 }
+					count: 1
+					id: "1F8973A1CA10036C"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:diamond", count: 1 }
+					count: 2
+					id: "4AD704A2783C6391"
+				}
+			]
+			dependencies: [ "2EE429CEBD9A2E32" ]
+		}
+		{
+			id: "3C7C8058020EA9DE"
+			icon: { id: "born_in_chaos_v1:bonescaller_staff" }
+			x: 15.0d
+			y: -3.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "born_in_chaos_v1:bonescaller_staff", count: 1 }
+					count: 1
+					id: "547456C00A23689F"
+				}
+				{
+					type: "item"
+					item: { id: "goety:focus_bag", count: 1 }
+					count: 1
+					id: "7BB0A1F43943205D"
+				}
+				{
+					type: "item"
+					item: { id: "malum:soulwoven_silk", count: 1 }
+					count: 2
+					id: "75FD8ECB86226C8A"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 225, id: "53967A62D086FC36" }
+				{
+					type: "item"
+					item: { id: "born_in_chaos_v1:ethereal_spirit", count: 1 }
+					count: 4
+					id: "6406E0ADE4F704D1"
+				}
+				{
+					type: "item"
+					item: { id: "malum:wicked_spirit", count: 1 }
+					count: 4
+					id: "2EFAD71D08357B80"
+				}
+			]
+			dependencies: [ "69D5ED80E55DE552" ]
+		}
+		{
+			id: "2DE4C3AC487412AE"
+			icon: { id: "goety:necro_staff" }
+			x: 6.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "goety:necro_staff", count: 1 }
+					count: 1
+					id: "27565460E4702170"
+				}
+				{
+					type: "item"
+					item: { id: "goety:rotting_focus", count: 1 }
+					count: 1
+					id: "4AA262AB2797A937"
+				}
+				{
+					type: "item"
+					item: { id: "goety:osseous_focus", count: 1 }
+					count: 1
+					id: "22FAFC3E5296DA94"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 135, id: "2BA0AE43CA441603" }
+				{
+					type: "item"
+					item: { id: "goety:empty_focus", count: 1 }
+					count: 2
+					id: "576E69245FC6D1E0"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:bone_block", count: 1 }
+					count: 6
+					id: "5C3295C3855505EB"
+				}
+			]
+			dependencies: [ "352C5311434BC4D2" ]
+		}
+		{
+			id: "4BEC0D5BED8402EC"
+			icon: { id: "goety:necro_crown" }
+			x: 9.0d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "goety:necro_crown", count: 1 }
+					count: 1
+					id: "5D9A1129BF86C91C"
+				}
+				{
+					type: "item"
+					item: { id: "goety:necro_cape", count: 1 }
+					count: 1
+					id: "1896FC8FF3BBBDDF"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 190, id: "737AB428E5E9B127" }
+				{
+					type: "item"
+					item: { id: "goety:occult_fabric", count: 1 }
+					count: 4
+					id: "6C4FF9D23544E3F5"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:gold_ingot", count: 1 }
+					count: 6
+					id: "32E68F15AB811BF3"
+				}
+			]
+			dependencies: [ "2DE4C3AC487412AE" ]
+		}
+		{
+			id: "1B6BEC18408DDCEE"
+			icon: { id: "vyx:keystone_necrotic" }
+			x: 12.0d
+			y: 0.0d
+			shape: "pentagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:keystone_necrotic", count: 1 }
+					count: 1
+					id: "2EF8977BB9B5FB54"
+				}
+				{
+					type: "item"
+					item: { id: "goety:ectoplasm", count: 1 }
+					count: 4
+					id: "148E0899B5170EC0"
+				}
+				{
+					type: "item"
+					item: { id: "malum:wicked_spirit", count: 1 }
+					count: 4
+					id: "1F8E402BBC261E7E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 270, id: "20789701D11CCA8E" }
+				{
+					type: "item"
+					item: { id: "tombstone:impregnated_diamond", count: 1 }
+					count: 2
+					id: "1C6E2670D2AA5935"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:echo_shard", count: 1 }
+					count: 2
+					id: "77E7D63FB401A102"
+				}
+			]
+			dependencies: [ "4BEC0D5BED8402EC" ]
+		}
+		{
+			id: "2B00AC1D528FEA84"
+			icon: { id: "goety:soul_mender" }
+			x: 15.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "goety:soul_mender", count: 1 }
+					count: 1
+					id: "273E39DCCC300C3B"
+				}
+				{
+					type: "item"
+					item: { id: "goety:totem_of_souls", count: 1 }
+					count: 1
+					id: "5DBA1C30D25F4918"
+				}
+				{
+					type: "item"
+					item: { id: "tombstone:impregnated_diamond", count: 1 }
+					count: 1
+					id: "3F023A7052E70CFD"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 255, id: "2868DA63E5BD100B" }
+				{
+					type: "item"
+					item: { id: "goety:empty_soul_jar", count: 1 }
+					count: 2
+					id: "10ACE39C1FCC0AD4"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:diamond", count: 1 }
+					count: 3
+					id: "43051E89562A5732"
+				}
+			]
+			dependencies: [ "1B6BEC18408DDCEE" ]
+		}
+		{
+			id: "3EF58E30ADE49150"
+			icon: { id: "goetyiron:hemolytic_ring" }
+			x: 6.0d
+			y: 3.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "goetyiron:empty_common_arcane_focus", count: 1 }
+					count: 1
+					id: "1DDD1842D88F0C97"
+				}
+				{
+					type: "item"
+					item: { id: "goetyiron:hemolytic_ring", count: 1 }
+					count: 1
+					id: "6D0255538BFD0192"
+				}
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:arcane_essence", count: 1 }
+					count: 4
+					id: "71B5AC6395122707"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 140, id: "230EF367EC17ADCB" }
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:arcane_essence", count: 1 }
+					count: 8
+					id: "1D6A2D5F60B0E9F0"
+				}
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:blood_vial", count: 1 }
+					count: 4
+					id: "130CD864DB1F6B52"
+				}
+			]
+			dependencies: [ "352C5311434BC4D2" ]
+		}
+		{
+			id: "1CCFB6402A255DD4"
+			icon: { id: "goety_cataclysm:cursed_tomb_focus" }
+			x: 9.0d
+			y: 3.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "goety_cataclysm:cursed_grave_focus", count: 1 }
+					count: 1
+					id: "1124217AEA237AB8"
+				}
+				{
+					type: "item"
+					item: { id: "goety_cataclysm:cursed_tomb_focus", count: 1 }
+					count: 1
+					id: "285D14DBCFF54308"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 215, id: "428575AE6F5B97A3" }
+				{
+					type: "item"
+					item: { id: "minecraft:netherite_scrap", count: 1 }
+					count: 2
+					id: "7076C39C23C0DA4F"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 12
+					id: "33B76ABA209A269C"
+				}
+			]
+			dependencies: [ "3EF58E30ADE49150" ]
+		}
+		{
+			id: "7AD6302247DAB060"
+			icon: { id: "occultism:spirit_attuned_gem" }
+			x: 12.0d
+			y: 3.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "occultism:spirit_attuned_gem", count: 1 }
+					count: 2
+					id: "533A51D2E473B95B"
+				}
+				{
+					type: "item"
+					item: { id: "born_in_chaos_v1:ethereal_spirit", count: 1 }
+					count: 2
+					id: "1FA95FC128142ED0"
+				}
+				{
+					type: "item"
+					item: { id: "goety:ectoplasm", count: 1 }
+					count: 4
+					id: "3DEAB0910E9D7CD7"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 235, id: "758B808EDE19351F" }
+				{
+					type: "item"
+					item: { id: "occultism:otherworld_ashes", count: 1 }
+					count: 8
+					id: "79E4B29D43457E1D"
+				}
+				{
+					type: "item"
+					item: { id: "goety:cursed_ingot", count: 1 }
+					count: 4
+					id: "41770CB8D79D8EC2"
+				}
+			]
+			dependencies: [ "1CCFB6402A255DD4" ]
+		}
+		{
+			id: "4F63E1B92BC536ED"
+			icon: { id: "vyx:emblem_necromancer" }
+			x: 18.0d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "goety:undeath_potion", count: 1 }
+					count: 1
+					id: "529311D1EC90076B"
+				}
+				{
+					type: "item"
+					item: { id: "tombstone:essence_of_undeath", count: 1 }
+					count: 1
+					id: "1748976DCBAB48C9"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 450, id: "43766CF18EDC5F89" }
+				{
+					type: "item"
+					item: { id: "vyx:emblem_necromancer", count: 1 }
+					count: 1
+					id: "4DC0F768842B4D86"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:netherite_ingot", count: 1 }
+					count: 2
+					id: "46559DED366B3CEE"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 20
+					id: "3791901DE1E760CD"
+				}
+			]
+			dependencies: [ "3C7C8058020EA9DE", "2B00AC1D528FEA84", "7AD6302247DAB060" ]
+		}
+		{
+			id: "7D3318A0E5463CDF"
+			icon: { id: "born_in_chaos_v1:bonescaller_staff" }
+			x: 3.0d
+			y: -3.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "kill"
+					entity: "born_in_chaos_v1:bonescaller"
+					value: 3
+					id: "4667138735D39276"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 150, id: "11D5A34285AC8535" }
+				{
+					type: "item"
+					item: { id: "tombstone:grave_dust", count: 1 }
+					count: 6
+					id: "4611AE175B21B4CB"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:bone", count: 1 }
+					count: 16
+					id: "62D22036F7191853"
+				}
+			]
+			dependencies: [ "2DE4C3AC487412AE" ]
+		}
+		{
+			id: "10D0AD1C4137DC7B"
+			icon: { id: "goety:ectoplasm" }
+			x: 18.0d
+			y: 3.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "kill"
+					entity: "goety:apostle"
+					value: 1
+					id: "1F12677B2D94EDCB"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 300, id: "4430BDE603F7FB0B" }
+				{
+					type: "item"
+					item: { id: "goety:cursed_ingot", count: 1 }
+					count: 4
+					id: "2E13D102B2AF0806"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 20
+					id: "6ECA99267D68329E"
+				}
+			]
+			dependencies: [ "2B00AC1D528FEA84" ]
+		}
+	]
+}

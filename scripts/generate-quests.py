@@ -3,63 +3,75 @@
 import hashlib
 import json
 import re
+import runpy
 from pathlib import Path
 import sys
 
 sys.dont_write_bytecode = True
 from quest_paths import PATHS
 from hunt_notes import HUNTS as BOUNTIES
-from trees.tree_rpg_arsenal import TREES as TREES_RPG_ARSENAL
-from trees.tree_master_forging import TREES as TREES_MASTER_FORGING
-from trees.tree_apotheosis_enchanting import TREES as TREES_APOTH_ENCH
-from trees.tree_engineering_core import TREES as TREES_ENG_CORE
-from trees.tree_power_flight import TREES as TREES_POWER_FLIGHT
-from trees.tree_mekanism import TREES as TREES_MEKANISM
-from trees.tree_crossmod_bridges import TREES as TREES_CROSSMOD_BRIDGES
-from trees.tree_wizardry import TREES as TREES_WIZARDRY
-from trees.tree_occult_alchemy import TREES as TREES_OCCULT
-from trees.tree_neovitae import TREES as TREES_NEOVITAE
-from trees.tree_tombstone import TREES as TREES_TOMBSTONE
-from trees.tree_realms import TREES as TREES_REALMS
-from trees.tree_relics_dragons import TREES as TREES_RELICS_DRAGONS
-from trees.tree_frontier_cosmos import TREES as TREES_FRONTIER_COSMOS
-from trees.tree_wild_hunts import TREES as TREES_WILD_HUNTS
-from trees.tree_combat_mastery import TREES as TREES_COMBAT_MASTERY
-from trees.tree_ascendants import TREES as TREES_ASCENDANTS
+from paths.registry import HYBRIDS, KEYSTONES, MAIN_PATHS, SPECIAL
 
-# Ordered cleanly by chapter group
-ALL_TREES = (
-    TREES_WILD_HUNTS
-    + TREES_RPG_ARSENAL
-    + TREES_COMBAT_MASTERY
-    + TREES_MASTER_FORGING
-    + TREES_APOTH_ENCH
-    + TREES_ENG_CORE
-    + TREES_POWER_FLIGHT
-    + TREES_MEKANISM
-    + TREES_CROSSMOD_BRIDGES
-    + TREES_WIZARDRY
-    + TREES_OCCULT
-    + TREES_NEOVITAE
-    + TREES_TOMBSTONE
-    + TREES_REALMS
-    + TREES_RELICS_DRAGONS
-    + TREES_FRONTIER_COSMOS
-    + TREES_ASCENDANTS
-)
+# Every tree_*.py (one page per mod or topic) and path_*.py (main and specialized paths) is a page.
+HERE = Path(__file__).resolve().parent
+
+
+def load_trees(folder, pattern):
+    out = []
+    for file in sorted((HERE / folder).glob(pattern)):
+        out += runpy.run_path(str(file))["TREES"]
+    return out
+
 
 CHAPTER_GROUPS = [
     ("core", "Campaign & Hunts"),
-    ("rpg", "RPG, Gear & Enchanting"),
-    ("engineering", "Engineering & Automation"),
-    ("magic", "Arcane & Occult Magic"),
-    ("realms", "Realms & Frontier"),
-    ("endgame", "Endgame & Cosmos"),
+    ("main", "The Five Paths"),
+    *((f"p_{slug}", f"Paths • {title.removeprefix('The ')}") for slug, (title, _, _) in MAIN_PATHS.items()),
+    ("hybrids", "Subspecializations"),
+    ("engineering", "Mods • Technology"),
+    ("transport", "Mods • Vehicles & Create"),
+    ("magic", "Mods • Magic"),
+    ("dark", "Mods • Dark Arts"),
+    ("rpg", "Mods • Combat & Gear"),
+    ("realms", "Mods • Worlds & Life"),
+    ("endgame", "Mods • Endgame & Cosmos"),
 ]
+
+ALL_TREES = load_trees("paths", "path_*.py") + load_trees("trees", "tree_*.py")
+
+def cross_links():
+    """Rows of jump links under each page: a path to its subspecializations, a mod page to the paths that use it."""
+    pages = {t["slug"]: t for t in ALL_TREES}
+    extra = {slug: [] for slug in pages}
+    for slug, (_, a, b, *_) in HYBRIDS.items():
+        if "hybrid_" + slug in pages:
+            extra["path_" + a].append("hybrid_" + slug)
+            extra["path_" + b].append("hybrid_" + slug)
+    for slug, page in pages.items():
+        if slug.startswith(("path_", "hybrid_")):
+            for hop in page.get("links", []):
+                if not hop["to"].startswith(("path_", "main_", "hybrid_")):
+                    extra[hop["to"]].append(slug)
+    out = {}
+    for slug, targets in extra.items():
+        page = pages[slug]
+        have = {h["to"] for h in page.get("links", [])}
+        targets = [t for t in dict.fromkeys(targets) if t not in have]
+        nodes = page["quests"] + page.get("links", [])
+        left, top = min(n["x"] for n in nodes), max(n["y"] for n in nodes) + 3
+        out[slug] = [{"to": t, "x": left + 2.5 * (i % 8), "y": top + 2.5 * (i // 8)} for i, t in enumerate(targets)]
+    return out
+
 
 RETIRED_GUIDES = (
     "guide_silent_gear_combat",
     "guide_immersive_aircraft_flight",
+    # Split into one page per mod.
+    "guide_malum_evilcraft",
+    "guide_dragons_mythos",
+    "guide_relics_artifacts",
+    "guide_powah_oritech_power",
+    "guide_thaumaturge_arcanus",
 )
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -67,14 +79,6 @@ BOOK = ROOT / "config/ftbquests/quests"
 CAMPAIGN = "00_main_campaign"
 HUNTS = "00_boss_bounties"
 HOME = "00_welcome"
-
-# Map directions, introductory item and guide, then rows from nearest to farthest.
-WINGS = [
-    (1, -1, "Industry", "iron_ingot", "create:andesite_alloy", (1, 12, 8)),
-    (-1, -1, "Wizardry", "book", "ars_nouveau:worn_notebook", (2, 5, 11)),
-    (-1, 1, "Occult arts", "bone", "occultism:dictionary_of_spirits", (3, 6, 9)),
-    (1, 1, "Arms and armor", "shield", "silentgear:blueprint_package", (4, 10, 7)),
-]
 
 # Each of these shapeless recipes is always available. Only its bonus requires both paths.
 # Adjacent paths, milestone, title, output, count, ingredients, practical use.
@@ -105,28 +109,6 @@ PROJECTS = [
      "Use these ingots in wizardry slots for Upgrade Orbs and Source Acceptors."),
 ]
 
-# Changed tasks need fresh progress and claim records in existing saves.
-REVISED = {
-    2: (5,), 3: (3, 5), 4: (5,), 5: (2, 3, 4), 6: (3, 4), 7: (5,),
-    8: (3,), 9: (3, 4, 5), 11: (1, 3, 4, 5), 12: (5,),
-}
-
-# Five milestone rewards per path. Quantities are FTB reward counts, never stack sizes.
-SUPPLIES = {
-    1: "redstone*12 gold_ingot*4 quartz*12 ender_pearl*4 iron_block*4",
-    2: "lapis_lazuli*8 ink_sac*6 amethyst_shard*12 bookshelf*4 experience_bottle*16",
-    3: "bone_meal*8 gold_ingot*3 soul_sand*8 obsidian*8 gilded_blackstone*8",
-    4: "oak_log*16 iron_ingot*6 golden_carrot*8 experience_bottle*12 anvil",
-    5: "copper_ingot*8 redstone*16 quartz*16 glowstone*6 redstone_block*6",
-    6: "coal*12 iron_ingot*6 glass_pane*16 obsidian*8 gold_block*2",
-    7: "lapis_lazuli*8 amethyst_shard*8 golden_carrot*8 experience_bottle*12 golden_apple*3",
-    8: "leather*4 iron_ingot*6 firework_rocket*16 ender_pearl*6 lodestone",
-    9: "spruce_log*16 bone_meal*16 ink_sac*8 obsidian*8 crying_obsidian*12",
-    10: "copper_ingot*8 redstone*16 gunpowder*12 golden_carrot*12 iron_block*4",
-    11: "paper*16 glass*12 lapis_lazuli*16 bookshelf*4 enchanting_table",
-    12: "oak_log*16 iron_ingot*6 redstone*16 powered_rail*16 gold_block*2",
-}
-
 
 def uid(seed):
     # Keep original FTB identities regardless of a quest's new position or chapter.
@@ -144,8 +126,9 @@ def build():
     quests, lang, refs = {}, {}, {}
 
     def add(key, title, subtitle, note, x, y, deps, target, xp, supply, *,
-            section=CAMPAIGN, icon=None, shape="circle", size=1.0, minimum=0, hide=False):
-        seed = f"{section}:{key.split('/')[-1]}"
+            section=CAMPAIGN, icon=None, shape="circle", size=1.0, minimum=0, hide=False, legacy=None):
+        # legacy: seed of the quest this one replaces, so finished progress carries over.
+        seed = legacy or f"{section}:{key.split('/')[-1]}"
         qid = uid("quest:" + seed)
         assert key not in quests
         if isinstance(target, str):
@@ -169,11 +152,10 @@ def build():
         lang[f"quest.{qid}.quest_desc"] = note.split("|")
 
     add("welcome", "Welcome to Vyx-Craft", "Start here • Conquer all bosses & the Chaos Guardian",
-        "Check this box to begin. To win Vyx-Craft, your team must defeat ALL 36 bosses on the Hunt Board AND conquer the Chaos Guardian in the End, then claim Champions of Vyx-Craft just below this quest.|"
-        "Campaign • Follow the hexagons to the right. Reach the Moon, visit Mars or build the Fusion Crafting Core, then defeat the Chaos Guardian in the End and recover a Chaos Shard.|"
-        "Hunt Board • Open the Hunt Board tab and check The hunt board before fighting. Complete all 36 boss contracts in any order and check Master Hunter.|"
-        "Your twelve paths, Wild Hunts, The Ascendants, Combat Mastery, and the 26 mod guide tabs are optional. Follow the large hexagons for milestones, circles for side projects and diamonds for joint projects. Use EMI to look up each target.|"
-        "Hold items before placing or spending them. Your team shares progress. Each player claims rewards separately.",
+        "Check this box to begin. To win Vyx-Craft, defeat all 36 Hunt Board bosses AND the Chaos Guardian in the End, then claim Champions of Vyx-Craft below.|"
+        "Campaign • Follow the hexagons right. Reach the Stellaris Moon, visit Mars or build the Fusion Crafting Core, then claim a Chaos Shard in the End.|"
+        "Hunt Board • Open the Hunt Board tab, check The hunt board, complete all 36 contracts in any order, and check Master Hunter.|"
+        "Paths & Mods • Explore The Five Paths or any mod page freely. Nothing locks you in. Hold items before spending them.",
         0, 0, "", {"type": "checkmark"}, 5, "bread*3 torch*8", section=HOME,
         icon="vyx:tier_5_catalyst", shape="hexagon", size=1.7)
     add("materials", "A shared workbench", "Materials • Check EMI for variations",
@@ -184,15 +166,35 @@ def build():
     add("stone_shop", "The stone workshop", "Materials • Building supplies",
         "Try combining stone, andesite and granite below an iron ingot to make a stonecutter. Solid stones also work in computers and repeaters. For pistons and levers, use the stone crafting materials shown in EMI.",
         -3.75, 4.5, "materials", "stonecutter", 20, "iron_ingot*2", section=HOME)
-    add("controls", "Controls & Keybinds", "Getting started • Clean 60% & full keyboard layout",
-        "Combat keys use plain letters or Left Alt only (never Shift or Ctrl) so sprinting and sneaking never trigger abilities: R Dodge Roll, G / Alt+G Simply Swords weapon abilities, V Cast Iron’s spell (Alt+V wheel, Alt+1..5 quick cast), X / [ / ] / ; Ars Nouveau spells & book, Z / ' / , armour abilities, and C Zoom.|"
-        "Out-of-combat tools group into Shift / Ctrl / Alt families on one base key: B Bags & Satchels, H Accessories & HUD, J Quests / Teams / Claims, K Skills / Knowledge of Death / Apotheosis, M World Map & Minimap, N Waypoints, I Mekanism Modes, O AE2 & Shaders, U Relics & Artifacts, Y Draconic, and \\ Oritech Implants.|"
-        "Raw-key mods (Ars Nouveau, Cataclysm, Oritech) stay on plain keys. Open Options -> Controls -> Key Binds in-game to rebind anything or assign rare keys left unbound by default (see docs/KEYBINDS.md for the full reference).",
+    add("controls", "Controls: Combat & Magic", "Getting started • Plain & Left Alt combat layout",
+        "Combat keys use plain letters or Left Alt only so sprinting and sneaking never misfire: R Dodge Roll, G / Alt+G Simply Swords abilities, C Zoom, Alt+C Slider Slam, Z / ' / , armor abilities.|"
+        "Magic: V cast Iron's spell (Alt+V wheel, Alt+1..5 quick cast), X / [ / ] / ; Ars Nouveau slots, book & HUD, and Period (.) Goety Focus Wheel.|"
+        "Factions: Alt+Q Vampire Feed or Werewolf Bite, Alt+E Vision or Leap, Alt+R Action Wheel, Shift+0 Select Skills (Vampirism Menu), and Ctrl+0 Vampirism Skill Screen.",
         0, -2.5, "welcome", {"type": "checkmark"}, 10, "torch*8", section=HOME,
         icon="minecraft:writable_book", shape="square")
-    add("backpack", "Pack your gear", "Getting started • Storage",
-        "Craft a backpack before your first dungeon. Lootr gives each player a separate chest inventory.",
-        0, -5, "welcome", "sophisticatedbackpacks:backpack", 20, "leather*3", section=HOME)
+    add("controls_tools", "Controls: Tools & Flight", "Getting started • Tool families & flight keys",
+        "Flight & tech: Space Create Jetpack & Pneumatic Jet Boots, F6 Pneumatic Armor, Alt+` Ender IO Travel Staff, Ctrl+` Ad Astra Suit Flight, F8 Mobile Packages, F9 Physics Rotate (Shift Tracks, Ctrl Aero Cam, Alt Radar), F12 Steam 'n' Rails.|"
+        "Shift / Ctrl / Alt tool families: B Bags, H Accessories & HUD, J Quests / Teams / Claims, K Skills / Tombstone / Apotheosis, M Map, N Waypoints, I / L Mekanism (Alt+I Module Tweaker), O AE2 & Shaders, U / P Relics & Artifacts, Y Draconic, \\ Oritech.|"
+        "Rebind anything in Options -> Controls -> Key Binds, or see docs/KEYBINDS.md.",
+        2.0, -2.5, "controls", {"type": "checkmark"}, 10, "torch*8", section=HOME,
+        icon="minecraft:compass", shape="square")
+    add("backpack", "Your Sovereign Pack", "Getting started • Starter backpack & loot",
+        "Every player starts with an indestructible 120-slot Sovereign Pack (4x stacks, crafting grid, sleeping bag). Press B to open it.|"
+        "Inside are your questbook, an Eccentric Tome holding all 26 mod guidebooks, compasses, Waystones, a Create wrench, goggles, and starter tools. Lootr chests give each player their own separate loot.",
+        0, -5, "welcome", {"type": "checkmark"}, 20, "bread*4 torch*8", section=HOME,
+        icon="sophisticatedbackpacks:netherite_backpack", shape="square")
+    add("team_play", "Play as a team", "Getting started • Parties, claims & sleep",
+        "Press Shift+J to open FTB Teams and create or join a party. Press Ctrl+J to open FTB Chunks to claim and chunk-load your base — claimed chunks also block Dimensional Surge waves.|"
+        "Quest progress is shared across your team, while every player claims their own rewards. Everyone online in the Overworld must sleep to skip the night.|"
+        "Campfire Feasts: right-click a lit campfire or stove with a cooked meal, then let friends sneak nearby within 30 seconds for a 10-minute Raid Meal buff. Waystone Contracts: sneak and right-click a Waystone with Warp Dust to start a 12-minute team job.",
+        -2.5, -5, "welcome", {"type": "checkmark"}, 15, "cooked_beef*4 torch*8", section=HOME,
+        icon="minecraft:red_bed", shape="square")
+    add("world_systems", "How this world works", "Getting started • Pack systems overview",
+        "Progression runs across five tiers (T1–T5) linked by Tier Catalysts (dropped by bosses or craftable as a backup in EMI). Cross-mod or teammate elemental hits trigger Elemental Resonance combos.|"
+        "Finish a Subspecialization page and right-click its Crest to attune one passive build at a time. Boss kills trigger Boss Echoes that feed the mod gear you carry, and 15 optional Ascendants wait on their own ladder.|"
+        "Dimensional Surges strike visited realms, plus a 1 in 8 Blood Moon chance each Overworld night after day 3. Sleep to end a Blood Moon, or run /vyxsurge off to opt out.",
+        -5.0, -5, "welcome", {"type": "checkmark"}, 15, "experience_bottle*4 torch*8", section=HOME,
+        icon="vyx:tier_1_catalyst", shape="square")
     add("relic_training", "Relic training", "Optional • Hunt supplies",
         "Collect a Relic Experience Bottle. Claim it before spending it on a relic. A Frostmaw crystal can make eight bottles.",
         -3.75, -2, "intro", "relics:relic_experience_bottle", 25, "lapis_lazuli*4", section=HUNTS)
@@ -245,11 +247,12 @@ def build():
     visit("t4_end", "The End", "Fill the portal with any 12 distinct End Remastered Eyes. Collect dragon breath and Enderscape Nebulite.",
           "minecraft:the_end", "enderscape:nebulite", 16, 1, "routes", 220, "ender_pearl*6")
     add("t5_rocket_station", "Rocket Station", "Campaign • End or Otherside",
-        "Use a T4 trophy, two T4 realm materials, a T4 catalyst, steel and a crafting table. Prepare oxygen and a safe return before launching.",
+        "Needs a T4 trophy, two T4 realm materials, a T4 catalyst, steel, a crafting table, an Astral Sorcery Starmetal Ingot (there is a boss-route recipe if you skip Astral), and a Resonating Gem or Nether Star. Press R in EMI for the exact recipe.|"
+        "This campaign counts the Stellaris Moon and Mars. Ad Astra has its own page as an optional second way to space. Prepare oxygen and a safe return before launching.",
         19, 0, "t4_end t4_otherside", "stellaris:rocket_station", 260, "iron_block*2", minimum=1, shape="hexagon")
     visit("t5_moon", "Moon landing", "Collect Desh. Your first space metals open Wyvern crafting. Continue to Mars or turn back to build a fusion workshop.",
           "stellaris:moon", "stellaris:desh_ingot", 22, 0, "t5_rocket_station", 300, "redstone_block*4")
-    visit("t5_mars", "The red frontier", "Expand your mining network beyond the Moon. Keep Heavy Metal for Godforged Pearls.",
+    visit("t5_mars", "The red frontier", "Expand your mining network beyond the Moon. Keep Desh for Godforged Pearls.",
           "stellaris:mars", "stellaris:corronium_ingot", 25, -2, "t5_moon", 350, "gold_block*2")
     add("t5_draconic", "Awaken the forge", "Campaign • Fusion",
         "Use space metals and a T4 trophy for the Wyvern Core. Add a second trophy and T4 realm materials to make the Fusion Crafting Core.",
@@ -295,52 +298,8 @@ def build():
         0, 2.5, "t5_chaos master_hunter", {"type": "checkmark"}, 500, "dragon_head",
         icon="minecraft:nether_star", shape="hexagon", size=1.65, hide=True)
 
-    def path_key(n, key):
-        return f"{n}/{key}"
-
-    for dx, dy, name, material, guide, rows in WINGS:
-        hub = "hub_" + str(rows[0])
-        names = " • ".join(PATHS[n][1] for n in rows)
-        add(hub, name, "Three open paths", names + "|Start with any of the three hexagons. Follow a row outward for its five milestones. Nearby circles are optional.|"
-            "Diamonds between paths need both connected milestones and the displayed batch. You can use the recipes before accepting the quests.",
-            dx * 2.75, dy * 14, "welcome", material, 10, guide, section=HOME, shape="gear", size=1.45)
-        for row, n in enumerate(rows):
-            slug, path, entries = PATHS[n]
-            for key, (items, title, note) in entries.items():
-                stage = int(key[-1])
-                core = key.startswith("f")
-                x = dx * (6.5 + (stage - 1) * 3.25)
-                y = dy * (8 + row * 6)
-                if core:
-                    prev = hub if stage == 1 else path_key(n, f"f{stage - 1}")
-                    xp = (25, 55, 100, 170, 300)[stage - 1]
-                    gift = SUPPLIES[n].split()[stage - 1]
-                    sub = f"{path} • {stage}/5"
-                    if stage == 1:
-                        title = path
-                else:
-                    prev = path_key(n, f"f{stage}")
-                    x += dx * 1.375
-                    y += -1.625 if key[-2] == "u" else 1.625
-                    sub = f"{path} • Optional"
-                    xp = 10 * stage
-                    gift = ("farmersdelight:apple_pie_slice*2", "cooked_beef*3", "lapis_lazuli*5",
-                            "experience_bottle*4", "golden_carrot*5")[stage - 1]
-                identity = slug + "_shared" if core and stage in REVISED.get(n, ()) else slug
-                add(path_key(n, key), title, sub, note, x, y, prev, items, xp, gift, section=identity,
-                    shape="hexagon" if core else "circle", size=(1.4 if stage == 5 else 1.15) if core else 0.9)
-
-    for a, b, stage, title, output, count, materials, note in PROJECTS:
-        left, right = [path_key(n, f"f{stage}") for n in (a, b)]
-        x, y = quests[left]["x"], (quests[left]["y"] + quests[right]["y"]) / 2
-        add(f"joint_{a}_{b}", title, f"{PATHS[a][1]} + {PATHS[b][1]}",
-            f"{note}|Check EMI for the shapeless batch recipe. Collect {count} at once by any method. The quest leaves the batch in your inventory.",
-            x, y, f"{left} {right}", f"{output}*{count}", 95 if stage == 1 else 150,
-            "farmersdelight:steak_and_potatoes*2 experience_bottle*4", shape="diamond", size=1.3)
-
     # Build all branching guide, combat, and hunt trees.
     groups = {HUNTS: ["intro", *BOUNTIES, "master_hunter"]}
-    guide_titles = {}
     for tree in ALL_TREES:
         slug = tree["slug"]
         title = tree["title"]
@@ -355,22 +314,14 @@ def build():
             note = "|".join(q["desc"])
             add(key, q["title"], q["subtitle"], note, q["x"], q["y"], deps_str,
                 q["item"], q["xp"], q["reward"], section=group,
-                icon=q.get("icon"), shape=shape, size=size, hide=q.get("hide", False))
+                icon=q.get("icon"), shape=shape, size=size, hide=q.get("hide", False),
+                minimum=q.get("min", 0), legacy=q.get("legacy"))
             groups[group].append(key)
-            if isinstance(q["item"], str):
-                first_item = q["item"].split()[0].partition("*")[0]
-                if ":" not in first_item:
-                    first_item = "minecraft:" + first_item
-                guide_titles.setdefault(first_item, title)
 
     for key, deps in refs.items():
         q = quests[key]
         if deps:
             q["dependencies"] = [quests[d]["id"] for d in deps]
-        if key.split("/")[0].isdigit():
-            tabs = {guide_titles[t["item"]["id"]] for t in q["tasks"] if t["item"]["id"] in guide_titles}
-            if tabs:
-                lang["quest." + q["id"] + ".quest_desc"].append("For step-by-step instructions, see " + " and ".join(sorted(tabs)) + ".")
 
     group_ids = {}
     chapter_groups_data = []
@@ -396,16 +347,27 @@ def build():
     main = chapter(CAMPAIGN, "Campaign Map", "vyx:twilight_key",
                    [k for k in quests if k not in separate], 0, "core")
     board = chapter(HUNTS, "Hunt Board", "minecraft:crossbow", groups[HUNTS], 1, "core")
-    main["quest_links"] = [link("intro", -3.75, 0), link("master_hunter", -7, 0)]
+    main["quest_links"] = [
+        link("intro", -3.75, 0),
+        link("master_hunter", -7, 0),
+        link(groups["guide_combat_mastery"][0], -7.5, -5.0, "main:"),
+        link(groups["guide_path_crossroads"][0], -7.5, -2.5, "main:"),
+        link(groups["guide_ascendants"][0], -5.0, -7.5, "main:"),
+    ]
     board["quest_links"] = [link("welcome", -3, -9.0), link("victory", 3, 9.0)]
     chapters = [main, board]
     # Order chapters grouped cleanly by CHAPTER_GROUPS order
     group_order = {gk: idx for idx, (gk, _) in enumerate(CHAPTER_GROUPS)}
-    ordered_trees = sorted(ALL_TREES, key=lambda t: group_order[t["group"]])
+    # Crossroads joins the five paths, so it comes after them.
+    ordered_trees = sorted(ALL_TREES, key=lambda t: (group_order[t["group"]], t["slug"] == "path_crossroads"))
+    more = cross_links()
     for order, tree in enumerate(ordered_trees, 2):
         name = "guide_" + tree["slug"]
         guide = chapter(name, tree["title"], tree["icon"], groups[name], order, tree["group"])
         guide["quest_links"] = [link("welcome", -3.0, 0.0, name + ":")]
+        # Links jump to the first quest of another page: {"to": <page slug>, "x": .., "y": ..}
+        for hop in tree.get("links", []) + more[tree["slug"]]:
+            guide["quest_links"].append(link(groups["guide_" + hop["to"]][0], hop["x"], hop["y"], name + ":"))
         chapters.append(guide)
     return chapters, lang, chapter_groups_data
 
@@ -438,6 +400,29 @@ def ftb_escape(value):
     return value
 
 
+def paths_doc():
+    """docs/PATHS.md: every path, subspecialization and keystone, straight from the registry."""
+    out = ["# Vyx-Craft paths", "",
+           "Generated by `scripts/generate-quests.py` from `scripts/paths/registry.py`. Each entry has its own page in the questbook.", "",
+           f"Pick one of **{len(MAIN_PATHS)} main paths**, specialize in any of **{len(SPECIAL)} specialized paths**, "
+           f"then join two of them in one of **{len(HYBRIDS)} subspecializations**. Nothing is locked: you can follow several at once and change your mind.", ""]
+    for slug, (title, tagline, specials) in MAIN_PATHS.items():
+        out += [f"## {title}", "", tagline + ".", "", "| Specialized path | Focus | Leads to |", "| :--- | :--- | :--- |"]
+        for s_slug, s_title, focus, _ in specials:
+            leads = ", ".join(h[0] for h in HYBRIDS.values() if s_slug in h[1:3])
+            out.append(f"| **{s_title}** | {focus} | {leads} |")
+        out.append("")
+    out += ["## Subspecializations", "",
+            "Finish the page, craft its Crest and right-click it to attune. You can have one Crest active at a time. Right-click it again to remove it.", "",
+            "| Subspecialization | Joins | Play style | Always on | Trait |", "| :--- | :--- | :--- | :--- | :--- |"]
+    for title, a, b, style, bonus, trait in HYBRIDS.values():
+        out.append(f"| **{title}** | {SPECIAL[a][1]} + {SPECIAL[b][1]} | {style} | {bonus} | {trait} |")
+    out += ["", "## Keystones", "", "Each keystone is crafted from a pairing of mods, and late recipes of those mods need it. Check EMI for the recipe.", "",
+            "| Keystone | Joins |", "| :--- | :--- |"]
+    out += [f"| **{title}** | {mods} |" for title, mods in KEYSTONES.values()]
+    return "\n".join(out) + "\n"
+
+
 def render():
     chapters, lang, chapter_groups = build()
     safe_lang = ftb_escape(lang)
@@ -455,7 +440,15 @@ def render():
         js += [f"  // {title}", f"  event.shapeless('{count}x {output}', ["]
         js += [f"    '{item}'," for item in inputs.split()]
         js.append(f"  ]).id('vyx:joint_{a}_{b}')")
+    crests = ["// Generated by scripts/generate-quests.py from the subspecialization pages.",
+              "ServerEvents.recipes(event => {"]
+    for tree in ALL_TREES:
+        if tree["group"] == "hybrids":
+            name = tree["slug"].removeprefix("hybrid_")
+            crests += [f"  event.shapeless('vyx:crest_{name}', {json.dumps(tree['crest'])}).id('vyx:crest/{name}')"]
     return {BOOK / "data.snbt": snbt(data) + "\n",
+            ROOT / "docs/PATHS.md": paths_doc(),
+            ROOT / "kubejs/server_scripts/vyx_crest_recipes.js": "\n".join(crests + ["})", ""]),
             BOOK / "chapter_groups.snbt": snbt({"chapter_groups": safe_groups}) + "\n",
             **{BOOK / "chapters" / (c["filename"] + ".snbt"): snbt(c) + "\n" for c in chapters},
             BOOK / "lang/en_us.snbt": snbt(safe_lang) + "\n",

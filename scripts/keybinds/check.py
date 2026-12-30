@@ -38,7 +38,7 @@ from layout import (
 )
 
 DEFAULT_OPTIONS_TXT = Path(
-    "/mnt/c/Users/alejo/AppData/Roaming/PrismLauncher/instances/Vyx Craft/minecraft/options.txt"
+    "/home/alejo/.cache/vyx-testserver/data/keys_all_options.txt"
 )
 
 MUST_HAVE_BOUND: frozenset[str] = frozenset({
@@ -77,6 +77,46 @@ MUST_HAVE_BOUND: frozenset[str] = frozenset({
     "key.draconicevolution.toggle_magnet",
     "artifacts.key.night_vision_goggles.toggle",
     "artifacts.key.universal_attractor.toggle",
+    # New mods must-have binds
+    "keys.vampirism.suck",
+    "keys.vampirism.action",
+    "keys.vampirism.action1",
+    "keys.vampirism.action2",
+    "keys.vampirism.action3",
+    "keys.vampirism.select_skills",
+    "keys.vampirism.vision",
+    "keys.vampirism.minion_task",
+    "keys.werewolves.leap",
+    "keys.werewolves.bite",
+    "key.goety.wand",
+    "key.goety.focusCircle",
+    "key.goety.bag",
+    "key.goety.ceaseFire",
+    "key.goety.lich.lichForm",
+    "key.enderio.travel_staff",
+    "key.enderio.toggle_magnet",
+    "pneumaticcraft.armor.options",
+    "pneumaticcraft.helmet.hack",
+    "pneumaticcraft.helmet.debugging.drone",
+    "pneumaticcraft.chestplate.launcher",
+    "pneumaticcraft.boots.kick",
+    "pneumaticcraft.boots.jet_boots",
+    "key.immersiveengineering.magnetEquip",
+    "key.immersiveengineering.railgunZoom",
+    "key.createbigcannons.fire_controlled_cannon",
+    "key.createbigcannons.pitch_mode",
+    "key.hexerei.broomUp",
+    "key.hexerei.broomDown",
+    "key.hexerei.broomDismount",
+    "key.hexerei.broomActivate",
+    "create_mobile_packages.keyinfo.open_portable_stock_ticker",
+    "simulated.keyinfo.rotate_mode",
+    "key.aeroworks.joystick.free_camera",
+    "key.tracks.open_tuning",
+    "key.ad_astra.toggle_suit_flight",
+    "key.mekanismcurios.protableqio",
+    "key.mekanismcurios.portableteleporter",
+    "key.mekanismcurios.quickteleport",
 })
 
 FORBIDDEN_COMBOS: frozenset[tuple[str, str]] = frozenset({
@@ -96,6 +136,7 @@ ALLOWED_LEFT_ALT: frozenset[str] = frozenset({
     "key.l2mods.alt",
     "key.immersive_aircraft.free_look",
     "key.silentgear.displayItemConstruction",
+    "keyinfo.copycats.fill_copycat",
 })
 
 VALID_MODIFIERS = {"NONE", "ALT", "SHIFT", "CONTROL"}

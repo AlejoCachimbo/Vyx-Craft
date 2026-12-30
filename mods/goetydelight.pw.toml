@@ -1,0 +1,13 @@
+name = "Goety's Delight"
+filename = "goetydelight-1.5.4-1.21.1-20261220_beta-6(1).jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/QTy3tT6m/versions/1GIf4t5j/goetydelight-1.5.4-1.21.1-20261220_beta-6%281%29.jar"
+hash-format = "sha512"
+hash = "c232678f662f5a16159b407bf805f8255fb9d35b47f1d8273b6c76447d9b46291514ff986931bd08baceb2bbe74b3c5b1d95450b16de2636a6a87791acd4fce3"
+
+[update]
+[update.modrinth]
+mod-id = "QTy3tT6m"
+version = "1GIf4t5j"

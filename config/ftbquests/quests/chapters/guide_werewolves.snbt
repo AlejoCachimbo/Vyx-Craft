@@ -1,0 +1,937 @@
+{
+	id: "6F903DC636950C96"
+	filename: "guide_werewolves"
+	group: "22BDE764FFF8CC62"
+	icon: { id: "werewolves:werewolf_tooth" }
+	autofocus_id: "29A1A726E216BF1D"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 91
+	quest_links: [
+		{
+			id: "1D9BFAF4D131B92E"
+			linked_quest: "27A888C397DF9193"
+			x: -3.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "34DA8BCB8F119F22"
+			linked_quest: "33376FC64D560177"
+			x: 0.0d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "6ECE08185C0C5D2B"
+			linked_quest: "514728FF6B8D79ED"
+			x: 12.5d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "75949259DFC50FD4"
+			linked_quest: "38B77B4BC0E2D4B3"
+			x: 22.5d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "36503509674B147A"
+			linked_quest: "231A2403F1C95569"
+			x: 22.5d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "163C25CAF618650C"
+			linked_quest: "1D4FE13A531540AF"
+			x: 0.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "4923E9675DD52A94"
+			linked_quest: "2679D9B85C0D3100"
+			x: 2.5d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2C23EB7B956365C4"
+			linked_quest: "1220EF6B38060360"
+			x: 5.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "29A1A726E216BF1D"
+			icon: { id: "werewolves:werewolf_tooth" }
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [ { type: "checkmark", id: "7D26A621F64F9114" } ]
+			rewards: [
+				{ type: "xp", xp: 30, id: "19A0B769C294D4D3" }
+				{
+					type: "item"
+					item: { id: "minecraft:cooked_beef", count: 1 }
+					count: 6
+					id: "19A5663AF8EFAFF1"
+				}
+				{
+					type: "item"
+					item: { id: "werewolves:wolf_berries", count: 1 }
+					count: 4
+					id: "4E2D315C0779B7F2"
+				}
+			]
+			dependencies: [ "27A888C397DF9193" ]
+		}
+		{
+			id: "25791D87DA4BB9B2"
+			icon: { id: "werewolves:magic_sapling" }
+			x: 2.5d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "werewolves:magic_sapling", count: 1 }
+					count: 1
+					id: "26A98E94FF63F041"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 50, id: "115184CB6AC2618D" }
+				{
+					type: "item"
+					item: { id: "werewolves:jacaranda_sapling", count: 1 }
+					count: 2
+					id: "481A7B227CAD4D3F"
+				}
+				{
+					type: "item"
+					item: { id: "werewolves:wolf_berries", count: 1 }
+					count: 6
+					id: "3DF12B355E2791E9"
+				}
+			]
+			dependencies: [ "29A1A726E216BF1D" ]
+		}
+		{
+			id: "4B19E7FC5EEFACC2"
+			icon: { id: "werewolves:stone_altar" }
+			x: 5.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "werewolves:stone_altar", count: 1 }
+					count: 1
+					id: "3A06D39545874DD7"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 75, id: "7EAA2AB8042AEF30" }
+				{
+					type: "item"
+					item: { id: "minecraft:stone_bricks", count: 1 }
+					count: 16
+					id: "57EDBF5F5A259CA6"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:flint_and_steel", count: 1 }
+					count: 1
+					id: "2AA5E864B7691743"
+				}
+			]
+			dependencies: [ "25791D87DA4BB9B2" ]
+		}
+		{
+			id: "370B419377C8B156"
+			icon: { id: "werewolves:stone_altar_fire_bowl" }
+			x: 7.5d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "werewolves:stone_altar_fire_bowl", count: 1 }
+					count: 4
+					id: "6DDF3244783541A8"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 95, id: "21E92F95B36C50DA" }
+				{
+					type: "item"
+					item: { id: "werewolves:liver", count: 1 }
+					count: 2
+					id: "4C2CB66270CEB7D5"
+				}
+				{
+					type: "item"
+					item: { id: "werewolves:cracked_bone", count: 1 }
+					count: 4
+					id: "43B85B962BD34456"
+				}
+			]
+			dependencies: [ "4B19E7FC5EEFACC2" ]
+		}
+		{
+			id: "29F4BA59A5EEED43"
+			icon: { id: "werewolves:liver" }
+			x: 10.0d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "werewolves:liver", count: 1 }
+					count: 4
+					id: "4D5D637687BE82B2"
+				}
+				{
+					type: "item"
+					item: { id: "werewolves:cracked_bone", count: 1 }
+					count: 4
+					id: "5132152DD2717F72"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 135, id: "56944809F1591EA1" }
+				{
+					type: "item"
+					item: { id: "werewolves:pelt", count: 1 }
+					count: 4
+					id: "13A66FDEE0E75EA5"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 8
+					id: "183D187807F61FFE"
+				}
+			]
+			dependencies: [ "370B419377C8B156" ]
+		}
+		{
+			id: "6198038FD488524E"
+			icon: { id: "werewolves:werewolf_tooth" }
+			x: 12.5d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "kill"
+					entity: "werewolves:alpha_werewolf"
+					value: 1
+					id: "39F3750550E799A9"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 195, id: "2F9364F649849B8F" }
+				{
+					type: "item"
+					item: { id: "werewolves:werewolf_tooth", count: 1 }
+					count: 2
+					id: "18428BF51E4342A0"
+				}
+				{
+					type: "item"
+					item: { id: "werewolves:dark_pelt", count: 1 }
+					count: 4
+					id: "73150EA574E5DABA"
+				}
+			]
+			dependencies: [ "29F4BA59A5EEED43" ]
+		}
+		{
+			id: "5B9C61EA3932827F"
+			icon: { id: "werewolves:white_pelt_upgrade_smithing_template" }
+			x: 15.0d
+			y: 0.0d
+			shape: "pentagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "werewolves:werewolf_tooth", count: 1 }
+					count: 4
+					id: "1BFB889B00D2CE88"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 245, id: "5B45951BE353814F" }
+				{
+					type: "item"
+					item: { id: "werewolves:dark_pelt", count: 1 }
+					count: 4
+					id: "2E06D6F5DC44B315"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 12
+					id: "113F014F56368312"
+				}
+			]
+			dependencies: [ "6198038FD488524E" ]
+		}
+		{
+			id: "73D95F2A10CAAF59"
+			icon: { id: "werewolves:werewolf_minion_charm" }
+			x: 17.5d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "werewolves:werewolf_minion_charm", count: 1 }
+					count: 1
+					id: "34EBFF066D4225C1"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 275, id: "335AF13FBC424073" }
+				{
+					type: "item"
+					item: { id: "werewolves:werewolf_minion_upgrade_simple", count: 1 }
+					count: 1
+					id: "534CC2C75AB298BF"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:cooked_mutton", count: 1 }
+					count: 8
+					id: "3A05A93DDCC9A214"
+				}
+			]
+			dependencies: [ "5B9C61EA3932827F" ]
+		}
+		{
+			id: "3C58895374A39560"
+			icon: { id: "vampirism:totem_top_crafted" }
+			x: 20.0d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vampirism:totem_top_crafted", count: 1 }
+					count: 1
+					id: "543DAA42A4144A94"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 310, id: "20C39E2450EB5727" }
+				{
+					type: "item"
+					item: { id: "vampirism:totem_base", count: 1 }
+					count: 1
+					id: "33BE31A3A7954B5A"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:emerald", count: 1 }
+					count: 8
+					id: "4A66589246835CDA"
+				}
+			]
+			dependencies: [ "73D95F2A10CAAF59" ]
+		}
+		{
+			id: "1EC6CE078B7B06A5"
+			icon: { id: "werewolves:dark_pelt_helmet" }
+			x: 2.5d
+			y: -2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [ { type: "checkmark", id: "6798E50E6FCF5509" } ]
+			rewards: [
+				{ type: "xp", xp: 55, id: "6EE889BA9D1B3F9C" }
+				{
+					type: "item"
+					item: { id: "werewolves:pelt", count: 1 }
+					count: 2
+					id: "32BDD69EC4EA4408"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 4
+					id: "39640E81C4195E80"
+				}
+			]
+			dependencies: [ "29A1A726E216BF1D" ]
+		}
+		{
+			id: "173FA5595D1EE161"
+			icon: { id: "werewolves:werewolf_tooth" }
+			x: 5.0d
+			y: -2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [ { type: "checkmark", id: "454A636699C58F1A" } ]
+			rewards: [
+				{ type: "xp", xp: 85, id: "7B7C26C7A844045B" }
+				{
+					type: "item"
+					item: { id: "minecraft:cooked_porkchop", count: 1 }
+					count: 6
+					id: "1CEB8071ACABE8F9"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 6
+					id: "233A2E43C8992718"
+				}
+			]
+			dependencies: [ "1EC6CE078B7B06A5" ]
+		}
+		{
+			id: "68BF2FEDAB4F4022"
+			icon: { id: "werewolves:cracked_bone" }
+			x: 7.5d
+			y: -2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [ { type: "checkmark", id: "246A2057B4B79FDD" } ]
+			rewards: [
+				{ type: "xp", xp: 120, id: "798069D641BEA5C5" }
+				{
+					type: "item"
+					item: { id: "minecraft:bone", count: 1 }
+					count: 12
+					id: "14E1DF9E7FE6DDDB"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:cooked_beef", count: 1 }
+					count: 6
+					id: "11F441DC42B1514B"
+				}
+			]
+			dependencies: [ "173FA5595D1EE161" ]
+		}
+		{
+			id: "2D3AA3F5A0718967"
+			icon: { id: "werewolves:wolf_berries" }
+			x: 5.0d
+			y: -5.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [ { type: "checkmark", id: "74E9EC673639E8B3" } ]
+			rewards: [
+				{ type: "xp", xp: 85, id: "195482E80CFD1FF5" }
+				{
+					type: "item"
+					item: { id: "werewolves:wolf_berries", count: 1 }
+					count: 8
+					id: "14935EB2F1617105"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:sugar", count: 1 }
+					count: 6
+					id: "3AD69151F956C6FC"
+				}
+			]
+			dependencies: [ "1EC6CE078B7B06A5" ]
+		}
+		{
+			id: "62F1783B71308052"
+			icon: { id: "werewolves:pelt_boots" }
+			x: 7.5d
+			y: -5.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [ { type: "checkmark", id: "60EAB2FC10A4B26D" } ]
+			rewards: [
+				{ type: "xp", xp: 120, id: "58020188FCD58498" }
+				{
+					type: "item"
+					item: { id: "minecraft:feather", count: 1 }
+					count: 8
+					id: "63CA740770838876"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 6
+					id: "726C0810B4174997"
+				}
+			]
+			dependencies: [ "2D3AA3F5A0718967" ]
+		}
+		{
+			id: "55B988F82A08A41A"
+			icon: { id: "werewolves:pelt_chestplate" }
+			x: 10.0d
+			y: -2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [ { type: "checkmark", id: "7535ACFB63D7B549" } ]
+			rewards: [
+				{ type: "xp", xp: 140, id: "4E2F71C72EB44AFA" }
+				{
+					type: "item"
+					item: { id: "werewolves:pelt", count: 1 }
+					count: 4
+					id: "6AB7E37D3837272F"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_carrot", count: 1 }
+					count: 4
+					id: "1633086D0FF7C309"
+				}
+			]
+			dependencies: [ "29F4BA59A5EEED43" ]
+		}
+		{
+			id: "5EDE16497D9EB00A"
+			icon: { id: "werewolves:dark_pelt_chestplate" }
+			x: 12.5d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "werewolves:pelt_chestplate", count: 1 }
+					count: 1
+					id: "49F8B7FF80088FE9"
+				}
+				{
+					type: "item"
+					item: { id: "werewolves:dark_pelt_chestplate", count: 1 }
+					count: 1
+					id: "1A0C8B2F3C5FD935"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 165, id: "52FB5C47C67F04D8" }
+				{
+					type: "item"
+					item: { id: "werewolves:dark_pelt", count: 1 }
+					count: 6
+					id: "3E02FC050C7FB29D"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:leather", count: 1 }
+					count: 6
+					id: "60E8DAA362614BEB"
+				}
+			]
+			dependencies: [ "6198038FD488524E" ]
+		}
+		{
+			id: "1635F378AEA1DA2E"
+			icon: { id: "werewolves:white_pelt_chestplate" }
+			x: 15.0d
+			y: -2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "werewolves:white_pelt_chestplate", count: 1 }
+					count: 1
+					id: "122CD0E636A7A374"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 225, id: "1A129372FC1059B0" }
+				{
+					type: "item"
+					item: { id: "werewolves:white_pelt", count: 1 }
+					count: 2
+					id: "74ED091DC39BAAE4"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 10
+					id: "6806F7E7D9747504"
+				}
+			]
+			dependencies: [ "5EDE16497D9EB00A" ]
+		}
+		{
+			id: "14401BCEFFE5DD00"
+			icon: { id: "werewolves:bone_necklace" }
+			x: 17.5d
+			y: -2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "werewolves:bone_necklace", count: 1 }
+					count: 1
+					id: "2908E0C653ECCF03"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 200, id: "6F9AF89E1A8E3D0B" }
+				{
+					type: "item"
+					item: { id: "werewolves:charm_bracelet", count: 1 }
+					count: 1
+					id: "4A5CF6A29020FA11"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 8
+					id: "21B2B0480571FCF5"
+				}
+			]
+			dependencies: [ "5B9C61EA3932827F" ]
+		}
+		{
+			id: "73C359A4C74D9632"
+			icon: { id: "occultism:silver_ingot" }
+			x: 2.5d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "occultism:silver_ingot", count: 1 }
+					count: 4
+					id: "127AE9A3411D7F18"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 55, id: "439FFBA3FB7846EE" }
+				{
+					type: "item"
+					item: { id: "occultism:silver_ingot", count: 1 }
+					count: 4
+					id: "5D2CF95CFCF67959"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:coal", count: 1 }
+					count: 8
+					id: "1487A3CB2BF3D717"
+				}
+			]
+			dependencies: [ "29A1A726E216BF1D" ]
+		}
+		{
+			id: "33A77017FB4A2097"
+			icon: { id: "werewolves:silver_sword" }
+			x: 5.0d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "werewolves:silver_sword", count: 1 }
+					count: 1
+					id: "7C87CE65FDDBA028"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 80, id: "14FBDB12A79EC7FA" }
+				{
+					type: "item"
+					item: { id: "occultism:silver_nugget", count: 1 }
+					count: 9
+					id: "4ABCB9DCE213EF68"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:iron_ingot", count: 1 }
+					count: 4
+					id: "6B153184AC210EE3"
+				}
+			]
+			dependencies: [ "73C359A4C74D9632" ]
+		}
+		{
+			id: "2FC69ED2AE304B49"
+			icon: { id: "werewolves:crossbow_arrow_silver_bolt" }
+			x: 7.5d
+			y: 2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "werewolves:crossbow_arrow_silver_bolt", count: 1 }
+					count: 6
+					id: "55B0BFF01FF968DA"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 115, id: "1D3B7A3C9FEC6278" }
+				{
+					type: "item"
+					item: { id: "werewolves:crossbow_arrow_silver_bolt", count: 1 }
+					count: 12
+					id: "1D8A6F9933A4A86D"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:feather", count: 1 }
+					count: 8
+					id: "464DE2CC715AC7B1"
+				}
+			]
+			dependencies: [ "33A77017FB4A2097" ]
+		}
+		{
+			id: "3D09CF26AC6C8D78"
+			icon: { id: "werewolves:wolfsbane" }
+			x: 5.0d
+			y: 5.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "werewolves:wolfsbane", count: 1 }
+					count: 1
+					id: "27CFF7AF894F50B4"
+				}
+				{
+					type: "item"
+					item: { id: "werewolves:wolfsbane_finder", count: 1 }
+					count: 1
+					id: "54EAACFE4750F989"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 90, id: "24F464D645ECB4F5" }
+				{
+					type: "item"
+					item: { id: "werewolves:wolfsbane", count: 1 }
+					count: 4
+					id: "7C3A898DCDBCD33B"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:bone_meal", count: 1 }
+					count: 8
+					id: "1AAA7843DEDFF328"
+				}
+			]
+			dependencies: [ "73C359A4C74D9632" ]
+		}
+		{
+			id: "405237AC789F8DF8"
+			icon: { id: "werewolves:wolfsbane_diffuser_normal" }
+			x: 7.5d
+			y: 5.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "werewolves:wolfsbane_diffuser_normal", count: 1 }
+					count: 1
+					id: "2EBFB0FE822ED620"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 145, id: "55BAFFAF98BC1AFF" }
+				{
+					type: "item"
+					item: { id: "werewolves:wolfsbane_diffuser_core", count: 1 }
+					count: 1
+					id: "2952F6BD6F0F3E2E"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:obsidian", count: 1 }
+					count: 4
+					id: "5A4F623EF0344AAA"
+				}
+			]
+			dependencies: [ "3D09CF26AC6C8D78" ]
+		}
+		{
+			id: "1A57FFAA7BE42075"
+			icon: { id: "werewolves:injection_un_werewolf" }
+			x: 10.0d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "werewolves:injection_un_werewolf", count: 1 }
+					count: 1
+					id: "4E46CB64F698DBF2"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 130, id: "7E754D09B98E2465" }
+				{
+					type: "item"
+					item: { id: "vampirism:injection_empty", count: 1 }
+					count: 2
+					id: "77F70AA7D501977E"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 2
+					id: "50CBCA70A483DBA9"
+				}
+			]
+			dependencies: [ "29F4BA59A5EEED43" ]
+		}
+		{
+			id: "574804F198B7CF03"
+			icon: { id: "vampirism:med_chair" }
+			x: 12.5d
+			y: 2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vampirism:med_chair", count: 1 }
+					count: 1
+					id: "2612F0A5B657795B"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 120, id: "5F6EA2B241093F21" }
+				{
+					type: "item"
+					item: { id: "vampirism:injection_empty", count: 1 }
+					count: 2
+					id: "6908EBD0F53DB34F"
+				}
+				{
+					type: "item"
+					item: { id: "vampirism:garlic", count: 1 }
+					count: 4
+					id: "5E1A5D10D7E679FA"
+				}
+			]
+			dependencies: [ "1A57FFAA7BE42075" ]
+		}
+		{
+			id: "1547E73F1A387EEE"
+			icon: { id: "vampiresdelight:silver_knife" }
+			x: 15.0d
+			y: 2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vampiresdelight:silver_knife", count: 1 }
+					count: 1
+					id: "4F480B833A734B14"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 135, id: "5685BD16635ED853" }
+				{
+					type: "item"
+					item: { id: "vampiresdelight:wolf_berry_cookie", count: 1 }
+					count: 4
+					id: "2D2B698F935734B8"
+				}
+				{
+					type: "item"
+					item: { id: "vampiresdelight:wolf_berry_ice_cream", count: 1 }
+					count: 2
+					id: "1404778954187355"
+				}
+			]
+			dependencies: [ "574804F198B7CF03" ]
+		}
+		{
+			id: "2BA6674F0C63DF1B"
+			icon: { id: "vyx:keystone_sanguine" }
+			x: 20.0d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [ { type: "checkmark", id: "142234BBD1A225FB" } ]
+			rewards: [
+				{ type: "xp", xp: 240, id: "72F31EBB6F53EFB9" }
+				{
+					type: "item"
+					item: { id: "occultism:silver_block", count: 1 }
+					count: 1
+					id: "3C8695387A9411A5"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 10
+					id: "1B006BBF93FC3C0E"
+				}
+			]
+			dependencies: [ "3C58895374A39560" ]
+		}
+		{
+			id: "36E21B4F11648A93"
+			icon: { id: "vyx:keystone_beast" }
+			x: 22.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [ { type: "checkmark", id: "2C237E6FA7E959BB" } ]
+			rewards: [
+				{ type: "xp", xp: 280, id: "24AD2598B14C405F" }
+				{
+					type: "item"
+					item: { id: "werewolves:white_pelt", count: 1 }
+					count: 2
+					id: "170C1AF4AB6CE031"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 12
+					id: "13B2FCC160DBFFB3"
+				}
+			]
+			dependencies: [ "3C58895374A39560" ]
+		}
+	]
+}

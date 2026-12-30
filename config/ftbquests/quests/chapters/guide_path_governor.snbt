@@ -1,0 +1,676 @@
+{
+	id: "51DDB787E4F21EB2"
+	filename: "guide_path_governor"
+	group: "46780B116D4593B1"
+	icon: { id: "vyx:emblem_governor" }
+	autofocus_id: "46295F626DE7F8F5"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 37
+	quest_links: [
+		{
+			id: "58DDACE07D98464B"
+			linked_quest: "27A888C397DF9193"
+			x: -3.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "7948B2B5169C4946"
+			linked_quest: "2C7EEF973786FCB9"
+			x: 0.0d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "24B319981EC8EB2C"
+			linked_quest: "53D9D96789B8FE13"
+			x: 2.5d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "1CA1658A5A05A118"
+			linked_quest: "39B74C8881B1E51C"
+			x: 7.5d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2441E186ACEE8F5F"
+			linked_quest: "3A8D91C03D7C2A94"
+			x: 10.0d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "75AA6BE1BE697BFE"
+			linked_quest: "5DFAED126FE382A5"
+			x: 7.5d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2127552270A3FED4"
+			linked_quest: "428C682B7D915D5F"
+			x: 10.0d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "5D12600BB6D21657"
+			linked_quest: "6E28C89187045C60"
+			x: 12.5d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "3511518698F7B1DE"
+			linked_quest: "48F52F8D397824CC"
+			x: 0.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "5619627ECB687A6E"
+			linked_quest: "1B3F677DCE7C2931"
+			x: 2.5d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "46295F626DE7F8F5"
+			icon: { id: "minecolonies:supplycampdeployer" }
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "minecolonies:supplycampdeployer", count: 1 }
+					count: 1
+					id: "7649A5F248EEA096"
+				}
+				{
+					type: "item"
+					item: { id: "structurize:sceptergold", count: 1 }
+					count: 1
+					id: "62D5710AFF68016B"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 45, id: "1715719BD5A688AE" }
+				{
+					type: "item"
+					item: { id: "minecraft:oak_planks", count: 1 }
+					count: 32
+					id: "1AEF2DD60789936B"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:cobblestone", count: 1 }
+					count: 32
+					id: "42E212BBA1DF71DA"
+				}
+			]
+			dependencies: [ "27A888C397DF9193" ]
+		}
+		{
+			id: "291843EC71F71071"
+			icon: { id: "minecolonies:blockhuttownhall" }
+			x: 2.5d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "minecolonies:blockhuttownhall", count: 1 }
+					count: 1
+					id: "7A108E3DB0894A54"
+				}
+				{
+					type: "item"
+					item: { id: "minecolonies:blockhutbuilder", count: 1 }
+					count: 1
+					id: "79B69415AB778840"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 75, id: "7A67898F35FEB886" }
+				{
+					type: "item"
+					item: { id: "minecraft:iron_axe", count: 1 }
+					count: 1
+					id: "7832E57A7744DC94"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:iron_pickaxe", count: 1 }
+					count: 1
+					id: "720707C9B499E590"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:bread", count: 1 }
+					count: 8
+					id: "1845B96B0E5BFC4F"
+				}
+			]
+			dependencies: [ "46295F626DE7F8F5" ]
+		}
+		{
+			id: "134BF25C41287C8C"
+			icon: { id: "domum_ornamentum:architectscutter" }
+			x: 2.5d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "domum_ornamentum:architectscutter", count: 1 }
+					count: 1
+					id: "363D5E61854614C7"
+				}
+				{
+					type: "item"
+					item: { id: "structurize:caliper", count: 1 }
+					count: 1
+					id: "2CD24279ADB71D53"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 80, id: "23A712F6A2E17E2F" }
+				{
+					type: "item"
+					item: { id: "minecraft:oak_log", count: 1 }
+					count: 24
+					id: "7C8167AE78A079CE"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:cobblestone", count: 1 }
+					count: 32
+					id: "4EAAC5F2BFB05115"
+				}
+			]
+			dependencies: [ "291843EC71F71071" ]
+		}
+		{
+			id: "2EFBE99678B7FE3A"
+			icon: { id: "bountiful:bountyboard" }
+			x: 2.5d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "bountiful:bountyboard", count: 1 }
+					count: 1
+					id: "6B1A133049E51FA6"
+				}
+				{
+					type: "item"
+					item: { id: "waystones:waystone", count: 1 }
+					count: 1
+					id: "42C42AA0031096F1"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 65, id: "738FCB9945078B91" }
+				{
+					type: "item"
+					item: { id: "minecraft:emerald", count: 1 }
+					count: 6
+					id: "3A0DDA2117E034D2"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:paper", count: 1 }
+					count: 12
+					id: "6853E16BB852E534"
+				}
+			]
+			dependencies: [ "46295F626DE7F8F5" ]
+		}
+		{
+			id: "2268A542D1864484"
+			icon: { id: "minecolonies:blockhutwarehouse" }
+			x: 5.0d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "minecolonies:blockhutwarehouse", count: 1 }
+					count: 1
+					id: "19F7FDADC370B9D8"
+				}
+				{
+					type: "item"
+					item: { id: "sophisticatedstorage:controller", count: 1 }
+					count: 1
+					id: "435556E2580AF576"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 125, id: "2C45E3D8A3839B17" }
+				{
+					type: "item"
+					item: { id: "pipez:item_pipe", count: 1 }
+					count: 8
+					id: "4D6C69D5375A2FA0"
+				}
+				{
+					type: "item"
+					item: { id: "sophisticatedstorage:basic_to_iron_tier_upgrade", count: 1 }
+					count: 2
+					id: "7CDE580C014A4FC4"
+				}
+			]
+			min_required_dependencies: 1
+			dependencies: [ "291843EC71F71071", "134BF25C41287C8C" ]
+		}
+		{
+			id: "50BE0EE5484700E8"
+			icon: { id: "minecolonies:blockhutguardtower" }
+			x: 5.0d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "minecolonies:blockhutguardtower", count: 1 }
+					count: 1
+					id: "681FB63D1D2DC0CC"
+				}
+				{
+					type: "item"
+					item: { id: "immersive_armors:warrior_chestplate", count: 1 }
+					count: 1
+					id: "337BFB83938472A1"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 110, id: "141CC47810CA355C" }
+				{
+					type: "item"
+					item: { id: "immersive_armors:warrior_helmet", count: 1 }
+					count: 1
+					id: "39E239851ECC9976"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:arrow", count: 1 }
+					count: 24
+					id: "747EDB6700970828"
+				}
+			]
+			min_required_dependencies: 1
+			dependencies: [ "291843EC71F71071", "2EFBE99678B7FE3A" ]
+		}
+		{
+			id: "298748BA5C7144A5"
+			icon: { id: "spartan_weaponry_unofficial:iron_halberd" }
+			x: 5.0d
+			y: 5.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "immersive_armors:heavy_chestplate", count: 1 }
+					count: 1
+					id: "1F3EE5AC841C1E3C"
+				}
+				{
+					type: "item"
+					item: { id: "spartan_weaponry_unofficial:iron_halberd", count: 1 }
+					count: 1
+					id: "44A78B08E6617494"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 145, id: "453A1CEF4D04A611" }
+				{
+					type: "item"
+					item: { id: "immersive_armors:heavy_helmet", count: 1 }
+					count: 1
+					id: "7FD0DCC7CE16621B"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:iron_ingot", count: 1 }
+					count: 12
+					id: "285B08CB332E54F4"
+				}
+			]
+			dependencies: [ "50BE0EE5484700E8" ]
+		}
+		{
+			id: "4E88144481801C80"
+			icon: { id: "minecolonies:blockhutuniversity" }
+			x: 7.5d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "minecolonies:blockhutuniversity", count: 1 }
+					count: 1
+					id: "497848300CD2E430"
+				}
+				{
+					type: "item"
+					item: { id: "ars_nouveau:source_gem", count: 1 }
+					count: 4
+					id: "2CDD09300A8296AF"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 170, id: "20A7C7749ACEF91C" }
+				{
+					type: "item"
+					item: { id: "minecraft:bookshelf", count: 1 }
+					count: 4
+					id: "1F79B2FDA0CFF55F"
+				}
+				{
+					type: "item"
+					item: { id: "ars_nouveau:source_gem", count: 1 }
+					count: 4
+					id: "28EA5B85B5319539"
+				}
+			]
+			dependencies: [ "2268A542D1864484" ]
+		}
+		{
+			id: "62961495C86DECD1"
+			icon: { id: "minecolonies:blockhutbarracks" }
+			x: 7.5d
+			y: 2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "minecolonies:blockhutbarracks", count: 1 }
+					count: 1
+					id: "15F75476E89DB3E4"
+				}
+				{
+					type: "item"
+					item: { id: "spartan_weaponry_unofficial:diamond_halberd", count: 1 }
+					count: 1
+					id: "58E67AD68D86EBE9"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 200, id: "375326DB2FD40A63" }
+				{
+					type: "item"
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 2
+					id: "16BF0A06447009AC"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:diamond", count: 1 }
+					count: 3
+					id: "3B262CD0B4AB00FB"
+				}
+			]
+			min_required_dependencies: 1
+			dependencies: [ "50BE0EE5484700E8", "298748BA5C7144A5" ]
+		}
+		{
+			id: "1FF9AC6BB8F0A19F"
+			icon: { id: "minecolonies:blockhuthospital" }
+			x: 10.0d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "minecolonies:blockhuthospital", count: 1 }
+					count: 1
+					id: "45AE489C169DB6B4"
+				}
+				{
+					type: "item"
+					item: { id: "farmersdelight:chicken_soup", count: 1 }
+					count: 2
+					id: "7085CCE2B3CA79C4"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 210, id: "5F7ABB71F9A0CA60" }
+				{
+					type: "item"
+					item: { id: "farmersdelight:roast_chicken_block", count: 1 }
+					count: 1
+					id: "2A9686658328C5CE"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:emerald", count: 1 }
+					count: 8
+					id: "3E6531B58B87FF42"
+				}
+			]
+			dependencies: [ "4E88144481801C80" ]
+		}
+		{
+			id: "18DA086AA107EE3E"
+			icon: { id: "minecolonies:ancienttome" }
+			x: 10.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "minecolonies:ancienttome", count: 1 }
+					count: 2
+					id: "6C07DE65D9BEA409"
+				}
+				{
+					type: "item"
+					item: { id: "minecolonies:scroll_tp", count: 1 }
+					count: 4
+					id: "484EEAF923D4B5D6"
+				}
+				{
+					type: "item"
+					item: { id: "ars_nouveau:source_gem", count: 1 }
+					count: 2
+					id: "60B1E63B1920ABEB"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 245, id: "6C2BDE8ADF50AF5F" }
+				{
+					type: "item"
+					item: { id: "waystones:warp_dust", count: 1 }
+					count: 4
+					id: "778E19FE2235A9E6"
+				}
+				{
+					type: "item"
+					item: { id: "ars_nouveau:source_gem", count: 1 }
+					count: 4
+					id: "283A9C1112E79857"
+				}
+			]
+			dependencies: [ "4E88144481801C80" ]
+		}
+		{
+			id: "2334CA8F02878F97"
+			icon: { id: "create_mobile_packages:robo_bee" }
+			x: 10.0d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create_mobile_packages:bee_port", count: 1 }
+					count: 1
+					id: "7362742AF79938E8"
+				}
+				{
+					type: "item"
+					item: { id: "create_mobile_packages:robo_bee", count: 1 }
+					count: 1
+					id: "36F2DF5D83273A52"
+				}
+				{
+					type: "item"
+					item: { id: "railways:conductor_whistle", count: 1 }
+					count: 1
+					id: "310BBED4E6DFA1F3"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 240, id: "1912085E34F5C25C" }
+				{
+					type: "item"
+					item: { id: "create:cardboard_package_12x12", count: 1 }
+					count: 2
+					id: "742D7BCCA0E96332"
+				}
+				{
+					type: "item"
+					item: { id: "create:brass_ingot", count: 1 }
+					count: 6
+					id: "6B1ADF0C827A6964"
+				}
+			]
+			dependencies: [ "2268A542D1864484", "62961495C86DECD1" ]
+		}
+		{
+			id: "74EFA57BC00544BE"
+			icon: { id: "minecolonies:blockpostbox" }
+			x: 12.5d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "minecolonies:blockpostbox", count: 1 }
+					count: 1
+					id: "5E4F9536171369A8"
+				}
+				{
+					type: "item"
+					item: { id: "minecolonies:blockstash", count: 1 }
+					count: 1
+					id: "3F2F5443F2F99B9A"
+				}
+				{
+					type: "item"
+					item: { id: "sophisticatedstorage:storage_link", count: 1 }
+					count: 1
+					id: "44A42CA0848D650B"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 265, id: "4151E4A34FFE3433" }
+				{
+					type: "item"
+					item: { id: "immersive_aircraft:propeller", count: 1 }
+					count: 2
+					id: "25820BD280302DE9"
+				}
+				{
+					type: "item"
+					item: { id: "create:brass_ingot", count: 1 }
+					count: 6
+					id: "59CED09B7B7CA8CC"
+				}
+			]
+			dependencies: [ "2334CA8F02878F97" ]
+		}
+		{
+			id: "3D5C260FB4905784"
+			icon: { id: "vyx:emblem_governor" }
+			x: 15.0d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "minecolonies:ancienttome", count: 1 }
+					count: 4
+					id: "35CEC7042C1FE042"
+				}
+				{
+					type: "item"
+					item: { id: "bountiful:bountyboard", count: 1 }
+					count: 1
+					id: "272AABAD60AB6B63"
+				}
+				{
+					type: "item"
+					item: { id: "farmersdelight:roast_chicken_block", count: 1 }
+					count: 1
+					id: "59116B7AFDF3C017"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 450, id: "45AC7779CDB80D5A" }
+				{
+					type: "item"
+					item: { id: "vyx:emblem_governor", count: 1 }
+					count: 1
+					id: "56B808C482AECF89"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:emerald_block", count: 1 }
+					count: 4
+					id: "546A84AF5A8CC4BE"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 24
+					id: "2F699A12681A4968"
+				}
+			]
+			min_required_dependencies: 2
+			dependencies: [ "1FF9AC6BB8F0A19F", "18DA086AA107EE3E", "74EFA57BC00544BE" ]
+		}
+	]
+}

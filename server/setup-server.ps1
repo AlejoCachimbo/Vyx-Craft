@@ -236,7 +236,16 @@ foreach ($ov in $manifest.overrides) {
     }
     $ovUpdated++
 }
-Write-Host "    Overrides synced: $ovUpdated updated, $ovSkipped unchanged."
+# Files older versions shipped and this one no longer has. A leftover quest chapter would clash with the new ones.
+$ovRemoved = 0
+foreach ($rel in @($manifest.retired | Where-Object { $_ })) {
+    $old = Join-Path $TargetDir ($rel -replace '/', '\')
+    if (Test-Path -LiteralPath $old) {
+        Remove-Item -LiteralPath $old -Force
+        $ovRemoved++
+    }
+}
+Write-Host "    Overrides synced: $ovUpdated updated, $ovSkipped unchanged, $ovRemoved removed."
 
 # Mirror updated pack defaultconfigs/tombstone-server.toml into existing world/serverconfig if present
 $tombDefault = Join-Path $TargetDir "defaultconfigs\tombstone-server.toml"
@@ -251,5 +260,5 @@ Write-Host "  Vyx-Craft Dedicated Server Ready at:"
 Write-Host "  $TargetDir"
 Write-Host "=========================================================="
 Write-Host "  1. Open eula.txt and change eula=false to eula=true"
-Write-Host "  2. (Optional) Adjust RAM in user_jvm_args.txt (default: 6G-10G)"
+Write-Host "  2. (Optional) Adjust RAM in user_jvm_args.txt (default: 12G)"
 Write-Host "  3. Double-click run.bat to start the server!"

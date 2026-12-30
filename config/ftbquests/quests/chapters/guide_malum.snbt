@@ -1,0 +1,1011 @@
+{
+	id: "159C33517ED52B26"
+	filename: "guide_malum"
+	group: "22BDE764FFF8CC62"
+	icon: { id: "malum:spirit_altar" }
+	autofocus_id: "26848BF2E0686D21"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 86
+	quest_links: [
+		{
+			id: "39891EB916A24A79"
+			linked_quest: "27A888C397DF9193"
+			x: -3.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "25E75BCF88943CA8"
+			linked_quest: "39B74C8881B1E51C"
+			x: 0.0d
+			y: 3.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "6307E3B058929E25"
+			linked_quest: "611596B9EF6F5BBC"
+			x: 2.5d
+			y: 3.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "25A8800EB3134B2C"
+			linked_quest: "5281D747FAE9F2ED"
+			x: 5.0d
+			y: 3.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "10F30299CF635B4D"
+			linked_quest: "33376FC64D560177"
+			x: 7.5d
+			y: 3.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "41085267DBABB353"
+			linked_quest: "3F9D82B68D9C1A45"
+			x: 10.0d
+			y: 3.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "60146143FCCE79AE"
+			linked_quest: "1D38BE73B57A8374"
+			x: 12.5d
+			y: 3.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "3E9E1ED526FFE946"
+			linked_quest: "1504ECC47182EC53"
+			x: 15.0d
+			y: 3.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2B605CCE3E8774E7"
+			linked_quest: "257AB164D8AAF98E"
+			x: 17.5d
+			y: 3.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "26848BF2E0686D21"
+			icon: { id: "malum:encyclopedia_arcana" }
+			x: 0.0d
+			y: 0.0d
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "malum:encyclopedia_arcana", count: 1 }
+					count: 1
+					id: "26EE79F95E23C222"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 25, id: "450549DC761542F2" }
+				{
+					type: "item"
+					item: { id: "malum:raw_soulstone", count: 1 }
+					count: 8
+					id: "5A773836A05C4709"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:torch", count: 1 }
+					count: 16
+					id: "6E50D2A09F60FC24"
+				}
+			]
+			dependencies: [ "27A888C397DF9193" ]
+		}
+		{
+			id: "157108DEAEE0E00B"
+			icon: { id: "malum:refined_soulstone" }
+			x: 2.5d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "malum:refined_soulstone", count: 1 }
+					count: 4
+					id: "259BE5EA18C6F055"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 35, id: "30DFFB5CEB7CD2E5" }
+				{
+					type: "item"
+					item: { id: "malum:raw_brilliance", count: 1 }
+					count: 6
+					id: "7FF353A83ECA4BE2"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:iron_ingot", count: 1 }
+					count: 6
+					id: "4F24D45FE3A91FF6"
+				}
+			]
+			dependencies: [ "26848BF2E0686D21" ]
+		}
+		{
+			id: "1A3042B80AC1F4AA"
+			icon: { id: "malum:crude_scythe" }
+			x: 5.0d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "malum:crude_scythe", count: 1 }
+					count: 1
+					id: "39F2A664705FF089"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 50, id: "1DE3D2AB50687B7A" }
+				{
+					type: "item"
+					item: { id: "malum:arcane_spirit", count: 1 }
+					count: 6
+					id: "61B1A5253BC5FEF1"
+				}
+				{
+					type: "item"
+					item: { id: "malum:sacred_spirit", count: 1 }
+					count: 6
+					id: "6D6D860AB4CA3722"
+				}
+				{
+					type: "item"
+					item: { id: "malum:wicked_spirit", count: 1 }
+					count: 6
+					id: "65881E778586E523"
+				}
+			]
+			dependencies: [ "157108DEAEE0E00B" ]
+		}
+		{
+			id: "1E3BDE9CBCC6BD3B"
+			icon: { id: "malum:spirit_altar" }
+			x: 7.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "malum:spirit_altar", count: 1 }
+					count: 1
+					id: "41B3FFE0E54673F1"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 75, id: "65C63C81B0EC7986" }
+				{
+					type: "item"
+					item: { id: "malum:runewood_item_pedestal", count: 1 }
+					count: 4
+					id: "5E04A68C6F4FF2A0"
+				}
+				{
+					type: "item"
+					item: { id: "malum:hex_ash", count: 1 }
+					count: 4
+					id: "54654191427D03E2"
+				}
+			]
+			dependencies: [ "1A3042B80AC1F4AA" ]
+		}
+		{
+			id: "13C6E89BA32498EF"
+			icon: { id: "malum:spirit_jar" }
+			x: 10.0d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "malum:spirit_jar", count: 1 }
+					count: 4
+					id: "728C16477C426D27"
+				}
+				{
+					type: "item"
+					item: { id: "malum:runewood_sapling", count: 1 }
+					count: 1
+					id: "7FC866AA7CA7CC9F"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 65, id: "1C68425C1A245A82" }
+				{
+					type: "item"
+					item: { id: "malum:soulwoven_pouch", count: 1 }
+					count: 1
+					id: "71AE01D992167767"
+				}
+				{
+					type: "item"
+					item: { id: "malum:runewood_planks", count: 1 }
+					count: 16
+					id: "185D26C737C73888"
+				}
+			]
+			dependencies: [ "1E3BDE9CBCC6BD3B" ]
+		}
+		{
+			id: "23979E650A225D47"
+			icon: { id: "malum:hallowed_gold_ingot" }
+			x: 12.5d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "malum:hallowed_gold_ingot", count: 1 }
+					count: 4
+					id: "62620A98CD8D0663"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 95, id: "786D8BA1D4ED2044" }
+				{
+					type: "item"
+					item: { id: "malum:hallowed_gold_ingot", count: 1 }
+					count: 4
+					id: "1E497E9A739D8ADA"
+				}
+				{
+					type: "item"
+					item: { id: "malum:arcane_spirit", count: 1 }
+					count: 8
+					id: "50F0A2E86579B79A"
+				}
+			]
+			dependencies: [ "13C6E89BA32498EF" ]
+		}
+		{
+			id: "52380987580F0077"
+			icon: { id: "malum:soul_stained_steel_ingot" }
+			x: 15.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "malum:soul_stained_steel_ingot", count: 1 }
+					count: 4
+					id: "3D9BE36AA578C49F"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 130, id: "14821705344E2D93" }
+				{
+					type: "item"
+					item: { id: "malum:soul_stained_steel_plating", count: 1 }
+					count: 4
+					id: "39784405060391E7"
+				}
+				{
+					type: "item"
+					item: { id: "malum:wicked_spirit", count: 1 }
+					count: 8
+					id: "6C3584770D2E89D3"
+				}
+			]
+			dependencies: [ "23979E650A225D47" ]
+		}
+		{
+			id: "5BA9372CB45D4A77"
+			icon: { id: "malum:runic_workbench" }
+			x: 17.5d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "malum:soulwood_sapling", count: 1 }
+					count: 1
+					id: "5F281546875DCA7C"
+				}
+				{
+					type: "item"
+					item: { id: "malum:runic_workbench", count: 1 }
+					count: 1
+					id: "77F38C749A4BD977"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 150, id: "4C57F7FFFBAA3940" }
+				{
+					type: "item"
+					item: { id: "malum:tainted_rock", count: 1 }
+					count: 16
+					id: "4FAEFEF500EDBF92"
+				}
+				{
+					type: "item"
+					item: { id: "malum:twisted_rock", count: 1 }
+					count: 16
+					id: "22D1938CF2549F95"
+				}
+			]
+			dependencies: [ "52380987580F0077" ]
+		}
+		{
+			id: "64DEF3720BAF1806"
+			icon: { id: "malum:spirit_crucible" }
+			x: 20.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "malum:spirit_crucible", count: 1 }
+					count: 1
+					id: "5207808F3042E5FF"
+				}
+				{
+					type: "item"
+					item: { id: "malum:alchemical_impetus", count: 1 }
+					count: 1
+					id: "1887B952E95125D4"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 190, id: "24CE5897B06EDA4A" }
+				{
+					type: "item"
+					item: { id: "malum:spirit_catalyzer", count: 1 }
+					count: 1
+					id: "46ADF599D9F91D11"
+				}
+				{
+					type: "item"
+					item: { id: "malum:alchemical_calx", count: 1 }
+					count: 8
+					id: "1F885E76EA6E9235"
+				}
+			]
+			dependencies: [ "5BA9372CB45D4A77" ]
+		}
+		{
+			id: "4FCBF4CDAF10B3F7"
+			icon: { id: "malum:void_salts" }
+			x: 22.5d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "malum:void_salts", count: 1 }
+					count: 4
+					id: "5DBAB5F89C7DB38C"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 240, id: "5C76C115FAA19C39" }
+				{
+					type: "item"
+					item: { id: "malum:void_salts", count: 1 }
+					count: 4
+					id: "4EEA30DA3D61089D"
+				}
+				{
+					type: "item"
+					item: { id: "malum:null_slate", count: 1 }
+					count: 8
+					id: "735F7B1D53E6C08C"
+				}
+			]
+			dependencies: [ "64DEF3720BAF1806" ]
+		}
+		{
+			id: "7EAEF2422B506FA9"
+			icon: { id: "malum:malignant_lead" }
+			x: 25.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "malum:mnemonic_fragment", count: 1 }
+					count: 2
+					id: "1CC351AED7660476"
+				}
+				{
+					type: "item"
+					item: { id: "malum:malignant_lead", count: 1 }
+					count: 2
+					id: "143AA29B1AF2ADEF"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 290, id: "5010FFDD6C7A6151" }
+				{
+					type: "item"
+					item: { id: "malum:umbral_spirit", count: 1 }
+					count: 4
+					id: "23DF04C39BFF9857"
+				}
+				{
+					type: "item"
+					item: { id: "malum:eldritch_spirit", count: 1 }
+					count: 4
+					id: "4816A25139036223"
+				}
+			]
+			dependencies: [ "4FCBF4CDAF10B3F7" ]
+		}
+		{
+			id: "2092BDD17017B5B9"
+			icon: { id: "malum:malignant_pewter_ingot" }
+			x: 27.5d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "malum:malignant_pewter_ingot", count: 1 }
+					count: 2
+					id: "27B79F41E25670B3"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 450, id: "7E808E08A072DFCE" }
+				{
+					type: "item"
+					item: { id: "malum:malignant_pewter_plating", count: 1 }
+					count: 4
+					id: "6CABB50DD28FE3B2"
+				}
+				{
+					type: "item"
+					item: { id: "malum:void_salts", count: 1 }
+					count: 8
+					id: "6395A0B34FEF5492"
+				}
+			]
+			dependencies: [ "7EAEF2422B506FA9" ]
+		}
+		{
+			id: "2155A0FC3135758B"
+			icon: { id: "malum:runewood_totem_base" }
+			x: 7.5d
+			y: -2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "malum:runewood_totem_base", count: 1 }
+					count: 1
+					id: "1DB7D102EFB08957"
+				}
+				{
+					type: "item"
+					item: { id: "malum:totemic_staff", count: 1 }
+					count: 1
+					id: "4F10209B60633E0A"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 75, id: "5EA16486AC0AE90F" }
+				{
+					type: "item"
+					item: { id: "malum:sacred_spirit", count: 1 }
+					count: 8
+					id: "25E4275A49C3F775"
+				}
+				{
+					type: "item"
+					item: { id: "malum:earthen_spirit", count: 1 }
+					count: 8
+					id: "5C9A9B9036FE92DA"
+				}
+			]
+			dependencies: [ "1E3BDE9CBCC6BD3B" ]
+		}
+		{
+			id: "14CCC9A9B90DD5DE"
+			icon: { id: "malum:repair_pylon" }
+			x: 10.0d
+			y: -2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "malum:repair_pylon", count: 1 }
+					count: 1
+					id: "75814F61AEBB1E08"
+				}
+				{
+					type: "item"
+					item: { id: "malum:arcana_pylon", count: 1 }
+					count: 1
+					id: "38105EDFA4A3607A"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 90, id: "1F83177E22FC6E64" }
+				{
+					type: "item"
+					item: { id: "malum:alchemical_calx", count: 1 }
+					count: 8
+					id: "793D0793AE1584F9"
+				}
+				{
+					type: "item"
+					item: { id: "malum:arcane_charcoal", count: 1 }
+					count: 8
+					id: "5FEF051773CD5BC0"
+				}
+			]
+			dependencies: [ "13C6E89BA32498EF" ]
+		}
+		{
+			id: "7FEDE5D6DEE21E02"
+			icon: { id: "malum:gilded_ring" }
+			x: 12.5d
+			y: -2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "malum:gilded_ring", count: 1 }
+					count: 1
+					id: "2351D718EF5B35B3"
+				}
+				{
+					type: "item"
+					item: { id: "malum:gilded_belt", count: 1 }
+					count: 1
+					id: "12236D16EDE08E87"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 95, id: "51106F075FF39002" }
+				{
+					type: "item"
+					item: { id: "malum:ring_of_esoteric_spoils", count: 1 }
+					count: 1
+					id: "2F058D153F5E14E1"
+				}
+				{
+					type: "item"
+					item: { id: "malum:hallowed_gold_nugget", count: 1 }
+					count: 12
+					id: "289B4183E2862BEA"
+				}
+			]
+			dependencies: [ "23979E650A225D47" ]
+		}
+		{
+			id: "1BF1CFDD0A559AC4"
+			icon: { id: "malum:soul_stained_steel_scythe" }
+			x: 15.0d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "malum:soul_stained_steel_scythe", count: 1 }
+					count: 1
+					id: "3FF318954474FE38"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 135, id: "7A1A649251D67B5A" }
+				{
+					type: "item"
+					item: { id: "malum:arcane_spirit", count: 1 }
+					count: 8
+					id: "19D0F164B6A566E7"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 8
+					id: "56B96AC64283C32D"
+				}
+			]
+			dependencies: [ "52380987580F0077" ]
+		}
+		{
+			id: "76D5BDA93616C58E"
+			icon: { id: "malum:runic_brooch" }
+			x: 17.5d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "malum:runic_brooch", count: 1 }
+					count: 1
+					id: "25F790C71771D260"
+				}
+				{
+					type: "item"
+					item: { id: "malum:rune_of_vitality", count: 1 }
+					count: 1
+					id: "372B283B9F1DD0FE"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 150, id: "67C39862099E242A" }
+				{
+					type: "item"
+					item: { id: "malum:rune_of_protection", count: 1 }
+					count: 1
+					id: "2CE796F07A17A09C"
+				}
+				{
+					type: "item"
+					item: { id: "malum:rune_of_dexterity", count: 1 }
+					count: 1
+					id: "25B55449AA31020B"
+				}
+			]
+			dependencies: [ "5BA9372CB45D4A77" ]
+		}
+		{
+			id: "15F95454B70970FF"
+			icon: { id: "malum:tyrving" }
+			x: 20.0d
+			y: -2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "malum:tyrving", count: 1 }
+					count: 1
+					id: "20A06DEE7F7DBE34"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 210, id: "577453720CB744F6" }
+				{
+					type: "item"
+					item: { id: "malum:wicked_spirit", count: 1 }
+					count: 12
+					id: "79989513D19FE200"
+				}
+				{
+					type: "item"
+					item: { id: "malum:infernal_spirit", count: 1 }
+					count: 8
+					id: "6D2624EC18949A16"
+				}
+			]
+			dependencies: [ "64DEF3720BAF1806" ]
+		}
+		{
+			id: "6F3219A135330DC9"
+			icon: { id: "malum:weight_of_worlds" }
+			x: 22.5d
+			y: -2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "malum:weight_of_worlds", count: 1 }
+					count: 1
+					id: "2CD303A16C1D4FFD"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 250, id: "31B08FD2C00C5EED" }
+				{
+					type: "item"
+					item: { id: "malum:earthen_spirit", count: 1 }
+					count: 12
+					id: "240AF18D62869E0A"
+				}
+				{
+					type: "item"
+					item: { id: "malum:soul_stained_steel_ingot", count: 1 }
+					count: 4
+					id: "5A54378F4806983A"
+				}
+			]
+			dependencies: [ "15F95454B70970FF" ]
+		}
+		{
+			id: "77BB036B8079647A"
+			icon: { id: "malum:mnemonic_hex_staff" }
+			x: 25.0d
+			y: -2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "malum:mnemonic_hex_staff", count: 1 }
+					count: 1
+					id: "6F4AEA7ED6C464B1"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 300, id: "5905099DC8C1C19E" }
+				{
+					type: "item"
+					item: { id: "malum:mnemonic_fragment", count: 1 }
+					count: 4
+					id: "386CAFA86ABE3511"
+				}
+				{
+					type: "item"
+					item: { id: "malum:void_salts", count: 1 }
+					count: 4
+					id: "259B1463B78D6150"
+				}
+			]
+			dependencies: [ "7EAEF2422B506FA9" ]
+		}
+		{
+			id: "227D94DA5EEACA80"
+			icon: { id: "malum:malignant_stronghold_chestplate" }
+			x: 27.5d
+			y: -2.5d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "malum:malignant_stronghold_chestplate", count: 1 }
+					count: 1
+					id: "40F8A38D49427C5E"
+				}
+				{
+					type: "item"
+					item: { id: "malum:malignant_stronghold_helmet", count: 1 }
+					count: 1
+					id: "124F97C70BB37F1B"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 420, id: "1B3F2E8A854AF4A9" }
+				{
+					type: "item"
+					item: { id: "malum:malignant_stronghold_leggings", count: 1 }
+					count: 1
+					id: "557F35AA2E1022E6"
+				}
+				{
+					type: "item"
+					item: { id: "malum:malignant_stronghold_boots", count: 1 }
+					count: 1
+					id: "662C6CF5F9A17AC0"
+				}
+			]
+			dependencies: [ "2092BDD17017B5B9" ]
+		}
+		{
+			id: "46F7D9BC40802E2E"
+			icon: { id: "malum:soulwood_totem_base" }
+			x: 7.5d
+			y: -5.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "malum:soulwood_totem_base", count: 1 }
+					count: 1
+					id: "73057635E44EDA27"
+				}
+				{
+					type: "item"
+					item: { id: "malum:rite_anchor", count: 1 }
+					count: 1
+					id: "52718B05C23CBA3F"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 140, id: "63120FAAD760F7B6" }
+				{
+					type: "item"
+					item: { id: "malum:soulwood_planks", count: 1 }
+					count: 16
+					id: "6D386894B45B969F"
+				}
+				{
+					type: "item"
+					item: { id: "malum:cursed_sap", count: 1 }
+					count: 4
+					id: "5353F5E453E998F1"
+				}
+			]
+			dependencies: [ "2155A0FC3135758B" ]
+		}
+		{
+			id: "1235841A904118B0"
+			icon: { id: "malum:necklace_of_the_mystic_mirror" }
+			x: 12.5d
+			y: -5.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "malum:ornate_necklace", count: 1 }
+					count: 1
+					id: "3F1B30D74B4C54CB"
+				}
+				{
+					type: "item"
+					item: { id: "malum:necklace_of_the_mystic_mirror", count: 1 }
+					count: 1
+					id: "7A15B4546F79D62C"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 145, id: "6F1E79CCE87F9E09" }
+				{
+					type: "item"
+					item: { id: "malum:necklace_of_blissful_harmony", count: 1 }
+					count: 1
+					id: "1A8CA20532DBD336"
+				}
+				{
+					type: "item"
+					item: { id: "malum:astral_weave", count: 1 }
+					count: 4
+					id: "2295E4FEDA151BDB"
+				}
+			]
+			dependencies: [ "7FEDE5D6DEE21E02" ]
+		}
+		{
+			id: "54B79411DA1AF5B3"
+			icon: { id: "malum:soul_stained_steel_chestplate" }
+			x: 15.0d
+			y: -5.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "malum:soul_stained_steel_chestplate", count: 1 }
+					count: 1
+					id: "26725833FDE8A14C"
+				}
+				{
+					type: "item"
+					item: { id: "malum:soul_stained_steel_helmet", count: 1 }
+					count: 1
+					id: "24469269B33D6B80"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 165, id: "37BE15ADB602EB4E" }
+				{
+					type: "item"
+					item: { id: "malum:soul_stained_steel_leggings", count: 1 }
+					count: 1
+					id: "526E282E36126CC0"
+				}
+				{
+					type: "item"
+					item: { id: "malum:soul_stained_steel_boots", count: 1 }
+					count: 1
+					id: "2685906AF8DC659F"
+				}
+			]
+			dependencies: [ "1BF1CFDD0A559AC4" ]
+		}
+		{
+			id: "18A668C531A765E3"
+			icon: { id: "malum:ring_of_arcane_prowess" }
+			x: 17.5d
+			y: -5.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "malum:ring_of_arcane_prowess", count: 1 }
+					count: 1
+					id: "5ACC90DAF1102E10"
+				}
+				{
+					type: "item"
+					item: { id: "malum:resonance_tuner", count: 1 }
+					count: 1
+					id: "170F8CFC610A8761"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 185, id: "4203DF1A0941D610" }
+				{
+					type: "item"
+					item: { id: "malum:ring_of_echoing_arcana", count: 1 }
+					count: 1
+					id: "29DD9EC0CF806BCF"
+				}
+				{
+					type: "item"
+					item: { id: "malum:astral_weave", count: 1 }
+					count: 6
+					id: "169D18050137D003"
+				}
+			]
+			dependencies: [ "76D5BDA93616C58E" ]
+		}
+		{
+			id: "46D438C8F52A3318"
+			icon: { id: "malum:belt_of_the_magebane" }
+			x: 20.0d
+			y: -5.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "malum:belt_of_the_magebane", count: 1 }
+					count: 1
+					id: "45DDEF204DB93D7E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 220, id: "541607BED5A1CE29" }
+				{
+					type: "item"
+					item: { id: "malum:belt_of_the_prospector", count: 1 }
+					count: 1
+					id: "10F9EDAA0068A69D"
+				}
+				{
+					type: "item"
+					item: { id: "malum:refined_brilliance", count: 1 }
+					count: 8
+					id: "27A998A1E9F70BF0"
+				}
+			]
+			dependencies: [ "18A668C531A765E3" ]
+		}
+	]
+}

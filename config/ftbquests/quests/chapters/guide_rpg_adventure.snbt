@@ -6,13 +6,58 @@
 	autofocus_id: "53D9D96789B8FE13"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 3
+	order_index: 98
 	quest_links: [
 		{
 			id: "3B9D02CCC96CA54B"
 			linked_quest: "27A888C397DF9193"
 			x: -3.0d
 			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "10DCC82F7319D6FA"
+			linked_quest: "1B3F677DCE7C2931"
+			x: 0.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "29589775A2E1E5FF"
+			linked_quest: "48F52F8D397824CC"
+			x: 2.5d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "1692C786E2E75497"
+			linked_quest: "46295F626DE7F8F5"
+			x: 5.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "434C6179A3A3B9D2"
+			linked_quest: "283BECD3195AA87C"
+			x: 7.5d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "16F728C451EB9C4F"
+			linked_quest: "627E068B1DCB891F"
+			x: 10.0d
+			y: 8.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -931,8 +976,8 @@
 			tasks: [
 				{
 					type: "item"
-					item: { id: "wildernature:deer_trophy", count: 1 }
-					count: 1
+					item: { id: "naturalist:antler", count: 1 }
+					count: 4
 					id: "1455FC11E91F69AA"
 				}
 			]
@@ -940,15 +985,21 @@
 				{ type: "xp", xp: 185, id: "7469BEDBF9EADD8F" }
 				{
 					type: "item"
-					item: { id: "wildernature:bison_trophy", count: 1 }
+					item: { id: "wildernature:deer_trophy", count: 1 }
 					count: 1
 					id: "487C45328DCCCA7B"
 				}
 				{
 					type: "item"
-					item: { id: "wildernature:swift_fox_trophy", count: 1 }
+					item: { id: "wildernature:bison_trophy", count: 1 }
 					count: 1
 					id: "1802465ED3BB88F4"
+				}
+				{
+					type: "item"
+					item: { id: "wildernature:swift_fox_trophy", count: 1 }
+					count: 1
+					id: "49D5A7EBAF1CE496"
 				}
 			]
 			dependencies: [ "52EED22CB6D87C3E" ]

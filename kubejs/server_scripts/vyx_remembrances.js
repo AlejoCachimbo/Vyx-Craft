@@ -132,7 +132,7 @@ ServerEvents.recipes(event => {
   // 13. Cataclysm Boss Remembrances -> Godforged Pearls & Endgame Fusion Accelerators
   event.shapeless('2x apotheosis:godforged_pearl', [
     'cataclysm:ignitium_ingot',
-    'stellaris:heavy_metal_ingot',
+    '#c:ingots/desh',
     'apotheosis:gem_dust',
     'minecraft:ender_pearl',
   ]).id('vyx:remembrance_ignis_godforged')
@@ -156,4 +156,30 @@ ServerEvents.recipes(event => {
     B: 'minecraft:bookshelf',
     W: 'deeperdarker:warden_carapace',
   }).id('vyx:remembrance_warden_sculkshelf')
+
+  // 15. DivineRPG Twilight Hearts -> Prestige Draconium & Celestial Accelerators
+  event.shapeless('6x draconicevolution:draconium_ingot', [
+    'divinerpg:mortum_heart',
+    'divinerpg:skythern_gem',
+    'minecraft:netherite_ingot',
+  ]).id('vyx:remembrance_divinerpg_mortum_draconium')
+
+  event.shapeless('astralsorcery:celestial_crystal', [
+    'divinerpg:eden_heart',
+    'astralsorcery:starmetal_ingot',
+    'astralsorcery:resonating_gem',
+  ]).id('vyx:remembrance_divinerpg_eden_celestial')
+
+  // 16. Goety Apostle & Ender Keeper Remembrances -> Dark & Arcane Prestige Packs
+  event.shapeless('4x occultism:marid_essence', [
+    'goety:forbidden_fragment',
+    'occultism:afrit_essence',
+    'tombstone:impregnated_diamond',
+  ]).id('vyx:remembrance_goety_apostle_marid')
+
+  event.shapeless('3x enderio:octadic_capacitor', [
+    'goety:void_echo',
+    'enderio:double_layer_capacitor',
+    'enderio:end_steel_ingot',
+  ]).id('vyx:remembrance_goety_keeper_octadic')
 })

@@ -19,13 +19,13 @@
 
 [Animals]
 	#Make animals fight back or be scared by players. Use the entity type tag enhancedai:animal/scared_attack/can_be_neutral, enhancedai:animal/scared_attack/can_be_hostile, and enhancedai:animal/scared_attack/can_be_scared_by_players to add/remove animals.
-	"Enable Animal scared attack" = true
+	"Enable Animal scared attack" = false
 	#Make animals panic when one is attacked. Only entity types in `enhancedai:animal/can_panic` tag will be affected by this feature.
 	"Enable Animals panic" = true
 	#Makes bees less prone to wander away from their hive and get lost.
 	"Enable Bee hive navigation" = true
 	#Makes animals not tempted by food. Use the entity type tag enhancedai:animal/can_ignore_food_temptation to change animals. Please note that re-adding the tempt goal to the mob can't be done at runtime by updating the data with the /enhancedai command.
-	"Enable Not tempted animals" = true
+	"Enable Not tempted animals" = false
 	#Tamed horses, donkeys, mules and similar don't wander too far away from where the player dismounted them. Only entity types in `enhancedai:animal/stay_near_dismount` tag are affected by this feature.
 	"Enable Stay near dismount" = true
 
@@ -205,7 +205,7 @@
 	#Creepers will ignite when they take explosion damage. Only entity types in the enhancedai:creeper/tnt_like tag will be affected by this feature.
 	"Enable Tnt like creepers" = true
 	#Creepers can ignite and throw themselves at players. Only entity types in the enhancedai:creeper/can_launch tag will be affected by this feature.
-	"Enable Creeper launch" = true
+	"Enable Creeper launch" = false
 	#Various changes to Creepers exploding. Ignoring Walls, Walking Fuse and smarter exploding based off explosion size. Only creepers in the enhancedai:creeper/change_swell entity type tag are affected by this feature.
 	"Enable Creeper swell" = true
 
@@ -1054,7 +1054,7 @@
 		#Controls how directly a player must look at an enderman to anger it. Vanilla is 0.025. Higher values make endermen easier to anger (wider cone).
 		# Default: 0.07
 		# Range: 0.0 ~ 1.0
-		"Look anger cone" = 0.07
+		"Look anger cone" = 0.03
 
 [Ghast]
 	#Various changes to ghast shooting. Only ghast in enhancedai:ghast/change_shoot entity type tag are affected by this feature.
@@ -1065,7 +1065,7 @@
 		#Chance for a Ghast to try and shoot the target even if can't see it. If enabled and the Ghast can't see the target, he will shoot 4 times as fast to breach.
 		# Default: 0.3
 		# Range: 0.0 ~ 1.0
-		"Shoot when not seen chance" = 0.3
+		"Shoot when not seen chance" = 0.0
 
 		#How many ticks pass between shooting fireballs. Vanilla is 40
 		[Ghast."Ghast shooting"."Attack cooldown"]
@@ -1126,7 +1126,7 @@
 	#Phantoms grab the entities they hit and carry them in the air until the grabbed entity hits them back. Only phantoms in the enhancedai:phantom/grab_targets entity type tag are affected by this feature.
 	"Enable Grabbing phantoms" = false
 	#Phantoms fly through blocks like Vexes. Only phantoms in the enhancedai:phantom/phasing entity type tag are affected by this feature.
-	"Enable Phasing phantoms" = true
+	"Enable Phasing phantoms" = false
 
 	#Phantoms grab the entities they hit and carry them in the air until the grabbed entity hits them back. Only phantoms in the enhancedai:phantom/grab_targets entity type tag are affected by this feature.
 	[Phantoms."Grabbing phantoms"]

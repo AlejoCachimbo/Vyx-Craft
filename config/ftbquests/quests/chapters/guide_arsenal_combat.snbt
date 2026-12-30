@@ -6,13 +6,85 @@
 	autofocus_id: "51737374F936F86E"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 4
+	order_index: 99
 	quest_links: [
 		{
 			id: "6A7054D92F84A0DF"
 			linked_quest: "27A888C397DF9193"
 			x: -3.0d
 			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "3AC4C0EA94BD515D"
+			linked_quest: "6D701373AE28C265"
+			x: 0.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "19F832C46ED18FC6"
+			linked_quest: "193FDFBF94161579"
+			x: 2.5d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "7F2013DBE068C375"
+			linked_quest: "17E9C0E9EA682562"
+			x: 5.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "78269B910C365101"
+			linked_quest: "5737F2D6244ADF11"
+			x: 7.5d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "402FF9D5D2534B00"
+			linked_quest: "6F452E6A6BFC526B"
+			x: 10.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "613A93F3AAE11F38"
+			linked_quest: "33376FC64D560177"
+			x: 12.5d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "10A660F31ECD6FC5"
+			linked_quest: "5DFAED126FE382A5"
+			x: 15.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "138BE22CE0D1A9AF"
+			linked_quest: "283BECD3195AA87C"
+			x: 17.5d
+			y: 8.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -370,8 +442,8 @@
 				}
 				{
 					type: "item"
-					item: { id: "cataclysm:witherite_ingot", count: 1 }
-					count: 2
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 4
 					id: "1DB1BFBCBC3C906B"
 				}
 			]
@@ -896,8 +968,8 @@
 				}
 				{
 					type: "item"
-					item: { id: "minecraft:spyglass", count: 1 }
-					count: 1
+					item: { id: "minecraft:iron_ingot", count: 1 }
+					count: 6
 					id: "7235FA23289554AE"
 				}
 			]
@@ -966,8 +1038,8 @@
 				}
 				{
 					type: "item"
-					item: { id: "silentgear:guide_book", count: 1 }
-					count: 1
+					item: { id: "silentgear:blueprint_paper", count: 1 }
+					count: 8
 					id: "271420F2E2601040"
 				}
 			]

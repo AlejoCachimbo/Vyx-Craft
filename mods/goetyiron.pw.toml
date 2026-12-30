@@ -1,0 +1,13 @@
+name = "Goety Iron"
+filename = "GoetyIron-1.21.1-NeoForge-3.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/tZpynDu5/versions/YUuTHEgg/GoetyIron-1.21.1-NeoForge-3.2.jar"
+hash-format = "sha512"
+hash = "b3f36438b0b547a41133c43cde312832b630a4f9b0bb455c112683b8ca67d7515603f57b8682b43a640c20472e7edbb5cb222eaf8f8382463b26d939a18e9b1f"
+
+[update]
+[update.modrinth]
+mod-id = "tZpynDu5"
+version = "YUuTHEgg"

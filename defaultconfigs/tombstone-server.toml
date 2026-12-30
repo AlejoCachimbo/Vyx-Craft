@@ -16,3 +16,6 @@
 	# 10% chance on every death to receive an Enchanted Grave's Key
 	chance_enchanted_grave_key = 10
 
+[allowedMagicItems]
+	# The Book of Recycling gave back more than an item cost when it has several recipes
+	allow_book_of_recycling = false

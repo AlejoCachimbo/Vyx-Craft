@@ -6,13 +6,58 @@
 	autofocus_id: "4A8D4E6EC14FD71F"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 5
+	order_index: 94
 	quest_links: [
 		{
 			id: "7FB606D860E95837"
 			linked_quest: "27A888C397DF9193"
 			x: -3.0d
 			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "3F67C9B726F9653C"
+			linked_quest: "193FDFBF94161579"
+			x: 0.0d
+			y: 9.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "44BD8602C81DB0C1"
+			linked_quest: "5281D747FAE9F2ED"
+			x: 2.5d
+			y: 9.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "6C55478CECDF79EA"
+			linked_quest: "5DFAED126FE382A5"
+			x: 5.0d
+			y: 9.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "4D03DE001582E2A6"
+			linked_quest: "283BECD3195AA87C"
+			x: 7.5d
+			y: 9.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "63BF9CE64E7B8E2F"
+			linked_quest: "36159BF5FAF4BD6A"
+			x: 10.0d
+			y: 9.5d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -368,6 +413,70 @@
 				}
 			]
 			dependencies: [ "6F16F0FB8A7F32FA" ]
+		}
+		{
+			id: "20158A3DACE4AC79"
+			icon: { id: "minecraft:campfire" }
+			x: 6.0d
+			y: 6.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "farmersdelight:beef_stew", count: 1 }
+					count: 1
+					id: "1DBB9904D9650F11"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 40, id: "1E9C266157D82B70" }
+				{
+					type: "item"
+					item: { id: "farmersdelight:ham", count: 1 }
+					count: 2
+					id: "2213CB1BD8F9BE48"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:campfire", count: 1 }
+					count: 1
+					id: "4AC975C810D371BE"
+				}
+			]
+			dependencies: [ "4A8D4E6EC14FD71F" ]
+		}
+		{
+			id: "1768C9CB54A06230"
+			icon: { id: "waystones:waystone" }
+			x: 8.5d
+			y: 6.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "waystones:warp_dust", count: 1 }
+					count: 2
+					id: "5AE4221F370A27FC"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 40, id: "28F684723F7C5B50" }
+				{
+					type: "item"
+					item: { id: "waystones:warp_dust", count: 1 }
+					count: 2
+					id: "331C8CB8D2FB1F25"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:torch", count: 1 }
+					count: 32
+					id: "7F53D7CE6B6AA33F"
+				}
+			]
+			dependencies: [ "4A8D4E6EC14FD71F" ]
 		}
 		{
 			id: "5A2B9296F83ED3A5"

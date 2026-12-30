@@ -1,0 +1,704 @@
+{
+	id: "5828F9547DF6B3F3"
+	filename: "guide_path_ranger"
+	group: "45C1C32D4B230AF5"
+	icon: { id: "vyx:emblem_ranger" }
+	autofocus_id: "283BECD3195AA87C"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 28
+	quest_links: [
+		{
+			id: "34113B922136386E"
+			linked_quest: "27A888C397DF9193"
+			x: -3.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "558C54E097EB20EC"
+			linked_quest: "51737374F936F86E"
+			x: 0.0d
+			y: -3.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "1695B20E40612E9F"
+			linked_quest: "53D9D96789B8FE13"
+			x: 0.0d
+			y: 3.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "29D8C5C69B2A435F"
+			linked_quest: "5BA2BB9A3FD1B776"
+			x: 3.0d
+			y: -6.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "41DDEC651DD7E18F"
+			linked_quest: "3A8D91C03D7C2A94"
+			x: 3.0d
+			y: 6.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "5E91B8C38B337765"
+			linked_quest: "39B74C8881B1E51C"
+			x: 6.0d
+			y: -6.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "1D4415429FAF8B1A"
+			linked_quest: "158D27A383F584E7"
+			x: 6.0d
+			y: 6.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "6C8AD97239B3903D"
+			linked_quest: "5DFAED126FE382A5"
+			x: 9.0d
+			y: -6.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "10E85B84113108E8"
+			linked_quest: "4A8D4E6EC14FD71F"
+			x: 12.0d
+			y: -6.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "7C62C7D61F8617F7"
+			linked_quest: "5737F2D6244ADF11"
+			x: 0.0d
+			y: 9.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "283BECD3195AA87C"
+			icon: { id: "naturalist:knapsack" }
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "naturalist:knapsack", count: 1 }
+					count: 1
+					id: "157817024C209D08"
+				}
+				{
+					type: "item"
+					item: { id: "wildernature:bounty_board", count: 1 }
+					count: 1
+					id: "1BFABDDAC65784FD"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 35, id: "6714E4615D1F32F8" }
+				{
+					type: "item"
+					item: { id: "naturalist:capture_net", count: 1 }
+					count: 1
+					id: "5E1DDDCCCF962A23"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:arrow", count: 1 }
+					count: 24
+					id: "2B52F0E0D91C1869"
+				}
+			]
+			dependencies: [ "27A888C397DF9193" ]
+		}
+		{
+			id: "155877B1A76AAD53"
+			icon: { id: "spartan_weaponry_unofficial:longbow_iron_strengthened" }
+			x: 3.0d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "spartan_weaponry_unofficial:longbow_iron_strengthened"
+						count: 1
+					}
+					count: 1
+					id: "4642ED06DD35F86A"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 65, id: "1A9F157E4BD5D595" }
+				{
+					type: "item"
+					item: { id: "spartan_weaponry_unofficial:copper_arrow", count: 1 }
+					count: 16
+					id: "2CAAE39513DB6908"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:string", count: 1 }
+					count: 8
+					id: "7DE52326EB9FA74B"
+				}
+			]
+			dependencies: [ "283BECD3195AA87C" ]
+		}
+		{
+			id: "49386F0DD11E3E3D"
+			icon: { id: "spartan_weaponry_unofficial:javelin_iron" }
+			x: 3.0d
+			y: -3.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "spartan_weaponry_unofficial:javelin_iron", count: 1 }
+					count: 1
+					id: "194641B7E4755582"
+				}
+				{
+					type: "item"
+					item: { id: "naturalist:tooth_dagger", count: 1 }
+					count: 1
+					id: "544C0DD4930C0683"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 60, id: "3475DBD90A86D315" }
+				{
+					type: "item"
+					item: { id: "spartan_weaponry_unofficial:javelin_iron", count: 1 }
+					count: 2
+					id: "2267A0588EA936AB"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:feather", count: 1 }
+					count: 12
+					id: "4CB84378D456538E"
+				}
+			]
+			dependencies: [ "283BECD3195AA87C" ]
+		}
+		{
+			id: "6E91942573D991A6"
+			icon: { id: "farmersdelight:cooking_pot" }
+			x: 3.0d
+			y: 3.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "naturalist:venison", count: 1 }
+					count: 4
+					id: "25A5F940DBAB187B"
+				}
+				{
+					type: "item"
+					item: { id: "farmersdelight:cooking_pot", count: 1 }
+					count: 1
+					id: "6C26B5D2AB8AC4C8"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 75, id: "35260F8BF14375C2" }
+				{
+					type: "item"
+					item: { id: "farmersdelight:cooked_mutton_chops", count: 1 }
+					count: 4
+					id: "4760163B1A9D0CDF"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 6
+					id: "7AF269E68542CF31"
+				}
+			]
+			dependencies: [ "283BECD3195AA87C" ]
+		}
+		{
+			id: "26A57D0271B55A93"
+			icon: { id: "spartan_weaponry_unofficial:large_arrow_quiver" }
+			x: 6.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "spartan_weaponry_unofficial:large_arrow_quiver", count: 1 }
+					count: 1
+					id: "28ADA2451E5EF39B"
+				}
+				{
+					type: "item"
+					item: { id: "ars_nouveau:magebloom_fiber", count: 1 }
+					count: 4
+					id: "7C71BD13722A75F5"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 120, id: "43B126C9FAF021C0" }
+				{
+					type: "item"
+					item: { id: "spartan_weaponry_unofficial:diamond_arrow", count: 1 }
+					count: 16
+					id: "540B8F71B291E3FF"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:leather", count: 1 }
+					count: 8
+					id: "6D73696BB9A57AAD"
+				}
+			]
+			dependencies: [ "155877B1A76AAD53" ]
+		}
+		{
+			id: "59D57DF2123738D4"
+			icon: {
+				id: "spartan_weaponry_unofficial:heavy_crossbow_diamond_strengthened"
+			}
+			x: 6.0d
+			y: -3.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "spartan_weaponry_unofficial:heavy_crossbow_diamond_strengthened"
+						count: 1
+					}
+					count: 1
+					id: "3F5E00A4EFE4F40A"
+				}
+				{
+					type: "item"
+					item: { id: "wildernature:diamond_ammunition", count: 1 }
+					count: 8
+					id: "200410EE790B1DEB"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 130, id: "17ED650C4BCACDF4" }
+				{
+					type: "item"
+					item: { id: "spartan_weaponry_unofficial:diamond_bolt", count: 1 }
+					count: 16
+					id: "1B5A47C40CB42888"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:iron_ingot", count: 1 }
+					count: 6
+					id: "74800C194DDA2DC1"
+				}
+			]
+			dependencies: [ "155877B1A76AAD53" ]
+		}
+		{
+			id: "7AC2EF6E24F003AD"
+			icon: { id: "aquamirae:salvager_suit" }
+			x: 6.0d
+			y: 3.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "aquamirae:salvager_suit", count: 1 }
+					count: 1
+					id: "2F58AB0690F40FED"
+				}
+				{
+					type: "item"
+					item: { id: "naturalist:fur", count: 1 }
+					count: 4
+					id: "62ED9ED0C8F76CE1"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 135, id: "23C844C271876F8B" }
+				{
+					type: "item"
+					item: { id: "aquamirae:cooked_spinefish", count: 1 }
+					count: 4
+					id: "71CA4459B7F60A4D"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 8
+					id: "6DCB8C471FE3B794"
+				}
+			]
+			dependencies: [ "6E91942573D991A6" ]
+		}
+		{
+			id: "11D86E71BC9EE30B"
+			icon: { id: "simplybows:upgrades/enchanted_bow_string" }
+			x: 9.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "simplybows:upgrades/enchanted_bow_string", count: 1 }
+					count: 1
+					id: "343EC913C77A2A2E"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_dust", count: 1 }
+					count: 4
+					id: "61D20525E96C9642"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 190, id: "39DA5196DCD063AE" }
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_dust", count: 1 }
+					count: 6
+					id: "14C5118BC4CE0ED6"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 12
+					id: "230DF7B7A23A8452"
+				}
+			]
+			dependencies: [ "26A57D0271B55A93" ]
+		}
+		{
+			id: "727DCD84E402CE74"
+			icon: { id: "apotheosis:reforging_table" }
+			x: 9.0d
+			y: -3.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apotheosis:reforging_table", count: 1 }
+					count: 1
+					id: "2C3E8814F21F0DDC"
+				}
+				{
+					type: "item"
+					item: { id: "farmersdelight:steak_and_potatoes", count: 1 }
+					count: 2
+					id: "16BB1A8A754D9E9C"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 175, id: "342F841A67116946" }
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_dust", count: 1 }
+					count: 6
+					id: "245472F90C518108"
+				}
+				{
+					type: "item"
+					item: { id: "spartan_weaponry_unofficial:diamond_arrow", count: 1 }
+					count: 16
+					id: "2682EDCD46A7BEC3"
+				}
+			]
+			dependencies: [ "59D57DF2123738D4" ]
+		}
+		{
+			id: "7A83ADB68A7B7F22"
+			icon: { id: "immersive_armors:prismarine_chestplate" }
+			x: 9.0d
+			y: 3.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "immersive_armors:prismarine_chestplate", count: 1 }
+					count: 1
+					id: "1C0F1C19483DB897"
+				}
+				{
+					type: "item"
+					item: { id: "aquamirae:fin", count: 1 }
+					count: 4
+					id: "5FBB8D07734CF6B4"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 180, id: "18BD61A68E726A45" }
+				{
+					type: "item"
+					item: { id: "aquamirae:sea_stew", count: 1 }
+					count: 2
+					id: "29DDBCF2F7BFA5E2"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 12
+					id: "76CFE3AAB0B43914"
+				}
+			]
+			dependencies: [ "7AC2EF6E24F003AD" ]
+		}
+		{
+			id: "5BE99F89A5C40690"
+			icon: { id: "simplybows:upgrades/reinforced_bow_frame" }
+			x: 12.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "simplybows:upgrades/reinforced_bow_frame", count: 1 }
+					count: 1
+					id: "1BB37BFBA71810D6"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 250, id: "42378A5E3E4BB7E6" }
+				{
+					type: "item"
+					item: { id: "minecraft:diamond", count: 1 }
+					count: 4
+					id: "115300CDBEEA5F40"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 16
+					id: "150FB2393D3A44C1"
+				}
+			]
+			dependencies: [ "11D86E71BC9EE30B" ]
+		}
+		{
+			id: "15A4D330BCE71613"
+			icon: {
+				id: "spartan_weaponry_unofficial:heavy_crossbow_netherite_strengthened"
+			}
+			x: 12.0d
+			y: -3.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "spartan_weaponry_unofficial:heavy_crossbow_netherite_strengthened"
+						count: 1
+					}
+					count: 1
+					id: "4A35819148C96FB9"
+				}
+				{
+					type: "item"
+					item: { id: "spartan_weaponry_unofficial:huge_bolt_quiver", count: 1 }
+					count: 1
+					id: "779BF53B22A8C6F0"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 270, id: "248E6D8F7BA582A7" }
+				{
+					type: "item"
+					item: { id: "spartan_weaponry_unofficial:netherite_bolt", count: 1 }
+					count: 16
+					id: "57C76DA4D1AC839F"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 18
+					id: "1EADA46815704579"
+				}
+			]
+			dependencies: [ "727DCD84E402CE74", "11D86E71BC9EE30B" ]
+		}
+		{
+			id: "7ECFBA2BAC56B3E6"
+			icon: { id: "simplybows:echo_bow/echo_bow" }
+			x: 12.0d
+			y: 3.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "simplybows:echo_bow/echo_bow", count: 1 }
+					count: 1
+					id: "1340BFA8A3109B36"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 265, id: "7A465C621BC1F408" }
+				{
+					type: "item"
+					item: { id: "minecraft:amethyst_shard", count: 1 }
+					count: 12
+					id: "7605E59EA31FEAB2"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 18
+					id: "754E403A1DFC20B8"
+				}
+			]
+			dependencies: [ "11D86E71BC9EE30B", "7A83ADB68A7B7F22" ]
+		}
+		{
+			id: "170361F2F334D223"
+			icon: { id: "vyx:emblem_ranger" }
+			x: 15.0d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "spartan_weaponry_unofficial:longbow_netherite_strengthened"
+						count: 1
+					}
+					count: 1
+					id: "7B523FA2997D73B8"
+				}
+				{
+					type: "item"
+					item: { id: "simplybows:upgrades/rune_etching_chaos", count: 1 }
+					count: 1
+					id: "1BDCB1DD77B8F89B"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 420, id: "1A1A2D2FB080CC65" }
+				{
+					type: "item"
+					item: { id: "vyx:emblem_ranger", count: 1 }
+					count: 1
+					id: "50DF909EFCD9BBFF"
+				}
+				{
+					type: "item"
+					item: { id: "spartan_weaponry_unofficial:netherite_arrow", count: 1 }
+					count: 32
+					id: "596CE73CC1699E05"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 24
+					id: "68E9D79ABB70D468"
+				}
+			]
+			dependencies: [ "5BE99F89A5C40690", "15A4D330BCE71613", "7ECFBA2BAC56B3E6" ]
+		}
+		{
+			id: "226D0F0EC37ADD39"
+			icon: { id: "aquamirae:abyssal_amethyst" }
+			x: 9.0d
+			y: 6.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "kill"
+					entity: "aquamirae:captain_cornelia"
+					value: 1
+					id: "2B37FA3CC7DEA3C7"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 200, id: "5FA949F06EEDE31E" }
+				{
+					type: "item"
+					item: { id: "aquamirae:fin", count: 1 }
+					count: 6
+					id: "6426E0ADA34AEBAA"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:arrow", count: 1 }
+					count: 32
+					id: "6C6BF8DADA7FE9F2"
+				}
+			]
+			dependencies: [ "7A83ADB68A7B7F22" ]
+		}
+		{
+			id: "643766482E3332F6"
+			icon: { id: "simplybows:echo_bow/echo_bow" }
+			x: 15.0d
+			y: 3.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "kill"
+					entity: "deeperdarker:stalker"
+					value: 1
+					id: "5C31E4F6C91C3771"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 300, id: "16EAA54D697E3CB1" }
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_dust", count: 1 }
+					count: 8
+					id: "113CDBA68C76B4F1"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 20
+					id: "1AFD720E9B0ABCF0"
+				}
+			]
+			dependencies: [ "7ECFBA2BAC56B3E6" ]
+		}
+	]
+}

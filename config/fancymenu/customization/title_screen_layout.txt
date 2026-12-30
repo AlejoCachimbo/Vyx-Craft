@@ -72,7 +72,7 @@ element {
 # --- Version & Mod Count Subtitle ---
 element {
   interactable = false
-  source = v0.1.2 · NeoForge 1.21.1 · 289 Mods
+  source = v0.1.3 · NeoForge 1.21.1 · 412 Mods
   source_mode = direct
   shadow = true
   scale = 0.78
@@ -182,7 +182,7 @@ element {
 # --- Right Info Card: Pack Overview Copy ---
 element {
   interactable = false
-  source = **One questbook · 1,135 quests**%n%24 chapters across 6 groups.%n%Campaign, 25 hunts & 22 mod trees.%n%%n%**How to win**%n%Defeat all 25 Hunt Board bosses%n%and the Chaos Guardian.%n%%n%**Playing with friends**%n%Share progress with FTB Teams.%n%Each player claims their own rewards.%n%%n%**Java 21 · 6–10 GB RAM (G1GC)**%n%Eclipse Shader (**K**) · DH **128** chunks.
+  source = **One questbook · 2,718 quests**%n%5 main paths, 30 specialized paths%n%& 24 subspecializations.%n%36 hunts, one page per big mod.%n%%n%**How to win**%n%Defeat all 36 Hunt Board bosses%n%and the Chaos Guardian.%n%%n%**Playing with friends**%n%Share progress with FTB Teams.%n%Each player claims their own rewards.%n%%n%**Java 21 · 6–10 GB RAM (G1GC)**%n%Eclipse Shader (**Ctrl+O**) · DH **128** chunks.
   source_mode = direct
   shadow = true
   scale = 0.78

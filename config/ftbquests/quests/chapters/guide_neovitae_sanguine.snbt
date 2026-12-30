@@ -1,18 +1,54 @@
 {
 	id: "764D89F1D31FF004"
 	filename: "guide_neovitae_sanguine"
-	group: "156BD10D14857930"
+	group: "22BDE764FFF8CC62"
 	icon: { id: "neovitae:ara_vitae" }
 	autofocus_id: "231A2403F1C95569"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 21
+	order_index: 85
 	quest_links: [
 		{
 			id: "5DE36913F423E997"
 			linked_quest: "27A888C397DF9193"
 			x: -3.0d
 			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "4472868FFA02CD11"
+			linked_quest: "19A7EBB03194906A"
+			x: -2.5d
+			y: 10.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "26EC3BC82BB528C8"
+			linked_quest: "6F452E6A6BFC526B"
+			x: 0.0d
+			y: 10.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "77E77D83928DA576"
+			linked_quest: "29608B835C45634B"
+			x: 2.5d
+			y: 10.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "663FBBCDD8E57F78"
+			linked_quest: "1D38BE73B57A8374"
+			x: 5.0d
+			y: 10.5d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true

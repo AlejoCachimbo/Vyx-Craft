@@ -145,7 +145,14 @@ for ov in manifest["overrides"]:
             shutil.copyfileobj(r, out)
         tmp.replace(dst)
     ov_u += 1
-print(f"    Overrides synced: {ov_u} updated, {ov_s} unchanged.")
+# Files older versions shipped and this one no longer has. A leftover quest chapter would clash with the new ones.
+gone = 0
+for rel in manifest.get("retired", []):
+    p = target / rel
+    if p.is_file() and not (use_local and target == repo_root):
+        p.unlink()
+        gone += 1
+print(f"    Overrides synced: {ov_u} updated, {ov_s} unchanged, {gone} removed.")
 tomb_def = target / "defaultconfigs" / "tombstone-server.toml"
 world_sc = target / "world" / "serverconfig"
 if tomb_def.exists() and world_sc.exists():

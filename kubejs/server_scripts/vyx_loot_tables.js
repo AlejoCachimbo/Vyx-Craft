@@ -33,6 +33,16 @@ const VYX_CHEST_T3 = /^((undergarden:.*)|(eternal_starlight:.*)|(block_factorys_
 // TIER 4: Abyssal & Endgame Citadels (Ancient Cities, Otherside, End Cities, Enderscape, Cataclysm Arenas)
 const VYX_CHEST_T4 = /^((minecraft:chests\/(ancient_city.*|end_city_treasure))|(deeperdarker:.*)|(enderscape:.*)|(cataclysm:.*))$/
 
+// Structures of the newer mods, sorted by how hard the place is. Key = loot tier.
+// DivineRPG's Vethea is left out on purpose: it swaps your inventory, so normal loot would be lost there.
+const VYX_CHEST_MORE = {
+  1: /^((terralith:(desert_outpost|village\/.*|underground\/chest|spire\/(common|junk)|ruin\/glacial\/junk))|(irons_spellbooks:chests\/(mangrove_hut.*|priest_house|impaled_icebreaker\/.*))|(goety:chests\/(shack_.*|blacksmith_.*))|(vampirism:chests\/(hunter_outpost_.*|vampire_hut|village\/.*))|(vampiresdelight:chests\/(cooking_spot|lost_carriage|vd_hunter_.*|vd_vampire_hut))|(divinerpg:chests\/overworld\/livestock_merchant_hut)|(iceandfire:chest\/village_scribe)|(hexalia:chests\/herbalist_hut_chest)|(hexerei:chests\/(nature_coven_.*|dark_coven_basic))|(friendsandfoes:(chests|barrels)\/illusioner_shack.*)|(illagerinvasion:chests\/(sorcerer_hut|labyrinth_map))|(explorify:chest\/.*)|(yungsextras:.*)|(stellaris:chests\/(earth_operation_base|meteor))|(minecolonies:chests\/.*)|(immersiveengineering:chests\/.*)|(pneumaticcraft:chests\/.*)|(wildernature:chests\/.*)|(goetydelight:chests\/.*)|(species:chests\/wraptor_coop_chest)|(perspatium:chests\/venera_lander))$/,
+  2: /^((terralith:(spire\/(rare|treasure)|ruin\/glacial\/main_cs))|(irons_spellbooks:chests\/(battleground\/.*|catacombs\/.*|evoker_fort.*|mountain_tower\/.*|pyromancer_tower\/.*|sewer_loot))|(goety:chests\/(crypt_.*|graveyard_.*|dark_manor_.*|ruined_monastery_.*|spider_den_.*))|(vampirism:chests\/(crypt|dungeon\/.*|vampire_altar))|(vampiresdelight:chests\/(vd_altar|vd_crypt|vd_vampire_dungeon))|(divinerpg:chests\/(iceika\/.*|overworld\/(amethyst_geode|ancient_tomb)))|(iceandfire:chest\/(cyclops_cave|graveyard|mausoleum_chest))|(neovitae:chests\/simple_dungeon\/.*)|(thaumaturge:chests\/.*)|(create_thaumaturgy:chests\/.*)|(hexerei:chests\/dark_coven_coffer)|(friendsandfoes:(chests|barrels)\/iceologer_cabin)|(friendsandfoes:barrels\/citadel)|(illagerinvasion:chests\/(illager_fort_.*|illusioner_tower_.*|labyrinth))|(mowziesmobs:chests\/.*)|(species:chests\/libra_chest)|(apotheosis:chests\/tome_tower)|(betterdungeons:small_nether_dungeon\/.*)|(dungeons_arise:chests\/mines_treasure_.*)|(legendary_monsters:chests\/abandoned_crypt.*)|(perspatium:chests\/stone_fortress_.*))$/,
+  3: /^((irons_spellbooks:chests\/(citadel\/.*|ice_spider_den\/.*))|(goety:chests\/(rich_crypt_loot|sorcerous_keep_.*|shrine_.*|wind_shrine_.*))|(divinerpg:chests\/(arcana\/.*|twilight\/(eden|wildwood)\/.*))|(iceandfire:chest\/(hydra_cave|.*_dragon_.*))|(neovitae:chests\/(standard_dungeon|mines|foreman)\/.*)|(legendary_monsters:chests\/(ancient_stronghold|cloudy_temple|collapsed_kingdom).*))$/,
+  4: /^((thaumaturge:labyrinth\/reward\/.*)|(divinerpg:chests\/twilight\/skythern\/.*)|(legendary_monsters:chests\/space_station.*))$/,
+  5: /^((stellaris:chests\/(earth_satellite|(moon|mars|venus|mercury)_.*))|(ad_astra:chests\/.*)|(ad_astra_more_structures:chests\/.*))$/,
+}
+
 // Overworld Dungeons Arise Mega-Dungeons still sit in the Overworld, so scrub raw Netherite gear/blocks!
 const VYX_OVERWORLD_DA_SCRUB = /^dungeons_arise:chests\/.*$/
 
@@ -113,7 +123,7 @@ LootJS.modifiers(event => {
   //    Prevents finding free Netherite, Runic Tablets, Godforged Pearls,
   //    Legendary Ink, or Totems inside Day-1 villages, ships, or surface ruins!
   // =========================================================================
-  event.addTableModifier(VYX_CHEST_T1)
+  ;[VYX_CHEST_T1, VYX_CHEST_MORE[1]].forEach(chests => event.addTableModifier(chests)
     .replaceLoot('minecraft:netherite_ingot', 'minecraft:diamond')
     .replaceLoot('minecraft:netherite_scrap', 'minecraft:gold_ingot')
     .replaceLoot('minecraft:netherite_helmet', 'minecraft:iron_helmet')
@@ -133,7 +143,7 @@ LootJS.modifiers(event => {
     .removeLoot('irons_spellbooks:upgrade_orb')
     .removeLoot('irons_spellbooks:eldritch_manuscript')
     .removeLoot('forbidden_arcanus:eternal_stella')
-    .removeLoot('forbidden_arcanus:stellarite_piece')
+    .removeLoot('forbidden_arcanus:stellarite_piece'))
 
   // Downgrade Overworld When Dungeons Arise mega-chest Netherite & Notch Apple spam
   event.addTableModifier(VYX_OVERWORLD_DA_SCRUB)
@@ -148,46 +158,55 @@ LootJS.modifiers(event => {
     .replaceLoot('minecraft:enchanted_golden_apple', 'minecraft:golden_apple')
 
   // =========================================================================
-  // 3. FOUR-TIER DUNGEON CHEST LOOT INJECTION (Matches Dungeon Difficulty!)
+  // 3. FIVE-TIER DUNGEON CHEST LOOT INJECTION (Matches Dungeon Difficulty!)
   //    Tuned so rare items stay genuinely exciting; bosses remain the main source.
   // =========================================================================
 
   // TIER 1 CHESTS — Frontier Explorer Nudges Only (No late-game items!)
-  event.addTableModifier(VYX_CHEST_T1)
+  ;[VYX_CHEST_T1, VYX_CHEST_MORE[1]].forEach(chests => event.addTableModifier(chests)
     .addLoot(LootEntry.of('waystones:warp_dust').setCount([1, 2]).randomChance(0.08))
     .addLoot(LootEntry.of('apotheosis:gem_dust').setCount([1, 2]).randomChance(0.05))
     .addLoot(LootEntry.of('irons_spellbooks:arcane_essence').setCount([1, 2]).randomChance(0.05))
     .addLoot(LootEntry.of('ars_nouveau:source_gem').randomChance(0.04))
     .addLoot(LootEntry.of('evilcraft:dark_gem').randomChance(0.04))
     .addLoot(LootEntry.of('minecolonies:ancienttome').randomChance(0.03))
-    .addLoot(LootEntry.of('relics:relic_experience_bottle').randomChance(0.03))
+    .addLoot(LootEntry.of('relics:relic_experience_bottle').randomChance(0.03)))
 
   // TIER 2 CHESTS — Contested Strongholds, Crypts, Temples & T2 Realms
-  event.addTableModifier(VYX_CHEST_T2)
+  ;[VYX_CHEST_T2, VYX_CHEST_MORE[2]].forEach(chests => event.addTableModifier(chests)
     .addLoot(LootEntry.of('apotheosis:gem_dust').setCount([1, 3]).randomChance(0.10))
     .addLoot(LootEntry.of('relics:relic_experience_bottle').setCount([1, 2]).randomChance(0.07))
     .addLoot(LootEntry.of('irons_spellbooks:blank_rune').randomChance(0.05))
     .addLoot(LootEntry.of('irons_spellbooks:epic_ink').randomChance(0.05))
     .addLoot(LootEntry.of('apotheosis:sigil_of_socketing').randomChance(0.03))
     .addLoot(LootEntry.of('vyx:tier_1_catalyst').randomChance(0.04))
-    .addLoot(LootEntry.of('minecolonies:ancienttome').randomChance(0.04))
+    .addLoot(LootEntry.of('minecolonies:ancienttome').randomChance(0.04)))
 
   // TIER 3 CHESTS — Perilous Mega-Dungeons, Undergarden, Eternal Starlight & Bosses' Rise
-  event.addTableModifier(VYX_CHEST_T3)
+  ;[VYX_CHEST_T3, VYX_CHEST_MORE[3]].forEach(chests => event.addTableModifier(chests)
     .addLoot(LootEntry.of('apotheosis:sigil_of_socketing').randomChance(0.08))
     .addLoot(LootEntry.of('simplyswords:runic_tablet').randomChance(0.05))
     .addLoot(LootEntry.of('irons_spellbooks:legendary_ink').randomChance(0.06))
     .addLoot(LootEntry.of('relics:relic_experience_bottle').setCount([1, 2]).randomChance(0.10))
     .addLoot(LootEntry.of('forbidden_arcanus:stellarite_piece').randomChance(0.03))
-    .addLoot(LootEntry.of('vyx:tier_2_catalyst').randomChance(0.05))
+    .addLoot(LootEntry.of('vyx:tier_2_catalyst').randomChance(0.05)))
 
   // TIER 4 CHESTS — Abyssal Citadels, Ancient Cities, Otherside, End Cities & Cataclysm
-  event.addTableModifier(VYX_CHEST_T4)
+  ;[VYX_CHEST_T4, VYX_CHEST_MORE[4]].forEach(chests => event.addTableModifier(chests)
     .addLoot(LootEntry.of('simplyswords:runic_tablet').randomChance(0.08))
     .addLoot(LootEntry.of('irons_spellbooks:legendary_ink').setCount([1, 2]).randomChance(0.10))
     .addLoot(LootEntry.of('apotheosis:sigil_of_socketing').setCount([1, 2]).randomChance(0.10))
     .addLoot(LootEntry.of('apotheosis:godforged_pearl').randomChance(0.03))
     .addLoot(LootEntry.of('irons_spellbooks:upgrade_orb').randomChance(0.03))
     .addLoot(LootEntry.of('relics:relic_experience_bottle').setCount([2, 3]).randomChance(0.12))
-    .addLoot(LootEntry.of('vyx:tier_3_catalyst').randomChance(0.05))
+    .addLoot(LootEntry.of('vyx:tier_3_catalyst').randomChance(0.05)))
+
+  // TIER 5 CHESTS — planets, orbits and space stations of Stellaris and Ad Astra
+  event.addTableModifier(VYX_CHEST_MORE[5])
+    .addLoot(LootEntry.of('irons_spellbooks:legendary_ink').setCount([1, 2]).randomChance(0.12))
+    .addLoot(LootEntry.of('apotheosis:godforged_pearl').randomChance(0.05))
+    .addLoot(LootEntry.of('irons_spellbooks:upgrade_orb').randomChance(0.05))
+    .addLoot(LootEntry.of('irons_spellbooks:eldritch_manuscript').randomChance(0.03))
+    .addLoot(LootEntry.of('relics:relic_experience_bottle').setCount([2, 4]).randomChance(0.14))
+    .addLoot(LootEntry.of('vyx:tier_4_catalyst').randomChance(0.05))
 })

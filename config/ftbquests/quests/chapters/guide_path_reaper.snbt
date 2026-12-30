@@ -1,0 +1,760 @@
+{
+	id: "32073720C6ED85A0"
+	filename: "guide_path_reaper"
+	group: "2127F2CAD83EE27D"
+	icon: { id: "vyx:emblem_reaper" }
+	autofocus_id: "1504ECC47182EC53"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 25
+	quest_links: [
+		{
+			id: "6E925AD2A73A6D82"
+			linked_quest: "27A888C397DF9193"
+			x: -3.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "33D5A7F8ED9D14BB"
+			linked_quest: "26848BF2E0686D21"
+			x: 0.0d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "4FE7CE840A8FC535"
+			linked_quest: "6CB1E0192DEBEEDF"
+			x: 6.0d
+			y: -5.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "4EC8B0344402D2A4"
+			linked_quest: "6A88423E4728C582"
+			x: 9.0d
+			y: -5.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "7C018C44D0BE9A63"
+			linked_quest: "3F9D82B68D9C1A45"
+			x: 12.0d
+			y: -5.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "7144A59D4D827F53"
+			linked_quest: "36159BF5FAF4BD6A"
+			x: 15.0d
+			y: -5.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "361D11F7092DB03E"
+			linked_quest: "5FCC8F22D7281B8A"
+			x: 6.0d
+			y: 5.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "49C75B451FB0786D"
+			linked_quest: "2F81EA342E05A7E3"
+			x: 9.0d
+			y: 5.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "23F7CC5CB681AC26"
+			linked_quest: "7FC9D1C20C03B06B"
+			x: 12.0d
+			y: 5.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "1E77473D2CD33F92"
+			linked_quest: "5DFAED126FE382A5"
+			x: 15.0d
+			y: 5.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2ABF0179F92F14D7"
+			linked_quest: "1F580C2320966BCF"
+			x: 18.0d
+			y: 3.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "3AB92667F65EEBE9"
+			linked_quest: "5281D747FAE9F2ED"
+			x: 0.0d
+			y: 8.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "1504ECC47182EC53"
+			icon: { id: "malum:crude_scythe" }
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "malum:crude_scythe", count: 1 }
+					count: 1
+					id: "49EC9179A3E28A93"
+				}
+				{
+					type: "item"
+					item: { id: "malum:encyclopedia_arcana", count: 1 }
+					count: 1
+					id: "6B795BD518F08977"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 45, id: "4F60CE751B8BDE06" }
+				{
+					type: "item"
+					item: { id: "malum:spirit_jar", count: 1 }
+					count: 2
+					id: "10C15C159DC64A6A"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:soul_torch", count: 1 }
+					count: 8
+					id: "15FC37AC5A5B600E"
+				}
+			]
+			dependencies: [ "27A888C397DF9193" ]
+		}
+		{
+			id: "77EDA100216417AF"
+			icon: { id: "malum:spirit_altar" }
+			x: 3.0d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "malum:spirit_altar", count: 1 }
+					count: 1
+					id: "24087F6EE4185A3F"
+				}
+				{
+					type: "item"
+					item: { id: "malum:wicked_spirit", count: 1 }
+					count: 4
+					id: "31A612DD17B77F49"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 80, id: "13C47E01DD3347C8" }
+				{
+					type: "item"
+					item: { id: "malum:runewood_obelisk", count: 1 }
+					count: 2
+					id: "1494455AE3EBC95B"
+				}
+				{
+					type: "item"
+					item: { id: "malum:arcane_spirit", count: 1 }
+					count: 4
+					id: "3689652F995684C7"
+				}
+			]
+			dependencies: [ "1504ECC47182EC53" ]
+		}
+		{
+			id: "35911698AEDE5B22"
+			icon: { id: "evilcraft:box_of_eternal_closure" }
+			x: 6.0d
+			y: -3.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "evilcraft:box_of_eternal_closure", count: 1 }
+					count: 1
+					id: "3E9BE2E04380E73A"
+				}
+				{
+					type: "item"
+					item: { id: "evilcraft:vengeance_ring", count: 1 }
+					count: 1
+					id: "3DF3C9EF08DE03D2"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 130, id: "717843B3DEDE4523" }
+				{
+					type: "item"
+					item: { id: "evilcraft:vengeance_essence", count: 1 }
+					count: 4
+					id: "6C84B25AA59C631C"
+				}
+				{
+					type: "item"
+					item: { id: "evilcraft:dark_gem", count: 1 }
+					count: 4
+					id: "4D7387FC278FA26C"
+				}
+			]
+			dependencies: [ "77EDA100216417AF" ]
+		}
+		{
+			id: "57B95104393798EB"
+			icon: { id: "evilcraft:spirit_furnace" }
+			x: 9.0d
+			y: -3.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "evilcraft:spirit_furnace", count: 1 }
+					count: 1
+					id: "15CD2C87E3E25287"
+				}
+				{
+					type: "item"
+					item: { id: "evilcraft:dark_blood_brick", count: 1 }
+					count: 8
+					id: "7752058A83B4F59C"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 185, id: "7E1D80BF354E4DCD" }
+				{
+					type: "item"
+					item: { id: "evilcraft:dark_blood_brick", count: 1 }
+					count: 16
+					id: "39046EA1528DF823"
+				}
+				{
+					type: "item"
+					item: { id: "evilcraft:condensed_blood", count: 1 }
+					count: 6
+					id: "29180BEBC848D4D8"
+				}
+			]
+			dependencies: [ "35911698AEDE5B22" ]
+		}
+		{
+			id: "298FC6A60BC7D250"
+			icon: { id: "l2hostility:bottle_of_curse" }
+			x: 12.0d
+			y: -3.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "l2hostility:bottle_of_curse", count: 1 }
+					count: 1
+					id: "70094E75028B9E66"
+				}
+				{
+					type: "item"
+					item: { id: "l2complements:cursed_droplet", count: 1 }
+					count: 2
+					id: "18665FCADBE00DB4"
+				}
+				{
+					type: "item"
+					item: { id: "goety:ectoplasm", count: 1 }
+					count: 4
+					id: "479991A74DD77F1C"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 215, id: "752125A0282E5E3A" }
+				{
+					type: "item"
+					item: { id: "l2complements:soul_fire_charge", count: 1 }
+					count: 4
+					id: "69B502B35ED6233B"
+				}
+				{
+					type: "item"
+					item: { id: "goety:ectoplasm", count: 1 }
+					count: 6
+					id: "5EF8F023A10D8EBD"
+				}
+			]
+			dependencies: [ "57B95104393798EB" ]
+		}
+		{
+			id: "404E2D4707EFAD27"
+			icon: { id: "evilcraft:broom" }
+			x: 15.0d
+			y: -3.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "evilcraft:broom", count: 1 }
+					count: 1
+					id: "777BA615EA0F47B6"
+				}
+				{
+					type: "item"
+					item: { id: "evilcraft:vengeance_pickaxe", count: 1 }
+					count: 1
+					id: "26AAF7A2106BF59E"
+				}
+				{
+					type: "item"
+					item: { id: "malum:soul_stained_steel_ingot", count: 1 }
+					count: 2
+					id: "1DD1F0C3ADF8A38E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 235, id: "2FE7C0666391DB45" }
+				{
+					type: "item"
+					item: { id: "evilcraft:dark_tank", count: 1 }
+					count: 1
+					id: "4D985B4205993BF5"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:emerald", count: 1 }
+					count: 4
+					id: "27DC59DBC2B0A2CD"
+				}
+			]
+			dependencies: [ "298FC6A60BC7D250" ]
+		}
+		{
+			id: "10DDD22A218E3BF0"
+			icon: { id: "malum:soul_stained_steel_scythe" }
+			x: 6.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "malum:soul_stained_steel_ingot", count: 1 }
+					count: 4
+					id: "26868C5AE75BA72C"
+				}
+				{
+					type: "item"
+					item: { id: "malum:soul_stained_steel_scythe", count: 1 }
+					count: 1
+					id: "5CAE792E9639EF2F"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 145, id: "72B604533AE2A34F" }
+				{
+					type: "item"
+					item: { id: "malum:soul_stained_steel_plating", count: 1 }
+					count: 4
+					id: "2F6A07975CDDB242"
+				}
+				{
+					type: "item"
+					item: { id: "malum:hex_ash", count: 1 }
+					count: 4
+					id: "6E2B2B14114EFF50"
+				}
+			]
+			dependencies: [ "77EDA100216417AF" ]
+		}
+		{
+			id: "718A481224A6A4B6"
+			icon: { id: "malum:void_salts" }
+			x: 9.0d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "malum:void_salts", count: 1 }
+					count: 4
+					id: "4C00DCAA550571EE"
+				}
+				{
+					type: "item"
+					item: { id: "malum:spirit_crucible", count: 1 }
+					count: 1
+					id: "6609B5DA7F829604"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 210, id: "197CC28746D95FC2" }
+				{
+					type: "item"
+					item: { id: "malum:brilliant_obelisk", count: 1 }
+					count: 2
+					id: "46679934EB78B615"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:amethyst_shard", count: 1 }
+					count: 8
+					id: "50B7A032CB9A8680"
+				}
+			]
+			dependencies: [ "10DDD22A218E3BF0" ]
+		}
+		{
+			id: "287205253772283E"
+			icon: { id: "malum:malignant_pewter_ingot" }
+			x: 12.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "malum:malignant_pewter_ingot", count: 1 }
+					count: 4
+					id: "61D1C94349EF69A8"
+				}
+				{
+					type: "item"
+					item: { id: "occultism:spirit_attuned_gem", count: 1 }
+					count: 2
+					id: "6E32D27ECFDFBD3F"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 270, id: "2DCC1AEE9BBFC275" }
+				{
+					type: "item"
+					item: { id: "malum:malignant_pewter_plating", count: 1 }
+					count: 4
+					id: "7FFA09C550C51AEF"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:diamond", count: 1 }
+					count: 3
+					id: "2667FD17167B25E5"
+				}
+			]
+			dependencies: [ "718A481224A6A4B6" ]
+		}
+		{
+			id: "5FD8BCCD33636CA7"
+			icon: { id: "tombstone:grave_dust" }
+			x: 6.0d
+			y: 3.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "tombstone:grave_dust", count: 1 }
+					count: 4
+					id: "30D82034C0436B2E"
+				}
+				{
+					type: "item"
+					item: { id: "malum:wicked_spirit", count: 1 }
+					count: 2
+					id: "56360F95C3A2E70B"
+				}
+				{
+					type: "item"
+					item: { id: "evilcraft:dark_gem_crushed", count: 1 }
+					count: 2
+					id: "120EA5385F1DD85B"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 130, id: "3052CF8B3016774F" }
+				{
+					type: "item"
+					item: { id: "tombstone:decorative_tombstone", count: 1 }
+					count: 2
+					id: "255916F5241ADE51"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:soul_sand", count: 1 }
+					count: 8
+					id: "10B07A835B4ABFF0"
+				}
+			]
+			dependencies: [ "77EDA100216417AF" ]
+		}
+		{
+			id: "41E31EE90F03C619"
+			icon: { id: "forbidden_arcanus:soul_extractor" }
+			x: 9.0d
+			y: 3.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "forbidden_arcanus:soul_extractor", count: 1 }
+					count: 1
+					id: "15554BD4F82EB5C6"
+				}
+				{
+					type: "item"
+					item: { id: "forbidden_arcanus:corrupti_dust", count: 1 }
+					count: 2
+					id: "2D407B533EEDE112"
+				}
+				{
+					type: "item"
+					item: { id: "graveyard:corruption", count: 1 }
+					count: 2
+					id: "22500C35DD0589CA"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 180, id: "69C1BE1981D600C6" }
+				{
+					type: "item"
+					item: { id: "forbidden_arcanus:arcane_crystal_dust", count: 1 }
+					count: 6
+					id: "5B4740D33377CD92"
+				}
+				{
+					type: "item"
+					item: { id: "graveyard:dark_iron_ingot", count: 1 }
+					count: 4
+					id: "3DCF56BA2C7A4D2E"
+				}
+			]
+			dependencies: [ "5FD8BCCD33636CA7" ]
+		}
+		{
+			id: "79D76145D2AE434B"
+			icon: { id: "tombstone:book_of_soulbound" }
+			x: 12.0d
+			y: 3.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "tombstone:essence_of_undeath", count: 1 }
+					count: 1
+					id: "3F97777BDE575A34"
+				}
+				{
+					type: "item"
+					item: { id: "tombstone:book_of_soulbound", count: 1 }
+					count: 1
+					id: "786AE66357C02D60"
+				}
+				{
+					type: "item"
+					item: { id: "forbidden_arcanus:aureal_bottle", count: 1 }
+					count: 1
+					id: "649502F3140845D0"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 230, id: "786293167B485D9A" }
+				{
+					type: "item"
+					item: { id: "tombstone:impregnated_diamond", count: 1 }
+					count: 2
+					id: "16256059768F824E"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 12
+					id: "283E2AC8C990EE0A"
+				}
+			]
+			dependencies: [ "41E31EE90F03C619" ]
+		}
+		{
+			id: "21F61C4AA0227455"
+			icon: { id: "silentgear:alloy_forge" }
+			x: 15.0d
+			y: 3.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "silentgear:alloy_forge", count: 1 }
+					count: 1
+					id: "2A52972781D140F0"
+				}
+				{
+					type: "item"
+					item: { id: "silentgear:crimson_iron_ingot", count: 1 }
+					count: 4
+					id: "5F37BC7635337B27"
+				}
+				{
+					type: "item"
+					item: { id: "occultism:spirit_attuned_gem", count: 1 }
+					count: 2
+					id: "71E2BD90571C83C2"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 245, id: "5D8E452A6FA3F2F2" }
+				{
+					type: "item"
+					item: { id: "silentgear:blueprint_paper", count: 1 }
+					count: 8
+					id: "1A7F660D26D328BE"
+				}
+				{
+					type: "item"
+					item: { id: "silentgear:crimson_steel_ingot", count: 1 }
+					count: 2
+					id: "1922E46A84A2793F"
+				}
+			]
+			dependencies: [ "79D76145D2AE434B" ]
+		}
+		{
+			id: "11E5174194F1D7DF"
+			icon: { id: "vyx:emblem_reaper" }
+			x: 18.0d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "malum:malignant_stronghold_chestplate", count: 1 }
+					count: 1
+					id: "3638C11A9339ED47"
+				}
+				{
+					type: "item"
+					item: { id: "tombstone:impregnated_diamond", count: 1 }
+					count: 2
+					id: "1D8FA4025BB40AD0"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 450, id: "1BA096D301C5457A" }
+				{
+					type: "item"
+					item: { id: "vyx:emblem_reaper", count: 1 }
+					count: 1
+					id: "6529DDC43029A75F"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:netherite_ingot", count: 1 }
+					count: 2
+					id: "650746AAD15EA03A"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 20
+					id: "33B9B32E301346B3"
+				}
+			]
+			dependencies: [ "404E2D4707EFAD27", "287205253772283E", "21F61C4AA0227455" ]
+		}
+		{
+			id: "7C988437FE914B34"
+			icon: { id: "evilcraft:box_of_eternal_closure" }
+			x: 3.0d
+			y: -3.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "kill"
+					entity: "evilcraft:vengeance_spirit"
+					value: 3
+					id: "3154453D3CB6ADBC"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 145, id: "1D31F860F48F394F" }
+				{
+					type: "item"
+					item: { id: "malum:wicked_spirit", count: 1 }
+					count: 6
+					id: "1E39DCCC81929695"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 10
+					id: "2726C5F152459C66"
+				}
+			]
+			dependencies: [ "35911698AEDE5B22" ]
+		}
+		{
+			id: "387AFEF2FF48E04F"
+			icon: { id: "malum:soul_stained_steel_ingot" }
+			x: 15.0d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "kill"
+					entity: "graveyard:lich"
+					value: 1
+					id: "64F98C31EA3D13A0"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 240, id: "39CDBA9C103BF697" }
+				{
+					type: "item"
+					item: { id: "malum:hallowed_gold_ingot", count: 1 }
+					count: 4
+					id: "35C2C556732C9E29"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 16
+					id: "127CE2BC31AA097E"
+				}
+			]
+			dependencies: [ "287205253772283E" ]
+		}
+	]
+}

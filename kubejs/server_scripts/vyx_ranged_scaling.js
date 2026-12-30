@@ -35,10 +35,13 @@ const VYX_RANGED_TIER_MULT = [
   { match: /^l2weaponry:(sculkium|witherite|cursium)_/, mult: 1.65 },
   { match: /^bosses_of_mass_destruction:earthdive_spear$/, mult: 1.65 },
   { match: /^malum:(sundering_anchor$|malignant_)/, mult: 1.60 },
+  { match: /^l2weaponry:(abyss_shock|barbaric_hallow|poseidon_madness|void_escape|shadow_hunter)$/, mult: 1.60 },
+  { match: /^l2complements:sonic_shooter$/, mult: 1.60 },
 
   // === Tier 3 (Perilous / Starlight / Undergarden / Oritech / SimplyBows / Magic Ranged) ===
   { match: /^eternal_starlight:.*(bow|crossbow|boomerang|sling|spear)/, mult: 1.45 },
   { match: /^undergarden:slingshot$/, mult: 1.38 },
+  { match: /^eternal_starlight:seeds_launcher$/, mult: 1.45 },
   { match: /^simplybows:/, mult: 1.45 },
   { match: /^oritech:portable_laser$/, mult: 1.48 },
   { match: /^mekanism:electric_bow$/, mult: 1.38 },
@@ -50,6 +53,9 @@ const VYX_RANGED_TIER_MULT = [
   { match: /^aquamirae:tempest_trident$/, mult: 1.45 },
   { match: /^block_factorys_bosses:kraken_trident$/, mult: 1.45 },
   { match: /^irons_spellbooks:autoloader_crossbow$/, mult: 1.38 },
+  { match: /^immersiveengineering:railgun$/, mult: 1.45 },
+  { match: /^ae2:matter_cannon$/, mult: 1.40 },
+  { match: /^legendary_monsters:(chorus_cannon|sand_cannon|resurrected_javelin)$/, mult: 1.40 },
 
   // === Tier 2 (Contested / Netherite / Twilight / Aether / Deep Aether / Muskets / Spartan / Create) ===
   { match: /^better_crossbows:netherite_crossbow$/, mult: 1.35 },
@@ -57,13 +63,22 @@ const VYX_RANGED_TIER_MULT = [
   { match: /^spartan_weaponry_unofficial:.*netherite/, mult: 1.38 },
   { match: /^spartan_weaponry_unofficial:.*(diamond|steel|silver|platinum|electrum|invar)/, mult: 1.22 },
   { match: /^twilightforest:(triple_bow|seeker_bow|ice_bow|ender_bow)$/, mult: 1.35 },
-  { match: /^musketmod:(scoped_musket|musket_with_bayonet|musket|blunderbuss|pistol)$/, mult: 1.30 },
+  { match: /^musketmod:(scoped_musket|musket_with_scope|musket_with_bayonet|musket|blunderbuss|pistol)$/, mult: 1.30 },
+  { match: /^immersiveengineering:revolver$/, mult: 1.30 },
+  { match: /^vampirism:enhanced_(tech_|double_)?crossbow$/, mult: 1.28 },
+  { match: /^vampirism:basic_(tech_|double_)?crossbow$/, mult: 1.15 },
   { match: /^create:potato_cannon$/, mult: 1.28 },
   { match: /^aether:phoenix_bow$/, mult: 1.32 },
   { match: /^deep_aether:storm_bow$/, mult: 1.36 },
   { match: /^ars_nouveau:spell_(bow|crossbow)$/, mult: 1.32 },
   { match: /^iceandfire:(dragonbone_bow|tide_trident)$/, mult: 1.36 },
   { match: /^species:(crankbow|harpoon)$/, mult: 1.28 },
+  { match: /^goety:hunters_bow$/, mult: 1.28 },
+  { match: /^hexalia:thornbow$/, mult: 1.28 },
+  { match: /^twilightdelight:antler_bow$/, mult: 1.32 },
+  { match: /^born_in_chaos_v1:pumpkinhandgun$/, mult: 1.28 },
+  { match: /^deep_aether:afterburner$/, mult: 1.30 },
+  { match: /^simplyswords:dawnquiver$/, mult: 1.32 },
   { match: /^l2weaponry:(netherite|totemic_gold|poseidite|fiery|knightmetal|ironwood|steeleaf)_/, mult: 1.28 },
 ]
 
@@ -89,6 +104,11 @@ function vyxIsPureSpellDamage(source) {
     id.indexOf('malum:') === 0 ||
     id.indexOf('evilcraft:') === 0 ||
     id.indexOf('neovitae:') === 0 ||
+    id.indexOf('goety:') === 0 ||
+    id.indexOf('astralsorcery:') === 0 ||
+    id.indexOf('hexerei:') === 0 ||
+    id === 'vampirism:holy_water' ||
+    id === 'divinerpg:arcana' ||
     id === 'minecraft:magic' ||
     id === 'minecraft:indirect_magic'
   )

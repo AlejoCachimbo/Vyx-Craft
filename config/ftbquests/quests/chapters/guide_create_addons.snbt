@@ -1,0 +1,1226 @@
+{
+	id: "45B2C78B444349BA"
+	filename: "guide_create_addons"
+	group: "24A7FAE85B5CD178"
+	icon: { id: "createdieselgenerators:diesel_engine" }
+	autofocus_id: "3F60F506D2BDB542"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 75
+	quest_links: [
+		{
+			id: "5C5F83C09EF3B2BA"
+			linked_quest: "27A888C397DF9193"
+			x: -3.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "366BFA5E4D00C0A3"
+			linked_quest: "7755266026728F19"
+			x: -3.0d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "381A3C32C7CB5C06"
+			linked_quest: "6E28C89187045C60"
+			x: 20.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "26CF4CA9DF22B867"
+			linked_quest: "36917625F891BE48"
+			x: 22.5d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "1E2D09523D9F5897"
+			linked_quest: "6F2B14F2E4CCEE1D"
+			x: 20.0d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "47D1C0A0CAC24C3B"
+			linked_quest: "770D54490F8EC77A"
+			x: 17.5d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "3F3FCBA987993A3E"
+			linked_quest: "6D701373AE28C265"
+			x: -3.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "234934C83F919FDB"
+			linked_quest: "23B16F6B65460E9D"
+			x: -0.5d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "29BE477291139F4C"
+			linked_quest: "75799F8404A6F783"
+			x: 2.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "116EA003B0B5E01F"
+			linked_quest: "428C682B7D915D5F"
+			x: 4.5d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "69B87D3C1733247D"
+			linked_quest: "2433CA824C447BB2"
+			x: 7.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "1ACC4C3EE4951650"
+			linked_quest: "3D84FC6CD143AA40"
+			x: 9.5d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "77D9459B3CE0DBC1"
+			linked_quest: "18895E8CB33E98FD"
+			x: 12.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "148A0DD5B2A551D6"
+			linked_quest: "736749CF1F00C74F"
+			x: 14.5d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "4146CAFE20EEEDDD"
+			linked_quest: "762319C79E3719A6"
+			x: -3.0d
+			y: 10.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "3F60F506D2BDB542"
+			icon: { id: "create_connected:six_way_gearbox" }
+			x: 0.0d
+			y: 0.0d
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create_connected:parallel_gearbox", count: 1 }
+					count: 1
+					id: "2934E9028CD512F1"
+				}
+				{
+					type: "item"
+					item: { id: "create_connected:six_way_gearbox", count: 1 }
+					count: 1
+					id: "40EF1BC6A68809D3"
+				}
+				{
+					type: "item"
+					item: { id: "create_connected:overstress_clutch", count: 1 }
+					count: 1
+					id: "2E21BD8A295AAE21"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 40, id: "66764861086BB6E8" }
+				{
+					type: "item"
+					item: { id: "create_connected:brass_gearbox", count: 1 }
+					count: 1
+					id: "3CE90138832A4C1E"
+				}
+				{
+					type: "item"
+					item: { id: "create_connected:inverted_clutch", count: 1 }
+					count: 1
+					id: "7F3AF6428A3E78ED"
+				}
+			]
+			dependencies: [ "27A888C397DF9193" ]
+		}
+		{
+			id: "68BDFF9D0C33CD42"
+			icon: { id: "create_connected:item_silo" }
+			x: 2.5d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create_connected:item_silo", count: 1 }
+					count: 2
+					id: "1924C9C4BE9D0B7B"
+				}
+				{
+					type: "item"
+					item: { id: "create_connected:fluid_vessel", count: 1 }
+					count: 2
+					id: "1F39F9D8DF671D9B"
+				}
+				{
+					type: "item"
+					item: { id: "create_connected:inventory_bridge", count: 1 }
+					count: 1
+					id: "41F738FF967EA33E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 60, id: "4A59843FE09086C1" }
+				{
+					type: "item"
+					item: { id: "create_connected:item_silo", count: 1 }
+					count: 4
+					id: "1424AA65C7BFC86B"
+				}
+				{
+					type: "item"
+					item: { id: "create_connected:inventory_access_port", count: 1 }
+					count: 2
+					id: "4480590BCA199D0D"
+				}
+			]
+			dependencies: [ "3F60F506D2BDB542" ]
+		}
+		{
+			id: "37C46D2B68EF4A54"
+			icon: { id: "create_connected:empty_fan_catalyst" }
+			x: 5.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create_connected:empty_fan_catalyst", count: 1 }
+					count: 1
+					id: "47C11DD22954DCA6"
+				}
+				{
+					type: "item"
+					item: { id: "create_connected:kinetic_battery", count: 1 }
+					count: 1
+					id: "35D538933D0196A2"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 95, id: "7DED3CE306F13B2D" }
+				{
+					type: "item"
+					item: { id: "create_connected:empty_fan_catalyst", count: 1 }
+					count: 2
+					id: "4BB46FD79A7079F9"
+				}
+				{
+					type: "item"
+					item: { id: "create_connected:brake", count: 1 }
+					count: 1
+					id: "293DCC51030CA57D"
+				}
+			]
+			dependencies: [ "68BDFF9D0C33CD42" ]
+		}
+		{
+			id: "20AB8EC438F81381"
+			icon: { id: "copycats:copycat_cogwheel" }
+			x: 7.5d
+			y: 0.0d
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "copycats:copycat_block", count: 1 }
+					count: 4
+					id: "6162C507E31A97CB"
+				}
+				{
+					type: "item"
+					item: { id: "copycats:copycat_cogwheel", count: 1 }
+					count: 1
+					id: "52AD63B013735D37"
+				}
+				{
+					type: "item"
+					item: { id: "copycats:copycat_fluid_pipe", count: 1 }
+					count: 2
+					id: "39F2138A561AA200"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 90, id: "13F01DFAC0A16EF3" }
+				{
+					type: "item"
+					item: { id: "copycats:copycat_slab", count: 1 }
+					count: 8
+					id: "5AFF543EB00C7841"
+				}
+				{
+					type: "item"
+					item: { id: "copycats:copycat_stairs", count: 1 }
+					count: 4
+					id: "4B0E0D22BFE12564"
+				}
+			]
+			dependencies: [ "37C46D2B68EF4A54" ]
+		}
+		{
+			id: "10E0C926DA0F707A"
+			icon: { id: "createaddition:electric_motor" }
+			x: 12.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createaddition:alternator", count: 1 }
+					count: 1
+					id: "10E423DCCD331993"
+				}
+				{
+					type: "item"
+					item: { id: "createaddition:electric_motor", count: 1 }
+					count: 1
+					id: "4F0E3C7B02314169"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 175, id: "6139FDAAF0A4F75A" }
+				{
+					type: "item"
+					item: { id: "createaddition:connector", count: 1 }
+					count: 4
+					id: "2747BD3BCCFE729E"
+				}
+				{
+					type: "item"
+					item: { id: "createaddition:copper_spool", count: 1 }
+					count: 4
+					id: "54DA06264ED08D65"
+				}
+			]
+			dependencies: [ "20AB8EC438F81381" ]
+		}
+		{
+			id: "1332FA57AAC1DA9B"
+			icon: { id: "createstockbridge:ae_bridge" }
+			x: 17.5d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createstockbridge:ae_bridge", count: 1 }
+					count: 1
+					id: "440C44CDECA0BF83"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 265, id: "1868E167A472EEE3" }
+				{
+					type: "item"
+					item: { id: "createstockbridge:request_pattern", count: 1 }
+					count: 4
+					id: "3CC8680F83071A1E"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:emerald", count: 1 }
+					count: 16
+					id: "39E7D5405A7422BD"
+				}
+			]
+			dependencies: [ "10E0C926DA0F707A" ]
+		}
+		{
+			id: "30A87D1E4FCCDBDA"
+			icon: { id: "createdieselgenerators:oil_scanner" }
+			x: 2.5d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createdieselgenerators:oil_scanner", count: 1 }
+					count: 1
+					id: "68DC8ECECC68A043"
+				}
+				{
+					type: "item"
+					item: { id: "createdieselgenerators:pumpjack_hole", count: 1 }
+					count: 1
+					id: "10A291112FFABA23"
+				}
+				{
+					type: "item"
+					item: { id: "createdieselgenerators:pumpjack_head", count: 1 }
+					count: 1
+					id: "6A9F7EA15DFD9D1B"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 95, id: "5733F0ACC1F80A4E" }
+				{
+					type: "item"
+					item: { id: "createdieselgenerators:pumpjack_bearing", count: 1 }
+					count: 1
+					id: "55179ADD1E9A5971"
+				}
+				{
+					type: "item"
+					item: { id: "createdieselgenerators:pumpjack_crank", count: 1 }
+					count: 1
+					id: "50CB3BBD81512381"
+				}
+				{
+					type: "item"
+					item: { id: "createdieselgenerators:oil_barrel", count: 1 }
+					count: 4
+					id: "2DE610EED2CE2401"
+				}
+			]
+			dependencies: [ "3F60F506D2BDB542" ]
+		}
+		{
+			id: "4BD8DAD26FC891D1"
+			icon: { id: "createdieselgenerators:distillation_controller" }
+			x: 5.0d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createdieselgenerators:distillation_controller", count: 1 }
+					count: 1
+					id: "5EDB90660378554E"
+				}
+				{
+					type: "item"
+					item: { id: "createdieselgenerators:bulk_fermenter", count: 1 }
+					count: 1
+					id: "37F82ACA3C143330"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 135, id: "6931CF14D9841247" }
+				{
+					type: "item"
+					item: { id: "createdieselgenerators:basin_lid", count: 1 }
+					count: 1
+					id: "21FFE222C0EAE729"
+				}
+				{
+					type: "item"
+					item: { id: "create:fluid_tank", count: 1 }
+					count: 4
+					id: "39B5EB9C97BEEF50"
+				}
+			]
+			dependencies: [ "30A87D1E4FCCDBDA" ]
+		}
+		{
+			id: "4AFE9E2EBF8AA8B7"
+			icon: { id: "createdieselgenerators:diesel_engine" }
+			x: 7.5d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createdieselgenerators:diesel_engine", count: 1 }
+					count: 1
+					id: "7E1DB51A9EE62E6B"
+				}
+				{
+					type: "item"
+					item: { id: "createdieselgenerators:engine_turbocharger", count: 1 }
+					count: 1
+					id: "2D3661A755D8C674"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 175, id: "5BD73D596FB85D68" }
+				{
+					type: "item"
+					item: { id: "createdieselgenerators:engine_silencer", count: 1 }
+					count: 1
+					id: "4179A67B7FA5184C"
+				}
+				{
+					type: "item"
+					item: { id: "createdieselgenerators:canister", count: 1 }
+					count: 1
+					id: "572E296B09D339EC"
+				}
+			]
+			dependencies: [ "4BD8DAD26FC891D1" ]
+		}
+		{
+			id: "5A4B3FDA51567823"
+			icon: { id: "createdieselgenerators:huge_diesel_engine" }
+			x: 10.0d
+			y: -2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createdieselgenerators:large_diesel_engine", count: 1 }
+					count: 1
+					id: "532D3E54F2232424"
+				}
+				{
+					type: "item"
+					item: { id: "createdieselgenerators:huge_diesel_engine", count: 1 }
+					count: 1
+					id: "224D07D7CC20F0DE"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 225, id: "1D89539E9616C3BA" }
+				{
+					type: "item"
+					item: { id: "createdieselgenerators:oil_barrel", count: 1 }
+					count: 8
+					id: "3385AB510D005B08"
+				}
+				{
+					type: "item"
+					item: { id: "createdieselgenerators:diesel_bucket", count: 1 }
+					count: 1
+					id: "7925AEBD2954CF51"
+				}
+			]
+			dependencies: [ "4AFE9E2EBF8AA8B7" ]
+		}
+		{
+			id: "17833694FCFA53CC"
+			icon: { id: "createdieselgenerators:chemical_turret" }
+			x: 12.5d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createdieselgenerators:chemical_sprayer", count: 1 }
+					count: 1
+					id: "59C63F01F9460494"
+				}
+				{
+					type: "item"
+					item: { id: "createdieselgenerators:chemical_turret", count: 1 }
+					count: 1
+					id: "4C678F9677315604"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 245, id: "1F8101073EF68AFF" }
+				{
+					type: "item"
+					item: { id: "createdieselgenerators:chemical_sprayer_lighter", count: 1 }
+					count: 1
+					id: "545CFB8243C3D19E"
+				}
+				{
+					type: "item"
+					item: { id: "createdieselgenerators:entity_filter", count: 1 }
+					count: 1
+					id: "3E5681DF4D9BDDC6"
+				}
+			]
+			dependencies: [ "5A4B3FDA51567823" ]
+		}
+		{
+			id: "6093436A5863F826"
+			icon: { id: "createoreexcavation:vein_finder" }
+			x: 5.0d
+			y: -5.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createoreexcavation:vein_finder", count: 1 }
+					count: 1
+					id: "7CC2A185F0E15ABC"
+				}
+				{
+					type: "item"
+					item: { id: "createoreexcavation:sample_drill", count: 1 }
+					count: 1
+					id: "3B22AC1EBAEB5BC4"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 115, id: "6B25048ED403D5FB" }
+				{
+					type: "item"
+					item: { id: "createoreexcavation:vein_atlas", count: 1 }
+					count: 1
+					id: "2E537BD65F4BA1CB"
+				}
+				{
+					type: "item"
+					item: { id: "create:andesite_casing", count: 1 }
+					count: 4
+					id: "1F9870326834700D"
+				}
+			]
+			dependencies: [ "30A87D1E4FCCDBDA" ]
+		}
+		{
+			id: "589D53B3440620E0"
+			icon: { id: "createoreexcavation:drilling_machine" }
+			x: 7.5d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createoreexcavation:drilling_machine", count: 1 }
+					count: 1
+					id: "6B34B2AEC6D0837E"
+				}
+				{
+					type: "item"
+					item: { id: "createoreexcavation:extractor", count: 1 }
+					count: 1
+					id: "3CE61A08B594476D"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 170, id: "2E3475D8B686D4BC" }
+				{
+					type: "item"
+					item: { id: "createoreexcavation:drill", count: 1 }
+					count: 2
+					id: "75B1F78053715F37"
+				}
+				{
+					type: "item"
+					item: { id: "create:mechanical_pump", count: 1 }
+					count: 2
+					id: "2E34D8CB9F02B108"
+				}
+			]
+			dependencies: [ "6093436A5863F826" ]
+		}
+		{
+			id: "47B7E856E18C96CC"
+			icon: { id: "createoreexcavation:netherite_drill" }
+			x: 10.0d
+			y: -5.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createoreexcavation:diamond_drill", count: 1 }
+					count: 1
+					id: "1410603A830B05EC"
+				}
+				{
+					type: "item"
+					item: { id: "createoreexcavation:netherite_drill", count: 1 }
+					count: 1
+					id: "3169EF7F58B3B373"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 260, id: "75A76A5321CCDCCC" }
+				{
+					type: "item"
+					item: { id: "create:crushed_raw_zinc", count: 1 }
+					count: 16
+					id: "503DCB9CE1FB0B25"
+				}
+				{
+					type: "item"
+					item: { id: "create:brass_sheet", count: 1 }
+					count: 8
+					id: "1329DC74B377F314"
+				}
+			]
+			dependencies: [ "589D53B3440620E0" ]
+		}
+		{
+			id: "331A6A2C5DE04E9D"
+			icon: { id: "create_integrated_farming:vacuum_harvester" }
+			x: 12.5d
+			y: -5.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create_integrated_farming:fishing_net", count: 1 }
+					count: 1
+					id: "2FED35D8492B00F2"
+				}
+				{
+					type: "item"
+					item: { id: "create_integrated_farming:vacuum_harvester", count: 1 }
+					count: 1
+					id: "5F15AB77A5BBC7A9"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 235, id: "670FAA8ACFB93A7E" }
+				{
+					type: "item"
+					item: { id: "create_integrated_farming:chicken_roost", count: 1 }
+					count: 1
+					id: "6A169163E482C142"
+				}
+				{
+					type: "item"
+					item: { id: "create:brass_sheet", count: 1 }
+					count: 4
+					id: "50A14A0843A2B4FC"
+				}
+			]
+			dependencies: [ "47B7E856E18C96CC" ]
+		}
+		{
+			id: "1B43FD8C125C0971"
+			icon: { id: "extra_gauges:logic_gauge" }
+			x: 2.5d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "extra_gauges:logic_gauge", count: 1 }
+					count: 1
+					id: "7592A6DA93C5A638"
+				}
+				{
+					type: "item"
+					item: { id: "extra_gauges:integer_gauge", count: 1 }
+					count: 1
+					id: "318EE5430FCEDED6"
+				}
+				{
+					type: "item"
+					item: { id: "extra_gauges:counter_gauge", count: 1 }
+					count: 1
+					id: "3D4331109951E9AF"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 100, id: "3F8E46B6B9B3A042" }
+				{
+					type: "item"
+					item: { id: "extra_gauges:comparator_gauge", count: 1 }
+					count: 1
+					id: "3DA25EA43ABC8306"
+				}
+				{
+					type: "item"
+					item: { id: "extra_gauges:expression_gauge", count: 1 }
+					count: 1
+					id: "534F64FFEBAF14E2"
+				}
+			]
+			dependencies: [ "68BDFF9D0C33CD42" ]
+		}
+		{
+			id: "2E58EC11F6B0B3DB"
+			icon: { id: "extra_gauges:dial_gauge" }
+			x: 5.0d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "extra_gauges:nixie_gauge", count: 1 }
+					count: 1
+					id: "4E0AFF4F0DD17D9B"
+				}
+				{
+					type: "item"
+					item: { id: "extra_gauges:dial_gauge", count: 1 }
+					count: 1
+					id: "33458520E517BD8C"
+				}
+				{
+					type: "item"
+					item: { id: "extra_gauges:overflow_gauge", count: 1 }
+					count: 1
+					id: "64AD33B6BB4B5F3C"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 130, id: "462174DEEA2B89F6" }
+				{
+					type: "item"
+					item: { id: "extra_gauges:led_gauge", count: 1 }
+					count: 2
+					id: "7E9EE4AD3931F055"
+				}
+				{
+					type: "item"
+					item: { id: "extra_gauges:linked_lever", count: 1 }
+					count: 1
+					id: "5B1140ED24B65ABB"
+				}
+			]
+			dependencies: [ "1B43FD8C125C0971" ]
+		}
+		{
+			id: "77D76901E23F7295"
+			icon: { id: "createadditionallogistics:package_accelerator" }
+			x: 7.5d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createadditionallogistics:flexible_shaft", count: 1 }
+					count: 4
+					id: "1223CCFBF1678D87"
+				}
+				{
+					type: "item"
+					item: { id: "createadditionallogistics:package_accelerator", count: 1 }
+					count: 1
+					id: "5CC7E0163D45A904"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 155, id: "674B4C1512D83466" }
+				{
+					type: "item"
+					item: { id: "createadditionallogistics:lazy_shaft", count: 1 }
+					count: 4
+					id: "7C8552C136BD014D"
+				}
+				{
+					type: "item"
+					item: { id: "createadditionallogistics:network_monitor", count: 1 }
+					count: 1
+					id: "48C3B77106F9797E"
+				}
+			]
+			dependencies: [ "2E58EC11F6B0B3DB" ]
+		}
+		{
+			id: "65875A4071C5D34B"
+			icon: { id: "createadditionallogistics:cash_register" }
+			x: 10.0d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createadditionallogistics:package_editor", count: 1 }
+					count: 1
+					id: "5B738DF631CDF0A9"
+				}
+				{
+					type: "item"
+					item: { id: "createadditionallogistics:cash_register", count: 1 }
+					count: 1
+					id: "7F3D3AB384533C9E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 180, id: "4C51BB90A5675F93" }
+				{
+					type: "item"
+					item: { id: "createadditionallogistics:sales_ledger", count: 1 }
+					count: 1
+					id: "5D09B43D945C9DA3"
+				}
+				{
+					type: "item"
+					item: { id: "create:cardboard", count: 1 }
+					count: 16
+					id: "159534592DB10BAC"
+				}
+			]
+			dependencies: [ "77D76901E23F7295" ]
+		}
+		{
+			id: "76BCD1515B2BBBF1"
+			icon: { id: "create_factory_logistics:jar_packager" }
+			x: 12.5d
+			y: 2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create_factory_logistics:jar_packager", count: 1 }
+					count: 1
+					id: "40C0481165632FED"
+				}
+				{
+					type: "item"
+					item: { id: "create_factory_logistics:factory_fluid_gauge", count: 1 }
+					count: 1
+					id: "14732AC96F5548C8"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 210, id: "34E76A34FC28E084" }
+				{
+					type: "item"
+					item: { id: "create_factory_logistics:network_link", count: 1 }
+					count: 2
+					id: "1F90C5163BF78D58"
+				}
+				{
+					type: "item"
+					item: { id: "create_factory_logistics:fluid_mechanism", count: 1 }
+					count: 2
+					id: "4FCFC04EA0E4BA02"
+				}
+			]
+			dependencies: [ "65875A4071C5D34B" ]
+		}
+		{
+			id: "384E172740754F66"
+			icon: { id: "create_sa:portable_drill" }
+			x: 2.5d
+			y: 5.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create_sa:grapplin_whisk", count: 1 }
+					count: 1
+					id: "11512B39978829DF"
+				}
+				{
+					type: "item"
+					item: { id: "create_sa:portable_drill", count: 1 }
+					count: 1
+					id: "4F61EABF5184C687"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 150, id: "5FEE5BAEA22D5E12" }
+				{
+					type: "item"
+					item: { id: "create_sa:small_filling_tank", count: 1 }
+					count: 1
+					id: "1117FCF5305D949B"
+				}
+				{
+					type: "item"
+					item: { id: "create_sa:copper_magnet", count: 1 }
+					count: 1
+					id: "6D19690427B64641"
+				}
+			]
+			dependencies: [ "3F60F506D2BDB542" ]
+		}
+		{
+			id: "4B54D00C4A4DA8D3"
+			icon: { id: "create_sa:brass_exoskeleton_chestplate" }
+			x: 5.0d
+			y: 5.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create_sa:brass_exoskeleton_chestplate", count: 1 }
+					count: 1
+					id: "36ED508B153C4022"
+				}
+				{
+					type: "item"
+					item: { id: "create_sa:brass_drone_item", count: 1 }
+					count: 1
+					id: "6015B6A7A274D0D4"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 195, id: "12252625ADC62EBE" }
+				{
+					type: "item"
+					item: { id: "create_sa:drone_controller", count: 1 }
+					count: 1
+					id: "3B958D291C31F3CA"
+				}
+				{
+					type: "item"
+					item: { id: "create_sa:slime_boots", count: 1 }
+					count: 1
+					id: "36E2B0DA3F45AD2B"
+				}
+			]
+			dependencies: [ "384E172740754F66" ]
+		}
+		{
+			id: "2CB881ABB791C1B3"
+			icon: { id: "create_enchantment_industry:experience_hatch" }
+			x: 15.0d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create_enchantment_industry:experience_hatch", count: 1 }
+					count: 1
+					id: "7217E07C0DF19B26"
+				}
+				{
+					type: "item"
+					item: { id: "create_enchantment_industry:mechanical_grindstone", count: 1 }
+					count: 1
+					id: "4E66CD3B4B7BF6F4"
+				}
+				{
+					type: "item"
+					item: { id: "create:item_drain", count: 1 }
+					count: 1
+					id: "7CAE99AE02973A4A"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 175, id: "3403924A31E10885" }
+				{
+					type: "item"
+					item: { id: "create_enchantment_industry:experience_bucket", count: 1 }
+					count: 1
+					id: "1100C014AD6454B5"
+				}
+				{
+					type: "item"
+					item: { id: "create_enchantment_industry:experience_lantern", count: 1 }
+					count: 1
+					id: "62EA0EF52779B89A"
+				}
+			]
+			dependencies: [ "10E0C926DA0F707A" ]
+		}
+		{
+			id: "71729B2317757736"
+			icon: { id: "create_enchantment_industry:blaze_enchanter" }
+			x: 17.5d
+			y: 2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create_enchantment_industry:blaze_enchanter", count: 1 }
+					count: 1
+					id: "7801117168A8E45B"
+				}
+				{
+					type: "item"
+					item: { id: "create_enchantment_industry:blaze_forger", count: 1 }
+					count: 1
+					id: "3CB165102E37392D"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 230, id: "38832941EB56CB6A" }
+				{
+					type: "item"
+					item: { id: "create_enchantment_industry:enchanting_template", count: 1 }
+					count: 2
+					id: "11234B152475815F"
+				}
+				{
+					type: "item"
+					item: { id: "create_enchantment_industry:experience_cake", count: 1 }
+					count: 4
+					id: "307074C02736233B"
+				}
+			]
+			dependencies: [ "2CB881ABB791C1B3" ]
+		}
+		{
+			id: "60E5EF4C3FADD771"
+			icon: { id: "create_enchantment_industry:affix_augmentor" }
+			x: 20.0d
+			y: 2.5d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create_enchantment_industry:affix_augmentor", count: 1 }
+					count: 1
+					id: "57147E63A67484E9"
+				}
+				{
+					type: "item"
+					item: { id: "create_enchantment_industry:gem_cutter", count: 1 }
+					count: 1
+					id: "6AAF05A8D3DA0575"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 290, id: "142C34C6E1113B5C" }
+				{
+					type: "item"
+					item: { id: "create_enchantment_industry:brass_bookshelf", count: 1 }
+					count: 4
+					id: "21065B106507DE3B"
+				}
+				{
+					type: "item"
+					item: {
+						id: "create_enchantment_industry:apotheotic_affix_template"
+						count: 1
+					}
+					count: 1
+					id: "55392084793C53B6"
+				}
+			]
+			dependencies: [ "71729B2317757736" ]
+		}
+		{
+			id: "38C1E7C852E3919D"
+			icon: { id: "create_wizardry:mana_siphon" }
+			x: 15.0d
+			y: 5.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create_wizardry:arcane_casing", count: 1 }
+					count: 2
+					id: "7CC13DD2B9DE4761"
+				}
+				{
+					type: "item"
+					item: { id: "create_wizardry:arcane_pipe", count: 1 }
+					count: 4
+					id: "265115F1267ACE36"
+				}
+				{
+					type: "item"
+					item: { id: "create_wizardry:mana_siphon", count: 1 }
+					count: 1
+					id: "5D2C6BD5A0E20B8E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 200, id: "2A1C63A0828FE3AA" }
+				{
+					type: "item"
+					item: { id: "create_wizardry:arcane_pump", count: 1 }
+					count: 2
+					id: "19EF6D2E594EB0EB"
+				}
+				{
+					type: "item"
+					item: { id: "create_wizardry:mana_bucket", count: 1 }
+					count: 1
+					id: "181D3A6289402E2B"
+				}
+			]
+			dependencies: [ "2CB881ABB791C1B3" ]
+		}
+		{
+			id: "47AD6E21A4681295"
+			icon: { id: "create_wizardry:blaze_caster" }
+			x: 17.5d
+			y: 5.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create_wizardry:blaze_caster", count: 1 }
+					count: 1
+					id: "439886CBBDB45899"
+				}
+				{
+					type: "item"
+					item: { id: "create_wizardry:channeler", count: 1 }
+					count: 1
+					id: "37894722285286F1"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 260, id: "6548D32033F7CFA2" }
+				{
+					type: "item"
+					item: { id: "create_wizardry:casters_scone", count: 1 }
+					count: 4
+					id: "5589BD7F6607A932"
+				}
+				{
+					type: "item"
+					item: { id: "create_wizardry:arcane_sheet", count: 1 }
+					count: 4
+					id: "20D56CF330ED6CF2"
+				}
+			]
+			dependencies: [ "38C1E7C852E3919D" ]
+		}
+	]
+}

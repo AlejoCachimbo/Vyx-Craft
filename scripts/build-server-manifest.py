@@ -17,6 +17,8 @@ import tomllib
 import urllib.parse
 import urllib.request
 
+from pack_history import retired_files
+
 _ORIG_GETADDRINFO = socket.getaddrinfo
 
 
@@ -61,7 +63,6 @@ CLIENT_ONLY_FILES = {
     "config/legendarytooltips.toml",
     "config/equipmentcompare.toml",
     "config/defaultoptions-common.toml",
-    "config/DistantHorizons.toml",
 }
 
 
@@ -197,6 +198,7 @@ def main() -> None:
         "rawBase": RAW_BASE,
         "mods": mods_out,
         "overrides": overrides,
+        "retired": retired_files(),
     }
     out_path = REPO_ROOT / "server" / "server-manifest.json"
     out_path.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")

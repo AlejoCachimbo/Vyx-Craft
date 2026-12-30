@@ -1,0 +1,784 @@
+{
+	id: "2914C587A89A36E1"
+	filename: "guide_path_demonologist"
+	group: "2127F2CAD83EE27D"
+	icon: { id: "vyx:emblem_demonologist" }
+	autofocus_id: "257AB164D8AAF98E"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 26
+	quest_links: [
+		{
+			id: "248177202E45EDA1"
+			linked_quest: "27A888C397DF9193"
+			x: -3.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "3AD9804FBEC44310"
+			linked_quest: "7FC9D1C20C03B06B"
+			x: 0.0d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "4328657DDC98E7EC"
+			linked_quest: "12996B4D346FEEC3"
+			x: 6.0d
+			y: -5.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "45D83F3F860A8543"
+			linked_quest: "611596B9EF6F5BBC"
+			x: 9.0d
+			y: -5.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "613DFA8F33A57F78"
+			linked_quest: "2F81EA342E05A7E3"
+			x: 12.0d
+			y: -5.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "49AA2B0A0A023CBE"
+			linked_quest: "26848BF2E0686D21"
+			x: 15.0d
+			y: -5.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "7E3AB15AD7D4BBD1"
+			linked_quest: "3F9D82B68D9C1A45"
+			x: 3.0d
+			y: 3.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "5615C39508D0F059"
+			linked_quest: "6A88423E4728C582"
+			x: 6.0d
+			y: 5.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "317EC5D0E6B4B514"
+			linked_quest: "6F2B14F2E4CCEE1D"
+			x: 9.0d
+			y: 5.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "40097877DBF8FEF8"
+			linked_quest: "1B08B8F7FFD04B90"
+			x: 15.0d
+			y: 3.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "561DF8141261C76B"
+			linked_quest: "770D54490F8EC77A"
+			x: 15.0d
+			y: 5.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2384F45994B2E1A7"
+			linked_quest: "43BF0DA005FD3AB5"
+			x: 0.0d
+			y: 9.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "26F141B48CADFA4D"
+			linked_quest: "736749CF1F00C74F"
+			x: 2.5d
+			y: 9.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "6A6F239512D6EEFD"
+			linked_quest: "39A98B8E216B36D3"
+			x: 5.0d
+			y: 9.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "257AB164D8AAF98E"
+			icon: { id: "occultism:chalk_white" }
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "occultism:dictionary_of_spirits", count: 1 }
+					count: 1
+					id: "5BACA0FEACC09A85"
+				}
+				{
+					type: "item"
+					item: { id: "occultism:chalk_white", count: 1 }
+					count: 1
+					id: "4D03DEA8FF72C64D"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 45, id: "15C5704A696DC84D" }
+				{
+					type: "item"
+					item: { id: "occultism:brush", count: 1 }
+					count: 1
+					id: "51D3FE38C194922B"
+				}
+				{
+					type: "item"
+					item: { id: "occultism:otherstone", count: 1 }
+					count: 16
+					id: "1A892E51436C022A"
+				}
+			]
+			dependencies: [ "27A888C397DF9193" ]
+		}
+		{
+			id: "2DECD62D833F783B"
+			icon: { id: "occultism:golden_sacrificial_bowl" }
+			x: 3.0d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "occultism:golden_sacrificial_bowl", count: 1 }
+					count: 1
+					id: "6682651FA40ABD03"
+				}
+				{
+					type: "item"
+					item: { id: "occultism:book_of_binding_foliot", count: 1 }
+					count: 1
+					id: "4F4274EA4FBFCB75"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 80, id: "69F7A138AD5BC0E8" }
+				{
+					type: "item"
+					item: { id: "occultism:chalk_gold", count: 1 }
+					count: 1
+					id: "662BC32749FA4586"
+				}
+				{
+					type: "item"
+					item: { id: "occultism:otherworld_ashes", count: 1 }
+					count: 8
+					id: "471A6F1E2F03DF5E"
+				}
+			]
+			dependencies: [ "257AB164D8AAF98E" ]
+		}
+		{
+			id: "1F347E97AF2421C9"
+			icon: { id: "thaumaturge:crucible" }
+			x: 6.0d
+			y: -3.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "thaumaturge:salis_mundus", count: 1 }
+					count: 1
+					id: "26E644C9136030D5"
+				}
+				{
+					type: "item"
+					item: { id: "thaumaturge:crucible", count: 1 }
+					count: 1
+					id: "2C345335BC63E2AE"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 120, id: "46D7497A868746C3" }
+				{
+					type: "item"
+					item: { id: "thaumaturge:essentia_crystal", count: 1 }
+					count: 6
+					id: "2BD77241BBDF5399"
+				}
+				{
+					type: "item"
+					item: { id: "create:brass_ingot", count: 1 }
+					count: 4
+					id: "79FC11DDB74FF6ED"
+				}
+			]
+			dependencies: [ "2DECD62D833F783B" ]
+		}
+		{
+			id: "5B4BE0BC72EA929A"
+			icon: { id: "thaumaturge:goggles_revealing" }
+			x: 9.0d
+			y: -3.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "thaumaturge:ingot_thaumium", count: 1 }
+					count: 4
+					id: "606FDB82B7C40212"
+				}
+				{
+					type: "item"
+					item: { id: "thaumaturge:goggles_revealing", count: 1 }
+					count: 1
+					id: "1E079A025E81C445"
+				}
+				{
+					type: "item"
+					item: { id: "occultism:otherworld_ashes", count: 1 }
+					count: 4
+					id: "559CB270D4C68D04"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 175, id: "1F54B51F0DBE9ABC" }
+				{
+					type: "item"
+					item: { id: "thaumaturge:pedestal_arcane", count: 1 }
+					count: 4
+					id: "6FCB8F3251354780"
+				}
+				{
+					type: "item"
+					item: { id: "thaumaturge:alumentum", count: 1 }
+					count: 4
+					id: "111FD1B35A535F1F"
+				}
+			]
+			dependencies: [ "1F347E97AF2421C9" ]
+		}
+		{
+			id: "34FA08564EB16F11"
+			icon: { id: "forbidden_arcanus:arcane_crystal_dust" }
+			x: 12.0d
+			y: -3.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "forbidden_arcanus:arcane_crystal_dust", count: 1 }
+					count: 4
+					id: "7256EFF73F73CF30"
+				}
+				{
+					type: "item"
+					item: { id: "malum:infernal_spirit", count: 1 }
+					count: 2
+					id: "747BAC8788A4C4CF"
+				}
+				{
+					type: "item"
+					item: { id: "occultism:chalk_purple", count: 1 }
+					count: 1
+					id: "3FF5FCEDB631B5F8"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 210, id: "1440406B3FBCD653" }
+				{
+					type: "item"
+					item: { id: "forbidden_arcanus:mundabitur_dust", count: 1 }
+					count: 4
+					id: "17A1F2C1290575CF"
+				}
+				{
+					type: "item"
+					item: { id: "malum:arcane_spirit", count: 1 }
+					count: 4
+					id: "11CEB5EDC7C15A02"
+				}
+			]
+			dependencies: [ "5B4BE0BC72EA929A" ]
+		}
+		{
+			id: "5EEC535635C55918"
+			icon: { id: "thaumaturge:infusion_matrix" }
+			x: 15.0d
+			y: -3.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "thaumaturge:infusion_matrix", count: 1 }
+					count: 1
+					id: "4693156EC482E549"
+				}
+				{
+					type: "item"
+					item: { id: "thaumaturge:ingot_void", count: 1 }
+					count: 1
+					id: "573322C2E791ED43"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 255, id: "5C1E48001D5EFE4D" }
+				{
+					type: "item"
+					item: { id: "thaumaturge:curio_eldritch", count: 1 }
+					count: 2
+					id: "60702A7FD67B9F7D"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:diamond", count: 1 }
+					count: 3
+					id: "6236B725B4555F6A"
+				}
+			]
+			dependencies: [ "34FA08564EB16F11" ]
+		}
+		{
+			id: "6D7806A015976AFF"
+			icon: { id: "occultism:storage_controller" }
+			x: 6.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "occultism:storage_controller", count: 1 }
+					count: 1
+					id: "4F5AFEFDC18ED0BF"
+				}
+				{
+					type: "item"
+					item: { id: "occultism:dimensional_matrix", count: 1 }
+					count: 1
+					id: "7E261087A9F029A6"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 140, id: "2741816A09902C0A" }
+				{
+					type: "item"
+					item: { id: "occultism:storage_stabilizer_tier1", count: 1 }
+					count: 1
+					id: "730791EC76615444"
+				}
+				{
+					type: "item"
+					item: { id: "occultism:chalk_purple", count: 1 }
+					count: 1
+					id: "5D33E4310784F808"
+				}
+			]
+			dependencies: [ "2DECD62D833F783B" ]
+		}
+		{
+			id: "197B9FBEE9D9A9BA"
+			icon: { id: "occultism:iesnium_ingot" }
+			x: 9.0d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "occultism:iesnium_ingot", count: 1 }
+					count: 4
+					id: "710243ACE4A39585"
+				}
+				{
+					type: "item"
+					item: { id: "occultism:chalk_red", count: 1 }
+					count: 1
+					id: "4C3CDEF8515EEDE4"
+				}
+				{
+					type: "item"
+					item: { id: "malum:infernal_spirit", count: 1 }
+					count: 2
+					id: "242DD1CB1DD5FE64"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 205, id: "277E834D5F61B3C8" }
+				{
+					type: "item"
+					item: { id: "occultism:afrit_essence", count: 1 }
+					count: 1
+					id: "4C9FF1AFFF377307"
+				}
+				{
+					type: "item"
+					item: { id: "occultism:book_of_binding_afrit", count: 1 }
+					count: 1
+					id: "148D560146D65DDF"
+				}
+			]
+			dependencies: [ "6D7806A015976AFF" ]
+		}
+		{
+			id: "2EB9309D4026143A"
+			icon: { id: "occultism:marid_essence" }
+			x: 12.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "occultism:marid_essence", count: 1 }
+					count: 1
+					id: "14ABB1A0D9CFBD22"
+				}
+				{
+					type: "item"
+					item: { id: "occultism:book_of_binding_marid", count: 1 }
+					count: 1
+					id: "747101A49C1E9BDC"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 275, id: "6DFBD5DBD847BE0E" }
+				{
+					type: "item"
+					item: { id: "occultism:iesnium_ingot", count: 1 }
+					count: 4
+					id: "1C46F678C26E8CB7"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:netherite_scrap", count: 1 }
+					count: 2
+					id: "3E812473CDBF8FBC"
+				}
+			]
+			dependencies: [ "197B9FBEE9D9A9BA" ]
+		}
+		{
+			id: "1FD8EB9CC3E547AF"
+			icon: { id: "occultism:storage_remote" }
+			x: 15.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "occultism:storage_remote", count: 1 }
+					count: 1
+					id: "212A55BC4DC28FA9"
+				}
+				{
+					type: "item"
+					item: { id: "sophisticatedstorage:controller", count: 1 }
+					count: 1
+					id: "1510B15EF6F7D4C9"
+				}
+				{
+					type: "item"
+					item: { id: "ae2:storage_bus", count: 1 }
+					count: 1
+					id: "71059F48D8A0C7B9"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 245, id: "1E33DA1CA1B2181D" }
+				{
+					type: "item"
+					item: { id: "sophisticatedstorage:storage_link", count: 1 }
+					count: 2
+					id: "4A281245672C0A6A"
+				}
+				{
+					type: "item"
+					item: { id: "ae2:fluix_glass_cable", count: 1 }
+					count: 8
+					id: "473A22F20D3A198D"
+				}
+			]
+			dependencies: [ "2EB9309D4026143A" ]
+		}
+		{
+			id: "2654EFF3D838FCDD"
+			icon: { id: "goety:dark_altar" }
+			x: 6.0d
+			y: 3.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "goety:dark_altar", count: 1 }
+					count: 1
+					id: "231D5FC6CDAF33BD"
+				}
+				{
+					type: "item"
+					item: { id: "goety:pedestal", count: 1 }
+					count: 4
+					id: "166870B8D10584B1"
+				}
+				{
+					type: "item"
+					item: { id: "occultism:sacrificial_bowl", count: 1 }
+					count: 2
+					id: "44B0E030E81FF678"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 125, id: "5222A5C770C3E7CE" }
+				{
+					type: "item"
+					item: { id: "goety:totem_of_roots", count: 1 }
+					count: 1
+					id: "42AA27E6B8AC3C68"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:soul_lantern", count: 1 }
+					count: 2
+					id: "10F7538E4BE28AAA"
+				}
+			]
+			dependencies: [ "2DECD62D833F783B" ]
+		}
+		{
+			id: "4631855C06A5162E"
+			icon: { id: "irons_spellbooks:arcane_ingot" }
+			x: 9.0d
+			y: 3.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "born_in_chaos_v1:dark_metal_ingot", count: 1 }
+					count: 2
+					id: "499341B745367F6D"
+				}
+				{
+					type: "item"
+					item: { id: "born_in_chaos_v1:ethereal_spirit", count: 1 }
+					count: 2
+					id: "1035CAA7741485E0"
+				}
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:arcane_ingot", count: 1 }
+					count: 2
+					id: "4E79C0C4F2E8B1AA"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 185, id: "7DA47407BCE204E6" }
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:cinder_essence", count: 1 }
+					count: 4
+					id: "3312C6DD98CF9E0A"
+				}
+				{
+					type: "item"
+					item: { id: "born_in_chaos_v1:dark_metal_nugget", count: 1 }
+					count: 6
+					id: "745AE20866BA6839"
+				}
+			]
+			dependencies: [ "2654EFF3D838FCDD" ]
+		}
+		{
+			id: "11E972BA01E55FF4"
+			icon: { id: "goety:unholy_hat" }
+			x: 12.0d
+			y: 3.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "goety:unholy_robe", count: 1 }
+					count: 1
+					id: "4232857E4F609E43"
+				}
+				{
+					type: "item"
+					item: { id: "goety:unholy_hat", count: 1 }
+					count: 1
+					id: "13D717ADB8905E88"
+				}
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:cinder_essence", count: 1 }
+					count: 4
+					id: "2E1C42C352981E9B"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 270, id: "4ACAD125F6EB37E4" }
+				{
+					type: "item"
+					item: { id: "goety:unholy_fabric", count: 1 }
+					count: 2
+					id: "1AD211F02C4E6DC7"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:gold_block", count: 1 }
+					count: 2
+					id: "24F0B46B089C15EA"
+				}
+			]
+			dependencies: [ "4631855C06A5162E" ]
+		}
+		{
+			id: "17F04CAE17DF77FE"
+			icon: { id: "vyx:emblem_demonologist" }
+			x: 18.0d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "occultism:iesnium_sacrificial_bowl", count: 1 }
+					count: 1
+					id: "28E8CC0E517AEF00"
+				}
+				{
+					type: "item"
+					item: { id: "thaumaturge:ingot_void", count: 1 }
+					count: 2
+					id: "4740B57C1BE96554"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 450, id: "2D6D2BA600EF3C85" }
+				{
+					type: "item"
+					item: { id: "vyx:emblem_demonologist", count: 1 }
+					count: 1
+					id: "2ACF2DE407E02013"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:netherite_ingot", count: 1 }
+					count: 2
+					id: "4F19D34673693939"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 20
+					id: "21062BECF8A44215"
+				}
+			]
+			dependencies: [ "5EEC535635C55918", "1FD8EB9CC3E547AF", "11E972BA01E55FF4" ]
+		}
+		{
+			id: "581CA42106D66DB6"
+			icon: { id: "goety:cursed_ingot" }
+			x: 3.0d
+			y: 6.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "kill"
+					entity: "goety:vizier"
+					value: 1
+					id: "53C84B9F25D51AF9"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 190, id: "7B38FBC3CD1CC079" }
+				{
+					type: "item"
+					item: { id: "occultism:spirit_attuned_gem", count: 1 }
+					count: 4
+					id: "2CAEE6F3B8F0335B"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 14
+					id: "6478170F609CEDC7"
+				}
+			]
+			dependencies: [ "2654EFF3D838FCDD" ]
+		}
+		{
+			id: "1F27AA7AE34B9AE3"
+			icon: { id: "occultism:book_of_binding_marid" }
+			x: 18.0d
+			y: 3.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "kill"
+					entity: "occultism:marid_unbound"
+					value: 1
+					id: "2B625273E1BC2455"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 290, id: "1110F95818474416" }
+				{
+					type: "item"
+					item: { id: "occultism:iesnium_ingot", count: 1 }
+					count: 4
+					id: "40570497B91CD4FB"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 20
+					id: "24D25691CF396EC8"
+				}
+			]
+			dependencies: [ "1FD8EB9CC3E547AF" ]
+		}
+	]
+}

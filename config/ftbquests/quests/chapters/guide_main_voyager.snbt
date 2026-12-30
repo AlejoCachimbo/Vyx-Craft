@@ -1,0 +1,543 @@
+{
+	id: "17A40311EBC9999B"
+	filename: "guide_main_voyager"
+	group: "2379D8933B29E154"
+	icon: { id: "vyx:emblem_voyager" }
+	autofocus_id: "1A348E530A34074E"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 6
+	quest_links: [
+		{
+			id: "26321166035CB350"
+			linked_quest: "27A888C397DF9193"
+			x: -3.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "5B9DD1C74ECAF86B"
+			linked_quest: "22E5A6C238CFB3E2"
+			x: 5.5d
+			y: -6.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "679A1727723D7C1E"
+			linked_quest: "12C21C713D958CED"
+			x: 8.5d
+			y: -6.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "46FD3108BD2E8CE6"
+			linked_quest: "1CA83857E906D89F"
+			x: 5.5d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "25DE09988E43FFD9"
+			linked_quest: "5DE3B5885240606D"
+			x: 8.5d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2633F85A259DFCBC"
+			linked_quest: "3A8D91C03D7C2A94"
+			x: 5.5d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "5D45FB505B558361"
+			linked_quest: "46295F626DE7F8F5"
+			x: 8.5d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "1A348E530A34074E"
+			icon: { id: "vyx:emblem_voyager" }
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [ { type: "checkmark", id: "1126F82C34AC3CA6" } ]
+			rewards: [
+				{ type: "xp", xp: 20, id: "58BA5F173C8B7518" }
+				{
+					type: "item"
+					item: { id: "minecraft:cooked_beef", count: 1 }
+					count: 4
+					id: "291BDEAA34EDEE4C"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:compass", count: 1 }
+					count: 1
+					id: "770FFC3EC72F2CD1"
+				}
+			]
+			dependencies: [ "27A888C397DF9193" ]
+		}
+		{
+			id: "2195F09D2AA4584E"
+			icon: { id: "waystones:waystone" }
+			x: 2.5d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "waystones:waystone", count: 1 }
+					count: 1
+					id: "60A23CBEE590187E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 45, id: "77E79C429A4E62CC" }
+				{
+					type: "item"
+					item: { id: "waystones:warp_dust", count: 1 }
+					count: 4
+					id: "74684C16431B77DA"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:ender_pearl", count: 1 }
+					count: 2
+					id: "28D7E827FFCF2627"
+				}
+			]
+			dependencies: [ "1A348E530A34074E" ]
+		}
+		{
+			id: "78FFE2C931767189"
+			icon: { id: "waystones:warp_stone" }
+			x: 2.5d
+			y: 3.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "waystones:warp_stone", count: 1 }
+					count: 1
+					id: "45D3A5FAD30911BF"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 60, id: "6AED67F46B5E48D3" }
+				{
+					type: "item"
+					item: { id: "minecraft:golden_carrot", count: 1 }
+					count: 6
+					id: "7D375079BFE1539A"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:torch", count: 1 }
+					count: 16
+					id: "3153CC8FB0B51D39"
+				}
+			]
+			dependencies: [ "2195F09D2AA4584E" ]
+		}
+		{
+			id: "1A35405DD23DFB97"
+			icon: { id: "immersive_aircraft:airship" }
+			x: 5.5d
+			y: -3.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "immersive_aircraft:airship", count: 1 }
+					count: 1
+					id: "203F9C536D8D1AC5"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 80, id: "158C6CB983D2A837" }
+				{
+					type: "item"
+					item: { id: "immersive_aircraft:sail", count: 1 }
+					count: 2
+					id: "1731FDAD31028643"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:coal", count: 1 }
+					count: 16
+					id: "6BB61F61B2C21AA7"
+				}
+			]
+			dependencies: [ "2195F09D2AA4584E" ]
+		}
+		{
+			id: "2C0AAA172BF12DDB"
+			icon: { id: "stellaris:rocket_station" }
+			x: 8.5d
+			y: -3.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "stellaris:rocket_station", count: 1 }
+					count: 1
+					id: "292C99643C5BC789"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 240, id: "53601AC14BFA796B" }
+				{
+					type: "item"
+					item: { id: "oritech:steel_ingot", count: 1 }
+					count: 8
+					id: "1FE84F9076514363"
+				}
+				{
+					type: "item"
+					item: { id: "stellaris:oxygen_tank", count: 1 }
+					count: 2
+					id: "2AE04E394BB918B0"
+				}
+			]
+			dependencies: [ "1A35405DD23DFB97" ]
+		}
+		{
+			id: "461868F59F3F9A5E"
+			icon: { id: "vyx:twilight_key" }
+			x: 5.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:twilight_key", count: 1 }
+					count: 1
+					id: "518E477412DA7562"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 75, id: "40FD2998C63C4745" }
+				{
+					type: "item"
+					item: { id: "minecraft:cooked_beef", count: 1 }
+					count: 6
+					id: "31929C09791273D4"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:arrow", count: 1 }
+					count: 16
+					id: "1BDF9ED282C85AA9"
+				}
+			]
+			dependencies: [ "2195F09D2AA4584E" ]
+		}
+		{
+			id: "1823C30606B407B3"
+			icon: { id: "divinerpg:mysterious_clock" }
+			x: 8.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "divinerpg:mysterious_clock", count: 1 }
+					count: 1
+					id: "399D3F885063D0FE"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 160, id: "55A03045F23A239C" }
+				{
+					type: "item"
+					item: { id: "divinerpg:rupee_ingot", count: 1 }
+					count: 4
+					id: "3CF1EA5317C216AA"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 2
+					id: "246F61E8E4DB580D"
+				}
+			]
+			dependencies: [ "461868F59F3F9A5E" ]
+		}
+		{
+			id: "1195301FF7FD992D"
+			icon: { id: "farmersdelight:cooking_pot" }
+			x: 5.5d
+			y: 5.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "farmersdelight:cooking_pot", count: 1 }
+					count: 1
+					id: "30B1F51F1D9D8C38"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 45, id: "67F59E84C2F8DF60" }
+				{
+					type: "item"
+					item: { id: "farmersdelight:tomato", count: 1 }
+					count: 6
+					id: "1410272C9A89A3FB"
+				}
+				{
+					type: "item"
+					item: { id: "farmersdelight:onion", count: 1 }
+					count: 6
+					id: "476B89D873D6EBF8"
+				}
+			]
+			dependencies: [ "2195F09D2AA4584E" ]
+		}
+		{
+			id: "62DD6E23DE1090A0"
+			icon: { id: "minecolonies:blockhuttownhall" }
+			x: 8.5d
+			y: 5.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "minecolonies:blockhuttownhall", count: 1 }
+					count: 1
+					id: "1031875D239E37F0"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 95, id: "2888110346E5D41E" }
+				{
+					type: "item"
+					item: { id: "minecolonies:scroll_tp", count: 1 }
+					count: 2
+					id: "5449E8892E3B77EB"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:oak_log", count: 1 }
+					count: 32
+					id: "6E0B9BD4B9C7B867"
+				}
+			]
+			dependencies: [ "1195301FF7FD992D" ]
+		}
+		{
+			id: "44A0771AD2DA2605"
+			icon: { id: "astralsorcery:starmetal_ingot" }
+			x: 11.5d
+			y: -3.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "twilightforest:fiery_ingot", count: 1 }
+					count: 2
+					id: "307F695B4C4F85FF"
+				}
+				{
+					type: "item"
+					item: { id: "aether:enchanted_gravitite", count: 1 }
+					count: 2
+					id: "2D5E6B3802E1FB06"
+				}
+				{
+					type: "item"
+					item: { id: "astralsorcery:starmetal_ingot", count: 1 }
+					count: 2
+					id: "732FD7F0D065A548"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 260, id: "2699379BFE04584D" }
+				{
+					type: "item"
+					item: { id: "oritech:steel_ingot", count: 1 }
+					count: 8
+					id: "7FF12AF2E7BAF586"
+				}
+				{
+					type: "item"
+					item: { id: "aether:zanite_gemstone", count: 1 }
+					count: 4
+					id: "17720C1BC8B553F7"
+				}
+			]
+			min_required_dependencies: 1
+			dependencies: [ "2C0AAA172BF12DDB", "1823C30606B407B3" ]
+		}
+		{
+			id: "2BF3F5276BAD5F35"
+			icon: { id: "minecolonies:blockpostbox" }
+			x: 11.5d
+			y: 5.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "farmersdelight:canvas", count: 1 }
+					count: 4
+					id: "600039F56B745794"
+				}
+				{
+					type: "item"
+					item: { id: "immersive_aircraft:propeller", count: 1 }
+					count: 2
+					id: "3225B60D76EC4584"
+				}
+				{
+					type: "item"
+					item: { id: "minecolonies:blockpostbox", count: 1 }
+					count: 1
+					id: "4CE662906DD5C284"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 180, id: "25FE80B2BED495CC" }
+				{
+					type: "item"
+					item: { id: "farmersdelight:chicken_soup", count: 1 }
+					count: 2
+					id: "74E1130551C303B6"
+				}
+				{
+					type: "item"
+					item: { id: "create:brass_ingot", count: 1 }
+					count: 6
+					id: "388EEFFF309C1BB8"
+				}
+			]
+			min_required_dependencies: 1
+			dependencies: [ "1195301FF7FD992D", "62DD6E23DE1090A0" ]
+		}
+		{
+			id: "2B30A9EB84212835"
+			icon: { id: "vyx:emblem_voyager" }
+			x: 14.0d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "eternal_starlight:aethersent_ingot", count: 1 }
+					count: 1
+					id: "7DE4F02CDDA52D2C"
+				}
+				{
+					type: "item"
+					item: { id: "minecolonies:ancienttome", count: 1 }
+					count: 2
+					id: "2795393AC18FA7F8"
+				}
+				{
+					type: "item"
+					item: { id: "farmersdelight:roast_chicken_block", count: 1 }
+					count: 1
+					id: "1F85DF489019D55E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 350, id: "2C66FB021FFCA257" }
+				{
+					type: "item"
+					item: { id: "vyx:emblem_voyager", count: 1 }
+					count: 1
+					id: "38290A459609B9C0"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:diamond_block", count: 1 }
+					count: 2
+					id: "30B01AFCC2B8408B"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 24
+					id: "68625803BC26DA19"
+				}
+			]
+			min_required_dependencies: 2
+			dependencies: [
+				"44A0771AD2DA2605"
+				"2BF3F5276BAD5F35"
+				"2C0AAA172BF12DDB"
+				"1823C30606B407B3"
+				"62DD6E23DE1090A0"
+			]
+		}
+		{
+			id: "588E23C9A546E056"
+			icon: { id: "ad_astra:ostrum_ingot" }
+			x: 16.5d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "stellaris:desh_ingot", count: 1 }
+					count: 4
+					id: "6093AE85275027EC"
+				}
+				{
+					type: "item"
+					item: { id: "ad_astra:ostrum_ingot", count: 1 }
+					count: 2
+					id: "64157C38E723DED1"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 500, id: "3D24CDC324D55D55" }
+				{
+					type: "item"
+					item: { id: "minecraft:netherite_ingot", count: 1 }
+					count: 2
+					id: "18495EBD1355ED5F"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 32
+					id: "117135515BD60FE8"
+				}
+			]
+			dependencies: [ "2B30A9EB84212835" ]
+		}
+	]
+}

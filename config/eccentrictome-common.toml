@@ -1,25 +1,31 @@
-#Disable overlay previewing tome conversion
-disableOverlay = false
-#Whitelisted items
-items = [
-	"ftbquests:book",
-	"patchouli:guide_book",
-	"ars_nouveau:worn_notebook",
-	"occultism:dictionary_of_spirits",
-	"malum:encyclopedia_arcana",
-	"evilcraft:origins_of_darkness",
-	"thaumaturge:runed_tablet",
-	"iceandfire:bestiary",
-	"aether:book_of_lore",
-	"eternal_starlight:book",
-	"ae2:guide",
-	"powah:book",
-	"draconicevolution:info_tablet",
-	"silentgear:guide_book",
-	"silentgear:material_book",
-	"neovitae:guide_book"
-]
-#Mod aliases
-aliases = [
-	"modonomicon=occultism"
-]
+#Common configuration settings
+[common]
+	#Disable overlay previewing tome conversion
+	disable_overlay = false
+	#Whitelisted items
+	items = [
+		"ftbquests:book",
+		"patchouli:guide_book",
+		"ars_nouveau:worn_notebook",
+		"occultism:dictionary_of_spirits",
+		"malum:encyclopedia_arcana",
+		"evilcraft:origins_of_darkness",
+		"thaumaturge:runed_tablet",
+		"iceandfire:bestiary",
+		"aether:book_of_lore",
+		"eternal_starlight:book",
+		"ae2:guide",
+		"powah:book",
+		"draconicevolution:info_tablet",
+		"silentgear:guide_book",
+		"silentgear:material_book",
+		"neovitae:guide_book",
+		"immersiveengineering:manual",
+		"astralsorcery:tome",
+		"hexerei:book_of_shadows",
+		"hexalia:verdant_grimoire"
+	]
+	#Mod aliases
+	aliases = [
+		"modonomicon=occultism"
+	]

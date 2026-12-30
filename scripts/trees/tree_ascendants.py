@@ -310,7 +310,7 @@ TREES = [
                 "xp": 130,
                 "reward": "oritech:fluxite*4 minecraft:golden_apple*2",
                 "desc": [
-                    "Craft the Sigil of the Outer Warden from Void Metal Ingots, Eldritch Curios, Fluxite, and a Tier 4 Catalyst.",
+                    "Craft the Sigil of the Outer Warden from Void Metal Ingots, Eldritch Eyes, Fluxite, and a Tier 4 Catalyst.",
                     "Travel to Thaumaturge's Outer Lands and find a wide room or courtyard with clear sightlines.",
                 ],
             },
@@ -461,7 +461,7 @@ TREES = [
                 "xp": 480,
                 "reward": "minecraft:netherite_scrap*2 minecraft:experience_bottle*20",
                 "desc": [
-                    "Summon Ishtar on Venus. Sidestep the line of Sulphur Geysers aimed at you, and rush into the white vertical beacon ring during Acid Rain Cloud. In Phase 3, Sulphur Caldera scorches both the center and far outside—stand in the glowing outer donut band between the two white rings.",
+                    "Summon Ishtar on Venus. Sidestep the line of Sulfur Geysers aimed at you, and rush into the white vertical beacon ring during Acid Rain Cloud. In Phase 3, Sulphur Caldera scorches both the center and far outside—stand in the glowing outer donut band between the two white rings.",
                     "Bring oxygen, poison/weakness cleanses, and reliable mobility. Spend the Remembrance with Plutonium and Atomic Alloy for four Polonium Pellets, or with Heavy Metal and Spirited Crystal for six Nitro Crystals, or save one for the Seal of the Seven Cosmos.",
                 ],
             },
@@ -476,7 +476,7 @@ TREES = [
                 "hide": True,
                 "item": "vyx:sigil_mercury_courier",
                 "xp": 180,
-                "reward": "stellaris:uranium_ingot*4 minecraft:golden_apple*3",
+                "reward": "mekanism:ingot_uranium*4 minecraft:golden_apple*3",
                 "desc": [
                     "Craft the Sigil of Hermaion from Uranium Ingots, Solerium, Prometheum Ingots, and a Tier 5 Catalyst.",
                     "Land on an open Mercury crater floor with oxygen and fire protection ready.",

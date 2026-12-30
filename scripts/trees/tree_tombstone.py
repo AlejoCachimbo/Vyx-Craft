@@ -6,7 +6,7 @@ TREES = [
     # =========================================================================
     {
         "slug": "tombstone_necromancy",
-        "group": "magic",
+        "group": "dark",
         "title": "Corail Tombstone • Grave Magic & Souls",
         "icon": "tombstone:ankh_of_prayer",
         "quests": [
@@ -133,7 +133,7 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.2,
                 "desc": [
-                    "Craft a Book of Soulbound from Grave's Dust, Lapis, Diamonds, and a Book, then hold your target item in your offhand and use the book at a Soul-charged Decorative Grave to apply Tombstone Soulbound (disabled on vanilla enchanting tables in Vyx-Craft so it stays earned!).",
+                    "Craft a Book of Soulbound using a Necrotic Core keystone alongside Tombstone reagents (press R in EMI for the exact recipe), then hold your target item in your offhand and use the book at a Soul-charged Decorative Grave to apply Tombstone Soulbound (disabled on vanilla enchanting tables).",
                     "Corail Tombstone also adds 11 combat enchantments balanced for Vyx-Craft's 5-tier boss curve: Decrepitude (max III), Ruthless Strike / Sanctified / Incurable Wounds (max IV), and Blessing / Frostbite / Plague Bringer / Magic Siphon / Curse of Bones / Spectral Bite & Conjurer (max V) — all compatible with Apothic Enchanting and modded weapons.",
                 ],
             },
@@ -398,7 +398,7 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.2,
                 "desc": [
-                    "Craft a Familiar Receptacle from an Impregnated Diamond, Iron Ingots, and Ghast Tears. Keep one in your inventory whenever adventuring alongside prized mounts or battle pets.",
+                    "Craft a Familiar Receptacle using an Impregnated Diamond, Iron Ingots, Ghast Tears, and a Necrotic Core keystone — press R in EMI for the exact recipe. Keep one in your inventory whenever adventuring alongside prized mounts or battle pets.",
                     "If a tamed companion falls in battle, its soul is caught inside the Familiar Receptacle — bring it to a Soul-charged Decorative Grave to resurrect your friend back to full health, keeping its name, gear, and loyalty intact!",
                 ],
             },
@@ -510,19 +510,19 @@ TREES = [
             },
             {
                 "id": "tb_recycling",
-                "title": "Book of Recycling",
-                "subtitle": "Unmake unwanted dungeon gear back into raw ingots and gems",
+                "title": "Book of Scribe",
+                "subtitle": "Transcribe enchantments and prepare reusable scroll work at graves",
                 "x": 10.0,
                 "y": 2.5,
                 "deps": ["tb_repair"],
-                "item": "tombstone:book_of_recycling",
-                "icon": "tombstone:book_of_recycling",
-                "reward": "tombstone:grave_dust*6 minecraft:iron_ingot*12",
+                "item": "tombstone:book_of_scribe",
+                "icon": "tombstone:book_of_scribe",
+                "reward": "tombstone:grave_dust*6 tombstone:strange_scroll*4",
                 "xp": 145,
                 "shape": "circle",
                 "desc": [
-                    "Craft a Book of Recycling and activate it at a Soul-charged Decorative Grave while holding unwanted armor, tools, or weapons in your offhand to uncraft them back into their original ingots, diamonds, or gems.",
-                    "Tip: Strip valuable enchantments with a Book of Disenchantment FIRST, then recycle the bare item with a Book of Recycling for 100% loot value extraction!",
+                    "Craft a Book of Scribe from Grave's Dust, paper, ink, and a Book, then activate it at a Soul-charged Decorative Grave to transcribe enchanted books and manage your inscribed magic.",
+                    "Keep a Book of Scribe beside your Disenchantment and Repairing books so every useful enchantment you strip from dungeon loot stays organized.",
                 ],
             },
             {

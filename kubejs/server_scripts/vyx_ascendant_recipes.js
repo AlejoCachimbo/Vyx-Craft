@@ -19,6 +19,18 @@ ServerEvents.recipes(event => {
     C: 'vyx:tier_2_catalyst',
   }).id('vyx:sigil_briar_king')
 
+  // T2: Briar King alt (Twilight Forest + Hexerei + Tier 2 Catalyst)
+  event.shaped('vyx:sigil_briar_king', [
+    'ISI',
+    'GCG',
+    'ISI',
+  ], {
+    I: 'twilightforest:steeleaf_ingot',
+    S: 'twilightforest:carminite',
+    G: 'hexerei:moon_dust',
+    C: 'vyx:tier_2_catalyst',
+  }).id('vyx:sigil_briar_king_hexerei')
+
   // T2: Tempest Wyrm (Aether/Deep Aether + Create + Tier 2 Catalyst)
   event.shaped('vyx:sigil_tempest_wyrm', [
     'GSG',
@@ -30,6 +42,18 @@ ServerEvents.recipes(event => {
     P: 'create:precision_mechanism',
     C: 'vyx:tier_2_catalyst',
   }).id('vyx:sigil_tempest_wyrm')
+
+  // T2: Tempest Wyrm alt (Aether/Deep Aether + PneumaticCraft + Tier 2 Catalyst)
+  event.shaped('vyx:sigil_tempest_wyrm', [
+    'GSG',
+    'PCP',
+    'GSG',
+  ], {
+    G: 'aether:enchanted_gravitite',
+    S: 'deep_aether:skyjade',
+    P: 'pneumaticcraft:printed_circuit_board',
+    C: 'vyx:tier_2_catalyst',
+  }).id('vyx:sigil_tempest_wyrm_pneumatic')
 
   // T2: Cinderlord Azhgar (Nether + Iron's Spellbooks / Powah + Tier 2 Catalyst)
   event.shaped('vyx:sigil_cinderlord', [
@@ -67,6 +91,18 @@ ServerEvents.recipes(event => {
     C: 'vyx:tier_3_catalyst',
   }).id('vyx:sigil_rotking')
 
+  // T3: Morgrath, the Rotking alt (Undergarden + Hexalia + Tier 3 Catalyst)
+  event.shaped('vyx:sigil_rotking', [
+    'UFU',
+    'MCM',
+    'UFU',
+  ], {
+    U: 'undergarden:utherium_crystal',
+    F: 'undergarden:froststeel_ingot',
+    M: 'hexalia:mutavis',
+    C: 'vyx:tier_3_catalyst',
+  }).id('vyx:sigil_rotking_hexalia')
+
   // T3: Astraea, the Fallen Constellation (Eternal Starlight + Forbidden & Arcanus + Tier 3 Catalyst)
   event.shaped('vyx:sigil_fallen_constellation', [
     'ADA',
@@ -78,6 +114,18 @@ ServerEvents.recipes(event => {
     F: 'forbidden_arcanus:arcane_crystal',
     C: 'vyx:tier_3_catalyst',
   }).id('vyx:sigil_fallen_constellation')
+
+  // T3: Astraea, the Fallen Constellation alt (Eternal Starlight + Astral Sorcery + Tier 3 Catalyst)
+  event.shaped('vyx:sigil_fallen_constellation', [
+    'ADA',
+    'FCF',
+    'ADA',
+  ], {
+    A: 'eternal_starlight:aethersent_ingot',
+    D: 'astralsorcery:starmetal_ingot',
+    F: 'astralsorcery:resonating_gem',
+    C: 'vyx:tier_3_catalyst',
+  }).id('vyx:sigil_fallen_constellation_astral')
 
   // T3: Haemarch, the Sanguine Sovereign (Neo Vitae + Iron's Spellbooks + Tier 3 Catalyst)
   event.shaped('vyx:sigil_sanguine_sovereign', [
@@ -91,6 +139,18 @@ ServerEvents.recipes(event => {
     C: 'vyx:tier_3_catalyst',
   }).id('vyx:sigil_sanguine_sovereign')
 
+  // T3: Haemarch, the Sanguine Sovereign alt (Vampirism + Iron's Spellbooks + Tier 3 Catalyst)
+  event.shaped('vyx:sigil_sanguine_sovereign', [
+    'BDB',
+    'ICI',
+    'BDB',
+  ], {
+    B: 'vampirism:blood_infused_enhanced_iron_ingot',
+    D: 'vampirism:pure_blood_3',
+    I: 'irons_spellbooks:arcane_ingot',
+    C: 'vyx:tier_3_catalyst',
+  }).id('vyx:sigil_sanguine_sovereign_vampirism')
+
   // T4: Yth'agul, Warden Between (Thaumaturge + Oritech + Tier 4 Catalyst)
   event.shaped('vyx:sigil_outer_warden', [
     'VEV',
@@ -98,10 +158,22 @@ ServerEvents.recipes(event => {
     'VEV',
   ], {
     V: 'thaumaturge:ingot_void',
-    E: 'thaumaturge:curio_eldritch',
+    E: 'thaumaturge:eldritch_eye',
     O: 'oritech:fluxite',
     C: 'vyx:tier_4_catalyst',
   }).id('vyx:sigil_outer_warden')
+
+  // T4: Yth'agul, Warden Between alt (Thaumaturge + Goety + Tier 4 Catalyst)
+  event.shaped('vyx:sigil_outer_warden', [
+    'VEV',
+    'OCO',
+    'VEV',
+  ], {
+    V: 'thaumaturge:ingot_void',
+    E: 'thaumaturge:eldritch_eye',
+    O: 'goety:dark_ingot',
+    C: 'vyx:tier_4_catalyst',
+  }).id('vyx:sigil_outer_warden_goety')
 
   // T4: The Hollow Choir (Deeper & Darker + Mekanism + Tier 4 Catalyst)
   event.shaped('vyx:sigil_hollow_choir', [
@@ -115,6 +187,18 @@ ServerEvents.recipes(event => {
     C: 'vyx:tier_4_catalyst',
   }).id('vyx:sigil_hollow_choir')
 
+  // T4: The Hollow Choir alt (Deeper & Darker + Goety + Tier 4 Catalyst)
+  event.shaped('vyx:sigil_hollow_choir', [
+    'ESE',
+    'MCM',
+    'ESE',
+  ], {
+    E: 'deeperdarker:reinforced_echo_shard',
+    S: 'deeperdarker:soul_crystal',
+    M: 'goety:dark_ingot',
+    C: 'vyx:tier_4_catalyst',
+  }).id('vyx:sigil_hollow_choir_goety')
+
   // T4: Vesper, Herald of the Void (End / Enderman Overhaul + AE2 + Tier 4 Catalyst)
   event.shaped('vyx:sigil_void_herald', [
     'PEP',
@@ -126,6 +210,18 @@ ServerEvents.recipes(event => {
     A: 'ae2:fluix_pearl',
     C: 'vyx:tier_4_catalyst',
   }).id('vyx:sigil_void_herald')
+
+  // T4: Vesper, Herald of the Void alt (End / Enderman Overhaul + Ender IO + Tier 4 Catalyst)
+  event.shaped('vyx:sigil_void_herald', [
+    'PEP',
+    'ACA',
+    'PEP',
+  ], {
+    P: 'endermanoverhaul:ancient_pearl',
+    E: 'endermanoverhaul:corrupted_pearl',
+    A: 'enderio:end_steel_ingot',
+    C: 'vyx:tier_4_catalyst',
+  }).id('vyx:sigil_void_herald_enderio')
 
   // T5: Ares Prime, the Red Brood (Stellaris Mars + Draconic Evolution + Tier 5 Catalyst)
   event.shaped('vyx:sigil_mars_broodmother', [
@@ -139,6 +235,18 @@ ServerEvents.recipes(event => {
     C: 'vyx:tier_5_catalyst',
   }).id('vyx:sigil_mars_broodmother')
 
+  // T5: Ares Prime, the Red Brood alt (Ad Astra Mars + Draconic Evolution + Tier 5 Catalyst)
+  event.shaped('vyx:sigil_mars_broodmother', [
+    'DHD',
+    'GCG',
+    'DHD',
+  ], {
+    D: 'ad_astra:desh_ingot',
+    H: 'ad_astra:ostrum_ingot',
+    G: 'draconicevolution:draconium_ingot',
+    C: 'vyx:tier_5_catalyst',
+  }).id('vyx:sigil_mars_broodmother_ad_astra')
+
   // T5: Ishtar, Matriarch of Sulphur (Stellaris Venus + Powah + Tier 5 Catalyst)
   event.shaped('vyx:sigil_venus_matriarch', [
     'PHP',
@@ -151,17 +259,41 @@ ServerEvents.recipes(event => {
     C: 'vyx:tier_5_catalyst',
   }).id('vyx:sigil_venus_matriarch')
 
+  // T5: Ishtar, Matriarch of Sulphur alt (Ad Astra Venus + Powah + Tier 5 Catalyst)
+  event.shaped('vyx:sigil_venus_matriarch', [
+    'PHP',
+    'NCN',
+    'PHP',
+  ], {
+    P: 'ad_astra:calorite_ingot',
+    H: 'ad_astra:ostrum_ingot',
+    N: 'powah:crystal_nitro',
+    C: 'vyx:tier_5_catalyst',
+  }).id('vyx:sigil_venus_matriarch_ad_astra')
+
   // T5: Hermaion, the Ashen Courier (Stellaris Mercury + Oritech + Tier 5 Catalyst)
   event.shaped('vyx:sigil_mercury_courier', [
     'USU',
     'OCO',
     'USU',
   ], {
-    U: 'stellaris:uranium_ingot',
+    U: '#c:ingots/uranium',
     S: 'stellaris:solerium',
     O: 'oritech:prometheum_ingot',
     C: 'vyx:tier_5_catalyst',
   }).id('vyx:sigil_mercury_courier')
+
+  // T5: Hermaion, the Ashen Courier alt (Ad Astra + Oritech + Tier 5 Catalyst)
+  event.shaped('vyx:sigil_mercury_courier', [
+    'USU',
+    'OCO',
+    'USU',
+  ], {
+    U: 'ad_astra:calorite_ingot',
+    S: 'ad_astra:etrionic_capacitor',
+    O: 'oritech:prometheum_ingot',
+    C: 'vyx:tier_5_catalyst',
+  }).id('vyx:sigil_mercury_courier_ad_astra')
 
   // T5: Jove, the Unending Storm (Stellaris Jupiter + Mekanism + Tier 5 Catalyst)
   event.shaped('vyx:sigil_jupiter_storm', [
@@ -174,6 +306,18 @@ ServerEvents.recipes(event => {
     M: 'mekanism:ultimate_control_circuit',
     C: 'vyx:tier_5_catalyst',
   }).id('vyx:sigil_jupiter_storm')
+
+  // T5: Jove, the Unending Storm alt (Ad Astra + Mekanism + Tier 5 Catalyst)
+  event.shaped('vyx:sigil_jupiter_storm', [
+    'KPK',
+    'MCM',
+    'KPK',
+  ], {
+    K: 'ad_astra:calorite_ingot',
+    P: 'ad_astra:desh_ingot',
+    M: 'mekanism:ultimate_control_circuit',
+    C: 'vyx:tier_5_catalyst',
+  }).id('vyx:sigil_jupiter_storm_ad_astra')
 
   // T5+: VYX, the Convergence (All 14 Remembrances via two 7-remembrance synthesis seals)
   event.shapeless('vyx:seal_of_realms', [
@@ -279,7 +423,13 @@ ServerEvents.recipes(event => {
     'oritech:fluxite',
   ]).id('vyx:rem_rotking_biosteel')
 
-  // 6. Fallen Constellation -> Forbidden & Arcanus + Eternal Starlight / Powah
+  event.shapeless('4x hexalia:celestial_crystal', [
+    'vyx:remembrance_rotking',
+    'undergarden:utherium_crystal',
+    'hexalia:mutavis',
+  ]).id('vyx:rem_rotking_hexalia_crystal')
+
+  // 6. Fallen Constellation -> Forbidden & Arcanus + Eternal Starlight / Powah / Astral Sorcery
   event.shapeless('2x forbidden_arcanus:stellarite_piece', [
     'vyx:remembrance_fallen_constellation',
     'eternal_starlight:aethersent_ingot',
@@ -292,7 +442,13 @@ ServerEvents.recipes(event => {
     'powah:steel_energized',
   ]).id('vyx:rem_constellation_niotic')
 
-  // 7. Sanguine Sovereign -> Neo Vitae + Malum / Ice & Fire
+  event.shapeless('astralsorcery:celestial_crystal', [
+    'vyx:remembrance_fallen_constellation',
+    'eternal_starlight:starlit_diamond',
+    'astralsorcery:resonating_gem',
+  ]).id('vyx:rem_constellation_celestial_crystal')
+
+  // 7. Sanguine Sovereign -> Neo Vitae + Malum / Ice & Fire / Vampirism
   event.shapeless('6x malum:malignant_pewter_ingot', [
     'vyx:remembrance_sanguine_sovereign',
     'neovitae:weak_blood_shard',
@@ -304,6 +460,12 @@ ServerEvents.recipes(event => {
     'neovitae:demonite_fragment',
     'minecraft:netherite_ingot',
   ]).id('vyx:rem_sanguine_dragonsteel')
+
+  event.shapeless('2x vampirism:pure_blood_4', [
+    'vyx:remembrance_sanguine_sovereign',
+    'neovitae:weak_blood_shard',
+    'vampirism:blood_infused_enhanced_iron_ingot',
+  ]).id('vyx:rem_sanguine_pure_blood')
 
   // 8. Outer Warden -> Thaumaturge + Iron's Spellbooks / Oritech
   event.shapeless('3x irons_spellbooks:eldritch_manuscript', [
@@ -331,7 +493,13 @@ ServerEvents.recipes(event => {
     'apotheosis:gem_dust',
   ]).id('vyx:rem_choir_godforged')
 
-  // 10. Void Herald -> Enderman Overhaul + AE2 / Powah
+  event.shapeless('6x goety:dark_ingot', [
+    'vyx:remembrance_hollow_choir',
+    'deeperdarker:soul_crystal',
+    'goety:cursed_ingot',
+  ]).id('vyx:rem_choir_goety_dark')
+
+  // 10. Void Herald -> Enderman Overhaul + AE2 / Powah / Ender IO
   event.shapeless('2x ae2:quantum_entangled_singularity', [
     'vyx:remembrance_void_herald',
     'endermanoverhaul:ancient_pearl',
@@ -344,7 +512,13 @@ ServerEvents.recipes(event => {
     'powah:ender_core',
   ]).id('vyx:rem_void_spirited')
 
-  // 11. Mars Broodmother -> Stellaris + Draconic Evolution / Cataclysm
+  event.shapeless('3x enderio:octadic_capacitor', [
+    'vyx:remembrance_void_herald',
+    'enderio:end_steel_ingot',
+    'enderio:double_layer_capacitor',
+  ]).id('vyx:rem_void_enderio_octadic')
+
+  // 11. Mars Broodmother -> Stellaris + Draconic Evolution / Cataclysm / Ad Astra
   event.shapeless('2x draconicevolution:wyvern_core', [
     'vyx:remembrance_mars_broodmother',
     'stellaris:desh_ingot',
@@ -357,7 +531,13 @@ ServerEvents.recipes(event => {
     'minecraft:netherite_ingot',
   ]).id('vyx:rem_mars_ignitium')
 
-  // 12. Venus Matriarch -> Stellaris + Mekanism / Powah
+  event.shapeless('ad_astra:etrionic_capacitor', [
+    'vyx:remembrance_mars_broodmother',
+    'ad_astra:ostrum_ingot',
+    'enderio:double_layer_capacitor',
+  ]).id('vyx:rem_mars_ad_astra_etrionic')
+
+  // 12. Venus Matriarch -> Stellaris + Mekanism / Powah / Ad Astra
   event.shapeless('4x mekanism:pellet_polonium', [
     'vyx:remembrance_venus_matriarch',
     'stellaris:plutonium_ingot',
@@ -370,10 +550,16 @@ ServerEvents.recipes(event => {
     'powah:crystal_spirited',
   ]).id('vyx:rem_venus_nitro')
 
+  event.shapeless('6x powah:crystal_nitro', [
+    'vyx:remembrance_venus_matriarch',
+    'ad_astra:calorite_ingot',
+    'powah:crystal_spirited',
+  ]).id('vyx:rem_venus_ad_astra_nitro')
+
   // 13. Mercury Courier -> Stellaris + Oritech / Silent Gear
   event.shapeless('6x oritech:prometheum_ingot', [
     'vyx:remembrance_mercury_courier',
-    'stellaris:uranium_ingot',
+    '#c:ingots/uranium',
     'oritech:duratium_ingot',
   ]).id('vyx:rem_mercury_prometheum')
 

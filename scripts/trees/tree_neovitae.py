@@ -7,7 +7,7 @@ TREES = [
     {
         "slug": "neovitae_sanguine",
         "title": "Neo Vitae • Blood Altars & Demon Will",
-        "group": "magic",
+        "group": "dark",
         "icon": "neovitae:ara_vitae",
         "quests": [
             # =================================================================
@@ -135,7 +135,7 @@ TREES = [
                 "reward": "neovitae:hellforged_parts*4 neovitae:tabula_spiritus*4",
                 "desc": [
                     "Open the Endless Demon Realm through the Highway to Hell ritual, defeat the Foreman for Mine Dungeon Keys, and excavate Demonite Ore in the deepest tunnels. Smelt Raw Demonite into Hellforged Ingots and compact them into four Hellforged Blocks to crown the four corner beacons of your 100-rune Tier 5 Ara Vitae.",
-                    "With Tier 5 online, infuse Tabula Spiritus with 30,000 EV into radiant Tabula Aetherea, and infuse a full Hellforged Block with 80,000 EV to claim the Dominus Orb of Vitae. You can now reinforce altar runes into Tier 2 Reinforced Runes using Hellforged Parts looted from Demon Realm mine chests.",
+                    "With Tier 5 online, infuse Tabula Spiritus with 30,000 EV into radiant Tabula Aetherea, and infuse a Sanguine Silver keystone with 80,000 EV (press R in EMI for the exact recipe) to claim the Dominus Orb of Vitae. You can now reinforce altar runes into Tier 2 Reinforced Runes using Hellforged Parts looted from Demon Realm mine chests.",
                 ],
             },
             {
@@ -771,7 +771,7 @@ TREES = [
                 "xp": 200,
                 "reward": "neovitae:ritual_stone*24 neovitae:ritual_ledger",
                 "desc": [
-                    "Craft the four elemental Inscription Tools (Air, Fire, Water, Earth) and combine them with diamonds and a stick into the Ritual Diviner. Shift-right-click in the air to cycle rituals, then hold right-click on a Master Ritual Stone with blank Ritual Stones in your inventory to build and paint the entire circle automatically!",
+                    "Craft the four elemental Inscription Tools (Air, Fire, Water, Earth) and combine them with diamonds and a Thaumaturge Thaumium Ingot (instead of a stick — press R in EMI for the exact recipe) into the Ritual Diviner. Shift-right-click in the air to cycle rituals, then hold right-click on a Master Ritual Stone with blank Ritual Stones in your inventory to build and paint the entire circle automatically!",
                     "Pair it with the Ritual Configurator (Ritual Reader) to inspect active ritual info, shift working bounding boxes, toggle Silk Touch or Fortune III on quarry rituals, and bind output chests cleanly.",
                 ],
             },

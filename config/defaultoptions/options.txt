@@ -6,7 +6,7 @@ entityDistanceScaling:1.0
 graphicsMode:1
 mipmapLevels:4
 particles:0
-resourcePacks:["vanilla","generated/fragmentum_layer","mod_resources","mod/eternal_starlight:resourcepacks/starlight_3d_mace","neovitae_materials","mod/towntalk:respack","moonlight:merged_pack","file/Vyx-Craft-Pixlli-Complete.zip","file/Pixlli V58 [3D Foliage] 26.3-1.13 128x.zip"]
+resourcePacks:["vanilla","generated/fragmentum_layer","mod_resources","mod/eternal_starlight:resourcepacks/starlight_3d_mace","neovitae_materials","mod/towntalk:respack","moonlight:merged_pack","file/Vyx-Craft-Pixlli-1-Essentials-Blocks.zip","file/Vyx-Craft-Pixlli-2-Essentials-Tools-Items.zip","file/Vyx-Craft-Pixlli-3-Addons-Blocks.zip","file/Vyx-Craft-Pixlli-4-Addons-Tools-Items.zip","file/Pixlli V58 [3D Foliage] 26.3-1.13 128x.zip"]
 key_create.keyinfo.toolbelt:key.keyboard.t:ALT
 key_key.shouldersurfing.free_look:key.keyboard.f:ALT
 key_key.deep_aether.slider_eye_ability:key.keyboard.c:ALT

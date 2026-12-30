@@ -1,0 +1,19 @@
+{
+  "dimension": "ad_astra:moon",
+  "gravity": 1.622,
+  "orbit": "ad_astra:moon_orbit",
+  "oxygen": false,
+  "solar_power": 24,
+  "solar_system": "ad_astra:solar_system",
+  "temperature": -173,
+  "tier": 1,
+  "system": "vyx_ad_astra",
+  "level": "vyx:ad_astra_moon",
+  "name": "Moon",
+  "translatable": "planet.ad_astra.moon",
+  "distanceFromEarth": 0,
+  "textures": {
+    "planet": "stellaris:textures/planet_bar/moon_planet_bar.png",
+    "planet_bar": "stellaris:textures/planet_bar/moon_planet_bar.png"
+  }
+}

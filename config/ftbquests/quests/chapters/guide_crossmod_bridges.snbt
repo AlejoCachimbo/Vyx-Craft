@@ -6,7 +6,7 @@
 	autofocus_id: "11F7FAB49EE2F8D4"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 15
+	order_index: 63
 	quest_links: [
 		{
 			id: "620E4D19D2938B89"
@@ -146,8 +146,8 @@
 				}
 				{
 					type: "item"
-					item: { id: "ae2:fluix_pearl", count: 1 }
-					count: 2
+					item: { id: "ae2:fluix_crystal", count: 1 }
+					count: 8
 					id: "1AE9FD11C4487EFD"
 				}
 			]
@@ -204,21 +204,15 @@
 				{ type: "xp", xp: 600, id: "19E3E93CE3D72572" }
 				{
 					type: "item"
-					item: { id: "mekanism:pellet_antimatter", count: 1 }
-					count: 2
+					item: { id: "stellaris:rocket_engine", count: 1 }
+					count: 1
 					id: "6FC38205FD4A5B9C"
 				}
 				{
 					type: "item"
-					item: { id: "draconicevolution:awakened_core", count: 1 }
-					count: 1
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 32
 					id: "2329782552D844BE"
-				}
-				{
-					type: "item"
-					item: { id: "stellaris:rocket_engine", count: 1 }
-					count: 1
-					id: "27DBAFA8479EDE06"
 				}
 			]
 			dependencies: [ "2CBC28BFBE89D4D3" ]
@@ -929,12 +923,6 @@
 					item: { id: "ae2:quantum_ring", count: 1 }
 					count: 4
 					id: "19A009D50B22EC95"
-				}
-				{
-					type: "item"
-					item: { id: "ae2:quantum_entangled_singularity", count: 1 }
-					count: 2
-					id: "76D0CD405261E4D3"
 				}
 			]
 			dependencies: [ "12D03A8A1C667801", "2CBC28BFBE89D4D3" ]

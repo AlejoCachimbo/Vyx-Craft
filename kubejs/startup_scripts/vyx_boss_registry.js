@@ -9,18 +9,23 @@
 //   hp/dmg  optional override of the tier's effective multiplier (for bosses with huge stock stats)
 //   color   BossBarColor for bosses that get a Vyx bar: PINK BLUE RED GREEN YELLOW PURPLE WHITE
 //   noCap   true to skip the single-hit damage cap (boss has its own shield mechanic)
+//   free    true to skip the tier band below (fought in groups, grows in stages, or has its own rules)
+//
+// Tier band: after the multiplier, health stays between hpMin and hpMax, and attack damage and total armor stay
+// under dmgMax and armorMax. So a boss from any mod takes about as long to beat as the others of its tier.
+// Mini-bosses use half the health band.
 
 global.VYX_BOSS_TIER_STATS = {
-  1: { hp: 1.20, dmg: 1.12, armorAdd: 2, hitCap: 0 },
-  2: { hp: 1.85, dmg: 1.45, armorAdd: 4, hitCap: 0 },
-  3: { hp: 2.75, dmg: 1.80, armorAdd: 6, hitCap: 0.20 },
-  4: { hp: 3.85, dmg: 2.15, armorAdd: 8, hitCap: 0.15 },
-  5: { hp: 5.00, dmg: 2.55, armorAdd: 10, hitCap: 0.12 },
+  1: { hp: 1.20, dmg: 1.12, armorAdd: 2, hitCap: 0, hpMin: 120, hpMax: 420, dmgMax: 20, armorMax: 10 },
+  2: { hp: 1.85, dmg: 1.45, armorAdd: 4, hitCap: 0, hpMin: 280, hpMax: 950, dmgMax: 28, armorMax: 14 },
+  3: { hp: 2.75, dmg: 1.80, armorAdd: 6, hitCap: 0.20, hpMin: 480, hpMax: 1400, dmgMax: 36, armorMax: 18 },
+  4: { hp: 3.85, dmg: 2.15, armorAdd: 8, hitCap: 0.15, hpMin: 900, hpMax: 2250, dmgMax: 48, armorMax: 20 },
+  5: { hp: 5.00, dmg: 2.55, armorAdd: 10, hitCap: 0.12, hpMin: 1700, hpMax: 4200, dmgMax: 52, armorMax: 22 },
 }
 
 global.VYX_BOSSES = {
   // ===== Tier 1: Frontier =====
-  'mowziesmobs:ferrous_wroughtnaut': { tier: 1, native: true },
+  'mowziesmobs:ferrous_wroughtnaut': { tier: 1, native: true, hp: 2.0, free: true },
   'mowziesmobs:umvuthi': { tier: 1, native: true },
   'mobs_of_mythology:automaton': { tier: 1, color: 'YELLOW' },
   'bosses_of_mass_destruction:void_blossom': { tier: 1, native: true },
@@ -44,6 +49,8 @@ global.VYX_BOSSES = {
   'thaumaturge:cultist_leader': { tier: 1, mini: true, color: 'RED' },
   'iceandfire:cyclops': { tier: 1, mini: true, color: 'YELLOW' },
   'iceandfire:gorgon': { tier: 1, mini: true, color: 'GREEN' },
+  'goety:brood_mother': { tier: 1, mini: true, native: true },
+  'goety:crone': { tier: 1, mini: true, native: true },
 
   // ===== Tier 2: Skyfire =====
   'mowziesmobs:frostmaw': { tier: 2, native: true },
@@ -56,7 +63,7 @@ global.VYX_BOSSES = {
   'graveyard:lich': { tier: 2, native: true },
   'born_in_chaos_v1:lord_pumpkinhead': { tier: 2, native: true },
   'born_in_chaos_v1:krampus': { tier: 2, color: 'RED' },
-  'twilightforest:knight_phantom': { tier: 2, native: true },
+  'twilightforest:knight_phantom': { tier: 2, native: true, free: true },
   'twilightforest:hydra': { tier: 2, native: true },
   'twilightforest:ur_ghast': { tier: 2, native: true },
   'twilightforest:alpha_yeti': { tier: 2, native: true },
@@ -74,6 +81,13 @@ global.VYX_BOSSES = {
   'illagerinvasion:invoker': { tier: 2, native: true },
   'ars_nouveau:wilden_boss': { tier: 2, native: true, hp: 1.0 },
   'species:cruncher': { tier: 2, native: true, hp: 1.3 },
+  'vampirism:vampire_baron': { tier: 2, color: 'RED', dmg: 2.0 },
+  'werewolves:alpha_werewolf': { tier: 2, color: 'WHITE', dmg: 2.0 },
+  'goety:vizier': { tier: 2, native: true },
+  'divinerpg:ancient_entity': { tier: 2, native: true, hp: 0.75, dmg: 1.25 },
+  'divinerpg:kitra': { tier: 2, native: true, hp: 0.80, dmg: 1.45 },
+  'divinerpg:the_watcher': { tier: 2, native: true, hp: 0.75, dmg: 1.30 },
+  'divinerpg:king_of_scorchers': { tier: 2, native: true, hp: 0.75, dmg: 0.95 },
   'mutantmonsters:mutant_enderman': { tier: 2, mini: true, color: 'PURPLE' },
   'friendsandfoes:wildfire': { tier: 2, mini: true, color: 'YELLOW' },
   'iceandfire:hydra': { tier: 2, mini: true, color: 'GREEN' },
@@ -85,6 +99,12 @@ global.VYX_BOSSES = {
   'cataclysm:aptrgangr': { tier: 2, mini: true, color: 'BLUE' },
   'thaumaturge:taintacle_giant': { tier: 2, mini: true, color: 'PURPLE' },
   'thaumaturge:cultist_portal_greater': { tier: 2, color: 'RED', hp: 1.0 },
+  'goety:heresiarch': { tier: 2, mini: true, native: true },
+  'goety:skull_lord': { tier: 2, mini: true, native: true },
+  'goety:minister': { tier: 2, mini: true, native: true },
+  'goety:hurricane': { tier: 2, mini: true, native: true },
+  'goety:wight': { tier: 2, mini: true, native: true },
+  'goety:hostile_redstone_golem': { tier: 2, mini: true, native: true },
 
   // ===== Tier 3: Perilous =====
   'undergarden:forgotten_guardian': { tier: 3, color: 'GREEN' },
@@ -104,14 +124,21 @@ global.VYX_BOSSES = {
   'cataclysm:the_leviathan': { tier: 3, native: true },
   'cataclysm:scylla': { tier: 3, native: true },
   'minecraft:wither': { tier: 3, native: true, hp: 1.85, dmg: 1.45 },
-  'iceandfire:fire_dragon': { tier: 3, hp: 1.35, dmg: 1.25, color: 'RED' },
-  'iceandfire:ice_dragon': { tier: 3, hp: 1.35, dmg: 1.25, color: 'BLUE' },
-  'iceandfire:lightning_dragon': { tier: 3, hp: 1.35, dmg: 1.25, color: 'PURPLE' },
+  'iceandfire:fire_dragon': { tier: 3, hp: 1.35, dmg: 1.25, color: 'RED', free: true },
+  'iceandfire:ice_dragon': { tier: 3, hp: 1.35, dmg: 1.25, color: 'BLUE', free: true },
+  'iceandfire:lightning_dragon': { tier: 3, hp: 1.35, dmg: 1.25, color: 'PURPLE', free: true },
   'irons_spellbooks:fire_boss': { tier: 3, native: true, hp: 1.5 },
   'neovitae:daemonium_doloris': { tier: 3, native: true },
   'occultism:marid_unbound': { tier: 3, color: 'BLUE', hp: 1.85 },
+  'goety:hostile_redstone_monstrosity': { tier: 3, native: true, hp: 1.85, dmg: 1.35 },
+  'goety:apostle': { tier: 3, native: true },
+  'divinerpg:sunstorm': { tier: 3, native: true, hp: 0.95, dmg: 1.20 },
+  'divinerpg:termasect': { tier: 3, native: true, hp: 1.05, dmg: 1.15 },
+  'divinerpg:parasecta': { tier: 3, native: true, hp: 1.10, dmg: 1.10 },
+  'divinerpg:dramix': { tier: 3, native: true, hp: 0.95, dmg: 0.90 },
   'cataclysm:the_prowler': { tier: 3, mini: true, color: 'RED' },
   'cataclysm:ender_golem': { tier: 3, mini: true, color: 'PURPLE' },
+  'goety:wither_necromancer': { tier: 3, mini: true, native: true },
 
   // ===== Tier 4: Abyssal =====
   'minecraft:warden': { tier: 4, native: true },
@@ -124,11 +151,83 @@ global.VYX_BOSSES = {
   'thaumaturge:eldritch_warden': { tier: 4, native: true, hp: 2.75 },
   'thaumaturge:eldritch_hierophant': { tier: 4, native: true, hp: 2.75 },
   'thaumaturge:eldritch_golem': { tier: 4, color: 'PURPLE', hp: 2.5 },
+  'goety:ender_keeper': { tier: 4, native: true },
+  'divinerpg:ayeraco': { tier: 4, native: true, hp: 1.00, dmg: 1.60, free: true },
+  'divinerpg:eternal_archer': { tier: 4, native: true, hp: 1.00, dmg: 1.80 },
+  'divinerpg:experienced_cori': { tier: 4, native: true, hp: 1.40, dmg: 1.15 },
+  'divinerpg:reyvor': { tier: 4, native: true, hp: 1.65, dmg: 1.10 },
+  'divinerpg:densos': { tier: 4, native: true, hp: 1.65, dmg: 1.05 },
+  'divinerpg:soul_fiend': { tier: 4, native: true, hp: 1.65, dmg: 1.15 },
+  'divinerpg:karot': { tier: 4, native: true, hp: 1.55, dmg: 1.05 },
+  'divinerpg:vamacheron': { tier: 4, native: true, hp: 1.50, dmg: 1.05 },
+  'divinerpg:twilight_demon': { tier: 4, native: true, hp: 1.40, dmg: 1.20 },
   'occultism:possessed_warden': { tier: 4, mini: true, color: 'BLUE' },
+  'goety:endersent': { tier: 4, mini: true, native: true },
 
   // ===== Tier 5: Cosmic =====
   'cataclysm:ignis': { tier: 5, native: true },
   'cataclysm:ender_guardian': { tier: 5, native: true },
   'stellaris:cheese_boss': { tier: 5, native: true },
-  'draconicevolution:draconic_guardian': { tier: 5, native: true, hp: 2.5, dmg: 1.75, noCap: true },
+  'draconicevolution:draconic_guardian': { tier: 5, native: true, hp: 2.5, dmg: 1.75, noCap: true, free: true },
+  'divinerpg:hive_queen': { tier: 5, native: true, hp: 1.35, dmg: 0.75 },
+  'divinerpg:quadro': { tier: 5, native: true, hp: 0.60, dmg: 2.25 },
+  'divinerpg:karos': { tier: 5, native: true, hp: 0.65, dmg: 1.75 },
+  'divinerpg:raglok': { tier: 5, native: true, hp: 0.60, dmg: 1.45 },
+  'divinerpg:wreck': { tier: 5, native: true, hp: 0.65, dmg: 1.50 },
+  'divinerpg:lady_luna': { tier: 5, native: true, hp: 0.50, dmg: 2.00 },
+}
+
+// Named structure bosses that reuse vanilla/mod entity types (e.g. Ad Astra More Structures).
+// Keyed by DeathLootTable id; also matched by custom name inside ad_astra:* dimensions.
+global.VYX_NAMED_BOSSES = {
+  'ad_astra_more_structures:entities/moon_boss': {
+    id: 'ad_astra_more_structures:moon_boss',
+    name: 'Super Lunarian',
+    entityType: 'ad_astra:corrupted_lunarian',
+    tier: 5,
+    mini: true,
+    hp: 3.2,
+    dmg: 2.0,
+    color: 'WHITE',
+  },
+  'ad_astra_more_structures:entities/mars_boss': {
+    id: 'ad_astra_more_structures:mars_boss',
+    name: 'Super Raptor',
+    entityType: 'ad_astra:martian_raptor',
+    tier: 5,
+    mini: true,
+    hp: 3.6,
+    dmg: 1.6,
+    color: 'RED',
+  },
+  'ad_astra_more_structures:entities/mercury_boss': {
+    id: 'ad_astra_more_structures:mercury_boss',
+    name: 'Super Mogler',
+    entityType: 'ad_astra:zombified_mogler',
+    tier: 5,
+    mini: true,
+    hp: 3.8,
+    dmg: 1.4,
+    color: 'YELLOW',
+  },
+  'ad_astra_more_structures:entities/venus_boss': {
+    id: 'ad_astra_more_structures:venus_boss',
+    name: 'Super Evoker',
+    entityType: 'minecraft:evoker',
+    tier: 5,
+    mini: true,
+    hp: 3.2,
+    dmg: 1.4,
+    color: 'PURPLE',
+  },
+  'ad_astra_more_structures:entities/glacio_boss': {
+    id: 'ad_astra_more_structures:glacio_boss',
+    name: 'Super Golem',
+    entityType: 'minecraft:iron_golem',
+    tier: 5,
+    mini: true,
+    hp: 4.0,
+    dmg: 1.6,
+    color: 'BLUE',
+  },
 }

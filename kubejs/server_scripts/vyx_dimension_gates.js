@@ -209,21 +209,254 @@ ServerEvents.recipes(event => {
   }).id('vyx:endrem_wither_eye_catalyst')
 
   // =========================================================================
-  // 7. TIER 5 -> SPACE (Stellaris) & CHAOS (Draconic Evolution)
+  // 7. TIER 5 -> SPACE (Star Path: Stellaris + Ad Astra + Astral Sorcery) & CHAOS (Draconic Evolution)
   // =========================================================================
-  // Gate Stellaris Rocket Station behind Tier 4 Realm (Otherside OR End) + Tier 4 Boss + Tier 4 Catalyst
+  // Gate Stellaris Rocket Station behind Tier 4 Realm + Tier 4 Boss + Tier 4 Catalyst + Astral Starmetal
   event.remove({ output: 'stellaris:rocket_station', not: { id: /^vyx:/ } })
   event.shaped('stellaris:rocket_station', [
     'SCS',
     'RBR',
-    'SWS',
+    'MWT',
   ], {
     S: '#c:ingots/steel',
     C: '#vyx:tier_4_catalyst',
     R: '#vyx:realm_t4',
     B: '#vyx:boss_t4',
+    M: 'astralsorcery:starmetal_ingot',
     W: 'minecraft:crafting_table',
+    T: ['astralsorcery:resonating_gem', 'minecraft:nether_star'],
   }).id('vyx:stellaris_rocket_station_gated')
+
+  // Boss route for Starmetal, so space stays open to players who skip Astral Sorcery
+  event.shapeless('4x astralsorcery:starmetal_ingot', [
+    '#vyx:tier_4_catalyst',
+    '4x minecraft:iron_ingot',
+    'minecraft:amethyst_shard',
+  ]).id('vyx:starmetal_boss_route')
+
+  // Gate Ad Astra NASA Workbench & Launch Pad identically behind Tier 4 + Astral Sorcery Starmetal
+  event.remove({ output: 'ad_astra:nasa_workbench', not: { id: /^vyx:/ } })
+  event.shaped('ad_astra:nasa_workbench', [
+    'PCP',
+    'RBR',
+    'MWT',
+  ], {
+    P: '#c:plates/steel',
+    C: '#vyx:tier_4_catalyst',
+    R: '#vyx:realm_t4',
+    B: '#vyx:boss_t4',
+    M: 'astralsorcery:starmetal_ingot',
+    W: 'minecraft:crafting_table',
+    T: '#c:storage_blocks/steel',
+  }).id('vyx:ad_astra_nasa_workbench_gated')
+
+  event.remove({ output: 'ad_astra:launch_pad', not: { id: /^vyx:/ } })
+  event.shaped('ad_astra:launch_pad', [
+    'PMP',
+    'RCR',
+    'PMP',
+  ], {
+    P: '#c:plates/steel',
+    M: 'astralsorcery:starmetal_ingot',
+    R: '#c:rods/steel',
+    C: '#vyx:tier_4_catalyst',
+  }).id('vyx:ad_astra_launch_pad_gated')
+
+  // Star Path Later Rockets: require Starmetal (Tier 2) and vyx:keystone_starbound (Tiers 3 & 4)
+  event.remove({ id: 'ad_astra:nasa_workbench/tier_2_rocket_from_nasa_workbench' })
+  event.custom({
+    type: 'ad_astra:nasa_workbench',
+    ingredients: [
+      { item: 'ad_astra:rocket_nose_cone' },
+      { tag: 'ad_astra:desh_blocks' },
+      { tag: 'ad_astra:desh_blocks' },
+      { item: 'astralsorcery:starmetal_ingot' },
+      { item: 'astralsorcery:starmetal_ingot' },
+      { tag: 'ad_astra:desh_blocks' },
+      { tag: 'ad_astra:desh_blocks' },
+      { item: 'ad_astra:rocket_fin' },
+      { item: 'ad_astra:desh_tank' },
+      { item: 'ad_astra:desh_tank' },
+      { item: 'ad_astra:rocket_fin' },
+      { item: 'ad_astra:rocket_fin' },
+      { item: 'ad_astra:desh_engine' },
+      { item: 'ad_astra:rocket_fin' },
+    ],
+    result: { count: 1, id: 'ad_astra:tier_2_rocket' },
+  }).id('vyx:ad_astra_tier_2_rocket_starpath')
+
+  event.remove({ id: 'ad_astra:nasa_workbench/tier_3_rocket_from_nasa_workbench' })
+  event.custom({
+    type: 'ad_astra:nasa_workbench',
+    ingredients: [
+      { item: 'ad_astra:rocket_nose_cone' },
+      { tag: 'ad_astra:ostrum_blocks' },
+      { tag: 'ad_astra:ostrum_blocks' },
+      { item: 'vyx:keystone_starbound' },
+      { item: 'vyx:keystone_starbound' },
+      { tag: 'ad_astra:ostrum_blocks' },
+      { tag: 'ad_astra:ostrum_blocks' },
+      { item: 'ad_astra:rocket_fin' },
+      { item: 'ad_astra:ostrum_tank' },
+      { item: 'ad_astra:ostrum_tank' },
+      { item: 'ad_astra:rocket_fin' },
+      { item: 'ad_astra:rocket_fin' },
+      { item: 'ad_astra:ostrum_engine' },
+      { item: 'ad_astra:rocket_fin' },
+    ],
+    result: { count: 1, id: 'ad_astra:tier_3_rocket' },
+  }).id('vyx:ad_astra_tier_3_rocket_starpath')
+
+  event.remove({ id: 'ad_astra:nasa_workbench/tier_4_rocket_from_nasa_workbench' })
+  event.custom({
+    type: 'ad_astra:nasa_workbench',
+    ingredients: [
+      { item: 'ad_astra:rocket_nose_cone' },
+      { tag: 'ad_astra:calorite_blocks' },
+      { tag: 'ad_astra:calorite_blocks' },
+      { item: 'vyx:keystone_starbound' },
+      { item: 'astralsorcery:celestial_crystal' },
+      { tag: 'ad_astra:calorite_blocks' },
+      { tag: 'ad_astra:calorite_blocks' },
+      { item: 'ad_astra:rocket_fin' },
+      { item: 'ad_astra:calorite_tank' },
+      { item: 'ad_astra:calorite_tank' },
+      { item: 'ad_astra:rocket_fin' },
+      { item: 'ad_astra:rocket_fin' },
+      { item: 'ad_astra:calorite_engine' },
+      { item: 'ad_astra:rocket_fin' },
+    ],
+    result: { count: 1, id: 'ad_astra:tier_4_rocket' },
+  }).id('vyx:ad_astra_tier_4_rocket_starpath')
+
+  // =========================================================================
+  // 8. DIVINERPG REALM PORTAL GATES (Iceika T2 -> Eden/Arcana/Wildwood T3 ->
+  //    Apalachia/Skythern/Mortum T4 -> Vethea T4-T5)
+  // =========================================================================
+  // Iceika (Tier 2): gate both Snow Globe and Ice Stone (which also lights Iceika via icy_fire)
+  event.remove({ output: 'divinerpg:snow_globe', not: { id: /^vyx:/ } })
+  event.shaped('divinerpg:snow_globe', [
+    'GCG',
+    'RSR',
+    'DBD',
+  ], {
+    G: '#c:glass_blocks/colorless',
+    C: '#vyx:tier_1_catalyst',
+    R: '#vyx:realm_t1',
+    S: 'minecraft:snow_block',
+    D: 'minecraft:diamond',
+    B: '#vyx:boss_t1',
+  }).id('vyx:divinerpg_snow_globe_gated')
+
+  event.remove({ id: 'divinerpg:shaped/ice_stone' })
+  event.shaped('divinerpg:ice_stone', [
+    'III',
+    'IBI',
+    'ICI',
+  ], {
+    I: 'divinerpg:ice_shards',
+    B: '#vyx:boss_t1',
+    C: '#vyx:tier_1_catalyst',
+  }).id('vyx:divinerpg_ice_stone_gated')
+
+  // Arcana (Tier 3): gate Arcana Portal Frame behind Tier 2 Realm + Boss + Catalyst
+  event.remove({ id: 'divinerpg:shaped/arcana_portal_frame' })
+  event.shaped('12x divinerpg:arcana_portal_frame', [
+    'RCR',
+    'ISI',
+    'GBG',
+  ], {
+    R: '#vyx:realm_t2',
+    C: '#vyx:tier_2_catalyst',
+    I: '#c:storage_blocks/iron',
+    S: '#divinerpg:gems/soulfire',
+    G: 'divinerpg:shadow_bar',
+    B: '#vyx:boss_t2',
+  }).id('vyx:divinerpg_arcana_frame_gated')
+
+  // Eden (Tier 3): Divine Stone creates Divine Flame -> Eden Rift/Portal; gate to Tier 3 entry
+  event.remove({ id: 'divinerpg:shaped/divine_stone' })
+  event.shaped('divinerpg:divine_stone', [
+    'DRD',
+    'DBD',
+    'DCD',
+  ], {
+    D: 'divinerpg:divine_shards',
+    R: '#vyx:realm_t2',
+    B: '#vyx:boss_t2',
+    C: '#vyx:tier_2_catalyst',
+  }).id('vyx:divinerpg_divine_stone_gated')
+
+  event.remove({ id: 'divinerpg:shaped/eden_block' })
+  event.shaped('divinerpg:eden_block', [
+    'EEE',
+    'ECE',
+    'EEE',
+  ], {
+    E: 'divinerpg:eden_chunk',
+    C: '#vyx:tier_2_catalyst',
+  }).id('vyx:divinerpg_eden_block_gated')
+
+  // Wildwood (Tier 3): frame requires Wildwood Chunks + Tier 3 Catalyst
+  event.remove({ id: 'divinerpg:shaped/wildwood_block' })
+  event.shaped('divinerpg:wildwood_block', [
+    'WWW',
+    'WCW',
+    'WWW',
+  ], {
+    W: 'divinerpg:wildwood_chunk',
+    C: '#vyx:tier_3_catalyst',
+  }).id('vyx:divinerpg_wildwood_block_gated')
+
+  // Apalachia (Tier 3->4): frame requires Apalachia Chunks + Tier 3 Boss + Tier 3 Catalyst
+  event.remove({ id: 'divinerpg:shaped/apalachia_block' })
+  event.shaped('divinerpg:apalachia_block', [
+    'AAA',
+    'ABA',
+    'ACA',
+  ], {
+    A: 'divinerpg:apalachia_chunk',
+    B: '#vyx:boss_t3',
+    C: '#vyx:tier_3_catalyst',
+  }).id('vyx:divinerpg_apalachia_block_gated')
+
+  // Skythern (Tier 4): frame requires Skythern Chunks + Tier 4 Realm + Tier 4 Catalyst
+  event.remove({ id: 'divinerpg:shaped/skythern_block' })
+  event.shaped('divinerpg:skythern_block', [
+    'SSS',
+    'SRS',
+    'SCS',
+  ], {
+    S: 'divinerpg:skythern_chunk',
+    R: '#vyx:realm_t4',
+    C: '#vyx:tier_4_catalyst',
+  }).id('vyx:divinerpg_skythern_block_gated')
+
+  // Mortum (Tier 4): frame requires Mortum Chunks + Tier 4 Boss + Tier 4 Catalyst
+  event.remove({ id: 'divinerpg:shaped/mortum_block' })
+  event.shaped('divinerpg:mortum_block', [
+    'MMM',
+    'MBM',
+    'MCM',
+  ], {
+    M: 'divinerpg:mortum_chunk',
+    B: '#vyx:boss_t4',
+    C: '#vyx:tier_4_catalyst',
+  }).id('vyx:divinerpg_mortum_block_gated')
+
+  // Vethea (Tier 4->5): Nightmare Bed requires Mortum Heart + Mortum Block + Tier 4 Boss + Realm + Catalyst
+  event.remove({ id: 'divinerpg:shaped/nightmare_bed' })
+  event.shaped('divinerpg:nightmare_bed', [
+    'HCH',
+    'RBR',
+    'MMM',
+  ], {
+    H: 'divinerpg:mortum_heart',
+    C: '#vyx:tier_4_catalyst',
+    R: '#vyx:realm_t4',
+    B: '#vyx:boss_t4',
+    M: 'divinerpg:mortum_block',
+  }).id('vyx:divinerpg_nightmare_bed_gated')
 
   // Gate Draconic Evolution Wyvern Core & Fusion Crafting Core behind Space (#vyx:realm_t5) + Tier 4 Boss + Catalyst
   event.remove({ output: 'draconicevolution:wyvern_core', not: { id: /^vyx:/ } })

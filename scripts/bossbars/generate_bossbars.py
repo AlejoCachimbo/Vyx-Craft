@@ -138,6 +138,13 @@ BOSS_DEFINITIONS = [
     ("endersent",                 "entity.legendary_monsters.endersent",        "translation", "legendary_monsters",    "void",      "purple", "Chorusent"),
     ("eldritch_golem",            "entity.thaumaturge.eldritch_golem",          "translation", "thaumaturge",           "eldritch",  "purple", "Eldritch Golem"),
     ("possessed_warden",          "entity.occultism.possessed_warden",          "translation", "occultism",             "sculk",     "blue",   "Possessed Warden"),
+    ("vampire_baron",             "entity.vampirism.vampire_baron",             "translation", "vampirism",             "blood",     "red",    "Vampire Baron"),
+    ("alpha_werewolf",            "entity.werewolves.alpha_werewolf",           "translation", "werewolves",            "bone",      "white",  "Alpha Werewolf"),
+    ("ad_astra_moon_boss",        "Super Lunarian",                             "contains",    "ad_astra_more_structures", "cosmic", "white",  "Super Lunarian"),
+    ("ad_astra_mars_boss",        "Super Raptor",                               "contains",    "ad_astra_more_structures", "magma",  "red",    "Super Raptor"),
+    ("ad_astra_mercury_boss",     "Super Mogler",                               "contains",    "ad_astra_more_structures", "magma",  "fire",   "Super Mogler"),
+    ("ad_astra_venus_boss",       "Super Evoker",                               "contains",    "ad_astra_more_structures", "eldritch","purple","Super Evoker"),
+    ("ad_astra_glacio_boss",      "Super Golem",                                "contains",    "ad_astra_more_structures", "ice",    "blue",   "Super Golem"),
 ]
 
 # Custom 182x5 health bar fill & dark desaturated background palettes.
@@ -759,23 +766,26 @@ def validate_all():
 
 
 def main():
-    TEX_OUT_DIR.mkdir(parents=True, exist_ok=True)
+    json_only = "--json-only" in sys.argv
     JSON_OUT_DIR.mkdir(parents=True, exist_ok=True)
-    LANG_OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
+    if not json_only:
+        TEX_OUT_DIR.mkdir(parents=True, exist_ok=True)
+        LANG_OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
 
-    # Clean old files in our owned dirs (including now-unused theme_*.png)
-    for old in JSON_OUT_DIR.glob("*.json"):
-        old.unlink()
-    for old in TEX_OUT_DIR.glob("*.png"):
-        old.unlink()
+        # Clean old files in our owned dirs (including now-unused theme_*.png)
+        for old in JSON_OUT_DIR.glob("*.json"):
+            old.unlink()
+        for old in TEX_OUT_DIR.glob("*.png"):
+            old.unlink()
 
     font = MinecraftBitmapFont(MC_CLIENT_JAR)
 
     # 0. Generate custom even-brightness 182x5 health bar fill & dark desaturated bg textures
-    for color_name in BAR_COLOR_STYLES:
-        bg_im, fg_im = render_health_bar_textures(color_name)
-        bg_im.save(TEX_OUT_DIR / f"bar_{color_name}_bg.png")
-        fg_im.save(TEX_OUT_DIR / f"bar_{color_name}_fg.png")
+    if not json_only:
+        for color_name in BAR_COLOR_STYLES:
+            bg_im, fg_im = render_health_bar_textures(color_name)
+            bg_im.save(TEX_OUT_DIR / f"bar_{color_name}_bg.png")
+            fg_im.save(TEX_OUT_DIR / f"bar_{color_name}_fg.png")
 
     # Pre-render in-memory base theme frames (never written to disk)
     theme_frames = {}
@@ -785,13 +795,14 @@ def main():
 
     sheet_entries = []
 
-    # 1. Generate 57 per-boss named overlays & EBB JSON definitions
+    # 1. Generate per-boss named overlays & EBB JSON definitions
     for stem, key, key_type, mod_id, theme_name, bar_color, display_name in BOSS_DEFINITIONS:
         pal = THEME_PALETTES[theme_name]
         text_color = tint_near_white(pal["H"], blend=0.22)
         named_img, ow, oh, hy = compose_named_overlay(theme_frames[theme_name], font, display_name, text_color)
         tex_name = f"boss_{stem}"
-        named_img.save(TEX_OUT_DIR / f"{tex_name}.png")
+        if not json_only:
+            named_img.save(TEX_OUT_DIR / f"{tex_name}.png")
         write_ebb_json(stem, make_boss_json(key, key_type, mod_id, tex_name, bar_color, ow, oh, hy))
         sheet_entries.append((f"{display_name} ({theme_name}, {ow}x{oh})", named_img, hy, bar_color, 0.55))
 
@@ -827,12 +838,17 @@ def main():
                 padded.alpha_composite(img1, (0, diff))
                 img1, oh1, hy1 = padded, oh1 + diff, hy2
 
-        img1.save(TEX_OUT_DIR / f"asc_{asc_id}.png")
-        img2.save(TEX_OUT_DIR / f"asc_{asc_id}_p2.png")
+        if not json_only:
+            img1.save(TEX_OUT_DIR / f"asc_{asc_id}.png")
+            img2.save(TEX_OUT_DIR / f"asc_{asc_id}_p2.png")
 
         write_ebb_json(f"asc_{asc_id}", make_ascendant_json(asc_id, p1_col, p2_col, ow1, oh1, hy1, ow2, oh2))
         sheet_entries.append((f"Asc P1: {title} ({ow1}x{oh1})", img1, hy1, p1_col, 0.72))
         sheet_entries.append((f"Asc P2: {title} ({ow2}x{oh2})", img2, hy1, p2_col, 0.35))
+
+    if json_only:
+        print(f"JSON-ONLY COMPLETE: wrote {len(BOSS_DEFINITIONS) + len(ASCENDANTS)} EBB JSON files to {JSON_OUT_DIR}")
+        return
 
     # 3. Write lang file (ONLY bossbar.vyx.* keys)
     with open(LANG_OUT_PATH, "w", encoding="utf-8") as f:

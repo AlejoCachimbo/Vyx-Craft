@@ -1,0 +1,1334 @@
+{
+	id: "75D028D1D8E21F95"
+	filename: "guide_big_cannons"
+	group: "24A7FAE85B5CD178"
+	icon: { id: "createbigcannons:cannon_mount" }
+	autofocus_id: "645D1FD8FE0E84D4"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 74
+	quest_links: [
+		{
+			id: "3E489793BA7FDFB3"
+			linked_quest: "27A888C397DF9193"
+			x: -3.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "40E1AF518125E0A5"
+			linked_quest: "7755266026728F19"
+			x: -3.0d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2571021263EC1B54"
+			linked_quest: "1EE4ECF109925716"
+			x: 17.5d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "700B3BE813F1D9FF"
+			linked_quest: "75F654D184F46919"
+			x: 25.0d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "7B12A4C2F5FA559D"
+			linked_quest: "35E332BBAE2AA9BE"
+			x: 25.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2276BE46674028E0"
+			linked_quest: "18895E8CB33E98FD"
+			x: -3.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "4D2196D0003B5F7B"
+			linked_quest: "4AD22D1502BDF271"
+			x: -0.5d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "31B76A4F78CDE171"
+			linked_quest: "22E5A6C238CFB3E2"
+			x: 2.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "645D1FD8FE0E84D4"
+			icon: { id: "createbigcannons:cannon_mount" }
+			x: 0.0d
+			y: 0.0d
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createbigcannons:log_cannon_end", count: 1 }
+					count: 1
+					id: "5A7EA3157C6D9369"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:log_cannon_chamber", count: 1 }
+					count: 1
+					id: "24AD51374115EB85"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:cannon_mount", count: 1 }
+					count: 1
+					id: "6A7098F73C05E70A"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 35, id: "441BE7C502FBD0D4" }
+				{
+					type: "item"
+					item: { id: "createbigcannons:log_cannon_chamber", count: 1 }
+					count: 2
+					id: "55492544B67719BC"
+				}
+				{
+					type: "item"
+					item: { id: "create:shaft", count: 1 }
+					count: 8
+					id: "2C4285C0431442BC"
+				}
+			]
+			dependencies: [ "27A888C397DF9193" ]
+		}
+		{
+			id: "3F934E96D68FBEEF"
+			icon: { id: "createbigcannons:cannon_carriage" }
+			x: 2.5d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createbigcannons:cannon_carriage", count: 1 }
+					count: 1
+					id: "20BEC6C16FDA3330"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:wrought_iron_drop_mortar_end", count: 1 }
+					count: 1
+					id: "37DBE0744FD8DDC4"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 55, id: "7C197B6D0FF59815" }
+				{
+					type: "item"
+					item: { id: "createbigcannons:pair_of_cannon_wheels", count: 1 }
+					count: 1
+					id: "131A74C2BFBE90B5"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:drop_mortar_shell", count: 1 }
+					count: 4
+					id: "2EE79758B2085244"
+				}
+			]
+			dependencies: [ "645D1FD8FE0E84D4" ]
+		}
+		{
+			id: "357B95DF2CB75721"
+			icon: { id: "createbigcannons:wrought_iron_cannon_chamber" }
+			x: 5.0d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createbigcannons:wrought_iron_cannon_end", count: 1 }
+					count: 1
+					id: "74D45FBF584BB659"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:wrought_iron_cannon_chamber", count: 1 }
+					count: 1
+					id: "6441323FCCDA4EC1"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 75, id: "49877472E2DCC38F" }
+				{
+					type: "item"
+					item: { id: "createbigcannons:wrought_iron_cannon_chamber", count: 1 }
+					count: 2
+					id: "14A2CE61D0FF3232"
+				}
+				{
+					type: "item"
+					item: { id: "create:iron_sheet", count: 1 }
+					count: 8
+					id: "746AA630CAFE11FD"
+				}
+			]
+			dependencies: [ "3F934E96D68FBEEF" ]
+		}
+		{
+			id: "40085EED6FDD3E33"
+			icon: { id: "createbigcannons:basin_foundry_lid" }
+			x: 7.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createbigcannons:basin_foundry_lid", count: 1 }
+					count: 1
+					id: "6A7758FA955F0A65"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:casting_sand", count: 1 }
+					count: 4
+					id: "49D7FC895FFE4DEB"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 100, id: "1E732EB2C7065E29" }
+				{
+					type: "item"
+					item: { id: "createbigcannons:casting_sand", count: 1 }
+					count: 16
+					id: "72E4BB14D12C1A71"
+				}
+				{
+					type: "item"
+					item: { id: "create:fluid_pipe", count: 1 }
+					count: 8
+					id: "12004DA0138BCD4B"
+				}
+			]
+			dependencies: [ "357B95DF2CB75721" ]
+		}
+		{
+			id: "7CC344FC75CC6DD9"
+			icon: { id: "createbigcannons:cannon_drill" }
+			x: 10.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createbigcannons:medium_cast_mould", count: 1 }
+					count: 1
+					id: "713539EB67858244"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:cannon_drill", count: 1 }
+					count: 1
+					id: "259BB6B130E72F85"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 135, id: "2995492E370E50A6" }
+				{
+					type: "item"
+					item: { id: "createbigcannons:small_cast_mould", count: 1 }
+					count: 1
+					id: "13EBA03289A7BADD"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:sliding_breech_cast_mould", count: 1 }
+					count: 1
+					id: "7257EE3B8E0DF458"
+				}
+				{
+					type: "item"
+					item: { id: "create:piston_extension_pole", count: 1 }
+					count: 8
+					id: "5700EEEE98459613"
+				}
+			]
+			dependencies: [ "40085EED6FDD3E33" ]
+		}
+		{
+			id: "6C037920132EB5EB"
+			icon: { id: "createbigcannons:cast_iron_sliding_breech" }
+			x: 12.5d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createbigcannons:cast_iron_cannon_barrel", count: 1 }
+					count: 1
+					id: "597CF772AA64DEDE"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:cast_iron_sliding_breech", count: 1 }
+					count: 1
+					id: "41EFC5C647BEAEB3"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 165, id: "1629CDD49920045C" }
+				{
+					type: "item"
+					item: { id: "createbigcannons:cast_iron_ingot", count: 1 }
+					count: 16
+					id: "77B7B2010677F4BF"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:cast_iron_cannon_chamber", count: 1 }
+					count: 1
+					id: "3C6ADB8BA27E4C9E"
+				}
+			]
+			dependencies: [ "7CC344FC75CC6DD9" ]
+		}
+		{
+			id: "2D48CC4DE0E47241"
+			icon: { id: "createbigcannons:quickfiring_mechanism" }
+			x: 15.0d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createbigcannons:bronze_cannon_barrel", count: 1 }
+					count: 1
+					id: "5600A6BFB584ED56"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:quickfiring_mechanism", count: 1 }
+					count: 1
+					id: "4EEBFBC2D8808E62"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 195, id: "2F141F5F99E9E03A" }
+				{
+					type: "item"
+					item: { id: "mekanism:ingot_bronze", count: 1 }
+					count: 16
+					id: "1BEDCC3157A1E2B5"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:big_cartridge_sheet", count: 1 }
+					count: 4
+					id: "4F17E225AAF2E558"
+				}
+			]
+			dependencies: [ "6C037920132EB5EB" ]
+		}
+		{
+			id: "70BB3FD8DC6D3863"
+			icon: { id: "createbigcannons:cannon_builder" }
+			x: 17.5d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createbigcannons:cannon_builder", count: 1 }
+					count: 1
+					id: "5FB9162A899CD527"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:cannon_welder", count: 1 }
+					count: 1
+					id: "2619FBE1CFA7BA98"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 235, id: "420F2368EFB82DB5" }
+				{
+					type: "item"
+					item: { id: "createbigcannons:large_cast_mould", count: 1 }
+					count: 1
+					id: "36E5468BDAD564C6"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:very_large_cast_mould", count: 1 }
+					count: 1
+					id: "11A86F0480322365"
+				}
+			]
+			dependencies: [ "2D48CC4DE0E47241" ]
+		}
+		{
+			id: "752F2DDABDE6BC60"
+			icon: { id: "createbigcannons:steel_screw_breech" }
+			x: 20.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createbigcannons:steel_cannon_barrel", count: 1 }
+					count: 1
+					id: "2E46A49068FC3961"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:steel_screw_breech", count: 1 }
+					count: 1
+					id: "40C88692BE45934B"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 290, id: "7DEA866465AC5FDE" }
+				{
+					type: "item"
+					item: { id: "oritech:steel_ingot", count: 1 }
+					count: 16
+					id: "72DD55E56337FE29"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:steel_screw_lock", count: 1 }
+					count: 1
+					id: "2DDE591A3656A713"
+				}
+			]
+			dependencies: [ "70BB3FD8DC6D3863" ]
+		}
+		{
+			id: "6F94A88C30CE4F9F"
+			icon: { id: "createbigcannons:nethersteel_screw_breech" }
+			x: 22.5d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createbigcannons:nethersteel_cannon_barrel", count: 1 }
+					count: 1
+					id: "25BE125901EFE168"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:nethersteel_screw_breech", count: 1 }
+					count: 1
+					id: "44164A76BB6FBB5E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 380, id: "247D6E858C4F37F5" }
+				{
+					type: "item"
+					item: { id: "createbigcannons:nethersteel_ingot", count: 1 }
+					count: 12
+					id: "3F2A1276BB22D3FF"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:nitropowder", count: 1 }
+					count: 16
+					id: "156EDC6B7242812F"
+				}
+			]
+			dependencies: [ "752F2DDABDE6BC60" ]
+		}
+		{
+			id: "4BF12B0682C836F5"
+			icon: { id: "createbigcannons:cannon_loader" }
+			x: 2.5d
+			y: -2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createbigcannons:cannon_loader", count: 1 }
+					count: 1
+					id: "23D3A264626766CE"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:ram_rod", count: 1 }
+					count: 1
+					id: "561A0952C27AB537"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:worm", count: 1 }
+					count: 1
+					id: "1C7AC7C5B5C543D8"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 55, id: "269EF53B2570EC11" }
+				{
+					type: "item"
+					item: { id: "create:piston_extension_pole", count: 1 }
+					count: 8
+					id: "7753CF6193808F5C"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:ram_head", count: 1 }
+					count: 1
+					id: "1982F4EC6B4D1931"
+				}
+			]
+			dependencies: [ "645D1FD8FE0E84D4" ]
+		}
+		{
+			id: "40955B32838EB4ED"
+			icon: { id: "createbigcannons:powder_charge" }
+			x: 5.0d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createbigcannons:powder_charge", count: 1 }
+					count: 4
+					id: "72555F4C4CF471E0"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:big_cartridge", count: 1 }
+					count: 1
+					id: "7C610755F928A935"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 80, id: "747EE875E35460B5" }
+				{
+					type: "item"
+					item: { id: "createbigcannons:powder_charge", count: 1 }
+					count: 8
+					id: "3587D02C2BD21391"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:packed_gunpowder", count: 1 }
+					count: 4
+					id: "207B36A90201A114"
+				}
+			]
+			dependencies: [ "4BF12B0682C836F5" ]
+		}
+		{
+			id: "37564153D4485042"
+			icon: { id: "createbigcannons:nitropowder" }
+			x: 7.5d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createbigcannons:packed_guncotton", count: 1 }
+					count: 2
+					id: "5F5EACF74779BEE5"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:nitropowder", count: 1 }
+					count: 4
+					id: "67C883D8E008255C"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 120, id: "4A487A1F180005C8" }
+				{
+					type: "item"
+					item: { id: "createbigcannons:nitropowder", count: 1 }
+					count: 12
+					id: "455488CFA1D365C6"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:congealed_nitro", count: 1 }
+					count: 4
+					id: "26E0C0FE4D8560E5"
+				}
+			]
+			dependencies: [ "40955B32838EB4ED" ]
+		}
+		{
+			id: "1624B0572A01E281"
+			icon: { id: "createbigcannons:solid_shot" }
+			x: 10.0d
+			y: -2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createbigcannons:solid_shot", count: 1 }
+					count: 1
+					id: "68D3652F3F056D4F"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:bag_of_grapeshot", count: 1 }
+					count: 1
+					id: "7105CDD73E53674D"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:drop_mortar_shell", count: 1 }
+					count: 1
+					id: "29F51968C0CA7F25"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 115, id: "3F8B8CE67DFA9E3E" }
+				{
+					type: "item"
+					item: { id: "createbigcannons:solid_shot", count: 1 }
+					count: 4
+					id: "1F2CB60E60EF5F8B"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:bag_of_grapeshot", count: 1 }
+					count: 4
+					id: "6DBD451ADBFB8A60"
+				}
+			]
+			dependencies: [ "40955B32838EB4ED" ]
+		}
+		{
+			id: "27A1C781A56E4C57"
+			icon: { id: "createbigcannons:he_shell" }
+			x: 12.5d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createbigcannons:he_shell", count: 1 }
+					count: 1
+					id: "584888575FB367A3"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:shrapnel_shell", count: 1 }
+					count: 1
+					id: "7B3EC80F0457DF7F"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:fluid_shell", count: 1 }
+					count: 1
+					id: "15AA485B926272BE"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 155, id: "2FADDF10A4F50F92" }
+				{
+					type: "item"
+					item: { id: "createbigcannons:he_shell", count: 1 }
+					count: 4
+					id: "398287BB2CC3433C"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:smoke_shell", count: 1 }
+					count: 2
+					id: "3707940C76AD0095"
+				}
+			]
+			dependencies: [ "1624B0572A01E281", "37564153D4485042" ]
+		}
+		{
+			id: "6CA68FF8D78CC1AF"
+			icon: { id: "createbigcannons:ap_shell" }
+			x: 15.0d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createbigcannons:ap_shell", count: 1 }
+					count: 1
+					id: "5C7A2ADE406DA9AE"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:block_armor_inspection_tool", count: 1 }
+					count: 1
+					id: "4CB2DF2B0CCD42CA"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 190, id: "723C588B9D9B17C7" }
+				{
+					type: "item"
+					item: { id: "createbigcannons:ap_shell", count: 1 }
+					count: 4
+					id: "255A382E3C3F4575"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:ap_shot", count: 1 }
+					count: 4
+					id: "50BB1645A48B670D"
+				}
+			]
+			dependencies: [ "27A1C781A56E4C57" ]
+		}
+		{
+			id: "2F71818F1B5EE7B1"
+			icon: { id: "createbigcannons:proximity_fuze" }
+			x: 17.5d
+			y: -2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createbigcannons:impact_fuze", count: 1 }
+					count: 2
+					id: "1DC11E987C205FE3"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:timed_fuze", count: 1 }
+					count: 2
+					id: "76085E8F3E18A6FC"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:proximity_fuze", count: 1 }
+					count: 2
+					id: "352FA90510B7C8EB"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 215, id: "782B650FDBB5DC04" }
+				{
+					type: "item"
+					item: { id: "createbigcannons:delayed_impact_fuze", count: 1 }
+					count: 4
+					id: "159CAC8F3FB9DE53"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:wired_fuze", count: 1 }
+					count: 4
+					id: "1EA535142AE49B0E"
+				}
+			]
+			dependencies: [ "6CA68FF8D78CC1AF" ]
+		}
+		{
+			id: "43BDCF85C66499C7"
+			icon: { id: "createbigcannons:autocannon_barrel_cast_mould" }
+			x: 10.0d
+			y: -5.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createbigcannons:autocannon_barrel_cast_mould", count: 1 }
+					count: 1
+					id: "3898F13B48B88289"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:autocannon_breech_cast_mould", count: 1 }
+					count: 1
+					id: "1038B0D561D5AAD2"
+				}
+				{
+					type: "item"
+					item: {
+						id: "createbigcannons:autocannon_recoil_spring_cast_mould"
+						count: 1
+					}
+					count: 1
+					id: "3FC95A53C2ED6F9C"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 145, id: "788BFEDAD79C823D" }
+				{
+					type: "item"
+					item: { id: "createbigcannons:recoil_spring", count: 1 }
+					count: 2
+					id: "1BF7EB6007BB4287"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:spring_wire", count: 1 }
+					count: 8
+					id: "50655723A24FAB01"
+				}
+			]
+			dependencies: [ "7CC344FC75CC6DD9" ]
+		}
+		{
+			id: "4DC91B6CCD9C102F"
+			icon: { id: "createbigcannons:autocannon_ammo_container" }
+			x: 12.5d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createbigcannons:cast_iron_autocannon_barrel", count: 1 }
+					count: 1
+					id: "66728433D1C5363C"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:cast_iron_autocannon_breech", count: 1 }
+					count: 1
+					id: "32091FCAFACD1E3B"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:autocannon_ammo_container", count: 1 }
+					count: 1
+					id: "2355A3039669302D"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 180, id: "771BCA1B32EB0D90" }
+				{
+					type: "item"
+					item: {
+						id: "createbigcannons:cast_iron_autocannon_recoil_spring"
+						count: 1
+					}
+					count: 1
+					id: "49946518340C3F14"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:autocannon_cartridge_sheet", count: 1 }
+					count: 8
+					id: "4B287DF7E42AC10D"
+				}
+			]
+			dependencies: [ "43BDCF85C66499C7" ]
+		}
+		{
+			id: "68674115F851C15E"
+			icon: { id: "createbigcannons:flak_autocannon_round" }
+			x: 15.0d
+			y: -5.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createbigcannons:ap_autocannon_round", count: 1 }
+					count: 4
+					id: "264BABEC8CA23A0B"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:flak_autocannon_round", count: 1 }
+					count: 4
+					id: "61677A177857A2A6"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 200, id: "1BAC187E821433DF" }
+				{
+					type: "item"
+					item: { id: "createbigcannons:empty_autocannon_cartridge", count: 1 }
+					count: 16
+					id: "3BFD992F59748F79"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:tracer_tip", count: 1 }
+					count: 8
+					id: "3870E1D1D7A98085"
+				}
+			]
+			dependencies: [ "4DC91B6CCD9C102F" ]
+		}
+		{
+			id: "3183D466CC40E21C"
+			icon: { id: "cbc_at:heavy_autocannon_ammo_box" }
+			x: 17.5d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "cbc_at:heavy_autocannon_ammo_box", count: 1 }
+					count: 1
+					id: "3BB5C9D36CE6DCDC"
+				}
+				{
+					type: "item"
+					item: { id: "cbc_at:ha_apds_item", count: 1 }
+					count: 4
+					id: "657CD25AC1392780"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 240, id: "7236011471D08553" }
+				{
+					type: "item"
+					item: { id: "cbc_at:heavy_autocannon_empty_cartridge", count: 1 }
+					count: 8
+					id: "6F2AAC4BD02D61E7"
+				}
+				{
+					type: "item"
+					item: { id: "cbc_at:ha_he_item", count: 1 }
+					count: 4
+					id: "3CA716FD1174E350"
+				}
+			]
+			dependencies: [ "68674115F851C15E" ]
+		}
+		{
+			id: "4E67A5661B58470E"
+			icon: { id: "cbc_at:steel_muzzle_brake" }
+			x: 20.0d
+			y: -5.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "cbc_at:steel_rifled_barrel", count: 1 }
+					count: 1
+					id: "4174C5476D453915"
+				}
+				{
+					type: "item"
+					item: { id: "cbc_at:steel_muzzle_brake", count: 1 }
+					count: 1
+					id: "3BEA7CC55799D5C7"
+				}
+				{
+					type: "item"
+					item: { id: "cbc_at:steel_fume_extractor", count: 1 }
+					count: 1
+					id: "654D71C468C3F12C"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 285, id: "7E12450C4C556260" }
+				{
+					type: "item"
+					item: { id: "cbc_at:steel_silencer", count: 1 }
+					count: 1
+					id: "1EC7CA4B33042B9A"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:steel_ingot", count: 1 }
+					count: 8
+					id: "4939202C043E2CB7"
+				}
+			]
+			dependencies: [ "3183D466CC40E21C", "752F2DDABDE6BC60" ]
+		}
+		{
+			id: "184532F4FA8B6D71"
+			icon: { id: "cbc_at:steel_rocket_pod_rail" }
+			x: 22.5d
+			y: -5.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "cbc_at:wrought_iron_medium_rocket_rail", count: 1 }
+					count: 1
+					id: "3E7274D6BA65D9D9"
+				}
+				{
+					type: "item"
+					item: { id: "cbc_at:steel_rocket_pod_rail", count: 1 }
+					count: 1
+					id: "5493FA970F149788"
+				}
+				{
+					type: "item"
+					item: { id: "cbc_at:he_rocket_item", count: 1 }
+					count: 2
+					id: "203A315D3351E514"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 330, id: "2A3545B75FC34DA6" }
+				{
+					type: "item"
+					item: { id: "cbc_at:ap_rocket_item", count: 1 }
+					count: 4
+					id: "2FC63E21498664E1"
+				}
+				{
+					type: "item"
+					item: { id: "cbc_at:flak_rocket_item", count: 1 }
+					count: 4
+					id: "2C190B2F53668BD9"
+				}
+			]
+			dependencies: [ "4E67A5661B58470E" ]
+		}
+		{
+			id: "161604D56DD46DDA"
+			icon: { id: "create_radar:radar_dish_block" }
+			x: 5.0d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create_radar:radar_bearing", count: 1 }
+					count: 1
+					id: "4BAECEB708D5D50E"
+				}
+				{
+					type: "item"
+					item: { id: "create_radar:radar_receiver_block", count: 1 }
+					count: 1
+					id: "27F74F72C442A323"
+				}
+				{
+					type: "item"
+					item: { id: "create_radar:radar_dish_block", count: 1 }
+					count: 4
+					id: "793BA3E882AD7ADC"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 115, id: "2D7E126FD637276E" }
+				{
+					type: "item"
+					item: { id: "create_radar:radar_dish_block", count: 1 }
+					count: 8
+					id: "57310FE6314C96FA"
+				}
+				{
+					type: "item"
+					item: { id: "create_radar:radar_plate_block", count: 1 }
+					count: 4
+					id: "575F1D60D0EEB326"
+				}
+			]
+			dependencies: [ "357B95DF2CB75721" ]
+		}
+		{
+			id: "21DB2661E50B777C"
+			icon: { id: "create_radar:monitor" }
+			x: 7.5d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create_radar:monitor", count: 1 }
+					count: 4
+					id: "7B2AFF3A33BAEDA9"
+				}
+				{
+					type: "item"
+					item: { id: "create_radar:data_link", count: 1 }
+					count: 1
+					id: "422B02275E98A9F2"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 145, id: "194AD8BD28D64904" }
+				{
+					type: "item"
+					item: { id: "create_radar:monitor", count: 1 }
+					count: 4
+					id: "39FBE5982AB1E09B"
+				}
+				{
+					type: "item"
+					item: { id: "create_radar:binoculars", count: 1 }
+					count: 1
+					id: "45AF34EDEAE03760"
+				}
+			]
+			dependencies: [ "161604D56DD46DDA" ]
+		}
+		{
+			id: "4CFCDE040A5E5EDE"
+			icon: { id: "create_radar:target_filter_item" }
+			x: 10.0d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create_radar:radar_filter_item", count: 1 }
+					count: 1
+					id: "14B4E64583875986"
+				}
+				{
+					type: "item"
+					item: { id: "create_radar:target_filter_item", count: 1 }
+					count: 1
+					id: "2D10BCA47A3973B6"
+				}
+				{
+					type: "item"
+					item: { id: "create_radar:ident_filter_item", count: 1 }
+					count: 1
+					id: "44D795DA08B28CEC"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 175, id: "69072783222ADD07" }
+				{
+					type: "item"
+					item: { id: "create_radar:network_filterer", count: 1 }
+					count: 1
+					id: "31B9E20755353B29"
+				}
+				{
+					type: "item"
+					item: { id: "create_radar:radar_safe_zone_designator", count: 1 }
+					count: 1
+					id: "4674E46C664B18EA"
+				}
+			]
+			dependencies: [ "21DB2661E50B777C" ]
+		}
+		{
+			id: "7F030508AF35DD8B"
+			icon: { id: "create_radar:fire_controller" }
+			x: 12.5d
+			y: 2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create_radar:auto_yaw_controller", count: 1 }
+					count: 1
+					id: "776127517D0BCEDB"
+				}
+				{
+					type: "item"
+					item: { id: "create_radar:auto_pitch_controller", count: 1 }
+					count: 1
+					id: "4363E3DC880DAFCF"
+				}
+				{
+					type: "item"
+					item: { id: "create_radar:fire_controller", count: 1 }
+					count: 1
+					id: "28FF2D9D9B1CDC93"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 220, id: "3328CF6A7B6DD947" }
+				{
+					type: "item"
+					item: { id: "create_radar:data_link", count: 1 }
+					count: 2
+					id: "2A2D4A6855F4E971"
+				}
+				{
+					type: "item"
+					item: { id: "create_radar:advanced_proxy_fuze", count: 1 }
+					count: 4
+					id: "4CDB23A8513CDCED"
+				}
+			]
+			dependencies: [ "4CFCDE040A5E5EDE" ]
+		}
+		{
+			id: "33EECA364EB7A7B8"
+			icon: { id: "create_radar:directional_jammer" }
+			x: 15.0d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create_radar:sonar_bearing", count: 1 }
+					count: 1
+					id: "48E5D2EA2ACEF9E9"
+				}
+				{
+					type: "item"
+					item: { id: "create_radar:radar_warning_receiver", count: 1 }
+					count: 1
+					id: "4B8C401D149A0EE0"
+				}
+				{
+					type: "item"
+					item: { id: "create_radar:directional_jammer", count: 1 }
+					count: 1
+					id: "71B333A8D03FB997"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 250, id: "7429EABCBB75E282" }
+				{
+					type: "item"
+					item: { id: "create_radar:sonar_sensor", count: 1 }
+					count: 4
+					id: "1A0778F8FD32E9F1"
+				}
+				{
+					type: "item"
+					item: { id: "create:electron_tube", count: 1 }
+					count: 4
+					id: "25B5CBA22945A33B"
+				}
+			]
+			dependencies: [ "7F030508AF35DD8B" ]
+		}
+		{
+			id: "207A87213A62F38D"
+			icon: { id: "create_radar:plane_radar" }
+			x: 17.5d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create_radar:identification_transponder", count: 1 }
+					count: 1
+					id: "229C3AC63AFB5C3E"
+				}
+				{
+					type: "item"
+					item: { id: "create_radar:sky_radar", count: 1 }
+					count: 1
+					id: "223C0EABC29E6097"
+				}
+				{
+					type: "item"
+					item: { id: "create_radar:plane_radar", count: 1 }
+					count: 1
+					id: "16F1A967C9D1D77F"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 280, id: "4504993FDFC7AFE8" }
+				{
+					type: "item"
+					item: { id: "create_radar:identification_transponder", count: 1 }
+					count: 2
+					id: "23F1E037A40DD698"
+				}
+				{
+					type: "item"
+					item: { id: "create:precision_mechanism", count: 1 }
+					count: 1
+					id: "53C0A43F51412384"
+				}
+			]
+			dependencies: [ "33EECA364EB7A7B8" ]
+		}
+		{
+			id: "496E726A92C3BF48"
+			icon: { id: "computercraft:computer_advanced" }
+			x: 20.0d
+			y: 2.5d
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [ { type: "checkmark", id: "2444385640EE8A98" } ]
+			rewards: [
+				{ type: "xp", xp: 300, id: "1B6D831881C8A693" }
+				{
+					type: "item"
+					item: { id: "computercraft:wired_modem", count: 1 }
+					count: 2
+					id: "3BAB5BB92B598250"
+				}
+				{
+					type: "item"
+					item: { id: "computercraft:cable", count: 1 }
+					count: 8
+					id: "7D0FDC4157A4C044"
+				}
+			]
+			dependencies: [ "207A87213A62F38D" ]
+		}
+		{
+			id: "547E8B3AEE407E01"
+			icon: { id: "vyx:keystone_ballistic" }
+			x: 22.5d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [ { type: "checkmark", id: "7D99C369E27DE765" } ]
+			rewards: [
+				{ type: "xp", xp: 360, id: "76D81EED2BAC8E6B" }
+				{
+					type: "item"
+					item: { id: "createbigcannons:nethersteel_ingot", count: 1 }
+					count: 6
+					id: "173851B1D650AFDF"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 16
+					id: "7500EE096A6D6E1E"
+				}
+			]
+			dependencies: [ "6F94A88C30CE4F9F", "496E726A92C3BF48" ]
+		}
+	]
+}

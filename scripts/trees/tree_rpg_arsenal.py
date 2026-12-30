@@ -40,7 +40,7 @@ TREES = [
                 "xp": 30,
                 "shape": "circle",
                 "desc": [
-                    "Craft a basic Leather Backpack from four leather, four string, and a chest in the center. Equip it in your Curios back slot so you can open it on the move with the backpack keybind instead of placing chests on the ground.",
+                    "Craft a basic Leather Backpack from four leather, four string, and a chest in the center. Equip it in your Accessories back slot so you can open it on the move with the backpack keybind instead of placing chests on the ground.",
                     "Even the starter pack comes with an upgrade slot and keeps all stored items when upgraded to higher tiers. Hold onto the Upgrade Bases rewarded here so you can slot pickup, feeding, or magnet modules as soon as your iron comes online.",
                 ],
             },
@@ -332,7 +332,7 @@ TREES = [
                 "xp": 130,
                 "shape": "diamond",
                 "desc": [
-                    "Craft Iron Dragonfly Armor from iron ingots and leather (check JEI) and equip it onto a tamed Dragonfly companion. Armor sharply boosts your companion's survivability against stray skeletons and nocturnal ambushes.",
+                    "Craft Iron Dragonfly Armor from iron ingots and leather (check EMI) and equip it onto a tamed Dragonfly companion. Armor sharply boosts your companion's survivability against stray skeletons and nocturnal ambushes.",
                     "You also receive a Sea-Pearl Necklace—found by diving for clams and sea bunnies—which grants aquatic agility, plus Diamond Dragonfly Armor for when your winged scout joins you in tougher Tier 2–3 regions.",
                 ],
             },
@@ -357,7 +357,7 @@ TREES = [
             {
                 "id": "jewelers_kit",
                 "title": "Jeweler's Kit & Gem Veins",
-                "subtitle": "Unlock custom Rings & Necklaces for your Curios slots",
+                "subtitle": "Unlock custom Rings & Necklaces for your Accessories slots",
                 "x": 22.5,
                 "y": -2.5,
                 "deps": ["bounty_decrees"],
@@ -367,8 +367,8 @@ TREES = [
                 "xp": 145,
                 "shape": "square",
                 "desc": [
-                    "Craft the Jeweler's Kit (check JEI for planks, gold, and iron components) and place it in your workshop. While mining underground, keep an eye out for Gem Veins and Deepslate Gem Veins that drop Rubies, Sapphires, Citrines, Jades, Topaz, and Tanzanite.",
-                    "Jewelry equips straight into your Curios Ring and Necklace slots, stacking raw stats like Attack Damage, Crit Chance, Spell Power, Ranged Damage, or Max Health without taking up armor space.",
+                    "Craft the Jeweler's Kit (check EMI for planks, gold, and iron components) and place it in your workshop. While mining underground, keep an eye out for Gem Veins and Deepslate Gem Veins that drop Rubies, Sapphires, Citrines, Jades, Topaz, and Tanzanite.",
+                    "Jewelry equips straight into your Accessories Ring and Necklace slots, stacking raw stats like Attack Damage, Crit Chance, Spell Power, Ranged Damage, or Max Health without taking up armor space.",
                 ],
             },
             {
@@ -385,13 +385,13 @@ TREES = [
                 "shape": "circle",
                 "desc": [
                     "Use your Jeweler's Kit or crafting bench with gold ingots and a Ruby to forge a Ruby Ring, or choose Sapphire, Citrine, Topaz, Jade, or Tanzanite to match your combat class. Each gemstone boosts a distinct attribute family.",
-                    "Pair your melee, archer, or mage weapons with matching Rings and Necklaces so every Curios slot contributes to your DPS. Don't forget you can test the exact damage gain on your Target Dummy immediately after equipping them.",
+                    "Pair your melee, archer, or mage weapons with matching Rings and Necklaces so every Accessories slot contributes to your DPS. Don't forget you can test the exact damage gain on your Target Dummy immediately after equipping them.",
                 ],
             },
             {
                 "id": "netherite_jewelry",
                 "title": "Netherite & Unique Jewelry",
-                "subtitle": "Smith Tier 4–5 gemstone bands and hunt legendary Curios",
+                "subtitle": "Smith Tier 4–5 gemstone bands and hunt legendary accessories",
                 "x": 27.5,
                 "y": -2.5,
                 "deps": ["gem_rings"],
@@ -438,7 +438,7 @@ TREES = [
                 "xp": 70,
                 "shape": "square",
                 "desc": [
-                    "Craft the Wildernature Field Guide from a book, leather, and wilderness materials (see JEI) to inspect detailed profiles on deer, bison, swift foxes, cassowaries, turkeys, and forest scavengers.",
+                    "Craft the Wildernature Field Guide from a book, leather, and wilderness materials (see EMI) to inspect detailed profiles on deer, bison, swift foxes, cassowaries, turkeys, and forest scavengers.",
                     "Knowing where herds graze and how burrows or hollow caches spawn helps you harvest pelts, truffles, and unique drops cleanly instead of hunting blind across the continent.",
                 ],
             },
@@ -455,7 +455,7 @@ TREES = [
                 "xp": 95,
                 "shape": "circle",
                 "desc": [
-                    "Tailor a Fur Cloak from Wildernature pelts and Thick Leather to wrap yourself in true frontier style. Check JEI for the exact stitching layout.",
+                    "Tailor a Fur Cloak from Wildernature pelts and Thick Leather to wrap yourself in true frontier style. Check EMI for the exact stitching layout.",
                     "Pair the Fur Cloak with your backpack and camp gear when trekking across snowy peaks or taigas. The rewarded Hollow Cache also lets you hide compact trail stashes in natural log pockets along your exploration routes.",
                 ],
             },
@@ -500,14 +500,14 @@ TREES = [
                 "x": 17.5,
                 "y": -5.0,
                 "deps": ["herd_horn"],
-                "item": "wildernature:deer_trophy",
+                "item": "naturalist:antler*4",
                 "icon": "wildernature:deer_trophy",
-                "reward": "wildernature:bison_trophy wildernature:swift_fox_trophy",
+                "reward": "wildernature:deer_trophy wildernature:bison_trophy wildernature:swift_fox_trophy",
                 "xp": 185,
                 "shape": "hexagon",
                 "desc": [
-                    "Earn or craft a Deer Trophy from Wildernature hunting contracts and mount it proudly on the wall of your hunting cabin or guild hall.",
-                    "Completing this capstone grants both the Bison Trophy and Swift Fox Trophy to finish out your lodge collection, celebrating mastery over Vyx-Craft's living wilderness.",
+                    "Collect four Antlers from the deer herds to earn your first mounted trophy for your hunting cabin or guild hall.",
+                    "Completing this capstone grants the Deer, Bison and Swift Fox Trophies to finish out your lodge collection, celebrating mastery over Vyx-Craft's living wilderness.",
                 ],
             },
             # =================================================================
@@ -561,7 +561,7 @@ TREES = [
                 "shape": "hexagon",
                 "desc": [
                     "Craft an Anvil from three iron blocks and four iron ingots to fuse Combat Roll, weapon, and armor books as your Pufferfish's Skills build matures into mid-game.",
-                    "Around Tier 2 (Contested: 1.55x boss HP) and Tier 3 (Perilous: 2.15x boss HP), unfocused builds begin to feel sluggish. Push deeper down one or two Pufferfish's Skills paths—like Melee Crit, Marksman, Tank Toughness, or Arcane—to unlock major keystone bonuses.",
+                    "Around Tier 2 (Skyfire: 1.85x boss HP) and Tier 3 (Perilous: 2.75x boss HP), unfocused builds begin to feel sluggish. Push deeper down one or two Pufferfish's Skills paths—like Melee Crit, Marksman, Tank Toughness, or Arcane—to unlock major keystone bonuses.",
                 ],
             },
             {
@@ -594,7 +594,7 @@ TREES = [
                 "xp": 310,
                 "shape": "hexagon",
                 "desc": [
-                    "Craft an L2Complements Totem of Dream (check EMI) and carry it in your Curios/Accessories Charm bay or offhand—upgradable later into the reusable Eternal Totem of Dream.",
+                    "Craft an L2Complements Totem of Dream (check EMI) and carry it in your Accessories Charm bay or offhand—upgradable later into the reusable Eternal Totem of Dream.",
                     "If a boss slam or Void fall would kill you in the End, Aether, or Space, the Totem of Dream intercepts death and warps you safely home with full gear intact—an unmatched safety net alongside Corail Tombstone's void-safe graves and PlayerRevive.",
                 ],
             },
@@ -615,13 +615,13 @@ TREES = [
                 "shape": "square",
                 "desc": [
                     "Collect Relic Experience Bottles from dungeon loot, Mimics, or by using equipped Relics in the field. Right-click a Relic in your inventory to open its interactive Research & Leveling screen.",
-                    "Every Relic has multiple upgradeable abilities, star quality ratings, and rerollable stat spreads. Investing Relic XP transforms quirky curios into permanent endgame powerhouses—especially when you chase Flawless rolls.",
+                    "Every Relic has multiple upgradeable abilities, star quality ratings, and rerollable stat spreads. Investing Relic XP transforms quirky accessories into permanent endgame powerhouses—especially when you chase Flawless rolls.",
                 ],
             },
             {
                 "id": "mobility_artifacts",
                 "title": "Mobility Artifacts",
-                "subtitle": "Hunt Mimics and campsites for speed and aerial curios",
+                "subtitle": "Hunt Mimics and campsites for speed and aerial accessories",
                 "x": 15.0,
                 "y": 5.0,
                 "deps": ["relic_xp_bottle"],
@@ -631,14 +631,14 @@ TREES = [
                 "xp": 160,
                 "shape": "circle",
                 "desc": [
-                    "Explore underground campsites, Lootr dungeon chests, and suspicious chests (watch out for Mimics!) to claim Running Shoes. Equip them in your Curios Feet slot for effortless sprint speed and step-assist.",
+                    "Explore underground campsites, Lootr dungeon chests, and suspicious chests (watch out for Mimics!) to claim Running Shoes. Equip them in your Accessories Feet slot for effortless sprint speed and step-assist.",
                     "Completing this hunt also awards a Cloud in a Bottle for mid-air double jumps. Stacking mobility Artifacts with Combat Roll turns every boss arena into your playground.",
                 ],
             },
             {
                 "id": "combat_artifacts",
                 "title": "Combat Relics & Gloves",
-                "subtitle": "Amplify Better Combat swings with Curios hand artifacts",
+                "subtitle": "Amplify Better Combat swings with Accessories hand artifacts",
                 "x": 17.5,
                 "y": 5.0,
                 "deps": ["mobility_artifacts"],
@@ -648,7 +648,7 @@ TREES = [
                 "xp": 210,
                 "shape": "circle",
                 "desc": [
-                    "Hunt down a Power Glove from dungeon chests or Mimics and equip it in your Curios Hands slot for a flat melee damage boost on every swing.",
+                    "Hunt down a Power Glove from dungeon chests or Mimics and equip it in your Accessories Hands slot for a flat melee damage boost on every swing.",
                     "Pair it with the rewarded Feral Claws (increased attack speed) or swap in Fire Gauntlets and Vampiric Gloves as you find them. Fast Better Combat weapons like Twinblades, Katanas, and L2 Claws scale dramatically with flat damage and attack-speed gloves.",
                 ],
             },
@@ -693,7 +693,7 @@ TREES = [
                 "xp": 25,
                 "shape": "hexagon",
                 "desc": [
-                    "Craft an Iron Longsword from iron ingots and sticks (check JEI for Simply Swords patterns) to feel how Better Combat transforms melee fighting. Every weapon class carries its own swing arc, combo sequence, and reach.",
+                    "Craft an Iron Longsword from iron ingots and sticks (check EMI for Simply Swords patterns) to feel how Better Combat transforms melee fighting. Every weapon class carries its own swing arc, combo sequence, and reach.",
                     "Vyx-Craft balances bosses across five distinct tiers—starting with Tier 1 Frontier (~7–10 weapon DMG). From this root you can climb the Melee Spine, branch upward into the full Ranged & Blackpowder Arsenal, or dive downward into modular Silent Gear forging and Immersive Armors.",
                 ],
             },
@@ -710,7 +710,7 @@ TREES = [
                 "xp": 35,
                 "shape": "circle",
                 "desc": [
-                    "Craft a wrapped Handle (sticks plus string or leather) and a reinforced Pole (sticks plus wool or leather; check JEI). Almost every Spartan Weaponry melee blade, polearm, and javelin requires one of these reinforced grips.",
+                    "Craft a wrapped Handle (sticks plus string or leather) and a reinforced Pole (sticks plus wool or leather; check EMI). Almost every Spartan Weaponry melee blade, polearm, and javelin requires one of these reinforced grips.",
                     "Batch-crafting handles and poles early lets you freely experiment with Spartan Weaponry's massive roster—from fast Sabers and Parrying Daggers to armor-cracking Warhammers and long-reach Pikes.",
                 ],
             },
@@ -761,7 +761,7 @@ TREES = [
                 "xp": 90,
                 "shape": "hexagon",
                 "desc": [
-                    "Forge a Diamond Twinblade from diamonds and sticks (check JEI). Twinblades deliver flowing, multi-hit Better Combat arcs that shred mob packs and trigger on-hit enchantments, Feral Claws, and lifesteal effects rapidly.",
+                    "Forge a Diamond Twinblade from diamonds and sticks (check EMI). Twinblades deliver flowing, multi-hit Better Combat arcs that shred mob packs and trigger on-hit enchantments, Feral Claws, and lifesteal effects rapidly.",
                     "Diamond Simply Swords, Spartan arms, and early Silent Gear alloys mark the upper edge of Tier 1 Frontier, giving you the punch needed to clear Ferrous Wroughtnaut, Twilight Naga, and Aether Sliders.",
                 ],
             },
@@ -796,7 +796,7 @@ TREES = [
                 "shape": "hexagon",
                 "desc": [
                     "Upgrade a Diamond Claymore on a Smithing Table with a Netherite Upgrade Smithing Template and Netherite Ingot. Heavy two-handed Claymores hit like siege hammers with generous Better Combat arcs.",
-                    "Tier 2 Contested bosses (1.55x HP, 1.30x DMG)—such as the Hydra, Valkyrie Queen, Frostmaw, and Netherite Monstrosity—are tuned around Netherite, Twilight, and Aether weaponry. Enchant and reforge this blade before diving into their arenas.",
+                    "Tier 2 Skyfire bosses (1.85x HP, 1.45x DMG)—such as the Hydra, Valkyrie Queen, Frostmaw, and Netherite Monstrosity—are tuned around Netherite, Twilight, and Aether weaponry. Enchant and reforge this blade before diving into their arenas.",
                 ],
             },
             {
@@ -812,7 +812,7 @@ TREES = [
                 "xp": 185,
                 "shape": "diamond",
                 "desc": [
-                    "Hunt down a Runic Tablet from dungeon chests or boss loot and combine it with a Diamond or Netherite weapon (check JEI for Simply Swords Runic recipes) to forge a Runic Katana or your preferred Runic class.",
+                    "Hunt down a Runic Tablet from dungeon chests or boss loot and combine it with a Diamond or Netherite weapon (check EMI for Simply Swords Runic recipes) to forge a Runic Katana or your preferred Runic class.",
                     "Runic weapons awaken innate elemental and arcane procs on top of normal enchantments and Apotheosis sockets. Also keep an eye out for Simply Swords Unique relics like Emberblade, Frostfall, Tempest, and Mjolnir in treasure vaults.",
                 ],
             },
@@ -830,7 +830,7 @@ TREES = [
                 "shape": "hexagon",
                 "desc": [
                     "Obtain Black Steel Ingots from Cataclysm's dungeons or Deepling foes (or Ancient Metal from the Ancient Remnant's pyramid) and forge a Simply Cataclysm Claymore, Halberd, or Glaive.",
-                    "Tier 3 Perilous bosses (2.15x HP, 1.55x DMG)—spanning the Undergarden, Eternal Starlight, Ancient Remnant, Leviathan, and Maledictus—expect ~16–23 weapon DMG. Simply Cataclysm lets you bring Cataclysm's metals into every Better Combat moveset.",
+                    "Tier 3 Perilous bosses (2.75x HP, 1.80x DMG)—spanning the Undergarden, Eternal Starlight, Ancient Remnant, Leviathan, and Maledictus—expect ~16–23 weapon DMG. Simply Cataclysm lets you bring Cataclysm's metals into every Better Combat moveset.",
                 ],
             },
             {
@@ -859,7 +859,7 @@ TREES = [
                 "deps": ["l2_tier3_sculk"],
                 "item": "simplycataclysm:cursium_scythe",
                 "icon": "simplycataclysm:cursium_scythe",
-                "reward": "cataclysm:cursium_ingot*2 cataclysm:witherite_ingot*2",
+                "reward": "cataclysm:cursium_ingot*2 minecraft:golden_apple*4",
                 "xp": 325,
                 "shape": "circle",
                 "desc": [
@@ -934,7 +934,7 @@ TREES = [
                 "xp": 45,
                 "shape": "circle",
                 "desc": [
-                    "Craft a Small Arrow Quiver from leather and arrows, then upgrade it into a Medium Arrow Quiver using a Medium Quiver Brace (check JEI). Equip it in your Curios slot or inventory so bows draw directly from it.",
+                    "Craft a Small Arrow Quiver from leather and arrows, then upgrade it into a Medium Arrow Quiver using a Medium Quiver Brace (check EMI). Equip it in your Accessories slot or inventory so bows draw directly from it.",
                     "You can also craft Bolt Quivers for Spartan Heavy Crossbows and upgrade quivers up to Large and Huge capacities later. Keeping ammo segregated in a quiver frees valuable slots for dungeon loot.",
                 ],
             },
@@ -985,7 +985,7 @@ TREES = [
                 "xp": 95,
                 "shape": "circle",
                 "desc": [
-                    "Craft a Copper Crossbow from Better Crossbows (check JEI for copper ingots, sticks, string, and a tripwire hook). Metal-framed crossbows improve reload rhythm, durability, and projectile velocity over vanilla wooden frames.",
+                    "Craft a Copper Crossbow from Better Crossbows (check EMI for copper ingots, sticks, string, and a tripwire hook). Metal-framed crossbows improve reload rhythm, durability, and projectile velocity over vanilla wooden frames.",
                     "Test the rewarded Gold Crossbow as well—it draws swiftly and accepts high-tier enchantments easily. Pre-loading two or three crossbows on your hotbar lets you open any boss fight with an instant multi-bolt volley.",
                 ],
             },
@@ -1036,7 +1036,7 @@ TREES = [
                 "xp": 220,
                 "shape": "diamond",
                 "desc": [
-                    "Explore dungeon vaults, treasure rooms, and boss chests—or check JEI for pack recipes—to obtain a Simply Bows Unique Bow. These stylized bows unleash special elemental themes ranging from blossom, vine, and bee swarms to ice, echo, and cosmic shots.",
+                    "Explore dungeon vaults, treasure rooms, and boss chests—or check EMI for pack recipes—to obtain a Simply Bows Unique Bow. These stylized bows unleash special elemental themes ranging from blossom, vine, and bee swarms to ice, echo, and cosmic shots.",
                     "Simply Bows weapons carry Vyx-Craft's 1.40x Tier 3 Perilous ranged scaling, making them ideal companions for Eternal Starlight, the Undergarden, and mid-game dragon hunts.",
                 ],
             },
@@ -1073,7 +1073,7 @@ TREES = [
                 "xp": 60,
                 "shape": "circle",
                 "desc": [
-                    "Craft Paper Cartridges from gunpowder, iron nuggets, and paper (check JEI for Musket Mod's exact yield). Every pistol, musket, and blunderbuss consumes one cartridge per reload.",
+                    "Craft Paper Cartridges from gunpowder, iron nuggets, and paper (check EMI for Musket Mod's exact yield). Every pistol, musket, and blunderbuss consumes one cartridge per reload.",
                     "Keep a stack or two tucked into your Sophisticated Backpack with a Stack Upgrade so you never run dry mid-dungeon. Setting up a Creeper farm or Bountiful gunpowder contracts makes blackpowder practically free.",
                 ],
             },
@@ -1124,7 +1124,7 @@ TREES = [
                 "xp": 135,
                 "shape": "diamond",
                 "desc": [
-                    "Craft a Blunderbuss from copper or iron barrels, flint and steel, and planks (check JEI). Instead of a single slug, it discharges a wide cone of scorching pellets.",
+                    "Craft a Blunderbuss from copper or iron barrels, flint and steel, and planks (check EMI). Instead of a single slug, it discharges a wide cone of scorching pellets.",
                     "Point-blank Blunderbuss shots deal devastating burst damage to large Tier 1–2 bosses and clear tight dungeon doorways full of zombies or pillagers in one deafening blast.",
                 ],
             },
@@ -1137,11 +1137,11 @@ TREES = [
                 "deps": ["blunderbuss"],
                 "item": "musketmod:musket_with_scope",
                 "icon": "musketmod:musket_with_scope",
-                "reward": "musketmod:cartridge*32 minecraft:spyglass",
+                "reward": "musketmod:cartridge*32 minecraft:iron_ingot*6",
                 "xp": 170,
                 "shape": "diamond",
                 "desc": [
-                    "Attach a Spyglass to your Musket (via Smithing Table with a Musket Upgrade Smithing Template or crafting grid—check JEI) to build the Scoped Musket.",
+                    "Attach a Spyglass to your Musket (via Smithing Table with a Musket Upgrade Smithing Template or crafting grid—check EMI) to build the Scoped Musket.",
                     "Aiming down the scope zooms cleanly onto distant tower archers, necromancers, and perched bosses while preserving full 1.28x Tier 2 firearm scaling. Pair it with Archer Jewelry for lethal first-strike ambushes.",
                 ],
             },
@@ -1158,7 +1158,7 @@ TREES = [
                 "xp": 195,
                 "shape": "hexagon",
                 "desc": [
-                    "Fix a blade onto your Musket (check JEI for the sword/template upgrade recipe) to forge the Bayonet Musket. It delivers full rifle firepower while doubling as a reliable melee striker whenever enemies close the gap.",
+                    "Fix a blade onto your Musket (check EMI for the sword/template upgrade recipe) to forge the Bayonet Musket. It delivers full rifle firepower while doubling as a reliable melee striker whenever enemies close the gap.",
                     "Fire a point-blank shot to crack an enemy's momentum, then immediately follow through with melee thrusts without switching hotbar slots—an iconic frontline skirmisher setup.",
                 ],
             },
@@ -1174,7 +1174,7 @@ TREES = [
                 "deps": ["melee_root"],
                 "item": "silentgear:template_board*4 silentgear:blueprint_paper*4",
                 "icon": "silentgear:blueprint_paper",
-                "reward": "silentgear:blueprint_book silentgear:guide_book",
+                "reward": "silentgear:blueprint_book silentgear:blueprint_paper*8",
                 "xp": 30,
                 "shape": "square",
                 "desc": [
@@ -1212,7 +1212,7 @@ TREES = [
                 "xp": 60,
                 "shape": "circle",
                 "desc": [
-                    "Craft a Sword Blueprint (two Blueprint Paper above a stick) and a Grip Blueprint (check JEI), then store them in your Blueprint Book. You can forge Blades, Katanas, Machetes, Spears, or Axes by pairing main ingots with a Rod.",
+                    "Craft a Sword Blueprint (two Blueprint Paper above a stick) and a Grip Blueprint (check EMI), then store them in your Blueprint Book. You can forge Blades, Katanas, Machetes, Spears, or Axes by pairing main ingots with a Rod.",
                     "Every sub-part adds unique stats and traits: wool or leather Grips boost repairability and speed, Tip Upgrades (diamond, quartz, emerald, or hybrid gems) raise harvest tier and damage, and Bindings amplify durability. Swap parts anytime without losing enchantments!",
                 ],
             },
@@ -1280,7 +1280,7 @@ TREES = [
                 "xp": 170,
                 "shape": "square",
                 "desc": [
-                    "Craft a Material Grader from Blaze Gold ingots, iron, quartz, and an Advanced Upgrade Base. Load raw ingots, gems, or fabrics alongside grading catalysts—Glowing Dust (Tier 1), Blazing Dust (Tier 2), or Glittery Dust (Tier 3)—to roll higher material grades.",
+                    "Craft a Material Grader using Apotheosis Gem Dust (instead of quartz) with Blaze Gold ingots, iron, and an Advanced Upgrade Base — press R in EMI for the exact recipe. Load materials alongside grading catalysts (Glowing, Blazing, or Glittery Dust) to roll higher grades.",
                     "A MAX-graded ingot multiplies its base attack, armor, and durability stats dramatically before you even alloy or craft it. Always grade your base metals BEFORE alloying them in the Alloy Forge for maximum stat amplification!",
                 ],
             },
@@ -1297,7 +1297,7 @@ TREES = [
                 "xp": 210,
                 "shape": "square",
                 "desc": [
-                    "Craft a Recrystallizer (check JEI—built with Crimson Steel, diamonds, and upgrade bases) to fuse two to four crystalline materials into Hybrid Gems.",
+                    "Craft a Recrystallizer using Crimson Steel, diamonds, upgrade bases, and a Spellsteel Sigil keystone (press R in EMI for the exact recipe) to fuse two to four crystalline materials into Hybrid Gems.",
                     "Graded Hybrid Gems crafted from Diamond, Emerald, Bort, Quartz, and modded crystals make phenomenal Tip Upgrades and Coatings, pushing your Silent Gear sword or armor past standard Netherite into true Tier 4–5 territory.",
                 ],
             },
@@ -1314,7 +1314,7 @@ TREES = [
                 "xp": 260,
                 "shape": "square",
                 "desc": [
-                    "Craft a Starlight Charger using Azure Silver, obsidian, and polished stone, then build its open-sky multiblock pillar ring (check the Silent Gear Guide Book or JEI for the exact pillar layout—Tier 3 requires Azure Electrum/Tyrian pillars).",
+                    "Craft a Starlight Charger using Azure Silver, obsidian, polished stone, and a Spellsteel Sigil keystone (press R in EMI for the exact recipe), then build its open-sky multiblock pillar ring (Tier 3 requires Azure Electrum/Tyrian pillars).",
                     "Insert MAX-graded ingots with Blaze, Azure, or Starmetal Dust during the night to imbue them with Starcharged Tiers 1–3. Combining MAX Grade + Starcharged 3 + Compound Alloying is the secret to crafting god-tier Silent Gear weapons.",
                 ],
             },
@@ -1348,7 +1348,7 @@ TREES = [
                 "xp": 370,
                 "shape": "hexagon",
                 "desc": [
-                    "Craft an Elytra Blueprint (check JEI—using Blueprint Paper and Phantom Membranes/feathers) to forge modular Silent Gear Elytra Wings from high-grade fabrics, membranes, and metallic bindings.",
+                    "Craft an Elytra Blueprint (check EMI—using Blueprint Paper and Phantom Membranes/feathers) to forge modular Silent Gear Elytra Wings from high-grade fabrics, membranes, and metallic bindings.",
                     "Unlike fragile vanilla Elytra, Silent Gear Elytra inherit armor points, material traits, coatings, and instant Repair Kit maintenance—letting you dive-bomb Cataclysm bosses and glide across the End without ever risking broken wings.",
                 ],
             },
@@ -1368,7 +1368,7 @@ TREES = [
                 "xp": 55,
                 "shape": "circle",
                 "desc": [
-                    "Craft a Warrior Chestplate from Immersive Armors (check JEI for iron, leather, and axe-forged plate patterns). Wearing pieces of the Warrior set grants a Berserk trait that increases your melee attack damage as your health drops.",
+                    "Craft a Warrior Chestplate from Immersive Armors — it uses Werewolves Pelts instead of leather (press R in EMI for the exact recipe). Wearing pieces of the Warrior set grants a Berserk trait that increases your melee attack damage as your health drops.",
                     "Immersive Armors offers distinct tactical sets—Bone, Slime, Wooden, Warrior, Heavy, Prismarine, Steampunk, Wither, and Divine—giving you creative alternatives to plain iron and diamond progression.",
                 ],
             },
@@ -1385,7 +1385,7 @@ TREES = [
                 "xp": 90,
                 "shape": "circle",
                 "desc": [
-                    "Forge the Heavy Chestplate from dense iron blocks and plates to trade a touch of movement speed for serious armor protection and knockback resistance. Standing your ground stops heavy dungeon mobs from juggling you off ledges.",
+                    "Forge the Heavy Chestplate using Silent Gear Crimson Iron Ingots (instead of plain iron ingots — press R in EMI for the exact recipe) to trade a touch of movement speed for serious armor and knockback resistance.",
                     "Pair it with the rewarded L2 Diamond Round Shield—lighter and snappier than a tower shield, letting you block projectiles and parry swiftly between Better Combat swings.",
                 ],
             },
@@ -1402,7 +1402,7 @@ TREES = [
                 "xp": 135,
                 "shape": "diamond",
                 "desc": [
-                    "Assemble a Steampunk Chestplate from gold, brass/clockwork components, and pistons (see JEI). The Steampunk set integrates explorer HUD conveniences like compass/clock tracking and steam-assisted movement right into your armor.",
+                    "Assemble a Steampunk Chestplate using Create Precision Mechanisms (instead of a clock — press R in EMI for the exact recipe). The Steampunk set integrates explorer HUD conveniences like compass/clock tracking and steam-assisted movement right into your armor.",
                     "Keep the rewarded Prismarine Boots handy for ocean monuments, Leviathan ruins, and Aquamirae expeditions where underwater mobility decides who survives.",
                 ],
             },
@@ -1419,7 +1419,7 @@ TREES = [
                 "xp": 190,
                 "shape": "hexagon",
                 "desc": [
-                    "Craft the Divine Chestplate using gold, prismarine, and radiant components (check JEI). Each piece builds up a recharging Divine Shield that completely absorbs an incoming hit on a short cooldown.",
+                    "Craft the Divine Chestplate using gold, prismarine, and radiant components (check EMI). Each piece builds up a recharging Divine Shield that completely absorbs an incoming hit on a short cooldown.",
                     "Mix and match Divine pieces with Wither Armor (which inflicts Wither on attackers) or custom Silent Gear armor plates to survive punishing Tier 2 and Tier 3 boss mechanics.",
                 ],
             },

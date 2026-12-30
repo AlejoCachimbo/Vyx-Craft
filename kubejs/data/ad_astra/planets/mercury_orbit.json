@@ -1,0 +1,18 @@
+{
+  "dimension": "ad_astra:mercury_orbit",
+  "gravity": 0.0,
+  "oxygen": false,
+  "solar_power": 72,
+  "solar_system": "ad_astra:solar_system",
+  "temperature": -270,
+  "tier": 3,
+  "system": "vyx_ad_astra",
+  "level": "vyx:ad_astra_mercury_orbit",
+  "name": "Mercury Orbit",
+  "translatable": "planet.ad_astra.mercury_orbit",
+  "distanceFromEarth": 0,
+  "textures": {
+    "planet": "stellaris:textures/planet_bar/moon_planet_bar.png",
+    "planet_bar": "stellaris:textures/planet_bar/moon_planet_bar.png"
+  }
+}

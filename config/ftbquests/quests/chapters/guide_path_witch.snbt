@@ -1,0 +1,725 @@
+{
+	id: "356954C8D2CA984E"
+	filename: "guide_path_witch"
+	group: "36AB245B206727E2"
+	icon: { id: "vyx:emblem_witch" }
+	autofocus_id: "2D797929FD5933F2"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 19
+	quest_links: [
+		{
+			id: "28394437819F4E6B"
+			linked_quest: "27A888C397DF9193"
+			x: -3.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "28D14EBBA72F8630"
+			linked_quest: "12F7A39B7BEA4E96"
+			x: 0.0d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "276A3A8F413A15A9"
+			linked_quest: "514728FF6B8D79ED"
+			x: 0.0d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "3FE44957C4CC7C1A"
+			linked_quest: "29608B835C45634B"
+			x: 2.5d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "225FDD0222903AB5"
+			linked_quest: "731D001EFC93BBED"
+			x: 5.0d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "7007C9A40D924500"
+			linked_quest: "3F9D82B68D9C1A45"
+			x: 10.0d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "44A6023FD2096428"
+			linked_quest: "5FCC8F22D7281B8A"
+			x: 12.5d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "4949ADB2B4098486"
+			linked_quest: "6A88423E4728C582"
+			x: 12.5d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "4097492963B37198"
+			linked_quest: "158D27A383F584E7"
+			x: 2.5d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "550073D637CEE1B5"
+			linked_quest: "3A8D91C03D7C2A94"
+			x: 5.0d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "133BA9BC6B3D7ED8"
+			linked_quest: "5410EB0FB2BD9B0D"
+			x: 0.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "11DE4E771C30011F"
+			linked_quest: "784F4CD417AFC4BD"
+			x: 2.5d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "2D797929FD5933F2"
+			icon: { id: "hexerei:book_of_shadows" }
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "hexerei:book_of_shadows", count: 1 }
+					count: 1
+					id: "11CF3758B94C680E"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:hex_focus", count: 1 }
+					count: 1
+					id: "725F0DDB420336A2"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 45, id: "47C1DBC08FEAC9C0" }
+				{
+					type: "item"
+					item: { id: "hexerei:sage_seed", count: 1 }
+					count: 4
+					id: "7EFCE491C3266802"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:salt", count: 1 }
+					count: 8
+					id: "759AF13AE72C38E0"
+				}
+			]
+			dependencies: [ "27A888C397DF9193" ]
+		}
+		{
+			id: "3CB21ED49A48893B"
+			icon: { id: "hexerei:mixing_cauldron" }
+			x: 2.5d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "hexerei:mixing_cauldron", count: 1 }
+					count: 1
+					id: "26DEA266E69D1A6F"
+				}
+				{
+					type: "item"
+					item: { id: "hexerei:pestle_and_mortar", count: 1 }
+					count: 1
+					id: "52CDD573B421E47E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 80, id: "60076052A394D432" }
+				{
+					type: "item"
+					item: { id: "hexerei:herb_jar", count: 1 }
+					count: 2
+					id: "1B698D310A6E9BE9"
+				}
+				{
+					type: "item"
+					item: { id: "hexerei:blood_bottle", count: 1 }
+					count: 2
+					id: "1A4A5CAB24AC9931"
+				}
+			]
+			dependencies: [ "2D797929FD5933F2" ]
+		}
+		{
+			id: "1341E2A29F967685"
+			icon: { id: "vampirism:garlic" }
+			x: 2.5d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vampirism:garlic", count: 1 }
+					count: 4
+					id: "197AE8E55EBCCCE6"
+				}
+				{
+					type: "item"
+					item: { id: "werewolves:wolfsbane", count: 1 }
+					count: 4
+					id: "3E64AA85B0CCB4D1"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 95, id: "49A0100574B8D0C5" }
+				{
+					type: "item"
+					item: { id: "hexerei:sage_seed", count: 1 }
+					count: 4
+					id: "2CB1C453B645A85C"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:mandrake_seeds", count: 1 }
+					count: 4
+					id: "69302CF9EB8B3EB4"
+				}
+			]
+			dependencies: [ "2D797929FD5933F2" ]
+		}
+		{
+			id: "37158E98A9A17434"
+			icon: { id: "farmersdelight:cooking_pot" }
+			x: 2.5d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "farmersdelight:cooking_pot", count: 1 }
+					count: 1
+					id: "2838C7024B05CB27"
+				}
+				{
+					type: "item"
+					item: { id: "farmersdelight:cutting_board", count: 1 }
+					count: 1
+					id: "1675CEBEF6362BC7"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 75, id: "627CA4AA44C7CAA5" }
+				{
+					type: "item"
+					item: { id: "farmersdelight:iron_knife", count: 1 }
+					count: 1
+					id: "268B23E470ABC499"
+				}
+				{
+					type: "item"
+					item: { id: "farmersdelight:rich_soil", count: 1 }
+					count: 8
+					id: "2768C3C075F9FBC4"
+				}
+			]
+			dependencies: [ "2D797929FD5933F2" ]
+		}
+		{
+			id: "1EE92EDCA1612AC0"
+			icon: { id: "hexalia:small_cauldron" }
+			x: 5.0d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "hexalia:small_cauldron", count: 1 }
+					count: 1
+					id: "7515692B15674340"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:mortar_and_pestle", count: 1 }
+					count: 1
+					id: "2987F16219DBB69D"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 115, id: "2D27A5F3D6942D27" }
+				{
+					type: "item"
+					item: { id: "hexalia:rustic_bottle", count: 1 }
+					count: 4
+					id: "6B526A6163F45221"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:mandrake_seeds", count: 1 }
+					count: 4
+					id: "6AF48EA1F8D76F91"
+				}
+			]
+			dependencies: [ "3CB21ED49A48893B" ]
+		}
+		{
+			id: "3AE30D9B2329139A"
+			icon: { id: "hexalia:mandrake_stew" }
+			x: 5.0d
+			y: 2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "hexalia:mandrake_stew", count: 1 }
+					count: 1
+					id: "264BFC7BF738E8FF"
+				}
+				{
+					type: "item"
+					item: { id: "farmersdelight:beef_stew", count: 1 }
+					count: 1
+					id: "69213C6C8EFD90B3"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 145, id: "58B2BB291F3E79AB" }
+				{
+					type: "item"
+					item: { id: "hexalia:rustic_oven", count: 1 }
+					count: 1
+					id: "10747748595CD3EA"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:spicy_sandwich", count: 1 }
+					count: 4
+					id: "396D4CD77A688545"
+				}
+			]
+			dependencies: [ "37158E98A9A17434", "1EE92EDCA1612AC0" ]
+		}
+		{
+			id: "52E9AEE32A697CC3"
+			icon: { id: "hexerei:sage_burning_plate" }
+			x: 5.0d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "hexerei:herb_drying_rack", count: 1 }
+					count: 1
+					id: "5AABFA388078AAC2"
+				}
+				{
+					type: "item"
+					item: { id: "hexerei:sage_burning_plate", count: 1 }
+					count: 1
+					id: "3F8F1C812DAFAED7"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 135, id: "179EB8C027BABBF6" }
+				{
+					type: "item"
+					item: { id: "hexerei:dried_sage_bundle", count: 1 }
+					count: 2
+					id: "1B7A28A9C1409FEF"
+				}
+				{
+					type: "item"
+					item: { id: "hexerei:candle", count: 1 }
+					count: 4
+					id: "24A87695EC523C7C"
+				}
+			]
+			dependencies: [ "3CB21ED49A48893B", "1341E2A29F967685" ]
+		}
+		{
+			id: "38BC7349851EDF08"
+			icon: { id: "hexerei:willow_broom" }
+			x: 7.5d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "hexerei:willow_broom", count: 1 }
+					count: 1
+					id: "748FD73415AFA566"
+				}
+				{
+					type: "item"
+					item: { id: "hexerei:broom_brush", count: 1 }
+					count: 1
+					id: "28A151412D90BEFA"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 190, id: "67C1C4C4097B49DA" }
+				{
+					type: "item"
+					item: { id: "hexerei:broom_whistle", count: 1 }
+					count: 1
+					id: "38E31663B0532355"
+				}
+				{
+					type: "item"
+					item: { id: "hexerei:coffer", count: 1 }
+					count: 1
+					id: "6C3F470999D9ABB3"
+				}
+			]
+			dependencies: [ "52E9AEE32A697CC3" ]
+		}
+		{
+			id: "4E2FD695D53A602C"
+			icon: { id: "hexalia:purity_idol" }
+			x: 7.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "hexalia:ritual_table", count: 1 }
+					count: 1
+					id: "1B2168AB421F3B69"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:purity_idol", count: 1 }
+					count: 1
+					id: "377DF71CD0DA1C0C"
+				}
+				{
+					type: "item"
+					item: { id: "tombstone:grave_dust", count: 1 }
+					count: 4
+					id: "3943BAD32B82A73C"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 185, id: "1386DBC119ACAE6E" }
+				{
+					type: "item"
+					item: { id: "hexalia:ritual_brazier", count: 1 }
+					count: 2
+					id: "5E093D104B3963BA"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:sage_pendant", count: 1 }
+					count: 1
+					id: "54F40C172DE3C218"
+				}
+			]
+			dependencies: [ "1EE92EDCA1612AC0", "1341E2A29F967685" ]
+		}
+		{
+			id: "266F57269CFA8690"
+			icon: { id: "ars_nouveau:sourceberry_bush" }
+			x: 7.5d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "ars_nouveau:sourceberry_bush", count: 1 }
+					count: 4
+					id: "438F4C8A8CC8CBE8"
+				}
+				{
+					type: "item"
+					item: { id: "naturalist:glow_goop", count: 1 }
+					count: 4
+					id: "3D406200764FE90F"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 165, id: "711B9A0BD7AB2542" }
+				{
+					type: "item"
+					item: { id: "ars_nouveau:magebloom_crop", count: 1 }
+					count: 4
+					id: "6C5A45F46CC9D449"
+				}
+				{
+					type: "item"
+					item: { id: "naturalist:cooked_venison", count: 1 }
+					count: 6
+					id: "131388134D528909"
+				}
+			]
+			dependencies: [ "3AE30D9B2329139A" ]
+		}
+		{
+			id: "2C6D98C6662E9D4F"
+			icon: { id: "tombstone:voodoo_poppet" }
+			x: 10.0d
+			y: -2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "tombstone:voodoo_poppet", count: 1 }
+					count: 1
+					id: "6CAEFFC8F8F4A7A5"
+				}
+				{
+					type: "item"
+					item: { id: "goety:brew_bag", count: 1 }
+					count: 1
+					id: "7EF254961FD4469F"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 235, id: "38A3BA6F2EAC07D1" }
+				{
+					type: "item"
+					item: { id: "tombstone:tablet_of_recall", count: 1 }
+					count: 1
+					id: "1DDF2F3A138C7C3B"
+				}
+				{
+					type: "item"
+					item: { id: "goety:cauldron_ladle", count: 1 }
+					count: 1
+					id: "15F8F41009DC7E66"
+				}
+			]
+			dependencies: [ "4E2FD695D53A602C", "38BC7349851EDF08" ]
+		}
+		{
+			id: "31E4132969CE4A9B"
+			icon: { id: "goety:witch_cauldron" }
+			x: 10.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "goety:witch_cauldron", count: 1 }
+					count: 1
+					id: "61E00EB3BA44FC49"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:rustic_bottle", count: 1 }
+					count: 2
+					id: "1850AD01C11BE738"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 240, id: "2D6F91970B4EBCFC" }
+				{
+					type: "item"
+					item: { id: "goety:totem_of_roots", count: 1 }
+					count: 1
+					id: "21F5C3F71BD222E0"
+				}
+				{
+					type: "item"
+					item: { id: "goety:cursed_ingot", count: 1 }
+					count: 4
+					id: "49C176918EF66AA5"
+				}
+			]
+			dependencies: [ "4E2FD695D53A602C", "38BC7349851EDF08" ]
+		}
+		{
+			id: "50F17EA7290ECDBA"
+			icon: { id: "goetydelight:cursed_ingot_pot" }
+			x: 10.0d
+			y: 2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "goetydelight:cursed_ingot_pot", count: 1 }
+					count: 1
+					id: "2BE50C7C94F5B1A3"
+				}
+				{
+					type: "item"
+					item: { id: "farmersdelight:rich_soil", count: 1 }
+					count: 4
+					id: "50851A5E360E5D0B"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 260, id: "2EA0447D71031F5F" }
+				{
+					type: "item"
+					item: { id: "goetydelight:cursed_ingot_knife", count: 1 }
+					count: 1
+					id: "53E3B985B2B710A1"
+				}
+				{
+					type: "item"
+					item: { id: "goetydelight:crop_growth_focus", count: 1 }
+					count: 1
+					id: "1535937695B23B4B"
+				}
+			]
+			dependencies: [ "31E4132969CE4A9B", "266F57269CFA8690" ]
+		}
+		{
+			id: "77056D96C2825F73"
+			icon: { id: "vyx:keystone_coven" }
+			x: 12.5d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:keystone_coven", count: 1 }
+					count: 1
+					id: "397CA91A1503F12B"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 330, id: "64C40FA32DA02D1A" }
+				{
+					type: "item"
+					item: { id: "hexerei:herb_enhanced_broom_brush", count: 1 }
+					count: 1
+					id: "34B83FBDC521E03A"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:celestial_crystal", count: 1 }
+					count: 1
+					id: "709FD44D3C16072F"
+				}
+			]
+			dependencies: [ "31E4132969CE4A9B", "50F17EA7290ECDBA", "2C6D98C6662E9D4F" ]
+		}
+		{
+			id: "17A94C369B902D6B"
+			icon: { id: "vyx:emblem_witch" }
+			x: 15.0d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "hexerei:witch_hazel_broom", count: 1 }
+					count: 1
+					id: "1011C1589C73A2AB"
+				}
+				{
+					type: "item"
+					item: { id: "goety:witch_hat_hedge", count: 1 }
+					count: 1
+					id: "769A5D5D5EC6F874"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 450, id: "415478B1926ACA7D" }
+				{
+					type: "item"
+					item: { id: "vyx:emblem_witch", count: 1 }
+					count: 1
+					id: "2EFEA5C0F042597D"
+				}
+				{
+					type: "item"
+					item: { id: "hexerei:broom_netherite_tip", count: 1 }
+					count: 1
+					id: "64D9ACCF71D01076"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 32
+					id: "638E3411B458A8BB"
+				}
+			]
+			dependencies: [ "77056D96C2825F73" ]
+		}
+		{
+			id: "1C7B0C9B45EF2EAC"
+			icon: { id: "goety:brew_bag" }
+			x: 12.5d
+			y: 2.5d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{ type: "kill", entity: "goety:crone", value: 1, id: "2E27EB0BF7EEE565" }
+			]
+			rewards: [
+				{ type: "xp", xp: 175, id: "3E3236F69A7E60A2" }
+				{
+					type: "item"
+					item: { id: "hexalia:salt", count: 1 }
+					count: 8
+					id: "2C1A2BDBE8ED1C64"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 12
+					id: "5417BD9FC0CC3478"
+				}
+			]
+			dependencies: [ "31E4132969CE4A9B" ]
+		}
+	]
+}

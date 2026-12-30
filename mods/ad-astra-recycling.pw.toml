@@ -1,0 +1,13 @@
+name = "Ad Astra: Recycling"
+filename = "Ad Astra Recycling NeoForge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/U4ZhhLC8/versions/OSsqioDj/Ad%20Astra%20Recycling%20NeoForge.jar"
+hash-format = "sha512"
+hash = "e05c14063545e6e8fdf10970d53c9f9e282eaa44f298ac5a5f8c4244ccdc0a1552b339d27a1d4a8d5fc704ce4004e1739b9a12cf354d3e9c5b3000e544c49bce"
+
+[update]
+[update.modrinth]
+mod-id = "U4ZhhLC8"
+version = "OSsqioDj"

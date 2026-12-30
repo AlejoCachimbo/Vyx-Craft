@@ -43,7 +43,7 @@ TREES = [
                 "desc": [
                     "Combine a book with an iron sword, iron pickaxe, iron axe, and iron shovel in any crafting grid to assemble the Novice Spell Book. Hold it and press your book key (default C) to open the spell designer.",
                     "Every spell starts with a Form (Touch, Projectile, or Self) followed by one or more Effects (Break, Harm, Light, Harvest) and optional Augments. Build a Touch + Break spell for an unbreakable early tool and a Projectile + Harm spell for ranged defense.",
-                    "Your personal mana regenerates automatically while you hold or carry your spell book. Investing in mana curios, Magebloom robes, and glyph unlocks increases both maximum mana and regeneration speed.",
+                    "Your personal mana regenerates automatically while you hold or carry your spell book. Investing in mana accessories, Magebloom robes, and glyph unlocks increases both maximum mana and regeneration speed.",
                 ],
             },
             {
@@ -114,7 +114,7 @@ TREES = [
                 "desc": [
                     "Build a Scribe's Table from three Archwood Slabs, two gold nuggets, and two Archwood Logs, then place your Spell Book on top or interact with the table to browse the glyph codex. Select a glyph like Amplify, AOE, Leap, or Light to begin scribing.",
                     "Toss the requested reagents onto the table (or place them in an adjacent chest) while holding enough XP levels, then consume the finished glyph item to permanently learn it and expand your mana pool.",
-                    "Vyx-Craft note: Pantomime and Linger have unique conflict-resolved inputs in this pack (Pantomime uses glass with Iron's Arcane Essence; Linger uses Manipulation Essence and Dragon's Breath), so always verify exact ingredients in JEI.",
+                    "Vyx-Craft note: Pantomime and Linger have unique conflict-resolved inputs in this pack (Pantomime uses glass with Iron's Arcane Essence; Linger uses Manipulation Essence and Dragon's Breath), so always verify exact ingredients in EMI.",
                 ],
             },
             {
@@ -204,7 +204,7 @@ TREES = [
                 "xp": 210,
                 "reward": "ars_nouveau:ritual_flight ars_nouveau:ritual_containment",
                 "desc": [
-                    "Forge a Ritual Brazier from an Arcane Pedestal, Source Gem Block, and gold ingots, then craft a Tablet of Summon Wilden using a purple Archwood Log, three Wilden drops, and a lapis block.",
+                    "Forge a Ritual Brazier from an Arcane Pedestal, Source Gem Block, and Malum Hallowed Gold Ingots (instead of plain gold — press R in EMI for the exact recipe), then craft a Tablet of Summon Wilden.",
                     "To summon the Wilden Chimera boss instead of regular Wilden mobs, place the Tablet of Summon Wilden on the brazier, toss in one Wilden Horn, one Wilden Wing, and one Wilden Spike as augments, and activate the brazier in an open arena!",
                     "Defeating the Chimera awards the Wilden Tribute needed for your Archmage Spell Book—and extra tributes combine with Thaumaturge Void Metal and Epic Ink in Vyx-Craft to craft two Iron's Legendary Ink.",
                 ],
@@ -294,7 +294,7 @@ TREES = [
                 "xp": 100,
                 "reward": "ars_nouveau:spell_parchment*4 minecraft:redstone*16",
                 "desc": [
-                    "Infuse a dispenser with gold blocks, redstone blocks, and Source Gems on the Enchanting Apparatus to create a Basic Spell Turret. Inscribe any spell onto a Spell Parchment at your Scribe's Table and right-click the parchment onto the turret.",
+                    "Infuse a dispenser with gold blocks, Create Electron Tubes (instead of redstone blocks), and Source Gems on the Enchanting Apparatus to create a Basic Spell Turret — press R in EMI for the exact recipe. Inscribe any spell onto a Spell Parchment at your Scribe's Table and right-click it onto the turret.",
                     "Whenever the turret receives a redstone pulse and has a filled Source Jar nearby, it fires the inscribed spell from its front face—perfect for automated tree felling, cobble breaking, crop harvesting, or perimeter defense.",
                     "Note that Basic Spell Turrets require Projectile or Touch spells; place an Enhanced or Rotating turret next when you need aimed angles or built-in timers.",
                 ],
@@ -404,7 +404,7 @@ TREES = [
                 "xp": 75,
                 "reward": "minecraft:glass_bottle*16 minecraft:redstone*8",
                 "desc": [
-                    "Craft a Potion Jar by placing a glass bottle inside an Imbuement Chamber or combining a Source Jar with brewing materials (check JEI). Right-click any vanilla or modded potion bottle onto the jar to pour it in—each jar holds up to 100 charges.",
+                    "Craft a Potion Jar by placing a glass bottle inside an Imbuement Chamber or combining a Source Jar with brewing materials (check EMI). Right-click any vanilla or modded potion bottle onto the jar to pour it in—each jar holds up to 100 charges.",
                     "Use a Dominion Wand to lock a jar to its current potion type so accidental clicks never contaminate your reserve. Wixie cauldrons automatically pull ingredients and output brewed charges straight into nearby Potion Jars.",
                     "Set a filled Potion Jar next to an Alchemical Sourcelink for passive Source, or link two jars into a Potion Melder to fuse buffs together.",
                 ],
@@ -523,7 +523,7 @@ TREES = [
             {
                 "id": "mana_curios",
                 "title": "Rings of Discount & Mana Amulets",
-                "subtitle": "Expand your mana pool and cut casting costs via Curios slots",
+                "subtitle": "Expand your mana pool and cut casting costs via Accessories slots",
                 "x": 5.0,
                 "y": 2.5,
                 "deps": ["imbuement_chamber"],
@@ -533,7 +533,7 @@ TREES = [
                 "xp": 60,
                 "reward": "ars_nouveau:amulet_of_mana_regen ars_nouveau:dull_trinket*2",
                 "desc": [
-                    "Forge a Ring of Potential and Dull Trinkets, then upgrade them into a Ring of Lesser Discount and an Amulet of Mana Boost. Equip them in your Curios ring and necklace slots to stack extra maximum mana, faster regeneration, and lower spell costs.",
+                    "Forge a Ring of Potential and Dull Trinkets, then upgrade them into a Ring of Lesser Discount and an Amulet of Mana Boost. Equip them in your Accessories ring and necklace slots to stack extra maximum mana, faster regeneration, and lower spell costs.",
                     "Two Rings of Discount stack together—upgrade them into Rings of Greater Discount on the Enchanting Apparatus once you have diamonds and blaze rods to spam high-cost Tier 2 and Tier 3 combos comfortably.",
                     "Swap between the Amulet of Mana Boost (larger bursts) and the rewarded Amulet of Mana Regen (sustained combat casting) to fit your build.",
                 ],
@@ -552,7 +552,7 @@ TREES = [
                 "desc": [
                     "Craft a Casting Wand on the Enchanting Apparatus and inscribe any spell starting directly with an Effect at your Scribe's Table. The wand automatically prepends Projectile + Accelerate for free, giving you faster shots at lower mana cost.",
                     "Because a Casting Wand casts with a single right-click without switching your spell book's active slot, it is perfect for a dedicated ranged attack, Blink teleport, or Torch/Light launcher.",
-                    "You can enchant Ars casting tools in Vyx-Craft alongside normal gear—check JEI and the enchanting table for Mana Boost and Mana Regen books.",
+                    "You can enchant Ars casting tools in Vyx-Craft alongside normal gear—check EMI and the enchanting table for Mana Boost and Mana Regen books.",
                 ],
             },
             {
@@ -602,11 +602,11 @@ TREES = [
                 "icon": "ars_nouveau:enchanters_gauntlet",
                 "shape": "pentagon",
                 "xp": 210,
-                "reward": "ars_nouveau:split_arrow*16 ars_nouveau:ring_of_greater_discount",
+                "reward": "ars_nouveau:split_arrow*16 ars_nouveau:source_gem_block*2",
                 "desc": [
                     "Forge an Enchanter's Gauntlet to cast Touch or Projectile spells with built-in bonus spell power and swift offhand ergonomics, leaving your main hand free for a melee weapon or staff.",
                     "Craft a Spell Crossbow for heavy pre-loaded burst shots that fire spell-infused bolts instantly the moment a boss teleports into view, pairing cleanly with the rewarded Split Arrows.",
-                    "Equip the rewarded Ring of Greater Discount alongside your Enchanter's arsenal to keep mana costs minimal during prolonged skirmishes.",
+                    "Pair your Enchanter's arsenal with a Ring of Discount or Mana Regen gear to keep mana costs low during prolonged skirmishes.",
                 ],
             },
 
@@ -829,7 +829,7 @@ TREES = [
                 "reward": "ars_nouveau:repository*4 ars_nouveau:enchanters_eye",
                 "desc": [
                     "Craft a Bookwyrm Charm and a Storage Lectern, then link nearby chests, barrels, or Ars Repositories to the lectern using your Dominion Wand. Each bound Bookwyrm expands how many inventories the lectern manages.",
-                    "Open the Storage Lectern for a searchable, sortable crafting terminal across every linked container—complete with JEI recipe autofill—before you even build a full AE2 system, or attach an AE2 Storage Bus to bridge both worlds.",
+                    "Open the Storage Lectern for a searchable, sortable crafting terminal across every linked container—complete with EMI recipe autofill—before you even build a full AE2 system, or attach an AE2 Storage Bus to bridge both worlds.",
                     "Use the rewarded Repositories for sleek high-capacity chests that display stored contents cleanly around your wizard tower.",
                 ],
             },
@@ -901,7 +901,7 @@ TREES = [
             {
                 "id": "copper_iron_books",
                 "title": "Copper & Iron Spell Books",
-                "subtitle": "Equip your Curios spellbook slot and unlock the spell wheel",
+                "subtitle": "Equip your Accessories spellbook slot and unlock the spell wheel",
                 "x": 7.5,
                 "y": 0.0,
                 "deps": ["inscription_table"],
@@ -912,7 +912,7 @@ TREES = [
                 "xp": 75,
                 "reward": "irons_spellbooks:gold_spell_book irons_spellbooks:oakskin_elixir*2",
                 "desc": [
-                    "Craft a Copper Spell Book (Flimsy Journal, 5 slots) from copper, string, and paper, then upgrade to an Iron Spell Book (Ironbound Tome, 6 slots) with chains and leather. Always place your book in the dedicated Curios Spell Book slot—holding it in your hotbar will not open the spell wheel!",
+                    "Craft a Copper Spell Book (Flimsy Journal, 5 slots) from copper, string, and paper, then upgrade to an Iron Spell Book (Ironbound Tome, 6 slots) with chains and leather. Always place your book in the dedicated Accessories Spell Book slot—holding it in your hotbar will not open the spell wheel!",
                     "Hold your spell wheel key (default R) to pick an inscribed spell and press your cast key (default V) to cast while keeping weapons or shields ready in both hands.",
                     "From this hub you can branch upward for Arcane Ingots, Staves, and School Armor, or branch downward for Arcane Spellblade weapons and Cataclysm magic!",
                 ],
@@ -985,7 +985,7 @@ TREES = [
                 "xp": 190,
                 "reward": "irons_spellbooks:shriving_stone*2 minecraft:experience_bottle*16",
                 "desc": [
-                    "Build an Arcane Anvil with three amethyst blocks, a diamond, two polished deepslate, and an anvil. Use it for three vital upgrades: combine two identical scrolls to raise their level, imbue a spell directly onto a sword or staff, or apply Upgrade Orbs onto armor and gear.",
+                    "Build an Arcane Anvil using Ars Nouveau Source Gem Blocks (instead of amethyst blocks), a diamond, polished deepslate, and an anvil — press R in EMI for the exact recipe. Use it to combine identical scrolls, imbue a spell onto a weapon, or apply Upgrade Orbs.",
                     "Craft a Shriving Stone from raw iron and amethyst shards to wipe unwanted Upgrade Orbs or imbued spells off a piece of equipment without losing the item itself.",
                     "From here, step upward to craft specialized school armor sets, or step downward to hunt Iron's Apothic Invaders!",
                 ],
@@ -1023,7 +1023,7 @@ TREES = [
                 "xp": 290,
                 "reward": "irons_spellbooks:blood_vial*4 irons_spellbooks:lightning_bottle*2",
                 "desc": [
-                    "Upgrade to a Diamond Spell Book (10 slots) using Arcane Ingots and diamonds, then forge the 12-slot Netherite Spell Book (Ancient Codex) with Arcane Cloth, a netherite ingot, two Blood Vials, a Ruined Book from Ancient Cities, and a Bottle o' Lightning.",
+                    "Upgrade to a Diamond Spell Book (10 slots) using Arcane Ingots and diamonds, then forge the 12-slot Netherite Spell Book using Arcane Cloth, Netherite, and a Spellsteel Sigil keystone — press R in EMI for the exact recipe.",
                     "To capture a Bottle o' Lightning safely, channel lightning onto a creeper (or cast Lightning Bolt) and right-click the charged creeper with an empty glass bottle.",
                     "Twelve spell slots let you run a complete elemental rotation alongside movement, healing, shielding, and crowd-control utility without ever swapping books mid-fight.",
                 ],
@@ -1083,7 +1083,7 @@ TREES = [
                 "desc": [
                     "Craft the Wandering Magician hat and robes from leather, wool, and Arcane Essence to gain your first armor-based Max Mana bonuses. Claim the matching leggings and boots as your reward to finish the starter set.",
                     "As soon as you obtain Magic Cloth, upgrade into Wizard armor for stronger protection and room to accept Upgrade Orbs later at the Arcane Anvil.",
-                    "Climb one row higher from here to forge Mana, Silver, Cooldown, and Cast Time Curios rings.",
+                    "Climb one row higher from here to forge Mana, Silver, Cooldown, and Cast Time accessory rings.",
                 ],
             },
             {
@@ -1238,7 +1238,7 @@ TREES = [
             {
                 "id": "spell_rings_core",
                 "title": "Mana, Silver & Cooldown Rings",
-                "subtitle": "Stack foundational caster jewelry in your Curios ring slots",
+                "subtitle": "Stack foundational caster jewelry in your Accessories ring slots",
                 "x": 5.0,
                 "y": -5.0,
                 "deps": ["wandering_magician"],
@@ -1248,7 +1248,7 @@ TREES = [
                 "xp": 80,
                 "reward": "irons_spellbooks:fireward_ring irons_spellbooks:frostward_ring",
                 "desc": [
-                    "Craft a Mana Ring (+Max Mana), Silver Ring (+Cooldown Reduction), and Emerald/Cooldown Ring to dramatically smooth out your early casting rhythm. Equip them in your Curios ring slots so their stats stay active passively.",
+                    "Craft a Mana Ring (+Max Mana), Silver Ring (+Cooldown Reduction), and Emerald/Cooldown Ring to dramatically smooth out your early casting rhythm. Equip them in your Accessories ring slots so their stats stay active passively.",
                     "Combine Cooldown Reduction rings with low-cost opener spells like Firebolt, Icicle, or Blood Needles so your spell rotation never stalls.",
                     "Keep the rewarded Fireward and Frostward Rings stashed in your backpack for Nether fortress runs and Ice Dragon hunts.",
                 ],
@@ -1321,7 +1321,7 @@ TREES = [
                 "reward": "irons_spellbooks:cooldown_rune*2 irons_spellbooks:protection_rune*2",
                 "desc": [
                     "Carve the remaining five school runes from Blank Runestones: Divine Pearls for Holy, Blood Vials for Blood, Poisonous Potatoes/Nature reagents for Nature, Emeralds for Evocation, and Ender Pearls for Ender.",
-                    "Check JEI for the utility runes too—Arcane Runes (Mana), Cooldown Runes (Phantom Membranes), and Protection Runes (Netherite/Obsidian) feed the strongest universal Upgrade Orbs in the mod.",
+                    "Check EMI for the utility runes too—Arcane Runes (Mana), Cooldown Runes (Phantom Membranes), and Protection Runes (Netherite/Obsidian) feed the strongest universal Upgrade Orbs in the mod.",
                     "With every rune pattern unlocked, you are ready to forge full school Upgrade Orbs once your Deep Aether Skyjade pipeline is running.",
                 ],
             },
@@ -1391,11 +1391,11 @@ TREES = [
                 "shape": "octagon",
                 "size": 1.2,
                 "xp": 380,
-                "reward": "irons_spellbooks:legendary_ink*2 irons_spellbooks:eldritch_manuscript",
+                "reward": "irons_spellbooks:legendary_ink*2",
                 "desc": [
                     "Delve into Deep Dark Ancient Cities and The Otherside to recover Ancient Knowledge Fragments and chase the coveted Eldritch Affinity Ring.",
                     "Because Eldritch spells have no standard school Upgrade Orb, combining an Eldritch Affinity Ring with Cooldown Orbs, universal Spell Power affixes, and Netherite Battlemage armor is the key to pushing Abyssal Shroud and Eldritch Blast to absurd power.",
-                    "Claim the bonus Eldritch Manuscript to unlock another forbidden spell immediately for your apex loadout.",
+                    "Use the rewarded Legendary Ink at the Scroll Forge to scribe top-tier Eldritch spells once you unlock them with an Eldritch Manuscript.",
                 ],
             },
 
@@ -1415,7 +1415,7 @@ TREES = [
                 "xp": 115,
                 "reward": "irons_spellbooks:arcane_ingot*3 irons_spellbooks:rare_ink*2",
                 "desc": [
-                    "Craft an Amethyst Rapier or Magehunter to step into the Arcane Spellblade archetype—blending crisp Better Combat melee combos with instant spell casts from your Curios Spell Book.",
+                    "Craft an Amethyst Rapier or Magehunter to step into the Arcane Spellblade archetype—blending crisp Better Combat melee combos with instant spell casts from your Accessories Spell Book.",
                     "Vyx-Craft Spellblade bonus: Iron's melee spellblades enjoy a 0.85x spell cooldown multiplier on imbues and sword casting, rewarding aggressive frontline weaving over hanging back with a passive wand!",
                     "Imbue a fast utility or burst scroll (like Teleport, Shockwave, or Blood Slash) directly onto your blade at the Arcane Anvil so right-click triggers it seamlessly mid-combo.",
                 ],
@@ -1545,7 +1545,7 @@ TREES = [
                 "reward": "cataclysm_spellbooks:spirit_sunderer irons_spellbooks:cooldown_upgrade_orb",
                 "desc": [
                     "Conquer Maledictus in the Frosted Prison to forge the Codex of Malice—one of the strongest endgame grimoires in Vyx-Craft—alongside the Spellstealer blade for apex Spellblade loadouts.",
-                    "Equip the Codex of Malice in your Curios slot, pair it with the rewarded Spirit Sunderer or Spellstealer, and unleash devastating high-level Ice, Abyssal, and Eldritch combos.",
+                    "Equip the Codex of Malice in your Accessories slot, pair it with the rewarded Spirit Sunderer or Spellstealer, and unleash devastating high-level Ice, Abyssal, and Eldritch combos.",
                     "Finish the lower Cataclysm row for full Ignis, Cursium, Abyssal, and Excelsius Technomancy armor mastery.",
                 ],
             },
@@ -1603,7 +1603,7 @@ TREES = [
                 "reward": "cataclysm_spellbooks:pharaoh_helmet cataclysm_spellbooks:abyssal_warlock_mask",
                 "desc": [
                     "Smith the Pharaoh Mage set from Ancient Remnant spoils to empower Sand and desert invocations, and forge Abyssal Warlock armor using Abyssal Runes and Leviathan materials for devastating Abyssal Spell Power.",
-                    "Note for Vyx-Craft: the Abyssal Warlock Leggings smithing recipe is cleanly resolved to use an Abyssal Rune template, any Wizard base leggings, and Arcane Essence—check JEI if upgrading from Netherite or Wizard pants.",
+                    "Note for Vyx-Craft: the Abyssal Warlock Leggings smithing recipe is cleanly resolved to use an Abyssal Rune template, any Wizard base leggings, and Arcane Essence—check EMI if upgrading from Netherite or Wizard pants.",
                     "Equip the Abyssal Warlock Mask alongside an Abyssal Affinity Ring when fighting submerged bosses in the Sunken City.",
                 ],
             },

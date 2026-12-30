@@ -1,0 +1,730 @@
+// Vyx-Craft Campfire Feasts (NeoForge 1.21.1 · KubeJS 7)
+// Right-click (main hand, not sneaking) a lit campfire, soul campfire, or Farmer's Delight stove
+// with a cooked meal (#farmersdelight:meals) to host a 30-second Campfire Feast.
+// Nearby players who sneak within 10 blocks join once for a 10-minute Raid Meal buff.
+
+var VyxFeastRL = Java.loadClass('net.minecraft.resources.ResourceLocation')
+var VyxFeastAttrMod = Java.loadClass('net.minecraft.world.entity.ai.attributes.AttributeModifier')
+var VyxFeastAttrOp = Java.loadClass('net.minecraft.world.entity.ai.attributes.AttributeModifier$Operation')
+var VyxFeastSoundSource = Java.loadClass('net.minecraft.sounds.SoundSource')
+var VyxFeastBuiltInReg = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
+
+var VyxFeastFakePlayer = null
+try { VyxFeastFakePlayer = Java.loadClass('net.neoforged.neoforge.common.util.FakePlayer') } catch (e) {}
+
+var VYX_FEAST_MOD_ID = VyxFeastRL.fromNamespaceAndPath('vyx', 'raid_feast')
+var VYX_FEAST_MEAL_TAG_RL = VyxFeastRL.parse('farmersdelight:meals')
+
+var VYX_FEAST_WINDOW_TICKS = 600        // 30 seconds to join
+var VYX_FEAST_DURATION_TICKS = 12000    // 10 minutes Raid Meal max health
+var VYX_FEAST_EFFECT_TICKS = 3600       // 3 minutes Haste I / Speed I / Absorption I
+var VYX_FEAST_COOLDOWN_TICKS = 18000    // 15 minutes per-player cooldown
+var VYX_FEAST_JOIN_RADIUS_SQ = 100.0    // 10 blocks squared
+var VYX_FEAST_ANNOUNCE_RADIUS_SQ = 576.0 // 24 blocks squared
+var VYX_FEAST_MAX_SESSIONS = 32
+var VYX_FEAST_MAX_PENDING_UPGRADES = 128
+
+var VYX_FEAST_PD_EXP = 'vyx_feast_exp'
+var VYX_FEAST_PD_HP = 'vyx_feast_hp'
+var VYX_FEAST_PD_CD = 'vyx_feast_cd'
+
+var VYX_FEAST_BLOCKS = {
+  'minecraft:campfire': true,
+  'minecraft:soul_campfire': true,
+  'farmersdelight:stove': true,
+}
+
+// Fallback meal list matching data/farmersdelight/tags/item/meals.json (used only if tag lookup is unavailable).
+var VYX_FEAST_FALLBACK_MEALS = {
+  'minecraft:mushroom_stew': true,
+  'minecraft:beetroot_soup': true,
+  'minecraft:rabbit_stew': true,
+  'farmersdelight:mixed_salad': true,
+  'farmersdelight:cooked_rice': true,
+  'farmersdelight:bone_broth': true,
+  'farmersdelight:beef_stew': true,
+  'farmersdelight:vegetable_soup': true,
+  'farmersdelight:fish_stew': true,
+  'farmersdelight:chicken_soup': true,
+  'farmersdelight:fried_rice': true,
+  'farmersdelight:pumpkin_soup': true,
+  'farmersdelight:baked_cod_stew': true,
+  'farmersdelight:noodle_soup': true,
+  'farmersdelight:onion_soup': true,
+  'farmersdelight:bacon_and_eggs': true,
+  'farmersdelight:ratatouille': true,
+  'farmersdelight:steak_and_potatoes': true,
+  'farmersdelight:pasta_with_meatballs': true,
+  'farmersdelight:pasta_with_mutton_chop': true,
+  'farmersdelight:mushroom_rice': true,
+  'farmersdelight:roasted_mutton_chops': true,
+  'farmersdelight:vegetable_noodles': true,
+  'farmersdelight:squid_ink_pasta': true,
+  'farmersdelight:grilled_salmon': true,
+  'farmersdelight:roast_chicken': true,
+  'farmersdelight:stuffed_pumpkin': true,
+  'farmersdelight:honey_glazed_ham': true,
+  'farmersdelight:shepherds_pie': true,
+  'farmersdelight:gleaming_salad': true,
+}
+
+var vyxFeastReady = false
+var vyxFeastErrOnce = {}
+var vyxFeastActiveSessions = new Map()  // posKey -> session
+var vyxFeastTrackedBuffs = new Set()    // online player UUID strings with active Raid Meal
+var vyxFeastPendingUpgrades = new Map() // offline player UUID -> { exp, hp, grantAbsorption }
+var vyxFeastTickCounter = 0
+
+function vyxFeastErr(ctx, err) {
+  if (!vyxFeastErrOnce[ctx]) {
+    vyxFeastErrOnce[ctx] = true
+    console.error('[Vyx CampfireFeasts] ' + ctx + ': ' + err)
+  }
+}
+
+function vyxFeastNow(levelOrServer) {
+  if (typeof vyxCrestNow === 'function') {
+    return vyxCrestNow(levelOrServer)
+  }
+  try {
+    var srv = levelOrServer && typeof levelOrServer.overworld === 'function'
+      ? levelOrServer
+      : (levelOrServer && levelOrServer.server ? levelOrServer.server : null)
+    if (srv) return Number(srv.overworld().getLevelData().getGameTime())
+  } catch (e) {
+    vyxFeastErr('now', e)
+  }
+  return 0
+}
+
+function vyxFeastIsFake(player) {
+  if (!player) return true
+  try {
+    if (VyxFeastFakePlayer && player instanceof VyxFeastFakePlayer) return true
+    if (typeof player.isFakePlayer === 'function' && player.isFakePlayer()) return true
+  } catch (e) {}
+  return false
+}
+
+function vyxFeastPlayerName(player) {
+  if (!player) return 'Someone'
+  try {
+    if (player.username) return String(player.username)
+    if (typeof player.getName === 'function') return String(player.getName().getString())
+  } catch (e) {}
+  return 'Someone'
+}
+
+function vyxFeastToArray(collection) {
+  var out = []
+  if (!collection) return out
+  try {
+    if (typeof collection.size === 'function' && typeof collection.get === 'function') {
+      var n = Number(collection.size())
+      for (var i = 0; i < n; i++) out.push(collection.get(i))
+      return out
+    }
+    if (typeof collection.iterator === 'function') {
+      var it = collection.iterator()
+      while (it.hasNext()) out.push(it.next())
+      return out
+    }
+    if (typeof collection.length === 'number') {
+      for (var j = 0; j < collection.length; j++) out.push(collection[j])
+      return out
+    }
+  } catch (e) {
+    vyxFeastErr('toArray', e)
+  }
+  return out
+}
+
+function vyxFeastFormatTime(ticks) {
+  var totalSec = Math.max(0, Math.ceil(Number(ticks) / 20))
+  var mins = Math.floor(totalSec / 60)
+  var secs = totalSec % 60
+  return mins + ':' + (secs < 10 ? '0' : '') + secs
+}
+
+function vyxFeastPlaySound(level, x, y, z, soundId, source, volume, pitch) {
+  try {
+    var rl = VyxFeastRL.tryParse(soundId)
+    if (!rl || !level) return
+    var snd = VyxFeastBuiltInReg.SOUND_EVENT.get(rl)
+    if (snd) {
+      level.playSound(null, x, y, z, snd, source || VyxFeastSoundSource.BLOCKS, volume, pitch)
+    }
+  } catch (e) {
+    vyxFeastErr('playSound_' + soundId, e)
+  }
+}
+
+function vyxFeastActionBar(player, msg, colorHex) {
+  try {
+    player.displayClientMessage(Component.literal(msg).color(colorHex), true)
+  } catch (e) {
+    vyxFeastErr('actionBar', e)
+  }
+}
+
+function vyxFeastIsLitFeastBlock(block) {
+  if (!block) return false
+  var id = String(block.id)
+  if (!VYX_FEAST_BLOCKS[id]) return false
+  try {
+    var props = block.properties
+    if (!props) return false
+    var litVal = typeof props.get === 'function' ? props.get('lit') : props.lit
+    return String(litVal) === 'true'
+  } catch (e) {
+    vyxFeastErr('checkLit', e)
+    return false
+  }
+}
+
+function vyxFeastIsMeal(item) {
+  if (!item || item.isEmpty()) return false
+  try {
+    if (typeof item.hasTag === 'function') {
+      return Boolean(item.hasTag(VYX_FEAST_MEAL_TAG_RL))
+    }
+  } catch (e) {
+    vyxFeastErr('mealTag', e)
+  }
+  return Boolean(VYX_FEAST_FALLBACK_MEALS[String(item.id)])
+}
+
+function vyxFeastGetLevelByDim(server, dimId) {
+  if (!server) return null
+  try {
+    var levels = vyxFeastToArray(server.getAllLevels())
+    for (var i = 0; i < levels.length; i++) {
+      if (levels[i] && String(levels[i].dimension) === dimId) return levels[i]
+    }
+  } catch (e) {
+    vyxFeastErr('getLevel', e)
+  }
+  return null
+}
+
+function vyxFeastFindOnlinePlayer(server, uuidStr) {
+  if (!server || !uuidStr) return null
+  var players = vyxFeastToArray(server.players)
+  for (var i = 0; i < players.length; i++) {
+    var p = players[i]
+    if (p && !p.isRemoved() && String(p.uuid) === uuidStr) return p
+  }
+  return null
+}
+
+// =========================================================================
+// ATTRIBUTE MODIFIER & HEALTH CAP HANDLING
+// =========================================================================
+function vyxFeastClampHealth(player) {
+  try {
+    var maxHp = Number(player.getMaxHealth())
+    if (maxHp > 0 && Number(player.getHealth()) > maxHp) {
+      player.setHealth(maxHp)
+    }
+  } catch (e) {
+    vyxFeastErr('clampHealth', e)
+  }
+}
+
+function vyxFeastRemoveHealthModifier(player) {
+  if (!player) return
+  try {
+    var attr = player.getAttribute('minecraft:generic.max_health')
+    if (attr && attr.hasModifier(VYX_FEAST_MOD_ID)) {
+      attr['removeModifier(net.minecraft.resources.ResourceLocation)'](VYX_FEAST_MOD_ID)
+    }
+    vyxFeastClampHealth(player)
+  } catch (e) {
+    vyxFeastErr('removeMod', e)
+  }
+}
+
+function vyxFeastApplyHealthModifier(player, hpBonus) {
+  if (!player || !player.isAlive()) return
+  try {
+    var attr = player.getAttribute('minecraft:generic.max_health')
+    if (!attr) return
+
+    var bonus = Number(hpBonus || 0)
+    if (bonus <= 0) {
+      vyxFeastRemoveHealthModifier(player)
+      return
+    }
+
+    // Respect the active attribute's configured max cap (raised by AttributeFix in this pack).
+    var existing = attr.getModifier(VYX_FEAST_MOD_ID)
+    var existingAmt = existing ? Number(existing.amount()) : 0
+    var curMaxWithoutFeast = Number(attr.getValue()) - existingAmt
+    var attrCap = 0
+    try {
+      if (typeof attr.getAttribute === 'function') {
+        var holder = attr.getAttribute()
+        var aVal = holder && typeof holder.value === 'function' ? holder.value() : holder
+        if (aVal && typeof aVal.getMaxValue === 'function') {
+          attrCap = Number(aVal.getMaxValue())
+        }
+      }
+    } catch (ce) {}
+
+    var applied = bonus
+    if (attrCap > 0) {
+      var headroom = Math.max(0, attrCap - curMaxWithoutFeast)
+      applied = Math.min(bonus, headroom)
+    }
+
+    if (applied <= 0) {
+      vyxFeastRemoveHealthModifier(player)
+      return
+    }
+
+    attr.addOrUpdateTransientModifier(
+      new VyxFeastAttrMod(VYX_FEAST_MOD_ID, applied, VyxFeastAttrOp.ADD_VALUE)
+    )
+    vyxFeastClampHealth(player)
+  } catch (e) {
+    vyxFeastErr('applyMod', e)
+  }
+}
+
+function vyxFeastReadCooldownRemaining(player, now) {
+  if (!player || !player.persistentData) return 0
+  var pd = player.persistentData
+  var cdUntil = Number(pd.getLong(VYX_FEAST_PD_CD) || 0)
+  if (cdUntil <= 0) return 0
+  // Guard against backwards clock jumps or corrupted timestamps.
+  if (cdUntil - now > VYX_FEAST_COOLDOWN_TICKS) {
+    pd.putLong(VYX_FEAST_PD_CD, 0)
+    return 0
+  }
+  return cdUntil > now ? (cdUntil - now) : 0
+}
+
+function vyxFeastClearBuffData(player) {
+  if (player && player.persistentData) {
+    player.persistentData.putLong(VYX_FEAST_PD_EXP, 0)
+    player.persistentData.putInt(VYX_FEAST_PD_HP, 0)
+  }
+  vyxFeastRemoveHealthModifier(player)
+  if (player) vyxFeastTrackedBuffs.delete(String(player.uuid))
+}
+
+function vyxFeastSyncPlayer(player, notifyOnExpire) {
+  if (!player || vyxFeastIsFake(player)) return
+  var pUuid = String(player.uuid)
+  var now = vyxFeastNow(player.level || player.server)
+
+  // Apply any co-op upgrade earned while this player was offline.
+  var pending = vyxFeastPendingUpgrades.get(pUuid)
+  if (pending) {
+    vyxFeastPendingUpgrades.delete(pUuid)
+    if (now < pending.exp && (pending.exp - now) <= VYX_FEAST_DURATION_TICKS && player.persistentData) {
+      player.persistentData.putLong(VYX_FEAST_PD_EXP, pending.exp)
+      player.persistentData.putInt(VYX_FEAST_PD_HP, pending.hp)
+      if (pending.grantAbsorption && player.isAlive()) {
+        player.potionEffects.add('minecraft:absorption', VYX_FEAST_EFFECT_TICKS, 0, false, true)
+      }
+    }
+  }
+
+  var pd = player.persistentData
+  if (!pd) {
+    vyxFeastRemoveHealthModifier(player)
+    vyxFeastTrackedBuffs.delete(pUuid)
+    return
+  }
+
+  var exp = Number(pd.getLong(VYX_FEAST_PD_EXP) || 0)
+  var hp = Number(pd.getInt(VYX_FEAST_PD_HP) || 0)
+
+  if (exp <= 0 || hp <= 0) {
+    vyxFeastRemoveHealthModifier(player)
+    vyxFeastTrackedBuffs.delete(pUuid)
+    return
+  }
+
+  // Guard against clock jumps or expiry.
+  if (now >= exp || (exp - now) > VYX_FEAST_DURATION_TICKS) {
+    vyxFeastClearBuffData(player)
+    if (notifyOnExpire && player.isAlive()) {
+      vyxFeastActionBar(player, 'Your Raid Meal has worn off.', 0xAAAAAA)
+    }
+    return
+  }
+
+  // Active Raid Meal: ensure transient modifier matches stored bonus.
+  if (player.isAlive()) {
+    vyxFeastApplyHealthModifier(player, hp)
+  }
+  vyxFeastTrackedBuffs.add(pUuid)
+}
+
+function vyxFeastGrantRaidMeal(player, isCoop, now) {
+  if (!player || !player.persistentData) return
+  var hpBonus = isCoop ? 4 : 2
+  var exp = now + VYX_FEAST_DURATION_TICKS
+  var cdUntil = now + VYX_FEAST_COOLDOWN_TICKS
+
+  player.persistentData.putLong(VYX_FEAST_PD_EXP, exp)
+  player.persistentData.putInt(VYX_FEAST_PD_HP, hpBonus)
+  player.persistentData.putLong(VYX_FEAST_PD_CD, cdUntil)
+
+  if (player.isAlive()) {
+    vyxFeastApplyHealthModifier(player, hpBonus)
+    player.potionEffects.add('minecraft:haste', VYX_FEAST_EFFECT_TICKS, 0, false, true)
+    player.potionEffects.add('minecraft:speed', VYX_FEAST_EFFECT_TICKS, 0, false, true)
+    if (isCoop) {
+      player.potionEffects.add('minecraft:absorption', VYX_FEAST_EFFECT_TICKS, 0, false, true)
+    }
+  }
+  vyxFeastTrackedBuffs.add(String(player.uuid))
+}
+
+function vyxFeastUpgradePlayerToCoop(server, uuidStr, joinerName, now) {
+  var exp = now + VYX_FEAST_DURATION_TICKS
+  var target = vyxFeastFindOnlinePlayer(server, uuidStr)
+  if (!target) {
+    if (vyxFeastPendingUpgrades.size >= VYX_FEAST_MAX_PENDING_UPGRADES) {
+      var oldest = vyxFeastPendingUpgrades.keys().next()
+      if (!oldest.done) vyxFeastPendingUpgrades.delete(oldest.value)
+    }
+    vyxFeastPendingUpgrades.set(uuidStr, { exp: exp, hp: 4, grantAbsorption: true })
+    return
+  }
+
+  if (target.persistentData) {
+    target.persistentData.putLong(VYX_FEAST_PD_EXP, exp)
+    target.persistentData.putInt(VYX_FEAST_PD_HP, 4)
+  }
+  if (target.isAlive()) {
+    vyxFeastApplyHealthModifier(target, 4)
+    target.potionEffects.add('minecraft:absorption', VYX_FEAST_EFFECT_TICKS, 0, false, true)
+    vyxFeastPlaySound(target.level, Number(target.x), Number(target.y), Number(target.z), 'minecraft:block.note_block.chime', VyxFeastSoundSource.PLAYERS, 0.85, 1.45)
+  }
+  vyxFeastTrackedBuffs.add(uuidStr)
+  target.tell(
+    Component.literal('[Campfire Feast] ').color(0xFFAA00)
+      .append(Component.literal(joinerName + ' joined! Raid Meal upgraded to +4 max health and Absorption I.').color(0x55FF55))
+  )
+}
+
+// =========================================================================
+// FEAST START (RIGHT-CLICK LIT CAMPFIRE / SOUL CAMPFIRE / FD STOVE)
+// =========================================================================
+function vyxFeastHandleRightClick(event) {
+  var level = event.level
+  if (!level || level.isClientSide()) return false
+  if (String(event.hand) !== 'MAIN_HAND') return false
+
+  var player = event.player
+  if (!player || vyxFeastIsFake(player) || player.isSpectator()) return false
+  // Sneaking lets players place skillets/pots or crouch-interact normally.
+  if (player.isShiftKeyDown()) return false
+
+  var block = event.block
+  if (!vyxFeastIsLitFeastBlock(block)) return false
+
+  var item = event.item
+  if (!vyxFeastIsMeal(item)) return false
+
+  var now = vyxFeastNow(level)
+  var dimId = String(level.dimension)
+  var bx = Number(block.x)
+  var by = Number(block.y)
+  var bz = Number(block.z)
+  var posKey = dimId + '|' + bx + ',' + by + ',' + bz
+
+  var existing = vyxFeastActiveSessions.get(posKey)
+  if (existing && now < existing.expiresAt) {
+    vyxFeastActionBar(player, 'A feast is already underway here.', 0xFFAA00)
+    return true
+  }
+
+  var cdRem = vyxFeastReadCooldownRemaining(player, now)
+  if (cdRem > 0) {
+    vyxFeastActionBar(player, 'Raid Meal on cooldown (' + vyxFeastFormatTime(cdRem) + ' remaining).', 0xFF5555)
+    return true
+  }
+
+  // Consume one meal (and return empty bowl/container if any) in survival/adventure.
+  if (!player.isCreative()) {
+    var container = null
+    try {
+      if (typeof item.getCraftingRemainingItem === 'function') {
+        container = item.getCraftingRemainingItem()
+      }
+      // Vanilla stews carry their bowl in the food data instead of a crafting remainder.
+      if (!container || container.isEmpty()) {
+        var food = item.getFoodProperties(player)
+        var converts = food ? food.usingConvertsTo() : null
+        if (converts && converts.isPresent()) container = converts.get()
+      }
+    } catch (ce) {
+      vyxFeastErr('container', ce)
+    }
+    item.shrink(1)
+    if (container && !container.isEmpty()) {
+      var ret = container.copy()
+      if (!player.inventory.add(ret) && player.block) {
+        player.block.popItem(ret)
+      }
+    }
+  }
+
+  // Enforce bounded session map size.
+  if (vyxFeastActiveSessions.size >= VYX_FEAST_MAX_SESSIONS) {
+    var oldestKey = vyxFeastActiveSessions.keys().next()
+    if (!oldestKey.done) vyxFeastActiveSessions.delete(oldestKey.value)
+  }
+
+  var cookUuid = String(player.uuid)
+  var cookName = vyxFeastPlayerName(player)
+  var joiners = {}
+  joiners[cookUuid] = true
+
+  vyxFeastActiveSessions.set(posKey, {
+    key: posKey,
+    dim: dimId,
+    x: bx,
+    y: by,
+    z: bz,
+    cookUuid: cookUuid,
+    cookName: cookName,
+    expiresAt: now + VYX_FEAST_WINDOW_TICKS,
+    joiners: joiners,
+    upgraded: false,
+    cdNotified: {},
+  })
+
+  // Cook immediately joins with solo Raid Meal (upgrades automatically if another player joins).
+  vyxFeastGrantRaidMeal(player, false, now)
+
+  var cx = bx + 0.5
+  var cy = by + 0.9
+  var cz = bz + 0.5
+  vyxFeastPlaySound(level, cx, cy, cz, 'minecraft:block.bell.use', VyxFeastSoundSource.BLOCKS, 1.0, 1.0)
+  level.spawnParticles('minecraft:campfire_cosy_smoke', true, cx, cy, cz, 0.35, 0.25, 0.35, 10, 0.03)
+  level.spawnParticles('minecraft:heart', true, cx, cy + 0.2, cz, 0.6, 0.3, 0.6, 6, 0.02)
+
+  player.tell(
+    Component.literal('[Campfire Feast] ').color(0xFFAA00)
+      .append(Component.literal('Feast ready for 30s! Solo Raid Meal active (+2 max health, Haste I, Speed I). Teammates can sneak within 10 blocks to upgrade everyone.').color(0xFFFFFF))
+  )
+
+  // Notify nearby players so they know to sneak and join.
+  var nearbyPlayers = vyxFeastToArray(level.players)
+  var inviteMsg = Component.literal('[Campfire Feast] ').color(0xFFAA00)
+    .append(Component.literal(cookName + ' started a feast! Sneak within 10 blocks in the next 30s to join.').color(0xFFFF55))
+  for (var i = 0; i < nearbyPlayers.length; i++) {
+    var other = nearbyPlayers[i]
+    if (!other || other === player || !other.isAlive() || other.isSpectator() || vyxFeastIsFake(other)) continue
+    var dx = Number(other.x) - cx
+    var dy = Number(other.y) - (by + 0.5)
+    var dz = Number(other.z) - cz
+    if (dx * dx + dy * dy + dz * dz <= VYX_FEAST_ANNOUNCE_RADIUS_SQ) {
+      other.tell(inviteMsg)
+    }
+  }
+
+  return true
+}
+
+// event.cancel() throws EventExit in KubeJS 7, so keep it outside try/catch.
+BlockEvents.rightClicked(function (event) {
+  var shouldCancel = false
+  try {
+    shouldCancel = vyxFeastHandleRightClick(event)
+  } catch (e) {
+    vyxFeastErr('rightClicked', e)
+  }
+  if (shouldCancel) event.cancel()
+})
+
+// =========================================================================
+// ACTIVE FEAST SESSION TICK & RAID MEAL EXPIRY TIMER
+// Zero per-tick work when no feast session and no Raid Meal buff is active.
+// =========================================================================
+function vyxFeastProcessSessions(server, now, emitParticles) {
+  var expiredKeys = []
+  vyxFeastActiveSessions.forEach(function (session, key) {
+    if (now >= session.expiresAt) {
+      expiredKeys.push(key)
+      return
+    }
+    var level = vyxFeastGetLevelByDim(server, session.dim)
+    if (!level) return
+    // Never load a chunk again just to look at a campfire everyone has left.
+    if (!level.hasChunk(Math.floor(session.x / 16), Math.floor(session.z / 16))) return
+
+    var block = level.getBlock(session.x, session.y, session.z)
+    if (!vyxFeastIsLitFeastBlock(block)) {
+      expiredKeys.push(key)
+      return
+    }
+
+    var cx = session.x + 0.5
+    var cy = session.y + 0.5
+    var cz = session.z + 0.5
+
+    if (emitParticles) {
+      level.spawnParticles('minecraft:campfire_cosy_smoke', true, cx, cy + 0.4, cz, 0.3, 0.2, 0.3, 4, 0.02)
+      level.spawnParticles('minecraft:heart', true, cx, cy + 0.6, cz, 0.5, 0.2, 0.5, 2, 0.02)
+    }
+
+    var players = vyxFeastToArray(level.players)
+    for (var i = 0; i < players.length; i++) {
+      var p = players[i]
+      if (!p || !p.isAlive() || p.isSpectator() || vyxFeastIsFake(p)) continue
+      var pUuid = String(p.uuid)
+      if (session.joiners[pUuid]) continue
+
+      var sneaking = false
+      try {
+        sneaking = Boolean(p.isShiftKeyDown() || (typeof p.isCrouching === 'function' && p.isCrouching()))
+      } catch (se) {}
+      if (!sneaking) continue
+
+      var dx = Number(p.x) - cx
+      var dy = Number(p.y) - cy
+      var dz = Number(p.z) - cz
+      if (dx * dx + dy * dy + dz * dz > VYX_FEAST_JOIN_RADIUS_SQ) continue
+
+      var cdRem = vyxFeastReadCooldownRemaining(p, now)
+      if (cdRem > 0) {
+        if (!session.cdNotified[pUuid]) {
+          session.cdNotified[pUuid] = true
+          vyxFeastActionBar(p, 'Raid Meal on cooldown (' + vyxFeastFormatTime(cdRem) + ' remaining).', 0xFF5555)
+        }
+        continue
+      }
+
+      // Joiner qualifies!
+      var prevJoiners = Object.keys(session.joiners)
+      session.joiners[pUuid] = true
+      var isCoop = (prevJoiners.length + 1) >= 2
+      var joinerName = vyxFeastPlayerName(p)
+
+      vyxFeastGrantRaidMeal(p, isCoop, now)
+      vyxFeastPlaySound(level, Number(p.x), Number(p.y), Number(p.z), 'minecraft:block.note_block.chime', VyxFeastSoundSource.PLAYERS, 0.85, 1.2)
+      level.spawnParticles('minecraft:heart', true, Number(p.x), Number(p.y) + 1.2, Number(p.z), 0.3, 0.3, 0.3, 5, 0.02)
+
+      var buffDesc = isCoop
+        ? '+4 max health (10m), Haste I, Speed I, Absorption I (3m).'
+        : '+2 max health (10m), Haste I, Speed I (3m).'
+      p.tell(
+        Component.literal('[Campfire Feast] ').color(0xFFAA00)
+          .append(Component.literal('Joined ' + session.cookName + "'s feast! Raid Meal: " + buffDesc).color(0x55FF55))
+      )
+
+      // Upgrade any earlier solo joiners (e.g. the cook) as soon as a 2nd player joins.
+      if (isCoop && !session.upgraded) {
+        session.upgraded = true
+        for (var j = 0; j < prevJoiners.length; j++) {
+          vyxFeastUpgradePlayerToCoop(server, prevJoiners[j], joinerName, now)
+        }
+      }
+    }
+  })
+
+  for (var k = 0; k < expiredKeys.length; k++) {
+    vyxFeastActiveSessions.delete(expiredKeys[k])
+  }
+}
+
+ServerEvents.tick(function (event) {
+  if (!vyxFeastReady) {
+    // First tick after a start or /reload: pick up Raid Meals that are still running.
+    vyxFeastReady = true
+    var online = vyxFeastToArray(event.server.players)
+    for (var o = 0; o < online.length; o++) vyxFeastSyncPlayer(online[o], false)
+  }
+  if (vyxFeastActiveSessions.size === 0 && vyxFeastTrackedBuffs.size === 0) return
+  vyxFeastTickCounter++
+
+  try {
+    var server = event.server
+    var now = vyxFeastNow(server)
+
+    if (vyxFeastActiveSessions.size > 0 && (vyxFeastTickCounter % 5 === 0)) {
+      vyxFeastProcessSessions(server, now, vyxFeastTickCounter % 15 === 0)
+    }
+
+    if (vyxFeastTrackedBuffs.size > 0 && (vyxFeastTickCounter % 40 === 0)) {
+      var uuids = []
+      vyxFeastTrackedBuffs.forEach(function (id) { uuids.push(id) })
+      for (var i = 0; i < uuids.length; i++) {
+        var p = vyxFeastFindOnlinePlayer(server, uuids[i])
+        if (!p) {
+          vyxFeastTrackedBuffs.delete(uuids[i])
+        } else {
+          vyxFeastSyncPlayer(p, true)
+        }
+      }
+    }
+  } catch (e) {
+    vyxFeastErr('tick', e)
+  }
+})
+
+// =========================================================================
+// LIFECYCLE: LOGIN, CLONE, RESPAWN, LOGOUT, RELOAD
+// =========================================================================
+PlayerEvents.loggedIn(function (event) {
+  try {
+    vyxFeastSyncPlayer(event.player, false)
+  } catch (e) {
+    vyxFeastErr('loggedIn', e)
+  }
+})
+
+PlayerEvents.cloned(function (event) {
+  try {
+    var oldData = event.oldPlayer ? event.oldPlayer.persistentData : null
+    var newData = event.entity ? event.entity.persistentData : null
+    if (oldData && newData) {
+      var exp = Number(oldData.getLong(VYX_FEAST_PD_EXP) || 0)
+      var hp = Number(oldData.getInt(VYX_FEAST_PD_HP) || 0)
+      var cd = Number(oldData.getLong(VYX_FEAST_PD_CD) || 0)
+      if (exp > 0) newData.putLong(VYX_FEAST_PD_EXP, exp)
+      if (hp > 0) newData.putInt(VYX_FEAST_PD_HP, hp)
+      if (cd > 0) newData.putLong(VYX_FEAST_PD_CD, cd)
+    }
+    vyxFeastSyncPlayer(event.entity, false)
+  } catch (e) {
+    vyxFeastErr('cloned', e)
+  }
+})
+
+PlayerEvents.respawned(function (event) {
+  try {
+    var player = event.player
+    vyxFeastSyncPlayer(player, false)
+    if (player && player.server) {
+      player.server.scheduleInTicks(1, function () {
+        try {
+          if (player && !player.isRemoved() && player.isAlive()) {
+            vyxFeastSyncPlayer(player, false)
+          }
+        } catch (se) {
+          vyxFeastErr('respawnDelayed', se)
+        }
+      })
+    }
+  } catch (e) {
+    vyxFeastErr('respawned', e)
+  }
+})
+
+PlayerEvents.loggedOut(function (event) {
+  try {
+    if (event.player) {
+      vyxFeastTrackedBuffs.delete(String(event.player.uuid))
+    }
+  } catch (e) {
+    vyxFeastErr('loggedOut', e)
+  }
+})

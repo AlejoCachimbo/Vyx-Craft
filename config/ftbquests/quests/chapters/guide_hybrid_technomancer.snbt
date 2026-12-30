@@ -1,0 +1,421 @@
+{
+	id: "1185F0EBC48D801E"
+	filename: "guide_hybrid_technomancer"
+	group: "6B84502A8B330516"
+	icon: { id: "vyx:crest_technomancer" }
+	autofocus_id: "318725191AFE1B44"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 39
+	quest_links: [
+		{
+			id: "2B5E12785B20F546"
+			linked_quest: "27A888C397DF9193"
+			x: -3.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "731E5ED749A12646"
+			linked_quest: "1B08B8F7FFD04B90"
+			x: 0.0d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "6BADBE6CED43F145"
+			linked_quest: "39B74C8881B1E51C"
+			x: 0.0d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "36010F90AF8930BF"
+			linked_quest: "770D54490F8EC77A"
+			x: 2.5d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "347B7708DD01B88D"
+			linked_quest: "5BA2BB9A3FD1B776"
+			x: 2.5d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2067B16D2AFA2AEA"
+			linked_quest: "6D63CDF485605735"
+			x: 10.0d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "318725191AFE1B44"
+			icon: { id: "vyx:crest_technomancer" }
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [ { type: "checkmark", id: "6F3D87A0601EBE25" } ]
+			rewards: [
+				{ type: "xp", xp: 50, id: "433094E7A1AE439B" }
+				{
+					type: "item"
+					item: { id: "ae2:fluix_crystal", count: 1 }
+					count: 8
+					id: "79EEBBA25ABEC192"
+				}
+				{
+					type: "item"
+					item: { id: "ars_nouveau:source_gem", count: 1 }
+					count: 8
+					id: "267EAA40A59FB5DF"
+				}
+			]
+			dependencies: [ "27A888C397DF9193" ]
+		}
+		{
+			id: "2EC218F08A2FB119"
+			icon: { id: "extendedae:wireless_connect" }
+			x: 2.5d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "ae2:interface", count: 1 }
+					count: 1
+					id: "271E3539672CF66B"
+				}
+				{
+					type: "item"
+					item: { id: "extendedae:wireless_connect", count: 1 }
+					count: 1
+					id: "5A5AE7D46A8FB7C7"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 130, id: "39EFB579E9E5353F" }
+				{
+					type: "item"
+					item: { id: "ae2:fluix_smart_cable", count: 1 }
+					count: 16
+					id: "33321601335815A2"
+				}
+				{
+					type: "item"
+					item: { id: "extendedae:wireless_tool", count: 1 }
+					count: 1
+					id: "3998A033641BDFDA"
+				}
+			]
+			dependencies: [ "318725191AFE1B44" ]
+		}
+		{
+			id: "16959028DC0B6BA8"
+			icon: { id: "computercraft:redstone_relay" }
+			x: 5.0d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "computercraft:computer_normal", count: 1 }
+					count: 1
+					id: "148C86DB1EC5A4DE"
+				}
+				{
+					type: "item"
+					item: { id: "computercraft:redstone_relay", count: 1 }
+					count: 1
+					id: "1794A38509C37AFC"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 150, id: "1A62A52A56A14895" }
+				{
+					type: "item"
+					item: { id: "computercraft:cable", count: 1 }
+					count: 16
+					id: "29E1187E28948E87"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:redstone", count: 1 }
+					count: 16
+					id: "4CDC233A3A43B722"
+				}
+			]
+			dependencies: [ "2EC218F08A2FB119" ]
+		}
+		{
+			id: "7708609364095B7C"
+			icon: { id: "ars_nouveau:alchemical_sourcelink" }
+			x: 2.5d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "ars_nouveau:alchemical_sourcelink", count: 1 }
+					count: 1
+					id: "1082D292AA75B07B"
+				}
+				{
+					type: "item"
+					item: { id: "ars_nouveau:vitalic_sourcelink", count: 1 }
+					count: 1
+					id: "1C66CE2660C4161F"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 135, id: "39D4EFE01E1AC593" }
+				{
+					type: "item"
+					item: { id: "ars_nouveau:source_jar", count: 1 }
+					count: 2
+					id: "799295392F988466"
+				}
+				{
+					type: "item"
+					item: { id: "ars_nouveau:potion_jar", count: 1 }
+					count: 1
+					id: "79B1BE0DAA859B28"
+				}
+			]
+			dependencies: [ "318725191AFE1B44" ]
+		}
+		{
+			id: "20B06D16E58C7351"
+			icon: { id: "arseng:cable_source_acceptor" }
+			x: 5.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "arseng:cable_source_acceptor", count: 1 }
+					count: 1
+					id: "2AA8B390316BFE9B"
+				}
+				{
+					type: "item"
+					item: { id: "enderio:conduit_binder", count: 1 }
+					count: 8
+					id: "7C513190F836F08B"
+				}
+				{
+					type: "item"
+					item: { id: "ars_nouveau:relay_warp", count: 1 }
+					count: 1
+					id: "7C6FE6EAFDE36189"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 210, id: "3E09CFBE4E81C15D" }
+				{
+					type: "item"
+					item: { id: "arseng:me_source_jar", count: 1 }
+					count: 1
+					id: "1553DFC97DBB7236"
+				}
+				{
+					type: "item"
+					item: { id: "enderio:conduit_binder", count: 1 }
+					count: 16
+					id: "1F50CD756F5934A1"
+				}
+			]
+			dependencies: [ "2EC218F08A2FB119", "7708609364095B7C" ]
+		}
+		{
+			id: "422BD012B123DEE9"
+			icon: { id: "ars_nouveau:rotating_spell_turret" }
+			x: 7.5d
+			y: -2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "ars_nouveau:rotating_spell_turret", count: 1 }
+					count: 1
+					id: "5CD63CFA87D4EA7F"
+				}
+				{
+					type: "item"
+					item: { id: "ars_nouveau:spell_prism", count: 1 }
+					count: 1
+					id: "79C29FB966198FE5"
+				}
+				{
+					type: "item"
+					item: { id: "computercraft:wired_modem", count: 1 }
+					count: 1
+					id: "2144BB5D9B55818C"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 240, id: "2BC5C3244E6FDB7A" }
+				{
+					type: "item"
+					item: { id: "ars_nouveau:spell_parchment", count: 1 }
+					count: 4
+					id: "3635C763F2613A36"
+				}
+				{
+					type: "item"
+					item: { id: "ars_nouveau:spell_prism", count: 1 }
+					count: 2
+					id: "2DC99C19621233EE"
+				}
+			]
+			dependencies: [ "16959028DC0B6BA8", "20B06D16E58C7351" ]
+		}
+		{
+			id: "11D8ACB1D921724E"
+			icon: { id: "arseng:source_storage_cell_64k" }
+			x: 7.5d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "arseng:source_storage_cell_64k", count: 1 }
+					count: 1
+					id: "6930433F72B431B7"
+				}
+				{
+					type: "item"
+					item: { id: "ars_creo:starbuncle_wheel", count: 1 }
+					count: 1
+					id: "199D8A3B4A83CF6E"
+				}
+				{
+					type: "item"
+					item: { id: "megacells:mega_energy_cell", count: 1 }
+					count: 1
+					id: "4B3DAB4885C5A802"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 270, id: "1698C6B4E23756DC" }
+				{
+					type: "item"
+					item: { id: "arseng:source_cell_housing", count: 1 }
+					count: 2
+					id: "12B282FFB2A6A324"
+				}
+				{
+					type: "item"
+					item: { id: "ae2:cell_component_16k", count: 1 }
+					count: 1
+					id: "5BED290BBEF60C40"
+				}
+			]
+			dependencies: [ "20B06D16E58C7351", "7708609364095B7C" ]
+		}
+		{
+			id: "37E970C0C165B601"
+			icon: { id: "arseng:spell_p2p_tunnel" }
+			x: 10.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "arseng:spell_p2p_tunnel", count: 1 }
+					count: 1
+					id: "4A8058EA86F1D17C"
+				}
+				{
+					type: "item"
+					item: { id: "extendedae:ex_interface", count: 1 }
+					count: 1
+					id: "267CB55F6C3D92E4"
+				}
+				{
+					type: "item"
+					item: { id: "enderio:travel_anchor", count: 1 }
+					count: 1
+					id: "35D7BF86BA0A979D"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 320, id: "6C7B6AFF86022E55" }
+				{
+					type: "item"
+					item: { id: "arseng:source_p2p_tunnel", count: 1 }
+					count: 2
+					id: "3EDBCE459D57F394"
+				}
+				{
+					type: "item"
+					item: { id: "ae2:memory_card", count: 1 }
+					count: 1
+					id: "7373A8FF3AE2BE4F"
+				}
+			]
+			dependencies: [ "422BD012B123DEE9", "11D8ACB1D921724E" ]
+		}
+		{
+			id: "312306382EDE960A"
+			icon: { id: "vyx:crest_technomancer" }
+			x: 12.5d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:crest_technomancer", count: 1 }
+					count: 1
+					id: "455C7053F822D394"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 500, id: "15F4B5A16A39B4FB" }
+				{
+					type: "item"
+					item: { id: "arseng:portable_source_cell_16k", count: 1 }
+					count: 1
+					id: "27B392F66B5589EA"
+				}
+				{
+					type: "item"
+					item: { id: "ae2:fluix_smart_dense_cable", count: 1 }
+					count: 16
+					id: "56BC4CA428F1BC28"
+				}
+				{
+					type: "item"
+					item: { id: "ars_nouveau:source_gem_block", count: 1 }
+					count: 2
+					id: "17A182A6AFC622C7"
+				}
+			]
+			dependencies: [ "37E970C0C165B601" ]
+		}
+	]
+}

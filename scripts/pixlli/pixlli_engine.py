@@ -44,7 +44,8 @@ from scipy.sparse.csgraph import connected_components
 # --------------------------------------------------------------------------- paths
 
 MC_DIR = "/mnt/c/Users/alejo/AppData/Roaming/PrismLauncher/instances/Vyx Craft/minecraft"
-MODS_DIR = os.path.join(MC_DIR, "mods")
+MODS_DIR = os.environ.get("VYX_MODS_DIR") or os.path.join(MC_DIR, "mods")
+NESTED_DIR = os.path.expanduser("~/.cache/vyx-pixlli/nested")  # jars shipped inside other jars
 PIXLLI_ZIP = os.path.join(MC_DIR, "resourcepacks", "Pixlli V58 [3D Foliage] 26.3-1.13 128x.zip")
 VANILLA_JAR = "/mnt/c/Users/alejo/AppData/Roaming/PrismLauncher/libraries/com/mojang/minecraft/1.21.1/minecraft-1.21.1-client.jar"
 VYX_ASSETS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "kubejs", "assets", "vyx")
@@ -1211,12 +1212,15 @@ def process_texture(rgba, namespace, rel_path, kind, spec=None, target_res=None,
     Returns (albedo, normal, specular, info) as uint8 arrays plus a dict.
     """
     explicit_res = isinstance(spec, dict) and bool(spec.get("target_res"))
+    is_model = rel_path.split("/", 1)[0] in MODEL_DIRS  # UV sheet: not tiled, no parallax
     if target_res is None:
         target_res = 128 if namespace in HIRES_NAMESPACES else 64
     if explicit_res:
         target_res = spec["target_res"]
     h, w = rgba.shape[:2]
     fw, fh, animated = _frame_layout(w, h, meta)
+    if is_model and not explicit_res:  # own texture, outside the block atlas
+        target_res = min(max(fw, fw * 4), 512)
     preset, params, sub = resolve_params(spec, namespace, rel_path, kind, rgba)
     if params.get("pixlli_host") and not explicit_res:
         target_res = max(int(target_res), 128)
@@ -1237,6 +1241,8 @@ def process_texture(rgba, namespace, rel_path, kind, spec=None, target_res=None,
         if params["facet"] or (sub and sub["facet"]) else None,
     )
 
+    if is_model:
+        wrap, pom_flat = False, True
     rows, cols = h // fh, w // fw
     albedo = np.empty((rows * oh, cols * ow, 4), np.uint8)
     normal = np.empty_like(albedo)
@@ -1256,7 +1262,44 @@ def process_texture(rgba, namespace, rel_path, kind, spec=None, target_res=None,
 # ------------------------------------------------------------------------ runner
 
 _SKIP_NAME = re.compile(r"^(destroy_stage_|missing|debug)|empty_slot|empty_armor_slot|_[ns]$")
-_TEXTURE_PATH = re.compile(r"^assets/([a-z0-9_.\-]+)/textures/((block|item)/.+)\.png$")
+# Machines and held tools drawn by code keep their art in these folders instead of block/ or item/.
+MODEL_DIRS = ("model", "models", "pnc_model", "render", "special")
+_TEXTURE_PATH = re.compile(r"^assets/([a-z0-9_.\-]+)/textures/((block|item|part|model|models|pnc_model|render|special)/.+)\.png$")
+
+
+def _nested_jars():
+    """Unpack jars bundled inside mod jars (Create Aeronautics ships Simulated and Offroad this way)."""
+    out = []
+
+    def walk(z, label, depth):
+        for info in z.infolist():
+            if info.filename.startswith("META-INF/jarjar/") and info.filename.endswith(".jar"):
+                path = os.path.join(NESTED_DIR, f"{info.CRC:08x}-{os.path.basename(info.filename)}")
+                if not os.path.exists(path):
+                    tmp = f"{path}.{os.getpid()}"
+                    with open(tmp, "wb") as f:
+                        f.write(z.read(info))
+                    os.replace(tmp, path)
+                out.append(path)
+                if depth < 3:
+                    with zipfile.ZipFile(path) as inner:
+                        walk(inner, path, depth + 1)
+
+    os.makedirs(NESTED_DIR, exist_ok=True)
+    for jar in sorted(os.listdir(MODS_DIR)):
+        if jar.endswith(".jar"):
+            with zipfile.ZipFile(os.path.join(MODS_DIR, jar)) as z:
+                walk(z, jar, 0)
+    return sorted(set(out))
+
+
+def _covered():
+    """Textures already in the shipped pack: they stay as they are."""
+    pack = os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../resourcepacks/Vyx-Craft-Pixlli-Complete.zip")
+    if os.environ.get("VYX_PIXLLI_REDO") or not os.path.exists(pack):
+        return set()
+    with zipfile.ZipFile(pack) as z:
+        return set(z.namelist())
 
 
 def _collect_sources(namespaces, vanilla_missing_only):
@@ -1273,6 +1316,8 @@ def _collect_sources(namespaces, vanilla_missing_only):
 
     mod_wanted = set() if vanilla_missing_only else wanted
     if mod_wanted:
+        for jar in _nested_jars():
+            add_zip(jar, mod_wanted)
         for jar in sorted(os.listdir(MODS_DIR)):
             if jar.endswith(".jar"):
                 add_zip(os.path.join(MODS_DIR, jar), mod_wanted)
@@ -1290,6 +1335,8 @@ def _collect_sources(namespaces, vanilla_missing_only):
                 name = "assets/vyx/" + os.path.relpath(full, root).replace(os.sep, "/")
                 if _TEXTURE_PATH.match(name):
                     found[name] = (full, False)
+    for name in _covered():
+        found.pop(name, None)
     return found
 
 
@@ -1333,7 +1380,7 @@ def _save(array, path):
 def _worker(task):
     name, png, meta_raw, spec, target_res, output_dir, existing = task
     m = _TEXTURE_PATH.match(name)
-    ns, rel, kind = m.group(1), m.group(2) + ".png", m.group(3)
+    ns, rel, kind = m.group(1), m.group(2) + ".png", "item" if m.group(3) == "item" else "block"
     try:
         with Image.open(io.BytesIO(png)) as im:
             rgba = np.asarray(im.convert("RGBA"))
@@ -1452,7 +1499,7 @@ def process_domain(domain_name, namespaces, output_dir, classifier=None, target_
         if include and not include(name):
             continue
         m = _TEXTURE_PATH.match(name)
-        ns, rel, kind = m.group(1), m.group(2) + ".png", m.group(3)
+        ns, rel, kind = m.group(1), m.group(2) + ".png", "item" if m.group(3) == "item" else "block"
         stem = rel.rsplit("/", 1)[-1][:-4]
         if _SKIP_NAME.search(stem):
             skipped += 1

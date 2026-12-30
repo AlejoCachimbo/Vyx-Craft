@@ -1,8 +1,8 @@
 """Branching FTB Quest tree for Vyx-Craft's Combat Mastery systems:
 - Boss Bars, Hit-Caps & Party Scaling
 - Elemental Resonance (8 reactions + Duo Resonance, verified cross-mod pairs)
-- Boss Echoes (11 mod systems + Universal)
-- Dimensional Surges (10 surges across Tiers 1-5 + /vyxsurge)
+- Boss Echoes (14 mod systems + Universal)
+- Dimensional Surges (11 surges across Tiers 1-5 + /vyxsurge)
 
 Every quest is a read-and-click checkmark, so rewards stay at starter supplies (no tier skipping).
 """
@@ -30,8 +30,9 @@ TREES = [
                 "xp": 20,
                 "reward": "minecraft:cooked_beef*4 minecraft:golden_carrot*4",
                 "desc": [
-                    "Every major boss (plus wild Stage 3+ dragons and active mini-bosses) shows a themed boss bar within 56 blocks, and bosses gain +30% effective health per extra nearby player within 64 blocks (capped at +120% at 5+ players). Tier 3, 4, and 5 bosses also enforce a single-hit damage cap (20%, 15%, and 12% of effective max HP per hit, Chaos Guardian exempt) so fights reward steady play instead of one-shots.",
-                    "Use the three branches on this tab to master Vyx-Craft's combat systems: Elemental Resonance (upper wing), Boss Echoes (middle wing), and Dimensional Surges (lower wing).",
+                    "Major bosses (plus wild Stage 3+ dragons and active mini-bosses) show a boss bar within 56 blocks and gain +30% effective HP per extra player within 64 blocks (max +120% at 5+).",
+                    "Tier 3, 4, and 5 bosses cap single-hit damage at 20%, 15%, and 12% of effective max HP (Chaos Guardian exempt).",
+                    "Follow the three wings here: Elemental Resonance (top), Boss Echoes (middle), and Dimensional Surges (bottom).",
                 ],
             },
             # =================================================================
@@ -223,14 +224,14 @@ TREES = [
                 "xp": 30,
                 "reward": "minecraft:experience_bottle*6 minecraft:cooked_beef*4",
                 "desc": [
-                    "Every survival player within 64 blocks of a defeated boss—or who damaged it—receives Boss Echoes automatically: universal XP and 5 seconds of Regeneration I, plus system-specific rewards for the mods you actively carry.",
-                    "Rewards scale by boss tier (0.5x for mini-bosses, 1.0x for full bosses, 1.25x for Ascendants) with a 60-second cooldown per player and boss type. Tamed mobs and dragon carcasses never trigger echoes.",
+                    "Every survival player within 64 blocks of a defeated boss — or who damaged it — gets Boss Echoes automatically: XP, 5s of Regeneration I, and bonuses for the mod gear you carry.",
+                    "Rewards scale by tier (0.5x mini-boss, 1.0x boss, 1.25x Ascendant) with a 60s cooldown per player and boss type. Tamed mobs and dragon carcasses never trigger echoes.",
                 ],
             },
             {
                 "id": "cm_echo_magic",
                 "title": "Magic & Occult Echoes",
-                "subtitle": "What to Carry • Blood, Spirits, Mana & Knowledge",
+                "subtitle": "What to Carry • Blood, Spirits, Mana & Souls",
                 "x": 6.0,
                 "y": 0.0,
                 "shape": "square",
@@ -240,14 +241,14 @@ TREES = [
                 "xp": 45,
                 "reward": "minecraft:lapis_lazuli*12 minecraft:amethyst_shard*8",
                 "desc": [
-                    "Carry or wear an item from your magic mod during boss kills to feed its progression directly: EvilCraft fluid container fills with Blood; any Neo Vitae item (or existing Anima network) adds LP; any Malum item grants boss-themed Spirits (auto-stored in a Soulwoven Pouch).",
-                    "Ars Nouveau and Iron's Spellbooks items refill a large share of your max mana (plus Mana Regen for Ars); Thaumaturge gear grants Auromancy or Eldritch Observation points; and any Corail Tombstone item (or existing Knowledge) awards Knowledge of Death.",
+                    "Carry or wear magic gear during boss kills: EvilCraft containers fill with Blood; Neo Vitae adds Anima LP; Malum grants boss-themed Spirits; Vampirism vampires drink Blood automatically.",
+                    "Ars Nouveau and Iron's Spellbooks refill mana (plus Ars Mana Regen); Thaumaturge adds Observation; Tombstone awards Knowledge of Death; Goety feeds Soul Energy to your Soul Totem or bound Arca.",
                 ],
             },
             {
                 "id": "cm_echo_gear",
                 "title": "Gear, Relics & Tech Echoes",
-                "subtitle": "What to Carry • Relic XP, Gems, FE & Colonies",
+                "subtitle": "What to Carry • Relic XP, Gems, FE, Air & Colonies",
                 "x": 9.0,
                 "y": 0.0,
                 "shape": "square",
@@ -257,13 +258,49 @@ TREES = [
                 "xp": 45,
                 "reward": "minecraft:iron_ingot*8 minecraft:redstone*12",
                 "desc": [
-                    "Equipped Relics (up to 4 across Accessories, hands, and armor) gain Relic XP on every boss kill. Carrying or wearing any FE-storing item (Powah, Oritech, Mekanism, Draconic, Create Additions) charges your gear with 40,000 x tier x scale FE.",
-                    "On Tier 4 and Tier 5 non-mini bosses, carrying Apotheosis gear or socketed/affix equipment awards a Flawless (T4) or Perfect (T5) Apotheosis Gem. Colony owners and members also refill every citizen's saturation to full.",
+                    "Equipped Relics (up to 4) gain Relic XP. Carried FE gear (Powah, Oritech, Mekanism, Draconic, Create Additions) charges with FE, and PneumaticCraft tools, canisters, and armor gain Compressed Air.",
+                    "Tier 4–5 full bosses award a Flawless (T4) or Perfect (T5) Apotheosis Gem if you carry Apotheosis gear. MineColonies members also refill every citizen's saturation.",
                 ],
             },
             # =================================================================
             # LOWER WING: DIMENSIONAL SURGES (y = 3.5)
             # =================================================================
+            {
+                "id": "cm_feast",
+                "title": "Campfire Feast",
+                "subtitle": "Eat together before a fight",
+                "x": 6.0,
+                "y": 6.5,
+                "shape": "hexagon",
+                "deps": ["cm_intro"],
+                "item": "farmersdelight:beef_stew",
+                "icon": "minecraft:campfire",
+                "xp": 40,
+                "reward": "farmersdelight:ham*2 minecraft:campfire",
+                "desc": [
+                    "Right-click a lit campfire, soul campfire or Farmer's Delight stove with a cooked meal, such as this stew. A bell rings and the feast stays open for 30 seconds.",
+                    "Alone you get +2 max health for 10 minutes, plus Haste I and Speed I for 3. When a friend sneaks within 10 blocks, everyone gets +4 max health and Absorption I instead.",
+                    "Each player can join a feast every 15 minutes.",
+                ],
+            },
+            {
+                "id": "cm_contract",
+                "title": "Waystone Contracts",
+                "subtitle": "A 12-minute job for your team",
+                "x": 8.5,
+                "y": 6.5,
+                "shape": "hexagon",
+                "deps": ["cm_intro"],
+                "item": "waystones:warp_dust*2",
+                "icon": "waystones:waystone",
+                "xp": 40,
+                "reward": "waystones:warp_dust*2 minecraft:torch*32",
+                "desc": [
+                    "Sneak and right-click any Waystone with Warp Dust in your hand. It uses one dust and gives your team a job in that dimension: 4 Elemental Resonances, 12 hostile mobs, 2 elites (mobs with a trait) or 20 natural ores.",
+                    "Everyone who helps gets supplies that fit the dimension's tier. If two or more help, each also gets an extra Relic Experience Bottle.",
+                    "A new contract is ready 12 minutes after the last one ends.",
+                ],
+            },
             {
                 "id": "cm_surge_intro",
                 "title": "Dimensional Surges",
@@ -277,8 +314,8 @@ TREES = [
                 "xp": 30,
                 "reward": "minecraft:cooked_beef*6 minecraft:torch*16",
                 "desc": [
-                    "Every 3 to 5 in-game days while players are online, a Dimensional Surge opens in a dimension your world has already visited and lasts 1 full in-game day (20 minutes). Surges grant ambient buffs, 22% bonus drops on hostile kills, and 3 to 4 combat waves ending in a mini-boss that drops a once-per-player Surge Cache.",
-                    "Waves NEVER spawn inside claimed FTB Chunks, inside MineColonies colonies, or within 48 blocks of a player's respawn point. Run /vyxsurge to check the active surge and timer, or /vyxsurge off and /vyxsurge on to opt out or back in.",
+                    "Every 3 to 5 in-game days, a Surge opens in a visited realm for 1 in-game day (20 min). Surges grant ambient buffs, 24–28% bonus drops on hostile kills, and 3–4 waves ending in a mini-boss with a per-player Surge Cache.",
+                    "Waves never spawn in claimed FTB Chunks, MineColonies colonies, or within 48 blocks of a respawn point. Run /vyxsurge to check status, or /vyxsurge off and /vyxsurge on to opt out or back in.",
                 ],
             },
             {
@@ -294,8 +331,8 @@ TREES = [
                 "xp": 40,
                 "reward": "minecraft:emerald*4 minecraft:cooked_beef*6",
                 "desc": [
-                    "Blood Moon (Overworld): grants Night Vision and Speed I while spawning undead, werewolves, and Born in Chaos nightmares, ending with Sir Pumpkinhead. Bonus drops include Condensed Blood, Dark Gems, Ethereal Spirits, and Wicked Spirits; the cache pays Dark Gems, Source Gems, Brass, Gem Dust, and Warp Dust.",
-                    "Colony Festival (Overworld, Peaceful): spawns zero combat waves and grants Hero of the Village I, Haste I, and Regeneration I. After 2 minutes you receive a Festival Gift Cache with an Ancient Tome, Honey Glazed Ham, Precision Mechanism, Arcane Essence, and Emeralds.",
+                    "Blood Moon (Overworld): rolls a 1 in 8 chance each Overworld night after day 3, separate from normal surges, ending at dawn or on sleep. Grants Night Vision & Speed I; spawns undead, vampires, werewolves, and Sir Pumpkinhead (28% bonus drops).",
+                    "Colony Festival (Overworld, Peaceful): zero combat waves; grants Hero of the Village I, Haste I, and Regeneration I, plus a Gift Cache after 2 minutes with an Ancient Tome, food, and early supplies.",
                 ],
             },
             {
@@ -311,14 +348,14 @@ TREES = [
                 "xp": 40,
                 "reward": "minecraft:golden_carrot*4 minecraft:arrow*16",
                 "desc": [
-                    "Infernal Tide (Nether): Fire Resistance & Strength I, waves ending in Wildfire, dropping Cinder Essence, Crimson Iron, and Blazing Crystals. Fae Hunt (Twilight Forest): Speed I, Jump Boost I, & Night Vision, ending in an Elder Fae Troll, dropping Steeleaf, Ironwood, and Source Gems.",
-                    "Gale Front (The Aether): Slow Falling & Speed I, ending in a Gale Valkyrie, dropping Zanite, Ambrosium, Skyjade, and Arcane Essence. Each final boss awards a matching Tier 2 Surge Cache.",
+                    "Infernal Tide (Nether): Fire Resistance & Strength I, ending in Wildfire, with Cinder, Crimson Iron, and Blazing bonus drops. Fae Hunt (Twilight Forest): Speed, Jump Boost & Night Vision, ending in Elder Fae Troll.",
+                    "Gale Front (The Aether): Slow Falling & Speed I, ending in Gale Valkyrie, with Zanite, Skyjade, and Arcane drops. Each mini-boss drops a matching Tier 2 Surge Cache (26% hostile bonus drops).",
                 ],
             },
             {
                 "id": "cm_surge_t3",
                 "title": "Tier 3 Realm Surges",
-                "subtitle": "Rotfall • Starfall",
+                "subtitle": "Rotfall • Starfall • Twilight Eclipse",
                 "x": 11.0,
                 "y": 3.5,
                 "shape": "square",
@@ -328,8 +365,9 @@ TREES = [
                 "xp": 40,
                 "reward": "minecraft:golden_carrot*4 minecraft:arrow*24",
                 "desc": [
-                    "Rotfall (Undergarden): Haste II & Night Vision, rot waves ending in a Rotfall Champion, dropping Cloggrum, Froststeel, Utherium, and Soul-Stained Steel, plus a cache with Utherium, Froststeel, Reinforced Alloys, and a Sigil of Socketing.",
-                    "Starfall (Eternal Starlight): Night Vision & Mana Regen I, starlight waves ending in an Amethyst Crab, dropping Aethersent, Starlit Diamonds, Arcane Essence, and Niotic Crystals, plus a cache with Legendary Ink and Relic XP Bottles.",
+                    "Rotfall (Undergarden): Haste II & Night Vision, ending in Rotfall Champion, dropping Undergarden metals and Soul-Stained Steel.",
+                    "Starfall (Eternal Starlight): Night Vision & Mana Regen I, ending in Amethyst Crab, dropping Aethersent, Starlit Diamonds, and Niotic Crystals.",
+                    "Twilight Eclipse (DivineRPG Eden–Mortum): Night Vision & Strength I, ending in a realm Eclipse champion, with 24% drops of realm Souls, Fragments, Divine Shards, and Stardust.",
                 ],
             },
             {
@@ -345,14 +383,14 @@ TREES = [
                 "xp": 40,
                 "reward": "minecraft:golden_carrot*6 minecraft:arrow*32",
                 "desc": [
-                    "Echo Storm (Otherside): Night Vision & Resistance I, sculk waves ending in a Possessed Warden, dropping Reinforced Echo Shards, Soul Crystals, Echo Shards, and Fluxite, plus a cache with Atomic Alloys, an Upgrade Orb, and a Godforged Pearl.",
-                    "Void Rift (The End): Slow Falling & Strength I, End waves ending in an Ender Golem, dropping Nebulite, Ancient/Corrupted Pearls, and Fluix Pearls, plus a cache with Spirited Crystals, Runic Tablets, and a Godforged Pearl.",
+                    "Echo Storm (Otherside): Night Vision & Resistance I, sculk waves ending in Possessed Warden, with 26% drops of Reinforced Echo Shards, Soul Crystals, and Fluxite plus a T4 Surge Cache.",
+                    "Void Rift (The End): Slow Falling & Strength I, End waves ending in Ender Golem, with 26% drops of Nebulite, Ender pearls, and End Steel plus a cache of Spirited Crystals, Runic Tablets, and a Godforged Pearl.",
                 ],
             },
             {
                 "id": "cm_surge_t5",
                 "title": "Solar Flare Surge",
-                "subtitle": "Tier 5 • Moon, Mars, Venus & Mercury",
+                "subtitle": "Tier 5 • Stellaris & Ad Astra planets",
                 "x": 16.0,
                 "y": 3.5,
                 "shape": "hexagon",
@@ -362,8 +400,8 @@ TREES = [
                 "xp": 40,
                 "reward": "minecraft:golden_carrot*8 minecraft:arrow*32",
                 "desc": [
-                    "Solar Flare strikes Stellaris planets (Moon, Mars, Venus, or Mercury), granting Haste II, Speed I, and +2,000 FE/s passive charging to FE items in your inventory.",
-                    "Alien waves end with The Prowler mini-boss; hostile kills can drop Desh, Heavy Metal, Draconium, and Nitro Crystals, and the Surge Cache adds Ultimate Control Circuits and an Eldritch Manuscript.",
+                    "Solar Flare strikes Stellaris (Moon, Mars, Venus, Mercury, Jupiter) and Ad Astra (Moon, Mars, Venus, Mercury, Glacio), granting Haste II, Speed I, and +2,000 FE/s passive gear charge.",
+                    "Waves end with the Solar Flare Prowler (Stellaris) or Solar Flare Pygro Champion (Ad Astra), with 26% drops of Desh, Draconium, Nitro, and Ice Shards plus a T5 Surge Cache.",
                 ],
             },
         ],

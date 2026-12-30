@@ -108,7 +108,7 @@ LevelEvents.tick(function (event) {
     if (!level || level.isClientSide()) return
 
     var now = vyxGameTime(level)
-    if (now % 20 !== 0) return
+    if (now % 20 !== 7) return // off the shared 20-tick beat of the other scripts
 
     var players = level.players
     if (!players || players.isEmpty()) return

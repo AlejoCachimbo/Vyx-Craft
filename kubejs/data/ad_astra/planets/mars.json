@@ -1,0 +1,19 @@
+{
+  "dimension": "ad_astra:mars",
+  "gravity": 3.72076,
+  "orbit": "ad_astra:mars_orbit",
+  "oxygen": false,
+  "solar_power": 12,
+  "solar_system": "ad_astra:solar_system",
+  "temperature": -65,
+  "tier": 2,
+  "system": "vyx_ad_astra",
+  "level": "vyx:ad_astra_mars",
+  "name": "Mars",
+  "translatable": "planet.ad_astra.mars",
+  "distanceFromEarth": 0,
+  "textures": {
+    "planet": "stellaris:textures/planet_bar/moon_planet_bar.png",
+    "planet_bar": "stellaris:textures/planet_bar/moon_planet_bar.png"
+  }
+}

@@ -6,13 +6,94 @@
 	autofocus_id: "1F580C2320966BCF"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 6
+	order_index: 95
 	quest_links: [
 		{
 			id: "52D1B908E7C0AE64"
 			linked_quest: "27A888C397DF9193"
 			x: -3.0d
 			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "116A5DC6675A6ABD"
+			linked_quest: "6D701373AE28C265"
+			x: 0.0d
+			y: 13.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "77A4F1275677E608"
+			linked_quest: "23B16F6B65460E9D"
+			x: 2.5d
+			y: 13.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2199A26125374DFA"
+			linked_quest: "193FDFBF94161579"
+			x: 5.0d
+			y: 13.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "438A069A6480EDEE"
+			linked_quest: "17E9C0E9EA682562"
+			x: 7.5d
+			y: 13.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "239ED7E86E6A31D3"
+			linked_quest: "5737F2D6244ADF11"
+			x: 10.0d
+			y: 13.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "4F6014ACEE0B7C48"
+			linked_quest: "6F452E6A6BFC526B"
+			x: 12.5d
+			y: 13.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "69A8055FC2449D01"
+			linked_quest: "1504ECC47182EC53"
+			x: 15.0d
+			y: 13.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "5A49134E89EACB5E"
+			linked_quest: "5DE3B5885240606D"
+			x: 17.5d
+			y: 13.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2BC49145C11793DA"
+			linked_quest: "5DFAED126FE382A5"
+			x: 0.0d
+			y: 15.5d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -418,8 +499,8 @@
 				{ type: "xp", xp: 45, id: "5C17999B232ABB79" }
 				{
 					type: "item"
-					item: { id: "silentgear:material_book", count: 1 }
-					count: 1
+					item: { id: "silentgear:template_board", count: 1 }
+					count: 8
 					id: "32BE22A5423A2270"
 				}
 				{
@@ -456,7 +537,7 @@
 				{ type: "xp", xp: 65, id: "5D7C339C45EB4D1F" }
 				{
 					type: "item"
-					item: { id: "silentgear:iron_rod", count: 1 }
+					item: { id: "createaddition:iron_rod", count: 1 }
 					count: 4
 					id: "10DA35A42E32A6E1"
 				}
@@ -509,7 +590,7 @@
 		}
 		{
 			id: "7D7F64FCE5527BE5"
-			icon: { id: "silentgear:gear_smithing_table" }
+			icon: { id: "silentgear:coating_smithing_template" }
 			x: 7.5d
 			y: -2.5d
 			shape: "square"
@@ -517,13 +598,13 @@
 			tasks: [
 				{
 					type: "item"
-					item: { id: "silentgear:gear_smithing_table", count: 1 }
+					item: { id: "silentgear:coating_smithing_template", count: 1 }
 					count: 1
 					id: "37AA769CB1746AA1"
 				}
 				{
 					type: "item"
-					item: { id: "silentgear:coating_smithing_template", count: 1 }
+					item: { id: "silentgear:upgrade_base", count: 1 }
 					count: 1
 					id: "5540245B5E897F3C"
 				}

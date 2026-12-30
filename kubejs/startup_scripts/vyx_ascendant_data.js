@@ -36,6 +36,7 @@ global.VYX_ASCENDANTS = {
       { item: 'apotheosis:gem_dust', count: 6 },
       { item: 'ars_nouveau:source_gem', count: 8 },
       { item: 'relics:relic_experience_bottle', count: 3 },
+      { item: 'hexerei:moon_dust', count: 4 },
     ],
   },
 
@@ -68,6 +69,7 @@ global.VYX_ASCENDANTS = {
       { item: 'irons_spellbooks:arcane_essence', count: 8 },
       { item: 'apotheosis:sigil_of_socketing', count: 1 },
       { item: 'create:precision_mechanism', count: 2 },
+      { item: 'pneumaticcraft:ingot_iron_compressed', count: 6 },
     ],
   },
 
@@ -169,6 +171,8 @@ global.VYX_ASCENDANTS = {
       { item: 'malum:soul_stained_steel_ingot', count: 4 },
       { item: 'apotheosis:sigil_of_socketing', count: 2 },
       { item: 'relics:relic_experience_bottle', count: 5 },
+      { item: 'hexalia:mutavis', count: 4 },
+      { item: 'hexalia:spirit_powder', count: 6 },
     ],
   },
 
@@ -203,6 +207,8 @@ global.VYX_ASCENDANTS = {
       { item: 'irons_spellbooks:legendary_ink', count: 2 },
       { item: 'powah:crystal_niotic', count: 4 },
       { item: 'forbidden_arcanus:stellarite_piece', count: 1 },
+      { item: 'astralsorcery:starmetal_ingot', count: 6 },
+      { item: 'astralsorcery:celestial_crystal', count: 1 },
     ],
   },
 
@@ -238,6 +244,8 @@ global.VYX_ASCENDANTS = {
       { item: 'malum:hallowed_gold_ingot', count: 6 },
       { item: 'simplyswords:runic_tablet', count: 2 },
       { item: 'irons_spellbooks:legendary_ink', count: 2 },
+      { item: 'vampirism:blood_infused_enhanced_iron_ingot', count: 4 },
+      { item: 'vampirism:pure_blood_3', count: 1 },
     ],
   },
 
@@ -269,6 +277,7 @@ global.VYX_ASCENDANTS = {
       { item: 'irons_spellbooks:eldritch_manuscript', count: 1 },
       { item: 'apotheosis:godforged_pearl', count: 1 },
       { item: 'oritech:fluxite', count: 6 },
+      { item: 'goety:dark_ingot', count: 4 },
     ],
   },
 
@@ -303,6 +312,8 @@ global.VYX_ASCENDANTS = {
       { item: 'irons_spellbooks:upgrade_orb', count: 1 },
       { item: 'apotheosis:godforged_pearl', count: 1 },
       { item: 'mekanism:alloy_atomic', count: 6 },
+      { item: 'goety:dark_ingot', count: 4 },
+      { item: 'goety:ectoplasm', count: 8 },
     ],
   },
 
@@ -334,6 +345,7 @@ global.VYX_ASCENDANTS = {
       { item: 'powah:crystal_spirited', count: 4 },
       { item: 'ae2:fluix_pearl', count: 6 },
       { item: 'apotheosis:godforged_pearl', count: 1 },
+      { item: 'enderio:end_steel_ingot', count: 6 },
     ],
   },
 
@@ -349,7 +361,7 @@ global.VYX_ASCENDANTS = {
     base: 'stellaris:martian_raptor',
     addType: 'stellaris:alien_zombie',
     color: 'RED',
-    dims: ['stellaris:mars'],
+    dims: ['stellaris:mars', 'ad_astra:mars'],
     equipment: {},
     setPiece: 'setpiece_red_stampede',
     abilities: ['dash_cleave', 'summon_adds', 'brood_pounce', 'meteor_barrage', 'setpiece_red_stampede'],
@@ -365,6 +377,7 @@ global.VYX_ASCENDANTS = {
       { item: 'draconicevolution:draconium_ingot', count: 8 },
       { item: 'apotheosis:godforged_pearl', count: 2 },
       { item: 'oritech:prometheum_ingot', count: 4 },
+      { item: 'ad_astra:ostrum_ingot', count: 8 },
     ],
   },
 
@@ -380,7 +393,7 @@ global.VYX_ASCENDANTS = {
     base: 'stellaris:pygro_brute',
     addType: 'stellaris:pygro',
     color: 'YELLOW',
-    dims: ['stellaris:venus'],
+    dims: ['stellaris:venus', 'ad_astra:venus'],
     equipment: {
       mainhand: 'cataclysm:black_steel_sword',
     },
@@ -398,6 +411,7 @@ global.VYX_ASCENDANTS = {
       { item: 'powah:crystal_nitro', count: 4 },
       { item: 'mekanism:pellet_polonium', count: 2 },
       { item: 'apotheosis:godforged_pearl', count: 2 },
+      { item: 'ad_astra:calorite_ingot', count: 8 },
     ],
   },
 
@@ -413,7 +427,7 @@ global.VYX_ASCENDANTS = {
     base: 'stellaris:alien_zombie',
     addType: 'stellaris:alien_zombie',
     color: 'WHITE',
-    dims: ['stellaris:mercury'],
+    dims: ['stellaris:mercury', 'ad_astra:mercury'],
     equipment: {
       mainhand: 'cataclysm:black_steel_sword',
     },
@@ -426,11 +440,12 @@ global.VYX_ASCENDANTS = {
     ],
     xp: 2000,
     loot: [
-      { item: 'stellaris:uranium_ingot', count: 8 },
+      { item: 'mekanism:ingot_uranium', count: 8 },
       { item: 'stellaris:solerium', count: 8 },
       { item: 'ae2:quantum_entangled_singularity', count: 2 },
       { item: 'irons_spellbooks:eldritch_manuscript', count: 2 },
       { item: 'draconicevolution:draconium_ingot', count: 8 },
+      { item: 'ad_astra:etrionic_capacitor', count: 4 },
     ],
   },
 
@@ -446,7 +461,7 @@ global.VYX_ASCENDANTS = {
     base: 'stellaris:mogler',
     addType: 'stellaris:alien_zombie',
     color: 'PINK',
-    dims: ['stellaris:jupiter'],
+    dims: ['stellaris:jupiter', 'ad_astra:glacio'],
     equipment: {},
     setPiece: 'setpiece_storm_tether',
     abilities: ['gravity_well', 'lightning_columns', 'storm_eye_safezone', 'orbital_vortex', 'setpiece_storm_tether'],
@@ -462,6 +477,8 @@ global.VYX_ASCENDANTS = {
       { item: 'draconicevolution:wyvern_core', count: 1 },
       { item: 'apotheosis:godforged_pearl', count: 2 },
       { item: 'mekanism:ultimate_control_circuit', count: 4 },
+      { item: 'ad_astra:calorite_ingot', count: 6 },
+      { item: 'enderio:octadic_capacitor', count: 2 },
     ],
   },
 

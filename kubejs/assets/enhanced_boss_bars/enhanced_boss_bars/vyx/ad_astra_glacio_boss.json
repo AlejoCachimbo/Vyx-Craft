@@ -1,0 +1,14 @@
+{
+  "author": "Vyx",
+  "key": "Super Golem",
+  "type": "contains",
+  "mod_id": "ad_astra_more_structures",
+  "health_background_texture": "vyx:textures/gui/bossbar/bar_blue_bg.png",
+  "health_color_texture": "vyx:textures/gui/bossbar/bar_blue_fg.png",
+  "overlay_texture": "vyx:textures/gui/bossbar/boss_ad_astra_glacio_boss.png",
+  "health_bar_width": 182,
+  "health_bar_height": 5,
+  "health_offset_y": 14,
+  "overlay_width": 224,
+  "overlay_height": 41
+}

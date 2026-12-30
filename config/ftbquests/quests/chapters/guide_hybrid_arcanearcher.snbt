@@ -1,0 +1,512 @@
+{
+	id: "7B8BCB0410CEDB24"
+	filename: "guide_hybrid_arcanearcher"
+	group: "6B84502A8B330516"
+	icon: { id: "vyx:crest_arcanearcher" }
+	autofocus_id: "5737F2D6244ADF11"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 49
+	quest_links: [
+		{
+			id: "1C46B81F21A68AB3"
+			linked_quest: "27A888C397DF9193"
+			x: -3.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "4FD939F116A69B8F"
+			linked_quest: "39B74C8881B1E51C"
+			x: 2.5d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2F446457CFE9BC39"
+			linked_quest: "5BA2BB9A3FD1B776"
+			x: 5.0d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "15F2B2743224F256"
+			linked_quest: "6F2B14F2E4CCEE1D"
+			x: 10.5d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "46692EE4B9BF784D"
+			linked_quest: "283BECD3195AA87C"
+			x: 2.5d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "6D31945F84797974"
+			linked_quest: "51737374F936F86E"
+			x: 5.0d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "6ED5E869F9126307"
+			linked_quest: "36917625F891BE48"
+			x: 7.5d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "1EFB8CBCDCE19190"
+			linked_quest: "1F580C2320966BCF"
+			x: 10.5d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "5737F2D6244ADF11"
+			icon: { id: "vyx:crest_arcanearcher" }
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [ { type: "checkmark", id: "23C132F3D9E93EA9" } ]
+			rewards: [
+				{ type: "xp", xp: 30, id: "2C7A38E055152153" }
+				{
+					type: "item"
+					item: { id: "ars_nouveau:source_gem", count: 1 }
+					count: 6
+					id: "2F110375F376CA20"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:arrow", count: 1 }
+					count: 24
+					id: "6AACECF78621726E"
+				}
+			]
+			dependencies: [ "27A888C397DF9193" ]
+		}
+		{
+			id: "2D9D9CC34A213C55"
+			icon: { id: "ars_nouveau:spell_bow" }
+			x: 2.5d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "ars_nouveau:spell_bow", count: 1 }
+					count: 1
+					id: "2B1036766A266018"
+				}
+				{
+					type: "item"
+					item: { id: "ars_nouveau:magebloom_fiber", count: 1 }
+					count: 8
+					id: "315200509A76A54B"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 115, id: "298D515125804A6A" }
+				{
+					type: "item"
+					item: { id: "ars_nouveau:magebloom_crop", count: 1 }
+					count: 6
+					id: "12DFBD2FB8F6EC42"
+				}
+				{
+					type: "item"
+					item: { id: "ars_nouveau:air_essence", count: 1 }
+					count: 4
+					id: "6FD2B2D3BB4818F4"
+				}
+			]
+			dependencies: [ "5737F2D6244ADF11" ]
+		}
+		{
+			id: "350D692627178EDA"
+			icon: { id: "ars_nouveau:amplify_arrow" }
+			x: 5.0d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "ars_nouveau:split_arrow", count: 1 }
+					count: 4
+					id: "44415EA1A5DE6888"
+				}
+				{
+					type: "item"
+					item: { id: "ars_nouveau:amplify_arrow", count: 1 }
+					count: 4
+					id: "5C34D6CC8702C972"
+				}
+				{
+					type: "item"
+					item: { id: "ars_nouveau:pierce_arrow", count: 1 }
+					count: 4
+					id: "3F1BFD4237C77B47"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 155, id: "46524772092022FC" }
+				{
+					type: "item"
+					item: { id: "ars_nouveau:amplify_arrow", count: 1 }
+					count: 12
+					id: "10E194B24530C708"
+				}
+				{
+					type: "item"
+					item: { id: "ars_nouveau:source_gem", count: 1 }
+					count: 6
+					id: "43F8D6C96E642C20"
+				}
+			]
+			dependencies: [ "2D9D9CC34A213C55" ]
+		}
+		{
+			id: "2B287D06E71226B9"
+			icon: { id: "spartan_weaponry_unofficial:longbow_diamond_strengthened" }
+			x: 2.5d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "spartan_weaponry_unofficial:longbow_diamond_strengthened"
+						count: 1
+					}
+					count: 1
+					id: "1928A258587D6789"
+				}
+				{
+					type: "item"
+					item: { id: "naturalist:glow_goop", count: 1 }
+					count: 8
+					id: "57660EE4900420F2"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 115, id: "466E681CB5B01601" }
+				{
+					type: "item"
+					item: { id: "spartan_weaponry_unofficial:diamond_arrow", count: 1 }
+					count: 16
+					id: "3BCD335DB09A6EF8"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:glow_berries", count: 1 }
+					count: 8
+					id: "147C4428EAF09A5D"
+				}
+			]
+			dependencies: [ "5737F2D6244ADF11" ]
+		}
+		{
+			id: "5F888B7F6F592D1A"
+			icon: { id: "spartan_weaponry_unofficial:huge_arrow_quiver" }
+			x: 5.0d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "spartan_weaponry_unofficial:huge_arrow_quiver", count: 1 }
+					count: 1
+					id: "78F1A927883ECF45"
+				}
+				{
+					type: "item"
+					item: { id: "spartan_weaponry_unofficial:explosive_arrow", count: 1 }
+					count: 8
+					id: "1D2AC65563C989A3"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 160, id: "77691F08A729203A" }
+				{
+					type: "item"
+					item: { id: "spartan_weaponry_unofficial:explosive_arrow", count: 1 }
+					count: 12
+					id: "483F570E3128CFC5"
+				}
+				{
+					type: "item"
+					item: { id: "spartan_weaponry_unofficial:diamond_arrow", count: 1 }
+					count: 16
+					id: "3EE646D3412F6AD4"
+				}
+			]
+			dependencies: [ "2B287D06E71226B9" ]
+		}
+		{
+			id: "6423C9F2AE781347"
+			icon: { id: "simplybows:upgrades/enchanted_bow_string" }
+			x: 7.5d
+			y: -2.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "simplybows:upgrades/enchanted_bow_string", count: 1 }
+					count: 1
+					id: "37F26539AC80A1E6"
+				}
+				{
+					type: "item"
+					item: { id: "silentgear:crimson_steel_ingot", count: 1 }
+					count: 2
+					id: "2AB197B582D539CD"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_dust", count: 1 }
+					count: 6
+					id: "4A5B51BEC54DBAE6"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 230, id: "354A51C0514DB2A6" }
+				{
+					type: "item"
+					item: { id: "apotheosis:sigil_of_socketing", count: 1 }
+					count: 2
+					id: "1F48A3F5BB930C5C"
+				}
+				{
+					type: "item"
+					item: { id: "silentgear:crimson_iron_ingot", count: 1 }
+					count: 6
+					id: "40D516AB1C35E7C3"
+				}
+			]
+			dependencies: [ "2D9D9CC34A213C55", "2B287D06E71226B9" ]
+		}
+		{
+			id: "308A6E0879B28194"
+			icon: { id: "ars_nouveau:spell_crossbow" }
+			x: 7.5d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "ars_nouveau:amulet_of_mana_boost", count: 1 }
+					count: 1
+					id: "499D5196F7BC21C0"
+				}
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:lightning_rune", count: 1 }
+					count: 2
+					id: "145CF8163EBE9126"
+				}
+				{
+					type: "item"
+					item: { id: "ars_nouveau:spell_crossbow", count: 1 }
+					count: 1
+					id: "2BC5D9193A05E02B"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 260, id: "48AB7C231FD5C38A" }
+				{
+					type: "item"
+					item: { id: "ars_nouveau:ring_of_lesser_discount", count: 1 }
+					count: 1
+					id: "43A33E36A9BC59AC"
+				}
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:rare_ink", count: 1 }
+					count: 2
+					id: "73CC9848D0691E98"
+				}
+			]
+			dependencies: [ "350D692627178EDA", "5F888B7F6F592D1A" ]
+		}
+		{
+			id: "53C7DC9839C74F9D"
+			icon: { id: "simplybows:upgrades/reinforced_bow_frame" }
+			x: 10.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "ars_nouveau:thread_spellpower", count: 1 }
+					count: 1
+					id: "440FC1951A8F8146"
+				}
+				{
+					type: "item"
+					item: { id: "simplybows:upgrades/reinforced_bow_frame", count: 1 }
+					count: 1
+					id: "2194874DCF3A7754"
+				}
+				{
+					type: "item"
+					item: { id: "eternal_starlight:aethersent_arrow", count: 1 }
+					count: 8
+					id: "3960F02129FCE4C5"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 320, id: "6542938CA8234375" }
+				{
+					type: "item"
+					item: { id: "eternal_starlight:aethersent_arrow", count: 1 }
+					count: 24
+					id: "63CDFBE4B02374B6"
+				}
+				{
+					type: "item"
+					item: { id: "ars_nouveau:source_gem_block", count: 1 }
+					count: 1
+					id: "5356DCF360E60568"
+				}
+			]
+			dependencies: [ "6423C9F2AE781347", "308A6E0879B28194" ]
+		}
+		{
+			id: "2B8BD0F8673B8B50"
+			icon: { id: "vyx:crest_arcanearcher" }
+			x: 13.5d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:crest_arcanearcher", count: 1 }
+					count: 1
+					id: "201FEA5E9D5081AD"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 500, id: "429A29E4922EFE63" }
+				{
+					type: "item"
+					item: { id: "ars_nouveau:amplify_arrow", count: 1 }
+					count: 16
+					id: "5F44847A77EEAC06"
+				}
+				{
+					type: "item"
+					item: { id: "spartan_weaponry_unofficial:diamond_arrow", count: 1 }
+					count: 16
+					id: "6D4291616FD4351F"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_dust", count: 1 }
+					count: 8
+					id: "2219E7E8A859374C"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 24
+					id: "1495C78EDA2AFA0D"
+				}
+			]
+			dependencies: [ "53C7DC9839C74F9D" ]
+		}
+		{
+			id: "1AFD359763D95E96"
+			icon: { id: "ars_nouveau:wilden_tribute" }
+			x: 10.0d
+			y: 2.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "kill"
+					entity: "ars_nouveau:wilden_boss"
+					value: 1
+					id: "774FF48FA42CD98E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 240, id: "453F7A24D2B10574" }
+				{
+					type: "item"
+					item: { id: "ars_nouveau:source_gem", count: 1 }
+					count: 6
+					id: "4EC63B679E29B8DF"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:arrow", count: 1 }
+					count: 32
+					id: "21422C67C2AEBF8D"
+				}
+			]
+			dependencies: [ "308A6E0879B28194" ]
+		}
+		{
+			id: "40D437FCA432167B"
+			icon: { id: "twilightforest:carminite" }
+			x: 10.5d
+			y: -2.5d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "kill"
+					entity: "twilightforest:ur_ghast"
+					value: 1
+					id: "1430C795C68E2254"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 290, id: "2807D4587EAEA2C5" }
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_dust", count: 1 }
+					count: 6
+					id: "2073FC2C42AC99C9"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 18
+					id: "2B8B4DE53B9D6C63"
+				}
+			]
+			dependencies: [ "53C7DC9839C74F9D" ]
+		}
+	]
+}

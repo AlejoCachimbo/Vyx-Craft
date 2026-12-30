@@ -1,0 +1,18 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "vampirism:pure_salt"
+    },
+    {
+      "type": "neoforge:single",
+      "amount": 300,
+      "fluid": "minecraft:water"
+    }
+  ],
+  "results": [
+    {
+      "id": "vampirism:pure_salt_water"
+    }
+  ]
+}

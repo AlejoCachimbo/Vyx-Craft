@@ -30,6 +30,9 @@ ServerEvents.tags('item', event => {
     'vyx:remembrance_tempest_wyrm',
     'vyx:remembrance_cinderlord',
     'vyx:remembrance_drowned_regent',
+    'divinerpg:fury_fire',
+    'goety:ravaging_scroll',
+    'vampirism:pure_blood_3',
   ])
   event.add('vyx:boss_t3', [
     'iceandfire:fire_dragon_heart',
@@ -44,6 +47,11 @@ ServerEvents.tags('item', event => {
     'vyx:remembrance_rotking',
     'vyx:remembrance_fallen_constellation',
     'vyx:remembrance_sanguine_sovereign',
+    'divinerpg:eden_heart',
+    'divinerpg:wildwood_heart',
+    'divinerpg:apalachia_heart',
+    'goety:forbidden_fragment',
+    'vampirism:pure_blood_4',
   ])
   event.add('vyx:boss_t4', [
     'deeperdarker:heart_of_the_deep',
@@ -54,6 +62,10 @@ ServerEvents.tags('item', event => {
     'vyx:remembrance_outer_warden',
     'vyx:remembrance_hollow_choir',
     'vyx:remembrance_void_herald',
+    'divinerpg:skythern_heart',
+    'divinerpg:mortum_heart',
+    'divinerpg:arksiane_lump',
+    'goety:void_echo',
   ])
 
   // === TECH DOMAIN TAGS (any advanced Tech mod in the tier works) ===
@@ -69,6 +81,9 @@ ServerEvents.tags('item', event => {
     'mekanism:basic_control_circuit',
     'mekanism:alloy_infused',
     'mekanism:ingot_osmium',
+    'immersiveengineering:component_iron',
+    'pneumaticcraft:ingot_iron_compressed',
+    'enderio:conductive_alloy_ingot',
   ])
   event.add('vyx:tech_t2', [
     'create:sturdy_sheet',
@@ -83,6 +98,10 @@ ServerEvents.tags('item', event => {
     'mekanism:advanced_control_circuit',
     'mekanism:alloy_reinforced',
     'mekanism:steel_casing',
+    'immersiveengineering:component_electronic',
+    'pneumaticcraft:printed_circuit_board',
+    'enderio:energetic_alloy_ingot',
+    'aeronautics:levitite',
   ])
   event.add('vyx:tech_t3', [
     'oritech:enderic_compound',
@@ -99,6 +118,11 @@ ServerEvents.tags('item', event => {
     'mekanism:ingot_refined_obsidian',
     'mekanism:hdpe_pellet',
     'appmek:chemical_cell_housing',
+    'immersiveengineering:component_electronic_adv',
+    'enderio:vibrant_alloy_ingot',
+    'enderio:end_steel_ingot',
+    'pneumaticcraft:advanced_pressure_tube',
+    'aeronautics:gyroscopic_propeller_bearing',
   ])
   event.add('vyx:tech_t4', [
     'powah:crystal_spirited',
@@ -111,6 +135,8 @@ ServerEvents.tags('item', event => {
     'mekanism:pellet_polonium',
     'mekanism:pellet_plutonium',
     'mekanism:pellet_antimatter',
+    'enderio:octadic_capacitor',
+    'appliedas:astral_processor',
   ])
 
   // === WIZARDRY DOMAIN TAGS ===
@@ -120,6 +146,9 @@ ServerEvents.tags('item', event => {
     'thaumaturge:alumentum',
     'thaumaturge:essentia_crystal',
     'irons_spellbooks:arcane_essence',
+    'astralsorcery:rock_crystal',
+    'hexerei:infused_fabric',
+    'hexalia:salt',
   ])
   event.add('vyx:wizardry_t2', [
     'ars_nouveau:source_gem_block',
@@ -127,6 +156,10 @@ ServerEvents.tags('item', event => {
     'irons_spellbooks:cinder_essence',
     'irons_spellbooks:arcane_ingot',
     'irons_spellbooks:epic_ink',
+    'astralsorcery:starmetal_ingot',
+    'astralsorcery:resonating_gem',
+    'hexerei:moon_dust',
+    'hexalia:mutavis',
   ])
   event.add('vyx:wizardry_t3', [
     'ars_nouveau:wilden_tribute',
@@ -134,6 +167,10 @@ ServerEvents.tags('item', event => {
     'irons_spellbooks:legendary_ink',
     'irons_spellbooks:upgrade_orb',
     'arseng:source_acceptor',
+    'astralsorcery:celestial_crystal',
+    'astralsorcery:lumen_crystal',
+    'hexalia:celestial_crystal',
+    'hexerei:crystal_ball',
   ])
   event.add('vyx:wizardry_t4', [
     'irons_spellbooks:eldritch_manuscript',
@@ -141,6 +178,7 @@ ServerEvents.tags('item', event => {
     'cataclysm_spellbooks:desert_spell_book',
     'cataclysm_spellbooks:codex_of_malice_spell_book',
     'cataclysm_spellbooks:technomancy_upgrade_orb',
+    'astralsorcery:attuned_celestial_crystal',
   ])
 
   // === DARK MAGIC DOMAIN TAGS ===
@@ -157,6 +195,8 @@ ServerEvents.tags('item', event => {
     'neovitae:blood_orb_weak',
     'tombstone:grave_dust',
     'tombstone:dark_marble',
+    'goety:ectoplasm',
+    'vampirism:blood_infused_iron_ingot',
   ])
   event.add('vyx:dark_t2', [
     'evilcraft:dark_power_gem',
@@ -170,6 +210,9 @@ ServerEvents.tags('item', event => {
     'neovitae:blood_orb_magician',
     'tombstone:essence_of_undeath',
     'tombstone:impregnated_diamond',
+    'goety:cursed_ingot',
+    'vampirism:blood_infused_enhanced_iron_ingot',
+    'werewolves:dark_pelt',
   ])
   event.add('vyx:dark_t3', [
     'occultism:iesnium_ingot',
@@ -184,6 +227,9 @@ ServerEvents.tags('item', event => {
     'neovitae:ingot_hellforged',
     'tombstone:receptacle_of_soul',
     'tombstone:book_of_soulbound',
+    'goety:dark_ingot',
+    'goety:forbidden_fragment',
+    'vampirism:pure_blood_4',
   ])
   event.add('vyx:dark_t4', [
     'forbidden_arcanus:eternal_stella',
@@ -193,6 +239,7 @@ ServerEvents.tags('item', event => {
     'neovitae:tabula_aetherea',
     'neovitae:blood_orb_archmage',
     'neovitae:blood_orb_transcendent',
+    'goety:void_echo',
   ])
 
   // === BRUISER / BOSS / MARTIAL DOMAIN TAGS ===
@@ -204,6 +251,10 @@ ServerEvents.tags('item', event => {
     'born_in_chaos_v1:dark_metal_ingot',
     'born_in_chaos_v1:ethereal_spirit',
     '#c:ingots/bronze',
+    'divinerpg:realmite_ingot',
+    'divinerpg:arlemite_ingot',
+    'divinerpg:rupee_ingot',
+    'werewolves:pelt',
   ])
   event.add('vyx:bruiser_t2', [
     'silentgear:crimson_steel_ingot',
@@ -214,6 +265,9 @@ ServerEvents.tags('item', event => {
     'apotheosis:sigil_of_socketing',
     'relics:relic_experience_bottle',
     'neovitae:sentient_sword',
+    'divinerpg:shadow_bar',
+    'divinerpg:torridite_ingot',
+    'createbigcannons:nethersteel_ingot',
   ])
   event.add('vyx:bruiser_t3', [
     'iceandfire:dragonsteel_fire_ingot',
@@ -225,6 +279,8 @@ ServerEvents.tags('item', event => {
     'legendary_monsters:withered_horn',
     'darkdoppelganger:shadow_orb',
     'neovitae:ingot_hellforged',
+    'divinerpg:hellstone_ingot',
+    'divinerpg:bloodgem',
   ])
   event.add('vyx:bruiser_t4', [
     'cataclysm:ignitium_ingot',
@@ -270,6 +326,8 @@ ServerEvents.tags('item', event => {
     'deep_aether:bio_crystal',
     'deep_aether:medal_of_honor',
     'minecraft:netherite_scrap',
+    'divinerpg:snowflake',
+    'divinerpg:ice_shards',
   ])
   event.add('vyx:realm_t3', [
     'undergarden:cloggrum_ingot',
@@ -278,6 +336,9 @@ ServerEvents.tags('item', event => {
     'undergarden:forgotten_ingot',
     'eternal_starlight:aethersent_ingot',
     'eternal_starlight:thermal_springstone',
+    'divinerpg:eden_gem',
+    'divinerpg:wildwood_gem',
+    'divinerpg:arcanium',
   ])
   event.add('vyx:realm_t4', [
     'deeperdarker:heart_of_the_deep',
@@ -285,13 +346,22 @@ ServerEvents.tags('item', event => {
     'deeperdarker:warden_carapace',
     'enderscape:nebulite',
     'minecraft:dragon_breath',
+    'divinerpg:apalachia_gem',
+    'divinerpg:skythern_gem',
+    'divinerpg:mortum_gem',
   ])
   event.add('vyx:realm_t5', [
+    // Not heavy_metal_ingot: that is just smelted iron.
     'stellaris:desh_ingot',
-    'stellaris:heavy_metal_ingot',
     'stellaris:corronium_ingot',
     'stellaris:neptunium_ingot',
     'stellaris:plutonium_ingot',
+    'ad_astra:desh_ingot',
+    'ad_astra:ostrum_ingot',
+    'ad_astra:calorite_ingot',
+    'divinerpg:arksiane_lump',
+    'divinerpg:heliosis_lump',
+    'divinerpg:quadrotic_lump',
   ])
 
   // === CONVERGENCE TIER CATALYST TAGS ===
@@ -332,6 +402,8 @@ ServerEvents.tags('item', event => {
     'draconicevolution:chaos_shard',
     'stellaris:neptunium_ingot',
     'stellaris:corronium_ingot',
+    'ad_astra:calorite_ingot',
+    'divinerpg:arksiane_lump',
     'mekanism:pellet_antimatter',
   ])
 })

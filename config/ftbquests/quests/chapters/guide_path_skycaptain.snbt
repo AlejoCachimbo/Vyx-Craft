@@ -1,0 +1,760 @@
+{
+	id: "1982F7E602A0AFC4"
+	filename: "guide_path_skycaptain"
+	group: "46780B116D4593B1"
+	icon: { id: "vyx:emblem_skycaptain" }
+	autofocus_id: "22E5A6C238CFB3E2"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 34
+	quest_links: [
+		{
+			id: "59FE1364B3BA352D"
+			linked_quest: "27A888C397DF9193"
+			x: -3.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "25481AD649E017F9"
+			linked_quest: "6BAC25EF610DCC89"
+			x: 0.0d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "1F742C3BD2319AC7"
+			linked_quest: "7755266026728F19"
+			x: 2.5d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2B17AF560283397C"
+			linked_quest: "1EE4ECF109925716"
+			x: 5.0d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "43B0D350CF14ED64"
+			linked_quest: "645D1FD8FE0E84D4"
+			x: 10.0d
+			y: 5.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "73692C7B227A20B7"
+			linked_quest: "35E332BBAE2AA9BE"
+			x: 12.5d
+			y: 3.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "212F63E07E322DE2"
+			linked_quest: "2433CA824C447BB2"
+			x: 12.5d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "14E20C4ED632EE9B"
+			linked_quest: "12C21C713D958CED"
+			x: 15.0d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "500F91EFDA7B6069"
+			linked_quest: "2D76F9FEC5A63EE6"
+			x: 0.0d
+			y: 8.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "56A3AA8F7F50F963"
+			linked_quest: "4AD22D1502BDF271"
+			x: 2.5d
+			y: 8.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "22E5A6C238CFB3E2"
+			icon: { id: "immersive_aircraft:airship" }
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "immersive_aircraft:airship", count: 1 }
+					count: 1
+					id: "1475FFA3A64537CB"
+				}
+				{
+					type: "item"
+					item: { id: "create:propeller", count: 1 }
+					count: 2
+					id: "1251769A75309148"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 65, id: "40551EA16EF2DE11" }
+				{
+					type: "item"
+					item: { id: "immersive_aircraft:propeller", count: 1 }
+					count: 2
+					id: "7E0BAC00D68C5BC8"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:coal_block", count: 1 }
+					count: 2
+					id: "4C1718F58D029E59"
+				}
+			]
+			dependencies: [ "27A888C397DF9193" ]
+		}
+		{
+			id: "6C5A900073A43253"
+			icon: { id: "man_of_many_planes:scarlet_biplane" }
+			x: 2.5d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "man_of_many_planes:scarlet_biplane", count: 1 }
+					count: 1
+					id: "464E46360A8B6524"
+				}
+				{
+					type: "item"
+					item: { id: "waystones:waystone", count: 1 }
+					count: 1
+					id: "69E9AE55D0FB5FD6"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 95, id: "1A4418D7EA727775" }
+				{
+					type: "item"
+					item: { id: "immersive_aircraft:improved_landing_gear", count: 1 }
+					count: 1
+					id: "1EAE5EBB028B34FF"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:iron_ingot", count: 1 }
+					count: 8
+					id: "2DAAA0CC87783956"
+				}
+			]
+			dependencies: [ "22E5A6C238CFB3E2" ]
+		}
+		{
+			id: "1C24FED2AB283E7B"
+			icon: { id: "immersive_aircraft:hull_reinforcement" }
+			x: 5.0d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "immersive_aircraft:hull_reinforcement", count: 1 }
+					count: 1
+					id: "3B7535C322F81C55"
+				}
+				{
+					type: "item"
+					item: { id: "immersive_aircraft:nether_engine", count: 1 }
+					count: 1
+					id: "4E7EAE607AE58073"
+				}
+				{
+					type: "item"
+					item: { id: "simulated:engine_assembly", count: 1 }
+					count: 1
+					id: "23C829F6B482B6DC"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 150, id: "10DBE65BBA93D93A" }
+				{
+					type: "item"
+					item: { id: "immersive_aircraft:sturdy_pipes", count: 1 }
+					count: 1
+					id: "4498AC68ABE2F7D7"
+				}
+				{
+					type: "item"
+					item: { id: "immersive_aircraft:gyroscope", count: 1 }
+					count: 1
+					id: "57BE146A69DF72F7"
+				}
+			]
+			dependencies: [ "6C5A900073A43253" ]
+		}
+		{
+			id: "6637CB641F5586E5"
+			icon: { id: "immersive_aircraft:warship" }
+			x: 7.5d
+			y: -2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "immersive_aircraft:warship", count: 1 }
+					count: 1
+					id: "242175C8E8152DD9"
+				}
+				{
+					type: "item"
+					item: { id: "immersive_machinery:tunnel_digger", count: 1 }
+					count: 1
+					id: "220347CEBFC4A612"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 215, id: "24172A9CB957D755" }
+				{
+					type: "item"
+					item: { id: "immersive_aircraft:heavy_crossbow", count: 1 }
+					count: 1
+					id: "76F67F200A6A4E68"
+				}
+				{
+					type: "item"
+					item: { id: "immersive_machinery:redstone_mechanism", count: 1 }
+					count: 2
+					id: "1350261F1F942665"
+				}
+			]
+			dependencies: [ "1C24FED2AB283E7B" ]
+		}
+		{
+			id: "23B534A5D7FF096A"
+			icon: { id: "simulated:gyroscopic_mechanism" }
+			x: 2.5d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "simulated:engine_assembly", count: 1 }
+					count: 1
+					id: "4466835FCE1C7D2C"
+				}
+				{
+					type: "item"
+					item: { id: "simulated:gyroscopic_mechanism", count: 1 }
+					count: 1
+					id: "4F801C6FAB59B512"
+				}
+				{
+					type: "item"
+					item: { id: "create:precision_mechanism", count: 1 }
+					count: 2
+					id: "4670D5C74CDBB4CA"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 125, id: "2A45A25D7B96B2EF" }
+				{
+					type: "item"
+					item: { id: "create:brass_sheet", count: 1 }
+					count: 8
+					id: "7D05223BB8A05157"
+				}
+				{
+					type: "item"
+					item: { id: "simulated:honey_glue", count: 1 }
+					count: 1
+					id: "604056F946DBAD5B"
+				}
+			]
+			dependencies: [ "22E5A6C238CFB3E2" ]
+		}
+		{
+			id: "1D065E71449764CF"
+			icon: { id: "aeronautics:adjustable_burner" }
+			x: 5.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "aeronautics:adjustable_burner", count: 1 }
+					count: 1
+					id: "6113EC4BB0374BE0"
+				}
+				{
+					type: "item"
+					item: { id: "aeronautics:white_envelope", count: 1 }
+					count: 8
+					id: "293582E6F1075503"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 160, id: "541601D0B941041C" }
+				{
+					type: "item"
+					item: { id: "aeronautics:white_envelope", count: 1 }
+					count: 16
+					id: "1A5C8D12EF9303FC"
+				}
+				{
+					type: "item"
+					item: { id: "aeronautics:aviators_goggles", count: 1 }
+					count: 1
+					id: "15E7F70B2A0F8AE4"
+				}
+			]
+			dependencies: [ "23B534A5D7FF096A" ]
+		}
+		{
+			id: "44B45EEF46E26B6C"
+			icon: { id: "aeronautics:propeller_bearing" }
+			x: 7.5d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "aeronautics:propeller_bearing", count: 1 }
+					count: 1
+					id: "7D315136E07074E8"
+				}
+				{
+					type: "item"
+					item: { id: "aeronautics:andesite_propeller", count: 1 }
+					count: 1
+					id: "27C91BA4EA652D88"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 195, id: "1297862AD0B0F519" }
+				{
+					type: "item"
+					item: { id: "create:shaft", count: 1 }
+					count: 16
+					id: "2F76374C9DB16ADF"
+				}
+				{
+					type: "item"
+					item: { id: "create:gearbox", count: 1 }
+					count: 4
+					id: "4E64E9C733BBA495"
+				}
+			]
+			dependencies: [ "1D065E71449764CF" ]
+		}
+		{
+			id: "1241251F42B1AA71"
+			icon: { id: "create_high_seas:boat_engine" }
+			x: 5.0d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create_high_seas:boat_engine", count: 1 }
+					count: 1
+					id: "3FE0E8BF8951FC48"
+				}
+				{
+					type: "item"
+					item: { id: "create_high_seas:rudder", count: 1 }
+					count: 1
+					id: "3650850E7CD1EC56"
+				}
+				{
+					type: "item"
+					item: { id: "create_high_seas:white_sail", count: 1 }
+					count: 4
+					id: "5048D2F89724C5CB"
+				}
+				{
+					type: "item"
+					item: { id: "create:brass_casing", count: 1 }
+					count: 2
+					id: "1B9C6045A8CBB6EE"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 175, id: "7932192186919A5D" }
+				{
+					type: "item"
+					item: { id: "create_high_seas:anchor", count: 1 }
+					count: 1
+					id: "33214EF0AAB503A9"
+				}
+				{
+					type: "item"
+					item: { id: "create_high_seas:seaglide", count: 1 }
+					count: 1
+					id: "40678B6FEE3933AA"
+				}
+			]
+			dependencies: [ "23B534A5D7FF096A" ]
+		}
+		{
+			id: "2C894B01A6449AA4"
+			icon: { id: "create_submarine:sonar" }
+			x: 7.5d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create_submarine:ballast_tank", count: 1 }
+					count: 1
+					id: "63A6741BE5D5BA2C"
+				}
+				{
+					type: "item"
+					item: { id: "create_submarine:sonar", count: 1 }
+					count: 1
+					id: "1CD7EE1F61AF8487"
+				}
+				{
+					type: "item"
+					item: { id: "create_radar:sonar_sensor", count: 1 }
+					count: 1
+					id: "1471C5BD9E729105"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 225, id: "3446BEA57C6D5930" }
+				{
+					type: "item"
+					item: { id: "create_submarine:electrolyzer", count: 1 }
+					count: 1
+					id: "142703305B121125"
+				}
+				{
+					type: "item"
+					item: { id: "create_submarine:pressure_goggles", count: 1 }
+					count: 1
+					id: "39EC3579809EB4BC"
+				}
+			]
+			dependencies: [ "1241251F42B1AA71" ]
+		}
+		{
+			id: "4D5D595C8B370861"
+			icon: { id: "aeroworks:control_desk" }
+			x: 10.0d
+			y: -2.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "aeroworks:control_desk", count: 1 }
+					count: 1
+					id: "7EE7A35AA84F89EB"
+				}
+				{
+					type: "item"
+					item: { id: "aeroworks:gyroscope", count: 1 }
+					count: 1
+					id: "359ACADC516F8773"
+				}
+				{
+					type: "item"
+					item: { id: "create_avionics:barometer", count: 1 }
+					count: 1
+					id: "5F3B83DEEED18169"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 245, id: "5CE9995E308D972A" }
+				{
+					type: "item"
+					item: { id: "aeroworks:joystick_module", count: 1 }
+					count: 1
+					id: "74FD2ABE18ED4A2C"
+				}
+				{
+					type: "item"
+					item: { id: "aeroworks:lever_module", count: 1 }
+					count: 1
+					id: "2FDCCE8EFDFCCF9E"
+				}
+			]
+			dependencies: [ "44B45EEF46E26B6C" ]
+		}
+		{
+			id: "2D5F989F90C43DB4"
+			icon: { id: "createpropulsion:ion_thruster" }
+			x: 10.0d
+			y: 0.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createpropulsion:copycat_wing", count: 1 }
+					count: 4
+					id: "1AFDE698F929FD3B"
+				}
+				{
+					type: "item"
+					item: { id: "createpropulsion:ion_thruster", count: 1 }
+					count: 1
+					id: "29BA41DC4A0309CC"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 265, id: "6F15294420C1AE91" }
+				{
+					type: "item"
+					item: { id: "createpropulsion:wing", count: 1 }
+					count: 4
+					id: "1A1A60DDADD20B07"
+				}
+				{
+					type: "item"
+					item: { id: "create:sturdy_sheet", count: 1 }
+					count: 6
+					id: "7973E1BC641A77BF"
+				}
+			]
+			dependencies: [ "44B45EEF46E26B6C" ]
+		}
+		{
+			id: "18348367203BCF53"
+			icon: { id: "createbigcannons:cannon_mount" }
+			x: 10.0d
+			y: 3.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createbigcannons:cannon_mount", count: 1 }
+					count: 1
+					id: "5BB0483358CB60BC"
+				}
+				{
+					type: "item"
+					item: { id: "create_radar:sky_radar", count: 1 }
+					count: 1
+					id: "23C49B9BF644AECE"
+				}
+				{
+					type: "item"
+					item: { id: "create_avionics:radar_mk1", count: 1 }
+					count: 1
+					id: "51CEE6D7CA28C488"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 285, id: "1B0989F5F441CFD5" }
+				{
+					type: "item"
+					item: { id: "create_radar:monitor", count: 1 }
+					count: 1
+					id: "1B083068AF2F6EB5"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:ap_shell", count: 1 }
+					count: 2
+					id: "7229036B809634DA"
+				}
+			]
+			min_required_dependencies: 1
+			dependencies: [ "44B45EEF46E26B6C", "2C894B01A6449AA4" ]
+		}
+		{
+			id: "7CAD94849C896EB2"
+			icon: { id: "vyx:keystone_skyforged" }
+			x: 12.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:keystone_skyforged", count: 1 }
+					count: 1
+					id: "7187A6D42C3EB1FA"
+				}
+				{
+					type: "item"
+					item: { id: "create:brass_casing", count: 1 }
+					count: 4
+					id: "4983DE107A12388E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 385, id: "6DF445370A042188" }
+				{
+					type: "item"
+					item: { id: "create:brass_block", count: 1 }
+					count: 2
+					id: "2D81BE72AE613D20"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 16
+					id: "64F3DC5876D96E1E"
+				}
+			]
+			min_required_dependencies: 2
+			dependencies: [
+				"4D5D595C8B370861"
+				"2D5F989F90C43DB4"
+				"18348367203BCF53"
+				"6637CB641F5586E5"
+			]
+		}
+		{
+			id: "31242A6F61C02C3C"
+			icon: { id: "vyx:emblem_skycaptain" }
+			x: 15.0d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "aeronautics:gyroscopic_propeller_bearing", count: 1 }
+					count: 1
+					id: "6C9CA50A09B5181B"
+				}
+				{
+					type: "item"
+					item: { id: "createpropulsion:liquid_vector_thruster", count: 1 }
+					count: 1
+					id: "420B55A4B30F6597"
+				}
+				{
+					type: "item"
+					item: { id: "create_submarine:water_thruster", count: 1 }
+					count: 1
+					id: "7FA3C2F8E8868C99"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 500, id: "1B92BD765AF00029" }
+				{
+					type: "item"
+					item: { id: "vyx:emblem_skycaptain", count: 1 }
+					count: 1
+					id: "249575C994F4746E"
+				}
+				{
+					type: "item"
+					item: { id: "create:precision_mechanism", count: 1 }
+					count: 4
+					id: "20F5316F960ADFA3"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 24
+					id: "4993F0200252127F"
+				}
+			]
+			dependencies: [ "7CAD94849C896EB2" ]
+		}
+		{
+			id: "3023813190E8905C"
+			icon: { id: "aether:zanite_gemstone" }
+			x: 2.5d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "dimension"
+					dimension: "aether:the_aether"
+					id: "419D31C9DF546F1D"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 120, id: "762E2E81E39D77E2" }
+				{
+					type: "item"
+					item: { id: "immersive_aircraft:sail", count: 1 }
+					count: 4
+					id: "422B15C8DD0B1043"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 10
+					id: "349F11F9148C23A5"
+				}
+			]
+			dependencies: [ "6C5A900073A43253" ]
+		}
+		{
+			id: "44B94900CA158847"
+			icon: { id: "create_high_seas:rudder" }
+			x: 7.5d
+			y: 5.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "kill"
+					entity: "block_factorys_bosses:pirate_captain"
+					value: 1
+					id: "6BC541BAFB7ECD3D"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 175, id: "28A30584B1456CFB" }
+				{
+					type: "item"
+					item: { id: "create:brass_ingot", count: 1 }
+					count: 6
+					id: "19E629963B5EDD61"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:gold_ingot", count: 1 }
+					count: 6
+					id: "53867F3C85BE4929"
+				}
+			]
+			dependencies: [ "1241251F42B1AA71" ]
+		}
+	]
+}

@@ -6,13 +6,49 @@
 	autofocus_id: "2C7EEF973786FCB9"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 27
+	order_index: 101
 	quest_links: [
 		{
 			id: "255BEC3C518FEC8C"
 			linked_quest: "27A888C397DF9193"
 			x: -3.0d
 			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "6B5CC8189BCB224E"
+			linked_quest: "428C682B7D915D5F"
+			x: 0.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "4353B80913534061"
+			linked_quest: "1B3F677DCE7C2931"
+			x: 2.5d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "472614561F0438D0"
+			linked_quest: "48F52F8D397824CC"
+			x: 5.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2C97455455F4AEA0"
+			linked_quest: "46295F626DE7F8F5"
+			x: 7.5d
+			y: 8.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -1042,7 +1078,7 @@
 				}
 				{
 					type: "item"
-					item: { id: "farmersdelight:netherite_knife", count: 1 }
+					item: { id: "farmersdelight:diamond_knife", count: 1 }
 					count: 1
 					id: "1A58F4CC1F56E77B"
 				}

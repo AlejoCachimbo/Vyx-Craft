@@ -1,0 +1,424 @@
+{
+	id: "1CA56782A07CE148"
+	filename: "guide_hybrid_railmagnate"
+	group: "6B84502A8B330516"
+	icon: { id: "vyx:crest_railmagnate" }
+	autofocus_id: "48F52F8D397824CC"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 58
+	quest_links: [
+		{
+			id: "2EABF33A51FF12C1"
+			linked_quest: "27A888C397DF9193"
+			x: -3.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "1A3671C3D0E25159"
+			linked_quest: "428C682B7D915D5F"
+			x: 3.0d
+			y: -5.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "10CC971047331BBB"
+			linked_quest: "6E28C89187045C60"
+			x: 6.0d
+			y: -5.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "1D90DACDAE900513"
+			linked_quest: "7755266026728F19"
+			x: 9.0d
+			y: -4.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2086F79DCE35DC65"
+			linked_quest: "46295F626DE7F8F5"
+			x: 3.0d
+			y: 5.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "1055965E8633DF71"
+			linked_quest: "2C7EEF973786FCB9"
+			x: 6.0d
+			y: 5.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "18376FDA49196575"
+			linked_quest: "53D9D96789B8FE13"
+			x: 9.0d
+			y: 4.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "48F52F8D397824CC"
+			icon: { id: "vyx:crest_railmagnate" }
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [ { type: "checkmark", id: "3160ADBEB7D048CA" } ]
+			rewards: [
+				{ type: "xp", xp: 30, id: "2C331076D77B4D87" }
+				{
+					type: "item"
+					item: { id: "create:track", count: 1 }
+					count: 16
+					id: "5853F42DCB4BE07D"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:bread", count: 1 }
+					count: 8
+					id: "1CE72619D56A8669"
+				}
+			]
+			dependencies: [ "27A888C397DF9193" ]
+		}
+		{
+			id: "61695B6CD26571A1"
+			icon: { id: "create:stock_link" }
+			x: 3.0d
+			y: -3.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create:portable_storage_interface", count: 1 }
+					count: 2
+					id: "279E0E56974C93F2"
+				}
+				{
+					type: "item"
+					item: { id: "create:stock_link", count: 1 }
+					count: 2
+					id: "131328780A8CDBB7"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 95, id: "7CB6FA0811AE44BD" }
+				{
+					type: "item"
+					item: { id: "create:item_vault", count: 1 }
+					count: 4
+					id: "21A726441E580496"
+				}
+				{
+					type: "item"
+					item: { id: "create:brass_funnel", count: 1 }
+					count: 2
+					id: "6324CA946630C01E"
+				}
+			]
+			dependencies: [ "48F52F8D397824CC" ]
+		}
+		{
+			id: "20D53EBF5DAD66E0"
+			icon: { id: "railways:blue_conductor_cap" }
+			x: 6.0d
+			y: -3.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "railways:blue_conductor_cap", count: 1 }
+					count: 1
+					id: "3C5F126EA26AA9E2"
+				}
+				{
+					type: "item"
+					item: { id: "railways:portable_fuel_interface", count: 1 }
+					count: 1
+					id: "19AB32F0683FDCBD"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 140, id: "49ED2D8AC4A968E4" }
+				{
+					type: "item"
+					item: { id: "railways:fuel_tank", count: 1 }
+					count: 2
+					id: "645898084CC5FC43"
+				}
+				{
+					type: "item"
+					item: { id: "railways:conductor_whistle", count: 1 }
+					count: 1
+					id: "22FB456ED2056920"
+				}
+			]
+			dependencies: [ "61695B6CD26571A1" ]
+		}
+		{
+			id: "2C4A975319094066"
+			icon: { id: "minecolonies:blockhutdeliveryman" }
+			x: 3.0d
+			y: 3.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "minecolonies:blockhutdeliveryman", count: 1 }
+					count: 1
+					id: "18F090469E9ABA5D"
+				}
+				{
+					type: "item"
+					item: { id: "minecolonies:blockminecoloniesrack", count: 1 }
+					count: 4
+					id: "1F1EF709C35A16B5"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 90, id: "17B12AF00B09F172" }
+				{
+					type: "item"
+					item: { id: "minecolonies:clipboard", count: 1 }
+					count: 1
+					id: "12E865A316332FC6"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:oak_planks", count: 1 }
+					count: 32
+					id: "3B46BA9598DB3EC3"
+				}
+			]
+			dependencies: [ "48F52F8D397824CC" ]
+		}
+		{
+			id: "268EF3E07F3FA78D"
+			icon: { id: "bountiful:bountyboard" }
+			x: 6.0d
+			y: 3.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "bountiful:bountyboard", count: 1 }
+					count: 1
+					id: "24ABBDDABF2C0E75"
+				}
+				{
+					type: "item"
+					item: { id: "waystones:warp_dust", count: 1 }
+					count: 4
+					id: "6101B89887FFE9DA"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 125, id: "2EDD5B0F58BB7152" }
+				{
+					type: "item"
+					item: { id: "minecraft:emerald", count: 1 }
+					count: 8
+					id: "3F41BE482B266297"
+				}
+				{
+					type: "item"
+					item: { id: "minecolonies:scroll_tp", count: 1 }
+					count: 2
+					id: "392C48A18A086F67"
+				}
+			]
+			dependencies: [ "2C4A975319094066" ]
+		}
+		{
+			id: "6CC4189D8F6F82B6"
+			icon: { id: "minecolonies:blockstash" }
+			x: 6.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "minecolonies:blockstash", count: 1 }
+					count: 1
+					id: "64DB646BA0C7782D"
+				}
+				{
+					type: "item"
+					item: { id: "create:package_frogport", count: 1 }
+					count: 1
+					id: "321103B0560A1908"
+				}
+				{
+					type: "item"
+					item: { id: "create:packager", count: 1 }
+					count: 1
+					id: "2644FFF2873EACEF"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 185, id: "32B3C35E4C968EDD" }
+				{
+					type: "item"
+					item: { id: "create:cardboard", count: 1 }
+					count: 16
+					id: "5BC580033C2F35D9"
+				}
+				{
+					type: "item"
+					item: { id: "create:chain_conveyor", count: 1 }
+					count: 2
+					id: "539990791E93A1FE"
+				}
+			]
+			dependencies: [ "61695B6CD26571A1", "2C4A975319094066" ]
+		}
+		{
+			id: "7295B9B72AF0AA4B"
+			icon: { id: "createrailwaysnavigator:advanced_display_panel" }
+			x: 9.0d
+			y: -2.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createrailwaysnavigator:advanced_display_panel", count: 1 }
+					count: 1
+					id: "7DC584AE22518745"
+				}
+				{
+					type: "item"
+					item: { id: "railways:semaphore", count: 1 }
+					count: 1
+					id: "51AB42D1A4B9B6D9"
+				}
+				{
+					type: "item"
+					item: { id: "minecolonies:blockhutbuilder", count: 1 }
+					count: 1
+					id: "2F69844CEA02E5D4"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 240, id: "7728E185430DAEFC" }
+				{
+					type: "item"
+					item: { id: "createrailwaysnavigator:navigator", count: 1 }
+					count: 1
+					id: "590B1B5D655D1F06"
+				}
+				{
+					type: "item"
+					item: { id: "railways:track_switch_andesite", count: 1 }
+					count: 2
+					id: "4E624C3A61CE09A3"
+				}
+			]
+			dependencies: [ "20D53EBF5DAD66E0", "6CC4189D8F6F82B6" ]
+		}
+		{
+			id: "60C91B18F9345D76"
+			icon: { id: "create_mobile_packages:bee_port" }
+			x: 9.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create_mobile_packages:bee_port", count: 1 }
+					count: 1
+					id: "23154D964CD92AC0"
+				}
+				{
+					type: "item"
+					item: { id: "create_mobile_packages:robo_bee", count: 1 }
+					count: 1
+					id: "4D43847A173CE92A"
+				}
+				{
+					type: "item"
+					item: { id: "minecolonies:blockpostbox", count: 1 }
+					count: 1
+					id: "223329EA8CBBB29B"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 265, id: "3E03D50594AF2148" }
+				{
+					type: "item"
+					item: { id: "create_mobile_packages:portable_stock_ticker", count: 1 }
+					count: 1
+					id: "46B3274569D88945"
+				}
+				{
+					type: "item"
+					item: { id: "minecolonies:resourcescroll", count: 1 }
+					count: 1
+					id: "4D814A5045AD41FF"
+				}
+			]
+			dependencies: [ "268EF3E07F3FA78D", "6CC4189D8F6F82B6" ]
+		}
+		{
+			id: "2BA96ECD1E63E2EC"
+			icon: { id: "vyx:crest_railmagnate" }
+			x: 12.0d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:crest_railmagnate", count: 1 }
+					count: 1
+					id: "4890AE5821966641"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 480, id: "2810DD88B0F3629B" }
+				{
+					type: "item"
+					item: { id: "create:track", count: 1 }
+					count: 64
+					id: "2497C3635582EA4B"
+				}
+				{
+					type: "item"
+					item: { id: "minecolonies:scroll_area_tp", count: 1 }
+					count: 2
+					id: "53E1DB245F64061F"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 20
+					id: "478EFD157B8E9927"
+				}
+			]
+			dependencies: [ "7295B9B72AF0AA4B", "60C91B18F9345D76" ]
+		}
+	]
+}

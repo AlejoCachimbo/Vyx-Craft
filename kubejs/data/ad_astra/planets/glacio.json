@@ -1,0 +1,19 @@
+{
+  "dimension": "ad_astra:glacio",
+  "gravity": 3.721,
+  "orbit": "ad_astra:glacio_orbit",
+  "oxygen": true,
+  "solar_power": 14,
+  "solar_system": "ad_astra:proxima_centauri",
+  "temperature": -20,
+  "tier": 4,
+  "system": "vyx_ad_astra",
+  "level": "vyx:ad_astra_glacio",
+  "name": "Glacio",
+  "translatable": "planet.ad_astra.glacio",
+  "distanceFromEarth": 0,
+  "textures": {
+    "planet": "stellaris:textures/planet_bar/moon_planet_bar.png",
+    "planet_bar": "stellaris:textures/planet_bar/moon_planet_bar.png"
+  }
+}

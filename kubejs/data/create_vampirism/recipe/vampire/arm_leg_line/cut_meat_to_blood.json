@@ -1,0 +1,14 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "item": "create_vampirism:cut_meat"
+    }
+  ],
+  "results": [
+    {
+      "id": "vampirism:blood",
+      "amount": 150
+    }
+  ]
+}

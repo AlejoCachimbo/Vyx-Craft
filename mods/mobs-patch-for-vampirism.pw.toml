@@ -1,0 +1,13 @@
+name = "Mobs patch for vampirism"
+filename = "savvampfix.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/AdcBsgOr/versions/j67sxH5t/savvampfix.jar"
+hash-format = "sha512"
+hash = "4d155a71e5e6d4e0d0138e8f8e2c2cc1d02a8a43e1fedeb9a6f5fc900acc0fa505be33b4a09fd4f5c54b899ad8052cb413d4237b832b0fbd5ea9001d5ec7b9ae"
+
+[update]
+[update.modrinth]
+mod-id = "AdcBsgOr"
+version = "j67sxH5t"

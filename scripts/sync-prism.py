@@ -23,6 +23,8 @@ import tomllib
 import urllib.parse
 import urllib.request
 
+from pack_history import is_seed_once, retired_files
+
 REPO_ROOT = Path(__file__).resolve().parents[1]
 PRISM_INSTANCES = Path("/mnt/c/Users/alejo/AppData/Roaming/PrismLauncher/instances")
 DEFAULT_PRISM_MC = next(
@@ -34,14 +36,12 @@ DEFAULT_PRISM_MC = next(
     PRISM_INSTANCES / "Vyx Craft" / "minecraft",
 )
 STATE_FILE = ".vyx-sync-manifest.json"
-RETIRED_QUEST_CHAPTERS = [
-    "config/ftbquests/quests/chapters/00_welcome.snbt",
-    "config/ftbquests/quests/chapters/guide_silent_gear_combat.snbt",
-    "config/ftbquests/quests/chapters/guide_immersive_aircraft_flight.snbt",
-]
 PIXLLI_PACK_IDS = [
+    "file/Vyx-Craft-Pixlli-1-Essentials-Blocks.zip",
+    "file/Vyx-Craft-Pixlli-2-Essentials-Tools-Items.zip",
+    "file/Vyx-Craft-Pixlli-3-Addons-Blocks.zip",
+    "file/Vyx-Craft-Pixlli-4-Addons-Tools-Items.zip",
     "file/Pixlli V58 [3D Foliage] 26.3-1.13 128x.zip",
-    "file/Vyx-Craft-Pixlli-Complete.zip",
 ]
 
 
@@ -119,6 +119,10 @@ def enable_pixlli_in_options(mc_dir: Path, dry_run: bool) -> bool:
                 packs = json.loads(raw)
             except Exception:
                 return False
+            old = "file/Vyx-Craft-Pixlli-Complete.zip"
+            if old in packs:
+                packs.remove(old)
+                changed = True
             for pid in PIXLLI_PACK_IDS:
                 if pid not in packs:
                     packs.append(pid)
@@ -195,6 +199,9 @@ def main() -> None:
     for rel in override_files:
         src = REPO_ROOT / rel
         dst = mc_dir / rel
+        if dst.exists() and is_seed_once(rel):
+            unchanged += 1
+            continue
         if dst.exists() and dst.stat().st_size == src.stat().st_size:
             if file_hash(src, "sha256") == file_hash(dst, "sha256"):
                 unchanged += 1
@@ -207,7 +214,7 @@ def main() -> None:
 
     # 3. Remove retired pack files (only files previously managed by Vyx-Craft + known retired quests)
     removed: list[str] = []
-    to_remove = sorted((prev_managed - current_managed) | set(RETIRED_QUEST_CHAPTERS))
+    to_remove = sorted((prev_managed - current_managed) | set(retired_files()))
     for rel in to_remove:
         p = mc_dir / rel
         if p.exists() and p.is_file():

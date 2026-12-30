@@ -18,13 +18,10 @@ global.vyxPartyFactor = function (count) {
   return 1.0 + Math.min((n - 1) * 0.30, 1.20)
 }
 
-// Resolves a boss's effective scaling targets solely from global.VYX_BOSSES & global.VYX_BOSS_TIER_STATS.
-global.vyxGetBossTarget = function (entityId) {
-  var bosses = global.VYX_BOSSES
+// Resolves a boss definition into effective scaling targets from VYX_BOSS_TIER_STATS.
+function vyxBuildBossTarget(boss) {
   var tiers = global.VYX_BOSS_TIER_STATS
-  if (!bosses || !tiers) return null
-  var boss = bosses[entityId]
-  if (!boss) return null
+  if (!boss || !tiers) return null
   var t = tiers[boss.tier]
   if (!t) return null
 
@@ -49,7 +46,92 @@ global.vyxGetBossTarget = function (entityId) {
     noCap: !!boss.noCap,
     mini: mini,
     native: !!boss.native,
+    hpMin: boss.free ? 0 : Number(t.hpMin) * (mini ? 0.5 : 1.0),
+    hpMax: boss.free ? Infinity : Number(t.hpMax) * (mini ? 0.5 : 1.0),
+    dmgMax: boss.free ? Infinity : Number(t.dmgMax),
+    armorMax: boss.free ? Infinity : Number(t.armorMax),
   }
+}
+
+global.vyxGetBossTarget = function (entityId) {
+  var bosses = global.VYX_BOSSES
+  if (!bosses) return null
+  return vyxBuildBossTarget(bosses[entityId])
+}
+
+// Matches either a standard entity-type boss (VYX_BOSSES) or a named structure boss (VYX_NAMED_BOSSES).
+global.vyxGetBossDef = function (entity) {
+  if (!entity) return null
+  var typeId = String(entity.type)
+  var bosses = global.VYX_BOSSES
+  if (bosses && bosses[typeId]) return bosses[typeId]
+
+  var named = global.VYX_NAMED_BOSSES
+  if (!named) return null
+  try {
+    if (typeof entity.getLootTable === 'function') {
+      var ltKey = entity.getLootTable()
+      if (ltKey && typeof ltKey.location === 'function') {
+        var ltId = String(ltKey.location())
+        if (named[ltId]) return named[ltId]
+      }
+    }
+  } catch (e) {}
+
+  try {
+    if (entity.hasCustomName && entity.hasCustomName()) {
+      var dimId = entity.level ? String(entity.level.dimension) : ''
+      if (dimId.indexOf('ad_astra:') === 0) {
+        var cname = String(entity.getCustomName().getString())
+        var keys = Object.keys(named)
+        for (var i = 0; i < keys.length; i++) {
+          var def = named[keys[i]]
+          if (def.name === cname && (!def.entityType || def.entityType === typeId)) {
+            return def
+          }
+        }
+      }
+    }
+  } catch (e) {}
+  return null
+}
+
+global.vyxGetBossTargetForEntity = function (entity) {
+  return vyxBuildBossTarget(global.vyxGetBossDef(entity))
+}
+
+let VyxGoetyIOwned = null
+let VyxVampMinion = null
+let VyxMcEnemy = null
+try { VyxGoetyIOwned = Java.loadClass('com.Polarice3.Goety.api.entities.IOwned') } catch (e) {}
+try { VyxVampMinion = Java.loadClass('de.teamlapen.vampirism.api.entity.minion.IMinionEntity') } catch (e) {}
+try { VyxMcEnemy = Java.loadClass('net.minecraft.world.entity.monster.Enemy') } catch (e) {}
+
+// True for tamed pets, Goety servants (player-owned or ally types), and Vampirism/Werewolves minions.
+// Never scales player-owned servants or minions.
+global.vyxIsPlayerServantOrPet = function (entity) {
+  if (!entity) return false
+  try {
+    if (typeof entity.isTame === 'function' && entity.isTame()) return true
+    if (typeof entity.getOwnerUUID === 'function' && entity.getOwnerUUID() != null) return true
+  } catch (e) {}
+  try {
+    if (VyxVampMinion && entity instanceof VyxVampMinion) return true
+  } catch (e) {}
+  try {
+    if (VyxGoetyIOwned && entity instanceof VyxGoetyIOwned) {
+      if (entity.getOwnerId() != null || entity.getTrueOwner() != null) return true
+      if (!entity.isHostile() && !(VyxMcEnemy && entity instanceof VyxMcEnemy)) return true
+    }
+  } catch (e) {}
+  try {
+    var tid = String(entity.type)
+    if (tid.indexOf('goetyiron:') === 0) return true
+    if (tid.indexOf('goety_cataclysm:') === 0 && tid !== 'goety_cataclysm:draugr_necromancer') return true
+    if (tid.indexOf('goety:') === 0 && tid.indexOf('_servant') > 0) return true
+    if (tid === 'vampirism:vampire_minion' || tid === 'vampirism:hunter_minion' || tid === 'werewolves:werewolf_minion') return true
+  } catch (e) {}
+  return false
 }
 
 global.vyxGetDamageTypeId = function (source) {
@@ -101,7 +183,7 @@ global.vyxGetEffectiveOverflow = function (entity) {
   }
 }
 
-// Single-hit boss damage cap as a fraction of EFFECTIVE max HP (maxHealth * vyx_overflow).
+// Single-hit boss damage cap as a fraction of effective max HP (real maxHealth; legacy vyx_overflow supported).
 global.vyxCapBossHit = function (target, damage, attacker, source) {
   if (!target || !target.isLiving()) return damage
   if (attacker && attacker.isCreative()) return damage
@@ -112,7 +194,7 @@ global.vyxCapBossHit = function (target, damage, attacker, source) {
     var stats = asc && global.VYX_BOSS_TIER_STATS[Math.min(5, Number(asc.tier))]
     hitCap = stats ? Number(stats.hitCap || 0) : 0
   } else {
-    var info = global.vyxGetBossTarget(String(target.type))
+    var info = global.vyxGetBossTargetForEntity(target)
     hitCap = info ? Number(info.hitCap || 0) : 0
   }
   if (hitCap <= 0) return damage

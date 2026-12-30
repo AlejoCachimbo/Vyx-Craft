@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Assemble Vyx-Craft-Pixlli-Complete.zip from the 6 Sonnet PBR domain builds.
+"""Assemble Vyx-Craft-Pixlli-Complete.zip from the PBR domain builds.
+
+This is the local master with every texture (not in git). Players get it as four packs:
+run split_resourcepack.py on it, then scripts/publish-resourcepacks.sh.
 
 Verifies:
 - Zero path collisions across domains
@@ -13,6 +16,8 @@ from __future__ import annotations
 import argparse
 import io
 import json
+import os
+import shutil
 import sys
 import time
 import zipfile
@@ -22,7 +27,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw
 
 REPO_ROOT = Path("/home/alejo/Vyx-Craft")
-STAGING_ROOT = Path("/tmp/vyx-pixlli-staging")
+STAGING_ROOT = Path.home() / ".cache/vyx-pixlli/staging"
 PIXLLI_ZIP = Path(
     "/mnt/c/Users/alejo/AppData/Roaming/PrismLauncher/instances/"
     "Vyx Craft/minecraft/resourcepacks/"
@@ -40,7 +45,15 @@ DOMAINS = [
     ("neovitae_mekanism", "scripts.pixlli.rules_neovitae_mekanism"),
     ("tombstone", "scripts.pixlli.rules_tombstone"),
     ("createaddition", "scripts.pixlli.rules_createaddition"),
+    ("create_factory", "scripts.pixlli.rules_create_factory"),
+    ("create_vehicles", "scripts.pixlli.rules_create_vehicles"),
+    ("tech_new", "scripts.pixlli.rules_tech_new"),
+    ("magic_new", "scripts.pixlli.rules_magic_new"),
+    ("realms_food", "scripts.pixlli.rules_realms_food"),
 ]
+# Domains for newly added mods go here. By default only these are staged and added to the master zip;
+# move them to DOMAINS once they are in it.
+NEW_DOMAINS: list[tuple[str, str]] = []
 
 
 def make_pack_mcmeta() -> bytes:
@@ -96,17 +109,25 @@ def main() -> None:
     parser.add_argument(
         "--rebuild",
         action="store_true",
-        help="Re-run all 6 domain builders before packaging.",
+        help="Re-run the domain builders before packaging.",
+    )
+    parser.add_argument(
+        "--full",
+        action="store_true",
+        help="Start from nothing with every domain (default: add the new domains to the master zip).",
     )
     parser.add_argument("--out", type=Path, default=OUT_ZIP)
     args = parser.parse_args()
 
     t0 = time.time()
+    domains = DOMAINS + NEW_DOMAINS if args.full else NEW_DOMAINS
+    if args.full:
+        os.environ["VYX_PIXLLI_REDO"] = "1"
     if args.rebuild:
         sys.path.insert(0, str(REPO_ROOT))
         import importlib
 
-        for domain, mod_name in DOMAINS:
+        for domain, mod_name in domains:
             print(f"==> Running domain {domain} ({mod_name})...")
             mod = importlib.import_module(mod_name)
             mod.run(output_dir=str(STAGING_ROOT / domain))
@@ -130,6 +151,17 @@ def main() -> None:
                         # Animated strips only take 1 frame (w*w) in atlas; static takes w*h
                         pixlli_atlas_px += w * (w if h > w and h % w == 0 else h)
 
+    base: set[str] = set()
+    if not args.full:
+        with zipfile.ZipFile(OUT_ZIP) as bz:
+            base = set(bz.namelist())
+            for name in base:
+                if name.endswith(".png") and ("/textures/block/" in name or "/textures/item/" in name) \
+                        and not name.endswith(("_n.png", "_s.png")):
+                    with bz.open(name) as f:
+                        w, h = Image.open(f).size
+                    pixlli_atlas_px += w * (w if h > w and h % w == 0 else h)
+
     # Gather all files across the 6 staged domains
     seen: dict[str, tuple[str, Path]] = {}
     collisions: list[tuple[str, str, str]] = []
@@ -141,7 +173,7 @@ def main() -> None:
     total_mcmeta = 0
     added_atlas_px = 0
 
-    for domain, _ in DOMAINS:
+    for domain, _ in domains:
         droot = STAGING_ROOT / domain
         if not droot.exists():
             raise SystemExit(f"Missing staging directory: {droot}")
@@ -149,6 +181,8 @@ def main() -> None:
             if not p.is_file():
                 continue
             rel = p.relative_to(droot).as_posix()
+            if rel in base:
+                raise SystemExit(f"ERROR: {rel} is already in the master pack")
             if rel in pixlli_paths:
                 pixlli_overlaps.append(rel)
                 continue
@@ -170,7 +204,8 @@ def main() -> None:
                     w, h = im.size
                 has_mc = (p.parent / (p.name + ".mcmeta")).exists()
                 frame_h = w if (has_mc and h > w and h % w == 0) else h
-                added_atlas_px += w * frame_h
+                if "/textures/block/" in rel or "/textures/item/" in rel or "/textures/part/" in rel:
+                    added_atlas_px += w * frame_h
             elif rel.endswith(".mcmeta"):
                 total_mcmeta += 1
 
@@ -190,9 +225,12 @@ def main() -> None:
     # Write ZIP archive
     args.out.parent.mkdir(parents=True, exist_ok=True)
     tmp_zip = args.out.with_suffix(".zip.tmp")
-    with zipfile.ZipFile(tmp_zip, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=6) as zf:
-        zf.writestr("pack.mcmeta", make_pack_mcmeta())
-        zf.writestr("pack.png", make_pack_icon())
+    if base:
+        shutil.copyfile(OUT_ZIP, tmp_zip)
+    with zipfile.ZipFile(tmp_zip, "a" if base else "w", compression=zipfile.ZIP_DEFLATED, compresslevel=6) as zf:
+        if not base:
+            zf.writestr("pack.mcmeta", make_pack_mcmeta())
+            zf.writestr("pack.png", make_pack_icon())
         for rel in sorted(seen.keys()):
             _, src = seen[rel]
             zf.write(src, arcname=rel)

@@ -1,0 +1,775 @@
+{
+	id: "7D0492A374C2CB69"
+	filename: "guide_path_bloodmage"
+	group: "2127F2CAD83EE27D"
+	icon: { id: "vyx:emblem_bloodmage" }
+	autofocus_id: "1D38BE73B57A8374"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 24
+	quest_links: [
+		{
+			id: "49E9DE9E2A6FB50C"
+			linked_quest: "27A888C397DF9193"
+			x: -3.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "4F5D6104F534DE12"
+			linked_quest: "231A2403F1C95569"
+			x: 0.0d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "5B6C00490AFB9CE6"
+			linked_quest: "6CB1E0192DEBEEDF"
+			x: 3.0d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "70FDFC4217FC60FC"
+			linked_quest: "26848BF2E0686D21"
+			x: 6.0d
+			y: -5.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "10E01C41D25BC5F9"
+			linked_quest: "12996B4D346FEEC3"
+			x: 9.0d
+			y: -5.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "5B0F12A49106406E"
+			linked_quest: "23B16F6B65460E9D"
+			x: 12.0d
+			y: -5.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "429C6763418F842C"
+			linked_quest: "36917625F891BE48"
+			x: 15.0d
+			y: -5.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "15A028014D2A76ED"
+			linked_quest: "6F2B14F2E4CCEE1D"
+			x: 6.0d
+			y: 5.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "3E3AB53714F0C540"
+			linked_quest: "29608B835C45634B"
+			x: 9.0d
+			y: 5.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "7E834AEDFD7896B2"
+			linked_quest: "770D54490F8EC77A"
+			x: 12.0d
+			y: 5.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "238E68AD2C6CD440"
+			linked_quest: "1B08B8F7FFD04B90"
+			x: 15.0d
+			y: 5.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "7195DE640E80760F"
+			linked_quest: "18D131FC8DE46434"
+			x: 3.0d
+			y: 3.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "13F90ECBA78111BC"
+			linked_quest: "19A7EBB03194906A"
+			x: 0.0d
+			y: 8.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "1D38BE73B57A8374"
+			icon: { id: "neovitae:ara_vitae" }
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "neovitae:ara_vitae", count: 1 }
+					count: 1
+					id: "214AA1853AAE1AD0"
+				}
+				{
+					type: "item"
+					item: { id: "neovitae:tabula_rasa", count: 1 }
+					count: 2
+					id: "684FBDE203DE12A8"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 45, id: "63E2264A55A50F44" }
+				{
+					type: "item"
+					item: { id: "neovitae:rune_blank", count: 1 }
+					count: 8
+					id: "485FBB03BAB208F8"
+				}
+				{
+					type: "item"
+					item: { id: "neovitae:blood_orb_weak", count: 1 }
+					count: 1
+					id: "1D17E7E6310E7EA6"
+				}
+			]
+			dependencies: [ "27A888C397DF9193" ]
+		}
+		{
+			id: "6E487C5FA795D73A"
+			icon: { id: "evilcraft:blood_extractor" }
+			x: 3.0d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "evilcraft:blood_extractor", count: 1 }
+					count: 1
+					id: "53D622512E7D2C8E"
+				}
+				{
+					type: "item"
+					item: { id: "evilcraft:dark_tank", count: 1 }
+					count: 1
+					id: "556EE4084705737C"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 80, id: "31E169253564614B" }
+				{
+					type: "item"
+					item: { id: "evilcraft:condensed_blood", count: 1 }
+					count: 6
+					id: "4A626FD69B6D3971"
+				}
+				{
+					type: "item"
+					item: { id: "neovitae:essentia_vitae_bucket", count: 1 }
+					count: 1
+					id: "2D8D66B48574C410"
+				}
+			]
+			dependencies: [ "1D38BE73B57A8374" ]
+		}
+		{
+			id: "76D053F7CAF33631"
+			icon: { id: "evilcraft:blood_infuser" }
+			x: 6.0d
+			y: -3.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "evilcraft:blood_infuser", count: 1 }
+					count: 1
+					id: "182D187FF6A16EFD"
+				}
+				{
+					type: "item"
+					item: { id: "evilcraft:promise_tier_1", count: 1 }
+					count: 1
+					id: "12C85E7250D37A7B"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 125, id: "29D04E1D4829D5C4" }
+				{
+					type: "item"
+					item: { id: "evilcraft:dark_gem_crushed", count: 1 }
+					count: 6
+					id: "1F44E79ED20F39E6"
+				}
+				{
+					type: "item"
+					item: { id: "evilcraft:blood_waxed_coal", count: 1 }
+					count: 8
+					id: "3F3B31E03CC46DE6"
+				}
+			]
+			dependencies: [ "6E487C5FA795D73A" ]
+		}
+		{
+			id: "1F99A7159E6430A4"
+			icon: { id: "evilcraft:promise_tier_2" }
+			x: 9.0d
+			y: -3.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "evilcraft:promise_tier_2", count: 1 }
+					count: 1
+					id: "3F9057E2C2F50D65"
+				}
+				{
+					type: "item"
+					item: { id: "thaumaturge:ingot_thaumium", count: 1 }
+					count: 2
+					id: "45F706A9769FF695"
+				}
+				{
+					type: "item"
+					item: { id: "malum:wicked_spirit", count: 1 }
+					count: 4
+					id: "1392306187023275"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 170, id: "31A5604AB2308463" }
+				{
+					type: "item"
+					item: { id: "neovitae:tabula_robur", count: 1 }
+					count: 2
+					id: "4CCE89DB135EB21D"
+				}
+				{
+					type: "item"
+					item: { id: "thaumaturge:essentia_crystal", count: 1 }
+					count: 6
+					id: "7D4A74737F4D53D0"
+				}
+			]
+			dependencies: [ "76D053F7CAF33631" ]
+		}
+		{
+			id: "4B0077FB1D3A5B55"
+			icon: { id: "evilcraft:purifier" }
+			x: 12.0d
+			y: -3.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "evilcraft:purifier", count: 1 }
+					count: 1
+					id: "37C4227C016E1603"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_fused_slate", count: 1 }
+					count: 2
+					id: "3C35F7E396B4A213"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_dust", count: 1 }
+					count: 4
+					id: "2F99725C057E94B7"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 200, id: "5016CE972C26C8FC" }
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_dust", count: 1 }
+					count: 6
+					id: "751F8BB412389551"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:book", count: 1 }
+					count: 8
+					id: "285143C0DEF95856"
+				}
+			]
+			dependencies: [ "1F99A7159E6430A4" ]
+		}
+		{
+			id: "4392675DE1D45918"
+			icon: { id: "evilcraft:blood_chest" }
+			x: 15.0d
+			y: -3.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "evilcraft:blood_chest", count: 1 }
+					count: 1
+					id: "1C4A79335E25BB85"
+				}
+				{
+					type: "item"
+					item: { id: "evilcraft:blood_infusion_core", count: 1 }
+					count: 1
+					id: "67F9014FB9417CB6"
+				}
+				{
+					type: "item"
+					item: { id: "neovitae:tabula_robur", count: 1 }
+					count: 2
+					id: "7769AB3195F44D5C"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 225, id: "327BC707288F7D35" }
+				{
+					type: "item"
+					item: { id: "evilcraft:promise_tier_3", count: 1 }
+					count: 1
+					id: "63BA0E86AD53A2A3"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:diamond", count: 1 }
+					count: 2
+					id: "3C6833C54377F44C"
+				}
+			]
+			dependencies: [ "4B0077FB1D3A5B55" ]
+		}
+		{
+			id: "1C5083527A430D83"
+			icon: { id: "neovitae:master_ritual_stone" }
+			x: 6.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "neovitae:master_ritual_stone", count: 1 }
+					count: 1
+					id: "1C7BE0B6AE7CCDDB"
+				}
+				{
+					type: "item"
+					item: { id: "neovitae:ritual_diviner", count: 1 }
+					count: 1
+					id: "7DF9E6BD73EA6112"
+				}
+				{
+					type: "item"
+					item: { id: "thaumaturge:ingot_thaumium", count: 1 }
+					count: 1
+					id: "11ED065A8C803F6F"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 145, id: "345B17DFC62034F3" }
+				{
+					type: "item"
+					item: { id: "neovitae:ritual_stone", count: 1 }
+					count: 16
+					id: "2A57555AEB7C1D8B"
+				}
+				{
+					type: "item"
+					item: { id: "neovitae:tabula_robur", count: 1 }
+					count: 4
+					id: "16270A4685FB47D3"
+				}
+			]
+			dependencies: [ "6E487C5FA795D73A" ]
+		}
+		{
+			id: "275282FF29895524"
+			icon: { id: "neovitae:sentient_sword" }
+			x: 9.0d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "neovitae:hellfire_forge", count: 1 }
+					count: 1
+					id: "7936C56D58B0D52A"
+				}
+				{
+					type: "item"
+					item: { id: "neovitae:sentient_sword", count: 1 }
+					count: 1
+					id: "1F88224ED0AF85BB"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 180, id: "11C8641800505B5C" }
+				{
+					type: "item"
+					item: { id: "neovitae:raw_demonite", count: 1 }
+					count: 2
+					id: "10CF49F3DFFB6CC8"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:gold_ingot", count: 1 }
+					count: 6
+					id: "4B462169A56728C1"
+				}
+			]
+			dependencies: [ "1C5083527A430D83" ]
+		}
+		{
+			id: "2279EA120CAA4CAB"
+			icon: { id: "neovitae:blood_orb_archmage" }
+			x: 12.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "neovitae:blood_orb_archmage", count: 1 }
+					count: 1
+					id: "1BE521352107E55E"
+				}
+				{
+					type: "item"
+					item: { id: "vampirism:blood_infused_iron_ingot", count: 1 }
+					count: 2
+					id: "346CE7A7F2D8396A"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 245, id: "699F90DE7050DE5B" }
+				{
+					type: "item"
+					item: { id: "neovitae:rune_2_sacrifice", count: 1 }
+					count: 4
+					id: "53B74FAE7F37B5BF"
+				}
+				{
+					type: "item"
+					item: { id: "neovitae:tabula_ampoule", count: 1 }
+					count: 2
+					id: "22AA5A98D224360D"
+				}
+			]
+			dependencies: [ "275282FF29895524" ]
+		}
+		{
+			id: "3D8A9BA150A55A89"
+			icon: { id: "irons_spellbooks:blood_staff" }
+			x: 6.0d
+			y: 3.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:blood_vial", count: 1 }
+					count: 4
+					id: "23EEF900CF8B9D48"
+				}
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:blood_staff", count: 1 }
+					count: 1
+					id: "4EBB45BEB5E5E3D5"
+				}
+				{
+					type: "item"
+					item: { id: "neovitae:essentia_vitae_bucket", count: 1 }
+					count: 1
+					id: "307C05A005D522C7"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 145, id: "74D455B675F6C6AF" }
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:blood_rune", count: 1 }
+					count: 2
+					id: "16A5B301378394BD"
+				}
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:arcane_essence", count: 1 }
+					count: 8
+					id: "6FE295080F2D943E"
+				}
+			]
+			dependencies: [ "6E487C5FA795D73A" ]
+		}
+		{
+			id: "2FDE68FE1729BC50"
+			icon: { id: "mekanism:advanced_fluid_tank" }
+			x: 9.0d
+			y: 3.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vampirism:blood_container", count: 1 }
+					count: 1
+					id: "7CD87CF63F6F90D6"
+				}
+				{
+					type: "item"
+					item: { id: "ae2:fluid_storage_cell_16k", count: 1 }
+					count: 1
+					id: "4B0183B4F48652D5"
+				}
+				{
+					type: "item"
+					item: { id: "mekanism:advanced_fluid_tank", count: 1 }
+					count: 1
+					id: "558C4036FC6ACCB2"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 185, id: "6099C722BBF0970A" }
+				{
+					type: "item"
+					item: { id: "mekanism:basic_mechanical_pipe", count: 1 }
+					count: 8
+					id: "612E19AD31B1881B"
+				}
+				{
+					type: "item"
+					item: { id: "ae2:fluid_cell_housing", count: 1 }
+					count: 1
+					id: "4CC05C13B4F6C54B"
+				}
+			]
+			dependencies: [ "3D8A9BA150A55A89" ]
+		}
+		{
+			id: "46D719A9B79976C5"
+			icon: { id: "bmaddon:blood_altar_assembler" }
+			x: 12.0d
+			y: 3.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "bmaddon:blood_altar_assembler", count: 1 }
+					count: 1
+					id: "2E8F3FEC4E71ACEE"
+				}
+				{
+					type: "item"
+					item: { id: "bmaddon:blood_altar_tier_card_4", count: 1 }
+					count: 1
+					id: "6092F106BCE024E6"
+				}
+				{
+					type: "item"
+					item: { id: "ae2:interface", count: 1 }
+					count: 1
+					id: "68EC5302A72E4651"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 230, id: "54DE814206052338" }
+				{
+					type: "item"
+					item: { id: "bmaddon:blood_altar_pattern", count: 1 }
+					count: 4
+					id: "402A962255980BE6"
+				}
+				{
+					type: "item"
+					item: { id: "bmaddon:blood_magic_speed_card", count: 1 }
+					count: 1
+					id: "7A77A326571D7735"
+				}
+			]
+			dependencies: [ "2FDE68FE1729BC50" ]
+		}
+		{
+			id: "1DED48B877FE69F1"
+			icon: { id: "bmaddon:blood_generator" }
+			x: 15.0d
+			y: 3.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "bmaddon:blood_generator", count: 1 }
+					count: 1
+					id: "200C260C12FD45AB"
+				}
+				{
+					type: "item"
+					item: { id: "ae2:dense_energy_cell", count: 1 }
+					count: 1
+					id: "7612A884F1255605"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 260, id: "7A91E40352D62DD0" }
+				{
+					type: "item"
+					item: { id: "bmaddon:blood_altar_parallel_card", count: 1 }
+					count: 1
+					id: "303D3B4E7DED56C9"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:diamond", count: 1 }
+					count: 3
+					id: "2842C56DB911FBBD"
+				}
+			]
+			dependencies: [ "46D719A9B79976C5" ]
+		}
+		{
+			id: "3F47E6197C466A3C"
+			icon: { id: "vyx:emblem_bloodmage" }
+			x: 18.0d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "neovitae:blood_orb_transcendent", count: 1 }
+					count: 1
+					id: "46FE9DE02016037F"
+				}
+				{
+					type: "item"
+					item: { id: "evilcraft:blood_infusion_core", count: 1 }
+					count: 1
+					id: "7B807A576F9041DB"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 450, id: "1F767B658A15D960" }
+				{
+					type: "item"
+					item: { id: "vyx:emblem_bloodmage", count: 1 }
+					count: 1
+					id: "4CAFB95D9FD8DED8"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:netherite_ingot", count: 1 }
+					count: 2
+					id: "14D46DB80B7BD3D8"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 20
+					id: "6F64142D5109C63E"
+				}
+			]
+			dependencies: [ "4392675DE1D45918", "2279EA120CAA4CAB", "1DED48B877FE69F1" ]
+		}
+		{
+			id: "41E91B5A560A5AC3"
+			icon: { id: "evilcraft:dark_gem" }
+			x: 3.0d
+			y: -6.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "kill"
+					entity: "evilcraft:vengeance_spirit"
+					value: 3
+					id: "2A94DEF4D6977FFB"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 140, id: "4676C052AFD96ED9" }
+				{
+					type: "item"
+					item: { id: "evilcraft:condensed_blood", count: 1 }
+					count: 6
+					id: "31ABF1E7CF6DA24D"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 10
+					id: "19A3638D316689A2"
+				}
+			]
+			dependencies: [ "76D053F7CAF33631" ]
+		}
+		{
+			id: "3F72AC2A1454E470"
+			icon: { id: "neovitae:sentient_sword" }
+			x: 15.0d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "kill"
+					entity: "neovitae:daemonium_doloris"
+					value: 1
+					id: "5027BABA1AAD3369"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 280, id: "6B8C8213E233E59A" }
+				{
+					type: "item"
+					item: { id: "neovitae:tabula_robur", count: 1 }
+					count: 4
+					id: "1A21087FE4B31B30"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 20
+					id: "7F40564E617A673D"
+				}
+			]
+			dependencies: [ "2279EA120CAA4CAB" ]
+		}
+	]
+}

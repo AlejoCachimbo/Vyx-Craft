@@ -351,7 +351,7 @@ ServerEvents.recipes(function (event) {
   event.custom({
     type: 'create:compacting',
     ingredients: [
-      { type: 'neoforge:single', fluid: 'neovitae:essentia_vitae_source', amount: 500 },
+      { type: 'neoforge:single', fluid: 'neovitae:essentia_vitae_source', amount: 1000 }, // 500 mB each, the same as going back
       { item: 'minecraft:sugar' },
     ],
     results: [
@@ -541,18 +541,7 @@ ServerEvents.recipes(function (event) {
     T: 'neovitae:tabula_rasa',
   }).id('vyx:gi_dark_impregnated_diamond')
 
-  // 42. Deterministic Corail Tombstone Book of Soulbound (Tombstone + F&A + Dark T2)
-  event.shaped('tombstone:book_of_soulbound', [
-    ' A ',
-    'IBE',
-    ' D ',
-  ], {
-    A: 'forbidden_arcanus:aureal_bottle',
-    I: 'tombstone:impregnated_diamond',
-    B: 'minecraft:book',
-    E: 'tombstone:essence_of_undeath',
-    D: '#vyx:dark_t2',
-  }).id('vyx:gi_dark_book_of_soulbound')
+  // 42. The Book of Soulbound needs the Necrotic Core Keystone: see vyx_new_integrations.js.
 
   // =========================================================================
   // PILLAR 4: RPG, FORGING, DRAGONS & RELICS INTEGRATIONS (11 Recipes)

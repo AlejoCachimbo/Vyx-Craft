@@ -1,0 +1,19 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "minecraft:iron_ingot"
+    },
+    {
+      "type": "neoforge:single",
+      "amount": 250,
+      "fluid": "vampirism:blood"
+    }
+  ],
+  "results": [
+    {
+      "id": "vampirism:blood_infused_iron_ingot",
+      "count": 1
+    }
+  ]
+}

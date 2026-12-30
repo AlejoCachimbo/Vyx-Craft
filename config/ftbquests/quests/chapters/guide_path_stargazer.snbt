@@ -1,0 +1,719 @@
+{
+	id: "23245D31FD2820A1"
+	filename: "guide_path_stargazer"
+	group: "36AB245B206727E2"
+	icon: { id: "vyx:emblem_stargazer" }
+	autofocus_id: "25B92FD9E7B99752"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 18
+	quest_links: [
+		{
+			id: "33FEE635DFE56F65"
+			linked_quest: "27A888C397DF9193"
+			x: -3.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "72BB7C9631657AD0"
+			linked_quest: "7834EB88F459CDF5"
+			x: 0.0d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "5864378A243A55BD"
+			linked_quest: "7FD7C7DB3F9650F8"
+			x: 2.5d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "4B56CF7E1CF07853"
+			linked_quest: "6D701373AE28C265"
+			x: 2.5d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "1DBEA48BD0F7429A"
+			linked_quest: "449D599DEF92722E"
+			x: 7.5d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "17D675F5C5A52C01"
+			linked_quest: "12C21C713D958CED"
+			x: 10.0d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "517FCAF0E833084E"
+			linked_quest: "22E6E82E534CE37D"
+			x: 12.5d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "23BBA53664C31A30"
+			linked_quest: "770D54490F8EC77A"
+			x: 7.5d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "7775F19961C633E9"
+			linked_quest: "1B08B8F7FFD04B90"
+			x: 10.0d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "78429D09BBECC64B"
+			linked_quest: "1D4FE13A531540AF"
+			x: 0.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "642202B121DFAEDB"
+			linked_quest: "2D76F9FEC5A63EE6"
+			x: 2.5d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "25B92FD9E7B99752"
+			icon: { id: "astralsorcery:tome" }
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "astralsorcery:tome", count: 1 }
+					count: 1
+					id: "3E3072C9AEDB7DB7"
+				}
+				{
+					type: "item"
+					item: { id: "astralsorcery:wand", count: 1 }
+					count: 1
+					id: "1027552D458C8149"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 45, id: "157658559778EFE7" }
+				{
+					type: "item"
+					item: { id: "astralsorcery:aquamarine", count: 1 }
+					count: 6
+					id: "11218A358F9F2913"
+				}
+				{
+					type: "item"
+					item: { id: "astralsorcery:marble_raw", count: 1 }
+					count: 16
+					id: "21EB226A15208D99"
+				}
+			]
+			dependencies: [ "27A888C397DF9193" ]
+		}
+		{
+			id: "1E54709826B69A32"
+			icon: { id: "astralsorcery:altar_illumination" }
+			x: 2.5d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "astralsorcery:altar_illumination", count: 1 }
+					count: 1
+					id: "18CB2893B0C7B302"
+				}
+				{
+					type: "item"
+					item: { id: "astralsorcery:rock_crystal", count: 1 }
+					count: 1
+					id: "60F2A8E5FB2D31F7"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 80, id: "2BB0EA769551683E" }
+				{
+					type: "item"
+					item: { id: "astralsorcery:marble_runed", count: 1 }
+					count: 8
+					id: "46035323F75CEAC0"
+				}
+				{
+					type: "item"
+					item: { id: "astralsorcery:illumination_powder", count: 1 }
+					count: 8
+					id: "4E10A104A0CFD02A"
+				}
+			]
+			dependencies: [ "25B92FD9E7B99752" ]
+		}
+		{
+			id: "1AFE485E9CAAFFA8"
+			icon: { id: "astralsorcery:lightwell" }
+			x: 5.0d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "astralsorcery:lightwell", count: 1 }
+					count: 1
+					id: "16110C0DABCD2E8A"
+				}
+				{
+					type: "item"
+					item: { id: "ae2:fluix_crystal", count: 1 }
+					count: 4
+					id: "5D3E96A8136A265E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 120, id: "5E3BA096BEC35A65" }
+				{
+					type: "item"
+					item: { id: "astralsorcery:aquamarine", count: 1 }
+					count: 8
+					id: "225DFA7A86AB9075"
+				}
+				{
+					type: "item"
+					item: { id: "astralsorcery:liquid_starlight_bucket", count: 1 }
+					count: 1
+					id: "4ABACA59552ED856"
+				}
+			]
+			dependencies: [ "1E54709826B69A32" ]
+		}
+		{
+			id: "15C1019CAF5CAD9C"
+			icon: { id: "eternal_starlight:orb_of_prophecy" }
+			x: 5.0d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "eternal_starlight:seeking_eye", count: 1 }
+					count: 1
+					id: "6E1C6E21867291B8"
+				}
+				{
+					type: "item"
+					item: { id: "eternal_starlight:orb_of_prophecy", count: 1 }
+					count: 1
+					id: "45F6B6EA487614BF"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 150, id: "3281D7666D9113C2" }
+				{
+					type: "item"
+					item: { id: "eternal_starlight:cooked_aurora_deer_steak", count: 1 }
+					count: 8
+					id: "2991A9E8C357286F"
+				}
+				{
+					type: "item"
+					item: { id: "eternal_starlight:lunar_berries", count: 1 }
+					count: 12
+					id: "3F4A1772D173314E"
+				}
+			]
+			dependencies: [ "1E54709826B69A32" ]
+		}
+		{
+			id: "71EAB1D38682BBCC"
+			icon: { id: "irons_spellbooks:ice_rune" }
+			x: 5.0d
+			y: -5.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:ice_rune", count: 1 }
+					count: 2
+					id: "11067B7C583E4AAD"
+				}
+				{
+					type: "item"
+					item: { id: "eternal_starlight:thermal_springstone", count: 1 }
+					count: 2
+					id: "5AB1DA3D6FD96874"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 185, id: "6FE419AEBFD5E032" }
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:blank_rune", count: 1 }
+					count: 2
+					id: "24DE01AF0759C85B"
+				}
+				{
+					type: "item"
+					item: { id: "eternal_starlight:amaramber_ingot", count: 1 }
+					count: 4
+					id: "73580290AC83F693"
+				}
+			]
+			dependencies: [ "15C1019CAF5CAD9C" ]
+		}
+		{
+			id: "38516CD5E3F690CB"
+			icon: { id: "eternal_starlight:aethersent_ingot" }
+			x: 7.5d
+			y: -2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "eternal_starlight:aethersent_ingot", count: 1 }
+					count: 2
+					id: "2C0EB1F66377C10E"
+				}
+				{
+					type: "item"
+					item: { id: "astralsorcery:stardust", count: 1 }
+					count: 2
+					id: "73FD46AD1B00152A"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 195, id: "26BEBEA2F86BEDFD" }
+				{
+					type: "item"
+					item: { id: "eternal_starlight:aethersent_ingot", count: 1 }
+					count: 2
+					id: "6264E7ABF0DB6894"
+				}
+				{
+					type: "item"
+					item: { id: "astralsorcery:stardust", count: 1 }
+					count: 4
+					id: "3FE26833DB1A5759"
+				}
+			]
+			dependencies: [ "15C1019CAF5CAD9C" ]
+		}
+		{
+			id: "121E9E857AF304C0"
+			icon: { id: "astralsorcery:attunement_altar" }
+			x: 7.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "astralsorcery:altar_resonance", count: 1 }
+					count: 1
+					id: "73FD0B7B3669E044"
+				}
+				{
+					type: "item"
+					item: { id: "astralsorcery:attunement_altar", count: 1 }
+					count: 1
+					id: "65B444FAEA337B46"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 185, id: "6DF5B1A1F996CD3B" }
+				{
+					type: "item"
+					item: { id: "astralsorcery:constellation_paper", count: 1 }
+					count: 1
+					id: "142B5AF47E4614BF"
+				}
+				{
+					type: "item"
+					item: { id: "astralsorcery:focus_relay", count: 1 }
+					count: 4
+					id: "39223973AD269FD2"
+				}
+			]
+			dependencies: [ "1AFE485E9CAAFFA8" ]
+		}
+		{
+			id: "28A938211D2368CA"
+			icon: { id: "appliedas:starlight_p2p_tunnel" }
+			x: 7.5d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "appliedas:astral_processor", count: 1 }
+					count: 1
+					id: "12DF11858FD1FFCD"
+				}
+				{
+					type: "item"
+					item: { id: "ae2:me_p2p_tunnel", count: 1 }
+					count: 1
+					id: "1BD953F7B3C8BE29"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 215, id: "1948BB7D290CC861" }
+				{
+					type: "item"
+					item: { id: "appliedas:starlight_p2p_tunnel", count: 1 }
+					count: 1
+					id: "54D03A008FC695AB"
+				}
+				{
+					type: "item"
+					item: { id: "ae2:fluix_smart_cable", count: 1 }
+					count: 8
+					id: "248F57A83FB64040"
+				}
+			]
+			dependencies: [ "121E9E857AF304C0" ]
+		}
+		{
+			id: "2986BDA80EB6D9F9"
+			icon: { id: "astralsorcery:starmetal_ingot" }
+			x: 10.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "astralsorcery:starmetal_ingot", count: 1 }
+					count: 2
+					id: "7D06776E655FD650"
+				}
+				{
+					type: "item"
+					item: { id: "astralsorcery:infuser", count: 1 }
+					count: 1
+					id: "140FE8C10FCE3234"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 255, id: "1476E1D574A9F976" }
+				{
+					type: "item"
+					item: { id: "astralsorcery:celestial_crystal", count: 1 }
+					count: 1
+					id: "496469180BF7952A"
+				}
+				{
+					type: "item"
+					item: { id: "astralsorcery:lumen_crystal", count: 1 }
+					count: 2
+					id: "5BE514F88EAE2DD7"
+				}
+			]
+			dependencies: [ "121E9E857AF304C0", "38516CD5E3F690CB" ]
+		}
+		{
+			id: "6283F8B1F9F94141"
+			icon: { id: "stellaris:solar_panel" }
+			x: 10.0d
+			y: -2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "stellaris:solar_panel", count: 1 }
+					count: 1
+					id: "768DFCA3A031CC3E"
+				}
+				{
+					type: "item"
+					item: { id: "ad_astra:oxygen_sensor", count: 1 }
+					count: 1
+					id: "62AC6BCF8E1D42C0"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 285, id: "531325800D9F19A8" }
+				{
+					type: "item"
+					item: { id: "astralsorcery:starmetal_ingot", count: 1 }
+					count: 4
+					id: "26218ACC22A6BB85"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:steel_ingot", count: 1 }
+					count: 4
+					id: "7D092B070554C3D4"
+				}
+			]
+			dependencies: [ "2986BDA80EB6D9F9", "71EAB1D38682BBCC" ]
+		}
+		{
+			id: "5BC891D1599CA6AF"
+			icon: { id: "enderscape:magnia_attractor" }
+			x: 12.5d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "enderscape:nebulite", count: 1 }
+					count: 2
+					id: "3D5D68F23BEC7A33"
+				}
+				{
+					type: "item"
+					item: { id: "enderscape:magnia_attractor", count: 1 }
+					count: 1
+					id: "27F25E921FC926CD"
+				}
+				{
+					type: "item"
+					item: { id: "astralsorcery:lens", count: 1 }
+					count: 1
+					id: "6C9D97DA3038BB88"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 270, id: "113E46B6966FE18F" }
+				{
+					type: "item"
+					item: { id: "enderscape:shadoline_ingot", count: 1 }
+					count: 4
+					id: "2CF8CF1ED78E1DF5"
+				}
+				{
+					type: "item"
+					item: { id: "astralsorcery:glass_lens", count: 1 }
+					count: 2
+					id: "6FE0F4D308990B0A"
+				}
+			]
+			dependencies: [ "2986BDA80EB6D9F9" ]
+		}
+		{
+			id: "5171DA50AAFD979F"
+			icon: { id: "appliedas:me_starlight_infuser" }
+			x: 10.0d
+			y: 2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "appliedas:lumen_cell_housing", count: 1 }
+					count: 1
+					id: "6417F13A918BEEF9"
+				}
+				{
+					type: "item"
+					item: { id: "appliedas:me_starlight_infuser", count: 1 }
+					count: 1
+					id: "474CD77C387EDC5F"
+				}
+				{
+					type: "item"
+					item: { id: "ae2:pattern_provider", count: 1 }
+					count: 1
+					id: "22DC45C3A9AD1269"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 300, id: "282AEDFBFA46F6BE" }
+				{
+					type: "item"
+					item: { id: "appliedas:starlight_acceleration_card", count: 1 }
+					count: 2
+					id: "6DF1BDB80F33BE2F"
+				}
+				{
+					type: "item"
+					item: { id: "appliedas:altar_automation_interface", count: 1 }
+					count: 1
+					id: "71DAAA39DEDEBAAA"
+				}
+			]
+			dependencies: [ "28A938211D2368CA", "2986BDA80EB6D9F9" ]
+		}
+		{
+			id: "7056FC111EFC04CD"
+			icon: { id: "vyx:keystone_celestial" }
+			x: 12.5d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:keystone_celestial", count: 1 }
+					count: 1
+					id: "38D88E96ECCA18FD"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 355, id: "46EDC72CC1411CD2" }
+				{
+					type: "item"
+					item: { id: "astralsorcery:starmetal_ingot", count: 1 }
+					count: 4
+					id: "23C83A1B71F0278F"
+				}
+				{
+					type: "item"
+					item: { id: "ae2:fluix_pearl", count: 1 }
+					count: 2
+					id: "75A9856912800D99"
+				}
+			]
+			dependencies: [ "2986BDA80EB6D9F9", "5171DA50AAFD979F", "6283F8B1F9F94141" ]
+		}
+		{
+			id: "12A3E8F4C395C55B"
+			icon: { id: "vyx:emblem_stargazer" }
+			x: 15.0d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "astralsorcery:altar_radiance", count: 1 }
+					count: 1
+					id: "22D17CBCFFE89FF3"
+				}
+				{
+					type: "item"
+					item: { id: "eternal_starlight:unrealium_ingot", count: 1 }
+					count: 1
+					id: "3A75C553800B7693"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 480, id: "3CFB52A20D51D597" }
+				{
+					type: "item"
+					item: { id: "vyx:emblem_stargazer", count: 1 }
+					count: 1
+					id: "68B24CFC2E7B6255"
+				}
+				{
+					type: "item"
+					item: { id: "astralsorcery:celestial_gateway", count: 1 }
+					count: 1
+					id: "54448CC78330535E"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 32
+					id: "4092AE195C072F59"
+				}
+			]
+			dependencies: [ "7056FC111EFC04CD", "5BC891D1599CA6AF" ]
+		}
+		{
+			id: "24E548D2AC143BA4"
+			icon: { id: "eternal_starlight:seeking_eye" }
+			x: 5.0d
+			y: -7.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "dimension"
+					dimension: "eternal_starlight:starlight"
+					id: "677D9F63347C57C9"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 180, id: "27DB4FB48F05EB73" }
+				{
+					type: "item"
+					item: { id: "astralsorcery:stardust", count: 1 }
+					count: 4
+					id: "4A350D7983F3EF6B"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 12
+					id: "20CED9CF349406B2"
+				}
+			]
+			dependencies: [ "15C1019CAF5CAD9C" ]
+		}
+		{
+			id: "73080A89955265B1"
+			icon: { id: "enderscape:nebulite" }
+			x: 15.0d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "dimension"
+					dimension: "minecraft:the_end"
+					id: "6BA3F08E382FB30D"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 260, id: "1233C134E3A67E81" }
+				{
+					type: "item"
+					item: { id: "astralsorcery:stardust", count: 1 }
+					count: 6
+					id: "481EA22CE5FB2744"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:ender_pearl", count: 1 }
+					count: 8
+					id: "7E4700CA7A8F11C7"
+				}
+			]
+			dependencies: [ "2986BDA80EB6D9F9" ]
+		}
+	]
+}

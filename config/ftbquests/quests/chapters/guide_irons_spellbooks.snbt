@@ -6,13 +6,139 @@
 	autofocus_id: "6F2B14F2E4CCEE1D"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 17
+	order_index: 83
 	quest_links: [
 		{
 			id: "734C7586D1399727"
 			linked_quest: "27A888C397DF9193"
 			x: -3.0d
 			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2CEDF85DEC58FC3B"
+			linked_quest: "6D701373AE28C265"
+			x: 0.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "6E79B92CD72CB177"
+			linked_quest: "19A7EBB03194906A"
+			x: 2.5d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "4435ED52783D96DD"
+			linked_quest: "17E9C0E9EA682562"
+			x: 5.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "6B327901F2795F8A"
+			linked_quest: "736749CF1F00C74F"
+			x: 7.5d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "1D127B47AED1E9C4"
+			linked_quest: "1D4FE13A531540AF"
+			x: 10.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "30FAB430BFCA64A9"
+			linked_quest: "5410EB0FB2BD9B0D"
+			x: 12.5d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "789C6FD7AFE19E5C"
+			linked_quest: "5737F2D6244ADF11"
+			x: 15.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "681A6A2BFB42B248"
+			linked_quest: "1B3F677DCE7C2931"
+			x: 17.5d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "385C3471BA55462B"
+			linked_quest: "29608B835C45634B"
+			x: 0.0d
+			y: 10.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2F37C894553FE934"
+			linked_quest: "3F9D82B68D9C1A45"
+			x: 2.5d
+			y: 10.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2C9B158B90683A56"
+			linked_quest: "1D38BE73B57A8374"
+			x: 5.0d
+			y: 10.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "7942A0BA2C149195"
+			linked_quest: "257AB164D8AAF98E"
+			x: 7.5d
+			y: 10.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2B44B1230A45D81F"
+			linked_quest: "5DE3B5885240606D"
+			x: 10.0d
+			y: 10.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "13EC660D034155E2"
+			linked_quest: "5DFAED126FE382A5"
+			x: 12.5d
+			y: 10.5d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -1203,12 +1329,6 @@
 					item: { id: "irons_spellbooks:legendary_ink", count: 1 }
 					count: 2
 					id: "3D1826B1ECDF6D7B"
-				}
-				{
-					type: "item"
-					item: { id: "irons_spellbooks:eldritch_manuscript", count: 1 }
-					count: 1
-					id: "6846811459FA52CD"
 				}
 			]
 			dependencies: [ "18B8AD29388A8C22" ]

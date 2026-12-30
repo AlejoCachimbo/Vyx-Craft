@@ -1,0 +1,660 @@
+{
+	id: "2BE0760800C3B110"
+	filename: "guide_path_enchanter"
+	group: "36AB245B206727E2"
+	icon: { id: "vyx:emblem_enchanter" }
+	autofocus_id: "23B16F6B65460E9D"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 20
+	quest_links: [
+		{
+			id: "2AA76FBF2BE28AEF"
+			linked_quest: "27A888C397DF9193"
+			x: -3.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "1ABBCE84F0038E90"
+			linked_quest: "66CD37AB98B37359"
+			x: 0.0d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "7A61D6F26C982065"
+			linked_quest: "6D63CDF485605735"
+			x: 0.0d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2137925E6A2BFFF0"
+			linked_quest: "6D701373AE28C265"
+			x: 2.5d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "3C582B165F6D04DC"
+			linked_quest: "36917625F891BE48"
+			x: 7.5d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "1CDF2B3254EF4B37"
+			linked_quest: "1F580C2320966BCF"
+			x: 7.5d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "3DAEACCC53BF5E59"
+			linked_quest: "5DFAED126FE382A5"
+			x: 0.0d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "233E8B5303941320"
+			linked_quest: "75799F8404A6F783"
+			x: 2.5d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2E7AD98DB9F358C4"
+			linked_quest: "3F60F506D2BDB542"
+			x: 5.0d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2DE9460A1A0BCB6F"
+			linked_quest: "5FCC8F22D7281B8A"
+			x: 7.5d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "135BEFB369796C7F"
+			linked_quest: "3D84FC6CD143AA40"
+			x: 0.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "23B16F6B65460E9D"
+			icon: { id: "apothic_enchanting:apothic_enchanting_table" }
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apothic_enchanting:apothic_enchanting_table", count: 1 }
+					count: 1
+					id: "3D8F84FBA2E085C3"
+				}
+				{
+					type: "item"
+					item: { id: "apothic_enchanting:hellshelf", count: 1 }
+					count: 2
+					id: "7A29C5D78E09484C"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 50, id: "1DC53BE7774DAC88" }
+				{
+					type: "item"
+					item: { id: "minecraft:lapis_lazuli", count: 1 }
+					count: 24
+					id: "489EF2364763BFF6"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:book", count: 1 }
+					count: 8
+					id: "155F30D7A44BBFFF"
+				}
+			]
+			dependencies: [ "27A888C397DF9193" ]
+		}
+		{
+			id: "3D945DD4A1ECD31B"
+			icon: { id: "apotheosis:salvaging_table" }
+			x: 2.5d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apotheosis:salvaging_table", count: 1 }
+					count: 1
+					id: "4D2D2B6CCBBF4DD1"
+				}
+				{
+					type: "item"
+					item: { id: "silentgear:crimson_iron_ingot", count: 1 }
+					count: 2
+					id: "5B9DBB0C4FCADF10"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 85, id: "10492B60F26179EC" }
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_dust", count: 1 }
+					count: 8
+					id: "4778F66BCEC7730F"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:sigil_of_socketing", count: 1 }
+					count: 1
+					id: "4AEF85D12B4A873C"
+				}
+			]
+			dependencies: [ "23B16F6B65460E9D" ]
+		}
+		{
+			id: "707F85A4D1E203E4"
+			icon: { id: "enderio:enchanter" }
+			x: 2.5d
+			y: -2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "enderio:enchanter", count: 1 }
+					count: 1
+					id: "399F2F0516A40EE1"
+				}
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:arcane_ingot", count: 1 }
+					count: 2
+					id: "140616B3BEA17341"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 125, id: "6C595DD55C5CBBA3" }
+				{
+					type: "item"
+					item: { id: "minecraft:writable_book", count: 1 }
+					count: 4
+					id: "376DCB75EF1C0E3D"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:lapis_lazuli", count: 1 }
+					count: 16
+					id: "26F1929BBAD5B77D"
+				}
+			]
+			dependencies: [ "23B16F6B65460E9D" ]
+		}
+		{
+			id: "6C1D355EAF42E3CB"
+			icon: { id: "tombstone:book_of_disenchantment" }
+			x: 5.0d
+			y: -5.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "tombstone:book_of_disenchantment", count: 1 }
+					count: 1
+					id: "2504EFCD24E1F6BC"
+				}
+				{
+					type: "item"
+					item: { id: "evilcraft:purifier", count: 1 }
+					count: 1
+					id: "489C4B1511CDCF6C"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 170, id: "6E43361297BB7F12" }
+				{
+					type: "item"
+					item: { id: "tombstone:book_of_repairing", count: 1 }
+					count: 1
+					id: "1490FF36595B3361"
+				}
+				{
+					type: "item"
+					item: { id: "evilcraft:blook", count: 1 }
+					count: 2
+					id: "6490FCAFD36CAAF3"
+				}
+			]
+			dependencies: [ "707F85A4D1E203E4", "3D945DD4A1ECD31B" ]
+		}
+		{
+			id: "7AAC11C91614835D"
+			icon: { id: "apothic_enchanting:library" }
+			x: 5.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apothic_enchanting:library", count: 1 }
+					count: 1
+					id: "184CDC9F79C2A397"
+				}
+				{
+					type: "item"
+					item: { id: "apothic_enchanting:endshelf", count: 1 }
+					count: 2
+					id: "36070F49B2398C42"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 135, id: "5E9B1AB0E2A474BC" }
+				{
+					type: "item"
+					item: { id: "apothic_enchanting:scrap_tome", count: 1 }
+					count: 2
+					id: "312806C6E3585A92"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 16
+					id: "208E5946DD027BA2"
+				}
+			]
+			dependencies: [ "3D945DD4A1ECD31B" ]
+		}
+		{
+			id: "5390CAD2065AE627"
+			icon: { id: "create_enchantment_industry:experience_hatch" }
+			x: 2.5d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create_enchantment_industry:experience_hatch", count: 1 }
+					count: 1
+					id: "4C7FE9E27875B37B"
+				}
+				{
+					type: "item"
+					item: { id: "create:fluid_tank", count: 1 }
+					count: 2
+					id: "736175DD3D540CDB"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 110, id: "35CBBD1A5C97944B" }
+				{
+					type: "item"
+					item: { id: "create_enchantment_industry:mechanical_grindstone", count: 1 }
+					count: 1
+					id: "371233ACCA13937D"
+				}
+				{
+					type: "item"
+					item: { id: "create:fluid_pipe", count: 1 }
+					count: 8
+					id: "675039F36800455E"
+				}
+			]
+			dependencies: [ "23B16F6B65460E9D" ]
+		}
+		{
+			id: "512E2CA24358BFBA"
+			icon: { id: "create_enchantment_industry:blaze_enchanter" }
+			x: 5.0d
+			y: 2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create_enchantment_industry:blaze_enchanter", count: 1 }
+					count: 1
+					id: "5FCC41C9014853B0"
+				}
+				{
+					type: "item"
+					item: { id: "create_enchantment_industry:blaze_forger", count: 1 }
+					count: 1
+					id: "2EB1428E415A84BE"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 165, id: "60F60F5716313D8B" }
+				{
+					type: "item"
+					item: { id: "create_enchantment_industry:enchanting_template", count: 1 }
+					count: 2
+					id: "4A6B87393827B979"
+				}
+				{
+					type: "item"
+					item: { id: "create_enchantment_industry:experience_bucket", count: 1 }
+					count: 1
+					id: "1517D3948AA18AF0"
+				}
+			]
+			dependencies: [ "5390CAD2065AE627" ]
+		}
+		{
+			id: "44B7B1ED449EAAAC"
+			icon: { id: "create_enchantment_industry:gem_cutter" }
+			x: 5.0d
+			y: -2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_cutting_table", count: 1 }
+					count: 1
+					id: "3DB52EF75F6847EE"
+				}
+				{
+					type: "item"
+					item: { id: "create_enchantment_industry:gem_cutter", count: 1 }
+					count: 1
+					id: "2FBD293F330C03ED"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 160, id: "6990E9C1941E796F" }
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_fused_slate", count: 1 }
+					count: 4
+					id: "60A6993A92AE759E"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:sigil_of_withdrawal", count: 1 }
+					count: 2
+					id: "435C836338950667"
+				}
+			]
+			dependencies: [ "3D945DD4A1ECD31B" ]
+		}
+		{
+			id: "43B125919684C43C"
+			icon: { id: "create_enchantment_industry:printer" }
+			x: 7.5d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create_enchantment_industry:printer", count: 1 }
+					count: 1
+					id: "314DE9C9F4E9B79A"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_fused_slate", count: 1 }
+					count: 2
+					id: "18ECD4722ACCC7A0"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 225, id: "6F1ADAACEB840742" }
+				{
+					type: "item"
+					item: {
+						id: "create_enchantment_industry:super_enchanting_template"
+						count: 1
+					}
+					count: 1
+					id: "5D04B6D870D2185F"
+				}
+				{
+					type: "item"
+					item: {
+						id: "create_enchantment_industry:super_experience_nugget"
+						count: 1
+					}
+					count: 4
+					id: "5F422E46B8BBF403"
+				}
+			]
+			dependencies: [ "512E2CA24358BFBA", "7AAC11C91614835D" ]
+		}
+		{
+			id: "2A7ED448133F6EF0"
+			icon: { id: "apotheosis:reforging_table" }
+			x: 7.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apotheosis:reforging_table", count: 1 }
+					count: 1
+					id: "67FD5BE62C899A85"
+				}
+				{
+					type: "item"
+					item: { id: "silentgear:blaze_gold_ingot", count: 1 }
+					count: 3
+					id: "232E39B5390577B7"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 220, id: "2635ADFAAA32813B" }
+				{
+					type: "item"
+					item: { id: "apotheosis:sigil_of_rebirth", count: 1 }
+					count: 2
+					id: "27DA77F932B10084"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:sigil_of_socketing", count: 1 }
+					count: 2
+					id: "3D85F8DAFCFC85D6"
+				}
+			]
+			dependencies: [ "7AAC11C91614835D", "44B7B1ED449EAAAC" ]
+		}
+		{
+			id: "50DEF9B36741AB9C"
+			icon: { id: "apothic_enchanting:ender_library" }
+			x: 10.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apothic_enchanting:ender_library", count: 1 }
+					count: 1
+					id: "284FA65C80749836"
+				}
+				{
+					type: "item"
+					item: { id: "apothic_enchanting:draconic_endshelf", count: 1 }
+					count: 1
+					id: "3E061903D140A389"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 295, id: "2F0C1BC1877D0660" }
+				{
+					type: "item"
+					item: { id: "apothic_enchanting:extraction_tome", count: 1 }
+					count: 2
+					id: "2DF73CE5228B37D8"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 24
+					id: "688E6C36E33CB0DE"
+				}
+			]
+			dependencies: [ "2A7ED448133F6EF0" ]
+		}
+		{
+			id: "7E9D6AE180DC7ED8"
+			icon: { id: "l2complements:totemic_gold_ingot" }
+			x: 10.0d
+			y: -2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "l2complements:totemic_gold_ingot", count: 1 }
+					count: 2
+					id: "562460084FB6A6F6"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:sigil_of_socketing", count: 1 }
+					count: 2
+					id: "352717A1279A9E13"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 280, id: "412578B8BA72E714" }
+				{
+					type: "item"
+					item: { id: "l2complements:totemic_gold_ingot", count: 1 }
+					count: 2
+					id: "6DDBD53C5BD4F092"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_dust", count: 1 }
+					count: 8
+					id: "3A90176A0757A385"
+				}
+			]
+			dependencies: [ "2A7ED448133F6EF0", "6C1D355EAF42E3CB" ]
+		}
+		{
+			id: "1C31EEE19F3B7EAE"
+			icon: { id: "create_enchantment_industry:affix_augmentor" }
+			x: 10.0d
+			y: 2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apotheosis:augmenting_table", count: 1 }
+					count: 1
+					id: "711F5C4236751B4F"
+				}
+				{
+					type: "item"
+					item: { id: "create_enchantment_industry:affix_augmentor", count: 1 }
+					count: 1
+					id: "153932448E66CFB0"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 340, id: "3E8C43C4550E0145" }
+				{
+					type: "item"
+					item: { id: "apotheosis:sigil_of_enhancement", count: 1 }
+					count: 2
+					id: "61D484B9EACAC562"
+				}
+				{
+					type: "item"
+					item: {
+						id: "create_enchantment_industry:apotheotic_affix_template"
+						count: 1
+					}
+					count: 1
+					id: "7DCE8A7383160CA3"
+				}
+			]
+			dependencies: [ "2A7ED448133F6EF0", "43B125919684C43C" ]
+		}
+		{
+			id: "57DAD35245C5D018"
+			icon: { id: "vyx:emblem_enchanter" }
+			x: 12.5d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apotheosis:godforged_pearl", count: 1 }
+					count: 1
+					id: "3C23257BA76BFBE4"
+				}
+				{
+					type: "item"
+					item: { id: "l2complements:eternium_ingot", count: 1 }
+					count: 1
+					id: "6C85882F448CB780"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 480, id: "3CF1F713EC094B8E" }
+				{
+					type: "item"
+					item: { id: "vyx:emblem_enchanter", count: 1 }
+					count: 1
+					id: "2AD9D0DD4D3DE461"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:sigil_of_supremacy", count: 1 }
+					count: 1
+					id: "15FB1911460EA8FB"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 32
+					id: "2A9D2C6A901AA217"
+				}
+			]
+			dependencies: [ "50DEF9B36741AB9C", "1C31EEE19F3B7EAE", "7E9D6AE180DC7ED8" ]
+		}
+	]
+}

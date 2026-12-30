@@ -13,7 +13,7 @@ const VYX_STARTER_UPGRADES = [
 ]
 
 // Organized neatly by 12-column rows inside the 120-slot (10x12) backpack
-// All 17 mod guidebooks are pre-packed inside the Eccentric Tome in slot 1,
+// All mod guidebooks are pre-packed inside the Eccentric Tome in slot 1,
 // leaving Rows 3-10 (96+ slots) completely empty and ready for adventure loot!
 const VYX_STARTER_GOODIES = [
   // Row 1 (Slots 0-11): Questbook, Packed Eccentric Tome (slot 1), Navigation, Waystones & Rations
@@ -41,7 +41,7 @@ const VYX_STARTER_GOODIES = [
   [20, 'minecraft:compass', 1],
 ]
 
-// All 17 mod guidebooks packed directly inside the starter Eccentric Tome (slot 1)
+// All mod guidebooks packed directly inside the starter Eccentric Tome (slot 1)
 const VYX_TOME_BOOKS = [
   'patchouli:guide_book[patchouli:book="apotheosis:apoth_chronicle"]',
   'patchouli:guide_book[patchouli:book="irons_spellbooks:iss_guide_book"]',
@@ -60,6 +60,15 @@ const VYX_TOME_BOOKS = [
   'draconicevolution:info_tablet',
   'silentgear:guide_book',
   'silentgear:material_book',
+  'immersiveengineering:manual',
+  'patchouli:guide_book[patchouli:book="pneumaticcraft:book"]',
+  'patchouli:guide_book[patchouli:book="enderio:guide"]',
+  'patchouli:guide_book[patchouli:book="goety:black_book"]',
+  'patchouli:guide_book[patchouli:book="ad_astra:astrodux"]',
+  'patchouli:guide_book[patchouli:book="divinerpg:divine"]',
+  'astralsorcery:tome',
+  'hexerei:book_of_shadows',
+  'hexalia:verdant_grimoire',
 ]
 
 // Loose starter books auto-granted by mods on first join are already inside the Sovereign Pack.
@@ -82,6 +91,10 @@ const VYX_DUPLICATE_STARTER_IDS = {
   'silentgear:blueprint_package': true,
   'fieldguide:field_guide': true,
   'neovitae:guide_book': true,
+  'immersiveengineering:manual': true,
+  'astralsorcery:tome': true,
+  'hexerei:book_of_shadows': true,
+  'hexalia:verdant_grimoire': true,
 }
 
 function vyxSafeItemOf(spec, count) {
@@ -213,7 +226,14 @@ function vyxGrantSovereignPack(player, server) {
     player.tell(
       Text.of('✦ You received the ').gray()
         .append(Text.of('Vyx-Craft Sovereign Pack').gold().bold())
-        .append(Text.of('! Open it for 120 slots (4x stack), all mod guides, compasses, Waystones & starter supplies.').gray())
+        .append(Text.of('! It holds all mod guides, compasses, Waystones and starter supplies.').gray())
+    )
+    // The four keys every new player needs, once.
+    player.tell(
+      Text.of('B').gold().append(Text.of(' backpack · ').gray())
+        .append(Text.of('J').gold()).append(Text.of(' quests · ').gray())
+        .append(Text.of('Shift+J').gold()).append(Text.of(' team · ').gray())
+        .append(Text.of('Ctrl+J').gold()).append(Text.of(' claim land').gray())
     )
 
     // One final sweep 20 ticks later in case any mod grants a delayed advancement book

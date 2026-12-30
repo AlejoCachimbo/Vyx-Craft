@@ -169,7 +169,7 @@ TREES = [
                 "shape": "square",
                 "desc": [
                     "Mine Bort Ore deep in Deepslate layers and craft the Recrystallizer — the gemstone counterpart to the Alloy Forge. Feed multiple graded and starlight-charged gems (Diamond, Emerald, Bort, Amethyst, Quartz) to synthesize Hybrid Gems.",
-                    "Hybrid Gems inherit combined traits and boosted synergy scores, making them extraordinary inputs for Silent Gear Tip Upgrades, Curio Ring/Bracelet settings, and specialized Coatings.",
+                    "Hybrid Gems inherit combined traits and boosted synergy scores, making them extraordinary inputs for Silent Gear Tip Upgrades, Accessories Ring/Bracelet settings, and specialized Coatings.",
                 ],
             },
             {
@@ -186,7 +186,7 @@ TREES = [
                 "shape": "octagon",
                 "size": 1.3,
                 "desc": [
-                    "Bring every discipline of Master Forging together on a single legendary piece: assemble MAX-graded, Starlight Tier 3-charged alloy heads, rods, bindings, grips, and hybrid-gem tips, then coat the finished piece in Starlight-charged Netherite or Tyrian Steel on a Gear Smithing Table.",
+                    "Bring every discipline of Master Forging together on a single legendary piece: assemble MAX-graded, Starlight Tier 3-charged alloy heads, rods, bindings, grips, and hybrid-gem tips, then coat the finished piece in Starlight-charged Netherite or Tyrian Steel on a Smithing Table.",
                     "Finally, pass your coated Silent Gear masterwork through an Apotheosis Reforging Table with a Godforged Pearl, open 3–4 sockets with Sigils of Socketing, and slot Perfect Apothic Gems — forging an unbreakable apex weapon ready for Vyx-Craft's Tier 5 Cataclysm and Cosmic bosses!",
                 ],
             },
@@ -203,12 +203,12 @@ TREES = [
                 "deps": ["mf_blueprint_package"],
                 "item": "silentgear:blueprint_book silentgear:sword_blueprint silentgear:pickaxe_blueprint",
                 "icon": "silentgear:blueprint_book",
-                "reward": "silentgear:material_book silentgear:blueprint_paper*16",
+                "reward": "silentgear:template_board*8 silentgear:blueprint_paper*16",
                 "xp": 45,
                 "shape": "square",
                 "desc": [
                     "Craft a Blueprint Book to hold all of your reusable Blueprints in a single inventory slot — scroll with your mouse wheel while sneaking (or open its GUI) to select the active pattern before placing it in a crafting grid.",
-                    "Always prefer Blueprints (crafted from Blueprint Paper) over wooden Template Boards: Templates are consumed on a single craft, whereas Blueprints last forever. Consult the rewarded Material Book anytime to compare material stats and traits.",
+                    "Always prefer Blueprints (crafted from Blueprint Paper) over wooden Template Boards: Templates are consumed on a single craft, whereas Blueprints last forever. Consult the Material Book inside your Sovereign Pack's Eccentric Tome anytime to compare material stats and traits.",
                 ],
             },
             {
@@ -220,7 +220,7 @@ TREES = [
                 "deps": ["mf_blueprint_book"],
                 "item": "silentgear:rod_blueprint silentgear:binding_blueprint",
                 "icon": "silentgear:rod_blueprint",
-                "reward": "silentgear:iron_rod*4 silentgear:fine_silk_cloth*4",
+                "reward": "createaddition:iron_rod*4 silentgear:fine_silk_cloth*4",
                 "xp": 65,
                 "shape": "circle",
                 "desc": [
@@ -247,18 +247,18 @@ TREES = [
             },
             {
                 "id": "mf_gear_smithing",
-                "title": "Gear Smithing Table & Utility Upgrades",
+                "title": "Coatings & Utility Upgrades",
                 "subtitle": "Swap parts, apply coatings, and install specialized tool modules",
                 "x": 7.5,
                 "y": -2.5,
                 "deps": ["mf_grip_tip_upgrades", "mf_alloy_forge"],
-                "item": "silentgear:gear_smithing_table silentgear:coating_smithing_template",
-                "icon": "silentgear:gear_smithing_table",
+                "item": "silentgear:coating_smithing_template silentgear:upgrade_base",
+                "icon": "silentgear:coating_smithing_template",
                 "reward": "silentgear:spoon_upgrade silentgear:wide_plate_upgrade",
                 "xp": 115,
                 "shape": "square",
                 "desc": [
-                    "Craft the Gear Smithing Table to apply Coatings with a Coating Smithing Template and attach specialized Silent Gear upgrades cleanly without losing enchantments or Apothic affixes.",
+                    "Use a Coating Smithing Template at a Smithing Table to apply Coatings. Craft Upgrade Bases to make and attach specialized Silent Gear upgrades cleanly without losing enchantments or Apothic affixes.",
                     "Test the rewarded Spoon Upgrade (lets a Pickaxe dig dirt/gravel like a Shovel) and Wide Plate Upgrade (widens Hammer/Excavator area), or craft a Magnetic Upgrade to pull mined blocks straight into your pack!",
                 ],
             },
@@ -309,7 +309,7 @@ TREES = [
                 "xp": 225,
                 "shape": "diamond",
                 "desc": [
-                    "Upgrade every armor piece with a Lining (Fine Silk Cloth, Fluffy Puff, or Phantom Membrane for extra Magic Armor and mobility traits) and a Coating (Netherite, Azure Electrum, or Tyrian Steel applied at the Gear Smithing Table for lava immunity and a huge stat bump).",
+                    "Upgrade every armor piece with a Lining (Fine Silk Cloth, Fluffy Puff, or Phantom Membrane for extra Magic Armor and mobility traits) and a Coating (Netherite, Azure Electrum, or Tyrian Steel applied at the Smithing Table for lava immunity and a huge stat bump).",
                     "Craft the Elytra Blueprint to build a modular Silent Gear Elytra from Phantom Membranes, Fine Silk, or high-tier alloys — fully repairable in the field via Repair Kits and compatible with armor linings!",
                 ],
             },
@@ -401,7 +401,7 @@ TREES = [
             {
                 "id": "mf_jeweler_curios",
                 "title": "Jeweler's Tools, Rings & Gem Synergy",
-                "subtitle": "Wear trait-bearing Silent Gear Curios that stack with your arsenal",
+                "subtitle": "Wear trait-bearing Silent Gear Accessories that stack with your arsenal",
                 "x": 12.5,
                 "y": -5.0,
                 "deps": ["mf_salvager"],
@@ -411,7 +411,7 @@ TREES = [
                 "xp": 160,
                 "shape": "diamond",
                 "desc": [
-                    "Craft Jeweler's Tools alongside Ring, Bracelet, and Necklace Blueprints to forge Silent Gear Curios. Every piece combines a metallic shank/band with a gemstone setting — and its passive material traits remain active whenever worn in your Curios slots!",
+                    "Craft Jeweler's Tools alongside Ring, Bracelet, and Necklace Blueprints to forge Silent Gear accessories. Every piece combines a metallic shank/band with a gemstone setting — and its passive material traits remain active whenever worn in your Accessories slots!",
                     "Stack passive traits like Bastion (extra armor), Reach, Cure (cleanses poison), Stellar, or Greedy using MAX-graded Hybrid Gems from your Recrystallizer to round out any melee, ranged, or spellblade build.",
                 ],
             },
@@ -977,7 +977,7 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.2,
                 "desc": [
-                    "Forge the pinnacle Mythic reforging catalyst — the Apotheosis Godforged Pearl! In Vyx-Craft, its intertwined recipe unites Stellaris Heavy Metal Ingots, a Tier 4 Boss Trophy/Drop (#vyx:boss_t4), Tier 3 Bruiser alloys (#vyx:bruiser_t3 like Azure Electrum), and a Sigil of Socketing.",
+                    "Forge the pinnacle Mythic reforging catalyst — the Apotheosis Godforged Pearl! In Vyx-Craft, its intertwined recipe unites Desh Ingots, a Tier 4 Boss Trophy/Drop (#vyx:boss_t4), Tier 3 Bruiser alloys (#vyx:bruiser_t3 like Azure Electrum), and a Sigil of Socketing.",
                     "Feed Godforged Pearls into your Reforging Table (or salvage Mythic World Tier drops) to roll maximum-potency Mythic affixes with up to four gem sockets on your endgame arsenal!",
                 ],
             },

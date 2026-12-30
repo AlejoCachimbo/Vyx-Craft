@@ -18,6 +18,8 @@ import tomllib
 import urllib.parse
 import urllib.request
 
+from pack_history import is_seed_once, retired_files
+
 _ORIG_GETADDRINFO = socket.getaddrinfo
 
 
@@ -134,6 +136,7 @@ def main() -> None:
                     "url": f"{RAW_BASE}/{urllib.parse.quote(rel)}",
                     "sha256": s256,
                     "size": size,
+                    **({"once": True} if is_seed_once(rel) else {}),
                 }
             )
 
@@ -196,6 +199,7 @@ def main() -> None:
         "rawBase": RAW_BASE,
         "files": files_out,
         "overrides": overrides,
+        "retired": retired_files(),
     }
     raw_bytes = (json.dumps(body, indent=2) + "\n").encode("utf-8")
     digest = hashlib.sha256(raw_bytes).hexdigest()

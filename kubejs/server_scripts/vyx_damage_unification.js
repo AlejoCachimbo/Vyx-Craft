@@ -23,7 +23,7 @@ function vyxDmgErr(msg, e) {
 }
 
 // Classifies magic/spell damage sources into { system, school } or null if non-magic.
-function vyxClassifyMagicDamage(typeId) {
+function vyxClassifyMagicDamage(typeId, source) {
   if (!typeId) return null
 
   if (typeId.indexOf('ars_nouveau:') === 0) {
@@ -46,6 +46,83 @@ function vyxClassifyMagicDamage(typeId) {
 
   if (typeId.indexOf('cataclysm_spellbooks:') === 0) {
     return { system: 'irons', school: 'soul' }
+  }
+
+  if (typeId.indexOf('goety:') === 0) {
+    if (
+      typeId === 'goety:sword' ||
+      typeId === 'goety:summon' ||
+      typeId === 'goety:dismissed' ||
+      typeId === 'goety:death' ||
+      typeId === 'goety:loot_explode' ||
+      typeId === 'goety:loot_explode_owned'
+    ) {
+      return null
+    }
+    let school = 'arcane'
+    if (
+      typeId === 'goety:fire_breath' ||
+      typeId === 'goety:hellfire' ||
+      typeId === 'goety:indirect_hellfire' ||
+      typeId === 'goety:magic_fire' ||
+      typeId === 'goety:magic_fireball' ||
+      typeId === 'goety:no_owner_magic_fireball' ||
+      typeId === 'goety:boiling'
+    ) {
+      school = 'fire'
+    } else if (
+      typeId === 'goety:frost_breath' ||
+      typeId === 'goety:ice_bouquet' ||
+      typeId === 'goety:ice_spike' ||
+      typeId === 'goety:direct_freeze' ||
+      typeId === 'goety:indirect_freeze'
+    ) {
+      school = 'frost'
+    } else if (
+      typeId === 'goety:shock' ||
+      typeId === 'goety:direct_shock' ||
+      typeId === 'goety:indirect_shock' ||
+      typeId === 'goety:lightning'
+    ) {
+      school = 'lightning'
+    } else if (
+      typeId === 'goety:soul' ||
+      typeId === 'goety:indirect_soul' ||
+      typeId === 'goety:soul_burn' ||
+      typeId === 'goety:soul_leech' ||
+      typeId === 'goety:life_leech' ||
+      typeId === 'goety:phobia' ||
+      typeId === 'goety:doom' ||
+      typeId === 'goety:rot' ||
+      typeId === 'goety:voided' ||
+      typeId === 'goety:choke' ||
+      typeId === 'goety:venom' ||
+      typeId === 'goety:acid' ||
+      typeId === 'goety:swarm' ||
+      typeId === 'goety:rage'
+    ) {
+      school = 'soul'
+    }
+    return { system: 'goety', school: school }
+  }
+
+  if (typeId.indexOf('astralsorcery:') === 0) {
+    return { system: 'astralsorcery', school: 'arcane' }
+  }
+
+  if (typeId.indexOf('hexerei:') === 0) {
+    return { system: 'hexerei', school: 'arcane' }
+  }
+
+  if (typeId.indexOf('vampirism:') === 0) {
+    if (typeId === 'vampirism:holy_water') {
+      return { system: 'vampirism', school: 'arcane' }
+    }
+    return null
+  }
+
+  if (typeId === 'divinerpg:arcana') {
+    return { system: 'divinerpg', school: 'arcane' }
   }
 
   if (typeId.indexOf('malum:') === 0) {
@@ -90,6 +167,10 @@ function vyxClassifyMagicDamage(typeId) {
     typeId === 'indirectmagic' ||
     typeId === 'sonic_boom'
   ) {
+    // Vampirism Dark Blood Projectile action deals minecraft:indirect_magic from vampirism:dark_blood_projectile
+    if (source && source.immediate && String(source.immediate.type) === 'vampirism:dark_blood_projectile') {
+      return { system: 'vampirism', school: 'soul' }
+    }
     return { system: 'generic_magic', school: 'arcane' }
   }
 
@@ -181,7 +262,7 @@ function vyxComputeJewelryBonus(player, school) {
 
 global.vyxCombatHooks.magicBonus = function (target, source, attacker, dmg) {
   let typeId = global.vyxGetDamageTypeId(source)
-  let magic = vyxClassifyMagicDamage(typeId)
+  let magic = vyxClassifyMagicDamage(typeId, source)
   if (!magic) return dmg
 
   let mult = 1.0
@@ -266,12 +347,13 @@ global.vyxCombatHooks.pipeline = function (event) {
 
     // Ascendants reuse ordinary mob types, so they are recognised by their flag, not the registry.
     let isAscendant = target.persistentData.getBoolean('vyx_ascendant')
-    if (isAscendant || (global.VYX_BOSSES && global.VYX_BOSSES[String(target.type)] && !vyxIsPetOrCorpse(target))) {
+    if (isAscendant || (global.vyxGetBossDef(target) && !vyxIsPetOrCorpse(target))) {
       if (hooks.partyLock && !isAscendant) {
         hooks.partyLock(target, source, attacker)
       }
       if (hooks.ascendantShield) dmg = hooks.ascendantShield(target, dmg)
       dmg = global.vyxCapBossHit(target, dmg, attacker, source)
+      // Legacy fallback: old saved mobs with vyx_overflow > 1.0 keep their effective HP.
       let overflow = global.vyxGetEffectiveOverflow(target)
       if (overflow > 1.0) {
         dmg = dmg / overflow

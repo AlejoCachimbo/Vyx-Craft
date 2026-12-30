@@ -409,17 +409,40 @@ function vyxRecordParticipant(boss, player) {
 }
 
 // Teammates who arrive after the summon still count: the party bonus only ever goes up during a fight.
-// It lives in vyx_overflow (damage divisor), so the boss bar percentage does not jump.
+// Scales real max_health while preserving HP ratio so the boss bar percentage does not jump.
+// Legacy Ascendants saved with vyx_overflow > 1.0 keep using their overflow divisor seamlessly.
 function vyxAscPartyMult(playerCount) {
   return 1.0 + Math.min(1.20, Math.max(0, playerCount - 1) * 0.30)
 }
 
 function vyxRaiseAscParty(boss, playerCount) {
   var pd = boss.persistentData
+  var oldParty = Math.max(1.0, Number(pd.getDouble('vyx_asc_party')) || 1.0)
   var mult = vyxAscPartyMult(playerCount)
-  if (mult <= Math.max(1.0, Number(pd.getDouble('vyx_asc_party')) || 1.0) + 0.001) return
+  if (mult <= oldParty + 0.001) return
   pd.putDouble('vyx_asc_party', mult)
-  pd.putDouble('vyx_overflow', Math.max(1.0, Number(pd.getDouble('vyx_asc_base_overflow')) || 1.0) * mult)
+
+  var legacyOv = Number(pd.getDouble('vyx_overflow')) || 1.0
+  var legacyBaseOv = Number(pd.getDouble('vyx_asc_base_overflow')) || 1.0
+  if (legacyOv > 1.001 || legacyBaseOv > 1.001) {
+    pd.putDouble('vyx_overflow', Math.max(1.0, legacyBaseOv) * mult)
+    return
+  }
+
+  var hpAttr = boss.getAttribute('minecraft:generic.max_health')
+  if (hpAttr) {
+    var prevMax = Number(boss.getMaxHealth())
+    var prevHp = Number(boss.getHealth())
+    var hpRatio = prevMax > 0 ? Math.min(1.0, Math.max(0.0, prevHp / prevMax)) : 1.0
+    var ascCfg = (global.VYX_ASCENDANTS || {})[String(pd.getString('vyx_asc_id'))]
+    var baseHp = ascCfg ? Number(ascCfg.hp) : (Number(hpAttr.getBaseValue()) / oldParty)
+    var newMax = Math.round(baseHp * mult * 10.0) / 10.0
+    hpAttr.setBaseValue(newMax)
+    var actualMax = Number(boss.getMaxHealth())
+    if (actualMax > 0) {
+      boss.setHealth(Math.min(actualMax, Math.max(1.0, actualMax * hpRatio)))
+    }
+  }
 }
 
 function vyxLoadParticipantsFromPdata(boss) {
@@ -654,12 +677,10 @@ function vyxConfigureAndSpawnAscendant(level, cfg, x, y, z, summoner) {
   }
   entity.setPosition(x, y, z)
 
-  // Party scaling: +30% per extra nearby player within 64 blocks, max +120%
+  // Party scaling: +30% per extra nearby player within 64 blocks, max +120% (applied to real max_health via AttributeFix)
   var nearby = vyxGetNearbyPlayers(level, x, y, z, 64, false)
   var partyMult = vyxAscPartyMult(nearby.length)
-  var baseMaxHp = Math.min(1024, cfg.hp)
-  var baseOverflow = cfg.hp > 1024 ? (cfg.hp / 1024.0) : 1.0
-  var finalOverflow = Math.round(baseOverflow * partyMult * 1000.0) / 1000.0
+  var realMaxHp = Math.round(Number(cfg.hp) * partyMult * 10.0) / 10.0
 
   var pdata = entity.persistentData
   pdata.putBoolean('vyx_scaled', true)
@@ -672,12 +693,8 @@ function vyxConfigureAndSpawnAscendant(level, cfg, x, y, z, summoner) {
   pdata.putDouble('vyx_altar_x', x)
   pdata.putDouble('vyx_altar_y', y)
   pdata.putDouble('vyx_altar_z', z)
-  pdata.putDouble('vyx_asc_base_overflow', baseOverflow)
   pdata.putDouble('vyx_asc_party', partyMult)
   if (summoner) pdata.putString('vyx_asc_summoner', String(summoner.uuid))
-  if (finalOverflow > 1.001) {
-    pdata.putDouble('vyx_overflow', finalOverflow)
-  }
 
   entity.setCustomName(Component.translatable('bossbar.vyx.' + cfg.id))
   entity.setCustomNameVisible(true)
@@ -685,7 +702,7 @@ function vyxConfigureAndSpawnAscendant(level, cfg, x, y, z, summoner) {
 
   if (entity.isLiving()) {
     var hpAttr = entity.getAttribute('minecraft:generic.max_health')
-    if (hpAttr) hpAttr.setBaseValue(baseMaxHp)
+    if (hpAttr) hpAttr.setBaseValue(realMaxHp)
 
     var dmgAttr = entity.getAttribute('minecraft:generic.attack_damage')
     if (dmgAttr) dmgAttr.setBaseValue(cfg.damage)
@@ -718,7 +735,7 @@ function vyxConfigureAndSpawnAscendant(level, cfg, x, y, z, summoner) {
       }
     }
 
-    entity.setHealth(baseMaxHp)
+    entity.setHealth(realMaxHp)
     // Prevent sun burning and drowning cleanly
     entity.potionEffects.add('minecraft:fire_resistance', 72000, 0, false, false)
     entity.potionEffects.add('minecraft:water_breathing', 72000, 0, false, false)

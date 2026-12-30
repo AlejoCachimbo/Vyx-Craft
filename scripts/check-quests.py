@@ -80,7 +80,7 @@ for c in guides:
         deps = q.get("dependencies", [])
         assert len(deps) >= 1 and set(deps) <= (chap_ids | {home}), f"Invalid guide deps in {c['filename']}"
         assert len(lang[f"quest.{q['id']}.quest_desc"]) >= 2
-        assert q["tasks"][0]["type"] in ("item", "checkmark", "kill")
+        assert q["tasks"][0]["type"] in ("item", "checkmark", "kill", "dimension")
 
 
 def reachable(skip=(), strict=False):
@@ -122,26 +122,31 @@ for missing in contracts:
     assert victory not in reachable({missing})
 
 # No specific first realm, End eye, or playstyle should be mandatory for the finale.
-hubs = {q["id"] for q in chapter["quests"] if q["shape"] == "gear"}
-assert len(hubs) == 4
 for pair in combinations(["t1_tf_dim", "t2_nether", "t2_aether"], 2):
     for realm in ("t4_end", "t4_otherside"):
         for final in ("t5_mars", "t5_draconic"):
-            assert victory in reachable(hubs | skip_guides | {campaign(k) for k in (*pair, realm, final)})
+            assert victory in reachable(skip_guides | {campaign(k) for k in (*pair, realm, final)})
 assert not any(t.get("item", {}).get("id", "").startswith("endrem:") for q in quests for t in q["tasks"])
 
-for _, path, _ in g["PATHS"].values():
-    milestones = [next(q for q in quests if lang["quest." + q["id"] + ".quest_subtitle"] ==
-                       f"{path} • {i}/5") for i in range(1, 6)]
-    assert milestones[0]["dependencies"][0] in hubs
-    for prev, q in zip(milestones, milestones[1:]):
-        assert q["dependencies"] == [prev["id"]]
-        assert q["rewards"][0]["xp"] > prev["rewards"][0]["xp"]
-
-for a, b, _, _, item, count, _, _ in g["PROJECTS"]:
-    q = by_id[campaign(f"joint_{a}_{b}")]
-    assert len(q["dependencies"]) == 2 and "min_required_dependencies" not in q
-    assert q["tasks"][0]["count"] == count and q["tasks"][0]["item"]["id"] == item
+sys.path.insert(0, str(Path(__file__).parent))
+from paths.registry import MAIN_PATHS, SPECIAL, KEYSTONES, HYBRIDS
+pages = {t["slug"]: t for t in g["ALL_TREES"]}
+assert len(MAIN_PATHS) == 5 and len(SPECIAL) >= 25
+for slug in MAIN_PATHS:
+    assert {h["to"] for h in pages["main_" + slug]["links"]} >= {"path_" + s[0] for s in MAIN_PATHS[slug][2]}, slug
+for slug, (main, *_) in SPECIAL.items():
+    page = pages["path_" + slug]
+    assert page["group"] == "p_" + main and page.get("links"), slug
+    assert any(f"vyx:emblem_{slug}" in q["reward"] for q in page["quests"]), f"{slug} never gives its emblem"
+    mods = {i.split(":")[0] for q in page["quests"] if isinstance(q["item"], str) for i in q["item"].split() if ":" in i}
+    assert len(mods - {"minecraft", "vyx"}) >= 5, f"{slug} only uses {mods}"
+    assert any(h["to"].startswith("path_") for h in page["links"]), f"{slug} links to no allied path"
+for slug, (_, a, b, *_) in HYBRIDS.items():
+    page = pages["hybrid_" + slug]
+    assert page["group"] == "hybrids" and {"path_" + a, "path_" + b} <= {h["to"] for h in page["links"]}, slug
+    assert any(isinstance(q["item"], str) and f"vyx:crest_{slug}" in q["item"].split() for q in page["quests"]), slug
+used = {i.split("*")[0] for t in g["ALL_TREES"] for q in t["quests"] if isinstance(q["item"], str) for i in q["item"].split()}
+assert {"vyx:" + k for k in KEYSTONES} <= used, "Keystones without a quest: " + str({"vyx:" + k for k in KEYSTONES} - used)
 
 for snbt_file in (g["BOOK"] / "lang/en_us.snbt", g["BOOK"] / "chapter_groups.snbt"):
     raw = snbt_file.read_text(encoding="utf-8")
@@ -156,5 +161,5 @@ for file, text in g["render"]().items():
 
 print(
     f"{len(quests)} reachable quests across {len(chapters)} tabs ({len(chapter_groups)} chapter groups), "
-    f"{len(ids)} unique IDs, {len(guides)} branching guide trees, 12 campaign routes and all {len(contracts)} hunt requirements passed!"
+    f"{len(ids)} unique IDs, {len(guides)} branching guide trees, {len(SPECIAL)} specialized paths and all {len(contracts)} hunt requirements passed!"
 )

@@ -755,7 +755,7 @@ TREES = [
                 "item": {"type": "kill", "entity": "thaumaturge:eldritch_warden", "value": 1},
                 "icon": "thaumaturge:primordial_pearl",
                 "xp": 240,
-                "reward": "thaumaturge:ingot_void*4 minecraft:golden_apple*2",
+                "reward": "thaumaturge:ingot_thaumium*6 minecraft:golden_apple*2",
                 "desc": [
                     "Open an Eldritch Obelisk portal into Thaumaturge's Outer Lands and breach its boss chamber.",
                     "Bring magic protection and burst damage to break through its eldritch spells. Drops a Primordial Pearl.",
@@ -773,7 +773,7 @@ TREES = [
                 "item": {"type": "kill", "entity": "thaumaturge:eldritch_hierophant", "value": 1},
                 "icon": "thaumaturge:curio_eldritch",
                 "xp": 250,
-                "reward": "thaumaturge:ingot_void*4 minecraft:golden_apple*2",
+                "reward": "thaumaturge:ingot_thaumium*6 minecraft:golden_apple*2",
                 "desc": [
                     "Venture deep into Thaumaturge's Outer Lands (consult the Thaumonomicon's Eldritch chapter for the seal awakening) to face The Eldritch Hierophant.",
                     "Bring top Tier 4 armor, magic defense, and steady healing for its multi-stage eldritch barrage.",
@@ -791,7 +791,7 @@ TREES = [
                 "item": {"type": "kill", "entity": "thaumaturge:eldritch_golem", "value": 1},
                 "icon": "thaumaturge:ingot_void",
                 "xp": 240,
-                "reward": "thaumaturge:ingot_void*4 minecraft:golden_apple*2",
+                "reward": "thaumaturge:ingot_thaumium*6 minecraft:golden_apple*2",
                 "desc": [
                     "Explore boss vaults inside Thaumaturge's Outer Lands to encounter the Eldritch Golem.",
                     "Watch for heavy shockwaves and armor-shredding slams; keep moving and punish between swings. Drops a Primordial Pearl.",

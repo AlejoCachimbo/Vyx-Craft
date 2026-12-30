@@ -1,18 +1,81 @@
 {
 	id: "45677D6AD5E7A453"
 	filename: "guide_tombstone_necromancy"
-	group: "156BD10D14857930"
+	group: "22BDE764FFF8CC62"
 	icon: { id: "tombstone:ankh_of_prayer" }
 	autofocus_id: "5FCC8F22D7281B8A"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 22
+	order_index: 89
 	quest_links: [
 		{
 			id: "6F1E69D6EF5527EB"
 			linked_quest: "27A888C397DF9193"
 			x: -3.0d
 			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "3DF270B9139C7A84"
+			linked_quest: "2D797929FD5933F2"
+			x: 0.0d
+			y: 10.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "53245FF54DA116D1"
+			linked_quest: "23B16F6B65460E9D"
+			x: 2.5d
+			y: 10.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "7C83FDEF6A878490"
+			linked_quest: "5410EB0FB2BD9B0D"
+			x: 5.0d
+			y: 10.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2A2C5B5BBC2D5462"
+			linked_quest: "5281D747FAE9F2ED"
+			x: 7.5d
+			y: 10.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "7D4E9B544BDC2CDD"
+			linked_quest: "1B3F677DCE7C2931"
+			x: 10.0d
+			y: 10.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "6386ECEE7CF9D9D3"
+			linked_quest: "3F9D82B68D9C1A45"
+			x: 12.5d
+			y: 10.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "7BD6607577A7A73A"
+			linked_quest: "1504ECC47182EC53"
+			x: 15.0d
+			y: 10.5d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -965,7 +1028,7 @@
 		}
 		{
 			id: "4A6A87C5C9AA347E"
-			icon: { id: "tombstone:book_of_recycling" }
+			icon: { id: "tombstone:book_of_scribe" }
 			x: 10.0d
 			y: 2.5d
 			shape: "circle"
@@ -973,7 +1036,7 @@
 			tasks: [
 				{
 					type: "item"
-					item: { id: "tombstone:book_of_recycling", count: 1 }
+					item: { id: "tombstone:book_of_scribe", count: 1 }
 					count: 1
 					id: "2528CE2249607777"
 				}
@@ -988,8 +1051,8 @@
 				}
 				{
 					type: "item"
-					item: { id: "minecraft:iron_ingot", count: 1 }
-					count: 12
+					item: { id: "tombstone:strange_scroll", count: 1 }
+					count: 4
 					id: "2D1AEB1A0444EDD1"
 				}
 			]

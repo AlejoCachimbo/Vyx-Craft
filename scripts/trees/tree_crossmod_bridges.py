@@ -70,7 +70,7 @@ TREES = [
                 "deps": ["cm_blood_network"],
                 "item": "arseng:source_acceptor",
                 "icon": "arseng:source_acceptor",
-                "reward": "ars_nouveau:source_gem_block*2 ae2:fluix_pearl*2",
+                "reward": "ars_nouveau:source_gem_block*2 ae2:fluix_crystal*8",
                 "xp": 220,
                 "shape": "hexagon",
                 "desc": [
@@ -104,7 +104,7 @@ TREES = [
                 "deps": ["cm_digital_arcane"],
                 "item": "vyx:tier_5_catalyst",
                 "icon": "vyx:tier_5_catalyst",
-                "reward": "mekanism:pellet_antimatter*2 draconicevolution:awakened_core stellaris:rocket_engine",
+                "reward": "stellaris:rocket_engine minecraft:experience_bottle*32",
                 "xp": 600,
                 "shape": "octagon",
                 "desc": [
@@ -484,7 +484,7 @@ TREES = [
                 "deps": ["cm_am_chem_p2p", "cm_digital_arcane"],
                 "item": "ae2:quantum_link",
                 "icon": "ae2:quantum_link",
-                "reward": "ae2:quantum_ring*4 ae2:quantum_entangled_singularity*2",
+                "reward": "ae2:quantum_ring*4",
                 "xp": 380,
                 "shape": "hexagon",
                 "desc": [

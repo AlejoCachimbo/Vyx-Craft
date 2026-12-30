@@ -1,0 +1,515 @@
+{
+	id: "49FDE63173B6F3B7"
+	filename: "guide_hybrid_bloodengineer"
+	group: "6B84502A8B330516"
+	icon: { id: "vyx:crest_bloodengineer" }
+	autofocus_id: "19A7EBB03194906A"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 42
+	quest_links: [
+		{
+			id: "452B2AB95C2FF6E6"
+			linked_quest: "27A888C397DF9193"
+			x: -3.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "79D5F4E3D54B744B"
+			linked_quest: "2433CA824C447BB2"
+			x: 0.0d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "296511A0F923246E"
+			linked_quest: "1D38BE73B57A8374"
+			x: 0.0d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "780A4F264B3AE2EB"
+			linked_quest: "75F654D184F46919"
+			x: 2.5d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "76D4E746842D3B35"
+			linked_quest: "25F639F59CBB68B6"
+			x: 5.0d
+			y: -5.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "39A189C894F6CDC9"
+			linked_quest: "6CB1E0192DEBEEDF"
+			x: 2.5d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "1656293C6FF7B8D2"
+			linked_quest: "231A2403F1C95569"
+			x: 5.0d
+			y: 5.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "62B1991A4D945B75"
+			linked_quest: "6F2B14F2E4CCEE1D"
+			x: 10.5d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "19A7EBB03194906A"
+			icon: { id: "vyx:crest_bloodengineer" }
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [ { type: "checkmark", id: "66D78109DE39F821" } ]
+			rewards: [
+				{ type: "xp", xp: 50, id: "2499F2F31C45010C" }
+				{
+					type: "item"
+					item: { id: "immersiveengineering:fluid_pipe", count: 1 }
+					count: 8
+					id: "417B162CE95CFAC2"
+				}
+				{
+					type: "item"
+					item: { id: "evilcraft:condensed_blood", count: 1 }
+					count: 4
+					id: "39B9789D2601091F"
+				}
+			]
+			dependencies: [ "27A888C397DF9193" ]
+		}
+		{
+			id: "23E54C421D37A76F"
+			icon: { id: "immersiveengineering:fluid_pump" }
+			x: 2.5d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "immersiveengineering:fluid_pipe", count: 1 }
+					count: 8
+					id: "665B4E0F2942B5D6"
+				}
+				{
+					type: "item"
+					item: { id: "immersiveengineering:fluid_pump", count: 1 }
+					count: 1
+					id: "3D1A6E9118EF8974"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 120, id: "1154D7A56731BE50" }
+				{
+					type: "item"
+					item: { id: "immersiveengineering:fluid_pipe", count: 1 }
+					count: 16
+					id: "728A4A7236A64D22"
+				}
+				{
+					type: "item"
+					item: { id: "immersiveengineering:wirecoil_copper", count: 1 }
+					count: 4
+					id: "1DD84E747FE00A9B"
+				}
+			]
+			dependencies: [ "19A7EBB03194906A" ]
+		}
+		{
+			id: "69805900CA28A324"
+			icon: { id: "createdieselgenerators:oil_barrel" }
+			x: 5.0d
+			y: -3.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createdieselgenerators:oil_barrel", count: 1 }
+					count: 2
+					id: "79B9495D363C2B20"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:small_tank_block", count: 1 }
+					count: 1
+					id: "20A1F171ABBE5837"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:fluid_pipe", count: 1 }
+					count: 6
+					id: "68B9DF6D6EBE93C8"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 155, id: "3C65B728563403CD" }
+				{
+					type: "item"
+					item: { id: "createdieselgenerators:oil_barrel", count: 1 }
+					count: 2
+					id: "421E5EA5F5083CE7"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:fluid_pipe", count: 1 }
+					count: 12
+					id: "5BFBAE2E1C96CE48"
+				}
+			]
+			dependencies: [ "23E54C421D37A76F" ]
+		}
+		{
+			id: "135649489B92CEF3"
+			icon: { id: "evilcraft:sanguinary_pedestal_0" }
+			x: 2.5d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "evilcraft:spiked_plate", count: 1 }
+					count: 2
+					id: "7AA7A0398BFD28F7"
+				}
+				{
+					type: "item"
+					item: { id: "evilcraft:sanguinary_pedestal_0", count: 1 }
+					count: 1
+					id: "5423619D7EE3118C"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 125, id: "192B48278076B494" }
+				{
+					type: "item"
+					item: { id: "evilcraft:dark_tank", count: 1 }
+					count: 1
+					id: "26F956C91DE89384"
+				}
+				{
+					type: "item"
+					item: { id: "evilcraft:blood_waxed_coal", count: 1 }
+					count: 8
+					id: "6C4F5880D88EDE59"
+				}
+			]
+			dependencies: [ "19A7EBB03194906A" ]
+		}
+		{
+			id: "27BFA2E713B7733B"
+			icon: { id: "neovitae:rune_dislocation" }
+			x: 5.0d
+			y: 3.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "neovitae:rune_dislocation", count: 1 }
+					count: 2
+					id: "65512BF7B5096990"
+				}
+				{
+					type: "item"
+					item: { id: "neovitae:rune_capacity", count: 1 }
+					count: 2
+					id: "766788934A03ACC3"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 170, id: "5084E3C87BD08D0F" }
+				{
+					type: "item"
+					item: { id: "neovitae:rune_speed", count: 1 }
+					count: 4
+					id: "2157DDAAEAAFC9E0"
+				}
+				{
+					type: "item"
+					item: { id: "neovitae:tabula_robur", count: 1 }
+					count: 2
+					id: "6B0A6597BA4ECEFA"
+				}
+			]
+			dependencies: [ "135649489B92CEF3" ]
+		}
+		{
+			id: "50AFB9CC91DF6A02"
+			icon: { id: "create:spout" }
+			x: 5.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create:spout", count: 1 }
+					count: 1
+					id: "62AD31C161501FA2"
+				}
+				{
+					type: "item"
+					item: { id: "create:mechanical_mixer", count: 1 }
+					count: 1
+					id: "3EE2ECBE3A1FD35A"
+				}
+				{
+					type: "item"
+					item: { id: "evilcraft:condensed_blood", count: 1 }
+					count: 4
+					id: "2242D13F86CF3602"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 210, id: "2316B937033E6DD3" }
+				{
+					type: "item"
+					item: { id: "create:basin", count: 1 }
+					count: 1
+					id: "116CE01A652878F5"
+				}
+				{
+					type: "item"
+					item: { id: "create:depot", count: 1 }
+					count: 2
+					id: "498D22E57D8D8194"
+				}
+			]
+			dependencies: [ "23E54C421D37A76F", "135649489B92CEF3" ]
+		}
+		{
+			id: "237EDFBF60E2608D"
+			icon: { id: "irons_spellbooks:blood_rune" }
+			x: 8.0d
+			y: -2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:alchemist_cauldron", count: 1 }
+					count: 1
+					id: "19922F57AF21E078"
+				}
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:blood_rune", count: 1 }
+					count: 1
+					id: "69F4B0C44011286F"
+				}
+				{
+					type: "item"
+					item: { id: "createaddition:electric_motor", count: 1 }
+					count: 1
+					id: "744D978F1B841444"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 255, id: "25E845FE29EC591A" }
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:blood_vial", count: 1 }
+					count: 8
+					id: "17D0C42F574A86CA"
+				}
+				{
+					type: "item"
+					item: { id: "createaddition:copper_spool", count: 1 }
+					count: 4
+					id: "1C4906FC4285EC76"
+				}
+			]
+			dependencies: [ "69805900CA28A324", "50AFB9CC91DF6A02" ]
+		}
+		{
+			id: "5A61EB3406A44B4B"
+			icon: { id: "sanguine_networks:virtual_sacrificer" }
+			x: 8.0d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "sanguine_networks:virtual_sacrificer", count: 1 }
+					count: 1
+					id: "4B3A22909711E18B"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:centrifuge_block", count: 1 }
+					count: 1
+					id: "50B399741EEC4901"
+				}
+				{
+					type: "item"
+					item: { id: "neovitae:sanguine_casing", count: 1 }
+					count: 2
+					id: "46C329FDA60BAD41"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 290, id: "58FEDA3D0D81294F" }
+				{
+					type: "item"
+					item: { id: "oritech:biosteel_ingot", count: 1 }
+					count: 4
+					id: "7C2A9EC0E8922E08"
+				}
+				{
+					type: "item"
+					item: { id: "neovitae:tabula_animata", count: 1 }
+					count: 2
+					id: "779A8FDA7A8FC2A0"
+				}
+			]
+			dependencies: [ "27BFA2E713B7733B", "50AFB9CC91DF6A02" ]
+		}
+		{
+			id: "6004034AB6998AAA"
+			icon: { id: "evilcraft:colossal_blood_chest" }
+			x: 10.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "evilcraft:colossal_blood_chest", count: 1 }
+					count: 1
+					id: "4AD0EC9923552512"
+				}
+				{
+					type: "item"
+					item: { id: "neovitae:sanguine_crafter", count: 1 }
+					count: 1
+					id: "6B302F17EBEA8D0A"
+				}
+				{
+					type: "item"
+					item: { id: "createdieselgenerators:basin_lid", count: 1 }
+					count: 1
+					id: "601A69C286ED0C0D"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 350, id: "2EF757DE28410DE7" }
+				{
+					type: "item"
+					item: { id: "evilcraft:promise_tier_2", count: 1 }
+					count: 1
+					id: "3127D6F20EF5AD92"
+				}
+				{
+					type: "item"
+					item: { id: "neovitae:rune_2_capacity", count: 1 }
+					count: 2
+					id: "4AF6AEA70A2B0DF5"
+				}
+			]
+			dependencies: [ "237EDFBF60E2608D", "5A61EB3406A44B4B" ]
+		}
+		{
+			id: "7DDFDCE599EC1FFB"
+			icon: { id: "vyx:crest_bloodengineer" }
+			x: 13.0d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:crest_bloodengineer", count: 1 }
+					count: 1
+					id: "5105112E787670C4"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 540, id: "2D269E1325AE747B" }
+				{
+					type: "item"
+					item: { id: "neovitae:rune_2_dislocation", count: 1 }
+					count: 2
+					id: "52AC1B50E2563299"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:biosteel_ingot", count: 1 }
+					count: 4
+					id: "1708F2C7BE0D12B9"
+				}
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:blood_vial", count: 1 }
+					count: 8
+					id: "223C6F91963E10A0"
+				}
+			]
+			dependencies: [ "6004034AB6998AAA" ]
+		}
+		{
+			id: "7BDCC222F20F3DB8"
+			icon: { id: "evilcraft:dark_gem" }
+			x: 8.0d
+			y: 5.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "kill"
+					entity: "evilcraft:vengeance_spirit"
+					value: 3
+					id: "3221729D7268C199"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 230, id: "3A61932DDE838DC2" }
+				{
+					type: "item"
+					item: { id: "evilcraft:condensed_blood", count: 1 }
+					count: 6
+					id: "536B7E34BAB50E6D"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 14
+					id: "642D89A8DBF4F394"
+				}
+			]
+			dependencies: [ "5A61EB3406A44B4B" ]
+		}
+	]
+}

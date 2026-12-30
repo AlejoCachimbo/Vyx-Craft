@@ -1,0 +1,707 @@
+{
+	id: "2F83FD87BA9528AB"
+	filename: "guide_path_vampire"
+	group: "2127F2CAD83EE27D"
+	icon: { id: "vyx:emblem_vampire" }
+	autofocus_id: "29608B835C45634B"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 21
+	quest_links: [
+		{
+			id: "582CCC519C66548A"
+			linked_quest: "27A888C397DF9193"
+			x: -3.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "69808533B2659877"
+			linked_quest: "514728FF6B8D79ED"
+			x: 0.0d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "1F8CCDDD2B02D61D"
+			linked_quest: "158D27A383F584E7"
+			x: 3.0d
+			y: -3.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "51688EF7E4EF2549"
+			linked_quest: "3A8D91C03D7C2A94"
+			x: 6.0d
+			y: -5.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "3F6203DDBFC79809"
+			linked_quest: "6CB1E0192DEBEEDF"
+			x: 9.0d
+			y: -5.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "3D63A5B5669E60F4"
+			linked_quest: "75799F8404A6F783"
+			x: 12.0d
+			y: -5.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "51844BDFE96E3AFE"
+			linked_quest: "7755266026728F19"
+			x: 15.0d
+			y: -5.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "64832DF5B6EF15BA"
+			linked_quest: "231A2403F1C95569"
+			x: 3.0d
+			y: 3.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "62AB2E2659B16955"
+			linked_quest: "1D38BE73B57A8374"
+			x: 6.0d
+			y: 5.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "66BEA09C7DA0DB39"
+			linked_quest: "6F2B14F2E4CCEE1D"
+			x: 9.0d
+			y: 5.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "777441C9F01608A9"
+			linked_quest: "6F452E6A6BFC526B"
+			x: 0.0d
+			y: 8.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "29608B835C45634B"
+			icon: { id: "vampirism:vampire_fang" }
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vampirism:vampire_fang", count: 1 }
+					count: 2
+					id: "18B0F2EE372BCF15"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 45, id: "3894D73B1ACBA5DF" }
+				{
+					type: "item"
+					item: { id: "vampirism:blood_bottle", count: 1 }
+					count: 4
+					id: "665F5F210E88F0A7"
+				}
+				{
+					type: "item"
+					item: { id: "vampirism:coffin_black", count: 1 }
+					count: 1
+					id: "5BC070219A362294"
+				}
+			]
+			dependencies: [ "27A888C397DF9193" ]
+		}
+		{
+			id: "124E9124946317C4"
+			icon: { id: "vampirism:altar_inspiration" }
+			x: 3.0d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vampirism:altar_inspiration", count: 1 }
+					count: 1
+					id: "2BE19BD7BB584DC6"
+				}
+				{
+					type: "item"
+					item: { id: "vampirism:blood_container", count: 1 }
+					count: 1
+					id: "67E72A7721D9AB47"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 75, id: "5CB78703CDC1BC8A" }
+				{
+					type: "item"
+					item: { id: "vampirism:blood_bottle", count: 1 }
+					count: 6
+					id: "1345B3C922902AC0"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:iron_ingot", count: 1 }
+					count: 6
+					id: "4DE669F1FBFFBB3B"
+				}
+			]
+			dependencies: [ "29608B835C45634B" ]
+		}
+		{
+			id: "3B261A3844E8BDBF"
+			icon: { id: "vampiresdelight:blood_wine_bottle" }
+			x: 6.0d
+			y: -3.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vampiresdelight:dark_stone_stove", count: 1 }
+					count: 1
+					id: "2B29A651D73D5050"
+				}
+				{
+					type: "item"
+					item: { id: "vampiresdelight:blood_wine_bottle", count: 1 }
+					count: 1
+					id: "57D925567CBD9EB7"
+				}
+				{
+					type: "item"
+					item: { id: "vampirism:blood_bottle", count: 1 }
+					count: 2
+					id: "4C815D6047E2F457"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 110, id: "46EF1DE4F467160F" }
+				{
+					type: "item"
+					item: { id: "vampiresdelight:blood_pie", count: 1 }
+					count: 2
+					id: "6D77E078A957E75B"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:sweet_berries", count: 1 }
+					count: 8
+					id: "62D3C107D3D82DBA"
+				}
+			]
+			dependencies: [ "124E9124946317C4" ]
+		}
+		{
+			id: "35C3AD75A362E217"
+			icon: { id: "vampirism:blood_grinder" }
+			x: 9.0d
+			y: -3.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vampirism:blood_grinder", count: 1 }
+					count: 1
+					id: "61DEE9DEBEAAE493"
+				}
+				{
+					type: "item"
+					item: { id: "create:chute", count: 1 }
+					count: 1
+					id: "343466EA51F7D8AE"
+				}
+				{
+					type: "item"
+					item: { id: "evilcraft:blood_extractor", count: 1 }
+					count: 1
+					id: "6909D0D14EF92B19"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 140, id: "27484BA389F8290B" }
+				{
+					type: "item"
+					item: { id: "evilcraft:condensed_blood", count: 1 }
+					count: 4
+					id: "168BC5EBF82ED8E0"
+				}
+				{
+					type: "item"
+					item: { id: "create:fluid_pipe", count: 1 }
+					count: 6
+					id: "33FE25DCDD0C0470"
+				}
+			]
+			dependencies: [ "3B261A3844E8BDBF" ]
+		}
+		{
+			id: "132305473FA4EF33"
+			icon: { id: "create_vampirism:blood_filling_station_block" }
+			x: 12.0d
+			y: -3.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create_vampirism:blood_filling_station_block", count: 1 }
+					count: 1
+					id: "7EA444F6C5F96B8E"
+				}
+				{
+					type: "item"
+					item: { id: "create_vampirism:bloody_mass", count: 1 }
+					count: 1
+					id: "5635EC0B762EE8AD"
+				}
+				{
+					type: "item"
+					item: { id: "create:fluid_tank", count: 1 }
+					count: 2
+					id: "43F3E9754F754042"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 165, id: "2F7719CA84CC74D4" }
+				{
+					type: "item"
+					item: { id: "create:sturdy_sheet", count: 1 }
+					count: 4
+					id: "24416677478F169E"
+				}
+				{
+					type: "item"
+					item: { id: "create:mechanical_pump", count: 1 }
+					count: 2
+					id: "5078BCDA8A5BE0F1"
+				}
+			]
+			dependencies: [ "35C3AD75A362E217" ]
+		}
+		{
+			id: "27928DF82D2B83B5"
+			icon: { id: "create_vampirism:blood_generator" }
+			x: 15.0d
+			y: -3.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create_vampirism:blood_generator", count: 1 }
+					count: 1
+					id: "593A39387B93807A"
+				}
+				{
+					type: "item"
+					item: { id: "vampirism:blood_infused_iron_ingot", count: 1 }
+					count: 2
+					id: "130CB0956ABC0793"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 215, id: "28D32768F14B3BB7" }
+				{
+					type: "item"
+					item: { id: "create:brass_ingot", count: 1 }
+					count: 6
+					id: "138CA98FD9453607"
+				}
+				{
+					type: "item"
+					item: { id: "vampirism:blood_infused_iron_ingot", count: 1 }
+					count: 4
+					id: "7533A1EA81208F05"
+				}
+			]
+			dependencies: [ "132305473FA4EF33" ]
+		}
+		{
+			id: "27E7EEC03F6C3554"
+			icon: { id: "vampirism:altar_infusion" }
+			x: 6.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vampirism:altar_infusion", count: 1 }
+					count: 1
+					id: "72432FABD2BCCF88"
+				}
+				{
+					type: "item"
+					item: { id: "vampirism:altar_pillar", count: 1 }
+					count: 4
+					id: "17F865505BEBE2F3"
+				}
+				{
+					type: "item"
+					item: { id: "graveyard:dark_iron_ingot", count: 1 }
+					count: 2
+					id: "47D11F784912C0DE"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 125, id: "1D778BECEC0E1D53" }
+				{
+					type: "item"
+					item: { id: "vampirism:altar_tip", count: 1 }
+					count: 4
+					id: "3C698776290DCF8B"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:gold_ingot", count: 1 }
+					count: 6
+					id: "13D9F6BE6E4FC833"
+				}
+			]
+			dependencies: [ "124E9124946317C4" ]
+		}
+		{
+			id: "63422BF1D43AB3D5"
+			icon: { id: "vampirism:pure_blood_0" }
+			x: 9.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "kill"
+					entity: "vampirism:vampire_baron"
+					value: 1
+					id: "1E8866797588E7BE"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 175, id: "1C57304E9BBCFCB9" }
+				{
+					type: "item"
+					item: { id: "vampirism:vampire_blood_bottle", count: 1 }
+					count: 4
+					id: "7989E5243508A735"
+				}
+				{
+					type: "item"
+					item: { id: "vampirism:blood_infused_iron_ingot", count: 1 }
+					count: 4
+					id: "28109A0FFA03D5EB"
+				}
+			]
+			dependencies: [ "27E7EEC03F6C3554" ]
+		}
+		{
+			id: "6E515224569C9AD8"
+			icon: { id: "born_in_chaos_v1:dark_metal_ingot" }
+			x: 12.0d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "born_in_chaos_v1:dark_metal_ingot", count: 1 }
+					count: 2
+					id: "5EC77F68BDC1E813"
+				}
+				{
+					type: "item"
+					item: { id: "graveyard:bone_dagger", count: 1 }
+					count: 1
+					id: "2AADF1C1CA752276"
+				}
+				{
+					type: "item"
+					item: { id: "vampirism:blood_infused_iron_ingot", count: 1 }
+					count: 2
+					id: "4AE78840FA909356"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 200, id: "262875DF040E52B0" }
+				{
+					type: "item"
+					item: { id: "graveyard:dark_iron_ingot", count: 1 }
+					count: 4
+					id: "7BA26A5A1F957F1D"
+				}
+				{
+					type: "item"
+					item: { id: "born_in_chaos_v1:dark_metal_nugget", count: 1 }
+					count: 6
+					id: "35E6967BBC40C172"
+				}
+			]
+			dependencies: [ "63422BF1D43AB3D5" ]
+		}
+		{
+			id: "22F0635F67DB97FE"
+			icon: { id: "vampirism:vampire_minion_upgrade_simple" }
+			x: 15.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vampirism:vampire_minion_upgrade_simple", count: 1 }
+					count: 1
+					id: "59D9AEB401F69048"
+				}
+				{
+					type: "item"
+					item: { id: "vampirism:coffin_red", count: 1 }
+					count: 1
+					id: "5F2F8C772C343CA3"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 235, id: "4E78310DB867D527" }
+				{
+					type: "item"
+					item: { id: "vampirism:blood_infused_enhanced_iron_ingot", count: 1 }
+					count: 4
+					id: "5030408C9236D4EF"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:diamond", count: 1 }
+					count: 3
+					id: "57CB8EEA4B684270"
+				}
+			]
+			dependencies: [ "6E515224569C9AD8" ]
+		}
+		{
+			id: "195AE554B6FC2DBB"
+			icon: { id: "neovitae:ara_vitae" }
+			x: 6.0d
+			y: 3.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "neovitae:ara_vitae", count: 1 }
+					count: 1
+					id: "7419F89F6A889543"
+				}
+				{
+					type: "item"
+					item: { id: "vampirism:blood_bucket", count: 1 }
+					count: 1
+					id: "265D19C084807469"
+				}
+				{
+					type: "item"
+					item: { id: "evilcraft:condensed_blood", count: 1 }
+					count: 4
+					id: "2CC55E8CAD40F5D0"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 125, id: "10DE451012EDF8D4" }
+				{
+					type: "item"
+					item: { id: "neovitae:tabula_rasa", count: 1 }
+					count: 4
+					id: "518E22ECBD509F97"
+				}
+				{
+					type: "item"
+					item: { id: "neovitae:rune_blank", count: 1 }
+					count: 4
+					id: "4BA841AD1F50BBBA"
+				}
+			]
+			dependencies: [ "124E9124946317C4" ]
+		}
+		{
+			id: "227F61E8D5210089"
+			icon: { id: "irons_spellbooks:cursed_doll_spell_book" }
+			x: 9.0d
+			y: 3.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:cursed_doll_spell_book", count: 1 }
+					count: 1
+					id: "6814D4B78D8C6067"
+				}
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:blood_vial", count: 1 }
+					count: 4
+					id: "497EB5BFA9AC846A"
+				}
+				{
+					type: "item"
+					item: { id: "vampirism:blood_infused_iron_ingot", count: 1 }
+					count: 2
+					id: "72B2D298A1CC901C"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 180, id: "1169ABE846E95C5D" }
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:blood_rune", count: 1 }
+					count: 2
+					id: "4FF283812E54C8C8"
+				}
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:arcane_essence", count: 1 }
+					count: 8
+					id: "1BBB8E58BAC3D608"
+				}
+			]
+			dependencies: [ "195AE554B6FC2DBB" ]
+		}
+		{
+			id: "1ED19816DD24ADCF"
+			icon: { id: "vyx:keystone_sanguine" }
+			x: 12.0d
+			y: 3.0d
+			shape: "pentagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:keystone_sanguine", count: 1 }
+					count: 1
+					id: "52D0C75147DEB650"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 260, id: "735254F0B3F26B62" }
+				{
+					type: "item"
+					item: { id: "neovitae:tabula_robur", count: 1 }
+					count: 4
+					id: "2CAE28DC9DA006C3"
+				}
+				{
+					type: "item"
+					item: { id: "vampirism:blood_infused_enhanced_iron_ingot", count: 1 }
+					count: 4
+					id: "206DCEC32E704E70"
+				}
+			]
+			dependencies: [ "227F61E8D5210089" ]
+		}
+		{
+			id: "1DD0266AA8C36C85"
+			icon: { id: "vyx:emblem_vampire" }
+			x: 18.0d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vampirism:mother_core", count: 1 }
+					count: 1
+					id: "4A80AFF16BE8C5E8"
+				}
+				{
+					type: "item"
+					item: { id: "neovitae:tabula_robur", count: 1 }
+					count: 2
+					id: "1B7A3FBF3FE90034"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 450, id: "1E063099CC3FEEE2" }
+				{
+					type: "item"
+					item: { id: "vyx:emblem_vampire", count: 1 }
+					count: 1
+					id: "2511EC5513DCD902"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:netherite_ingot", count: 1 }
+					count: 2
+					id: "282F8963018560A6"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 20
+					id: "24C443C5A1C9B5BB"
+				}
+			]
+			dependencies: [ "27928DF82D2B83B5", "22F0635F67DB97FE", "1ED19816DD24ADCF" ]
+		}
+		{
+			id: "768189684FD17F0B"
+			icon: { id: "vampirism:vampire_fang" }
+			x: 15.0d
+			y: 3.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "kill"
+					entity: "vampirism:advanced_hunter"
+					value: 3
+					id: "66DFD3898FF26D5B"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 210, id: "168B1FE87888ECE7" }
+				{
+					type: "item"
+					item: { id: "vampirism:blood_bottle", count: 1 }
+					count: 4
+					id: "36FDD4EBBDFD6122"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 2
+					id: "677E66FA3B345E63"
+				}
+			]
+			dependencies: [ "22F0635F67DB97FE" ]
+		}
+	]
+}

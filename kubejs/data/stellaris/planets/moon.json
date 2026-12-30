@@ -1,0 +1,18 @@
+{
+  "system": "solar_system",
+  "level": "stellaris:moon",
+  "name": "Moon",
+  "translatable": "stellaris.planet.moon",
+  "oxygen": false,
+  "temperature": -153,
+  "distanceFromEarth": 384.4,
+  "gravity": 1.62,
+  "textures": {
+    "planet": "stellaris:textures/planet_bar/moon_planet_bar.png",
+    "planet_bar": "stellaris:textures/planet_bar/moon_planet_bar.png"
+  },
+  "dimension": "vyx:stellaris_moon",
+  "solar_power": 16,
+  "solar_system": "vyx:stellaris",
+  "tier": 99
+}

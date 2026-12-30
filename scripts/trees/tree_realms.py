@@ -384,7 +384,7 @@ TREES = [
                 "reward": "minecraft:experience_bottle*16 minecraft:bookshelf*2",
                 "desc": [
                     "Craft an Uncrafting Table by surrounding a Maze Map Focus with eight Crafting Tables (or loot one from Hollow Hills).",
-                    "Spend experience levels to uncraft unwanted dungeon gear back into ingots and gems, recraft damaged items, or transfer enchantments cleanly onto fresh upgrades.",
+                    "Spend experience levels to repair damaged gear or move its enchantments onto a fresh upgrade. Taking items apart is turned off in this pack.",
                 ],
             },
             {
@@ -812,7 +812,7 @@ TREES = [
                 "reward": "minecraft:emerald*8 undergarden:gloomgourd_pie*4",
                 "desc": [
                     "Mine shimmering golden Regalium Ore scattered through Undergarden caverns and carry the crystals when visiting friendly Stoneborn wandering the caves.",
-                    "Right-click Stoneborn to barter Regalium Crystals for rare Undergarden curios, weapons, music discs, and useful delving supplies.",
+                    "Right-click Stoneborn to barter Regalium Crystals for rare Undergarden accessories, weapons, music discs, and useful delving supplies.",
                 ],
             },
             {
@@ -975,7 +975,7 @@ TREES = [
                 "xp": 130,
                 "reward": "undergarden:dweller_steak*12 relics:relic_experience_bottle*4",
                 "desc": [
-                    "Track down hulking Brutes and prowling beasts across the Smog Spires and Dense Forests to collect Brute Tusks and Denizen curios.",
+                    "Track down hulking Brutes and prowling beasts across the Smog Spires and Dense Forests to collect Brute Tusks and Denizen accessories.",
                     "Brute Tusks craft thrown Undergarden Spears and bolster your subterranean hunting arsenal alongside your Forgotten weapons.",
                 ],
             },
@@ -1647,7 +1647,7 @@ TREES = [
                 "deps": ["iaf_bestiary"],
                 "item": "iceandfire:dragonbone_sword",
                 "xp": 140,
-                "reward": "iceandfire:dragonbone_arrow*32 iceandfire:silver_ingot*8",
+                "reward": "iceandfire:dragonbone_arrow*32 occultism:silver_ingot*8",
                 "desc": [
                     "Smelt Silver Ingots for bonus damage against undead horrors, then search deserts, snowy plains, and badlands for giant Dragon Skeletons to harvest Dragon Bones (#vyx:bruiser_t2).",
                     "Forge Dragon Bone Swords and Dragon Bone Bows — far stronger than diamond and ready to be infused with dragon blood once you fell a living beast.",
@@ -1712,7 +1712,7 @@ TREES = [
                 "y": -2.5,
                 "shape": "square",
                 "deps": ["iaf_lightning_dragon"],
-                "item": "iceandfire:dragonforge_fire_core",
+                "item": "iceandfire:dragonforge_fire_core_disabled",
                 "xp": 260,
                 "reward": "iceandfire:dragonforge_fire_brick*16 iceandfire:dragon_horn",
                 "desc": [
@@ -1935,7 +1935,7 @@ TREES = [
                 "deps": ["cat_desert"],
                 "item": "cataclysm:cursed_eye",
                 "xp": 260,
-                "reward": "cataclysm:cursium_ingot*2 minecraft:blue_ice*12",
+                "reward": "cataclysm:black_steel_ingot*6 minecraft:blue_ice*12",
                 "desc": [
                     "Follow an Eye of Curse into frozen tundra to locate the Frosted Prison and challenge the phantom warlord Maledictus. Expect fast halberd sweeps, arrow rains, and spectral dashes.",
                     "Victory rewards Cursium Ingots — an elite #vyx:boss_t4 and #vyx:bruiser_t4 material used to forge Cursium Armor and Soul Render!",

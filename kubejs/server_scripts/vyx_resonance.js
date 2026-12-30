@@ -48,10 +48,10 @@ function vyxResIsFake(player) {
   return !!(VyxResFakePlayer && player instanceof VyxResFakePlayer)
 }
 
-// Area effects only touch things that are actually hostile: never villagers, colonists, pets or livestock.
+// Area effects only touch things that are actually hostile: never villagers, colonists, pets, servants, minions or livestock.
 function vyxResIsHostile(mob) {
   if (!mob || !mob.isLiving() || mob.isPlayer() || !mob.isAlive()) return false
-  if (typeof mob.isTame === 'function' && mob.isTame()) return false
+  if (global.vyxIsPlayerServantOrPet(mob)) return false
   if (mob instanceof VyxResEnemy || vyxResIsBoss(mob)) return true
   let tgt = vyxTargetOf(mob)
   return !!(tgt && tgt.isPlayer())
@@ -60,7 +60,7 @@ function vyxResIsHostile(mob) {
 function vyxResIsBoss(entity) {
   if (!entity) return false
   if (entity.persistentData && entity.persistentData.getBoolean('vyx_ascendant')) return true
-  return !!(global.VYX_BOSSES && global.VYX_BOSSES[String(entity.type)])
+  return !!global.vyxGetBossDef(entity)
 }
 
 function vyxResTargetTier(entity) {
@@ -69,7 +69,7 @@ function vyxResTargetTier(entity) {
     var asc = (global.VYX_ASCENDANTS || {})[String(entity.persistentData.getString('vyx_asc_id'))]
     return asc ? Math.max(1, Math.min(5, Number(asc.tier || 3))) : 3
   }
-  var boss = global.VYX_BOSSES && global.VYX_BOSSES[String(entity.type)]
+  var boss = global.vyxGetBossDef(entity)
   if (boss) return Math.max(1, Math.min(5, Number(boss.tier || 1)))
   return 1
 }
@@ -273,7 +273,19 @@ function vyxResDealMagicDamage(target, attacker, amount) {
   }
 }
 
-function vyxResTriggerReaction(reactionId, target, attacker, partner, triggerDmg, isDuo, nowTick) {
+// The attuned Crest makes reactions with its favored school stronger.
+function vyxResCrestMult(player, schoolA, schoolB) {
+  try {
+    var slug = player.persistentData ? String(player.persistentData.getString('vyx_crest') || '') : ''
+    var crest = slug ? (global.VYX_CRESTS || {})[slug] : null
+    if (crest && (crest.school === schoolA || crest.school === schoolB)) return global.VYX_RESONANCE.CREST_BONUS_MULT
+  } catch (e) {
+    vyxResErr('crestMult', e)
+  }
+  return 1.0
+}
+
+function vyxResTriggerReaction(reactionId, target, attacker, partner, triggerDmg, isDuo, nowTick, crestMult) {
   var cfg = global.VYX_RESONANCE
   var rx = cfg.REACTIONS[reactionId]
   if (!rx) return
@@ -284,9 +296,10 @@ function vyxResTriggerReaction(reactionId, target, attacker, partner, triggerDmg
   var isBoss = vyxResIsBoss(target)
   var duoMult = isDuo ? cfg.DUO_BONUS_MULT : 1.0
   var flat = rx.flat[tier - 1] || rx.flat[0]
-  // Bosses above 1024 HP take damage divided by their overflow. Undo that here, the reaction hit is divided again.
-  var realHit = triggerDmg * global.vyxGetEffectiveOverflow(target)
-  var baseDmg = (realHit * rx.pct + flat) * duoMult
+  // Legacy compatibility: old saved mobs with vyx_overflow > 1.0 still divide incoming damage.
+  var legacyOv = global.vyxGetEffectiveOverflow(target)
+  var realHit = legacyOv > 1.0 ? triggerDmg * legacyOv : triggerDmg
+  var baseDmg = (realHit * rx.pct + flat) * duoMult * (crestMult || 1.0)
 
   // Judgement bonus on undead
   if (reactionId === 'judgement') {
@@ -393,6 +406,7 @@ function vyxResTriggerReaction(reactionId, target, attacker, partner, triggerDmg
   } finally {
     vyxResInReaction = false
   }
+  if (typeof vyxContractOnResonance === 'function') vyxContractOnResonance(attacker, isDuo ? partner : null, target)
 }
 
 EntityEvents.afterHurt(function (event) {
@@ -451,7 +465,9 @@ EntityEvents.afterHurt(function (event) {
                 partner = vyxFindPlayerByUuid(target.level.server, existing.playerUuid)
               }
             }
-            vyxResTriggerReaction(reactionId, target, attacker, partner, dmg, diffPlayer, nowTick)
+            var crestMult = vyxResCrestMult(attacker, existing.school, hit.school)
+            if (partner && crestMult === 1.0) crestMult = vyxResCrestMult(partner, existing.school, hit.school)
+            vyxResTriggerReaction(reactionId, target, attacker, partner, dmg, diffPlayer, nowTick, crestMult)
             return
           }
         }

@@ -1,0 +1,712 @@
+{
+	id: "4C15EC6F14744FF8"
+	filename: "guide_path_battlemage"
+	group: "36AB245B206727E2"
+	icon: { id: "vyx:emblem_battlemage" }
+	autofocus_id: "6D701373AE28C265"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 15
+	quest_links: [
+		{
+			id: "7AC077FD5B0B94A9"
+			linked_quest: "27A888C397DF9193"
+			x: -3.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "5F1C1AD7CD59F980"
+			linked_quest: "6F2B14F2E4CCEE1D"
+			x: 0.0d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "7274B69F204794ED"
+			linked_quest: "51737374F936F86E"
+			x: 0.0d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "50DD5A3E39D6773E"
+			linked_quest: "5DFAED126FE382A5"
+			x: 2.5d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "5F9178DDF0024E6D"
+			linked_quest: "5BA2BB9A3FD1B776"
+			x: 5.0d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "63CBB3E50E2C8381"
+			linked_quest: "36917625F891BE48"
+			x: 7.5d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "4CE658E9C9426ABD"
+			linked_quest: "627E068B1DCB891F"
+			x: 10.0d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "497A1C93DC860D32"
+			linked_quest: "1F580C2320966BCF"
+			x: 12.5d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "15E1D378309E1AD4"
+			linked_quest: "23B16F6B65460E9D"
+			x: 2.5d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "1ABBC4DA9DE02BB3"
+			linked_quest: "3F60F506D2BDB542"
+			x: 5.0d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "128F4B1805B36449"
+			linked_quest: "736749CF1F00C74F"
+			x: 0.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "6D701373AE28C265"
+			icon: { id: "irons_spellbooks:iron_spell_book" }
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:iron_spell_book", count: 1 }
+					count: 1
+					id: "3E483F0CC4A270F3"
+				}
+				{
+					type: "item"
+					item: { id: "simplyswords:iron_longsword", count: 1 }
+					count: 1
+					id: "3C2DD93E10ECC816"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 45, id: "644085A087A4AF2F" }
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:arcane_essence", count: 1 }
+					count: 6
+					id: "2CF5AABD0124911B"
+				}
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:common_ink", count: 1 }
+					count: 2
+					id: "6556F44256552CC2"
+				}
+			]
+			dependencies: [ "27A888C397DF9193" ]
+		}
+		{
+			id: "5A3DC3F2F92CB662"
+			icon: { id: "irons_spellbooks:inscription_table" }
+			x: 2.5d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:inscription_table", count: 1 }
+					count: 1
+					id: "48B927D58F4761EA"
+				}
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:alchemist_cauldron", count: 1 }
+					count: 1
+					id: "738E634C3020E87E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 75, id: "21DE4E3E0A23E60E" }
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:uncommon_ink", count: 1 }
+					count: 2
+					id: "3C7F9A99F8D4E7D6"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:glass_bottle", count: 1 }
+					count: 8
+					id: "6ED5DB82851A6439"
+				}
+			]
+			dependencies: [ "6D701373AE28C265" ]
+		}
+		{
+			id: "267F502DD8884F12"
+			icon: { id: "spartan_weaponry_unofficial:diamond_halberd" }
+			x: 2.5d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "silentgear:crimson_steel_ingot", count: 1 }
+					count: 2
+					id: "72D3247AAA8B1D88"
+				}
+				{
+					type: "item"
+					item: { id: "spartan_weaponry_unofficial:diamond_halberd", count: 1 }
+					count: 1
+					id: "2FF1DB31FC3DF892"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 115, id: "20163F9F9E28E7EA" }
+				{
+					type: "item"
+					item: { id: "silentgear:crimson_iron_ingot", count: 1 }
+					count: 4
+					id: "78D7657DE2EB34EF"
+				}
+				{
+					type: "item"
+					item: { id: "spartan_weaponry_unofficial:handle", count: 1 }
+					count: 2
+					id: "3CFBDBCA86D0DAE2"
+				}
+			]
+			dependencies: [ "6D701373AE28C265" ]
+		}
+		{
+			id: "311D0723F3A9E231"
+			icon: { id: "farmers_spell:cinderous_stove" }
+			x: 2.5d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "farmers_spell:cinderous_stove", count: 1 }
+					count: 1
+					id: "1569E1F650CD3F93"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_dust", count: 1 }
+					count: 4
+					id: "79D55AA03F702A73"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 110, id: "25E5BB309DE67355" }
+				{
+					type: "item"
+					item: { id: "farmers_spell:arcane_cocoa", count: 1 }
+					count: 2
+					id: "44E1CA5D7A1F348E"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_dust", count: 1 }
+					count: 4
+					id: "31F4858764282D06"
+				}
+			]
+			dependencies: [ "5A3DC3F2F92CB662" ]
+		}
+		{
+			id: "6AE7FF22C3D25017"
+			icon: { id: "irons_spellbooks:arcane_anvil" }
+			x: 5.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:arcane_anvil", count: 1 }
+					count: 1
+					id: "742FDBB07ACD6D32"
+				}
+				{
+					type: "item"
+					item: { id: "ars_nouveau:source_gem_block", count: 1 }
+					count: 1
+					id: "3089A8CFF685FBC7"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 115, id: "170B14D7E6490F62" }
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:blank_rune", count: 1 }
+					count: 2
+					id: "1B183225F13D4B4D"
+				}
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:arcane_essence", count: 1 }
+					count: 8
+					id: "28C809CEE468B33C"
+				}
+			]
+			dependencies: [ "5A3DC3F2F92CB662" ]
+		}
+		{
+			id: "4B34272D37AF27ED"
+			icon: { id: "ars_nouveau:enchanters_sword" }
+			x: 5.0d
+			y: -2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:spellbreaker", count: 1 }
+					count: 1
+					id: "1EDC79F804C26B3A"
+				}
+				{
+					type: "item"
+					item: { id: "ars_nouveau:enchanters_sword", count: 1 }
+					count: 1
+					id: "2B8B79FEB5E8A1EF"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 155, id: "22D352E4F41C6E0D" }
+				{
+					type: "item"
+					item: { id: "ars_nouveau:source_gem", count: 1 }
+					count: 6
+					id: "28501BDA0F1380B2"
+				}
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:rare_ink", count: 1 }
+					count: 2
+					id: "21991D6440D7526C"
+				}
+			]
+			dependencies: [ "6AE7FF22C3D25017", "267F502DD8884F12" ]
+		}
+		{
+			id: "620720CE325EA11E"
+			icon: { id: "simplyswords:runic_tablet" }
+			x: 7.5d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "simplyswords:runic_tablet", count: 1 }
+					count: 1
+					id: "6D91D9ACF5A97733"
+				}
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:netherite_spell_book", count: 1 }
+					count: 1
+					id: "2DB4098EB36B8F68"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 200, id: "3BC90A4917EC5F1A" }
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:epic_ink", count: 1 }
+					count: 2
+					id: "6AE6F09C91785A97"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:netherite_scrap", count: 1 }
+					count: 2
+					id: "32CFA7893B13562F"
+				}
+			]
+			dependencies: [ "4B34272D37AF27ED" ]
+		}
+		{
+			id: "591F6B2C1C1E0091"
+			icon: { id: "create_wizardry:mana_siphon" }
+			x: 5.0d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create_wizardry:mana_siphon", count: 1 }
+					count: 1
+					id: "2D828A717633639F"
+				}
+				{
+					type: "item"
+					item: { id: "create_wizardry:arcane_pipe", count: 1 }
+					count: 4
+					id: "797F1DB3774A1D58"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 145, id: "60346D6499235222" }
+				{
+					type: "item"
+					item: { id: "create_wizardry:arcane_sheet", count: 1 }
+					count: 4
+					id: "49A2A37FCBD7638C"
+				}
+				{
+					type: "item"
+					item: { id: "create:brass_ingot", count: 1 }
+					count: 6
+					id: "5382919CBA3B98A6"
+				}
+			]
+			dependencies: [ "6AE7FF22C3D25017" ]
+		}
+		{
+			id: "4FB8174BA7ADB277"
+			icon: { id: "create_wizardry:blaze_caster" }
+			x: 7.5d
+			y: 2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create_wizardry:blaze_caster", count: 1 }
+					count: 1
+					id: "6E10CD0A2D9C0B73"
+				}
+				{
+					type: "item"
+					item: { id: "create_wizardry:channeler", count: 1 }
+					count: 1
+					id: "30D49DA09E33A89D"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 195, id: "584F802F09B2F0FD" }
+				{
+					type: "item"
+					item: { id: "create_wizardry:arcane_pump", count: 1 }
+					count: 2
+					id: "17F042FD90FC2AAC"
+				}
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:lightning_bottle", count: 1 }
+					count: 4
+					id: "6DA43E3307D8B389"
+				}
+			]
+			dependencies: [ "591F6B2C1C1E0091" ]
+		}
+		{
+			id: "1A72FB9CD46C5A57"
+			icon: { id: "irons_spellbooks:upgrade_orb" }
+			x: 7.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:upgrade_orb", count: 1 }
+					count: 1
+					id: "5671DDE522DF94EB"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:sigil_of_socketing", count: 1 }
+					count: 1
+					id: "570A507826C7CE97"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 185, id: "472BDC115BEDCCEF" }
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:blank_rune", count: 1 }
+					count: 4
+					id: "728C013150B5FE9E"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_dust", count: 1 }
+					count: 6
+					id: "50C0E972DCE9836E"
+				}
+			]
+			dependencies: [ "6AE7FF22C3D25017", "311D0723F3A9E231" ]
+		}
+		{
+			id: "25D14B3825BEB91A"
+			icon: { id: "reliquified_irons_spells_and_spellbooks:ring_of_blades" }
+			x: 10.0d
+			y: -2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "reliquified_irons_spells_and_spellbooks:ring_of_blades"
+						count: 1
+					}
+					count: 1
+					id: "5F91F8F549716CB9"
+				}
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:cooldown_upgrade_orb", count: 1 }
+					count: 1
+					id: "5D83117F928E0919"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 240, id: "1FE6EA488F058B95" }
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:epic_ink", count: 1 }
+					count: 2
+					id: "2F23B597C2976181"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 20
+					id: "37FA5515953D95BC"
+				}
+			]
+			dependencies: [ "620720CE325EA11E", "1A72FB9CD46C5A57" ]
+		}
+		{
+			id: "76C12107ADD833F6"
+			icon: { id: "cataclysm_spellbooks:ignis_spell_book" }
+			x: 10.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "cataclysm_spellbooks:ignis_spell_book", count: 1 }
+					count: 1
+					id: "1F996EAA79544343"
+				}
+				{
+					type: "item"
+					item: { id: "cataclysm_spellbooks:technomancy_upgrade_orb", count: 1 }
+					count: 1
+					id: "2EED6FF439F7C17F"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 265, id: "1267C07A295FD8A2" }
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:legendary_ink", count: 1 }
+					count: 1
+					id: "2285D48022E28E32"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 20
+					id: "6DBB9D4089375191"
+				}
+			]
+			dependencies: [ "1A72FB9CD46C5A57", "620720CE325EA11E" ]
+		}
+		{
+			id: "231395A8FBC0B6DD"
+			icon: { id: "vyx:keystone_spellsteel" }
+			x: 12.5d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:keystone_spellsteel", count: 1 }
+					count: 1
+					id: "66586866CA25161F"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 340, id: "1F9EA1306BE01268" }
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:legendary_ink", count: 1 }
+					count: 2
+					id: "51A15CEA0C198076"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_dust", count: 1 }
+					count: 8
+					id: "2C9406CF9716FBD3"
+				}
+			]
+			dependencies: [ "76C12107ADD833F6", "4FB8174BA7ADB277" ]
+		}
+		{
+			id: "19D4DCC15155E119"
+			icon: { id: "vyx:emblem_battlemage" }
+			x: 15.0d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "cataclysm_spellbooks:codex_of_malice_spell_book", count: 1 }
+					count: 1
+					id: "2C360608A9CF9CD3"
+				}
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:eldritch_manuscript", count: 1 }
+					count: 1
+					id: "1F588ACBBDB98FAD"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 460, id: "113F2A9929EAFA52" }
+				{
+					type: "item"
+					item: { id: "vyx:emblem_battlemage", count: 1 }
+					count: 1
+					id: "215CB2559A3C2EAB"
+				}
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:legendary_ink", count: 1 }
+					count: 2
+					id: "2C922D0F0DEE1C77"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 32
+					id: "5E07DC1CFC48BC24"
+				}
+			]
+			dependencies: [ "231395A8FBC0B6DD", "25D14B3825BEB91A" ]
+		}
+		{
+			id: "2DD041D27C18C93D"
+			icon: { id: "irons_spellbooks:arcane_essence" }
+			x: 7.5d
+			y: 5.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "kill"
+					entity: "irons_spellbooks:dead_king"
+					value: 1
+					id: "544DAF26EB2B9CD8"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 180, id: "1D8A880389548940" }
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:epic_ink", count: 1 }
+					count: 2
+					id: "1A3A07EE8CAE7799"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 12
+					id: "6183732452AABF03"
+				}
+			]
+			dependencies: [ "4FB8174BA7ADB277" ]
+		}
+		{
+			id: "5B4DF30DF87877FD"
+			icon: { id: "irons_spellbooks:cinder_essence" }
+			x: 10.0d
+			y: 2.5d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "kill"
+					entity: "irons_spellbooks:fire_boss"
+					value: 1
+					id: "1583D81B584AB555"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 275, id: "46E3B1D3475909A5" }
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:legendary_ink", count: 1 }
+					count: 1
+					id: "1C7044583927430F"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 18
+					id: "4E04D5486D62002C"
+				}
+			]
+			dependencies: [ "1A72FB9CD46C5A57" ]
+		}
+	]
+}

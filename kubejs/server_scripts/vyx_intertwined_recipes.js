@@ -276,14 +276,14 @@ ServerEvents.recipes(event => {
     S: 'apotheosis:sigil_of_socketing',
   }).id('vyx:intertwined_runic_tablet')
 
-  // 21. Apotheosis Godforged Pearl (Stellaris Space Heavy Metal + T4 Boss + Bruiser T3 + Sigil)
+  // 21. Apotheosis Godforged Pearl (Desh from the Moon or Mars + T4 Boss + Bruiser T3 + Sigil)
   event.remove({ output: 'apotheosis:godforged_pearl', not: { id: /^vyx:/ } })
   event.shaped('apotheosis:godforged_pearl', [
     'HBH',
     'RSR',
     'HBH',
   ], {
-    H: 'stellaris:heavy_metal_ingot',
+    H: '#c:ingots/desh',
     B: '#vyx:boss_t4',
     R: '#vyx:bruiser_t3',
     S: 'apotheosis:sigil_of_socketing',

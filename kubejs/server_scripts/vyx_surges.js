@@ -10,6 +10,7 @@ const VyxSurgeAABB = Java.loadClass('net.minecraft.world.phys.AABB')
 const VyxSurgeLivingEntity = Java.loadClass('net.minecraft.world.entity.LivingEntity')
 const VyxSurgeMobSpawnType = Java.loadClass('net.minecraft.world.entity.MobSpawnType')
 const VyxSurgeHoverEvent = Java.loadClass('net.minecraft.network.chat.HoverEvent')
+const VyxSurgeUUID = Java.loadClass('java.util.UUID')
 const VyxSurgeHoverAction = Java.loadClass('net.minecraft.network.chat.HoverEvent$Action')
 
 var VyxSurgeFTBChunksAPI = null
@@ -67,6 +68,44 @@ var VYX_SURGE_DIM_NAMES = {
   'stellaris:mars': 'Mars',
   'stellaris:venus': 'Venus',
   'stellaris:mercury': 'Mercury',
+  'stellaris:jupiter': 'Jupiter',
+  'ad_astra:moon': 'the Moon',
+  'ad_astra:mars': 'Mars',
+  'ad_astra:venus': 'Venus',
+  'ad_astra:mercury': 'Mercury',
+  'ad_astra:glacio': 'Glacio',
+  'divinerpg:eden': 'Eden',
+  'divinerpg:wildwood': 'the Wildwood',
+  'divinerpg:apalachia': 'Apalachia',
+  'divinerpg:skythern': 'Skythern',
+  'divinerpg:mortum': 'Mortum',
+}
+
+function vyxGetSurgeMobsForDim(surge, dimId) {
+  if (surge.mobsByDim && surge.mobsByDim[dimId] && surge.mobsByDim[dimId].length > 0) {
+    return surge.mobsByDim[dimId]
+  }
+  return surge.mobs || []
+}
+
+function vyxGetSurgeMiniBossForDim(surge, dimId, allowRare) {
+  if (allowRare && surge.rareMiniBosses && surge.rareMiniBosses.length > 0) {
+    var chance = surge.rareMiniBossChance || 0.25
+    if (Math.random() < chance) {
+      return surge.rareMiniBosses[Math.floor(Math.random() * surge.rareMiniBosses.length)]
+    }
+  }
+  if (surge.miniBossByDim && surge.miniBossByDim[dimId]) {
+    return surge.miniBossByDim[dimId]
+  }
+  return surge.miniBoss || null
+}
+
+function vyxGetSurgeBonusDropsForDim(surge, dimId) {
+  if (surge.bonusDropsByDim && surge.bonusDropsByDim[dimId] && surge.bonusDropsByDim[dimId].length > 0) {
+    return surge.bonusDropsByDim[dimId]
+  }
+  return surge.bonusDrops || []
 }
 
 // =========================================================================
@@ -115,6 +154,10 @@ function vyxSurgeCfg() {
     groupRadius: 48,
     activeWaveCheckRadius: 64,
     bossBarHideRadius: 56,
+    bloodMoonChance: 0.125,
+    bloodMoonGraceDays: 3,
+    nightStart: 12500,
+    nightEnd: 23000,
   }
 }
 
@@ -140,6 +183,8 @@ function vyxLoadState(server) {
       participants: {},
       minibossUuid: '',
       runId: '',
+      lastNight: -1,
+      bloodMoonDue: false,
     }
     vyxSaveState(server, init)
     return init
@@ -174,6 +219,8 @@ function vyxLoadState(server) {
     participants: partMap,
     minibossUuid: String(tag.getString('miniboss_uuid') || ''),
     runId: String(tag.getString('run_id') || ''),
+    lastNight: tag.contains('last_night') ? Number(tag.getInt('last_night')) : -1,
+    bloodMoonDue: Boolean(tag.getBoolean('blood_moon_due')),
   }
 }
 
@@ -196,6 +243,8 @@ function vyxSaveState(server, st) {
     tag.putString('participants', Object.keys(st.participants || {}).join(','))
     tag.putString('miniboss_uuid', String(st.minibossUuid || ''))
     tag.putString('run_id', String(st.runId || ''))
+    tag.putInt('last_night', Math.floor(st.lastNight))
+    tag.putBoolean('blood_moon_due', Boolean(st.bloodMoonDue))
     sp.put('vyx_surges', tag)
   } catch (e) {
     vyxSurgeLogOnce('save_state', e)
@@ -311,7 +360,8 @@ function vyxBuildSurgeHover(surge, dimId) {
   if (surge.peaceful) {
     lines.push('Type: Peaceful Festival (no hostile waves)')
   } else {
-    lines.push('Waves: ' + surge.waves + ' | Final Boss: ' + (surge.miniBoss ? surge.miniBoss.name : 'Elite'))
+    var mbHover = vyxGetSurgeMiniBossForDim(surge, dimId, false)
+    lines.push('Waves: ' + surge.waves + ' | Final Boss: ' + (mbHover ? mbHover.name : 'Elite'))
   }
   lines.push('Use /vyxsurge off to opt out.')
   return Component.literal(lines.join('\n'))
@@ -518,7 +568,8 @@ function vyxUpdateSurgeBar(server, st, surge) {
     } catch (e) {}
   }
 
-  var dur = Math.max(1, vyxSurgeCfg().durationTicks)
+  var cfg = vyxSurgeCfg()
+  var dur = Math.max(1, surge.nightOnly ? (cfg.nightEnd - cfg.nightStart) : cfg.durationTicks)
   var prog = Math.max(0.0, Math.min(1.0, Number(st.ticksLeft) / dur))
   try {
     rt.bar.setProgress(prog)
@@ -658,31 +709,35 @@ function vyxSpawnSurgeMob(server, level, mobId, pos, surge, waveNum, isMiniBoss)
     pd.putInt('vyx_surge_wave', waveNum)
     pd.putInt('vyx_surge_no_player', 0)
 
-    if (isMiniBoss && surge.miniBoss) {
+    var mbDef = (isMiniBoss && typeof isMiniBoss === 'object')
+      ? isMiniBoss
+      : (isMiniBoss ? surge.miniBoss : null)
+    if (mbDef) {
       pd.putBoolean('vyx_surge_miniboss', true)
-      if (surge.miniBoss.name) {
-        entity.setCustomName(Component.literal(surge.miniBoss.name))
+      if (mbDef.name) {
+        entity.setCustomName(Component.literal(mbDef.name))
         entity.setCustomNameVisible(true)
       }
-      if (surge.miniBoss.elite && entity.isLiving()) {
+      if (mbDef.elite && entity.isLiving()) {
         // Scaled elite (not in global.VYX_BOSSES): boost stats to fit dimension tier
+        pd.putBoolean('vyx_dungeon_scaled', true) // vyx_dungeon_difficulty.js must not scale it again
         var hpAttr = entity.getAttribute('minecraft:generic.max_health')
-        if (hpAttr && surge.miniBoss.hpMult) {
-          var newHp = Math.min(1024.0, Number(hpAttr.getBaseValue()) * surge.miniBoss.hpMult)
+        if (hpAttr && mbDef.hpMult) {
+          var newHp = Math.min(1024.0, Number(hpAttr.getBaseValue()) * mbDef.hpMult)
           hpAttr.setBaseValue(newHp)
           entity.setHealth(newHp)
         }
         var dmgAttr = entity.getAttribute('minecraft:generic.attack_damage')
-        if (dmgAttr && surge.miniBoss.dmgMult) {
-          dmgAttr.setBaseValue(Number(dmgAttr.getBaseValue()) * surge.miniBoss.dmgMult)
+        if (dmgAttr && mbDef.dmgMult) {
+          dmgAttr.setBaseValue(Number(dmgAttr.getBaseValue()) * mbDef.dmgMult)
         }
         var armAttr = entity.getAttribute('minecraft:generic.armor')
-        if (armAttr && surge.miniBoss.armorAdd) {
-          armAttr.setBaseValue(Number(armAttr.getBaseValue()) + surge.miniBoss.armorAdd)
+        if (armAttr && mbDef.armorAdd) {
+          armAttr.setBaseValue(Number(armAttr.getBaseValue()) + mbDef.armorAdd)
         }
         var scAttr = entity.getAttribute('minecraft:generic.scale')
-        if (scAttr && surge.miniBoss.scale) {
-          scAttr.setBaseValue(surge.miniBoss.scale)
+        if (scAttr && mbDef.scale) {
+          scAttr.setBaseValue(mbDef.scale)
         }
         entity.potionEffects.add('minecraft:glowing', 24000, 0, false, false)
       }
@@ -746,31 +801,38 @@ function vyxSpawnWaveForAnchor(server, level, anchorX, anchorY, anchorZ, extraPl
     return { spawned: 0, reason: 'active_wave_present' }
   }
 
+  var dimId = String(level.dimension)
+  var mobPool = vyxGetSurgeMobsForDim(surge, dimId)
+  if (mobPool.length === 0) {
+    return { spawned: 0, reason: 'no_mobs' }
+  }
+
   var isFinal = waveNum >= surge.waves
+  var miniBossDef = isFinal ? vyxGetSurgeMiniBossForDim(surge, dimId, true) : null
   var baseCount = 5 + Math.floor(Math.random() * 4) // 5-8 mobs
   var desiredCount = baseCount + Math.max(0, extraPlayers)
   var room = cfg.maxWorldSurgeMobs - existingMobs.length
-  var miniReserve = (isFinal && surge.miniBoss) ? 1 : 0
+  var miniReserve = miniBossDef ? 1 : 0
   var mobCount = Math.max(0, Math.min(desiredCount, room - miniReserve))
 
   var spawnedIds = []
   var miniBossEnt = null
 
   for (var i = 0; i < mobCount; i++) {
-    var mobId = surge.mobs[Math.floor(Math.random() * surge.mobs.length)]
+    var mobId = mobPool[Math.floor(Math.random() * mobPool.length)]
     var pos = vyxFindSafeSpawnPos(server, level, anchorX, anchorY, anchorZ, 12, 26)
     if (!pos) continue
     var ent = vyxSpawnSurgeMob(server, level, mobId, pos, surge, waveNum, false)
     if (ent) spawnedIds.push(mobId)
   }
 
-  if (isFinal && surge.miniBoss && (existingMobs.length + spawnedIds.length) < cfg.maxWorldSurgeMobs) {
+  if (isFinal && miniBossDef && (existingMobs.length + spawnedIds.length) < cfg.maxWorldSurgeMobs) {
     var bossPos = vyxFindSafeSpawnPos(server, level, anchorX, anchorY, anchorZ, 14, 24)
     if (bossPos) {
-      miniBossEnt = vyxSpawnSurgeMob(server, level, surge.miniBoss.id, bossPos, surge, waveNum, true)
+      miniBossEnt = vyxSpawnSurgeMob(server, level, miniBossDef.id, bossPos, surge, waveNum, miniBossDef)
       if (miniBossEnt) {
         st.minibossUuid = String(miniBossEnt.uuid)
-        spawnedIds.push(surge.miniBoss.id)
+        spawnedIds.push(miniBossDef.id)
       }
     }
   }
@@ -779,6 +841,7 @@ function vyxSpawnWaveForAnchor(server, level, anchorX, anchorY, anchorZ, extraPl
     spawned: spawnedIds.length,
     mobs: spawnedIds,
     miniBoss: miniBossEnt ? String(miniBossEnt.uuid) : null,
+    miniBossName: (miniBossEnt && miniBossDef && miniBossDef.name) ? miniBossDef.name : null,
     reason: spawnedIds.length > 0 ? 'ok' : 'no_spawn_pos',
   }
 }
@@ -816,8 +879,10 @@ function vyxTrySpawnWaves(server, st, surge) {
     )
     if (res.spawned > 0) {
       anySpawned = true
+      var fallbackMb = vyxGetSurgeMiniBossForDim(surge, st.dim, false)
+      var bossLabel = res.miniBossName || (fallbackMb ? fallbackMb.name : 'Elite')
       var label = nextWave >= surge.waves
-        ? ('Final Wave (' + nextWave + '/' + surge.waves + ') — ' + (surge.miniBoss ? surge.miniBoss.name : 'Elite') + ' has arrived!')
+        ? ('Final Wave (' + nextWave + '/' + surge.waves + ') — ' + bossLabel + ' has arrived!')
         : ('Wave ' + nextWave + '/' + surge.waves + ' approaches!')
       for (var k = 0; k < grp.length; k++) {
         try {
@@ -850,7 +915,8 @@ function vyxApplyAmbientToPlayers(server, st, surge) {
     for (var e = 0; e < surge.ambientEffects.length; e++) {
       var eff = surge.ambientEffects[e]
       try {
-        p.potionEffects.add(eff.id, 100, eff.amplifier || 0, true, false)
+        // Night Vision flashes the screen in its last 10 seconds, so it is renewed well before that.
+        p.potionEffects.add(eff.id, eff.id === 'minecraft:night_vision' ? 300 : 100, eff.amplifier || 0, true, false)
       } catch (err) {
         vyxSurgeLogOnce('ambient_eff_' + eff.id, err)
       }
@@ -884,14 +950,24 @@ function vyxChargePlayerInventoryFE(player, amount) {
 // =========================================================================
 // REWARD CACHE & BONUS DROPS
 // =========================================================================
-var vyxSurgePendingCaches = {}
+// Caches owed to players who were dead when the event ended. Kept in the save, so a restart never loses one.
+function vyxPayPendingCache(player) {
+  if (!player.isAlive()) return
+  var key = 'vyx_surge_pending_' + String(player.uuid)
+  var pd = player.server.persistentData
+  if (!pd.contains(key)) return
+  var surge = global.VYX_SURGES[String(pd.getString(key))]
+  pd.remove(key)
+  if (surge) vyxDeliverCacheToPlayer(player, surge, { rewarded: {} })
+}
 
 function vyxDeliverCacheToPlayer(player, surge, st) {
   var uuidStr = String(player.uuid)
   if (st.rewarded[uuidStr]) return false
   st.rewarded[uuidStr] = true
   if (!player.isAlive()) {
-    vyxSurgePendingCaches[uuidStr] = surge.id // items given to a dead player are lost: pay on respawn
+    // Items given to a dead player are lost: pay on respawn.
+    player.server.persistentData.putString('vyx_surge_pending_' + uuidStr, surge.id)
     return true
   }
   try {
@@ -954,6 +1030,13 @@ function vyxStartSurge(server, surgeId, forcedDim) {
   st.surgeId = surge.id
   st.dim = dim
   st.ticksLeft = cfg.durationTicks
+  if (surge.nightOnly) {
+    // Runs until dawn. An operator can start it by day: it then gets a full night's length.
+    var clock = vyxNightClock(server)
+    st.ticksLeft = clock && clock.isNight ? cfg.nightEnd - clock.time : cfg.nightEnd - cfg.nightStart
+    st.lastNight = clock ? clock.day : st.lastNight
+    st.bloodMoonDue = false
+  }
   st.warned5m = false
   st.waveNum = 0
   st.nextWaveIn = cfg.firstWaveDelayTicks
@@ -981,7 +1064,7 @@ function vyxStopSurge(server, stoppedByOp) {
   st.surgeId = ''
   st.dim = ''
   st.ticksLeft = 0
-  st.nextSurgeTicks = vyxRandomCooldown()
+  if (!surge || !surge.nightOnly) st.nextSurgeTicks = vyxRandomCooldown()
   st.warned5m = false
   st.waveNum = 0
   st.nextWaveIn = 0
@@ -995,6 +1078,47 @@ function vyxStopSurge(server, stoppedByOp) {
     vyxAnnounceSurgeEnd(server, surge, dim, Boolean(stoppedByOp))
   }
   return { ok: true, removedMobs: removed }
+}
+
+// =========================================================================
+// BLOOD MOON: ONE ROLL PER NIGHT, INDEPENDENT OF THE SURGE ROTATION
+// =========================================================================
+function vyxNightClock(server) {
+  var level = vyxGetLevelByDim(server, 'minecraft:overworld')
+  if (!level) return null
+  var total = Number(level.getDayTime())
+  var time = total % 24000
+  var cfg = vyxSurgeCfg()
+  return {
+    day: Math.floor(total / 24000),
+    time: time,
+    isNight: time >= cfg.nightStart && time < cfg.nightEnd,
+  }
+}
+
+// Returns true when a Blood Moon was started this tick.
+function vyxTickBloodMoon(server, st, online) {
+  var clock = vyxNightClock(server)
+  if (!clock || !clock.isNight || online.length === 0) return false
+  var cfg = vyxSurgeCfg()
+  if (st.lastNight !== clock.day) {
+    st.lastNight = clock.day
+    if (clock.day >= cfg.bloodMoonGraceDays && Math.random() < cfg.bloodMoonChance) st.bloodMoonDue = true
+    vyxSaveState(server, st)
+  }
+  if (!st.bloodMoonDue || st.active) return false // waits for a running surge, or for the next night
+  var anyOptedIn = false
+  for (var i = 0; i < online.length; i++) {
+    if (!vyxIsOptedOut(online[i])) anyOptedIn = true
+  }
+  if (!anyOptedIn) {
+    st.bloodMoonDue = false
+    vyxSaveState(server, st)
+    return false
+  }
+  // Too little night left for its waves: keep it for the next night.
+  if (cfg.nightEnd - clock.time < cfg.firstWaveDelayTicks + 2 * cfg.minWaveIntervalTicks) return false
+  return vyxStartSurge(server, 'blood_moon', 'minecraft:overworld').ok
 }
 
 function vyxPickRandomEligibleSurge(server, onlinePlayers) {
@@ -1043,6 +1167,8 @@ ServerEvents.tick(event => {
       vyxRecordVisitedDim(online[i])
     }
 
+    if (vyxTickBloodMoon(server, st, online)) return
+
     if (!st.active) {
       vyxClearSurgeBar()
       if (online.length === 0) return
@@ -1050,6 +1176,12 @@ ServerEvents.tick(event => {
       if (st.nextSurgeTicks <= 0) {
         var chosen = vyxPickRandomEligibleSurge(server, online)
         if (chosen) {
+          if (global.VYX_SURGES[chosen.id].nightOnly) {
+            // Its old share of the rotation stays quiet, so the other surges keep their rate.
+            st.nextSurgeTicks = vyxRandomCooldown()
+            vyxSaveState(server, st)
+            return
+          }
           vyxStartSurge(server, chosen.id, chosen.dim)
           return
         } else {
@@ -1074,6 +1206,10 @@ ServerEvents.tick(event => {
     if (online.length === 0) return
 
     st.ticksLeft -= interval
+    if (surge.nightOnly) {
+      var now = vyxNightClock(server)
+      if (now && now.day !== st.lastNight && !now.isNight) st.ticksLeft = 0 // slept through, dawn came early
+    }
     if (!st.warned5m && st.ticksLeft <= vyxSurgeCfg().warningBeforeEndTicks && st.ticksLeft > 0) {
       st.warned5m = true
       vyxAnnounceSurgeWarning(server, surge, st.dim)
@@ -1210,18 +1346,26 @@ EntityEvents.death(event => {
         }
         vyxDeliverCacheToPlayer(p, surge, st)
       }
+      // Anyone who helped and is offline right now is paid at the next login.
+      var helped = Object.keys(st.participants)
+      for (var h = 0; h < helped.length; h++) {
+        if (st.rewarded[helped[h]] || server.getPlayerList().getPlayer(VyxSurgeUUID.fromString(helped[h]))) continue
+        server.persistentData.putString('vyx_surge_pending_' + helped[h], surge.id)
+        st.rewarded[helped[h]] = true
+      }
       vyxSaveState(server, st)
       return
     }
 
-    // 2. Hostile mob killed by player in surge dimension -> surge bonus drop
-    if (!entity.isMonster()) return
+    // 2. Hostile mob (or surge wave mob) killed by player in surge dimension -> surge bonus drop
+    if (!entity.isMonster() && !(pd && pd.getBoolean('vyx_surge_mob'))) return
     var kp = event.source && event.source.player ? event.source.player : null
     if (!kp || vyxIsOptedOut(kp)) return
-    if (!surge.bonusDrops || surge.bonusDrops.length === 0) return
+    var bonusDrops = vyxGetSurgeBonusDropsForDim(surge, st.dim)
+    if (!bonusDrops || bonusDrops.length === 0) return
 
     if (Math.random() < (surge.bonusDropChance || 0.20)) {
-      var dropDef = vyxPickWeightedDrop(surge.bonusDrops)
+      var dropDef = vyxPickWeightedDrop(bonusDrops)
       if (dropDef) {
         var cnt = dropDef.min + Math.floor(Math.random() * (Math.max(0, dropDef.max - dropDef.min) + 1))
         var stack = Item.of(dropDef.item, cnt)
@@ -1238,18 +1382,19 @@ EntityEvents.death(event => {
 PlayerEvents.loggedIn(event => {
   try {
     vyxRecordVisitedDim(event.player)
-  } catch (e) {}
+    vyxPayPendingCache(event.player)
+  } catch (e) {
+    vyxSurgeLogOnce('login', e)
+  }
 })
 
 PlayerEvents.respawned(event => {
   try {
     vyxRecordVisitedDim(event.player)
-    var pendingId = vyxSurgePendingCaches[String(event.player.uuid)]
-    if (pendingId) {
-      delete vyxSurgePendingCaches[String(event.player.uuid)]
-      vyxDeliverCacheToPlayer(event.player, global.VYX_SURGES[pendingId], { rewarded: {} })
-    }
-  } catch (e) {}
+    vyxPayPendingCache(event.player)
+  } catch (e) {
+    vyxSurgeLogOnce('pending_cache', e)
+  }
 })
 
 PlayerEvents.loggedOut(event => {

@@ -136,7 +136,7 @@ HUNTS = {
         "Ignis",
         "cataclysm:ignitium_ingot",
         "Use an Eye of Flame to locate a Burning Arena in Nether Wastes and pack maximum fire resistance, healing, and mobility. Clear a clean fighting ring before waking Ignis at the Altar of Fire.|"
-        "Expect brutal melee combos and flames that punish greed, earning three Ignitium Ingots on victory. Hold one ingot, which fills a T4 boss or martial slot and crafts two Godforged Pearls with Heavy Metal, gem dust, and an ender pearl.",
+        "Expect brutal melee combos and flames that punish greed, earning three Ignitium Ingots on victory. Hold one ingot, which fills a T4 boss or martial slot and crafts two Godforged Pearls with Desh, gem dust, and an ender pearl.",
     ),
     "b_ender_guardian": (
         "Ender Guardian",

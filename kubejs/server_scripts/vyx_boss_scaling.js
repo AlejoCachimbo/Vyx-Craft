@@ -1,8 +1,8 @@
 // Vyx-Craft Closed-Loop 5-Tier Boss Scaling & Party Scaling (NeoForge 1.21.1 · KubeJS 7)
-// Reads all tiers, multipliers, and armor bonuses solely from global.VYX_BOSSES / global.VYX_BOSS_TIER_STATS.
-// Uses permanent attribute modifiers (`vyx:boss_tier`) so Ice & Fire dragon stage changes
-// and chunk reloads preserve scaling, and compensates for whatever L2Hostility actually applied.
-// Effective HP above vanilla's 1024 max_health cap is stored in persistentData double `vyx_overflow`.
+// Reads all tiers, multipliers, and armor bonuses solely from global.VYX_BOSSES / VYX_NAMED_BOSSES.
+// Uses permanent attribute modifiers (`vyx:boss_tier`) so Ice & Fire dragon stage changes,
+// Vampirism Baron levels, and chunk reloads preserve scaling, compensating for L2Hostility closed-loop.
+// AttributeFix raises generic.max_health well past 1024 so real health is used directly.
 
 const VyxAttrMod = Java.loadClass('net.minecraft.world.entity.ai.attributes.AttributeModifier')
 const VyxAttrOp = Java.loadClass('net.minecraft.world.entity.ai.attributes.AttributeModifier$Operation')
@@ -81,12 +81,12 @@ function vyxCountNearbySurvivalPlayers(entity) {
   return count
 }
 
-// Tamed dragons are pets and dragon corpses are loot: neither gets boss stats, caps or party scaling.
+// Tamed pets, player-owned Goety servants, Vampirism/Werewolves minions, and corpses never get boss scaling.
 function vyxIsPetOrCorpse(entity) {
-  return !entity.isAlive() || vyxEchoIsExcluded(entity)
+  return !entity.isAlive() || global.vyxIsPlayerServantOrPet(entity) || vyxEchoIsExcluded(entity)
 }
 
-// A dragon that was scaled while wild and tamed later goes back to its own stats.
+// A mob scaled while wild and tamed/claimed later goes back to its own stats.
 function vyxClearBossScaling(entity) {
   let pdata = entity.persistentData
   if (!pdata.getBoolean('vyx_boss_v2')) return
@@ -98,6 +98,7 @@ function vyxClearBossScaling(entity) {
   if (Number(entity.getHealth()) > Number(entity.getMaxHealth())) entity.setHealth(entity.getMaxHealth())
   pdata.putDouble('vyx_overflow', 1.0)
   pdata.putBoolean('vyx_party_locked', false)
+  pdata.putDouble('vyx_party_mult', 1.0)
   pdata.putBoolean('vyx_boss_v2', false)
 }
 
@@ -114,9 +115,7 @@ function vyxSchedulePartyResetCheck(entity) {
         if (vyxCountNearbySurvivalPlayers(entity) === 0) {
           pdata.putBoolean('vyx_party_locked', false)
           pdata.putDouble('vyx_party_mult', 1.0)
-          let baseOv = Number(pdata.getDouble('vyx_base_overflow'))
-          if (!baseOv || baseOv < 1.0) baseOv = 1.0
-          pdata.putDouble('vyx_overflow', baseOv)
+          vyxApplyBossScaling(entity, false)
           return
         }
       }
@@ -132,29 +131,33 @@ function vyxApplyBossScaling(entity, preserveHpRatio) {
   // Legacy bosses from the old base-inflating script are left untouched.
   if (pdata.getBoolean('vyx_scaled') && !pdata.getBoolean('vyx_boss_v2')) return false
 
-  let target = global.vyxGetBossTarget(String(entity.type))
+  let target = global.vyxGetBossTargetForEntity(entity)
   if (!target) return false
 
   let prevMax = Number(entity.getMaxHealth())
   let prevHp = Number(entity.getHealth())
   let hpRatio = prevMax > 0 ? Math.min(1.0, Math.max(0.0, prevHp / prevMax)) : 1.0
 
-  // 1. Max Health (closed-loop against live L2Hostility modifiers; overflow above 1024)
+  let partyMult = pdata.getBoolean('vyx_party_locked')
+    ? Math.max(1.0, Number(pdata.getDouble('vyx_party_mult')) || 1.0)
+    : 1.0
+
+  // 1. Max Health (closed-loop against live L2Hostility modifiers; real HP via AttributeFix)
   let hpAttr = entity.getAttribute('minecraft:generic.max_health')
   if (hpAttr) {
     let info = vyxInspectAttr(hpAttr)
     if (info.stockVal > 0 && info.withL2Val > 0) {
-      let wantedHp = info.stockVal * target.hp
-      let desiredAttrHp = Math.min(1024.0, wantedHp)
-      let baseOverflow = wantedHp > 1024.0 ? (wantedHp / 1024.0) : 1.0
-      let modAmt = Math.max(-0.95, (desiredAttrHp / info.withL2Val) - 1.0)
+      let wantedHp = Math.min(target.hpMax, Math.max(target.hpMin, info.stockVal * target.hp)) * partyMult
+      let modAmt = Math.max(-0.95, (wantedHp / info.withL2Val) - 1.0)
       vyxSetBossMod(hpAttr, modAmt, VyxAttrOp.ADD_MULTIPLIED_TOTAL)
 
-      pdata.putDouble('vyx_base_overflow', baseOverflow)
-      let partyMult = pdata.getBoolean('vyx_party_locked')
-        ? Math.max(1.0, Number(pdata.getDouble('vyx_party_mult')) || 1.0)
-        : 1.0
-      pdata.putDouble('vyx_overflow', baseOverflow * partyMult)
+      // Migrate any old saved boss off vyx_overflow now that real max_health holds the full HP.
+      if (Number(pdata.getDouble('vyx_overflow')) > 1.0) {
+        pdata.putDouble('vyx_overflow', 1.0)
+      }
+      if (Number(pdata.getDouble('vyx_base_overflow')) > 1.0) {
+        pdata.putDouble('vyx_base_overflow', 1.0)
+      }
     }
   }
 
@@ -163,16 +166,17 @@ function vyxApplyBossScaling(entity, preserveHpRatio) {
   if (dmgAttr) {
     let dInfo = vyxInspectAttr(dmgAttr)
     if (dInfo.stockVal > 0 && dInfo.withL2Val > 0) {
-      let wantedDmg = dInfo.stockVal * target.dmg
+      let wantedDmg = Math.min(target.dmgMax, dInfo.stockVal * target.dmg)
       let dModAmt = Math.max(-0.95, (wantedDmg / dInfo.withL2Val) - 1.0)
       vyxSetBossMod(dmgAttr, dModAmt, VyxAttrOp.ADD_MULTIPLIED_TOTAL)
     }
   }
 
-  // 3. Armor (additive only — never reduces a boss's stock armor)
+  // 3. Armor (tier bonus, with the total held under the tier's limit so heavy armor does not stall a fight)
   let armorAttr = entity.getAttribute('minecraft:generic.armor')
   if (armorAttr && target.armorAdd > 0) {
-    vyxSetBossMod(armorAttr, target.armorAdd, VyxAttrOp.ADD_VALUE)
+    let ownArmor = vyxInspectAttr(armorAttr).withL2Val
+    vyxSetBossMod(armorAttr, Math.min(target.armorAdd, target.armorMax - ownArmor), VyxAttrOp.ADD_VALUE)
   }
 
   let newMax = Number(entity.getMaxHealth())
@@ -205,9 +209,9 @@ global.vyxCombatHooks.partyLock = function (target, source, attacker) {
     pdata.putDouble('vyx_party_mult', partyMult)
     pdata.putBoolean('vyx_party_locked', true)
 
-    let baseOv = Number(pdata.getDouble('vyx_base_overflow'))
-    if (!baseOv || baseOv < 1.0) baseOv = 1.0
-    pdata.putDouble('vyx_overflow', baseOv * partyMult)
+    if (partyMult > 1.001) {
+      vyxApplyBossScaling(target, true)
+    }
 
     vyxSchedulePartyResetCheck(target)
   } catch (e) {
@@ -222,8 +226,7 @@ EntityEvents.spawned(event => {
     let level = event.level
     if (!level || level.isClientSide()) return
 
-    let entityId = String(entity.type)
-    if (!global.VYX_BOSSES || !global.VYX_BOSSES[entityId]) return
+    if (!global.vyxGetBossDef(entity)) return
     if (vyxIsPetOrCorpse(entity)) {
       if (entity.isAlive()) vyxClearBossScaling(entity)
       return

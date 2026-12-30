@@ -204,7 +204,7 @@ TREES = [
                 "xp": 130,
                 "reward": "minecraft:book*12 minecraft:lapis_lazuli*16",
                 "desc": [
-                    "Craft a University from planks, a Build Tool, and books, and assign Researchers as soon as wood and food stabilize. Every University level allows another Researcher working in parallel.",
+                    "Craft a University from planks, a Build Tool, and Ars Nouveau Source Gems (instead of books — press R in EMI for the exact recipe), then assign Researchers as soon as wood and food stabilize. Every University level allows another Researcher working in parallel.",
                     "Open the Research tab to explore Combat, Technology, and Civilian trees—unlocking the Barracks, Blacksmith, Sawmill, Hospital, faster mining, extra Courier capacity, and guard health boosts.",
                     "Notice the Domum Ornamentum architecture branch below: high-tier colony blueprints request custom framed timber and shingles that are effortless to cut once you craft an Architect's Cutter."
                 ],
@@ -528,11 +528,11 @@ TREES = [
                 "icon": "farmersdelight:shepherds_pie_block",
                 "deps": ["fd_honey_ham"],
                 "xp": 160,
-                "reward": "farmersdelight:sweet_berry_cheesecake farmersdelight:netherite_knife",
+                "reward": "farmersdelight:sweet_berry_cheesecake farmersdelight:diamond_knife",
                 "desc": [
                     "Bake a Shepherd's Pie Block from baked potatoes, milk, cooked mutton, onions, and a bowl to complete the four-feast culinary quartet recognized in Vyx-Craft.",
                     "Serve bowls from your banquet hall alongside Sweet Berry Cheesecake and Apple Pie slices to keep both players and colony workers operating at peak morale.",
-                    "Claim your Netherite Knife reward as the mark of a master chef—ready to butcher endgame trophies and fuel every expedition ahead."
+                    "Claim your Diamond Knife reward as the mark of a master chef—ready to prep feasts and fuel every expedition ahead."
                 ],
             },
 
@@ -734,7 +734,7 @@ TREES = [
                 "desc": [
                     "Forge Tier 3 (Diamond, 8x) and Tier 4 (Netherite, 16x) Stack Upgrades for your highest-volume resources like cobblestone, deepslate, ore chunks, and farm harvests.",
                     "Stacking multiple Tier 4 upgrades inside a Netherite Limited Barrel holds millions of items in a single block—rivaling dedicated digital storage cells without consuming power.",
-                    "When you eventually reach massive late-game production, check JEI for Tier 5 and Omega upgrades if even millions of items are not enough."
+                    "When you eventually reach massive late-game production, check EMI for Tier 5 and Omega upgrades if even millions of items are not enough."
                 ],
             },
             {
@@ -885,11 +885,11 @@ TREES = [
                 "x": 0.0,
                 "y": 0.0,
                 "shape": "hexagon",
-                "item": "stellaris:steel_ingot*8 stellaris:coal_generator",
+                "item": "oritech:steel_ingot*8 stellaris:coal_generator",
                 "icon": "stellaris:coal_generator",
                 "deps": [],
                 "xp": 80,
-                "reward": "stellaris:steel_ingot*16 minecraft:coal_block*4",
+                "reward": "oritech:steel_ingot*16 minecraft:coal_block*4",
                 "desc": [
                     "Mine Stellaris Steel Ore or alloy Steel Ingots through your tech workshop—every early cable, tank, suit piece, and launch pad consumes steel in bulk.",
                     "Craft a Coal Generator from seven steel ingots, a lapis lazuli above, and a blast furnace in the center, then load coal or charcoal to produce steady Forge Energy for your launchpad machines.",
@@ -907,7 +907,7 @@ TREES = [
                 "icon": "stellaris:solar_panel",
                 "deps": ["st_steel_coal_gen"],
                 "xp": 95,
-                "reward": "stellaris:cable*12 stellaris:steel_nugget*18",
+                "reward": "stellaris:cable*12 mekanism:nugget_steel*18",
                 "desc": [
                     "Craft Stellaris Cables from wool, steel nuggets, and a steel ingot to link generators cleanly to your Water Separator and Fuel Refinery.",
                     "Build a Solar Panel to generate maintenance-free daytime power on Earth—and continuous high-efficiency sunlight on airless worlds like the Moon and space stations.",
@@ -928,7 +928,7 @@ TREES = [
                 "reward": "stellaris:oxygen_tank*2 minecraft:water_bucket",
                 "desc": [
                     "Stack a steel nugget above two steel ingots to forge at least four Oxygen Tanks—two go into crafting the Water Separator, one into your Space Suit chestplate, and spares stay ready for refills.",
-                    "Craft the Water Separator with a water bucket flanked by two Oxygen Tanks, lapis above, and steel filling the remaining slots. Supply both power and water to split H2O into Oxygen and Hydrogen.",
+                    "The Water Separator uses a Mekanism Basic Control Circuit (instead of lapis) alongside Oxygen Tanks, steel, and a water bucket — press R in EMI for the exact recipe. Supply power and water to split H2O into Oxygen and Hydrogen.",
                     "Always fill your suit and spare Oxygen Tanks here before takeoff; a freshly crafted tank starts completely empty and will not save you in vacuum."
                 ],
             },
@@ -943,7 +943,7 @@ TREES = [
                 "icon": "stellaris:space_suit_chestplate",
                 "deps": ["st_oxygen_water_sep"],
                 "xp": 145,
-                "reward": "stellaris:big_oxygen_tank stellaris:cosmo_bread*8",
+                "reward": "stellaris:big_oxygen_tank farmersdelight:steak_and_potatoes*8",
                 "desc": [
                     "Craft all four pieces of the Space Suit using steel, white wool, copper, redstone, tinted glass, a redstone lamp for the visor, and an Oxygen Tank inside the chestplate.",
                     "Load filled Oxygen Tanks into the chestplate or directly charge the suit at your Water Separator, and verify your oxygen HUD bar reads full before boarding any rocket.",
@@ -981,8 +981,8 @@ TREES = [
                 "xp": 220,
                 "reward": "stellaris:heavy_metal_ingot*8 minecraft:redstone_block*2",
                 "desc": [
-                    "In Vyx-Craft, the Rocket Station is a Tier 4 campaign gate: first conquer the End or The Otherside and obtain a Tier 4 Boss Trophy, a Tier 4 Catalyst, and two Tier 4 Realm materials (such as Dragon Breath or Echo materials).",
-                    "Craft the Rocket Station with four steel ingots in the corners, the Tier 4 Catalyst above, the Tier 4 Boss Trophy in the center flanked by Tier 4 Realm items, and a crafting table below.",
+                    "In Vyx-Craft, the Rocket Station is a Tier 4 campaign gate: conquer the End or The Otherside for a Tier 4 Boss Trophy, a Tier 4 Catalyst, and two Tier 4 Realm materials.",
+                    "It also requires steel, a crafting table, an Astral Sorcery Starmetal Ingot (there is a boss-route recipe in EMI if you skip Astral Sorcery), and a Resonating Gem or Nether Star — press R in EMI for the exact recipe.",
                     "Hold the finished Rocket Station in your inventory long enough for both this tree and the Campaign Map to register the milestone, then set it down in your hangar."
                 ],
             },
@@ -997,7 +997,7 @@ TREES = [
                 "icon": "stellaris:rocket_engine",
                 "deps": ["st_rocket_station"],
                 "xp": 200,
-                "reward": "stellaris:fuel_bucket*2 stellaris:steel_ingot*16",
+                "reward": "stellaris:fuel_bucket*2 oritech:steel_ingot*16",
                 "desc": [
                     "Craft a Rocket Engine from two Heavy Metal Plates/Blocks flanking redstone above steel legs—or use Vyx-Craft's Endgame Convergence recipe with a Tier 4 Tech part, two Tier 4 Realm materials, four steel, and a Tier 4 Catalyst to forge two engines at once.",
                     "Craft one Rocket Nose Cone from steel and redstone, plus four Rocket Fins (five steel each) to stabilize your launch vehicle during ascent.",
@@ -1101,11 +1101,11 @@ TREES = [
                 "x": 30.0,
                 "y": 0.0,
                 "shape": "diamond",
-                "item": "stellaris:uranium_ingot*4 stellaris:solerium*4",
-                "icon": "stellaris:uranium_ingot",
+                "item": "mekanism:ingot_uranium*4 stellaris:solerium*4",
+                "icon": "mekanism:ingot_uranium",
                 "deps": ["st_venus_expedition"],
                 "xp": 410,
-                "reward": "stellaris:uranium_ingot*4 stellaris:solerium*4",
+                "reward": "mekanism:ingot_uranium*4 stellaris:solerium*4",
                 "desc": [
                     "Launch inward to sun-baked Mercury, bringing heat mitigation, spare oxygen, and a full Rover or Jet Suit to traverse fractured volcanic basins quickly.",
                     "Mine Mercury Uranium Ore and Mercury Solerium Ore, smelting them into Uranium Ingots and gleaming Solerium.",
@@ -1179,7 +1179,7 @@ TREES = [
                 "icon": "stellaris:pumpjack",
                 "deps": ["st_oil_refinery", "st_oxygen_distributor"],
                 "xp": 175,
-                "reward": "stellaris:pipe_t1*12 stellaris:steel_ingot*16",
+                "reward": "stellaris:pipe_t1*12 oritech:steel_ingot*16",
                 "desc": [
                     "Use your Oil Finder to locate a high-yield oil chunk, then craft a Pumpjack Drill (Heavy Metal, steel nuggets, diamond) and assemble the Pumpjack rig above it.",
                     "Power the Pumpjack and route its crude oil output directly through fluid pipes into one or more Fuel Refineries for hands-free rocket fuel and diesel.",
@@ -1247,14 +1247,14 @@ TREES = [
                 "x": 20.0,
                 "y": -2.5,
                 "shape": "circle",
-                "item": "stellaris:vacuumator stellaris:cosmo_bread*4",
+                "item": "stellaris:vacuumator",
                 "icon": "stellaris:vacuumator",
                 "deps": ["st_station_plating"],
                 "xp": 175,
-                "reward": "stellaris:big_blue_can*4 stellaris:cosmo_coffee*4",
+                "reward": "stellaris:big_blue_can*4 farmersdelight:apple_cider*4",
                 "desc": [
-                    "Craft a Vacuumator from steel, lapis, and a bucket to vacuum-seal foods into space-safe cans and prepare rations built for long planetary expeditions.",
-                    "Keep Cosmo Bread, Cosmo Coffee, and canned provisions stocked in your space station pantry so your Auto-Feeder suit module never runs dry on Mars or Venus.",
+                    "Craft a Vacuumator from steel, lapis, and a bucket to vacuum-seal foods into space-safe cans built for long planetary expeditions.",
+                    "Keep canned provisions stocked in your space station pantry so your Auto-Feeder suit module never runs dry on Mars or Venus.",
                     "Pair your Vacuumator with an Oxygen Distributor greenhouse on the Moon to grow fresh produce right in orbit."
                 ],
             },
@@ -1323,7 +1323,7 @@ TREES = [
                 "icon": "stellaris:radioactive_generator",
                 "deps": ["st_energy_banks"],
                 "xp": 340,
-                "reward": "stellaris:uranium_ingot*6 stellaris:t4_bank",
+                "reward": "mekanism:ingot_uranium*6 stellaris:t4_bank",
                 "desc": [
                     "Once your Mercury expedition brings home Uranium Ingots, craft a Radioactive Generator from steel, lapis, and uranium to produce immense continuous power independent of sunlight.",
                     "Pair the Radioactive Generator with a Tier 4 Energy Bank to sustain sprawling multi-room space stations, automated refineries, and AE2 outposts anywhere in the solar system.",
@@ -1335,7 +1335,7 @@ TREES = [
             {
                 "id": "st_heavy_metal",
                 "title": "Heavy Metal Ingots & Plates",
-                "subtitle": "Forge aerospace alloy needed for Engines & Godforged Pearls",
+                "subtitle": "Forge the alloy that rocket engines and plates need",
                 "x": 7.5,
                 "y": 2.5,
                 "shape": "hexagon",
@@ -1345,9 +1345,9 @@ TREES = [
                 "xp": 165,
                 "reward": "stellaris:heavy_metal_ingot*8 stellaris:heavy_metal_plate",
                 "desc": [
-                    "Smelt steel into Heavy Metal Ingots and compress nine ingots in a 3x3 grid into Heavy Metal Plates. Almost every mid- and high-tier Stellaris machine, engine, and vehicle relies on this alloy.",
-                    "In Vyx-Craft, Heavy Metal Ingots also bridge directly into combat endgame: four Heavy Metal Ingots, a Tier 4 Boss Trophy, Bruiser Tier 3 materials, and a Sigil of Socketing forge Apotheosis Godforged Pearls.",
-                    "If you defeat Cataclysm's Ignis, you can even use a Remembrance shortcut with Ignitium and Heavy Metal to craft two Godforged Pearls at once!"
+                    "Smelt iron ingots into Heavy Metal Ingots and compress nine ingots in a 3x3 grid into Heavy Metal Plates. Almost every mid- and high-tier Stellaris machine, engine, and vehicle relies on this alloy.",
+                    "In Vyx-Craft, Desh Ingots also bridge directly into combat endgame: four Desh Ingots, a Tier 4 Boss Trophy, Bruiser Tier 3 materials, and a Sigil of Socketing forge Apotheosis Godforged Pearls.",
+                    "If you defeat Cataclysm's Ignis, you can even use a Remembrance shortcut with Ignitium and Desh to craft two Godforged Pearls at once!"
                 ],
             },
             {
@@ -1415,7 +1415,7 @@ TREES = [
                 "icon": "stellaris:rover",
                 "deps": ["st_suit_modules"],
                 "xp": 200,
-                "reward": "stellaris:fuel_bucket*2 stellaris:steel_block*2",
+                "reward": "stellaris:fuel_bucket*2 oritech:steel_block*2",
                 "desc": [
                     "Craft a Planetary Rover from Heavy Metal Ingots, iron, a cable, redstone, and a bucket, then pack it inside your rocket cargo bay alongside spare Fuel.",
                     "Deploy the Rover on the Moon, Mars, or Mercury to cover vast stretches of cratered terrain in seconds while carrying extra mining loot in its trunk.",
@@ -1429,13 +1429,13 @@ TREES = [
                 "x": 20.0,
                 "y": 2.5,
                 "shape": "gear",
-                "item": "stellaris:big_fuel_tank_upgrade stellaris:big_rocket_upgrade",
+                "item": "stellaris:big_fuel_tank_upgrade",
                 "icon": "stellaris:big_fuel_tank_upgrade",
                 "deps": ["st_rover", "st_first_rocket"],
                 "xp": 230,
                 "reward": "stellaris:normal_rocket_upgrade stellaris:fuel_bucket*3",
                 "desc": [
-                    "Craft the Big Fuel Tank Upgrade and Big Rocket Upgrade to retrofit your launch vehicle for heavier cargo loads and deeper interplanetary hops.",
+                    "Craft the Big Fuel Tank Upgrade to expand your launch vehicle's fuel reserves for deeper interplanetary hops.",
                     "Socket rocket upgrades inside the Rocket Station interface before placing your rocket on the launch pad.",
                     "Larger tanks remove the stress of cutting fuel reserves razor-thin when exploring Mars, Venus, and Mercury."
                 ],
@@ -1453,7 +1453,7 @@ TREES = [
                 "xp": 270,
                 "reward": "stellaris:hydrogen_bucket*2 stellaris:desh_ingot*8",
                 "desc": [
-                    "Combine a Desh Block, two Ice Shards, and six diamonds to forge a Hydrogen Motor—your first leap beyond conventional liquid-fuel rocketry.",
+                    "Forge a Hydrogen Motor using lunar Desh, Ice Shards, and a Starbound Alloy keystone — press R in EMI for the exact recipe. It is your first leap beyond liquid-fuel rocketry.",
                     "Remember all the Hydrogen your Water Separator produced as a byproduct of making Oxygen? Pipe it into tanks to fuel Hydrogen Motors cleanly.",
                     "Upgrading propulsion makes repeat supply flights between the Moon, Mars, and Venus fast and economical."
                 ],
@@ -1469,7 +1469,7 @@ TREES = [
                 "icon": "stellaris:jet_module",
                 "deps": ["st_suit_modules"],
                 "xp": 230,
-                "reward": "stellaris:gravity_normalizer_module stellaris:desh_ingot*4",
+                "reward": "stellaris:gravity_normalizer_module stellaris:heavy_metal_ingot*6",
                 "desc": [
                     "Craft a Tier 2 Base Module and Jet Module to prepare your suit ecosystem for full thruster flight and advanced orbital maneuvers.",
                     "Claim the Gravity Normalizer Module reward to stabilize movement when working on low-gravity moons or zero-G orbital space stations.",
@@ -1507,7 +1507,7 @@ TREES = [
                 "xp": 330,
                 "reward": "stellaris:fuel_bucket*4 stellaris:t2_bank",
                 "desc": [
-                    "Assemble the Jet Suit Chestplate from Desh Ingots, steel, redstone, and a Big Oxygen Tank, then charge both its oxygen and thruster fuel tanks before suiting up.",
+                    "Assemble the Jet Suit Chestplate using Desh, steel, a Big Oxygen Tank, and a Starbound Alloy keystone — press R in EMI for the exact recipe. Charge both its oxygen and thruster fuel tanks before suiting up.",
                     "Equip the full Jet Suit to boost across chasms, hover while building space station decks, and escape swarms on hostile planets.",
                     "Socket your Auto-Feeder, Fuel, and Gravity Normalizer modules at the Upgrade Station for the ultimate space explorer rig."
                 ],
@@ -1523,9 +1523,9 @@ TREES = [
                 "icon": "stellaris:radioactive_motor",
                 "deps": ["st_jet_suit_chest", "st_hydrogen_motor"],
                 "xp": 420,
-                "reward": "stellaris:plutonium_ingot*4 stellaris:corronium_ingot*4",
+                "reward": "stellaris:fuel_bucket*2 stellaris:heavy_metal_ingot*8",
                 "desc": [
-                    "Combine a Desh Block, two Ice Shards, and six Uranium Ingots from Mercury to construct the Radioactive Motor—Stellaris's apex rocket engine.",
+                    "Construct the Radioactive Motor using Desh, Ice Shards, Uranium Ingots, and a Starbound Alloy keystone — press R in EMI for the exact recipe. It is Stellaris's apex rocket engine.",
                     "Install it into your flagship interplanetary rocket for rapid, reliable crossings across the entire inner and outer solar system.",
                     "Between nuclear propulsion, a fully moduled Jet Suit, and pressurized orbital stations, the cosmos belongs to you."
                 ],
@@ -1543,7 +1543,7 @@ TREES = [
                 "icon": "stellaris:steel_pickaxe",
                 "deps": ["st_steel_coal_gen"],
                 "xp": 90,
-                "reward": "stellaris:steel_shovel stellaris:steel_ingot*8",
+                "reward": "stellaris:steel_shovel oritech:steel_ingot*8",
                 "desc": [
                     "Forge a Stellaris Steel Pickaxe and Steel Sword from your early aerospace steel stock—reliable, enchantable hardware for excavating dense Moon and Mars basalt.",
                     "Unlike vanilla iron, Stellaris Steel tools carry generous durability for long expedition shafts where returning to an anvil means launching back to Earth.",
@@ -1553,37 +1553,37 @@ TREES = [
             {
                 "id": "st_vacuum_lighting",
                 "title": "Vacuum-Safe Lighting",
-                "subtitle": "Illuminate airless tunnels where vanilla torches extinguish",
+                "subtitle": "Light airless tunnels with Glowstone or Sea Lanterns",
                 "x": 5.0,
                 "y": 2.5,
                 "shape": "square",
-                "item": "stellaris:coal_lantern*4 stellaris:coal_torch*8",
-                "icon": "stellaris:coal_lantern",
+                "item": "minecraft:glowstone*8 minecraft:sea_lantern*4",
+                "icon": "minecraft:sea_lantern",
                 "deps": ["st_steel_tools", "st_oxygen_water_sep"],
                 "xp": 110,
-                "reward": "stellaris:coal_lantern*8 minecraft:glowstone*8",
+                "reward": "minecraft:sea_lantern*8 minecraft:glowstone*8",
                 "desc": [
-                    "Vanilla torches snuff out on airless planets without an active Oxygen Distributor—pack Stellaris Coal Lanterns, Coal Torches, or Glowstone before stepping onto the Moon.",
-                    "Place Coal Lanterns around your landing pad, airlock doors, and ore tunnels so hostile space mobs never ambush you in pitch darkness.",
+                    "Regular torches go out in space where there is no oxygen. Pack Glowstone or Sea Lanterns before stepping onto airless worlds like the Moon.",
+                    "Place vacuum-safe lights around your landing pad, airlock doors, and ore tunnels so hostile space mobs never ambush you in pitch darkness.",
                     "Keeping sealed corridors well lit also lets you spot leaks and structural gaps quickly while pressurizing new habitat wings."
                 ],
             },
             {
                 "id": "st_fuel_rocket_motor",
-                "title": "Fuel Rocket Motor & Compact Hull",
-                "subtitle": "Build nimble scout rockets alongside your heavy lifter",
+                "title": "Fuel Rocket Motor",
+                "subtitle": "Craft a spare rocket engine for backup and scout builds",
                 "x": 10.0,
                 "y": 5.0,
                 "shape": "gear",
-                "item": "stellaris:rocket_engine stellaris:small_rocket_upgrade",
+                "item": "stellaris:rocket_engine",
                 "icon": "stellaris:rocket_engine",
                 "deps": ["st_heavy_casing"],
                 "xp": 185,
                 "reward": "stellaris:tiny_rocket_upgrade stellaris:fuel_bucket*2",
                 "desc": [
-                    "Craft a dedicated Fuel Rocket Motor and Small Rocket Upgrade inside your hangar to experiment with compact chassis layouts for fast orbital hops.",
+                    "Craft a dedicated Rocket Engine inside your hangar to build a spare rocket for quick orbital hops.",
                     "Keeping a secondary scout rocket parked at your launch complex guarantees you can mount an immediate rescue run if a teammate runs dry on fuel off-world.",
-                    "Swap motors cleanly inside the Rocket Station as you graduate from Fuel Motors to Desh Hydrogen and Mercury Radioactive propulsion."
+                    "Swap motors cleanly inside the Rocket Station as you graduate from standard engines to Desh Hydrogen and Mercury Radioactive propulsion."
                 ],
             },
             {
@@ -1715,18 +1715,18 @@ TREES = [
             {
                 "id": "st_lunar_colony_pantry",
                 "title": "Extraterrestrial Crops & Rations",
-                "subtitle": "Stockpile alien fruits and cheese blocks for deep-space crews",
+                "subtitle": "Stockpile alien fruits and lunar cheese for deep-space crews",
                 "x": 27.5,
                 "y": -5.0,
                 "shape": "circle",
-                "item": "stellaris:cheese_block*2 stellaris:moon_fruit*4 stellaris:mars_fruit*4",
-                "icon": "stellaris:cheese_block",
+                "item": "stellaris:cheese*4 stellaris:moon_fruit*4 stellaris:mars_fruit*4",
+                "icon": "stellaris:cheese",
                 "deps": ["st_powah_orbital_link"],
                 "xp": 280,
-                "reward": "stellaris:cosmo_coffee*8 stellaris:big_green_can*4",
+                "reward": "farmersdelight:apple_cider*8 stellaris:big_green_can*4",
                 "desc": [
-                    "Gather Moon Berries, Moon Fruit, and Mars Fruit during planetary expeditions, and compress lunar Cheese into Cheese Blocks for compact pantry storage.",
-                    "Process your harvests alongside Cosmo Bread and Cosmo Coffee inside a pressurized habitat Vacuumator so every crew member's Auto-Feeder Module stays full.",
+                    "Gather Moon Berries, Moon Fruit, and Mars Fruit during planetary expeditions, and look for Cheese in the chests of Moon villages, mines and dungeons.",
+                    "Seal your harvests inside vacuum cans at a pressurized habitat Vacuumator so every crew member's Auto-Feeder Module stays full.",
                     "A well-stocked orbital galley turns multi-planet mining marathons into comfortable, self-sustaining deployments."
                 ],
             },
@@ -1773,8 +1773,8 @@ TREES = [
                 "x": 30.0,
                 "y": 2.5,
                 "shape": "diamond",
-                "item": "stellaris:uranium_block*2 stellaris:solerium*12",
-                "icon": "stellaris:uranium_block",
+                "item": "mekanism:block_uranium*2 stellaris:solerium*12",
+                "icon": "mekanism:block_uranium",
                 "deps": ["st_venus_exotics", "st_mercury_expedition"],
                 "xp": 430,
                 "reward": "stellaris:radioactive_generator stellaris:solerium*8",
@@ -1816,7 +1816,7 @@ TREES = [
                 "reward": "draconicevolution:draconium_block*2 stellaris:heavy_metal_plate*4",
                 "desc": [
                     "Compress lunar Desh and Martian Plutonium into permanent reserve blocks—cementing an inexhaustible supply of Tier 5 Space Metals for Vyx-Craft's pinnacle recipes.",
-                    "Your space metals directly unlock Draconic Evolution's Wyvern Core, while Heavy Metal Plates and Ignitium forge Apotheosis Godforged Pearls for endgame combat.",
+                    "Your space metals directly unlock Draconic Evolution's Wyvern Core, while Desh and Ignitium forge Apotheosis Godforged Pearls for endgame combat.",
                     "Carry the bonus Draconium Blocks straight into the Draconic Evolution • Fusion, Reactors & Chaos chapter to prepare for the Chaos Guardian!"
                 ],
             },
@@ -1918,7 +1918,7 @@ TREES = [
                 "xp": 210,
                 "reward": "draconicevolution:basic_crafting_injector*2 minecraft:iron_block*4",
                 "desc": [
-                    "Craft Basic Crafting Injectors from a Draconium Core, two diamonds, an iron block, and stone—make at least eight for recipes plus a spare to place inside the Core when upgrading.",
+                    "Craft Basic Crafting Injectors using a Draconium Core, diamonds, and Ice & Fire Dragonbone (instead of an iron block) — press R in EMI for the exact recipe. Make at least eight for recipes plus a spare to upgrade inside the Core.",
                     "Place the Injectors facing inward toward the Fusion Crafting Core at least one air block away (two to four blocks gives clean cable routing) and wire high-throughput FE power into every Injector.",
                     "The Fusion Core itself takes no power directly; only the surrounding Injectors draw energy during fusion."
                 ],
@@ -1972,7 +1972,7 @@ TREES = [
                 "xp": 360,
                 "reward": "draconicevolution:awakened_core draconicevolution:wyvern_core*2",
                 "desc": [
-                    "Fuse an Awakened Core using a Nether Star in the Fusion Core surrounded by four Wyvern Cores and four Awakened Draconium Ingots on Wyvern-tier Injectors.",
+                    "Fuse an Awakened Core using a Nether Star, Wyvern Cores, Awakened Draconium, and a Divine Relic keystone on Wyvern-tier Injectors — press R in EMI for the exact recipe.",
                     "Awakened Cores unlock the Draconic Chestpiece, Staff of Power, Draconic Crystals, Reactor Stabilizers, and the next injector tier.",
                     "In Vyx-Craft, Awakened Cores also count as pinnacle endgame crafting items alongside Chaos Shards and Venusian metals."
                 ],
@@ -2026,7 +2026,7 @@ TREES = [
                 "xp": 500,
                 "reward": "draconicevolution:chaotic_core draconicevolution:chaotic_capacitor",
                 "desc": [
-                    "Upgrade your Awakened Crafting Injectors into Chaotic Crafting Injectors using Chaotic Cores, Large Chaos Fragments, and Dragon Eggs or Awakened alloys (check JEI for exact injector counts).",
+                    "Upgrade your Awakened Crafting Injectors into Chaotic Crafting Injectors using Chaotic Cores, Large Chaos Fragments, and Dragon Eggs or Awakened alloys (check EMI for exact injector counts).",
                     "Chaotic Injectors process fusion crafts almost instantaneously and unlock Chaotic Staffs, Bows, Chestpieces, and Chaotic Modules.",
                     "You have mastered the highest technological pinnacle in Vyx-Craft—claim your Chaotic Capacitor and forge truly godlike modular equipment."
                 ],
@@ -2282,7 +2282,7 @@ TREES = [
                 "xp": 190,
                 "reward": "draconicevolution:wyvern_energy_core draconicevolution:draconium_core*4",
                 "desc": [
-                    "Craft a Wyvern Energy Core as the power cell for Wyvern weapons and armor, then assemble a Wyvern Flux Capacitor to recharge your equipped gear straight from your inventory or Curios slot.",
+                    "Craft a Wyvern Energy Core as the power cell for Wyvern weapons and armor, then assemble a Wyvern Flux Capacitor to recharge your equipped gear straight from your inventory or Accessories slot.",
                     "Right-click or keybind the Capacitor's charge mode to automatically top off armor, held tools, and hotbar items during long boss fights.",
                     "Never enter a high-tier arena without a charged Capacitor—Draconic shields absorb lethal blows strictly from your energy pool."
                 ],
@@ -2301,7 +2301,7 @@ TREES = [
                 "reward": "draconicevolution:module_core*4 draconicevolution:draconium_ingot*16",
                 "desc": [
                     "Fuse a Wyvern Chestpiece in your Fusion Chamber—unlike traditional four-piece armor, Draconic Evolution 1.21.1 packs your energy shield, flight, speed, and protection into a modular Chestpiece grid!",
-                    "Equip the Chestpiece in your chest or Curios slot (allowing you to wear favorite armored leggings, boots, and helmets underneath!) and press the Module Grid keybind to install upgrade modules.",
+                    "Equip the Chestpiece in your chest or Accessories slot (allowing you to wear favorite armored leggings, boots, and helmets underneath!) and press the Module Grid keybind to install upgrade modules.",
                     "Unlocking the Wyvern Chestpiece immediately opens the Module Grid branch directly below so you can customize shields, flight, and survivability."
                 ],
             },
@@ -2545,20 +2545,19 @@ TREES = [
             # --- EXPANDED DRACONIC BRANCHES: Utilities, Dislocators, Tier 8 Energy, Reactor Safety & Convergence (17 quests) ---
             {
                 "id": "de_info_tablet",
-                "title": "Info Tablet & Starter Generator",
-                "subtitle": "Carry full Energy Core blueprints and portable field FE",
+                "title": "Starter Generator",
+                "subtitle": "Make FE anywhere from solid fuel",
                 "x": 0.0,
                 "y": -2.5,
                 "shape": "circle",
-                "item": "draconicevolution:info_tablet draconicevolution:generator",
-                "icon": "draconicevolution:info_tablet",
+                "item": "draconicevolution:generator",
+                "icon": "draconicevolution:generator",
                 "deps": ["de_draconium"],
                 "xp": 115,
                 "reward": "draconicevolution:draconium_dust*16 minecraft:coal_block*4",
                 "desc": [
-                    "Craft the Draconic Info Tablet early to read official documentation on every Fusion Injector tier, Energy Core multiblock layer, Crystal network rule, and Reactor containment curve.",
                     "Assemble a Draconic Generator as a compact solid-fuel FE source for remote charging benches or emergency kickstart power at isolated End outposts.",
-                    "Checking the Info Tablet before assembling Energy Cores or Reactors prevents costly misalignments and keeps your vault floor clean."
+                    "Follow the pages of this tab in order before you build Energy Cores or Reactors, because a misplaced block there is expensive."
                 ],
             },
             {
@@ -2611,7 +2610,7 @@ TREES = [
                 "reward": "draconicevolution:draconium_core*4 minecraft:ender_pearl*16",
                 "desc": [
                     "Craft the Item Dislocator and upgrade it to the Awakened/Advanced Item Dislocator to instantaneously teleport nearby ground drops directly to your feet—even across lava or void gaps!",
-                    "Shift-right-click the magnet in your hotbar or Curios slot to toggle it on and off whenever you want to leave dropped items for teammates or ritual altars.",
+                    "Shift-right-click the magnet in your hotbar or Accessories slot to toggle it on and off whenever you want to leave dropped items for teammates or ritual altars.",
                     "In Chaos Island fights, an active Advanced Item Dislocator ensures Chaos Shards never tumble into the End void when the central crystal shatters."
                 ],
             },
@@ -2792,7 +2791,7 @@ TREES = [
                 "desc": [
                     "Forge dedicated Chaotic Sword, Axe, and Pickaxe loadouts alongside your Chaotic Staff of Power so you never have to rearrange module tiles between combat and megabuilding.",
                     "Load your Chaotic Sword exclusively with Chaotic Damage, AoE, and Energy Modules for devastating boss DPS, while dedicating your Chaotic Pickaxe to Fortune, Junk Filter, and massive excavation grids.",
-                    "Pair them with your Chaotic Capacitor in Curios auto-charge mode for uninterrupted infinite-durability performance."
+                    "Pair them with your Chaotic Capacitor in Accessories auto-charge mode for uninterrupted infinite-durability performance."
                 ],
             },
             {

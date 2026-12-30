@@ -112,12 +112,11 @@ function getBossBarSpec(entity) {
     }
   }
   var typeId = String(entity.type)
-  var bosses = global.VYX_BOSSES
-  if (!bosses) return null
-  var def = bosses[typeId]
+  if (global.vyxIsPlayerServantOrPet(entity)) return null
+  var def = global.vyxGetBossDef(entity)
   if (!def || def.native) return null
   if (!isDragonEligible(entity, typeId)) return null
-  var dotKey = 'entity.' + typeId.replace(':', '.')
+  var dotKey = def.id ? ('entity.' + def.id.replace(':', '.')) : ('entity.' + typeId.replace(':', '.'))
   return {
     external: false,
     mini: Boolean(def.mini),

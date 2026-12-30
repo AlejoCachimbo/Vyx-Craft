@@ -19,13 +19,14 @@ ServerEvents.tags('fluid', function (event) {
 
 ServerEvents.recipes(function (event) {
   // === 1:1 Lossless Blood Bucket Conversions (EvilCraft <-> Neo Vitae) ===
+  // The result is a full bucket already, so the old one must not leave an empty bucket behind.
   event.shapeless('neovitae:essentia_vitae_bucket', [
     'evilcraft:bucket_blood',
-  ]).id('vyx:compat_blood_evilcraft_to_neovitae_bucket')
+  ]).consumeIngredient('evilcraft:bucket_blood').id('vyx:compat_blood_evilcraft_to_neovitae_bucket')
 
   event.shapeless('evilcraft:bucket_blood', [
     'neovitae:essentia_vitae_bucket',
-  ]).id('vyx:compat_blood_neovitae_to_evilcraft_bucket')
+  ]).consumeIngredient('neovitae:essentia_vitae_bucket').id('vyx:compat_blood_neovitae_to_evilcraft_bucket')
 
   // === EvilCraft Condensed Blood (500 mB each) -> Neo Vitae Essentia Vitae Bucket (1,000 mB) ===
   event.shapeless('neovitae:essentia_vitae_bucket', [

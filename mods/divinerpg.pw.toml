@@ -1,0 +1,13 @@
+name = "DivineRPG"
+filename = "divinerpg-1.10.10.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/F3kLpGw6/versions/WqUxfI6s/divinerpg-1.10.10.1.jar"
+hash-format = "sha512"
+hash = "7e2f6f7e526625bee4d2109d0529cb76d90082831ae90972642f6e9a42e5c750e7edebcd28a8dd6498b7850f6e3ec69171e95dd9710dd789ef450fde1374c090"
+
+[update]
+[update.modrinth]
+mod-id = "F3kLpGw6"
+version = "WqUxfI6s"

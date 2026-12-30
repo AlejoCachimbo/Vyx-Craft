@@ -6,13 +6,49 @@
 	autofocus_id: "24EB9AA50AE8CA92"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 25
+	order_index: 105
 	quest_links: [
 		{
 			id: "7E2F5164EC63368F"
 			linked_quest: "27A888C397DF9193"
 			x: -3.0d
 			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "5DC7A40DD599ABB8"
+			linked_quest: "611596B9EF6F5BBC"
+			x: 0.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "6A5509841F9EC8B0"
+			linked_quest: "39A98B8E216B36D3"
+			x: 2.5d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "53925D1910EBFB65"
+			linked_quest: "5CA70C1102758B91"
+			x: 5.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2499E454B701F32A"
+			linked_quest: "1CA83857E906D89F"
+			x: 7.5d
+			y: 8.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -492,7 +528,7 @@
 				}
 				{
 					type: "item"
-					item: { id: "iceandfire:silver_ingot", count: 1 }
+					item: { id: "occultism:silver_ingot", count: 1 }
 					count: 8
 					id: "7E4C0ECCB2DC2F36"
 				}
@@ -597,7 +633,7 @@
 		}
 		{
 			id: "7F870F5CF2524BFA"
-			icon: { id: "iceandfire:dragonforge_fire_core" }
+			icon: { id: "iceandfire:dragonforge_fire_core_disabled" }
 			x: 15.0d
 			y: -2.5d
 			shape: "square"
@@ -605,7 +641,7 @@
 			tasks: [
 				{
 					type: "item"
-					item: { id: "iceandfire:dragonforge_fire_core", count: 1 }
+					item: { id: "iceandfire:dragonforge_fire_core_disabled", count: 1 }
 					count: 1
 					id: "6AE10D85799E4DA5"
 				}
@@ -1030,8 +1066,8 @@
 				{ type: "xp", xp: 260, id: "3E1745236B226B9B" }
 				{
 					type: "item"
-					item: { id: "cataclysm:cursium_ingot", count: 1 }
-					count: 2
+					item: { id: "cataclysm:black_steel_ingot", count: 1 }
+					count: 6
 					id: "4B902A27F96878B3"
 				}
 				{

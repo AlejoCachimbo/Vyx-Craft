@@ -1,4 +1,5 @@
 {
+  "schema_version": 1,
   "blacklist_item_id_regex": "pickaxe|shovel|hoe|fishing_rod|wrench|screwdriver|hammer_blueprint|blade_part|sword_blade|katana_blade|dagger_blade|knife_blade|machete_blade|sickle_blade|shear_blades|trident_prongs",
   "fallback_compatibility": [
     {
@@ -108,11 +109,11 @@
   ],
   "ranged_weapons": [
     {
-      "item_id_regex": "crossbow",
+      "item_id_regex": "two_handed_crossbow",
       "weapon_attributes": "bettercombat:crossbow_two_handed_heavy"
     },
     {
-      "item_id_regex": "bow",
+      "item_id_regex": "two_handed_bow",
       "weapon_attributes": "bettercombat:bow_two_handed_heavy"
     }
   ]

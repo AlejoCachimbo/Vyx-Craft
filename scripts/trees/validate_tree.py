@@ -23,7 +23,11 @@ else:
     ENTITY_CATALOG = None
     print(f"WARNING: Entity catalog not found at {ENTITY_CATALOG_PATH} — entity ID checks are SKIPPED!", file=sys.stderr)
 
-VALID_GROUPS = {"core", "rpg", "engineering", "magic", "realms", "endgame"}
+VALID_GROUPS = {"core", "main", "p_engineer", "p_archmage", "p_occultist", "p_warrior", "p_voyager", "hybrids",
+                "engineering", "transport", "magic", "dark", "rpg", "realms", "endgame"}
+LEGACY_PATH = ITEM_CATALOG_PATH.parent / "data/legacy_quests.tsv"
+LEGACY = {l.split("\t")[0] for l in LEGACY_PATH.read_text(encoding="utf-8").splitlines()} if LEGACY_PATH.exists() else None
+TREE_DIR = Path(__file__).resolve().parent
 VALID_SHAPES = {"circle", "hexagon", "square", "diamond", "gear", "pentagon", "octagon", "rsquare"}
 
 
@@ -63,11 +67,23 @@ def validate_module(path: Path) -> tuple[int, int, list[str]]:
         if CATALOG is not None and icon not in CATALOG:
             errors.append(f"{slug}: chapter icon '{icon}' not in {ITEM_CATALOG_PATH.name}")
         qs = t.get("quests", [])
-        if len(qs) < 15:
-            errors.append(f"{slug}: only {len(qs)} quests (expected rich branching tree >= 15)")
+        is_path = slug.startswith(("path_", "main_", "hybrid_"))
+        if slug.startswith("hybrid_"):
+            if not 4 <= len(t.get("crest", [])) <= 7:
+                errors.append(f"{slug}: crest needs 4 to 7 ingredients")
+            for i in t.get("crest", []):
+                if not i.startswith("#"):
+                    check_item_spec(i, f"{slug}.crest", errors)
+        low, high = (7, 20) if is_path else (15, 90)
+        if not low <= len(qs) <= high:
+            errors.append(f"{slug}: {len(qs)} quests (expected {low}..{high})")
         by_id = {}
         coords = [("welcome_link", -3.0, 0.0)]
+        for hop in t.get("links", []):
+            coords.append(("link_" + hop["to"], float(hop["x"]), float(hop["y"])))
         for q in qs:
+            if q.get("legacy") and LEGACY is not None and q["legacy"] not in LEGACY:
+                errors.append(f"{slug}: unknown legacy seed '{q['legacy']}'")
             qid = q.get("id", "")
             if not qid or qid in by_id:
                 errors.append(f"{slug}: invalid/duplicate quest id '{qid}'")
@@ -77,6 +93,10 @@ def validate_module(path: Path) -> tuple[int, int, list[str]]:
             desc = q.get("desc", [])
             if not isinstance(desc, list) or len(desc) < 2 or any(not isinstance(s, str) or len(s) < 20 for s in desc):
                 errors.append(f"{slug}/{qid}: desc must be list of >=2 detailed strings")
+            if "{" in "".join(map(str, [q.get("title"), q.get("subtitle"), *desc])):
+                errors.append(f"{slug}/{qid}: '{{' is not allowed in quest text")
+            if not q.get("reward"):
+                errors.append(f"{slug}/{qid}: missing item reward")
             if q.get("shape", "circle") not in VALID_SHAPES:
                 errors.append(f"{slug}/{qid}: invalid shape '{q.get('shape')}'")
             xp = q.get("xp", 0)

@@ -3,18 +3,39 @@
     "minecraft",
     "kubejs",
     "create",
+    "createaddition",
     "oritech",
     "mekanism",
     "occultism",
+    "immersiveengineering",
+    "pneumaticcraft",
+    "enderio",
     "silentgear",
     "stellaris",
+    "ad_astra",
     "iceandfire",
     "thaumaturge",
+    "createbigcannons",
     "mobs_of_mythology",
     "eternal_starlight",
-    "neovitae"
+    "neovitae",
+    "werewolves",
+    "mekmm",
+    "moremekanismprocessing",
+    "createcasing",
+    "createdeco",
+    "createpropulsion",
+    "extendedae",
+    "ae2",
+    "createdieselgenerators"
   ],
-  "priority_overrides": {},
+  "priority_overrides": {
+    "c:plates/plastic": "pneumaticcraft",
+    "c:ingots/steel": "oritech",
+    "c:ingots/uranium": "mekanism",
+    "c:ingots/silver": "occultism",
+    "c:ingots/desh": "stellaris"
+  },
   "stone_variants": [
     "stone",
     "andesite",
@@ -27,6 +48,7 @@
     "mars",
     "moon",
     "venus",
+    "glacio",
     "depthrock",
     "shiverstone",
     "gloomslate",
@@ -48,7 +70,8 @@
   ],
   "ignored_tags": [],
   "ignored_items": [
-    "oritech:biosteel_ingot"
+    "oritech:biosteel_ingot",
+    "mekanism:hdpe_sheet"
   ],
   "ignored_recipe_types": [
     "cucumber:shaped_tag"

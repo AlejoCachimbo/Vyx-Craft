@@ -6,13 +6,58 @@
 	autofocus_id: "3A4861ED76B711D3"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 29
+	order_index: 110
 	quest_links: [
 		{
 			id: "5F556C6880D3DF5A"
 			linked_quest: "27A888C397DF9193"
 			x: -3.0d
 			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "5430D819BD1D336D"
+			linked_quest: "2679D9B85C0D3100"
+			x: 0.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "562C48EC2995450C"
+			linked_quest: "762319C79E3719A6"
+			x: 2.5d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "3DEDFD038D767E96"
+			linked_quest: "1F9F5F4999A6228E"
+			x: 5.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "7C0AB6292FF8DE21"
+			linked_quest: "5DE3B5885240606D"
+			x: 7.5d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "7A8141A8DC3F8E1F"
+			linked_quest: "1220EF6B38060360"
+			x: 10.0d
+			y: 8.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -1440,7 +1485,7 @@
 		}
 		{
 			id: "294D576C251A5F52"
-			icon: { id: "draconicevolution:info_tablet" }
+			icon: { id: "draconicevolution:generator" }
 			x: 0.0d
 			y: -2.5d
 			shape: "circle"
@@ -1448,15 +1493,9 @@
 			tasks: [
 				{
 					type: "item"
-					item: { id: "draconicevolution:info_tablet", count: 1 }
-					count: 1
-					id: "205DBC3D429514DB"
-				}
-				{
-					type: "item"
 					item: { id: "draconicevolution:generator", count: 1 }
 					count: 1
-					id: "67CC9C18507F555A"
+					id: "205DBC3D429514DB"
 				}
 			]
 			rewards: [

@@ -6,13 +6,40 @@
 	autofocus_id: "22E6E82E534CE37D"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 28
+	order_index: 109
 	quest_links: [
 		{
 			id: "57642A6FBCA5F369"
 			linked_quest: "27A888C397DF9193"
 			x: -3.0d
 			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "7E0C06CF6C09C588"
+			linked_quest: "25B92FD9E7B99752"
+			x: 0.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "16D3337D5D9B4CA7"
+			linked_quest: "73B9EEEAA6AD2903"
+			x: 2.5d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "6375748B9CEC6824"
+			linked_quest: "12C21C713D958CED"
+			x: 5.0d
+			y: 8.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -29,7 +56,7 @@
 			tasks: [
 				{
 					type: "item"
-					item: { id: "stellaris:steel_ingot", count: 1 }
+					item: { id: "oritech:steel_ingot", count: 1 }
 					count: 8
 					id: "78427256755F3BE9"
 				}
@@ -44,7 +71,7 @@
 				{ type: "xp", xp: 80, id: "5B6AA1A8DCA192B0" }
 				{
 					type: "item"
-					item: { id: "stellaris:steel_ingot", count: 1 }
+					item: { id: "oritech:steel_ingot", count: 1 }
 					count: 16
 					id: "4B0965EC7067CD16"
 				}
@@ -88,7 +115,7 @@
 				}
 				{
 					type: "item"
-					item: { id: "stellaris:steel_nugget", count: 1 }
+					item: { id: "mekanism:nugget_steel", count: 1 }
 					count: 18
 					id: "2D4256A8CF658FFF"
 				}
@@ -176,7 +203,7 @@
 				}
 				{
 					type: "item"
-					item: { id: "stellaris:cosmo_bread", count: 1 }
+					item: { id: "farmersdelight:steak_and_potatoes", count: 1 }
 					count: 8
 					id: "3C98CF5B6C360A98"
 				}
@@ -290,7 +317,7 @@
 				}
 				{
 					type: "item"
-					item: { id: "stellaris:steel_ingot", count: 1 }
+					item: { id: "oritech:steel_ingot", count: 1 }
 					count: 16
 					id: "3411061EA33B0584"
 				}
@@ -477,7 +504,7 @@
 		}
 		{
 			id: "1675CDEA37231CD8"
-			icon: { id: "stellaris:uranium_ingot" }
+			icon: { id: "mekanism:ingot_uranium" }
 			x: 30.0d
 			y: 0.0d
 			shape: "diamond"
@@ -485,7 +512,7 @@
 			tasks: [
 				{
 					type: "item"
-					item: { id: "stellaris:uranium_ingot", count: 1 }
+					item: { id: "mekanism:ingot_uranium", count: 1 }
 					count: 4
 					id: "36721645B57280A3"
 				}
@@ -500,7 +527,7 @@
 				{ type: "xp", xp: 410, id: "6BA1447FDD5F490A" }
 				{
 					type: "item"
-					item: { id: "stellaris:uranium_ingot", count: 1 }
+					item: { id: "mekanism:ingot_uranium", count: 1 }
 					count: 4
 					id: "1C3A93731CC8F73F"
 				}
@@ -664,7 +691,7 @@
 				}
 				{
 					type: "item"
-					item: { id: "stellaris:steel_ingot", count: 1 }
+					item: { id: "oritech:steel_ingot", count: 1 }
 					count: 16
 					id: "5AA449BFA66A9C54"
 				}
@@ -799,12 +826,6 @@
 					count: 1
 					id: "4D3F46265186BD40"
 				}
-				{
-					type: "item"
-					item: { id: "stellaris:cosmo_bread", count: 1 }
-					count: 4
-					id: "4A1330B35EA91642"
-				}
 			]
 			rewards: [
 				{ type: "xp", xp: 175, id: "682C3277B28E99EF" }
@@ -816,7 +837,7 @@
 				}
 				{
 					type: "item"
-					item: { id: "stellaris:cosmo_coffee", count: 1 }
+					item: { id: "farmersdelight:apple_cider", count: 1 }
 					count: 4
 					id: "6AEAFBA1803798C3"
 				}
@@ -974,7 +995,7 @@
 				{ type: "xp", xp: 340, id: "7D6E1426486D9EB1" }
 				{
 					type: "item"
-					item: { id: "stellaris:uranium_ingot", count: 1 }
+					item: { id: "mekanism:ingot_uranium", count: 1 }
 					count: 6
 					id: "628518596F8C0EF5"
 				}
@@ -1170,7 +1191,7 @@
 				}
 				{
 					type: "item"
-					item: { id: "stellaris:steel_block", count: 1 }
+					item: { id: "oritech:steel_block", count: 1 }
 					count: 2
 					id: "1F2E59A927CC15DC"
 				}
@@ -1190,12 +1211,6 @@
 					item: { id: "stellaris:big_fuel_tank_upgrade", count: 1 }
 					count: 1
 					id: "7218B6C9D417BA4E"
-				}
-				{
-					type: "item"
-					item: { id: "stellaris:big_rocket_upgrade", count: 1 }
-					count: 1
-					id: "5A729FA989F186EB"
 				}
 			]
 			rewards: [
@@ -1278,8 +1293,8 @@
 				}
 				{
 					type: "item"
-					item: { id: "stellaris:desh_ingot", count: 1 }
-					count: 4
+					item: { id: "stellaris:heavy_metal_ingot", count: 1 }
+					count: 6
 					id: "5578C68BB0799A36"
 				}
 			]
@@ -1380,14 +1395,14 @@
 				{ type: "xp", xp: 420, id: "31C94851DF4970C1" }
 				{
 					type: "item"
-					item: { id: "stellaris:plutonium_ingot", count: 1 }
-					count: 4
+					item: { id: "stellaris:fuel_bucket", count: 1 }
+					count: 2
 					id: "4300BD7B94BFF8D8"
 				}
 				{
 					type: "item"
-					item: { id: "stellaris:corronium_ingot", count: 1 }
-					count: 4
+					item: { id: "stellaris:heavy_metal_ingot", count: 1 }
+					count: 8
 					id: "7B3233A10798FA25"
 				}
 			]
@@ -1424,7 +1439,7 @@
 				}
 				{
 					type: "item"
-					item: { id: "stellaris:steel_ingot", count: 1 }
+					item: { id: "oritech:steel_ingot", count: 1 }
 					count: 8
 					id: "36B92B977940F415"
 				}
@@ -1433,7 +1448,7 @@
 		}
 		{
 			id: "2E59BA36E40B7EA8"
-			icon: { id: "stellaris:coal_lantern" }
+			icon: { id: "minecraft:sea_lantern" }
 			x: 5.0d
 			y: 2.5d
 			shape: "square"
@@ -1441,14 +1456,14 @@
 			tasks: [
 				{
 					type: "item"
-					item: { id: "stellaris:coal_lantern", count: 1 }
-					count: 4
+					item: { id: "minecraft:glowstone", count: 1 }
+					count: 8
 					id: "14051256862B6306"
 				}
 				{
 					type: "item"
-					item: { id: "stellaris:coal_torch", count: 1 }
-					count: 8
+					item: { id: "minecraft:sea_lantern", count: 1 }
+					count: 4
 					id: "232B49E255BB63FA"
 				}
 			]
@@ -1456,7 +1471,7 @@
 				{ type: "xp", xp: 110, id: "4CDE4B3C3D5A185D" }
 				{
 					type: "item"
-					item: { id: "stellaris:coal_lantern", count: 1 }
+					item: { id: "minecraft:sea_lantern", count: 1 }
 					count: 8
 					id: "45A8258C4F75E941"
 				}
@@ -1482,12 +1497,6 @@
 					item: { id: "stellaris:rocket_engine", count: 1 }
 					count: 1
 					id: "1E677A1D3B55731D"
-				}
-				{
-					type: "item"
-					item: { id: "stellaris:small_rocket_upgrade", count: 1 }
-					count: 1
-					id: "7131E3187BA5509B"
 				}
 			]
 			rewards: [
@@ -1775,7 +1784,7 @@
 		}
 		{
 			id: "2543031A0B27B3C3"
-			icon: { id: "stellaris:cheese_block" }
+			icon: { id: "stellaris:cheese" }
 			x: 27.5d
 			y: -5.0d
 			shape: "circle"
@@ -1783,8 +1792,8 @@
 			tasks: [
 				{
 					type: "item"
-					item: { id: "stellaris:cheese_block", count: 1 }
-					count: 2
+					item: { id: "stellaris:cheese", count: 1 }
+					count: 4
 					id: "457CBF587B645A3D"
 				}
 				{
@@ -1804,7 +1813,7 @@
 				{ type: "xp", xp: 280, id: "34CABA978D53A750" }
 				{
 					type: "item"
-					item: { id: "stellaris:cosmo_coffee", count: 1 }
+					item: { id: "farmersdelight:apple_cider", count: 1 }
 					count: 8
 					id: "4B2E07AAAAD3971A"
 				}
@@ -1895,7 +1904,7 @@
 		}
 		{
 			id: "60078F9078096282"
-			icon: { id: "stellaris:uranium_block" }
+			icon: { id: "mekanism:block_uranium" }
 			x: 30.0d
 			y: 2.5d
 			shape: "diamond"
@@ -1903,7 +1912,7 @@
 			tasks: [
 				{
 					type: "item"
-					item: { id: "stellaris:uranium_block", count: 1 }
+					item: { id: "mekanism:block_uranium", count: 1 }
 					count: 2
 					id: "7EE0E61840485D2E"
 				}

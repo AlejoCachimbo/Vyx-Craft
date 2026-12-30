@@ -17,6 +17,51 @@
 			size: 1.3d
 			hide_dependency_lines: true
 		}
+		{
+			id: "6CFA4561BEDA4CE8"
+			linked_quest: "5281D747FAE9F2ED"
+			x: 0.0d
+			y: 12.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "292CAD886E248E20"
+			linked_quest: "1F9F5F4999A6228E"
+			x: 2.5d
+			y: 12.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2D0BBDB9895965AC"
+			linked_quest: "33376FC64D560177"
+			x: 5.0d
+			y: 12.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "78D383A191A68F0B"
+			linked_quest: "3F9D82B68D9C1A45"
+			x: 7.5d
+			y: 12.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2D64318DFAA182BB"
+			linked_quest: "36159BF5FAF4BD6A"
+			x: 10.0d
+			y: 12.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
 	]
 	quests: [
 		{
@@ -1350,8 +1395,8 @@
 				{ type: "xp", xp: 240, id: "773744D36E84E6C3" }
 				{
 					type: "item"
-					item: { id: "thaumaturge:ingot_void", count: 1 }
-					count: 4
+					item: { id: "thaumaturge:ingot_thaumium", count: 1 }
+					count: 6
 					id: "71FAB901498735F8"
 				}
 				{
@@ -1383,8 +1428,8 @@
 				{ type: "xp", xp: 250, id: "6B924963144A53B8" }
 				{
 					type: "item"
-					item: { id: "thaumaturge:ingot_void", count: 1 }
-					count: 4
+					item: { id: "thaumaturge:ingot_thaumium", count: 1 }
+					count: 6
 					id: "2248149C7081EE9D"
 				}
 				{
@@ -1416,8 +1461,8 @@
 				{ type: "xp", xp: 240, id: "66C1C4929E69378C" }
 				{
 					type: "item"
-					item: { id: "thaumaturge:ingot_void", count: 1 }
-					count: 4
+					item: { id: "thaumaturge:ingot_thaumium", count: 1 }
+					count: 6
 					id: "7FD9BD2B2B71D84A"
 				}
 				{

@@ -1,0 +1,548 @@
+{
+	id: "214E09C4478DB3DC"
+	filename: "guide_hybrid_voidpilgrim"
+	group: "6B84502A8B330516"
+	icon: { id: "vyx:crest_voidpilgrim" }
+	autofocus_id: "39A98B8E216B36D3"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 55
+	quest_links: [
+		{
+			id: "1F73C573AEFCCFFD"
+			linked_quest: "27A888C397DF9193"
+			x: -3.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "19DDA2C28917C695"
+			linked_quest: "257AB164D8AAF98E"
+			x: 0.0d
+			y: -3.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "187486B2FE264D38"
+			linked_quest: "7FC9D1C20C03B06B"
+			x: 3.0d
+			y: -5.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "21CE572067C73948"
+			linked_quest: "12996B4D346FEEC3"
+			x: 6.0d
+			y: -6.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "581B46EBCB3FF572"
+			linked_quest: "6A88423E4728C582"
+			x: 12.0d
+			y: -3.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2D69D5715E2CD3D6"
+			linked_quest: "1CA83857E906D89F"
+			x: 0.0d
+			y: 3.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "450B7EED5CDE5F79"
+			linked_quest: "331F45DF540B1E45"
+			x: 3.0d
+			y: 5.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "562679FCAE02735D"
+			linked_quest: "7FD7C7DB3F9650F8"
+			x: 6.0d
+			y: 6.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "1C4480C5F65D5DB1"
+			linked_quest: "24EB9AA50AE8CA92"
+			x: 12.0d
+			y: 3.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "39A98B8E216B36D3"
+			icon: { id: "vyx:crest_voidpilgrim" }
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [ { type: "checkmark", id: "5F848E0AA9B25027" } ]
+			rewards: [
+				{ type: "xp", xp: 35, id: "3B42B91EDDAF444F" }
+				{
+					type: "item"
+					item: { id: "occultism:otherstone", count: 1 }
+					count: 12
+					id: "689288E95A5E1396"
+				}
+				{
+					type: "item"
+					item: { id: "twilightforest:magic_map_focus", count: 1 }
+					count: 1
+					id: "64EF2BEC7E6F0952"
+				}
+			]
+			dependencies: [ "27A888C397DF9193" ]
+		}
+		{
+			id: "7F651F213E02B614"
+			icon: { id: "occultism:otherworld_goggles" }
+			x: 3.0d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "occultism:otherworld_goggles", count: 1 }
+					count: 1
+					id: "3737550214CC5AFD"
+				}
+				{
+					type: "item"
+					item: { id: "occultism:divination_rod", count: 1 }
+					count: 1
+					id: "2E5B29756C34ED06"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 95, id: "1BFEC278A31885D4" }
+				{
+					type: "item"
+					item: { id: "occultism:otherworld_ashes", count: 1 }
+					count: 8
+					id: "1A175B436FE0C7B0"
+				}
+				{
+					type: "item"
+					item: { id: "occultism:spirit_attuned_gem", count: 1 }
+					count: 2
+					id: "42C341E4FC6CA4B4"
+				}
+			]
+			dependencies: [ "39A98B8E216B36D3" ]
+		}
+		{
+			id: "2E75B5970E7B341E"
+			icon: { id: "thaumaturge:thaumometer" }
+			x: 6.0d
+			y: -3.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "thaumaturge:thaumometer", count: 1 }
+					count: 1
+					id: "26C734E51060D265"
+				}
+				{
+					type: "item"
+					item: { id: "thaumaturge:alumentum", count: 1 }
+					count: 4
+					id: "240A4A79F7D983C7"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 135, id: "1D13E88A89E21183" }
+				{
+					type: "item"
+					item: { id: "thaumaturge:essentia_crystal", count: 1 }
+					count: 6
+					id: "36CFDB9C0857C7B9"
+				}
+				{
+					type: "item"
+					item: { id: "occultism:burnt_otherstone", count: 1 }
+					count: 8
+					id: "5108048B8AFCA717"
+				}
+			]
+			dependencies: [ "7F651F213E02B614" ]
+		}
+		{
+			id: "661EAAA832BBDF72"
+			icon: { id: "aether:zanite_gemstone" }
+			x: 3.0d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "twilightforest:magic_map_focus", count: 1 }
+					count: 1
+					id: "4FC462737FFD31C7"
+				}
+				{
+					type: "item"
+					item: { id: "aether:zanite_gemstone", count: 1 }
+					count: 4
+					id: "499904B9DC200433"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 95, id: "68265F4C9DE1ECEA" }
+				{
+					type: "item"
+					item: { id: "aether:ambrosium_shard", count: 1 }
+					count: 12
+					id: "4A6A87D989146B30"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:torch", count: 1 }
+					count: 32
+					id: "11C5FEA063B2F997"
+				}
+			]
+			dependencies: [ "39A98B8E216B36D3" ]
+		}
+		{
+			id: "1F0A8F853A647717"
+			icon: { id: "deep_aether:skyjade" }
+			x: 6.0d
+			y: 3.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "undergarden:cloggrum_ingot", count: 1 }
+					count: 4
+					id: "287514968CC71035"
+				}
+				{
+					type: "item"
+					item: { id: "deep_aether:skyjade", count: 1 }
+					count: 4
+					id: "5E25A8DBE1D8BEA6"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 150, id: "6B346963067382B8" }
+				{
+					type: "item"
+					item: { id: "undergarden:gloomgourd_pie", count: 1 }
+					count: 4
+					id: "49FA598554CD1993"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_carrot", count: 1 }
+					count: 8
+					id: "2312D37119A672E4"
+				}
+			]
+			dependencies: [ "661EAAA832BBDF72" ]
+		}
+		{
+			id: "6731C91B345DB157"
+			icon: { id: "occultism:storage_remote" }
+			x: 9.0d
+			y: -3.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "occultism:storage_remote", count: 1 }
+					count: 1
+					id: "4A4A5452172F724D"
+				}
+				{
+					type: "item"
+					item: { id: "occultism:satchel", count: 1 }
+					count: 1
+					id: "629A02F042CB3AA0"
+				}
+				{
+					type: "item"
+					item: { id: "twilightforest:carminite", count: 1 }
+					count: 4
+					id: "2DA359E352E684FB"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 205, id: "6FD1CFBB465AE68A" }
+				{
+					type: "item"
+					item: { id: "occultism:chalk_purple", count: 1 }
+					count: 1
+					id: "1371F2FFABFB86DD"
+				}
+				{
+					type: "item"
+					item: { id: "twilightforest:fiery_ingot", count: 1 }
+					count: 2
+					id: "1355488FAA9DB570"
+				}
+			]
+			dependencies: [ "7F651F213E02B614", "661EAAA832BBDF72" ]
+		}
+		{
+			id: "7410A7C96BD96FE2"
+			icon: { id: "thaumaturge:traveller_boots" }
+			x: 9.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "thaumaturge:traveller_boots", count: 1 }
+					count: 1
+					id: "463B2608B263CBD5"
+				}
+				{
+					type: "item"
+					item: { id: "goety:recall_focus", count: 1 }
+					count: 1
+					id: "27212FC9DDD94B77"
+				}
+				{
+					type: "item"
+					item: { id: "undergarden:froststeel_ingot", count: 1 }
+					count: 4
+					id: "39C3AAD581283171"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 235, id: "647F47D49BA228E1" }
+				{
+					type: "item"
+					item: { id: "goety:waystone", count: 1 }
+					count: 4
+					id: "1186C7A66B6E1F46"
+				}
+				{
+					type: "item"
+					item: { id: "undergarden:utherium_crystal", count: 1 }
+					count: 4
+					id: "66C70B81513ABDC0"
+				}
+			]
+			dependencies: [ "2E75B5970E7B341E", "1F0A8F853A647717" ]
+		}
+		{
+			id: "70F354CAB6F2D1E5"
+			icon: { id: "thaumaturge:ingot_void" }
+			x: 9.0d
+			y: 3.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "eternal_starlight:aethersent_ingot", count: 1 }
+					count: 2
+					id: "2846D0901A8952B7"
+				}
+				{
+					type: "item"
+					item: { id: "thaumaturge:ingot_void", count: 1 }
+					count: 2
+					id: "6C90FA915EB07291"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 270, id: "7F71EC5AA7D6294D" }
+				{
+					type: "item"
+					item: { id: "thaumaturge:ingot_thaumium", count: 1 }
+					count: 4
+					id: "60D3B4C4475EB04E"
+				}
+				{
+					type: "item"
+					item: { id: "eternal_starlight:thermal_springstone", count: 1 }
+					count: 4
+					id: "55000154A0E3D8CF"
+				}
+			]
+			dependencies: [ "2E75B5970E7B341E", "1F0A8F853A647717" ]
+		}
+		{
+			id: "1420E33627564E66"
+			icon: { id: "deeperdarker:soul_crystal" }
+			x: 12.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "deeperdarker:soul_crystal", count: 1 }
+					count: 2
+					id: "2E3142EA6A8B7F2B"
+				}
+				{
+					type: "item"
+					item: { id: "occultism:spirit_attuned_gem", count: 1 }
+					count: 4
+					id: "3C021559FA71435C"
+				}
+				{
+					type: "item"
+					item: { id: "goety:dark_ingot", count: 1 }
+					count: 2
+					id: "7692D6969160828A"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 320, id: "4F3684CB959C7ACD" }
+				{
+					type: "item"
+					item: { id: "occultism:afrit_essence", count: 1 }
+					count: 2
+					id: "2F4035337BAB0F04"
+				}
+				{
+					type: "item"
+					item: { id: "deeperdarker:reinforced_echo_shard", count: 1 }
+					count: 2
+					id: "16BCEE3438C365B8"
+				}
+			]
+			dependencies: [ "6731C91B345DB157", "7410A7C96BD96FE2", "70F354CAB6F2D1E5" ]
+		}
+		{
+			id: "57B6A32E643AACE3"
+			icon: { id: "vyx:crest_voidpilgrim" }
+			x: 15.0d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:crest_voidpilgrim", count: 1 }
+					count: 1
+					id: "29F6F7845C3DD4A2"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 520, id: "4FCC23F6F49EBE99" }
+				{
+					type: "item"
+					item: { id: "occultism:iesnium_ingot", count: 1 }
+					count: 4
+					id: "411469B00A341A6E"
+				}
+				{
+					type: "item"
+					item: { id: "thaumaturge:alumentum", count: 1 }
+					count: 8
+					id: "2883BBF368128641"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:ender_pearl", count: 1 }
+					count: 12
+					id: "52C5ABF3A599D208"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 22
+					id: "54A354E1991E4EDA"
+				}
+			]
+			dependencies: [ "1420E33627564E66" ]
+		}
+		{
+			id: "44B7571E8833156B"
+			icon: { id: "undergarden:catalyst" }
+			x: 6.0d
+			y: 1.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "dimension"
+					dimension: "undergarden:undergarden"
+					id: "10D2E0DE1DC403CE"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 185, id: "28E0F894A6D187B1" }
+				{
+					type: "item"
+					item: { id: "occultism:spirit_attuned_gem", count: 1 }
+					count: 4
+					id: "50DAC97F7F591806"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:torch", count: 1 }
+					count: 32
+					id: "525CA97961825890"
+				}
+			]
+			dependencies: [ "661EAAA832BBDF72" ]
+		}
+		{
+			id: "3D6058D1CD91294E"
+			icon: { id: "deeperdarker:heart_of_the_deep" }
+			x: 14.5d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "dimension"
+					dimension: "deeperdarker:otherside"
+					id: "34DBD2B067594F1C"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 330, id: "5785F68A262E969F" }
+				{
+					type: "item"
+					item: { id: "occultism:iesnium_ingot", count: 1 }
+					count: 4
+					id: "29079983A1883C08"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 20
+					id: "5E5C068072903529"
+				}
+			]
+			dependencies: [ "6731C91B345DB157", "7410A7C96BD96FE2", "70F354CAB6F2D1E5" ]
+		}
+	]
+}

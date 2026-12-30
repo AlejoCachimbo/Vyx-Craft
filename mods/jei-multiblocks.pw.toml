@@ -1,0 +1,13 @@
+name = "Just Enough Immersive Multiblocks"
+filename = "jeimultiblocks-1.21.1-1.0.7.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/ffLYPaWN/versions/xwqAEUQH/jeimultiblocks-1.21.1-1.0.7.jar"
+hash-format = "sha512"
+hash = "9aa719a47cabe582034dfeec6ddfb31e8c6d30a8accec25ec8be69294278a6bee1d8a436876412bbb7b6051171d328525402009f521e2413e477f4048570fb4f"
+
+[update]
+[update.modrinth]
+mod-id = "ffLYPaWN"
+version = "xwqAEUQH"
