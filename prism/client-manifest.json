@@ -1,6 +1,6 @@
 {
   "name": "Vyx Craft",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "minecraft": "1.21.1",
   "neoforge": "21.1.269",
   "rawBase": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main",
@@ -1966,7 +1966,7 @@
     {
       "path": "config/fancymenu/customization/title_screen_layout.txt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/fancymenu/customization/title_screen_layout.txt",
-      "sha256": "b99d30c90b2b3f8f8b20a796faf749ef1aa37a15346aa297fca76e41f4084bc1",
+      "sha256": "ee6f7889be881c6790d645a3d1690ba35f24741c8cde3d8cf5037936a117f2a4",
       "size": 9954
     },
     {

@@ -9,7 +9,7 @@
 ## 1. Quick Start, RAM, Shaders & Multiplayer Setup
 
 ### Client Setup (Prism Launcher)
-1. Import **`Vyx-Craft-0.1.0.mrpack`** into Prism Launcher (`Add Instance → Import`).
+1. Import **`Vyx-Craft-0.1.2.mrpack`** into Prism Launcher (`Add Instance → Import`).
 2. **Java:** Java 21 (Temurin or Zulu recommended).
 3. **Client RAM & GC:** `6144–10240 MiB` (`6–10 GB`) with Java 21 **tuned low-pause G1GC** (`-XX:+UseG1GC -XX:MaxGCPauseMillis=50`, preset in [`prism/client-ram.cfg`](../prism/client-ram.cfg)) for smooth frametimes without Generational ZGC crashes.
 4. **Default Shader, Distant Horizons & Pixlli PBR (Pre-Tuned):**
