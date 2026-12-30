@@ -290,8 +290,9 @@ function vyxResCrestMult(player, schoolA, schoolB) {
 
 function vyxResHarmonyLevel(player) {
   try {
-    if (typeof global.vyxGetHarmonyLevel === 'function') {
-      return Number(global.vyxGetHarmonyLevel(player) || 0)
+    var hooks = global.VYX_CREST_HOOKS
+    if (hooks && typeof hooks.getHarmonyLevel === 'function') {
+      return Number(hooks.getHarmonyLevel(player) || 0)
     }
   } catch (e) {
     vyxResErr('harmonyLevel', e)

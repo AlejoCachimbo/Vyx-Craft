@@ -240,7 +240,7 @@ ServerEvents.recipes(event => {
   ]).id('vyx:apex/biomachinist_2')
 
   // 18. Rift Express (railbaron, riftarcanist, enchanter)
-  event.shapeless('2x waystones:warp_stone', [
+  event.shapeless('waystones:warp_stone', [
     'create:railway_casing',
     'waystones:warp_dust',
     'forbidden_arcanus:xpetrified_orb',

@@ -1,6 +1,6 @@
 {
   "name": "Vyx Craft",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "minecraft": "1.21.1",
   "neoforge": "21.1.269",
   "rawBase": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main",
@@ -5528,6 +5528,12 @@
       "size": 429
     },
     {
+      "path": "kubejs/data/immersiveengineering/loot_modifiers/trial_vault_blueprint.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/data/immersiveengineering/loot_modifiers/trial_vault_blueprint.json",
+      "sha256": "50c2bec16f15e8446835f8d9a75be57621ed0f8426f618f1acce8da8be20ced2",
+      "size": 665
+    },
+    {
       "path": "kubejs/data/immersiveengineering/neoforge/biome_modifier/deep_nickel.json",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/data/immersiveengineering/neoforge/biome_modifier/deep_nickel.json",
       "sha256": "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5",
@@ -6184,8 +6190,8 @@
     {
       "path": "kubejs/server_scripts/vyx_apex_recipes.js",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_apex_recipes.js",
-      "sha256": "de5846822891c8eb46f54b4117bf599ff3957c986499aca7ed60c261e75b342c",
-      "size": 18549
+      "sha256": "bd915173a4debb90809a0596501efeb833c70886b481a7cce8d8fa71bda6a356",
+      "size": 18546
     },
     {
       "path": "kubejs/server_scripts/vyx_ascendant_recipes.js",
@@ -6250,8 +6256,8 @@
     {
       "path": "kubejs/server_scripts/vyx_crests.js",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_crests.js",
-      "sha256": "7fa495d3b9e43d5677f4c86e34d7bfe77f6e665d27296d50e818c1b9eead9033",
-      "size": 71330
+      "sha256": "91be5529d0da91f5faf9132e48940f33e369c91937448c8337418bf748bc257f",
+      "size": 71345
     },
     {
       "path": "kubejs/server_scripts/vyx_damage_unification.js",
@@ -6376,8 +6382,8 @@
     {
       "path": "kubejs/server_scripts/vyx_resonance.js",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_resonance.js",
-      "sha256": "d87483c6d9edbcd394bf753d64b0d5d23e2febc6a5564edcfd41a936a114fcbf",
-      "size": 19362
+      "sha256": "16629d011e355f254ad83c7b7186ed284d42fa0c0e2f4c5f9d6414c83b699c5a",
+      "size": 19402
     },
     {
       "path": "kubejs/server_scripts/vyx_starter_chest.js",
@@ -6448,8 +6454,8 @@
     {
       "path": "kubejs/startup_scripts/vyx_crests.js",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/startup_scripts/vyx_crests.js",
-      "sha256": "fc4d0abb42feb3df32fddc567f02661faa58438cd99a8f7add88b80797b91b71",
-      "size": 63102
+      "sha256": "8c6ba9fdfb068adac84a87cde15c6160d8898845fbec2884a73d9eb5febcd626",
+      "size": 63127
     },
     {
       "path": "kubejs/startup_scripts/vyx_items.js",

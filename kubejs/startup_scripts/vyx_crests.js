@@ -1179,6 +1179,7 @@ global.VYX_CREST_HOOKS = {
   tickPlayer: null,
   handleUse: null,
   syncModifiers: null,
+  getHarmonyLevel: null,
 }
 
 StartupEvents.registry('item', event => {

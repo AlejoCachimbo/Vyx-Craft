@@ -186,7 +186,6 @@ function vyxGetHarmonyLevel(player) {
   if (matches >= 1) return 1
   return 0
 }
-global.vyxGetHarmonyLevel = vyxGetHarmonyLevel
 
 function vyxCrestPlaySound(player, soundId, volume, pitch) {
   try {
@@ -1225,6 +1224,7 @@ if (global.VYX_CREST_HOOKS) {
   global.VYX_CREST_HOOKS.tickPlayer = vyxCrestTickPlayer
   global.VYX_CREST_HOOKS.handleUse = vyxCrestHandleUse
   global.VYX_CREST_HOOKS.syncModifiers = vyxCrestSyncModifiers
+  global.VYX_CREST_HOOKS.getHarmonyLevel = vyxGetHarmonyLevel
 }
 
 // =========================================================================
