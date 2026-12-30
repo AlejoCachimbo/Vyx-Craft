@@ -1,7 +1,7 @@
 // Vyx-Craft Tiered Boss Drops, Anti-Endgame-Leak Guard & 5-Tier Dungeon Chest Loot
 // (LootJS 3.7.0 · NeoForge 1.21.1 — applies cleanly to all Lootr per-player chests!)
 
-// BOMD spawns these two reward chests on death. Award the catalyst once, in the chest.
+// BOMD spawns these two reward chests on death, so their extra boss loot goes into the chest.
 const VYX_BOSS_REWARD_CHESTS = {
   'bosses_of_mass_destruction:gauntlet': 'bosses_of_mass_destruction:chests/gauntlet',
   'bosses_of_mass_destruction:obsidilith': 'bosses_of_mass_destruction:chests/obsidilith',
@@ -58,17 +58,15 @@ const VYX_OVERWORLD_DA_SCRUB = /^dungeons_arise:chests\/.*$/
 
 LootJS.modifiers(event => {
   // =========================================================================
-  // 1. BOSS PROGRESSION DROPS (5 DANGER TIERS)
+  // 1. BOSS PROGRESSION DROPS (5 DANGER TIERS — Tier Catalysts are craft-only)
   // =========================================================================
   event.addEntityModifier(VYX_LOOT_BOSS_T1)
-    .addLoot(LootEntry.of('vyx:tier_1_catalyst'))
     .addLoot(LootEntry.of('apotheosis:gem_dust').setCount([2, 4]))
     .addLoot(LootEntry.of('relics:relic_experience_bottle').setCount([1, 2]).randomChance(0.75))
     .addLoot(LootEntry.of('irons_spellbooks:arcane_essence').setCount([3, 6]).randomChance(0.65))
     .addLoot(LootEntry.of('waystones:warp_dust').setCount([2, 4]).randomChance(0.50))
 
   event.addEntityModifier(VYX_LOOT_BOSS_T2)
-    .addLoot(LootEntry.of('vyx:tier_2_catalyst'))
     .addLoot(LootEntry.of('apotheosis:gem_dust').setCount([4, 6]))
     .addLoot(LootEntry.of('apotheosis:sigil_of_socketing').randomChance(0.60))
     .addLoot(LootEntry.of('relics:relic_experience_bottle').setCount([2, 4]).randomChance(0.85))
@@ -76,7 +74,6 @@ LootJS.modifiers(event => {
     .addLoot(LootEntry.of('irons_spellbooks:epic_ink').setCount([1, 2]).randomChance(0.50))
 
   event.addEntityModifier(VYX_LOOT_BOSS_T3)
-    .addLoot(LootEntry.of('vyx:tier_3_catalyst'))
     .addLoot(LootEntry.of('apotheosis:sigil_of_socketing').setCount([1, 2]))
     .addLoot(LootEntry.of('relics:relic_experience_bottle').setCount([4, 6]))
     .addLoot(LootEntry.of('simplyswords:runic_tablet').setCount([1, 2]).randomChance(0.75))
@@ -87,7 +84,6 @@ LootJS.modifiers(event => {
     event.addEntityModifier(VYX_LOOT_BOSS_T4),
     event.addTableModifier(VYX_BOSS_REWARD_CHESTS['bosses_of_mass_destruction:obsidilith'])
   ].forEach(modifier => modifier
-    .addLoot(LootEntry.of('vyx:tier_4_catalyst'))
     .addLoot(LootEntry.of('apotheosis:godforged_pearl').randomChance(0.85))
     .addLoot(LootEntry.of('irons_spellbooks:legendary_ink').setCount([2, 3]))
     .addLoot(LootEntry.of('irons_spellbooks:upgrade_orb').randomChance(0.55))
@@ -95,18 +91,16 @@ LootJS.modifiers(event => {
     .addLoot(LootEntry.of('simplyswords:runic_tablet').setCount(2).randomChance(0.80)))
 
   event.addEntityModifier(VYX_LOOT_BOSS_T5)
-    .addLoot(LootEntry.of('vyx:tier_5_catalyst'))
     .addLoot(LootEntry.of('apotheosis:godforged_pearl').setCount([2, 3]))
     .addLoot(LootEntry.of('irons_spellbooks:eldritch_manuscript').randomChance(0.60))
     .addLoot(LootEntry.of('draconicevolution:draconium_ingot').setCount([4, 8]))
     .addLoot(LootEntry.of('relics:relic_experience_bottle').setCount([8, 12]))
 
-  // Mini-bosses: a chance at their tier's catalyst, not a guarantee, because they respawn naturally
+  // Mini-bosses: lighter drops because they respawn naturally
   for (let tier = 1; tier <= 4; tier++) {
     let minis = vyxLootBosses(tier, true)
     if (minis.length === 0) continue
     event.addEntityModifier(minis)
-      .addLoot(LootEntry.of('vyx:tier_' + tier + '_catalyst').randomChance(0.12))
       .addLoot(LootEntry.of('apotheosis:gem_dust').setCount([1, tier + 1]))
       .addLoot(LootEntry.of('relics:relic_experience_bottle').setCount([1, tier]).randomChance(0.40))
   }
@@ -116,7 +110,6 @@ LootJS.modifiers(event => {
     let boss = global.VYX_NAMED_BOSSES[table]
     if (boss.tier !== 5 || !boss.mini) return
     event.addTableModifier(table)
-      .addLoot(LootEntry.of('vyx:tier_5_catalyst').randomChance(0.20))
       .addLoot(LootEntry.of('apotheosis:godforged_pearl').randomChance(0.50))
       .addLoot(LootEntry.of('relics:relic_experience_bottle').setCount([3, 5]))
   })
@@ -133,7 +126,6 @@ LootJS.modifiers(event => {
 
   // The Gauntlet leaves its reward in a chest, so entity modifiers never reach it
   event.addTableModifier(VYX_BOSS_REWARD_CHESTS['bosses_of_mass_destruction:gauntlet'])
-    .addLoot(LootEntry.of('vyx:tier_3_catalyst'))
     .addLoot(LootEntry.of('apotheosis:gem_dust').setCount([4, 8]))
     .addLoot(LootEntry.of('relics:relic_experience_bottle').setCount([2, 5]))
 
@@ -265,7 +257,6 @@ LootJS.modifiers(event => {
     .addLoot(LootEntry.of('irons_spellbooks:blank_rune').randomChance(0.05))
     .addLoot(LootEntry.of('irons_spellbooks:epic_ink').randomChance(0.05))
     .addLoot(LootEntry.of('apotheosis:sigil_of_socketing').randomChance(0.03))
-    .addLoot(LootEntry.of('vyx:tier_1_catalyst').randomChance(0.04))
     .addLoot(LootEntry.of('minecolonies:ancienttome').randomChance(0.04)))
 
   // TIER 3 CHESTS — Perilous Mega-Dungeons, Undergarden, Eternal Starlight & Bosses' Rise
@@ -274,8 +265,7 @@ LootJS.modifiers(event => {
     .addLoot(LootEntry.of('simplyswords:runic_tablet').randomChance(0.05))
     .addLoot(LootEntry.of('irons_spellbooks:legendary_ink').randomChance(0.06))
     .addLoot(LootEntry.of('relics:relic_experience_bottle').setCount([1, 2]).randomChance(0.10))
-    .addLoot(LootEntry.of('forbidden_arcanus:stellarite_piece').randomChance(0.03))
-    .addLoot(LootEntry.of('vyx:tier_2_catalyst').randomChance(0.05)))
+    .addLoot(LootEntry.of('forbidden_arcanus:stellarite_piece').randomChance(0.03)))
 
   // TIER 4 CHESTS — Abyssal Citadels, Ancient Cities, Otherside, End Cities & Cataclysm
   ;[VYX_CHEST_T4, VYX_CHEST_MORE[4]].forEach(chests => event.addTableModifier(chests)
@@ -284,8 +274,7 @@ LootJS.modifiers(event => {
     .addLoot(LootEntry.of('apotheosis:sigil_of_socketing').setCount([1, 2]).randomChance(0.10))
     .addLoot(LootEntry.of('apotheosis:godforged_pearl').randomChance(0.03))
     .addLoot(LootEntry.of('irons_spellbooks:upgrade_orb').randomChance(0.03))
-    .addLoot(LootEntry.of('relics:relic_experience_bottle').setCount([2, 3]).randomChance(0.12))
-    .addLoot(LootEntry.of('vyx:tier_3_catalyst').randomChance(0.05)))
+    .addLoot(LootEntry.of('relics:relic_experience_bottle').setCount([2, 3]).randomChance(0.12)))
 
   // TIER 5 CHESTS — planets, orbits and space stations of Stellaris and Ad Astra
   event.addTableModifier(VYX_CHEST_MORE[5])
@@ -294,5 +283,4 @@ LootJS.modifiers(event => {
     .addLoot(LootEntry.of('irons_spellbooks:upgrade_orb').randomChance(0.05))
     .addLoot(LootEntry.of('irons_spellbooks:eldritch_manuscript').randomChance(0.03))
     .addLoot(LootEntry.of('relics:relic_experience_bottle').setCount([2, 4]).randomChance(0.14))
-    .addLoot(LootEntry.of('vyx:tier_4_catalyst').randomChance(0.05))
 })

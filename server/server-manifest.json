@@ -1,6 +1,6 @@
 {
   "name": "Vyx Craft",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "minecraft": "1.21.1",
   "neoforge": "21.1.269",
   "rawBase": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main",
@@ -82,6 +82,12 @@
       "url": "https://cdn.modrinth.com/data/iFDWVIFV/versions/56nwe5IX/BrandonsCore-1.21.1-3.2.1.309.jar",
       "sha1": "ef00bdaaca4e469cc3925d573434d2f84b9d8a14",
       "size": 1385131
+    },
+    {
+      "path": "mods/Byzantine-1.21.1-37.jar",
+      "url": "https://cdn.modrinth.com/data/5andNzP4/versions/H0yoh9qf/Byzantine-1.21.1-37.jar",
+      "sha1": "d23618d0d294bff021d7b21025b393e5794e90ab",
+      "size": 12834555
     },
     {
       "path": "mods/COExMekanism1.21_v2.jar",
@@ -1656,6 +1662,12 @@
       "size": 17036348
     },
     {
+      "path": "mods/neoforge-lunara-colonies-1.21.1.18.jar",
+      "url": "https://cdn.modrinth.com/data/apLt371y/versions/n9e2kDHk/neoforge-lunara-colonies-1.21.1.18.jar",
+      "sha1": "ac27661f331e2b4e403307a5a6a8204d3190d9d8",
+      "size": 1928207
+    },
+    {
       "path": "mods/neovitae-1.21.1-1.1.61.jar",
       "url": "https://cdn.modrinth.com/data/rvaW4C93/versions/VGoPCKa5/neovitae-1.21.1-1.1.61.jar",
       "sha1": "2898ff50d21b57b894e5c7077c9b808895d1f5b0",
@@ -1926,6 +1938,12 @@
       "size": 1356389
     },
     {
+      "path": "mods/smallcolonies 1.21.1 v1.8.jar",
+      "url": "https://mediafilez.forgecdn.net/files/7881/682/smallcolonies%201.21.1%20v1.8.jar",
+      "sha1": "42ec80306cdb989a02156a8fcbc59cefc8a2c6d5",
+      "size": 1861522
+    },
+    {
       "path": "mods/sophisticatedbackpacks-1.21.1-3.26.28.2310.jar",
       "url": "https://cdn.modrinth.com/data/TyCTlI4b/versions/EMF5GBdO/sophisticatedbackpacks-1.21.1-3.26.28.2310.jar",
       "sha1": "4889626e54564c552aa1197f08b583e08f49fc9a",
@@ -2002,6 +2020,12 @@
       "url": "https://mediafilez.forgecdn.net/files/10458/531/structurize-1.0.840-1.21.1.jar",
       "sha1": "8bdb7464d30bf529703e7a78c131ee55c9bb3726",
       "size": 1064829
+    },
+    {
+      "path": "mods/stylecolonies-1.15.68-1.21.1.jar",
+      "url": "https://mediafilez.forgecdn.net/files/9447/179/stylecolonies-1.15.68-1.21.1.jar",
+      "sha1": "75c72f38afc02958a80c958555283e657d13c811",
+      "size": 31223971
     },
     {
       "path": "mods/supermartijn642corelib-1.1.30-neoforge-mc1.21.jar",
@@ -2632,32 +2656,32 @@
     {
       "path": "config/ftbquests/quests/chapters/guide_main_archmage.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_main_archmage.snbt",
-      "sha256": "1087ada792ad8b1646349ab912dd42d98d055606a22bd437a12772e7b5a85292",
-      "size": 95080
+      "sha256": "13f74849a816db8cfb19422883c29daacd57e01eb576b4623d80da26d95ad6a9",
+      "size": 92250
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_main_engineer.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_main_engineer.snbt",
-      "sha256": "6e4db534c6b76218ebd24064b53770e15f0e169fcf33b88c99995cad0078595a",
-      "size": 92335
+      "sha256": "4c774813ad7a001848e916d32226c6d44bebedb3b006ef96b4f0d6832101dd0a",
+      "size": 89712
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_main_occultist.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_main_occultist.snbt",
-      "sha256": "9ed30adf304be6ad771e3be9c61924e51872af1cd4fa4ac3afa5ee6ce616eb55",
-      "size": 97420
+      "sha256": "9d11503e2663150ac348d2f972f90e9477ea4c9789cf746cedf212b841a12e9c",
+      "size": 92988
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_main_voyager.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_main_voyager.snbt",
-      "sha256": "d00ef63774339f55c4054740699c002da68a5f6fd1bb5b13ae608f5e9276b213",
-      "size": 99349
+      "sha256": "0662ee192de1e2d84d9c73016eec79a02307891d61ce10a77b3273954ee5bc3a",
+      "size": 97689
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_main_warrior.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_main_warrior.snbt",
-      "sha256": "9dc777a69c4af207c80b1e435e9322b33bf04f4c348b9c826e8bc08e2019fc92",
-      "size": 95690
+      "sha256": "ed27a624b7168463bde29f2c991e8d178e11e4bc1249b10ac55cf2e78746cc16",
+      "size": 93478
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_malum.snbt",
@@ -2800,8 +2824,8 @@
     {
       "path": "config/ftbquests/quests/lang/en_us.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/lang/en_us.snbt",
-      "sha256": "2fede218e3b94348c6905b1c5b27ad3f296f6dce88ae78b5782c4e389ace4c66",
-      "size": 1612179
+      "sha256": "1f1a3852275cd464d031cb763bac16a9e80d32105301b55cd86f9dc5fda3ac52",
+      "size": 1615344
     },
     {
       "path": "config/iceandfire/iaf-common.json",
@@ -5084,6 +5108,12 @@
       "size": 414
     },
     {
+      "path": "kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/mother_spider_biome_modifier.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/mother_spider_biome_modifier.json",
+      "sha256": "4ad288d6144fd65536ba89d69b940a023d393208ee4aca6435e23235f0198e97",
+      "size": 203
+    },
+    {
       "path": "kubejs/data/bountiful/bounty_pools/bountiful/_all_rews.json",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/data/bountiful/bounty_pools/bountiful/_all_rews.json",
       "sha256": "5c3b1bc3d8e9eaf08034be86bb96161301af48ae33f1146681d0eec9f9dc6c0c",
@@ -5324,6 +5354,12 @@
       "size": 7072
     },
     {
+      "path": "kubejs/data/legendary_monsters/worldgen/structure_set/warped_fungussus_nest.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/data/legendary_monsters/worldgen/structure_set/warped_fungussus_nest.json",
+      "sha256": "d1e4c4aa989f8fd3f1451850ad76d1b3f23a779e501f1df1068e3f283d626f45",
+      "size": 241
+    },
+    {
       "path": "kubejs/data/minecraft/kubejs/recipe_schema/smithing_transform.json",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/data/minecraft/kubejs/recipe_schema/smithing_transform.json",
       "sha256": "6673c34d86db9fbf77a9d0f8743fb44cc3472f5d39e07f5f6b8bd25d1602c465",
@@ -5478,6 +5514,12 @@
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/data/treechop/tags/block/leaves_like.json",
       "sha256": "1b615efdf2f6ff8d51b08f8e84db566277d30841f576284cd019113697da872c",
       "size": 1231
+    },
+    {
+      "path": "kubejs/data/vampirism/worldgen/biome/vampire_forest.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/data/vampirism/worldgen/biome/vampire_forest.json",
+      "sha256": "485c503876272a24c1900eced7e143f312a5bf8e89c8eb38432310a9d06ea98b",
+      "size": 2831
     },
     {
       "path": "kubejs/data/vyx/neoforge/biome_modifier/add_mars_plutonium_ore.json",
@@ -5900,6 +5942,12 @@
       "size": 30
     },
     {
+      "path": "kubejs/data/werewolves/worldgen/biome/werewolf_heaven.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/data/werewolves/worldgen/biome/werewolf_heaven.json",
+      "sha256": "d2ef9be018c90fc60b343ae43fc2221ca08b9254bb11481a8fd4e496af60efeb",
+      "size": 2804
+    },
+    {
       "path": "kubejs/server_scripts/vyx_addon_fixes.js",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_addon_fixes.js",
       "sha256": "133d027a09991149d1368f566fbe553b1d8cb33f8962bd6e397fa219cea02bf1",
@@ -5944,8 +5992,8 @@
     {
       "path": "kubejs/server_scripts/vyx_boss_scaling.js",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_boss_scaling.js",
-      "sha256": "8c58458899b246c7022d51933763fa8e0bb56768eae62dc015272f3d35a6a175",
-      "size": 10283
+      "sha256": "2dfc37eab80a6b219facfd8dc80b0e3150cc6e0264f9b0c2e77faceffd965e19",
+      "size": 12664
     },
     {
       "path": "kubejs/server_scripts/vyx_campfire_feasts.js",
@@ -5980,8 +6028,8 @@
     {
       "path": "kubejs/server_scripts/vyx_dimension_gates.js",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_dimension_gates.js",
-      "sha256": "8e75a59b6ab0ab4c94eaa21efbb8594652de939f40b1b2de437ce44431f5e507",
-      "size": 15738
+      "sha256": "73ca7b41ec8ec7568cadc8f1ce185f17b3f3800af149df8a137551dfa3869823",
+      "size": 15746
     },
     {
       "path": "kubejs/server_scripts/vyx_dungeon_difficulty.js",
@@ -6022,8 +6070,8 @@
     {
       "path": "kubejs/server_scripts/vyx_loot_tables.js",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_loot_tables.js",
-      "sha256": "e8425369def572d8cc36bb707f5f03181434b0ca61fe56c2b70bfe61581292ef",
-      "size": 22797
+      "sha256": "a452aa1f97fbbbc8d09ed711d7d2bf2129b21f6ab17c4a24757288ad0b075bd3",
+      "size": 22071
     },
     {
       "path": "kubejs/server_scripts/vyx_materials.js",
@@ -6118,8 +6166,8 @@
     {
       "path": "kubejs/server_scripts/vyx_tags.js",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_tags.js",
-      "sha256": "8a287f983991dbebf0812986cf79f8ccfdce0f053a3d320600153c4a6409fbfb",
-      "size": 12778
+      "sha256": "35e87587169cfcab01a2be118977ee3c42bf3756a6d7d0a5161f22e4d1549ce0",
+      "size": 12770
     },
     {
       "path": "kubejs/server_scripts/vyx_waystone_contracts.js",
@@ -6148,8 +6196,8 @@
     {
       "path": "kubejs/startup_scripts/vyx_boss_registry.js",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/startup_scripts/vyx_boss_registry.js",
-      "sha256": "b71671e8107917f3f16c4f0e46e98f0faedc885c9921d4d302e670ed71dbabd2",
-      "size": 12787
+      "sha256": "79b90b058b49fa1f81eb1bb9613adf6c9df785e88b9436f29e817f30c4b37c60",
+      "size": 13851
     },
     {
       "path": "kubejs/startup_scripts/vyx_combat_balance.js",

@@ -6,7 +6,7 @@
 
 ServerEvents.recipes(event => {
   // =========================================================================
-  // 1. SYNTHESIZING TIER CATALYSTS (Craftable Backup — Bosses also drop these!)
+  // 1. SYNTHESIZING TIER CATALYSTS (Craft-only — see EMI for solo & multi-path recipes)
   // =========================================================================
   event.shaped('vyx:tier_1_catalyst', [
     ' G ',

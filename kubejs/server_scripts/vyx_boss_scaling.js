@@ -265,3 +265,58 @@ EntityEvents.spawned(event => {
     vyxBossErr('spawned', e)
   }
 })
+
+// =========================================================================
+// NATURAL-SPAWN SPACING CAP FOR ROAMING BIOME BOSSES (96 BLOCKS)
+// Prevents natural/chunk spawns from stacking multiple Barons, Alphas,
+// Krampus, or Born in Chaos / Mutant mini-bosses on top of each other.
+// Spawn eggs, commands, rituals, structures, and Dimensional Surges bypass this.
+// =========================================================================
+const VyxSpawnAABB = Java.loadClass('net.minecraft.world.phys.AABB')
+const VyxSpawnBuiltInReg = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
+
+if (global.VYX_SPAWN_GUARD_HOOKS) {
+  global.VYX_SPAWN_GUARD_HOOKS.onFinalizeSpawn = function (event) {
+    try {
+      if (!event || event.isSpawnCancelled()) return
+      let spawnType = String(event.getSpawnType())
+      if (spawnType !== 'NATURAL' && spawnType !== 'CHUNK_GENERATION') return
+
+      let mob = event.getEntity()
+      if (!mob) return
+      let typeKey = VyxSpawnBuiltInReg.ENTITY_TYPE.getKey(mob.getType())
+      if (!typeKey) return
+      let typeId = String(typeKey)
+      if (!global.VYX_ROAMING_BOSSES || !global.VYX_ROAMING_BOSSES[typeId]) return
+
+      let level = event.getLevel()
+      if (!level || level.isClientSide()) return
+
+      let r = Number(global.VYX_ROAMING_BOSS_SPACING || 96)
+      let rSq = r * r
+      let x = Number(event.getX())
+      let y = Number(event.getY())
+      let z = Number(event.getZ())
+      let box = new VyxSpawnAABB(x - r, y - r, z - r, x + r, y + r, z + r)
+      let nearby = level.getEntitiesOfClass(mob.getClass(), box)
+      if (!nearby) return
+
+      let len = typeof nearby.size === 'function' ? Number(nearby.size()) : nearby.length
+      for (let i = 0; i < len; i++) {
+        let other = typeof nearby.get === 'function' ? nearby.get(i) : nearby[i]
+        if (!other || other === mob || !other.isAlive() || other.isRemoved()) continue
+        let otherKey = VyxSpawnBuiltInReg.ENTITY_TYPE.getKey(other.getType())
+        if (!otherKey || String(otherKey) !== typeId) continue
+        let dx = Number(other.getX()) - x
+        let dy = Number(other.getY()) - y
+        let dz = Number(other.getZ()) - z
+        if (dx * dx + dy * dy + dz * dz <= rSq) {
+          event.setSpawnCancelled(true)
+          return
+        }
+      }
+    } catch (e) {
+      vyxBossErr('roamingSpawnGuard', e)
+    }
+  }
+}

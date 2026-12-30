@@ -48,6 +48,8 @@ def merge_branches(tree):
     """
     quests = list(tree["quests"])
     links = []
+    same_page = {"path_" + spec for spec, *_ in tree["branches"]} | {tree["slug"]}
+    seen_targets = set()
     for spec, anchor, dx, dy in tree["branches"]:
         slug = "path_" + spec
         branch = BRANCHES[slug]
@@ -58,12 +60,20 @@ def merge_branches(tree):
                                x=dx + q["x"], y=dy + q["y"],
                                legacy=q.get("legacy", f"guide_{slug}:{q['id']}")))
         for hop in branch["links"]:
+            target = hop["to"]
+            if target in same_page or target in seen_targets:
+                continue
+            seen_targets.add(target)
             links.append(dict(hop, x=dx + hop["x"], y=dy + hop["y"], origin=slug))
         # The outermost column of each zone is reserved for that branch's Crests.
         right = dx + max(n["x"] for n in branch["quests"] + branch["links"]) + 2.5
         combos = [name for name, data in HYBRIDS.items() if spec in data[1:3]]
         for i, name in enumerate(combos):
-            links.append(dict(to="hybrid_" + name, x=right, y=dy + 2.5 * (i - (len(combos) - 1) / 2),
+            target = "hybrid_" + name
+            if target in seen_targets:
+                continue
+            seen_targets.add(target)
+            links.append(dict(to=target, x=right, y=dy + 2.5 * (i - (len(combos) - 1) / 2),
                               origin=slug))
     return dict(tree, quests=quests, links=links)
 
@@ -218,7 +228,7 @@ def build():
         -2.5, -5, "welcome", {"type": "checkmark"}, 15, "cooked_beef*4 torch*8", section=HOME,
         icon="minecraft:red_bed", shape="square")
     add("world_systems", "How this world works", "Getting started • Pack systems overview",
-        "Progression runs across five tiers (T1–T5) linked by Tier Catalysts (dropped by bosses or craftable as a backup in EMI). Cross-mod or teammate elemental hits trigger Elemental Resonance combos.|"
+        "Progression runs across five tiers (T1–T5) linked by craftable Tier Catalysts (check EMI for solo and multi-path recipes). Cross-mod or teammate elemental hits trigger Elemental Resonance combos.|"
         "Follow a Crest link at the end of a branch to an Advanced Specialization. Combine two Specializations from different paths, forge the Crest and right-click it to attune. Only one Crest can be active. Boss kills trigger Boss Echoes that feed the mod gear you carry, and 15 optional Ascendants wait on their own ladder.|"
         "Dimensional Surges strike visited realms, plus a 1 in 8 Blood Moon chance each Overworld night after day 3. Sleep to end a Blood Moon, or run /vyxsurge off to opt out.",
         -5.0, -5, "welcome", {"type": "checkmark"}, 15, "experience_bottle*4 torch*8", section=HOME,

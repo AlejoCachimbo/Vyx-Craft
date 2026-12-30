@@ -66,9 +66,14 @@ for i, c in enumerate(chapters):
     assert c["autofocus_id"] in {q["id"] for q in c["quests"]}
     if ITEM_CATALOG is not None:
         assert c["icon"]["id"] in ITEM_CATALOG, f"Unknown chapter icon {c['icon']['id']} in {c['filename']}"
+    chap_qids = {q["id"] for q in c["quests"]}
+    seen_link_targets = set()
     for link in c["quest_links"]:
         ids.append(link["id"])
         assert link["linked_quest"] in by_id
+        assert link["linked_quest"] not in chap_qids, f"Same-chapter quest_link in {c['filename']}: {link['linked_quest']}"
+        assert link["linked_quest"] not in seen_link_targets, f"Duplicate quest_link target in {c['filename']}: {link['linked_quest']}"
+        seen_link_targets.add(link["linked_quest"])
     for a, b in combinations(c["quests"] + c["quest_links"], 2):
         assert dist((a["x"], a["y"]), (b["x"], b["y"])) >= (a["size"] + b["size"]) / 2 + 0.2, (
             f"Overlap in {c['filename']}: {a} vs {b}"
@@ -253,7 +258,12 @@ for tree in g["PATH_TREES"]:
         assert {link["linked_quest"] for link in links} == {entries[h] for h in combos}
         assert len(links) == len(combos) and all(link["shape"] == "hexagon" for link in links)
         assert all(link["x"] > max(q["x"] for q in branch) and abs(link["y"] - dy) <= 3 for link in links)
-        zone = branch + links + [dict(x=l["x"] + dx, y=l["y"] + dy) for l in fragment["links"]]
+        frag_link_ids = {
+            g["uid"](f"link:guide_{name}:" + (f"guide_{l['to']}/{g['BRANCHES'][l['to']]['quests'][0]['id']}" if l["to"] in g["BRANCHES"] else f"guide_{l['to']}/{pages[l['to']]['quests'][0]['id'] if l['to'] in pages else ''}"))
+            for l in fragment["links"]
+        }
+        emitted_links = [link for link in page["quest_links"] if link["id"] in frag_link_ids]
+        zone = branch + links + emitted_links
         sign = 1 if dy > 0 else -1
         assert min(sign * n["y"] for n in zone) >= max(sign * by_id[k]["y"] for k in trunk.values()) + 4
         zones[sign].append((min(n["x"] for n in zone), max(n["x"] for n in zone), by_id[trunk[anchor]]["x"]))

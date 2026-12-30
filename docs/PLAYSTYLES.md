@@ -12,7 +12,7 @@ To win **Champions of Vyx-Craft**, complete the [15 Main Story Boss contracts ac
 - **Specializations (30):** Each branch covers a related set of mods and awards its own Emblem (`vyx:emblem_<slug>`).
 - **Advanced Specializations (24):** Combine two Specializations from different Main Paths. For example, **Network Architect** (Engineer) and **Source Weaver** (Archmage) lead to **Technomancer**. Craft its **Crest** (`vyx:crest_<slug>`) from items across both paths plus `vyx:tier_3_catalyst`, then right-click to attune. You can keep **one Crest active at a time** (with a 60-second cooldown when switching; right-click again to remove). Every Crest gives always-on stats, a unique trait, and `+15%` Elemental Resonance damage with its favored school.
 - **Keystones (12):** Cross-mod crafting bridges (`vyx:keystone_*`) needed for late upgrades across paired mods. If you skip one side of a pairing, craft the Keystone from Tier 4 boss materials instead (four `#vyx:tier_4_catalyst`, one `#vyx:boss_t4`, a Nether Star, and a vanilla item).
-- **Tier Catalysts:** Every realm gate accepts `#vyx:tier_1_catalyst` through `#vyx:tier_5_catalyst`, satisfied either by dropped/crafted catalysts (`vyx:tier_1_catalyst` through `vyx:tier_5_catalyst`) or by domain milestones from any path.
+- **Tier Catalysts:** Every realm gate accepts `#vyx:tier_1_catalyst` through `#vyx:tier_5_catalyst`, satisfied either by crafted catalysts (`vyx:tier_1_catalyst` through `vyx:tier_5_catalyst`) or by domain milestones from any path.
 
 ---
 

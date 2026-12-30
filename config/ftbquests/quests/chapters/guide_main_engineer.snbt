@@ -29,17 +29,8 @@
 		{
 			id: "24539EC89C02718D"
 			linked_quest: "3F60F506D2BDB542"
-			x: -8.5d
+			x: -11.0d
 			y: -16.5d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "26FE9606917FF88E"
-			linked_quest: "428C682B7D915D5F"
-			x: 1.5d
-			y: -24.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -72,15 +63,6 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "595F79F4096A947B"
-			linked_quest: "7755266026728F19"
-			x: 11.0d
-			y: -21.5d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
 			id: "7554B0AB27C2BC83"
 			linked_quest: "6E28C89187045C60"
 			x: 16.0d
@@ -90,28 +72,10 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "45DBE38C39DADBB8"
-			linked_quest: "3F60F506D2BDB542"
-			x: 23.5d
-			y: -16.5d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
 			id: "4940B0461B110A9E"
 			linked_quest: "2C7EEF973786FCB9"
 			x: 23.5d
 			y: -14.0d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "180027562CCA4A6B"
-			linked_quest: "75799F8404A6F783"
-			x: 13.5d
-			y: -16.5d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -162,24 +126,6 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "3B5A166B1247023D"
-			linked_quest: "428C682B7D915D5F"
-			x: 43.5d
-			y: -24.0d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "374E28EAC9F714F5"
-			linked_quest: "7755266026728F19"
-			x: 46.0d
-			y: -24.0d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
 			id: "771BC450CFC397E7"
 			linked_quest: "39B74C8881B1E51C"
 			x: 46.0d
@@ -207,27 +153,9 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "5DFD5AB5997F5BF6"
-			linked_quest: "7755266026728F19"
-			x: -9.5d
-			y: 18.5d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "62E932F0511C4155"
-			linked_quest: "3F60F506D2BDB542"
-			x: -9.5d
-			y: 23.5d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
 			id: "2F6708100F8330BE"
 			linked_quest: "4D3C764AF4EF6623"
-			x: -7.0d
+			x: -9.5d
 			y: 16.0d
 			shape: "hexagon"
 			size: 1.3d
@@ -252,15 +180,6 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "2ABB39400C33BD8F"
-			linked_quest: "71808C3A1DB228AE"
-			x: 0.5d
-			y: 18.5d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
 			id: "27B6684A6B8F352E"
 			linked_quest: "19A7EBB03194906A"
 			x: 5.5d
@@ -279,33 +198,6 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "2FF949BDB5FAF6B9"
-			linked_quest: "18D131FC8DE46434"
-			x: 11.0d
-			y: 18.5d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "7E362214C34ABA60"
-			linked_quest: "4D3C764AF4EF6623"
-			x: 11.0d
-			y: 23.5d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "222BF72CF27D9C63"
-			linked_quest: "770D54490F8EC77A"
-			x: 16.0d
-			y: 16.0d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
 			id: "7BC291F3770CC9D7"
 			linked_quest: "449D599DEF92722E"
 			x: 18.5d
@@ -319,15 +211,6 @@
 			linked_quest: "12C21C713D958CED"
 			x: 21.0d
 			y: 26.0d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "7DCC10D2760E6680"
-			linked_quest: "1B08B8F7FFD04B90"
-			x: 23.5d
-			y: 16.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -364,42 +247,6 @@
 			linked_quest: "6BAC25EF610DCC89"
 			x: 34.5d
 			y: 26.0d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "1C195C93E30E915B"
-			linked_quest: "2433CA824C447BB2"
-			x: 37.0d
-			y: 18.5d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "5BCB946714D70D49"
-			linked_quest: "770D54490F8EC77A"
-			x: 39.5d
-			y: 16.0d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "4146835E0FF3EE22"
-			linked_quest: "18D131FC8DE46434"
-			x: 42.0d
-			y: 16.0d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "41644781755F7B26"
-			linked_quest: "6D63CDF485605735"
-			x: 44.5d
-			y: 18.5d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -521,7 +368,7 @@
 		}
 		{
 			id: "31F9585235C6B7E1"
-			icon: { id: "create:steam_engine" }
+			icon: { id: "create:sturdy_sheet" }
 			x: 5.0d
 			y: -2.5d
 			shape: "circle"
@@ -529,14 +376,14 @@
 			tasks: [
 				{
 					type: "item"
-					item: { id: "create:steam_engine", count: 1 }
+					item: { id: "create:mechanical_arm", count: 1 }
 					count: 1
 					id: "162E7C518E8CBC82"
 				}
 				{
 					type: "item"
-					item: { id: "create:track", count: 1 }
-					count: 16
+					item: { id: "create:sturdy_sheet", count: 1 }
+					count: 4
 					id: "70DAFF0212D19A1E"
 				}
 			]
@@ -556,6 +403,44 @@
 				}
 			]
 			dependencies: [ "659BD922199E9789" ]
+		}
+		{
+			id: "3A7FD87047B43405"
+			icon: { id: "immersiveengineering:alloybrick" }
+			x: 5.0d
+			y: 2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "immersiveengineering:alloybrick", count: 1 }
+					count: 4
+					id: "75E2C999C93E53AD"
+				}
+				{
+					type: "item"
+					item: { id: "mekanism:ingot_osmium", count: 1 }
+					count: 8
+					id: "2395A98B33A7CE67"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 110, id: "1639A380861EDF7C" }
+				{
+					type: "item"
+					item: { id: "mekanism:alloy_infused", count: 1 }
+					count: 4
+					id: "7707CC3C436E20A7"
+				}
+				{
+					type: "item"
+					item: { id: "immersiveengineering:cokebrick", count: 1 }
+					count: 6
+					id: "4032F30F25B5BA5A"
+				}
+			]
+			dependencies: [ "720AAB8E843D2791" ]
 		}
 		{
 			id: "166EDEA77BEAF7E1"
@@ -587,45 +472,8 @@
 					id: "51AC07D017893C78"
 				}
 			]
-			dependencies: [ "659BD922199E9789" ]
-		}
-		{
-			id: "3A7FD87047B43405"
-			icon: { id: "immersiveengineering:hammer" }
-			x: 7.5d
-			y: 2.5d
-			shape: "circle"
-			size: 1.0d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "immersiveengineering:hammer", count: 1 }
-					count: 1
-					id: "75E2C999C93E53AD"
-				}
-				{
-					type: "item"
-					item: { id: "mekanism:metallurgic_infuser", count: 1 }
-					count: 1
-					id: "2395A98B33A7CE67"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 110, id: "1639A380861EDF7C" }
-				{
-					type: "item"
-					item: { id: "mekanism:alloy_infused", count: 1 }
-					count: 4
-					id: "7707CC3C436E20A7"
-				}
-				{
-					type: "item"
-					item: { id: "immersiveengineering:cokebrick", count: 1 }
-					count: 6
-					id: "4032F30F25B5BA5A"
-				}
-			]
-			dependencies: [ "166EDEA77BEAF7E1" ]
+			min_required_dependencies: 1
+			dependencies: [ "659BD922199E9789", "3A7FD87047B43405" ]
 		}
 		{
 			id: "2EDCD9CB0590CCB2"
@@ -666,98 +514,16 @@
 			dependencies: [ "166EDEA77BEAF7E1" ]
 		}
 		{
-			id: "1558E51DC10F8600"
-			icon: { id: "pneumaticcraft:ingot_iron_compressed" }
-			x: 10.0d
-			y: -2.5d
-			shape: "circle"
-			size: 1.0d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "enderio:alloy_smelter", count: 1 }
-					count: 1
-					id: "35125E01C6D1EE81"
-				}
-				{
-					type: "item"
-					item: { id: "pneumaticcraft:ingot_iron_compressed", count: 1 }
-					count: 4
-					id: "2DB5AAF529BAF604"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 140, id: "1735EBC388AD59B8" }
-				{
-					type: "item"
-					item: { id: "enderio:conduit_binder", count: 1 }
-					count: 12
-					id: "62FE4C40BF88AAD9"
-				}
-				{
-					type: "item"
-					item: { id: "pneumaticcraft:pressure_tube", count: 1 }
-					count: 8
-					id: "609F1A3FB662AEE6"
-				}
-			]
-			dependencies: [ "2EDCD9CB0590CCB2" ]
-		}
-		{
-			id: "1EBECE0BDF10BF64"
-			icon: { id: "createdieselgenerators:oil_barrel" }
-			x: 10.0d
-			y: 2.5d
-			shape: "square"
-			size: 1.0d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "create:stock_link", count: 1 }
-					count: 1
-					id: "29A73CF5142C69E0"
-				}
-				{
-					type: "item"
-					item: { id: "oritech:steel_ingot", count: 1 }
-					count: 4
-					id: "2D2F1FBA8BF3F0C5"
-				}
-				{
-					type: "item"
-					item: { id: "createdieselgenerators:oil_barrel", count: 1 }
-					count: 1
-					id: "56DE779FDBE93765"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 155, id: "60BF99ECA34E83C5" }
-				{
-					type: "item"
-					item: { id: "create:brass_sheet", count: 1 }
-					count: 8
-					id: "14841E9ADAA7FD40"
-				}
-				{
-					type: "item"
-					item: { id: "oritech:steel_ingot", count: 1 }
-					count: 4
-					id: "767C385D161EA967"
-				}
-			]
-			dependencies: [ "3A7FD87047B43405", "2EDCD9CB0590CCB2" ]
-		}
-		{
 			id: "6D1B24B94C3074BB"
-			icon: { id: "ae2:drive" }
+			icon: { id: "ae2:crafting_terminal" }
 			x: 12.5d
-			y: 0.0d
+			y: -2.5d
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [
 				{
 					type: "item"
-					item: { id: "ae2:drive", count: 1 }
+					item: { id: "ae2:crafting_terminal", count: 1 }
 					count: 1
 					id: "180D375ABEB2B846"
 				}
@@ -786,28 +552,110 @@
 			dependencies: [ "2EDCD9CB0590CCB2" ]
 		}
 		{
-			id: "562196D405D9232B"
-			icon: { id: "createstockbridge:ae_bridge" }
+			id: "1EBECE0BDF10BF64"
+			icon: { id: "createdieselgenerators:oil_barrel" }
 			x: 12.5d
-			y: -2.5d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create:item_vault", count: 1 }
+					count: 2
+					id: "29A73CF5142C69E0"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:motor", count: 1 }
+					count: 1
+					id: "2D2F1FBA8BF3F0C5"
+				}
+				{
+					type: "item"
+					item: { id: "createdieselgenerators:oil_barrel", count: 1 }
+					count: 1
+					id: "56DE779FDBE93765"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 155, id: "60BF99ECA34E83C5" }
+				{
+					type: "item"
+					item: { id: "create:brass_sheet", count: 1 }
+					count: 8
+					id: "14841E9ADAA7FD40"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:steel_ingot", count: 1 }
+					count: 4
+					id: "767C385D161EA967"
+				}
+			]
+			dependencies: [ "2EDCD9CB0590CCB2" ]
+		}
+		{
+			id: "1558E51DC10F8600"
+			icon: { id: "pneumaticcraft:pressure_tube" }
+			x: 12.5d
+			y: 2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "enderio:void_chassis", count: 1 }
+					count: 1
+					id: "35125E01C6D1EE81"
+				}
+				{
+					type: "item"
+					item: { id: "pneumaticcraft:pressure_tube", count: 1 }
+					count: 8
+					id: "2DB5AAF529BAF604"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 140, id: "1735EBC388AD59B8" }
+				{
+					type: "item"
+					item: { id: "enderio:conduit_binder", count: 1 }
+					count: 12
+					id: "62FE4C40BF88AAD9"
+				}
+				{
+					type: "item"
+					item: { id: "pneumaticcraft:pressure_tube", count: 1 }
+					count: 8
+					id: "609F1A3FB662AEE6"
+				}
+			]
+			dependencies: [ "2EDCD9CB0590CCB2" ]
+		}
+		{
+			id: "562196D405D9232B"
+			icon: { id: "ae2:export_bus" }
+			x: 15.0d
+			y: 0.0d
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [
 				{
 					type: "item"
-					item: { id: "createstockbridge:ae_bridge", count: 1 }
+					item: { id: "ae2:export_bus", count: 1 }
 					count: 1
 					id: "7BA41F0CB675A0E4"
 				}
 				{
 					type: "item"
-					item: { id: "pneumaticcraft:pressure_gauge", count: 1 }
+					item: { id: "pneumaticcraft:air_canister", count: 1 }
 					count: 1
 					id: "46AEAA61FD3EFA87"
 				}
 				{
 					type: "item"
-					item: { id: "mekanism:energy_tablet", count: 1 }
+					item: { id: "mekanism:advanced_control_circuit", count: 1 }
 					count: 1
 					id: "3820FD2D18C42B56"
 				}
@@ -827,19 +675,20 @@
 					id: "7F7D1337E45B9A65"
 				}
 			]
-			dependencies: [ "1558E51DC10F8600", "6D1B24B94C3074BB" ]
+			min_required_dependencies: 2
+			dependencies: [ "6D1B24B94C3074BB", "1EBECE0BDF10BF64", "1558E51DC10F8600" ]
 		}
 		{
 			id: "3ABF9ECF554108D6"
 			icon: { id: "vyx:emblem_engineer" }
-			x: 15.0d
+			x: 17.5d
 			y: 0.0d
 			shape: "octagon"
 			size: 1.0d
 			tasks: [
 				{
 					type: "item"
-					item: { id: "mekanism:alloy_atomic", count: 1 }
+					item: { id: "mekanism:ultimate_control_circuit", count: 1 }
 					count: 2
 					id: "1A0248EC6A8F932B"
 				}
@@ -877,13 +726,12 @@
 					id: "73E842AB981D3327"
 				}
 			]
-			min_required_dependencies: 2
-			dependencies: [ "6D1B24B94C3074BB", "1EBECE0BDF10BF64", "562196D405D9232B" ]
+			dependencies: [ "562196D405D9232B" ]
 		}
 		{
 			id: "494933E0E2194CB4"
 			icon: { id: "mekanism:pellet_polonium" }
-			x: 17.5d
+			x: 20.0d
 			y: 0.0d
 			shape: "octagon"
 			size: 1.0d
@@ -954,7 +802,7 @@
 					id: "53D209BD7B69811A"
 				}
 			]
-			dependencies: [ "3A05779635E75309" ]
+			dependencies: [ "720AAB8E843D2791" ]
 		}
 		{
 			id: "3EF0EAA6B41E3A2C"
@@ -1098,8 +946,8 @@
 				}
 				{
 					type: "item"
-					item: { id: "sophisticatedstorage:controller", count: 1 }
-					count: 1
+					item: { id: "sophisticatedstorage:iron_barrel", count: 1 }
+					count: 2
 					id: "6302385CBBCF279F"
 				}
 			]
@@ -1784,7 +1632,7 @@
 		}
 		{
 			id: "277F22EFB54429B0"
-			icon: { id: "sophisticatedstorage:controller" }
+			icon: { id: "sophisticatedstorage:storage_io" }
 			x: 16.0d
 			y: -16.5d
 			shape: "square"
@@ -1792,7 +1640,7 @@
 			tasks: [
 				{
 					type: "item"
-					item: { id: "sophisticatedstorage:controller", count: 1 }
+					item: { id: "sophisticatedstorage:storage_io", count: 1 }
 					count: 1
 					id: "67A1299BF731C005"
 				}
@@ -1892,7 +1740,7 @@
 				}
 				{
 					type: "item"
-					item: { id: "create_factory_logistics:jar_packager", count: 1 }
+					item: { id: "create_factory_logistics:fluid_mechanism", count: 1 }
 					count: 1
 					id: "7085B7F0887A9138"
 				}
@@ -1981,7 +1829,7 @@
 				}
 				{
 					type: "item"
-					item: { id: "create:package_frogport", count: 1 }
+					item: { id: "create:white_postbox", count: 1 }
 					count: 1
 					id: "3488F1FB28CB39A4"
 				}
@@ -2089,7 +1937,7 @@
 					id: "7D5F49F5E3A52153"
 				}
 			]
-			dependencies: [ "1558E51DC10F8600" ]
+			dependencies: [ "6D1B24B94C3074BB" ]
 		}
 		{
 			id: "6AFE00B84457409A"
@@ -2720,7 +2568,7 @@
 					id: "18339498AA23A328"
 				}
 			]
-			dependencies: [ "3A05779635E75309" ]
+			dependencies: [ "3A7FD87047B43405" ]
 		}
 		{
 			id: "5F24634D52BFFAEA"
@@ -2782,7 +2630,7 @@
 				}
 				{
 					type: "item"
-					item: { id: "powah:dielectric_casing", count: 1 }
+					item: { id: "powah:thermo_generator_basic", count: 1 }
 					count: 1
 					id: "46BFCCF64CBC5729"
 				}
@@ -2806,7 +2654,7 @@
 		}
 		{
 			id: "764AAD9E742C1E97"
-			icon: { id: "createaddition:alternator" }
+			icon: { id: "createaddition:rolling_mill" }
 			x: -7.0d
 			y: 23.5d
 			shape: "square"
@@ -2820,13 +2668,13 @@
 				}
 				{
 					type: "item"
-					item: { id: "createaddition:alternator", count: 1 }
+					item: { id: "createaddition:modular_accumulator", count: 1 }
 					count: 1
 					id: "70FB7EB453BD41C9"
 				}
 				{
 					type: "item"
-					item: { id: "enderio:alloy_smelter", count: 1 }
+					item: { id: "enderio:sag_mill", count: 1 }
 					count: 1
 					id: "194E44B84651A4D8"
 				}
@@ -2870,7 +2718,7 @@
 				}
 				{
 					type: "item"
-					item: { id: "createoreexcavation:vein_finder", count: 1 }
+					item: { id: "createoreexcavation:sample_drill", count: 1 }
 					count: 1
 					id: "18A7170B2ACC0FDD"
 				}
@@ -2908,8 +2756,8 @@
 				}
 				{
 					type: "item"
-					item: { id: "enderio:conduit_binder", count: 1 }
-					count: 8
+					item: { id: "enderio:pressurized_fluid_tank", count: 1 }
+					count: 1
 					id: "4AEA86F6FD4146D4"
 				}
 				{
@@ -2982,7 +2830,7 @@
 		}
 		{
 			id: "3258CBC44BFE92A6"
-			icon: { id: "pneumaticcraft:plastic" }
+			icon: { id: "oritech:plastic_sheet" }
 			x: 0.5d
 			y: 23.5d
 			shape: "square"
@@ -2990,19 +2838,19 @@
 			tasks: [
 				{
 					type: "item"
-					item: { id: "pneumaticcraft:refinery", count: 1 }
+					item: { id: "pneumaticcraft:thermopneumatic_processing_plant", count: 1 }
 					count: 1
 					id: "21157E19B00DD25C"
 				}
 				{
 					type: "item"
-					item: { id: "pneumaticcraft:plastic", count: 1 }
+					item: { id: "oritech:plastic_sheet", count: 1 }
 					count: 4
 					id: "16CE80FF42A59B38"
 				}
 				{
 					type: "item"
-					item: { id: "powah:energizing_orb", count: 1 }
+					item: { id: "powah:energy_cell_hardened", count: 1 }
 					count: 1
 					id: "6CC6064D3EAEEBAF"
 				}
@@ -3017,7 +2865,7 @@
 				}
 				{
 					type: "item"
-					item: { id: "powah:energizing_rod_hardened", count: 1 }
+					item: { id: "powah:energizing_rod_blazing", count: 1 }
 					count: 1
 					id: "3138324CD8581EA0"
 				}
@@ -3078,7 +2926,7 @@
 				}
 				{
 					type: "item"
-					item: { id: "powah:steel_energized", count: 1 }
+					item: { id: "powah:capacitor_hardened", count: 1 }
 					count: 2
 					id: "3332AB97970AE210"
 				}
@@ -3204,7 +3052,7 @@
 				}
 				{
 					type: "item"
-					item: { id: "powah:crystal_blazing", count: 1 }
+					item: { id: "powah:capacitor_blazing", count: 1 }
 					count: 2
 					id: "7CAF6CE8F114E02B"
 				}
@@ -3318,7 +3166,7 @@
 					id: "1F0663054CD3A4FE"
 				}
 			]
-			dependencies: [ "720AAB8E843D2791" ]
+			dependencies: [ "3A7FD87047B43405" ]
 		}
 		{
 			id: "48C6AEC89DF9D623"
@@ -3506,7 +3354,7 @@
 				}
 				{
 					type: "item"
-					item: { id: "ae2:pattern_provider", count: 1 }
+					item: { id: "ae2:cable_pattern_provider", count: 1 }
 					count: 1
 					id: "3B0FD9C5DAD05CE7"
 				}
@@ -3612,7 +3460,7 @@
 		}
 		{
 			id: "2FCAEE5CC9B51773"
-			icon: { id: "powah:crystal_nitro" }
+			icon: { id: "powah:reactor_nitro" }
 			x: 18.5d
 			y: 23.5d
 			shape: "hexagon"
@@ -3620,7 +3468,7 @@
 			tasks: [
 				{
 					type: "item"
-					item: { id: "powah:crystal_nitro", count: 1 }
+					item: { id: "powah:capacitor_nitro", count: 1 }
 					count: 2
 					id: "34AC4F3A19B9703B"
 				}
@@ -3835,7 +3683,7 @@
 				}
 				{
 					type: "item"
-					item: { id: "mekanism:pellet_antimatter", count: 1 }
+					item: { id: "mekanism:antiprotonic_nucleosynthesizer", count: 1 }
 					count: 1
 					id: "67A73EB55A1E5A21"
 				}
@@ -3905,7 +3753,7 @@
 					id: "67FF54FBEE4E3345"
 				}
 			]
-			dependencies: [ "720AAB8E843D2791" ]
+			dependencies: [ "1558E51DC10F8600" ]
 		}
 		{
 			id: "48EEFF9FE439495F"
@@ -3973,8 +3821,8 @@
 				}
 				{
 					type: "item"
-					item: { id: "enderio:conduit_binder", count: 1 }
-					count: 4
+					item: { id: "enderio:basic_item_filter", count: 1 }
+					count: 1
 					id: "74AF1DB77F874C08"
 				}
 			]
@@ -4041,7 +3889,7 @@
 		}
 		{
 			id: "304336706DB3D2B9"
-			icon: { id: "pneumaticcraft:printed_circuit_board" }
+			icon: { id: "pneumaticcraft:unassembled_pcb" }
 			x: 39.5d
 			y: 21.0d
 			shape: "hexagon"
@@ -4055,7 +3903,7 @@
 				}
 				{
 					type: "item"
-					item: { id: "pneumaticcraft:printed_circuit_board", count: 1 }
+					item: { id: "pneumaticcraft:unassembled_pcb", count: 1 }
 					count: 1
 					id: "3B053DE1E78BE94E"
 				}
@@ -4257,7 +4105,7 @@
 			tasks: [
 				{
 					type: "item"
-					item: { id: "enderio:vibrant_alloy_ingot", count: 1 }
+					item: { id: "enderio:energetic_alloy_ingot", count: 1 }
 					count: 4
 					id: "17B75CF772722F2A"
 				}

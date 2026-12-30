@@ -1,6 +1,6 @@
 # Vyx-Craft
 
-**Minecraft `1.21.1` · NeoForge `21.1.269` · 414 Mods · One shared questbook · 2,725 quests · 81 tabs · 10 groups · 5 Main Paths · 30 Specializations · 24 Advanced Specializations · 147 Scaled Bosses · 15 Ascendants**
+**Minecraft `1.21.1` · NeoForge `21.1.269` · 418 Mods · One shared questbook · 2,725 quests · 81 tabs · 10 groups · 5 Main Paths · 30 Specializations · 24 Advanced Specializations · 147 Scaled Bosses · 15 Ascendants**
 
 ## Recommended RAM, Java & Shaders
 - **Java:** **Java 21** (required for both client and server)

@@ -370,23 +370,23 @@ hash = "ec75fc81b67f6a08f1c9ece0526829156480604bc38b4ef4f1101685402f6439"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_main_archmage.snbt"
-hash = "1087ada792ad8b1646349ab912dd42d98d055606a22bd437a12772e7b5a85292"
+hash = "13f74849a816db8cfb19422883c29daacd57e01eb576b4623d80da26d95ad6a9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_main_engineer.snbt"
-hash = "6e4db534c6b76218ebd24064b53770e15f0e169fcf33b88c99995cad0078595a"
+hash = "4c774813ad7a001848e916d32226c6d44bebedb3b006ef96b4f0d6832101dd0a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_main_occultist.snbt"
-hash = "9ed30adf304be6ad771e3be9c61924e51872af1cd4fa4ac3afa5ee6ce616eb55"
+hash = "9d11503e2663150ac348d2f972f90e9477ea4c9789cf746cedf212b841a12e9c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_main_voyager.snbt"
-hash = "d00ef63774339f55c4054740699c002da68a5f6fd1bb5b13ae608f5e9276b213"
+hash = "0662ee192de1e2d84d9c73016eec79a02307891d61ce10a77b3273954ee5bc3a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_main_warrior.snbt"
-hash = "9dc777a69c4af207c80b1e435e9322b33bf04f4c348b9c826e8bc08e2019fc92"
+hash = "ed27a624b7168463bde29f2c991e8d178e11e4bc1249b10ac55cf2e78746cc16"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_malum.snbt"
@@ -482,7 +482,7 @@ hash = "168e94a18516f450af8b6a946585858ee76388ad3adde14274a12b272db869ab"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "2fede218e3b94348c6905b1c5b27ad3f296f6dce88ae78b5782c4e389ace4c66"
+hash = "1f1a3852275cd464d031cb763bac16a9e80d32105301b55cd86f9dc5fda3ac52"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -3297,6 +3297,10 @@ file = "kubejs/data/apotheosis/loot_modifiers/gem_loot_injection.json"
 hash = "a36203aa26830b4436ac07e77d5e40cb7936f480591d0dce95e154388718d452"
 
 [[files]]
+file = "kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/mother_spider_biome_modifier.json"
+hash = "4ad288d6144fd65536ba89d69b940a023d393208ee4aca6435e23235f0198e97"
+
+[[files]]
 file = "kubejs/data/bountiful/bounty_pools/bountiful/_all_rews.json"
 hash = "5c3b1bc3d8e9eaf08034be86bb96161301af48ae33f1146681d0eec9f9dc6c0c"
 
@@ -3457,6 +3461,10 @@ file = "kubejs/data/l2hostility/l2hostility_config/difficulty/vyx_dimensions.jso
 hash = "18c5f136bd3a08db97e81a896d249bc106b8b631fc17ebb46f94308d49edf1df"
 
 [[files]]
+file = "kubejs/data/legendary_monsters/worldgen/structure_set/warped_fungussus_nest.json"
+hash = "d1e4c4aa989f8fd3f1451850ad76d1b3f23a779e501f1df1068e3f283d626f45"
+
+[[files]]
 file = "kubejs/data/minecraft/kubejs/recipe_schema/smithing_transform.json"
 hash = "6673c34d86db9fbf77a9d0f8743fb44cc3472f5d39e07f5f6b8bd25d1602c465"
 
@@ -3559,6 +3567,10 @@ hash = "660a10868f3b296b15b3c948c0ec8ad986d39cde0ad5750d3823cb831d2fc01d"
 [[files]]
 file = "kubejs/data/treechop/tags/block/leaves_like.json"
 hash = "1b615efdf2f6ff8d51b08f8e84db566277d30841f576284cd019113697da872c"
+
+[[files]]
+file = "kubejs/data/vampirism/worldgen/biome/vampire_forest.json"
+hash = "485c503876272a24c1900eced7e143f312a5bf8e89c8eb38432310a9d06ea98b"
 
 [[files]]
 file = "kubejs/data/vyx/neoforge/biome_modifier/add_mars_plutonium_ore.json"
@@ -3841,6 +3853,10 @@ file = "kubejs/data/werewolves/neoforge/biome_modifier/gen/silver_ore.json"
 hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
 
 [[files]]
+file = "kubejs/data/werewolves/worldgen/biome/werewolf_heaven.json"
+hash = "d2ef9be018c90fc60b343ae43fc2221ca08b9254bb11481a8fd4e496af60efeb"
+
+[[files]]
 file = "kubejs/server_scripts/vyx_addon_fixes.js"
 hash = "133d027a09991149d1368f566fbe553b1d8cb33f8962bd6e397fa219cea02bf1"
 
@@ -3870,7 +3886,7 @@ hash = "a0bce81cf9356c6b479d38dabb0d6d75655c6de44e4c3f0eb9489978099c8a53"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_boss_scaling.js"
-hash = "8c58458899b246c7022d51933763fa8e0bb56768eae62dc015272f3d35a6a175"
+hash = "2dfc37eab80a6b219facfd8dc80b0e3150cc6e0264f9b0c2e77faceffd965e19"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_campfire_feasts.js"
@@ -3894,7 +3910,7 @@ hash = "80bf7e1cf3b80151d9e790dc6e0ffc155071752f0ed8f7e18ec8944bc46ce354"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_dimension_gates.js"
-hash = "8e75a59b6ab0ab4c94eaa21efbb8594652de939f40b1b2de437ce44431f5e507"
+hash = "73ca7b41ec8ec7568cadc8f1ce185f17b3f3800af149df8a137551dfa3869823"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_dungeon_difficulty.js"
@@ -3922,7 +3938,7 @@ hash = "e5a756e8b35e28e3360e4a840b76d2e7871a44eebbcf843fa67ef74f2761605d"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_loot_tables.js"
-hash = "e8425369def572d8cc36bb707f5f03181434b0ca61fe56c2b70bfe61581292ef"
+hash = "a452aa1f97fbbbc8d09ed711d7d2bf2129b21f6ab17c4a24757288ad0b075bd3"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_materials.js"
@@ -3986,7 +4002,7 @@ hash = "1b54a80b8396671805df3cd417cba3d4c12d47174e19663daa7767857844b159"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_tags.js"
-hash = "8a287f983991dbebf0812986cf79f8ccfdce0f053a3d320600153c4a6409fbfb"
+hash = "35e87587169cfcab01a2be118977ee3c42bf3756a6d7d0a5161f22e4d1549ce0"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_waystone_contracts.js"
@@ -4006,7 +4022,7 @@ hash = "469c5be69e90e6cfe65a79c98ee208a25b943665c593aeb1427e338ac74bbefa"
 
 [[files]]
 file = "kubejs/startup_scripts/vyx_boss_registry.js"
-hash = "b71671e8107917f3f16c4f0e46e98f0faedc885c9921d4d302e670ed71dbabd2"
+hash = "79b90b058b49fa1f81eb1bb9613adf6c9df785e88b9436f29e817f30c4b37c60"
 
 [[files]]
 file = "kubejs/startup_scripts/vyx_combat_balance.js"
@@ -4324,6 +4340,11 @@ metafile = true
 [[files]]
 file = "mods/brandons-core.pw.toml"
 hash = "e86ba611faf7caeed1ea1191e17d6f396e9467a055facf94ab106ef87c24b305"
+metafile = true
+
+[[files]]
+file = "mods/byzantine-styles-pack-for-minecolonies.pw.toml"
+hash = "17385465977d23245fc8d9a5ebe7230201fe3d67f7ad0f637a6752d1d3f67b91"
 metafile = true
 
 [[files]]
@@ -5272,6 +5293,11 @@ hash = "3007a93d57ed086b0b9edb4e486afd00f35113cb06fda44fea6724afc6074b8c"
 metafile = true
 
 [[files]]
+file = "mods/lunara-colonies.pw.toml"
+hash = "e8711821364729300d0e95eac3bb476df66cce0ec4f443ff64ea87a8aaf135c5"
+metafile = true
+
+[[files]]
 file = "mods/malum.pw.toml"
 hash = "0213b6ecb4784b9f57bf3d66444c61ce357b365c8bef2d10363d0c7f20b86e58"
 metafile = true
@@ -5742,6 +5768,11 @@ hash = "3c24accda8011a6a5e04c49c40e39617bb04ab3a549d8f2e8180d3246fddac39"
 metafile = true
 
 [[files]]
+file = "mods/smallcolonies.pw.toml"
+hash = "55b7956f5bdf88fa96c46b5e31a8856ad16f97826d43bb589f9ad38044b5c7bc"
+metafile = true
+
+[[files]]
 file = "mods/smartbrainlib.pw.toml"
 hash = "6e7ce9c2aee5bb72d2698eb89035c9b2458d20daa0782e1a03cfba7a6647621e"
 metafile = true
@@ -5844,6 +5875,11 @@ metafile = true
 [[files]]
 file = "mods/structurize.pw.toml"
 hash = "59df79cc45abef2df0b8de9525295328d1e2c3c1813855ef2e616998c12f0a0e"
+metafile = true
+
+[[files]]
+file = "mods/stylecolonies.pw.toml"
+hash = "f04f42b37c442cb9eaa46bb6f3577b6409c052cfb1b29d534b07aed88278fcbd"
 metafile = true
 
 [[files]]

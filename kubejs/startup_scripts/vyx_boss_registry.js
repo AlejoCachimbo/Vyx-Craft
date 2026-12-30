@@ -231,3 +231,33 @@ global.VYX_NAMED_BOSSES = {
     color: 'BLUE',
   },
 }
+
+// Natural-spawn spacing guard for roaming biome bosses (implemented in server_scripts/vyx_boss_scaling.js).
+global.VYX_ROAMING_BOSS_SPACING = 96
+global.VYX_ROAMING_BOSSES = {
+  'vampirism:vampire_baron': true,
+  'werewolves:alpha_werewolf': true,
+  'born_in_chaos_v1:krampus': true,
+  'born_in_chaos_v1:missioner': true,
+  'born_in_chaos_v1:sir_pumpkinhead': true,
+  'born_in_chaos_v1:mother_spider': true,
+  'mutantmonsters:mutant_zombie': true,
+  'mutantmonsters:mutant_creeper': true,
+  'mutantmonsters:mutant_skeleton': true,
+  'mutantmonsters:mutant_enderman': true,
+}
+
+global.VYX_SPAWN_GUARD_HOOKS = {
+  onFinalizeSpawn: null,
+}
+
+try {
+  var VyxFinalizeSpawnEvent = Java.loadClass('net.neoforged.neoforge.event.entity.living.FinalizeSpawnEvent')
+  NativeEvents.onEvent(VyxFinalizeSpawnEvent, event => {
+    if (global.VYX_SPAWN_GUARD_HOOKS && global.VYX_SPAWN_GUARD_HOOKS.onFinalizeSpawn) {
+      global.VYX_SPAWN_GUARD_HOOKS.onFinalizeSpawn(event)
+    }
+  })
+} catch (e) {
+  console.error('[Vyx BossRegistry] FinalizeSpawnEvent hook unavailable: ' + e)
+}

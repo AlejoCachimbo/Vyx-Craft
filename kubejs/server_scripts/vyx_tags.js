@@ -365,7 +365,7 @@ ServerEvents.tags('item', event => {
   ])
 
   // === CONVERGENCE TIER CATALYST TAGS ===
-  // Accepts BOTH the crafted/dropped vyx:tier_X_catalyst OR direct advanced domain milestones
+  // Accepts BOTH the crafted vyx:tier_X_catalyst OR direct advanced domain milestones
   event.add('vyx:tier_1_catalyst', [
     'vyx:tier_1_catalyst',
     '#vyx:tech_t1',

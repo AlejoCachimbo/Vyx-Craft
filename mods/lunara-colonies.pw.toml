@@ -1,0 +1,13 @@
+name = "Lunara Colonies"
+filename = "neoforge-lunara-colonies-1.21.1.18.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/apLt371y/versions/n9e2kDHk/neoforge-lunara-colonies-1.21.1.18.jar"
+hash-format = "sha512"
+hash = "745d1557716d9b1142c5af0c3caddf4c0ab4f8250416208ea92006ad115976a31002ede0fb6a3fcab43bf3b7464c79e591d3a00df63fc423ce268ed1361ea7ab"
+
+[update]
+[update.modrinth]
+mod-id = "apLt371y"
+version = "n9e2kDHk"

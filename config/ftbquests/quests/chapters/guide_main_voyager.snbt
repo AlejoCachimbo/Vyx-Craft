@@ -21,7 +21,7 @@
 			id: "39CB97CBFE31056B"
 			linked_quest: "7834EB88F459CDF5"
 			x: -18.0d
-			y: -21.5d
+			y: -22.5d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -30,7 +30,7 @@
 			id: "1F472685C68C7126"
 			linked_quest: "25B92FD9E7B99752"
 			x: -13.0d
-			y: -24.0d
+			y: -25.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -39,16 +39,7 @@
 			id: "74435278776D24F0"
 			linked_quest: "7FD7C7DB3F9650F8"
 			x: -13.0d
-			y: -16.5d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "25E9D2DDF1E5029E"
-			linked_quest: "1CA83857E906D89F"
-			x: -10.5d
-			y: -16.5d
+			y: -17.5d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -57,7 +48,7 @@
 			id: "6DE2B99A59D3D65E"
 			linked_quest: "22E6E82E534CE37D"
 			x: -8.0d
-			y: -21.5d
+			y: -22.5d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -66,7 +57,7 @@
 			id: "163C2C2A39026EA2"
 			linked_quest: "71808C3A1DB228AE"
 			x: -5.5d
-			y: -21.5d
+			y: -22.5d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -75,7 +66,7 @@
 			id: "353C0A95576DC6E8"
 			linked_quest: "18D131FC8DE46434"
 			x: -5.5d
-			y: -16.5d
+			y: -17.5d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -84,7 +75,7 @@
 			id: "2AE2BD0E5D9935C1"
 			linked_quest: "449D599DEF92722E"
 			x: -3.0d
-			y: -14.5d
+			y: -15.5d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -93,7 +84,7 @@
 			id: "1C66838060A1C83C"
 			linked_quest: "73B9EEEAA6AD2903"
 			x: 7.0d
-			y: -19.0d
+			y: -20.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -102,34 +93,7 @@
 			id: "1C9D014695D62E5B"
 			linked_quest: "331F45DF540B1E45"
 			x: 12.0d
-			y: -21.5d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "283B2B801F8E70D7"
-			linked_quest: "3A8D91C03D7C2A94"
-			x: 17.0d
-			y: -14.0d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "51D2B68D7B6D3BBC"
-			linked_quest: "7FD7C7DB3F9650F8"
-			x: 19.5d
-			y: -24.0d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "4998C8DAFCD16282"
-			linked_quest: "12C21C713D958CED"
-			x: 26.5d
-			y: -21.0d
+			y: -22.5d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -138,7 +102,7 @@
 			id: "2109A16F42262BF6"
 			linked_quest: "24EB9AA50AE8CA92"
 			x: 19.5d
-			y: -14.0d
+			y: -15.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -147,7 +111,7 @@
 			id: "2FF4C38754EFCE45"
 			linked_quest: "627E068B1DCB891F"
 			x: 24.5d
-			y: -14.0d
+			y: -15.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -156,7 +120,7 @@
 			id: "13BB7EC6CFF0DF40"
 			linked_quest: "39A98B8E216B36D3"
 			x: 29.5d
-			y: -20.25d
+			y: -21.25d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -165,7 +129,7 @@
 			id: "23F3E8510EFB1B9A"
 			linked_quest: "5CA70C1102758B91"
 			x: 29.5d
-			y: -17.75d
+			y: -18.75d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -173,8 +137,8 @@
 		{
 			id: "25481AD649E017F9"
 			linked_quest: "6BAC25EF610DCC89"
-			x: 36.0d
-			y: -21.5d
+			x: 35.0d
+			y: -22.5d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -182,8 +146,8 @@
 		{
 			id: "1F742C3BD2319AC7"
 			linked_quest: "7755266026728F19"
-			x: 38.5d
-			y: -16.5d
+			x: 37.5d
+			y: -17.5d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -191,8 +155,8 @@
 		{
 			id: "2B17AF560283397C"
 			linked_quest: "1EE4ECF109925716"
-			x: 41.0d
-			y: -14.0d
+			x: 40.0d
+			y: -15.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -200,8 +164,8 @@
 		{
 			id: "43B0D350CF14ED64"
 			linked_quest: "645D1FD8FE0E84D4"
-			x: 46.0d
-			y: -13.5d
+			x: 45.0d
+			y: -14.5d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -209,8 +173,8 @@
 		{
 			id: "73692C7B227A20B7"
 			linked_quest: "35E332BBAE2AA9BE"
-			x: 48.5d
-			y: -16.0d
+			x: 47.5d
+			y: -17.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -218,17 +182,8 @@
 		{
 			id: "212F63E07E322DE2"
 			linked_quest: "2433CA824C447BB2"
-			x: 48.5d
-			y: -21.5d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "14E20C4ED632EE9B"
-			linked_quest: "12C21C713D958CED"
-			x: 51.0d
-			y: -21.5d
+			x: 47.5d
+			y: -22.5d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -236,8 +191,8 @@
 		{
 			id: "500F91EFDA7B6069"
 			linked_quest: "2D76F9FEC5A63EE6"
-			x: 53.5d
-			y: -20.25d
+			x: 52.5d
+			y: -21.25d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -245,8 +200,8 @@
 		{
 			id: "56A3AA8F7F50F963"
 			linked_quest: "4AD22D1502BDF271"
-			x: 53.5d
-			y: -17.75d
+			x: 52.5d
+			y: -18.75d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -254,8 +209,8 @@
 		{
 			id: "7948B2B5169C4946"
 			linked_quest: "2C7EEF973786FCB9"
-			x: -11.0d
-			y: 16.5d
+			x: -6.0d
+			y: 17.5d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -263,8 +218,8 @@
 		{
 			id: "24B319981EC8EB2C"
 			linked_quest: "53D9D96789B8FE13"
-			x: -8.5d
-			y: 24.0d
+			x: -3.5d
+			y: 25.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -272,17 +227,8 @@
 		{
 			id: "1CA1658A5A05A118"
 			linked_quest: "39B74C8881B1E51C"
-			x: -3.5d
-			y: 14.0d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "2441E186ACEE8F5F"
-			linked_quest: "3A8D91C03D7C2A94"
-			x: -1.0d
-			y: 14.0d
+			x: 1.5d
+			y: 15.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -290,8 +236,8 @@
 		{
 			id: "75AA6BE1BE697BFE"
 			linked_quest: "5DFAED126FE382A5"
-			x: -3.5d
-			y: 24.0d
+			x: 1.5d
+			y: 25.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -299,8 +245,8 @@
 		{
 			id: "2127552270A3FED4"
 			linked_quest: "428C682B7D915D5F"
-			x: -1.0d
-			y: 24.0d
+			x: 4.0d
+			y: 25.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -308,8 +254,8 @@
 		{
 			id: "5D12600BB6D21657"
 			linked_quest: "6E28C89187045C60"
-			x: 1.5d
-			y: 24.0d
+			x: 6.5d
+			y: 25.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -317,8 +263,8 @@
 		{
 			id: "3511518698F7B1DE"
 			linked_quest: "48F52F8D397824CC"
-			x: 6.5d
-			y: 17.75d
+			x: 11.5d
+			y: 18.75d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -326,8 +272,8 @@
 		{
 			id: "5619627ECB687A6E"
 			linked_quest: "1B3F677DCE7C2931"
-			x: 6.5d
-			y: 20.25d
+			x: 11.5d
+			y: 21.25d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -335,8 +281,8 @@
 		{
 			id: "5AF54D902F15B2AD"
 			linked_quest: "796658C75FB94085"
-			x: 14.0d
-			y: 16.5d
+			x: 19.0d
+			y: 17.5d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -344,8 +290,8 @@
 		{
 			id: "487548066E6F46F7"
 			linked_quest: "23B16F6B65460E9D"
-			x: 11.5d
-			y: 21.5d
+			x: 16.5d
+			y: 22.5d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -353,8 +299,8 @@
 		{
 			id: "36AC9BC6076DA17D"
 			linked_quest: "36917625F891BE48"
-			x: 14.0d
-			y: 24.0d
+			x: 19.0d
+			y: 25.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -362,8 +308,8 @@
 		{
 			id: "3D47B0BB31289296"
 			linked_quest: "1F580C2320966BCF"
-			x: 16.5d
-			y: 14.0d
+			x: 21.5d
+			y: 15.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -371,8 +317,8 @@
 		{
 			id: "47FB3C37A8D298C2"
 			linked_quest: "3A4861ED76B711D3"
-			x: 16.5d
-			y: 24.0d
+			x: 21.5d
+			y: 25.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -380,8 +326,8 @@
 		{
 			id: "6316633D7902A2FB"
 			linked_quest: "1220EF6B38060360"
-			x: 21.5d
-			y: 24.0d
+			x: 26.5d
+			y: 25.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -389,8 +335,8 @@
 		{
 			id: "6C9CDD47E5DBB6EF"
 			linked_quest: "6F2B14F2E4CCEE1D"
-			x: 19.0d
-			y: 24.0d
+			x: 24.0d
+			y: 25.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -398,8 +344,8 @@
 		{
 			id: "7989ACFB030DA61E"
 			linked_quest: "36159BF5FAF4BD6A"
-			x: 24.0d
-			y: 24.0d
+			x: 29.0d
+			y: 25.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -407,8 +353,8 @@
 		{
 			id: "4AE9E3D51B918936"
 			linked_quest: "1F9F5F4999A6228E"
-			x: 31.5d
-			y: 19.0d
+			x: 36.5d
+			y: 20.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -416,35 +362,8 @@
 		{
 			id: "712AC37EAD1D0820"
 			linked_quest: "158D27A383F584E7"
-			x: 36.0d
-			y: 16.5d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "74762F1C6B6C5E8A"
-			linked_quest: "7755266026728F19"
-			x: 38.5d
-			y: 14.0d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "7764D90F0668D0F3"
-			linked_quest: "331F45DF540B1E45"
-			x: 43.5d
-			y: 14.0d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "4310BB10E120693B"
-			linked_quest: "1CA83857E906D89F"
-			x: 46.0d
-			y: 14.0d
+			x: 42.0d
+			y: 17.5d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -452,8 +371,8 @@
 		{
 			id: "51C85E810A156691"
 			linked_quest: "731D001EFC93BBED"
-			x: 38.5d
-			y: 21.5d
+			x: 44.5d
+			y: 22.5d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -461,8 +380,8 @@
 		{
 			id: "486C8DC711B3DF50"
 			linked_quest: "2D797929FD5933F2"
-			x: 41.0d
-			y: 24.0d
+			x: 47.0d
+			y: 25.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -470,8 +389,8 @@
 		{
 			id: "4858F416F91873A8"
 			linked_quest: "5BA2BB9A3FD1B776"
-			x: 43.5d
-			y: 26.5d
+			x: 49.5d
+			y: 27.5d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -479,8 +398,8 @@
 		{
 			id: "6BD9E78BC76849AB"
 			linked_quest: "29608B835C45634B"
-			x: 46.0d
-			y: 26.5d
+			x: 52.0d
+			y: 27.5d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -488,8 +407,8 @@
 		{
 			id: "12722762B235D6F3"
 			linked_quest: "784F4CD417AFC4BD"
-			x: 51.0d
-			y: 19.0d
+			x: 57.0d
+			y: 20.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -587,15 +506,15 @@
 		}
 		{
 			id: "1A35405DD23DFB97"
-			icon: { id: "immersive_aircraft:airship" }
-			x: 9.0d
+			icon: { id: "immersive_aircraft:engine" }
+			x: 10.5d
 			y: -5.0d
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [
 				{
 					type: "item"
-					item: { id: "immersive_aircraft:airship", count: 1 }
+					item: { id: "immersive_aircraft:engine", count: 1 }
 					count: 1
 					id: "203F9C536D8D1AC5"
 				}
@@ -619,41 +538,41 @@
 		}
 		{
 			id: "2C0AAA172BF12DDB"
-			icon: { id: "stellaris:rocket_station" }
-			x: 12.0d
+			icon: { id: "astralsorcery:aquamarine" }
+			x: 2.5d
 			y: -5.0d
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [
 				{
 					type: "item"
-					item: { id: "stellaris:rocket_station", count: 1 }
-					count: 1
+					item: { id: "astralsorcery:aquamarine", count: 1 }
+					count: 4
 					id: "292C99643C5BC789"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 240, id: "53601AC14BFA796B" }
+				{ type: "xp", xp: 55, id: "53601AC14BFA796B" }
 				{
 					type: "item"
-					item: { id: "oritech:steel_ingot", count: 1 }
-					count: 8
+					item: { id: "astralsorcery:marble_raw", count: 1 }
+					count: 16
 					id: "1FE84F9076514363"
 				}
 				{
 					type: "item"
-					item: { id: "stellaris:oxygen_tank", count: 1 }
-					count: 2
+					item: { id: "minecraft:lapis_lazuli", count: 1 }
+					count: 8
 					id: "2AE04E394BB918B0"
 				}
 			]
-			dependencies: [ "1A35405DD23DFB97" ]
+			dependencies: [ "2195F09D2AA4584E" ]
 		}
 		{
 			id: "461868F59F3F9A5E"
 			icon: { id: "vyx:twilight_key" }
-			x: 5.5d
-			y: 0.0d
+			x: 6.5d
+			y: -5.0d
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [
@@ -683,21 +602,21 @@
 		}
 		{
 			id: "1823C30606B407B3"
-			icon: { id: "divinerpg:mysterious_clock" }
-			x: 8.5d
-			y: 0.0d
+			icon: { id: "divinerpg:realmite_ingot" }
+			x: 6.5d
+			y: 5.0d
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [
 				{
 					type: "item"
-					item: { id: "divinerpg:mysterious_clock", count: 1 }
-					count: 1
+					item: { id: "divinerpg:realmite_ingot", count: 1 }
+					count: 4
 					id: "399D3F885063D0FE"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 160, id: "55A03045F23A239C" }
+				{ type: "xp", xp: 65, id: "55A03045F23A239C" }
 				{
 					type: "item"
 					item: { id: "divinerpg:rupee_ingot", count: 1 }
@@ -711,13 +630,13 @@
 					id: "246F61E8E4DB580D"
 				}
 			]
-			dependencies: [ "461868F59F3F9A5E" ]
+			dependencies: [ "2195F09D2AA4584E" ]
 		}
 		{
 			id: "1195301FF7FD992D"
 			icon: { id: "farmersdelight:cooking_pot" }
-			x: 8.5d
-			y: 5.5d
+			x: 10.5d
+			y: 5.0d
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [
@@ -747,21 +666,21 @@
 		}
 		{
 			id: "62DD6E23DE1090A0"
-			icon: { id: "minecolonies:blockhuttownhall" }
-			x: 11.0d
-			y: 3.0d
+			icon: { id: "minecolonies:supplycampdeployer" }
+			x: 2.5d
+			y: 5.0d
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [
 				{
 					type: "item"
-					item: { id: "minecolonies:blockhuttownhall", count: 1 }
+					item: { id: "minecolonies:supplycampdeployer", count: 1 }
 					count: 1
 					id: "1031875D239E37F0"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 95, id: "2888110346E5D41E" }
+				{ type: "xp", xp: 65, id: "2888110346E5D41E" }
 				{
 					type: "item"
 					item: { id: "minecolonies:scroll_tp", count: 1 }
@@ -775,37 +694,37 @@
 					id: "6E0B9BD4B9C7B867"
 				}
 			]
-			dependencies: [ "1195301FF7FD992D" ]
+			dependencies: [ "2195F09D2AA4584E" ]
 		}
 		{
 			id: "44A0771AD2DA2605"
-			icon: { id: "astralsorcery:starmetal_ingot" }
-			x: 13.0d
+			icon: { id: "astralsorcery:glass_lens" }
+			x: 14.0d
 			y: -2.0d
 			shape: "diamond"
 			size: 1.0d
 			tasks: [
 				{
 					type: "item"
-					item: { id: "twilightforest:fiery_ingot", count: 1 }
-					count: 2
+					item: { id: "twilightforest:steeleaf_ingot", count: 1 }
+					count: 4
 					id: "307F695B4C4F85FF"
 				}
 				{
 					type: "item"
-					item: { id: "aether:enchanted_gravitite", count: 1 }
-					count: 2
+					item: { id: "astralsorcery:glass_lens", count: 1 }
+					count: 1
 					id: "2D5E6B3802E1FB06"
 				}
 				{
 					type: "item"
-					item: { id: "astralsorcery:starmetal_ingot", count: 1 }
+					item: { id: "divinerpg:shadow_bar", count: 1 }
 					count: 2
 					id: "732FD7F0D065A548"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 260, id: "2699379BFE04584D" }
+				{ type: "xp", xp: 220, id: "2699379BFE04584D" }
 				{
 					type: "item"
 					item: { id: "oritech:steel_ingot", count: 1 }
@@ -819,14 +738,13 @@
 					id: "17720C1BC8B553F7"
 				}
 			]
-			min_required_dependencies: 1
-			dependencies: [ "2C0AAA172BF12DDB", "1823C30606B407B3" ]
+			dependencies: [ "2195F09D2AA4584E" ]
 		}
 		{
 			id: "2BF3F5276BAD5F35"
-			icon: { id: "minecolonies:blockpostbox" }
+			icon: { id: "minecolonies:blockhutdeliveryman" }
 			x: 14.0d
-			y: 5.5d
+			y: 2.0d
 			shape: "diamond"
 			size: 1.0d
 			tasks: [
@@ -844,7 +762,7 @@
 				}
 				{
 					type: "item"
-					item: { id: "minecolonies:blockpostbox", count: 1 }
+					item: { id: "minecolonies:blockhutdeliveryman", count: 1 }
 					count: 1
 					id: "4CE662906DD5C284"
 				}
@@ -864,8 +782,7 @@
 					id: "388EEFFF309C1BB8"
 				}
 			]
-			min_required_dependencies: 1
-			dependencies: [ "1195301FF7FD992D", "62DD6E23DE1090A0" ]
+			dependencies: [ "2195F09D2AA4584E" ]
 		}
 		{
 			id: "2B30A9EB84212835"
@@ -877,19 +794,19 @@
 			tasks: [
 				{
 					type: "item"
-					item: { id: "eternal_starlight:aethersent_ingot", count: 1 }
-					count: 1
+					item: { id: "eternal_starlight:starlit_diamond", count: 1 }
+					count: 2
 					id: "7DE4F02CDDA52D2C"
 				}
 				{
 					type: "item"
-					item: { id: "minecolonies:ancienttome", count: 1 }
-					count: 2
+					item: { id: "minecolonies:blockhutlibrary", count: 1 }
+					count: 1
 					id: "2795393AC18FA7F8"
 				}
 				{
 					type: "item"
-					item: { id: "farmersdelight:roast_chicken_block", count: 1 }
+					item: { id: "farmersdelight:stuffed_pumpkin_block", count: 1 }
 					count: 1
 					id: "1F85DF489019D55E"
 				}
@@ -915,18 +832,12 @@
 					id: "68625803BC26DA19"
 				}
 			]
-			min_required_dependencies: 2
-			dependencies: [
-				"44A0771AD2DA2605"
-				"2BF3F5276BAD5F35"
-				"2C0AAA172BF12DDB"
-				"1823C30606B407B3"
-				"62DD6E23DE1090A0"
-			]
+			min_required_dependencies: 1
+			dependencies: [ "44A0771AD2DA2605", "2BF3F5276BAD5F35" ]
 		}
 		{
 			id: "588E23C9A546E056"
-			icon: { id: "ad_astra:ostrum_ingot" }
+			icon: { id: "ad_astra:ostrum_block" }
 			x: 20.0d
 			y: 0.0d
 			shape: "octagon"
@@ -934,14 +845,14 @@
 			tasks: [
 				{
 					type: "item"
-					item: { id: "stellaris:desh_ingot", count: 1 }
-					count: 4
+					item: { id: "stellaris:desh_block", count: 1 }
+					count: 1
 					id: "6093AE85275027EC"
 				}
 				{
 					type: "item"
-					item: { id: "ad_astra:ostrum_ingot", count: 1 }
-					count: 2
+					item: { id: "ad_astra:ostrum_block", count: 1 }
+					count: 1
 					id: "64157C38E723DED1"
 				}
 			]
@@ -966,7 +877,7 @@
 			id: "12C21C713D958CED"
 			icon: { id: "astralsorcery:tome" }
 			x: -18.0d
-			y: -19.0d
+			y: -20.0d
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [
@@ -998,13 +909,13 @@
 					id: "1C6413688B04339F"
 				}
 			]
-			dependencies: [ "1A348E530A34074E" ]
+			dependencies: [ "2C0AAA172BF12DDB" ]
 		}
 		{
 			id: "4C3A0E22D7092BC2"
 			icon: { id: "astralsorcery:starmetal_ingot" }
 			x: -15.5d
-			y: -19.0d
+			y: -20.0d
 			shape: "square"
 			size: 1.0d
 			tasks: [
@@ -1042,7 +953,7 @@
 			id: "2BEDD5B3D7ED8287"
 			icon: { id: "astralsorcery:celestial_crystal" }
 			x: -11.5d
-			y: -22.5d
+			y: -23.5d
 			shape: "diamond"
 			size: 1.0d
 			tasks: [
@@ -1086,7 +997,7 @@
 			id: "279DE3F3F112E8D6"
 			icon: { id: "eternal_starlight:seeking_eye" }
 			x: -13.0d
-			y: -19.0d
+			y: -20.0d
 			shape: "square"
 			size: 1.0d
 			tasks: [
@@ -1124,7 +1035,7 @@
 			id: "35748F393AB6E83C"
 			icon: { id: "eternal_starlight:aethersent_ingot" }
 			x: -10.5d
-			y: -19.0d
+			y: -20.0d
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [
@@ -1162,7 +1073,7 @@
 			id: "3946B88B1AAB4A84"
 			icon: { id: "stellaris:rocket_station" }
 			x: -8.0d
-			y: -19.0d
+			y: -20.0d
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [
@@ -1206,7 +1117,7 @@
 			id: "30EFEFEFDC643E8D"
 			icon: { id: "stellaris:rocket" }
 			x: -5.5d
-			y: -19.0d
+			y: -20.0d
 			shape: "square"
 			size: 1.0d
 			tasks: [
@@ -1250,7 +1161,7 @@
 			id: "6044E2860D67F24A"
 			icon: { id: "stellaris:desh_ingot" }
 			x: -3.0d
-			y: -21.0d
+			y: -22.0d
 			shape: "square"
 			size: 1.0d
 			tasks: [
@@ -1294,7 +1205,7 @@
 			id: "6CFE8D39F95DC98E"
 			icon: { id: "stellaris:corronium_ingot" }
 			x: -0.5d
-			y: -21.0d
+			y: -22.0d
 			shape: "diamond"
 			size: 1.0d
 			tasks: [
@@ -1338,7 +1249,7 @@
 			id: "584A2B700084271B"
 			icon: { id: "ad_astra:nasa_workbench" }
 			x: -3.0d
-			y: -17.0d
+			y: -18.0d
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [
@@ -1356,8 +1267,8 @@
 				}
 				{
 					type: "item"
-					item: { id: "astralsorcery:starmetal_ingot", count: 1 }
-					count: 4
+					item: { id: "ad_astra:launch_pad", count: 1 }
+					count: 1
 					id: "17A3933426DFA8BC"
 				}
 			]
@@ -1382,7 +1293,7 @@
 			id: "624935770201C38A"
 			icon: { id: "ad_astra:tier_1_rocket" }
 			x: -0.5d
-			y: -17.0d
+			y: -18.0d
 			shape: "square"
 			size: 1.0d
 			tasks: [
@@ -1394,8 +1305,8 @@
 				}
 				{
 					type: "item"
-					item: { id: "stellaris:desh_ingot", count: 1 }
-					count: 4
+					item: { id: "ad_astra:tier_2_rocket", count: 1 }
+					count: 1
 					id: "3E182F58CA406157"
 				}
 				{
@@ -1426,7 +1337,7 @@
 			id: "77890B6D6A2C84B5"
 			icon: { id: "ad_astra_giselle_addon:fuel_loader" }
 			x: -0.5d
-			y: -14.5d
+			y: -15.5d
 			shape: "square"
 			size: 1.0d
 			tasks: [
@@ -1470,7 +1381,7 @@
 			id: "24AD9DC553DE60EC"
 			icon: { id: "ad_astra:calorite_ingot" }
 			x: 1.5d
-			y: -18.0d
+			y: -19.0d
 			shape: "square"
 			size: 1.0d
 			tasks: [
@@ -1520,7 +1431,7 @@
 			id: "418DF2CAE507E6B8"
 			icon: { id: "vyx:keystone_starbound" }
 			x: 2.0d
-			y: -22.5d
+			y: -23.5d
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [
@@ -1538,7 +1449,7 @@
 				}
 				{
 					type: "item"
-					item: { id: "stellaris:heavy_metal_ingot", count: 1 }
+					item: { id: "stellaris:heavy_metal_plate", count: 1 }
 					count: 4
 					id: "624861873E9FCFBA"
 				}
@@ -1564,7 +1475,7 @@
 			id: "3FCF23BDB1DF657E"
 			icon: { id: "vyx:emblem_starpath" }
 			x: 4.5d
-			y: -19.0d
+			y: -20.0d
 			shape: "octagon"
 			size: 1.0d
 			tasks: [
@@ -1614,7 +1525,7 @@
 			id: "682C1778EF8EF760"
 			icon: { id: "stellaris:desh_ingot" }
 			x: -3.0d
-			y: -19.0d
+			y: -20.0d
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [
@@ -1645,7 +1556,7 @@
 			id: "728C2A1F5380F935"
 			icon: { id: "ad_astra:tier_1_rocket" }
 			x: -0.5d
-			y: -12.5d
+			y: -13.5d
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [
@@ -1674,22 +1585,22 @@
 		}
 		{
 			id: "1CA83857E906D89F"
-			icon: { id: "vyx:twilight_key" }
+			icon: { id: "twilightforest:ironwood_ingot" }
 			x: 12.0d
-			y: -19.0d
+			y: -20.0d
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [
 				{
 					type: "item"
-					item: { id: "vyx:twilight_key", count: 1 }
-					count: 1
+					item: { id: "twilightforest:ironwood_ingot", count: 1 }
+					count: 4
 					id: "7316E990BE068981"
 				}
 				{
 					type: "item"
-					item: { id: "waystones:waystone", count: 1 }
-					count: 1
+					item: { id: "waystones:return_scroll", count: 1 }
+					count: 2
 					id: "2EDBF65D975096A5"
 				}
 			]
@@ -1708,13 +1619,13 @@
 					id: "70FBE487108175A8"
 				}
 			]
-			dependencies: [ "2195F09D2AA4584E" ]
+			dependencies: [ "461868F59F3F9A5E" ]
 		}
 		{
 			id: "5C2EC318FC3CE511"
 			icon: { id: "twilightforest:fiery_ingot" }
 			x: 14.5d
-			y: -21.5d
+			y: -22.5d
 			shape: "square"
 			size: 1.0d
 			tasks: [
@@ -1752,7 +1663,7 @@
 			id: "1BE8E218F04A9248"
 			icon: { id: "aether:enchanted_gravitite" }
 			x: 14.5d
-			y: -16.5d
+			y: -17.5d
 			shape: "square"
 			size: 1.0d
 			tasks: [
@@ -1790,7 +1701,7 @@
 			id: "5B5CE4E2EBE2FF9D"
 			icon: { id: "sophisticatedbackpacks:feeding_upgrade" }
 			x: 17.0d
-			y: -16.5d
+			y: -17.5d
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [
@@ -1834,7 +1745,7 @@
 			id: "18A90C8859855B6A"
 			icon: { id: "twilightforest:knightmetal_ingot" }
 			x: 17.0d
-			y: -19.0d
+			y: -20.0d
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [
@@ -1873,7 +1784,7 @@
 			id: "54598711DCD145BA"
 			icon: { id: "undergarden:catalyst" }
 			x: 19.5d
-			y: -21.5d
+			y: -22.5d
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [
@@ -1911,7 +1822,7 @@
 			id: "56B27387CF93A90E"
 			icon: { id: "undergarden:froststeel_ingot" }
 			x: 22.0d
-			y: -21.5d
+			y: -22.5d
 			shape: "square"
 			size: 1.0d
 			tasks: [
@@ -1955,7 +1866,7 @@
 			id: "6B2B3A33ED8A477E"
 			icon: { id: "undergarden:forgotten_ingot" }
 			x: 24.5d
-			y: -21.5d
+			y: -22.5d
 			shape: "diamond"
 			size: 1.0d
 			tasks: [
@@ -1991,28 +1902,28 @@
 		}
 		{
 			id: "6F8A98A734E07D65"
-			icon: { id: "eternal_starlight:aethersent_ingot" }
+			icon: { id: "eternal_starlight:amaramber_ingot" }
 			x: 19.5d
-			y: -19.0d
+			y: -20.0d
 			shape: "square"
 			size: 1.0d
 			tasks: [
 				{
 					type: "item"
-					item: { id: "eternal_starlight:seeking_eye", count: 1 }
-					count: 1
+					item: { id: "eternal_starlight:amaramber_ingot", count: 1 }
+					count: 4
 					id: "63861BFE6FE599CD"
 				}
 				{
 					type: "item"
-					item: { id: "eternal_starlight:aethersent_ingot", count: 1 }
-					count: 4
+					item: { id: "eternal_starlight:thermal_springstone", count: 1 }
+					count: 8
 					id: "6422F48348C1935A"
 				}
 				{
 					type: "item"
-					item: { id: "aethersdelight:holystone_stove", count: 1 }
-					count: 1
+					item: { id: "aethersdelight:moa_stew", count: 1 }
+					count: 2
 					id: "622B07BF28C98B8F"
 				}
 			]
@@ -2037,7 +1948,7 @@
 			id: "1B37EF43595ECADB"
 			icon: { id: "deeperdarker:heart_of_the_deep" }
 			x: 19.5d
-			y: -16.5d
+			y: -17.5d
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [
@@ -2049,8 +1960,8 @@
 				}
 				{
 					type: "item"
-					item: { id: "undergarden:utherium_crystal", count: 1 }
-					count: 2
+					item: { id: "minecraft:echo_shard", count: 1 }
+					count: 4
 					id: "6ABE8F5DB28BC959"
 				}
 			]
@@ -2075,7 +1986,7 @@
 			id: "295389245E6FE77C"
 			icon: { id: "deeperdarker:reinforced_echo_shard" }
 			x: 22.0d
-			y: -16.5d
+			y: -17.5d
 			shape: "square"
 			size: 1.0d
 			tasks: [
@@ -2113,7 +2024,7 @@
 			id: "2090E597B7704234"
 			icon: { id: "enderscape:nebulite" }
 			x: 24.5d
-			y: -19.0d
+			y: -20.0d
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [
@@ -2131,8 +2042,8 @@
 				}
 				{
 					type: "item"
-					item: { id: "eternal_starlight:aethersent_ingot", count: 1 }
-					count: 2
+					item: { id: "eternal_starlight:deepsilver_ingot", count: 1 }
+					count: 4
 					id: "2CCD79C8E9C27397"
 				}
 			]
@@ -2158,7 +2069,7 @@
 			id: "1C200C5C62E433EF"
 			icon: { id: "enderscape:drift_leggings" }
 			x: 24.5d
-			y: -16.5d
+			y: -17.5d
 			shape: "square"
 			size: 1.0d
 			tasks: [
@@ -2176,8 +2087,8 @@
 				}
 				{
 					type: "item"
-					item: { id: "deeperdarker:reinforced_echo_shard", count: 1 }
-					count: 2
+					item: { id: "deeperdarker:resonarium", count: 1 }
+					count: 4
 					id: "4B9760C24D26A353"
 				}
 			]
@@ -2202,38 +2113,38 @@
 			id: "3939881F82C8180F"
 			icon: { id: "vyx:emblem_realmwalker" }
 			x: 27.0d
-			y: -19.0d
+			y: -20.0d
 			shape: "octagon"
 			size: 1.0d
 			tasks: [
 				{
 					type: "item"
-					item: { id: "twilightforest:fiery_ingot", count: 1 }
-					count: 4
+					item: { id: "twilightforest:fiery_sword", count: 1 }
+					count: 1
 					id: "1331DF9D935932E5"
 				}
 				{
 					type: "item"
-					item: { id: "aether:enchanted_gravitite", count: 1 }
-					count: 4
+					item: { id: "aether:gravitite_sword", count: 1 }
+					count: 1
 					id: "16742E1C85098832"
 				}
 				{
 					type: "item"
-					item: { id: "undergarden:forgotten_ingot", count: 1 }
-					count: 2
+					item: { id: "undergarden:regalium_crystal", count: 1 }
+					count: 4
 					id: "6FE0BED329E1D321"
 				}
 				{
 					type: "item"
-					item: { id: "deeperdarker:reinforced_echo_shard", count: 1 }
-					count: 4
+					item: { id: "deeperdarker:soul_crystal", count: 1 }
+					count: 2
 					id: "4F819C72EE79BE15"
 				}
 				{
 					type: "item"
-					item: { id: "enderscape:nebulite", count: 1 }
-					count: 4
+					item: { id: "enderscape:mirror", count: 1 }
+					count: 1
 					id: "1709377FD832BC35"
 				}
 			]
@@ -2264,7 +2175,7 @@
 			id: "1A163C0989B3111A"
 			icon: { id: "undergarden:catalyst" }
 			x: 22.0d
-			y: -24.0d
+			y: -25.0d
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [
@@ -2295,7 +2206,7 @@
 			id: "158673A4C3BC4CC8"
 			icon: { id: "deeperdarker:heart_of_the_deep" }
 			x: 22.0d
-			y: -14.0d
+			y: -15.0d
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [
@@ -2325,8 +2236,8 @@
 		{
 			id: "22E5A6C238CFB3E2"
 			icon: { id: "immersive_aircraft:airship" }
-			x: 36.0d
-			y: -19.0d
+			x: 35.0d
+			y: -20.0d
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [
@@ -2363,8 +2274,8 @@
 		{
 			id: "6C5A900073A43253"
 			icon: { id: "man_of_many_planes:scarlet_biplane" }
-			x: 38.5d
-			y: -21.5d
+			x: 37.5d
+			y: -22.5d
 			shape: "square"
 			size: 1.0d
 			tasks: [
@@ -2376,8 +2287,8 @@
 				}
 				{
 					type: "item"
-					item: { id: "waystones:waystone", count: 1 }
-					count: 1
+					item: { id: "waystones:warp_scroll", count: 1 }
+					count: 2
 					id: "69E9AE55D0FB5FD6"
 				}
 			]
@@ -2401,8 +2312,8 @@
 		{
 			id: "1C24FED2AB283E7B"
 			icon: { id: "immersive_aircraft:hull_reinforcement" }
-			x: 41.0d
-			y: -21.5d
+			x: 40.0d
+			y: -22.5d
 			shape: "square"
 			size: 1.0d
 			tasks: [
@@ -2420,7 +2331,7 @@
 				}
 				{
 					type: "item"
-					item: { id: "simulated:engine_assembly", count: 1 }
+					item: { id: "immersive_aircraft:industrial_gears", count: 1 }
 					count: 1
 					id: "23C829F6B482B6DC"
 				}
@@ -2445,8 +2356,8 @@
 		{
 			id: "6637CB641F5586E5"
 			icon: { id: "immersive_aircraft:warship" }
-			x: 46.0d
-			y: -23.0d
+			x: 45.0d
+			y: -24.0d
 			shape: "diamond"
 			size: 1.0d
 			tasks: [
@@ -2483,8 +2394,8 @@
 		{
 			id: "23B534A5D7FF096A"
 			icon: { id: "simulated:gyroscopic_mechanism" }
-			x: 38.5d
-			y: -19.0d
+			x: 37.5d
+			y: -20.0d
 			shape: "square"
 			size: 1.0d
 			tasks: [
@@ -2527,8 +2438,8 @@
 		{
 			id: "1D065E71449764CF"
 			icon: { id: "aeronautics:adjustable_burner" }
-			x: 41.0d
-			y: -19.0d
+			x: 40.0d
+			y: -20.0d
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [
@@ -2565,8 +2476,8 @@
 		{
 			id: "44B45EEF46E26B6C"
 			icon: { id: "aeronautics:propeller_bearing" }
-			x: 43.5d
-			y: -19.0d
+			x: 42.5d
+			y: -20.0d
 			shape: "square"
 			size: 1.0d
 			tasks: [
@@ -2603,8 +2514,8 @@
 		{
 			id: "1241251F42B1AA71"
 			icon: { id: "create_high_seas:boat_engine" }
-			x: 41.0d
-			y: -16.5d
+			x: 40.0d
+			y: -17.5d
 			shape: "square"
 			size: 1.0d
 			tasks: [
@@ -2653,8 +2564,8 @@
 		{
 			id: "2C894B01A6449AA4"
 			icon: { id: "create_submarine:sonar" }
-			x: 43.5d
-			y: -16.5d
+			x: 42.5d
+			y: -17.5d
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [
@@ -2697,8 +2608,8 @@
 		{
 			id: "4D5D595C8B370861"
 			icon: { id: "aeroworks:control_desk" }
-			x: 46.0d
-			y: -21.0d
+			x: 45.0d
+			y: -22.0d
 			shape: "square"
 			size: 1.0d
 			tasks: [
@@ -2741,8 +2652,8 @@
 		{
 			id: "2D5F989F90C43DB4"
 			icon: { id: "createpropulsion:ion_thruster" }
-			x: 46.0d
-			y: -18.5d
+			x: 45.0d
+			y: -19.5d
 			shape: "square"
 			size: 1.0d
 			tasks: [
@@ -2779,8 +2690,8 @@
 		{
 			id: "18348367203BCF53"
 			icon: { id: "createbigcannons:cannon_mount" }
-			x: 46.0d
-			y: -16.0d
+			x: 45.0d
+			y: -17.0d
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [
@@ -2824,8 +2735,8 @@
 		{
 			id: "7CAD94849C896EB2"
 			icon: { id: "vyx:keystone_skyforged" }
-			x: 48.5d
-			y: -19.0d
+			x: 47.5d
+			y: -20.0d
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [
@@ -2837,8 +2748,8 @@
 				}
 				{
 					type: "item"
-					item: { id: "create:brass_casing", count: 1 }
-					count: 4
+					item: { id: "create:brass_sheet", count: 1 }
+					count: 8
 					id: "4983DE107A12388E"
 				}
 			]
@@ -2868,8 +2779,8 @@
 		{
 			id: "31242A6F61C02C3C"
 			icon: { id: "vyx:emblem_skycaptain" }
-			x: 51.0d
-			y: -19.0d
+			x: 50.0d
+			y: -20.0d
 			shape: "octagon"
 			size: 1.0d
 			tasks: [
@@ -2918,8 +2829,8 @@
 		{
 			id: "3023813190E8905C"
 			icon: { id: "aether:zanite_gemstone" }
-			x: 38.5d
-			y: -24.0d
+			x: 37.5d
+			y: -25.0d
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [
@@ -2949,8 +2860,8 @@
 		{
 			id: "44B94900CA158847"
 			icon: { id: "create_high_seas:rudder" }
-			x: 43.5d
-			y: -14.0d
+			x: 42.5d
+			y: -15.0d
 			shape: "octagon"
 			size: 1.0d
 			tasks: [
@@ -2980,21 +2891,21 @@
 		}
 		{
 			id: "46295F626DE7F8F5"
-			icon: { id: "minecolonies:supplycampdeployer" }
-			x: -11.0d
-			y: 19.0d
+			icon: { id: "structurize:sceptergold" }
+			x: -6.0d
+			y: 20.0d
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [
 				{
 					type: "item"
-					item: { id: "minecolonies:supplycampdeployer", count: 1 }
+					item: { id: "structurize:sceptergold", count: 1 }
 					count: 1
 					id: "7649A5F248EEA096"
 				}
 				{
 					type: "item"
-					item: { id: "structurize:sceptergold", count: 1 }
+					item: { id: "minecolonies:clipboard", count: 1 }
 					count: 1
 					id: "62D5710AFF68016B"
 				}
@@ -3014,13 +2925,13 @@
 					id: "42E212BBA1DF71DA"
 				}
 			]
-			dependencies: [ "1A348E530A34074E" ]
+			dependencies: [ "62DD6E23DE1090A0" ]
 		}
 		{
 			id: "291843EC71F71071"
 			icon: { id: "minecolonies:blockhuttownhall" }
-			x: -8.5d
-			y: 19.0d
+			x: -3.5d
+			y: 20.0d
 			shape: "square"
 			size: 1.0d
 			tasks: [
@@ -3063,8 +2974,8 @@
 		{
 			id: "134BF25C41287C8C"
 			icon: { id: "domum_ornamentum:architectscutter" }
-			x: -8.5d
-			y: 16.5d
+			x: -3.5d
+			y: 17.5d
 			shape: "square"
 			size: 1.0d
 			tasks: [
@@ -3101,8 +3012,8 @@
 		{
 			id: "2EFBE99678B7FE3A"
 			icon: { id: "bountiful:bountyboard" }
-			x: -8.5d
-			y: 21.5d
+			x: -3.5d
+			y: 22.5d
 			shape: "square"
 			size: 1.0d
 			tasks: [
@@ -3114,8 +3025,8 @@
 				}
 				{
 					type: "item"
-					item: { id: "waystones:waystone", count: 1 }
-					count: 1
+					item: { id: "waystones:warp_dust", count: 1 }
+					count: 4
 					id: "42C42AA0031096F1"
 				}
 			]
@@ -3139,8 +3050,8 @@
 		{
 			id: "2268A542D1864484"
 			icon: { id: "minecolonies:blockhutwarehouse" }
-			x: -6.0d
-			y: 16.5d
+			x: -1.0d
+			y: 17.5d
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [
@@ -3178,8 +3089,8 @@
 		{
 			id: "50BE0EE5484700E8"
 			icon: { id: "minecolonies:blockhutguardtower" }
-			x: -6.0d
-			y: 21.5d
+			x: -1.0d
+			y: 22.5d
 			shape: "square"
 			size: 1.0d
 			tasks: [
@@ -3217,8 +3128,8 @@
 		{
 			id: "298748BA5C7144A5"
 			icon: { id: "spartan_weaponry_unofficial:iron_halberd" }
-			x: -6.0d
-			y: 24.0d
+			x: -1.0d
+			y: 25.0d
 			shape: "square"
 			size: 1.0d
 			tasks: [
@@ -3255,8 +3166,8 @@
 		{
 			id: "4E88144481801C80"
 			icon: { id: "minecolonies:blockhutuniversity" }
-			x: -3.5d
-			y: 16.5d
+			x: 1.5d
+			y: 17.5d
 			shape: "square"
 			size: 1.0d
 			tasks: [
@@ -3293,8 +3204,8 @@
 		{
 			id: "62961495C86DECD1"
 			icon: { id: "minecolonies:blockhutbarracks" }
-			x: -3.5d
-			y: 21.5d
+			x: 1.5d
+			y: 22.5d
 			shape: "diamond"
 			size: 1.0d
 			tasks: [
@@ -3332,8 +3243,8 @@
 		{
 			id: "1FF9AC6BB8F0A19F"
 			icon: { id: "minecolonies:blockhuthospital" }
-			x: -1.0d
-			y: 16.5d
+			x: 4.0d
+			y: 17.5d
 			shape: "square"
 			size: 1.0d
 			tasks: [
@@ -3370,8 +3281,8 @@
 		{
 			id: "18DA086AA107EE3E"
 			icon: { id: "minecolonies:ancienttome" }
-			x: -1.0d
-			y: 19.0d
+			x: 4.0d
+			y: 20.0d
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [
@@ -3389,8 +3300,8 @@
 				}
 				{
 					type: "item"
-					item: { id: "ars_nouveau:source_gem", count: 1 }
-					count: 2
+					item: { id: "ars_nouveau:source_jar", count: 1 }
+					count: 1
 					id: "60B1E63B1920ABEB"
 				}
 			]
@@ -3414,8 +3325,8 @@
 		{
 			id: "2334CA8F02878F97"
 			icon: { id: "create_mobile_packages:robo_bee" }
-			x: -1.0d
-			y: 21.5d
+			x: 4.0d
+			y: 22.5d
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [
@@ -3458,8 +3369,8 @@
 		{
 			id: "74EFA57BC00544BE"
 			icon: { id: "minecolonies:blockpostbox" }
-			x: 1.5d
-			y: 21.5d
+			x: 6.5d
+			y: 22.5d
 			shape: "square"
 			size: 1.0d
 			tasks: [
@@ -3502,26 +3413,26 @@
 		{
 			id: "3D5C260FB4905784"
 			icon: { id: "vyx:emblem_governor" }
-			x: 4.0d
-			y: 19.0d
+			x: 9.0d
+			y: 20.0d
 			shape: "octagon"
 			size: 1.0d
 			tasks: [
 				{
 					type: "item"
-					item: { id: "minecolonies:ancienttome", count: 1 }
-					count: 4
+					item: { id: "minecolonies:blockhutenchanter", count: 1 }
+					count: 1
 					id: "35CEC7042C1FE042"
 				}
 				{
 					type: "item"
-					item: { id: "bountiful:bountyboard", count: 1 }
+					item: { id: "bountiful:decree", count: 1 }
 					count: 1
 					id: "272AABAD60AB6B63"
 				}
 				{
 					type: "item"
-					item: { id: "farmersdelight:roast_chicken_block", count: 1 }
+					item: { id: "farmersdelight:rice_roll_medley_block", count: 1 }
 					count: 1
 					id: "59116B7AFDF3C017"
 				}
@@ -3553,8 +3464,8 @@
 		{
 			id: "5DE3B5885240606D"
 			icon: { id: "divinerpg:rupee_ingot" }
-			x: 14.0d
-			y: 19.0d
+			x: 19.0d
+			y: 20.0d
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [
@@ -3572,8 +3483,8 @@
 				}
 				{
 					type: "item"
-					item: { id: "divinerpg:realmite_ingot", count: 1 }
-					count: 4
+					item: { id: "divinerpg:realmite_pickaxe", count: 1 }
+					count: 1
 					id: "2CFC0AC11F58B626"
 				}
 			]
@@ -3592,13 +3503,13 @@
 					id: "531CD4760A639B4A"
 				}
 			]
-			dependencies: [ "2195F09D2AA4584E" ]
+			dependencies: [ "1823C30606B407B3" ]
 		}
 		{
 			id: "1F0C6C5029244D56"
 			icon: { id: "apotheosis:simple_reforging_table" }
-			x: 14.0d
-			y: 21.5d
+			x: 19.0d
+			y: 22.5d
 			shape: "square"
 			size: 1.0d
 			tasks: [
@@ -3641,8 +3552,8 @@
 		{
 			id: "1F8222EDBE45E085"
 			icon: { id: "divinerpg:hellstone_ingot" }
-			x: 16.5d
-			y: 16.5d
+			x: 21.5d
+			y: 17.5d
 			shape: "square"
 			size: 1.0d
 			tasks: [
@@ -3685,8 +3596,8 @@
 		{
 			id: "1E1447D049D4C70C"
 			icon: { id: "draconicevolution:draconium_core" }
-			x: 16.5d
-			y: 21.5d
+			x: 21.5d
+			y: 22.5d
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [
@@ -3723,8 +3634,8 @@
 		{
 			id: "2AA571E5F1B2F6FE"
 			icon: { id: "iceandfire:dragonbone_sword_fire" }
-			x: 19.0d
-			y: 19.0d
+			x: 24.0d
+			y: 20.0d
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [
@@ -3762,8 +3673,8 @@
 		{
 			id: "2A2DC9A2C1FAC126"
 			icon: { id: "divinerpg:mysterious_clock" }
-			x: 19.0d
-			y: 16.5d
+			x: 24.0d
+			y: 17.5d
 			shape: "square"
 			size: 1.0d
 			tasks: [
@@ -3781,8 +3692,8 @@
 				}
 				{
 					type: "item"
-					item: { id: "farmersdelight:roast_chicken_block", count: 1 }
-					count: 1
+					item: { id: "farmersdelight:steak_and_potatoes", count: 1 }
+					count: 2
 					id: "1A1554903D6E9AE6"
 				}
 			]
@@ -3806,8 +3717,8 @@
 		{
 			id: "626D0262BD43106B"
 			icon: { id: "divinerpg:apalachia_chunk" }
-			x: 21.5d
-			y: 16.5d
+			x: 26.5d
+			y: 17.5d
 			shape: "square"
 			size: 1.0d
 			tasks: [
@@ -3850,8 +3761,8 @@
 		{
 			id: "48997805964A66EA"
 			icon: { id: "divinerpg:mortum_blade" }
-			x: 24.0d
-			y: 16.5d
+			x: 29.0d
+			y: 17.5d
 			shape: "diamond"
 			size: 1.0d
 			tasks: [
@@ -3900,8 +3811,8 @@
 		{
 			id: "174BDB7FAFD7550A"
 			icon: { id: "divinerpg:snow_globe" }
-			x: 21.5d
-			y: 19.0d
+			x: 26.5d
+			y: 20.0d
 			shape: "square"
 			size: 1.0d
 			tasks: [
@@ -3944,8 +3855,8 @@
 		{
 			id: "133D9FC55AF44D59"
 			icon: { id: "draconicevolution:crafting_core" }
-			x: 21.5d
-			y: 21.5d
+			x: 26.5d
+			y: 22.5d
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [
@@ -3982,8 +3893,8 @@
 		{
 			id: "7A6B0B6C16C45E9C"
 			icon: { id: "draconicevolution:energy_pylon" }
-			x: 24.0d
-			y: 21.5d
+			x: 29.0d
+			y: 22.5d
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [
@@ -4026,8 +3937,8 @@
 		{
 			id: "630DE599C8DC2FAC"
 			icon: { id: "divinerpg:nightmare_bed" }
-			x: 26.5d
-			y: 16.5d
+			x: 31.5d
+			y: 17.5d
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [
@@ -4064,8 +3975,8 @@
 		{
 			id: "202C67DE7DE5351C"
 			icon: { id: "vyx:keystone_divine" }
-			x: 26.5d
-			y: 21.5d
+			x: 31.5d
+			y: 22.5d
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [
@@ -4108,8 +4019,8 @@
 		{
 			id: "17A15950DD036AFE"
 			icon: { id: "vyx:emblem_divine" }
-			x: 29.0d
-			y: 19.0d
+			x: 34.0d
+			y: 20.0d
 			shape: "octagon"
 			size: 1.0d
 			tasks: [
@@ -4152,8 +4063,8 @@
 		{
 			id: "38D99B0C1881A20C"
 			icon: { id: "divinerpg:mysterious_clock" }
-			x: 16.5d
-			y: 19.0d
+			x: 21.5d
+			y: 20.0d
 			shape: "octagon"
 			size: 1.0d
 			tasks: [
@@ -4184,8 +4095,8 @@
 		{
 			id: "5F3DDB50E6AAC270"
 			icon: { id: "divinerpg:divine_rock" }
-			x: 19.0d
-			y: 14.0d
+			x: 24.0d
+			y: 15.0d
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [
@@ -4214,9 +4125,9 @@
 		}
 		{
 			id: "3A8D91C03D7C2A94"
-			icon: { id: "farmersdelight:cooking_pot" }
-			x: 36.0d
-			y: 19.0d
+			icon: { id: "farmersdelight:stove" }
+			x: 42.0d
+			y: 20.0d
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [
@@ -4228,7 +4139,7 @@
 				}
 				{
 					type: "item"
-					item: { id: "farmersdelight:cooking_pot", count: 1 }
+					item: { id: "farmersdelight:skillet", count: 1 }
 					count: 1
 					id: "59E6709090008A6C"
 				}
@@ -4253,8 +4164,8 @@
 		{
 			id: "3276733A9EFE715C"
 			icon: { id: "farmersdelight:cutting_board" }
-			x: 38.5d
-			y: 19.0d
+			x: 44.5d
+			y: 20.0d
 			shape: "square"
 			size: 1.0d
 			tasks: [
@@ -4291,8 +4202,8 @@
 		{
 			id: "11DFFECA96A2FBA8"
 			icon: { id: "sliceanddice:slicer" }
-			x: 41.0d
-			y: 16.5d
+			x: 47.0d
+			y: 17.5d
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [
@@ -4335,8 +4246,8 @@
 		{
 			id: "13EAFD14BBBF32A8"
 			icon: { id: "create:blaze_burner" }
-			x: 41.0d
-			y: 14.0d
+			x: 47.0d
+			y: 15.0d
 			shape: "square"
 			size: 1.0d
 			tasks: [
@@ -4354,8 +4265,8 @@
 				}
 				{
 					type: "item"
-					item: { id: "farmersdelight:cutting_board", count: 1 }
-					count: 1
+					item: { id: "create:belt_connector", count: 1 }
+					count: 4
 					id: "309C9049696B48EE"
 				}
 			]
@@ -4379,8 +4290,8 @@
 		{
 			id: "7C3210F03E17E9FE"
 			icon: { id: "farmersdelight:roast_chicken_block" }
-			x: 41.0d
-			y: 19.0d
+			x: 47.0d
+			y: 20.0d
 			shape: "square"
 			size: 1.0d
 			tasks: [
@@ -4417,8 +4328,8 @@
 		{
 			id: "19F78F683599E3DB"
 			icon: { id: "hexalia:mortar_and_pestle" }
-			x: 41.0d
-			y: 21.5d
+			x: 47.0d
+			y: 22.5d
 			shape: "square"
 			size: 1.0d
 			tasks: [
@@ -4461,8 +4372,8 @@
 		{
 			id: "41AFF5C31A5DB3E0"
 			icon: { id: "twilightdelight:fiery_cooking_pot" }
-			x: 43.5d
-			y: 16.5d
+			x: 49.5d
+			y: 17.5d
 			shape: "square"
 			size: 1.0d
 			tasks: [
@@ -4480,7 +4391,7 @@
 				}
 				{
 					type: "item"
-					item: { id: "create:blaze_burner", count: 1 }
+					item: { id: "create:blaze_cake", count: 1 }
 					count: 1
 					id: "7A5907FB80E00483"
 				}
@@ -4512,8 +4423,8 @@
 		{
 			id: "38BE5FF186259FCE"
 			icon: { id: "twilightdelight:hydra_burger" }
-			x: 46.0d
-			y: 16.5d
+			x: 52.0d
+			y: 17.5d
 			shape: "diamond"
 			size: 1.0d
 			tasks: [
@@ -4550,8 +4461,8 @@
 		{
 			id: "24375B79E3BE903B"
 			icon: { id: "arsdelight:enchanters_knife" }
-			x: 43.5d
-			y: 21.5d
+			x: 49.5d
+			y: 22.5d
 			shape: "square"
 			size: 1.0d
 			tasks: [
@@ -4589,8 +4500,8 @@
 		{
 			id: "6547A69B965CFC8B"
 			icon: { id: "arsdelight:honey_glazed_chimera" }
-			x: 46.0d
-			y: 21.5d
+			x: 52.0d
+			y: 22.5d
 			shape: "diamond"
 			size: 1.0d
 			tasks: [
@@ -4627,8 +4538,8 @@
 		{
 			id: "1B872755403FCCFF"
 			icon: { id: "farmers_spell:alchemist_pot" }
-			x: 43.5d
-			y: 24.0d
+			x: 49.5d
+			y: 25.0d
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [
@@ -4646,8 +4557,8 @@
 				}
 				{
 					type: "item"
-					item: { id: "hexalia:mortar_and_pestle", count: 1 }
-					count: 1
+					item: { id: "hexalia:salt", count: 1 }
+					count: 8
 					id: "154C342E21D8B03B"
 				}
 			]
@@ -4671,8 +4582,8 @@
 		{
 			id: "3961B17D63C8FFE6"
 			icon: { id: "vampiresdelight:blood_pie" }
-			x: 46.0d
-			y: 24.0d
+			x: 52.0d
+			y: 25.0d
 			shape: "square"
 			size: 1.0d
 			tasks: [
@@ -4715,8 +4626,8 @@
 		{
 			id: "124AD3872A5C00B7"
 			icon: { id: "aethersdelight:roast_moa_block" }
-			x: 43.5d
-			y: 19.0d
+			x: 49.5d
+			y: 20.0d
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [
@@ -4753,8 +4664,8 @@
 		{
 			id: "1870D3B4317EE002"
 			icon: { id: "eternal_starlight_delight:starlight_stove" }
-			x: 46.0d
-			y: 19.0d
+			x: 52.0d
+			y: 20.0d
 			shape: "square"
 			size: 1.0d
 			tasks: [
@@ -4797,8 +4708,8 @@
 		{
 			id: "2B792707919A7F9D"
 			icon: { id: "vyx:emblem_chef" }
-			x: 48.5d
-			y: 19.0d
+			x: 54.5d
+			y: 20.0d
 			shape: "octagon"
 			size: 1.0d
 			tasks: [

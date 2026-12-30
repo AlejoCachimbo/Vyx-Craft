@@ -1,6 +1,6 @@
 # Vyx-Craft Progression & Cross-Mod Interconnect Design
 
-**Target:** Minecraft `1.21.1` · NeoForge `21.1.269` · 414 Mods  
+**Target:** Minecraft `1.21.1` · NeoForge `21.1.269` · 418 Mods  
 **Paths & Crests:** See [`docs/PLAYSTYLES.md`](./PLAYSTYLES.md) and [`docs/PATHS.md`](./PATHS.md)  
 **Core Pillars:**
 1. **5 Main Paths** — *The Engineer*, *The Archmage*, *The Occultist*, *The Warrior*, and *The Voyager* — each offering strong resource gathering and combat at every tier.
