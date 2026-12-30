@@ -1,0 +1,310 @@
+{
+	id: "47A980CD7E0EDFB3"
+	filename: "guide_hybrid_undyingsovereign"
+	group: "5B4E10FC88C842D4"
+	icon: { id: "vyx:crest_undyingsovereign" }
+	autofocus_id: "50F1A1E8FD9ABAA3"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 14
+	quest_links: [
+		{
+			id: "295F6D3D52ECAB92"
+			linked_quest: "27A888C397DF9193"
+			x: -5.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "7D6E9713F02BE60B"
+			linked_quest: "63422BF1D43AB3D5"
+			x: -2.5d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "112A2A25868AAF51"
+			linked_quest: "4BEC0D5BED8402EC"
+			x: -2.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "11619C4CC36C55B7"
+			linked_quest: "718A481224A6A4B6"
+			x: -2.5d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "606A4DF3A72F413C"
+			linked_quest: "514728FF6B8D79ED"
+			x: 2.5d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "24EC16D2167C1AB2"
+			linked_quest: "6A88423E4728C582"
+			x: 5.0d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "44BB0F8A33046BDA"
+			linked_quest: "26848BF2E0686D21"
+			x: 2.5d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "50F1A1E8FD9ABAA3"
+			icon: { id: "vyx:crest_undyingsovereign" }
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [ { type: "checkmark", id: "550F711DC8FEDD3B" } ]
+			rewards: [
+				{ type: "xp", xp: 75, id: "7E4D7C496BB01542" }
+				{
+					type: "item"
+					item: { id: "vampirism:blood_bottle", count: 1 }
+					count: 8
+					id: "435E830F7943B692"
+				}
+				{
+					type: "item"
+					item: { id: "tombstone:essence_of_undeath", count: 1 }
+					count: 4
+					id: "638BC8D70CB1A215"
+				}
+			]
+			dependencies: [ "63422BF1D43AB3D5", "4BEC0D5BED8402EC", "718A481224A6A4B6" ]
+		}
+		{
+			id: "701F6FC1330C6236"
+			icon: { id: "vampirism:mother_core" }
+			x: 2.5d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vampirism:mother_core", count: 1 }
+					count: 1
+					id: "368E39E4DFF1F8A9"
+				}
+				{
+					type: "item"
+					item: { id: "goety:forbidden_scroll", count: 1 }
+					count: 1
+					id: "2C554325F667DFB9"
+				}
+				{
+					type: "item"
+					item: { id: "goety:undeath_potion", count: 1 }
+					count: 1
+					id: "1120BCE687790DFD"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 240, id: "5B7C24A75A498C88" }
+				{
+					type: "item"
+					item: { id: "goety:soul_ruby", count: 1 }
+					count: 1
+					id: "572CF510D62697AF"
+				}
+				{
+					type: "item"
+					item: { id: "vampirism:vampire_fang", count: 1 }
+					count: 8
+					id: "2C73B73F837C4AA9"
+				}
+			]
+			dependencies: [ "50F1A1E8FD9ABAA3" ]
+		}
+		{
+			id: "2166DD866AB7D20E"
+			icon: { id: "malum:malignant_stronghold_chestplate" }
+			x: 2.5d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "malum:malignant_stronghold_chestplate", count: 1 }
+					count: 1
+					id: "2B053522F262AC07"
+				}
+				{
+					type: "item"
+					item: { id: "tombstone:voodoo_poppet", count: 1 }
+					count: 1
+					id: "7947D16D1AAF4553"
+				}
+				{
+					type: "item"
+					item: { id: "tombstone:essence_of_undeath", count: 1 }
+					count: 2
+					id: "37CA4078120DFDA8"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 230, id: "44820DB8174A8EA7" }
+				{
+					type: "item"
+					item: { id: "malum:hallowed_gold_ingot", count: 1 }
+					count: 6
+					id: "2FD8F3A8F0564175"
+				}
+				{
+					type: "item"
+					item: { id: "tombstone:book_of_soulbound", count: 1 }
+					count: 1
+					id: "136FDA373A6D1F71"
+				}
+			]
+			dependencies: [ "50F1A1E8FD9ABAA3" ]
+		}
+		{
+			id: "5A71864666165C81"
+			icon: { id: "vyx:keystone_sanguine" }
+			x: 2.5d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "neovitae:tabula_animata", count: 1 }
+					count: 2
+					id: "2EFB983277EDAAEB"
+				}
+				{
+					type: "item"
+					item: { id: "vyx:keystone_sanguine", count: 1 }
+					count: 1
+					id: "67E9E31E823567D7"
+				}
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:blood_rune", count: 1 }
+					count: 2
+					id: "1196BA91D41C4736"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 220, id: "35359A7CD8A71E5F" }
+				{
+					type: "item"
+					item: { id: "neovitae:rune_speed", count: 1 }
+					count: 4
+					id: "2B6DBEB86307138B"
+				}
+				{
+					type: "item"
+					item: { id: "evilcraft:condensed_blood", count: 1 }
+					count: 6
+					id: "46AF3894D6ADCDA0"
+				}
+			]
+			dependencies: [ "50F1A1E8FD9ABAA3" ]
+		}
+		{
+			id: "27CE2AAE5385802A"
+			icon: { id: "bosses_of_mass_destruction:ancient_anima" }
+			x: 5.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "bosses_of_mass_destruction:ancient_anima", count: 1 }
+					count: 1
+					id: "4494D8111F58C215"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 330, id: "4F823E20F445B374" }
+				{
+					type: "item"
+					item: { id: "vyx:keystone_necrotic", count: 1 }
+					count: 1
+					id: "1445F38E3A6C3B61"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 3
+					id: "20BBC5271E9FFA02"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 16
+					id: "3ABAD0B378018548"
+				}
+			]
+			dependencies: [ "701F6FC1330C6236", "2166DD866AB7D20E", "5A71864666165C81" ]
+		}
+		{
+			id: "4ECB443E0F23D52D"
+			icon: { id: "vyx:crest_undyingsovereign" }
+			x: 7.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:crest_undyingsovereign", count: 1 }
+					count: 1
+					id: "2A9EF88A2A5AF5DF"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 450, id: "273AAA220E3E259D" }
+				{
+					type: "item"
+					item: { id: "vyx:keystone_necrotic", count: 1 }
+					count: 1
+					id: "2F20D83D474A5843"
+				}
+				{
+					type: "item"
+					item: { id: "malum:hallowed_gold_ingot", count: 1 }
+					count: 6
+					id: "588216BAFE2C218F"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 24
+					id: "712A98E10CA89C1B"
+				}
+			]
+			dependencies: [ "27CE2AAE5385802A" ]
+		}
+	]
+}

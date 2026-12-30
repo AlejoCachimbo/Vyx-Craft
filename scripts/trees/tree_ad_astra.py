@@ -8,7 +8,7 @@ TREES = [
         "icon": "ad_astra:tier_1_rocket",
         "links": [
             {"to": "stellaris", "x": 12.5, "y": -5.0},
-            {"to": "path_starpath", "x": 25.0, "y": -2.5},
+            {"to": "path_atomic", "x": 25.0, "y": -2.5},
             {"to": "mekanism_atomic", "x": 12.5, "y": 5.0},
         ],
         "quests": [

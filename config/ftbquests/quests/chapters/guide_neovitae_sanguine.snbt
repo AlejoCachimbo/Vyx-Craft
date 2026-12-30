@@ -6,7 +6,7 @@
 	autofocus_id: "231A2403F1C95569"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 55
+	order_index: 83
 	quest_links: [
 		{
 			id: "5DE36913F423E997"
@@ -27,9 +27,36 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "26EC3BC82BB528C8"
-			linked_quest: "6F452E6A6BFC526B"
+			id: "4B6A3AFACD6873F0"
+			linked_quest: "51F559672407C7CA"
 			x: 0.0d
+			y: 10.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "37A9738A8976753E"
+			linked_quest: "7D8EB4766C34942C"
+			x: 2.5d
+			y: 10.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "387A9A3909B1282B"
+			linked_quest: "69F8C1D870D210EB"
+			x: 5.0d
+			y: 10.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "4213E8FBAF717DBE"
+			linked_quest: "3B33826E1D211DD2"
+			x: 7.5d
 			y: 10.5d
 			shape: "hexagon"
 			size: 1.3d
@@ -38,7 +65,7 @@
 		{
 			id: "77E77D83928DA576"
 			linked_quest: "29608B835C45634B"
-			x: 2.5d
+			x: 10.0d
 			y: 10.5d
 			shape: "hexagon"
 			size: 1.3d
@@ -47,7 +74,7 @@
 		{
 			id: "663FBBCDD8E57F78"
 			linked_quest: "1D38BE73B57A8374"
-			x: 5.0d
+			x: 12.5d
 			y: 10.5d
 			shape: "hexagon"
 			size: 1.3d
@@ -61,7 +88,7 @@
 			x: 0.0d
 			y: 0.0d
 			shape: "gear"
-			size: 1.0d
+			size: 1.3d
 			tasks: [
 				{
 					type: "item"
@@ -351,7 +378,7 @@
 			x: 17.5d
 			y: 0.0d
 			shape: "octagon"
-			size: 1.0d
+			size: 1.25d
 			tasks: [
 				{
 					type: "item"
@@ -389,7 +416,7 @@
 			x: 20.0d
 			y: 0.0d
 			shape: "diamond"
-			size: 1.0d
+			size: 1.25d
 			tasks: [
 				{
 					type: "item"
@@ -813,7 +840,7 @@
 			x: 15.0d
 			y: -5.0d
 			shape: "diamond"
-			size: 1.0d
+			size: 1.2d
 			tasks: [
 				{
 					type: "item"
@@ -845,7 +872,7 @@
 			x: 17.5d
 			y: -5.0d
 			shape: "diamond"
-			size: 1.0d
+			size: 1.2d
 			tasks: [
 				{
 					type: "item"
@@ -1035,7 +1062,7 @@
 			x: -2.5d
 			y: 5.0d
 			shape: "diamond"
-			size: 1.0d
+			size: 1.2d
 			tasks: [
 				{
 					type: "item"
@@ -1813,7 +1840,7 @@
 			x: 17.5d
 			y: 7.5d
 			shape: "diamond"
-			size: 1.0d
+			size: 1.25d
 			tasks: [
 				{
 					type: "item"

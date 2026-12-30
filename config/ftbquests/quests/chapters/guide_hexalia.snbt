@@ -6,7 +6,7 @@
 	autofocus_id: "731D001EFC93BBED"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 48
+	order_index: 76
 	quest_links: [
 		{
 			id: "2A039FFA04B2E425"
@@ -63,8 +63,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "666500CE3D41D3C0"
-			linked_quest: "5410EB0FB2BD9B0D"
+			id: "37C1DC40C113CE11"
+			linked_quest: "58511A2E3F4ECB62"
 			x: -3.0d
 			y: 8.0d
 			shape: "hexagon"
@@ -72,9 +72,36 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "78856C86FBF17817"
-			linked_quest: "784F4CD417AFC4BD"
+			id: "666500CE3D41D3C0"
+			linked_quest: "5410EB0FB2BD9B0D"
 			x: -0.5d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "42277AB5C1153F0D"
+			linked_quest: "1D4FE13A531540AF"
+			x: 2.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "1A6428F974A950B3"
+			linked_quest: "4B000B503EEE4D22"
+			x: 4.5d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "140E754BB7233FA2"
+			linked_quest: "1B18E1F90C09A6FA"
+			x: 7.0d
 			y: 8.0d
 			shape: "hexagon"
 			size: 1.3d
@@ -83,16 +110,16 @@
 		{
 			id: "2AD7D81C79930519"
 			linked_quest: "33376FC64D560177"
-			x: 2.0d
+			x: 9.5d
 			y: 8.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
 		}
 		{
-			id: "1D5AADD795BCA8CF"
-			linked_quest: "3A8D91C03D7C2A94"
-			x: 4.5d
+			id: "6A08ACBD64B04AD1"
+			linked_quest: "610D6D7FB960D030"
+			x: 12.0d
 			y: 8.0d
 			shape: "hexagon"
 			size: 1.3d
@@ -322,7 +349,7 @@
 			x: 15.0d
 			y: 0.0d
 			shape: "octagon"
-			size: 1.0d
+			size: 1.3d
 			tasks: [
 				{
 					type: "item"
@@ -1312,7 +1339,7 @@
 			x: 17.5d
 			y: 0.0d
 			shape: "diamond"
-			size: 1.0d
+			size: 1.25d
 			tasks: [
 				{
 					type: "item"

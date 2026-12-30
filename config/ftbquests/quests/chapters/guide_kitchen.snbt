@@ -6,7 +6,7 @@
 	autofocus_id: "158D27A383F584E7"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 72
+	order_index: 98
 	quest_links: [
 		{
 			id: "3F9920186587AE3C"
@@ -18,8 +18,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "16B3E467B73269A4"
-			linked_quest: "3A8D91C03D7C2A94"
+			id: "784EBAB85FF76FC2"
+			linked_quest: "610D6D7FB960D030"
 			x: 17.5d
 			y: -2.5d
 			shape: "hexagon"
@@ -54,27 +54,9 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "1B50CE10AB5ADD44"
-			linked_quest: "6F452E6A6BFC526B"
-			x: 2.5d
-			y: 8.0d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "49F2488A7FB57651"
-			linked_quest: "784F4CD417AFC4BD"
-			x: 5.0d
-			y: 8.0d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
 			id: "1C0F2456CD14A7F6"
 			linked_quest: "29608B835C45634B"
-			x: 7.5d
+			x: 2.5d
 			y: 8.0d
 			shape: "hexagon"
 			size: 1.3d
@@ -83,7 +65,7 @@
 		{
 			id: "1038375D271A0D60"
 			linked_quest: "3F9D82B68D9C1A45"
-			x: 10.0d
+			x: 5.0d
 			y: 8.0d
 			shape: "hexagon"
 			size: 1.3d
@@ -92,7 +74,7 @@
 		{
 			id: "42E5C8FD94EDE543"
 			linked_quest: "283BECD3195AA87C"
-			x: 12.5d
+			x: 7.5d
 			y: 8.0d
 			shape: "hexagon"
 			size: 1.3d
@@ -384,7 +366,7 @@
 			x: 17.5d
 			y: 0.0d
 			shape: "pentagon"
-			size: 1.0d
+			size: 1.2d
 			tasks: [ { type: "checkmark", id: "74FE026C913583CD" } ]
 			rewards: [
 				{ type: "xp", xp: 260, id: "2194C31C7972FD78" }

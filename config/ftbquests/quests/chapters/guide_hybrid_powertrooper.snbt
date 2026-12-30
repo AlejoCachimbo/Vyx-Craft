@@ -1,35 +1,44 @@
 {
 	id: "5B4952D6EA6219D9"
 	filename: "guide_hybrid_powertrooper"
-	group: "6B84502A8B330516"
+	group: "330499197C9E1389"
 	icon: { id: "vyx:crest_powertrooper" }
 	autofocus_id: "193FDFBF94161579"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 14
+	order_index: 23
 	quest_links: [
 		{
 			id: "2135152824AAFF5C"
 			linked_quest: "27A888C397DF9193"
-			x: -3.0d
+			x: -5.0d
 			y: 0.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
 		}
 		{
-			id: "4E66114140F019B0"
-			linked_quest: "203B59DD130E3730"
-			x: 0.0d
+			id: "13659247DF8F1582"
+			linked_quest: "6EF0751129B06811"
+			x: -2.5d
 			y: -2.5d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
 		}
 		{
-			id: "40DB725A1F628ACF"
-			linked_quest: "5DFAED126FE382A5"
-			x: 0.0d
+			id: "6FFF717EB971EB13"
+			linked_quest: "568EB550C644460F"
+			x: -2.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "14818D78B52CD2E1"
+			linked_quest: "19DE74088F707059"
+			x: -2.5d
 			y: 2.5d
 			shape: "hexagon"
 			size: 1.3d
@@ -45,17 +54,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "22746EAAF5FD9A4A"
-			linked_quest: "6BAC25EF610DCC89"
-			x: 8.0d
-			y: -5.0d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "7913A6B4B0FE7373"
-			linked_quest: "1F580C2320966BCF"
+			id: "5B79E86DE6FA4057"
+			linked_quest: "6C2DEBA05A8627E4"
 			x: 2.5d
 			y: 5.0d
 			shape: "hexagon"
@@ -63,19 +63,10 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "497D5E4E8D84A76D"
-			linked_quest: "51737374F936F86E"
-			x: 8.0d
-			y: 5.0d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "30C66EF586FADD63"
-			linked_quest: "4A8D4E6EC14FD71F"
-			x: 10.5d
-			y: 2.5d
+			id: "6FD02713CC289CC6"
+			linked_quest: "645D1FD8FE0E84D4"
+			x: 5.0d
+			y: -5.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -91,7 +82,7 @@
 			size: 1.35d
 			tasks: [ { type: "checkmark", id: "54E9FDCDCF910471" } ]
 			rewards: [
-				{ type: "xp", xp: 50, id: "18AFA6223A4DE85A" }
+				{ type: "xp", xp: 60, id: "18AFA6223A4DE85A" }
 				{
 					type: "item"
 					item: { id: "pneumaticcraft:ingot_iron_compressed", count: 1 }
@@ -100,15 +91,15 @@
 				}
 				{
 					type: "item"
-					item: { id: "silentgear:crimson_iron_ingot", count: 1 }
+					item: { id: "createbigcannons:powder_charge", count: 1 }
 					count: 4
 					id: "149DE7DB96CE9973"
 				}
 			]
-			dependencies: [ "27A888C397DF9193" ]
+			dependencies: [ "6EF0751129B06811", "568EB550C644460F", "19DE74088F707059" ]
 		}
 		{
-			id: "13C55777ED2313BA"
+			id: "6657E0D5ADEE43CF"
 			icon: { id: "pneumaticcraft:pneumatic_helmet" }
 			x: 2.5d
 			y: -2.5d
@@ -119,85 +110,85 @@
 					type: "item"
 					item: { id: "pneumaticcraft:pneumatic_helmet", count: 1 }
 					count: 1
-					id: "505D187A9B934F24"
+					id: "76FA35E1D0CC3316"
 				}
 				{
 					type: "item"
-					item: { id: "pneumaticcraft:pneumatic_leggings", count: 1 }
-					count: 1
-					id: "4247080576816408"
+					item: { id: "relics:relic_experience_bottle", count: 1 }
+					count: 4
+					id: "54A743002FD681EF"
 				}
 				{
 					type: "item"
-					item: { id: "pneumaticcraft:pneumatic_boots", count: 1 }
+					item: { id: "hostilenetworks:deep_learner", count: 1 }
 					count: 1
-					id: "7D384E9C9A9AA951"
+					id: "547B6BBD22D7E543"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 150, id: "2296A9B20E634EFD" }
+				{ type: "xp", xp: 165, id: "7C65696676A2B945" }
 				{
 					type: "item"
 					item: { id: "pneumaticcraft:charging_station", count: 1 }
 					count: 1
-					id: "4CEEA684669343A4"
+					id: "57D09DE77F3CD2A9"
 				}
 				{
 					type: "item"
 					item: { id: "pneumaticcraft:night_vision_upgrade", count: 1 }
 					count: 1
-					id: "572B5B692849AA9B"
+					id: "7743492399462028"
 				}
 			]
 			dependencies: [ "193FDFBF94161579" ]
 		}
 		{
-			id: "327BE8A15EEDEAC2"
-			icon: { id: "pneumaticcraft:speed_upgrade" }
-			x: 5.0d
-			y: -3.5d
+			id: "269F5738F72F1D81"
+			icon: { id: "createbigcannons:autocannon_ammo_container" }
+			x: 2.5d
+			y: 0.0d
 			shape: "square"
 			size: 1.0d
 			tasks: [
 				{
 					type: "item"
-					item: { id: "pneumaticcraft:speed_upgrade", count: 1 }
-					count: 2
-					id: "2FCFE92A9CFAEBD7"
-				}
-				{
-					type: "item"
-					item: { id: "pneumaticcraft:jumping_upgrade_1", count: 1 }
+					item: { id: "createbigcannons:autocannon_ammo_container", count: 1 }
 					count: 1
-					id: "65246934FB53C054"
+					id: "16210B619E6BDCAF"
 				}
 				{
 					type: "item"
-					item: { id: "pneumaticcraft:armor_upgrade", count: 1 }
-					count: 2
-					id: "5C2830620F092617"
+					item: { id: "artifacts:power_glove", count: 1 }
+					count: 1
+					id: "585D9B47F27D7B63"
+				}
+				{
+					type: "item"
+					item: { id: "musketmod:musket_with_bayonet", count: 1 }
+					count: 1
+					id: "4EAE122D3BE70D66"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 185, id: "155C224B49700F8C" }
+				{ type: "xp", xp: 170, id: "110E0FB683AFF97E" }
 				{
 					type: "item"
-					item: { id: "pneumaticcraft:volume_upgrade", count: 1 }
-					count: 2
-					id: "3092FF58CAD5D64E"
+					item: { id: "createbigcannons:flak_autocannon_round", count: 1 }
+					count: 8
+					id: "4131C348BFBB6571"
 				}
 				{
 					type: "item"
-					item: { id: "pneumaticcraft:magnet_upgrade", count: 1 }
-					count: 1
-					id: "1C9E1AA550A9A52B"
+					item: { id: "musketmod:cartridge", count: 1 }
+					count: 16
+					id: "48E01405F1079D4E"
 				}
 			]
-			dependencies: [ "13C55777ED2313BA" ]
+			dependencies: [ "193FDFBF94161579" ]
 		}
 		{
-			id: "2197139D67F1E3B9"
-			icon: { id: "silentgear:katana_blueprint" }
+			id: "1DA6E16D7C9FD447"
+			icon: { id: "create_radar:auto_yaw_controller" }
 			x: 2.5d
 			y: 2.5d
 			shape: "square"
@@ -205,329 +196,109 @@
 			tasks: [
 				{
 					type: "item"
-					item: { id: "silentgear:katana_blueprint", count: 1 }
+					item: { id: "appliedpneumatics:air_cell_shell", count: 1 }
 					count: 1
-					id: "3732155F15B2E5A6"
+					id: "48EF883350F398C0"
 				}
 				{
 					type: "item"
-					item: { id: "silentgear:tip_blueprint", count: 1 }
+					item: { id: "create_radar:auto_yaw_controller", count: 1 }
 					count: 1
-					id: "5D218B885532D97E"
+					id: "3763AB628B3377DB"
 				}
 				{
 					type: "item"
-					item: { id: "silentgear:coating_blueprint", count: 1 }
-					count: 1
-					id: "2FA0E7C9059460BF"
+					item: { id: "immersiveengineering:sheetmetal_steel", count: 1 }
+					count: 8
+					id: "4AC496189BFE5834"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 125, id: "6664988297981FBC" }
+				{ type: "xp", xp: 180, id: "692573C7D5B602E4" }
 				{
 					type: "item"
-					item: { id: "silentgear:blueprint_paper", count: 1 }
-					count: 8
-					id: "23AFF3B94C793BE9"
+					item: { id: "create_radar:data_link", count: 1 }
+					count: 2
+					id: "640233D676D0448D"
 				}
 				{
 					type: "item"
-					item: { id: "silentgear:glowing_dust", count: 1 }
-					count: 6
-					id: "27A30FC0FE334A61"
+					item: { id: "pneumaticcraft:volume_upgrade", count: 1 }
+					count: 2
+					id: "56DA5DBDF3CDCD3C"
 				}
 			]
 			dependencies: [ "193FDFBF94161579" ]
 		}
 		{
-			id: "67D2D13574BECB8D"
-			icon: { id: "simplyswords:diamond_twinblade" }
-			x: 5.0d
-			y: 3.5d
-			shape: "square"
-			size: 1.0d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "silentgear:blaze_gold_ingot", count: 1 }
-					count: 4
-					id: "71E8DA4EAA4E7999"
-				}
-				{
-					type: "item"
-					item: { id: "simplyswords:diamond_twinblade", count: 1 }
-					count: 1
-					id: "1A16EABF2F3AAECD"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 165, id: "2FE453C65A43FB94" }
-				{
-					type: "item"
-					item: { id: "silentgear:blazing_dust", count: 1 }
-					count: 6
-					id: "368424CD0DE27AF4"
-				}
-				{
-					type: "item"
-					item: { id: "minecraft:diamond", count: 1 }
-					count: 3
-					id: "1E2DAAC7D0F4E486"
-				}
-			]
-			dependencies: [ "2197139D67F1E3B9" ]
-		}
-		{
-			id: "31881DE5DAC91E89"
-			icon: { id: "hostilenetworks:deep_learner" }
+			id: "58B4BE3DB200F55D"
+			icon: { id: "cataclysm:ancient_metal_ingot" }
 			x: 5.0d
 			y: 0.0d
-			shape: "hexagon"
-			size: 1.2d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "hostilenetworks:deep_learner", count: 1 }
-					count: 1
-					id: "453F268566D89AA8"
-				}
-				{
-					type: "item"
-					item: { id: "pneumaticcraft:guard_drone", count: 1 }
-					count: 1
-					id: "3041A6F8DE3886EA"
-				}
-				{
-					type: "item"
-					item: { id: "silentgear:crimson_repair_kit", count: 1 }
-					count: 1
-					id: "76DC03FF1D0D6D0F"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 210, id: "6207D2C8C09DDECA" }
-				{
-					type: "item"
-					item: { id: "hostilenetworks:blank_data_model", count: 1 }
-					count: 2
-					id: "2CE94B90940B8B4E"
-				}
-				{
-					type: "item"
-					item: { id: "pneumaticcraft:reinforced_air_canister", count: 1 }
-					count: 1
-					id: "7A8BC2BA8A8C2A6C"
-				}
-			]
-			dependencies: [ "13C55777ED2313BA", "2197139D67F1E3B9" ]
-		}
-		{
-			id: "22C8914E3F8B254F"
-			icon: { id: "pneumaticcraft:jet_boots_upgrade_1" }
-			x: 8.0d
-			y: -2.5d
 			shape: "diamond"
 			size: 1.0d
 			tasks: [
 				{
 					type: "item"
-					item: { id: "pneumaticcraft:jet_boots_upgrade_1", count: 1 }
+					item: { id: "cataclysm:ancient_metal_ingot", count: 1 }
 					count: 1
-					id: "38D4B5A144771ED9"
-				}
-				{
-					type: "item"
-					item: { id: "pneumaticcraft:stomp_upgrade", count: 1 }
-					count: 1
-					id: "3F80792CE1A04146"
-				}
-				{
-					type: "item"
-					item: { id: "spartan_weaponry_unofficial:diamond_lance", count: 1 }
-					count: 1
-					id: "1DE13526B987C0B6"
+					id: "7F5BE4744CEA742A"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 270, id: "507551CA5027135B" }
+				{ type: "xp", xp: 260, id: "17E4027EDDB0731C" }
 				{
 					type: "item"
 					item: { id: "pneumaticcraft:volume_upgrade", count: 1 }
 					count: 2
-					id: "7F5ECD92101D2F95"
+					id: "18F4B07917AE322A"
 				}
 				{
 					type: "item"
-					item: { id: "minecraft:netherite_scrap", count: 1 }
-					count: 2
-					id: "3AAEFC0D17FDB98E"
+					item: { id: "relics:relic_experience_bottle", count: 1 }
+					count: 6
+					id: "4BFE47780EDE73CE"
 				}
 			]
-			dependencies: [ "327BE8A15EEDEAC2", "31881DE5DAC91E89" ]
+			dependencies: [ "6657E0D5ADEE43CF", "269F5738F72F1D81", "1DA6E16D7C9FD447" ]
 		}
 		{
-			id: "1E796B797653DC60"
-			icon: { id: "appliedpneumatics:air_cell_shell" }
-			x: 8.0d
-			y: 2.5d
-			shape: "hexagon"
-			size: 1.2d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "appliedpneumatics:air_cell_shell", count: 1 }
-					count: 1
-					id: "526837C7B7A2495E"
-				}
-				{
-					type: "item"
-					item: { id: "mekanism:hdpe_sheet", count: 1 }
-					count: 4
-					id: "728657FE05BBA8F9"
-				}
-				{
-					type: "item"
-					item: { id: "silentgear:refabricator", count: 1 }
-					count: 1
-					id: "77DE4B8AD964010F"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 285, id: "194E8B7C01961AB8" }
-				{
-					type: "item"
-					item: { id: "appliedpneumatics:charging_card", count: 1 }
-					count: 1
-					id: "3062CEFDD6A0D75B"
-				}
-				{
-					type: "item"
-					item: { id: "appliedpneumatics:portable_air_cell_4k", count: 1 }
-					count: 1
-					id: "44CD61C52DD3D3F9"
-				}
-				{
-					type: "item"
-					item: { id: "mekanism:alloy_reinforced", count: 1 }
-					count: 4
-					id: "5314DEE485761BA6"
-				}
-			]
-			dependencies: [ "67D2D13574BECB8D", "31881DE5DAC91E89" ]
-		}
-		{
-			id: "28BD90BDD63CF015"
-			icon: { id: "simplyswords:runic_katana" }
-			x: 10.5d
-			y: 0.0d
-			shape: "hexagon"
-			size: 1.2d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "simplyswords:runic_katana", count: 1 }
-					count: 1
-					id: "593F43856E27C1EB"
-				}
-				{
-					type: "item"
-					item: { id: "silentgear:azure_electrum_ingot", count: 1 }
-					count: 2
-					id: "50C2C4781ABFDA4C"
-				}
-				{
-					type: "item"
-					item: { id: "pneumaticcraft:entity_tracker_upgrade", count: 1 }
-					count: 1
-					id: "6BAFD80FC5BFE5CE"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 350, id: "1A1985D96717F158" }
-				{
-					type: "item"
-					item: { id: "pneumaticcraft:charging_upgrade", count: 1 }
-					count: 1
-					id: "13A28B1CD14C4DC4"
-				}
-				{
-					type: "item"
-					item: { id: "silentgear:azure_repair_kit", count: 1 }
-					count: 1
-					id: "7B11A4B399387647"
-				}
-			]
-			dependencies: [ "22C8914E3F8B254F", "1E796B797653DC60" ]
-		}
-		{
-			id: "3014DD028C214ACE"
+			id: "52A8FC3AECA66149"
 			icon: { id: "vyx:crest_powertrooper" }
-			x: 13.0d
+			x: 7.5d
 			y: 0.0d
-			shape: "octagon"
-			size: 1.0d
+			shape: "hexagon"
+			size: 1.35d
 			tasks: [
 				{
 					type: "item"
 					item: { id: "vyx:crest_powertrooper", count: 1 }
 					count: 1
-					id: "685573966459801B"
+					id: "7B3E80BA38EF6A88"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 550, id: "15874C7EBC46D1A4" }
+				{ type: "xp", xp: 380, id: "447D596AF1B3E90E" }
 				{
 					type: "item"
-					item: { id: "pneumaticcraft:volume_upgrade", count: 1 }
-					count: 4
-					id: "7861EEFF78652328"
+					item: { id: "appliedpneumatics:portable_air_cell_4k", count: 1 }
+					count: 1
+					id: "2AE70DC4FCC62887"
 				}
 				{
 					type: "item"
-					item: { id: "silentgear:crimson_steel_ingot", count: 1 }
-					count: 4
-					id: "49E6FC9BF94FB431"
-				}
-				{
-					type: "item"
-					item: { id: "mekanism:energy_tablet", count: 1 }
+					item: { id: "createbigcannons:shrapnel_shell", count: 1 }
 					count: 2
-					id: "15CE1ACAEE2986CA"
-				}
-			]
-			dependencies: [ "28BD90BDD63CF015" ]
-		}
-		{
-			id: "41F54031DC57F507"
-			icon: { id: "silentgear:crimson_steel_ingot" }
-			x: 10.5d
-			y: -2.5d
-			shape: "octagon"
-			size: 1.0d
-			tasks: [
-				{
-					type: "kill"
-					entity: "cataclysm:kobolediator"
-					value: 1
-					id: "433E2D8916FDD494"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 260, id: "24F8F2DC6511DEBA" }
-				{
-					type: "item"
-					item: { id: "silentgear:crimson_steel_ingot", count: 1 }
-					count: 4
-					id: "253EAF77224A9CE8"
+					id: "4DE2477F6B542653"
 				}
 				{
 					type: "item"
-					item: { id: "minecraft:experience_bottle", count: 1 }
-					count: 16
-					id: "2EF291AD600676B3"
+					item: { id: "pneumaticcraft:armor_upgrade", count: 1 }
+					count: 2
+					id: "44FC1DE1B08B0C24"
 				}
 			]
-			dependencies: [ "22C8914E3F8B254F" ]
+			dependencies: [ "58B4BE3DB200F55D" ]
 		}
 	]
 }

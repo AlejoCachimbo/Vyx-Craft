@@ -21,6 +21,10 @@ file = "config/aether-client.toml"
 hash = "52036dd0649e4439f6c87cf8617b8f50fbd4739309edce03879843434abbba28"
 
 [[files]]
+file = "config/aether-common.toml"
+hash = "9666a89c954060f769ad31865cc1765776b093b091695e9f8cf8bbcd2547f630"
+
+[[files]]
 file = "config/almostunified/duplicates.json"
 hash = "ec7a1d33fed4f0033370787834f3f5686e9eaf547e9e440ae3d19cea8f650fd8"
 
@@ -39,6 +43,10 @@ hash = "589ec6822485bb0b1790b015cde3e6a029b10984d41ded4113b3a4c2287b1ed1"
 [[files]]
 file = "config/apotheosis/enchantments.cfg"
 hash = "53d6a29d2c1e8dc313d25ba0d7f241486be11bd0ac88aa9da5888a547997c896"
+
+[[files]]
+file = "config/apothic_spawners.cfg"
+hash = "371caa3a104495df31fc19be138b2e5c92de62d8ab630f9a6f20cf7d6c7a47a5"
 
 [[files]]
 file = "config/ars_nouveau-common.toml"
@@ -65,6 +73,10 @@ file = "config/clientsort.json"
 hash = "0e7dc60ff3634dbcb0f3e10296882edb03bba332c4c96d1ebc8aef8ae274cf40"
 
 [[files]]
+file = "config/combat_roll/server.json5"
+hash = "5e8371038d0bd55919031eafeb49e6ce1396fbc8508d56e78972cf8e3e4468b4"
+
+[[files]]
 file = "config/create-client.toml"
 hash = "3093a341bef66537a358b13c5f47b2e3af60011d426dad4a9459a166c35c8152"
 
@@ -75,6 +87,10 @@ hash = "6188321fc128b6eb9c444573f19f7a462c520e04f377029a8f1ed091b1275612"
 [[files]]
 file = "config/curios-client.toml"
 hash = "b3054e6545122927ec0caade058c0dfb97ad85ee40b9530ada2450551171a97b"
+
+[[files]]
+file = "config/deeperdarker-common.toml"
+hash = "2742f84193e75d964b1766907703b2428bfeb74b2c8cf42ea79d70ff2fc68832"
 
 [[files]]
 file = "config/defaultoptions-common.toml"
@@ -102,11 +118,15 @@ hash = "83c62e8e46d860131f6a6b7382cffc594acdad34ff2e7ff8bf2060787947a59b"
 
 [[files]]
 file = "config/enhancedai/server.toml"
-hash = "e7085d7d83c9908f9477721e0a960de9fff1cc23280f1c6b9c1eb1963bcd5aac"
+hash = "73f8592f69fcf820842c0fd353fd4f87e3cf3ac95316919ca7dbb80dfc4d410f"
 
 [[files]]
 file = "config/entityculling.json"
 hash = "b062423fd181f0346ee0b97b3ef2aa6cf538e5b664a4a7e9f12908147ac8be6e"
+
+[[files]]
+file = "config/eternal_starlight.json"
+hash = "440f06af233989923bd09254e1f6695639dfb1cf0144433951bb90ce8bf3a271"
 
 [[files]]
 file = "config/fancymenu/assets/btn_hover.png"
@@ -146,11 +166,11 @@ hash = "2b07a88dce546da0809b06a5f0c3db477f877ef9ed94f20193154fc96b2a5fd5"
 
 [[files]]
 file = "config/ftbchunks-world.snbt"
-hash = "683238e729dd2b798e5549711b292b0224e0c46de005e9a16213ee00d05a1e10"
+hash = "5e0749286f37b8337d2a8f3834b80a364b6a155457e9c13fc61abea09b0e8645"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
-hash = "7ec632fd110696f5a3b443629b540103917b05d3f6da084cdc17beca571574ba"
+hash = "81898f6d5a0e3e87337c69107222caf3700304185e670e9cbc6b18c01b812a94"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/00_boss_bounties.snbt"
@@ -158,323 +178,427 @@ hash = "92066ad99d331d83b718b1049673d35b6254668e480fe1b0bd0fd7acfde47879"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/00_main_campaign.snbt"
-hash = "05835193bd313f575d0caae8251d2f4065aa36b47796301eb9b2a3d77015c04d"
+hash = "7beb14a7563c71db6a811e42260cf9dc80976c6944891e8d604ad80c400f48b6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_ad_astra.snbt"
-hash = "70d665dd6beab89d2e17ccc7363536f0e02b975e7960004bdd57256718a9cd77"
+hash = "14eb723b43106969921d703e79d4881d68c7c46a11025e0c7a698a12ac61ddc8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_ae2_storage_processing.snbt"
-hash = "12c8f75adbec555175caa645f20bccc50cae4d06e839854935671a71a98e1066"
+hash = "8c119822fb36f17fa5b921ae77664ebd3084c889fc064dd2bf0ee3a5140a3756"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_aeronautics.snbt"
-hash = "cb927f1cedb58dc60c0cb43bce3e008ced409938b0a6d67f2bc8ee332b2db1c5"
+hash = "1e06ffa01d655b5b4f8bb58c8e91305469d4fc7e5bc1bc8939fe67d5c0d50e26"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_apotheosis_mastery.snbt"
-hash = "13e7b9d5b8899630a882077e4c1fbe8866ceca01441fd98518cb49e8db5a5eb7"
+hash = "f8d5632901e76bf4193d99e0e75d15d5e413e685a1d46070b9c5bbd25f031355"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_ars_nouveau.snbt"
-hash = "f5eba7dd6ef7bcecacfa89a0c7ff7fb9a98f05871164da3d7f2c90f0c4c976f1"
+hash = "2f36fe0dfcab624ed271323e19536b749597cc809ed355684f9338be28f86155"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_arsenal_combat.snbt"
-hash = "a1a49bc7814c68ec3a1cc5fe1e9401ee7374439e9154a30807e918dd258e65a7"
+hash = "479a1efd1241cf0dca4a6a7848f240d8acdc7868a78f9fb128c5a3394f4697b5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_artifacts.snbt"
-hash = "e3426bf5a4f144f245d0be1cb58e39946b811fcb2b7ccfc44e2b79a2d9a88528"
+hash = "d9ea63f54c9ef5cac50f6071fe789943ee8a52c0f7a13970f4442e0703d501d2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_ascendants.snbt"
-hash = "130a96722e544b175ea68e65e421f16bfd12c84f2bd7abba8072f604caa98065"
+hash = "d6b9d11c796aeda92be05c605643278ae83bcf60208cbbc70735ad9c95535b17"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_astral_sorcery.snbt"
-hash = "bd8018fa8ed3e5cac8c4aaa7fef8805ba778240ae3a6869e65f5f97cc849ca3d"
+hash = "b7c0526a1d73e7a70c5af91df9a260b8b5e83665901749ba04e05d6c46eca10a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_big_cannons.snbt"
-hash = "88723cdea662a375f23ba45114eb6f52bd6034e12c1cfa77f7ac8b696330d817"
+hash = "4b90ea57a549ad8b1d1cea603b7432451601c4ae5d70616c8f32849883db1fac"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_combat_mastery.snbt"
-hash = "d4b98d7b15c1026735c7ae27629419d7371404d372808e5283ba74f98ab39b55"
+hash = "be6ccb848f22bc1c20b80539018a69266a2427c77e35ea8b0133b72ca5d502f7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_create_addons.snbt"
-hash = "05877ea4254fb6a70eface2be5ef1f87787bef53fdb9710f5bf9552c46bee36c"
+hash = "8927b15bdeb36514a6a7362d80425cc6e4c56eefccec6dc4ff1fe73872ed5ea1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_create_production.snbt"
-hash = "1d294b9fe562c1b9659eb5bda951b12d0dbfbaee18eba235ff7347e457b43d0f"
+hash = "5c696761e2c6892ac5d70171e587b0f0d2f2ce5e55238be3c07f83dd724ec495"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_crossmod_bridges.snbt"
-hash = "5b40493fded2fd361d37a3460fd9f82c37cf5a388c8f08e2493a1084b781d0be"
+hash = "175a274224800dc9a9ddb57e8a91d2336b6a44b5354bbf49ebe0e7b3147b685a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_divinerpg.snbt"
-hash = "db3105da3574f6122e1b1f1b22cda8309e7f388a5278627db83978d6e6873aff"
+hash = "1a3dced39e3a4bd4b10d34baddc2eb93345715fafb2e10baa8fd48ead19f417c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_enchanting.snbt"
-hash = "ac4139d4ad3eb4e3f6a36a1f5c72568e8f97aa6c5d6fa86317d72df501923067"
+hash = "5a07d86b4b23d41731ce642bf6fefa5abe070dc294b0d73d3e1a802e4f4f42d2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_enderio.snbt"
-hash = "1416bda0ff7987bdd627f3362cb50c0bf3261b4ab7a9d27ab5a0f98a681f5cdc"
+hash = "278846677b0a8cbb5279d7edf3794434bd67ce9c8bba1c5f483d587399e3434b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_evilcraft.snbt"
-hash = "59f0ed40d615cd3d71a3bc26c9b2b1cd465969a3be76d5c7d5e1f15825905961"
+hash = "90f6dcfc0cef3f114edc906a0e9c7cbae56b27f6e9d7eba4eb255b5e86ba730c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_forbidden_arcanus.snbt"
-hash = "6a4d043103382b06d54a623171800f1d4353caffb494de16433e06a8aed3db44"
+hash = "a10c478d1218b555dd52d81bd5ade7ebb46d4433e42c8a373b8db33963c50cf0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_fusion.snbt"
-hash = "3a9117acf3884d27b6bf7735de0a555902c4c87d3d755cb7821aad88b46b2b79"
+hash = "19d084f2e7584bf1b33e4c5dcfc0b51734a990dfcf6fc8d553c4cc3a52913069"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_goety.snbt"
-hash = "7a93068db16953468862bc1259af276aabe523814b1d9c1566b452f03c4bfe0c"
+hash = "9fcb7fa252fd53813a7dce288456b6f2e15fa8e6735efa04b58423300b0ce1f1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_hexalia.snbt"
-hash = "1fc91ec634969169fd49d84090240e82ff707b70c50889486a460857822b7d4d"
+hash = "59f5bcb1d68117eb93c20f8b2083dc5942e048abf897c695dedf352b36bf23ac"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_hexerei.snbt"
-hash = "7baf4415472abaa79e6715d7a98b0dc7262c962114bffce47265dd21ddb1d65b"
+hash = "f0a3d100d3b3e06ec90d954d717328ba9365dc7aca58e80917d85eaa06f04adb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_hnn_transport.snbt"
-hash = "aab2cd05b32ba46c8b16e759236e6555fbccb7529c71f23abc059d467710a023"
+hash = "be5307159fb839b9dc5037b9efe6c3104cf7e6168718b12b9ecfe65daa5ba364"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guide_hybrid_abyssalsovereign.snbt"
+hash = "778cbdc7a56ab4a776370403f9e6b164ce5a09ff4b941f93685e8d982757f389"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guide_hybrid_aegisvanguard.snbt"
+hash = "07f9e343b02516b6b421a385518f941b223d13d98ed39c2164d31c1b890e08c0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_hybrid_arcanearcher.snbt"
-hash = "07cae71a9bc6d6ee9319bad8d2f6ca421323c735ff124ab7173c0f6c5a496dea"
+hash = "78b4e96b05c664c6e2a2e832209941302730f2ba12491cc8a9171bc6e87e54de"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_hybrid_astralnavigator.snbt"
-hash = "cd57ab888d68732ee940700040d3a88f0ac44af3fa8c4024a838640ca022cfe5"
+hash = "4f0a0edaee46ec431e58cba4292495fb692c7b685ca0f60616b53f0c920f03c6"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guide_hybrid_astralthaumaturge.snbt"
+hash = "23ffc4f69f0eef568116685987b2777427e4359cff4127ea22a0e123568f7284"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_hybrid_beastrider.snbt"
-hash = "d05e79691b737f4c345c2cfe010b586bc81b12eaef17460248a6ca961fe7a058"
+hash = "290de51c9e0ec42a7fe054a691b108331e691c9ae6367378c63a7724c22f4c8e"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guide_hybrid_biomachinist.snbt"
+hash = "55d100d03e2fec1c277b5ccb4ea0df7e052cb8d42a1622ab942d08d06da07dbd"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guide_hybrid_bloodbinder.snbt"
+hash = "58adfdf1cfda4f0d2f1a157e34fe7f01601edc891b85573a9b315d808f12989e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_hybrid_bloodengineer.snbt"
-hash = "f7015c7d3a5a3c06b8bf2e926d1f66f8a1a743287dc89c43c10b3c9f9aeeae54"
+hash = "dd6fc06fba8cfcb2d70049fd1ea8c3c8ac48e8888fedcec64fb17dd87a67112e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_hybrid_bloodknight.snbt"
-hash = "7b74f5007578977374be5fae0c1c151bc70cdb2db153ea800e9a6c01e75f6a1d"
+hash = "1a2b92edc9a4cace5c13845f2782c1a91ecec507220fa5ef9222b4cdaa488d28"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guide_hybrid_chronoartificer.snbt"
+hash = "e3a3194929aacc8e9f98f0762d7251f85a8417bb34b19272812a6e987771de82"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guide_hybrid_cursebreaker.snbt"
+hash = "9773bff1c4177781e540fccf1d5e28ed581820e2ef7f8dad53f489c396e1b8ef"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guide_hybrid_dimensionalstalker.snbt"
+hash = "edb63b15ad6a0e185d2c15146d59f84edb87320150839b24063bc9995c8b7a2b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_hybrid_dragonsmith.snbt"
-hash = "fd4a796afafad0db9aa256d31e394e74706b165961ffc6f0b986f99c60360c61"
+hash = "f1183697b0b6d4c06e3bca5db596935ac38db414cbf8918e251567cdb8b053a2"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guide_hybrid_dreadmechanist.snbt"
+hash = "0cb116db1c567ff018b26245e63c731851e2ea43623775d83ec802eb22830a93"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guide_hybrid_frontierfleet.snbt"
+hash = "923588fd48c4f7ae934475989aab181d1aeb940b1b2ecb225f4259fd3f97dd62"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_hybrid_godslayer.snbt"
-hash = "46913b0add52faaa6a1a8640494289872d4b969e87f91a1ae47468bef0b48043"
+hash = "0080150deaf294c908dae2c60304233a3bd46cecb976234d825357bd0274a002"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guide_hybrid_grandartificer.snbt"
+hash = "ac3e73ba8f46b6f96d8d5c3d7bcc1e62e8c5a14b16b84d007e2bde537c2d3ce3"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guide_hybrid_grandmagister.snbt"
+hash = "dfe7becac87128e6bb8e72134cf82fdca90a90dc5377fdc4b3f63e70ac477986"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_hybrid_gravehunter.snbt"
-hash = "463bd22312025ae25df531a49926ff628f4c9f9fed208e2c7548eae3e6e6b294"
+hash = "045456e2979dfd3c9b84a925b778092d975c6c347e8e23b7a1666eaebbf4a463"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/guide_hybrid_hearthwitch.snbt"
-hash = "b18d75e4321d349108545a748c893d453e7a13fafb834b04fa253ef73a3b3523"
+file = "config/ftbquests/quests/chapters/guide_hybrid_hexstalker.snbt"
+hash = "d5518066a24839620780cbd9519f25da5f72afb68009e2b7ecd28aaa1bf53b50"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/guide_hybrid_lichregent.snbt"
-hash = "f65229d495702a210c590a48e0d2ce1a7bcb054d6ac3925b687cab5413e9d315"
+file = "config/ftbquests/quests/chapters/guide_hybrid_ironcommando.snbt"
+hash = "5f0e35c20544da4f24648d48f5c31a1ffc6993cd6cfc1784dafda081d6789a33"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_hybrid_moonseer.snbt"
-hash = "e18850f550c4455e0e111523423498aacc8b70165c6c04b1a8cee2d049d0f3cd"
+hash = "e2ceea8be9ea915f314dd3e16f0073b11aa03729ced107bcff8d2b18f2a3d4da"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_hybrid_plaguewitch.snbt"
-hash = "f61d334e18896ca29c6bb9fea2e05c4ebc66dd906629c21f40df28b3f96c7c80"
+hash = "cbe391d41294e8b270915d84e041f9095f1e69b74d682ee75998e2c97a70ae55"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_hybrid_powertrooper.snbt"
-hash = "be880b64551c01fd64feff0dac3ededf1041db8722e14337e967cfd3d26cb79f"
+hash = "a5838da3fdce8297296fb9c0a171d1f9265e1a2b5c6c4e761de3fa6ae760727b"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/guide_hybrid_railmagnate.snbt"
-hash = "bc854c06ed1ecd71216ab54a2a07aac17fa4883e21fb5ff68a720c84ad23ae90"
+file = "config/ftbquests/quests/chapters/guide_hybrid_radiantpaladin.snbt"
+hash = "385fa8000e4c08b6f78db1073665e277132c769c333560624dc501c0c6e20c54"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guide_hybrid_relictamer.snbt"
+hash = "e791885869902783c2f824efbe4632f2e7c4d9c7bcca43e2ea017132c7d5a918"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guide_hybrid_riftrail.snbt"
+hash = "a4538a0101f4e79825223da0e7c56fc26c15287b2bd67ab600c75ab0832d4acf"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_hybrid_rocketeer.snbt"
-hash = "0ce83f3d1372efcea01748970c6ee14976c39262aa6388b3f20fc02d5f402062"
+hash = "4fd4cd1450d1d1ad685ca2faed0ecdfb4a8aaaed8056601df4be620dfdd5897a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guide_hybrid_runicmainframe.snbt"
+hash = "fc3b5b74139dd1ede651fd9629d6e721f2a5dc2be65b574dd0285865d03100c7"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guide_hybrid_sanguineoverlord.snbt"
+hash = "f0b1038567b5d66ba6755b10377ab68f2dfbd0651227f6794a7d1b827c9271ba"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_hybrid_siegemaster.snbt"
-hash = "c5eadf455d8d5a0019871a1a12dd804a9ac548e4323bdc03eb8d9dcd552b2b66"
+hash = "75ec95d9555ab9700a713d14518a7f8e00f96929086ccf370ab2555a5a8a2a6c"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guide_hybrid_singularityarch.snbt"
+hash = "541f021f13f6a4eb1ff9fc198ff1c67259790b426e2cdbb0e597c9313e766a88"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_hybrid_skyraider.snbt"
-hash = "f45dc1eb29cedbb8c28260f3bbf152b8e4f21276a9a383f7ddd58ef0d8a1c66a"
+hash = "df114b6ed9797d32b920e748664aba7fa078a01e20fb38705f4b95bc54615295"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_hybrid_soulmachinist.snbt"
-hash = "8a4af6c7e8eed1a1f230fe4e18f231c063fa2b3eca4476cca9c7185785fb6751"
+hash = "f62001285577d1071aeb488a9e6838060c42cb4cd43d67f705213502b3a1f701"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guide_hybrid_soulreaver.snbt"
+hash = "8b5e19385901bd74111fcbdf65d870d93f7f1679161abd6370ee8eb798878674"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guide_hybrid_soulskinner.snbt"
+hash = "45fedf9421ce4625ebce883d72750430633769d2c964ef102fa32529d0a8ce57"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_hybrid_spellwright.snbt"
-hash = "c7b6777120c911bb4c790ea39eedcdf4815390927af409ca7cbd1d295f7f350e"
+hash = "3b2c36c88c75125ae995bf082ab05aa31e862492f7444e3c45933b03b5f11ec5"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guide_hybrid_starforged.snbt"
+hash = "d4cd786da1f9abb37ccbc718b167297c3016ebed87274e7d3d7ff960d3c95851"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_hybrid_technomancer.snbt"
-hash = "0e1df070c2fb5e817761b4eb88a17c9ad391f0d3278323acb8c2692736821732"
+hash = "0f121842892fe5c94c9052763bd40a8cdca58eec8f7c289d516f7969f9d05cee"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_hybrid_thaumicwarrior.snbt"
-hash = "19852fbc242d7b6b51f5eb36b269340947480cddbfeb59bc8181a7281df6940d"
+hash = "7e6313bf7bf8d391e39da1625f8d92b2e959c78964a24bfd2392bb6c7b2c450c"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guide_hybrid_tidecaller.snbt"
+hash = "4e17ec71177af7f2461928dcd31b8189188d1589eb2c605d07f5d47de3202e39"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_hybrid_treasurehunter.snbt"
-hash = "d0421bda264e3d2d1e36b3684e23f3f98daabe386627aa5555aff3c6e05834d8"
+hash = "56f5e0704ef6f7887c3a0a78695cce2f62b3042f494039e4c1174feeb0c77671"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guide_hybrid_undyingsovereign.snbt"
+hash = "dff88469da7acd648cb995c559ebdc40335533500c8237417af274da951e51fc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_hybrid_voidpilgrim.snbt"
-hash = "d671a05aacc6f7afc44f2545fc6c099869ddb6236ecf19ca50f9a3047a992495"
+hash = "73983c1a9e45438f40fe76be4c9b632e21b1b65af4a31e7210a885f14de80248"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_hybrid_warlock.snbt"
-hash = "d384a6a312aad5ca9c1e10321e7ab1c5e197371f4fccbbe1fe06631549714910"
+hash = "cdafff6d916afc85d75feefb4cd3187c2046d1eb6c3d9f39bff3de0decbed02b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guide_hybrid_warmaster.snbt"
+hash = "260cc763991b8d58a8f01b393cd5e55d0a45d9b8791e085e80361e745de3b0ed"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guide_hybrid_wildwarden.snbt"
+hash = "6d07d9fe938084644372596b709547adc79c737ddaccb03ee60a22eade05186b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guide_hybrid_worldshaper.snbt"
+hash = "c8e328a163ff33c2a8a51230c94edd33f18aeb211d08395ed0c574054961a853"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guide_hybrid_wyrmbinder.snbt"
+hash = "f9e42f67c88b2131047145c6f44b39044e430ea41289c2ee81b4deb4365022b0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_iceandfire.snbt"
-hash = "6d38b749fe262c0b8b6852798e93b3808b27ce54c32ac005f7f2b6d677b07296"
+hash = "e4a081832dcbfa33d51d65abb79f48f67b3ca59e3696b655b24cc55674141d7c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_immersive_engineering.snbt"
-hash = "2c0209767d38f2d20b2e508c051e162ef7440e8d9c7459b46eeee64c756bead4"
+hash = "4490227adfa957f2847c88f95675e4b18ebe4c500bc6b1d6b538392ab1c739c7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_irons_spellbooks.snbt"
-hash = "7f248d24be7a7a7ad42ef5bfaa8c7dd8af3b30a401f5b5d11d6f7eadee806938"
+hash = "1ee4d7243f533ebd1da154e6e6177385fc7fab3d8aa2df29fe2f28eb024e6c65"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_kitchen.snbt"
-hash = "ec75fc81b67f6a08f1c9ece0526829156480604bc38b4ef4f1101685402f6439"
+hash = "3a61ec43ea6f407718341b453bb5a6a2f53f6d8ce2294725211f17b5ef0a2295"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_main_archmage.snbt"
-hash = "13f74849a816db8cfb19422883c29daacd57e01eb576b4623d80da26d95ad6a9"
+hash = "96f995db92908aa2296d7c2a45a9246d2ac3006d6bbd3215ac7e8af42ac9f2a3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_main_engineer.snbt"
-hash = "4c774813ad7a001848e916d32226c6d44bebedb3b006ef96b4f0d6832101dd0a"
+hash = "3461dda476353aede3d30e0d9ff0c549b3c3e94c4de84bfe74992d327cf13cc5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_main_occultist.snbt"
-hash = "9d11503e2663150ac348d2f972f90e9477ea4c9789cf746cedf212b841a12e9c"
+hash = "ac6f8d0c3b6bf36b8be43dd766fd45f608dd390726dcd820355349aecbdd5f32"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/guide_main_voyager.snbt"
-hash = "0662ee192de1e2d84d9c73016eec79a02307891d61ce10a77b3273954ee5bc3a"
+file = "config/ftbquests/quests/chapters/guide_main_primordial.snbt"
+hash = "d2bcc35082664d4124a6f3ffdaf27b639ae83c21cefd5e40a685a23000807690"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_main_warrior.snbt"
-hash = "ed27a624b7168463bde29f2c991e8d178e11e4bc1249b10ac55cf2e78746cc16"
+hash = "9c9ff60a57bdea7975f4ba479fbc4a393d8ee5a5e5be4b49e2bcc2fae0fd0a98"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_malum.snbt"
-hash = "6d3623a60ce49e54b9414d911bce0a837bbe0b3ac1358c75470ea60a5c24e175"
+hash = "73504a2c175d18ab68d51a03c317cbfd5c3e0cf3db39e34d3292f31a716fd2e7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_mekanism_atomic.snbt"
-hash = "d071b77e33c802310b300605dd4788a358f3f014fd3111113b55e8118a347cb9"
+hash = "dc3807258a46ecdf7d163f7d5bd1b068c3b641ed518ce94020fac08ebceb8d4e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_minecolonies_frontier.snbt"
-hash = "2bb47b754d3297d05fdb69b6d8f2a8d69286f56718fd1348d2fb8ee7ca71214a"
+hash = "ed297408ecea2a7e70e03d4225caaf8580ada4ecfdb6e79aaaa1de0790534769"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_neovitae_sanguine.snbt"
-hash = "60972884890e890d413b46eadfbabeb005ca007cd6ccd9792bbda88069d966d7"
+hash = "d31efe9f9aa6accb66762513947340e9d346e2e7ffc44f0a81e514b2d155faaa"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_occultism.snbt"
-hash = "289f22932beb011bbbfc714d3ebc3dc334e442b9ed25855c287a2b6ee427a0f9"
+hash = "269076ddf5594c6ed868bd019671a31c602a0352e2b1afc6fb3d5983d8923084"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_oritech.snbt"
-hash = "c2f74786a1a23fb2a3ee7ad51bdc40ed81b3b820cebb1b5309870f41262b3ae7"
+hash = "6e45db60c0fe9e406cf9442f64e00095732d70c330fda6f40e83b6afd6fadc7b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_path_crossroads.snbt"
-hash = "90f9c13cf129355ae35e0c8270a0a5b1bc79b6f6a4d6ca9d35dcea192a0fa66d"
+hash = "24015e3ad07eec9c2cab88a5418f2506d0aee09838c4deca5eeb2674102e92f8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_pneumaticcraft.snbt"
-hash = "f8556cf8be034c37282132d6caea966c9fb54f2301b6e348b929c3eeb85dd138"
+hash = "04ae9b2251c16ada84afb3e40ae86e105db9f88fa676a663d44caebb1ae4ca12"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_powah.snbt"
-hash = "73c902779ebffa6add9bef2b735f233d1d73cc551e56874aa826eb01cf5fc274"
+hash = "c6d0d32f4bc636fdd9bfc22a48916227514b58f1c155141e545b18f112865473"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_realms_t2.snbt"
-hash = "9ca41f650f3eeb0bb30510d7fad069486cc9897379f306b4e5a815df7243f8f1"
+hash = "1b7e28b148764dc05c47431fe95ba3ae5ad5435b730c0c34f906b8508fededdf"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_realms_t3.snbt"
-hash = "bbb1e393e3702d37fbf28fa0f52504bee53432468a4f9d329dca26e42eab613a"
+hash = "9254eb3d31da85917b090dafad4f91ece7ac1f7412f75d6ec4c5606268a116c9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_realms_t4.snbt"
-hash = "16af110bdaed6ea0855ea4fc788a291fc6c85288a55bbcf84233e7a42a5f6969"
+hash = "c30c2aa010228974eae6053cd366bba9fa688ab22dc4846d3e239d839806b3ee"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_relics.snbt"
-hash = "1a1c06a27a452e8bcc2ec7200d5ee956c0a90b04e736050c7c7b9acabf2322e5"
+hash = "6634b4fbb115d35b01cd65fe0ed6b4dc17b4894f672294d238efcda101010402"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_rpg_adventure.snbt"
-hash = "9a1a77e747bc046f9bfe1635cf3cffb49fe5a33394d506af28fed67c7001065a"
+hash = "8d04883f8cacbee72778e6f879ddec2d4bee09cfad5d11919047af489e78348e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_silent_gear_forging.snbt"
-hash = "73db5071becefc6a9ba20aad70052bc2cbc86ab80cde4e0b55189119d9cae29b"
+hash = "485e2faee70a722776a334c94584bb895cef3d011853a450273759a41122f7e2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_steam_n_rails.snbt"
-hash = "6ca92fd10818d47583480c6f44b996e48620d8df0311c9edbae62ce7cf2b6964"
+hash = "cb86127a775bdf4f1c261df3060a751534e9041ec592da2d66cbfc6a9c6cc100"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_stellaris.snbt"
-hash = "3050d1e2bceb3b27fd70fe9a356af42ab3cc54db3be408309a45c9f5fd227469"
+hash = "6fcf5ec53672a559cbd8ce52ede1332878d027b99d228dda79a1bb57b4835b28"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_thaumaturge.snbt"
-hash = "2e3622df69b54cafe8336d12415301d0329b41ffdf8135bc143c54d3e3b5f839"
+hash = "eafac41e16baf689b9388d0f6a6b67cb57251b5c1a846bfc7efb20a5f0531615"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_tombstone_necromancy.snbt"
-hash = "b759a12424a53d6e364e465b5de346c696d6c822123909e173a59291fcb44b8b"
+hash = "dceeab4a5c5bc2a2e2cd816c2143eeffd78a68737ba65169064fe073e5d10165"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_vampirism.snbt"
-hash = "0952f406ed5963dc5e63d9e7e50b234366e8fa452efc7170ca1b5db47b47bb9e"
+hash = "304bbbc4d9883f1d2117feae5c96540914f65c6654571d188db4d150558f8289"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_werewolves.snbt"
-hash = "57aa8af66ea43b7ec15a006e470e5030bc37e84ab86ef9f8430cb9c6107688ed"
+hash = "504277b0898384c625e911609956a041f1719e879242432541c90ca2e43675d1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_wild_hunts.snbt"
-hash = "93ee49f1977163bfb33b834be0eaf541d6a61772ca2245cd407e5864ee89ff6e"
+hash = "da60f1b3684a5fcf0d618875cb95205d5d4566292df8ef39f604311c507d953d"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -482,7 +606,11 @@ hash = "168e94a18516f450af8b6a946585858ee76388ad3adde14274a12b272db869ab"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "1f1a3852275cd464d031cb763bac16a9e80d32105301b55cd86f9dc5fda3ac52"
+hash = "35d422f9c999f011601ac3a8b78df5db92a9a13111f125689b2e13dd016bf77d"
+
+[[files]]
+file = "config/goety/goety.toml"
+hash = "0356fd5ed68015edc2c6aa085f3c058bd3429323f8ce52f19b6db49d221fb0bc"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -491,6 +619,10 @@ hash = "0f338c822ebc6cad040079c0959987c141e8847b73cb6f75b4c2e8044c8e7be0"
 [[files]]
 file = "config/iceandfire/iaf-common.json"
 hash = "e7715d187f2b73f9d03ef3cc6e2fd66a374029b54ad0dd77a55681c37c4c1c59"
+
+[[files]]
+file = "config/immersive_aircraft.json"
+hash = "e6b68cf800d59347f47e6da10901517db033ad3c60b07a9b94eeff023a3127de"
 
 [[files]]
 file = "config/iris.properties"
@@ -1881,6 +2013,10 @@ file = "config/persistent_mining.json5"
 hash = "ddef0dfb6718f1466885690db787b425c1ed81d9bb05e2861389d07ef1ddbf22"
 
 [[files]]
+file = "config/pneumaticcraft-common.toml"
+hash = "e829e081f36cbdb8813bd895108da18f3179c47627c796b1d03c9118b01eec22"
+
+[[files]]
 file = "config/powah.json5"
 hash = "ccc0d22d0d84452114ad1135cbffa97ae6306a9c10987d515f832266071ae252"
 
@@ -1905,12 +2041,24 @@ file = "config/sodium-options.json"
 hash = "787b911d6cdb63376f508e9a86ecc00dfe3ff0781ccda212ca22493d158ac4c3"
 
 [[files]]
+file = "config/sodiumdynamiclights-client.toml"
+hash = "5cd2be8777d262c584d72a9f59703ed6dbbbc748c20f9aecd38d63394c369140"
+
+[[files]]
 file = "config/sound_physics_remastered/soundphysics.properties"
 hash = "02e0b4e8d12ca2b0e1f12779948e302b48d5d4c4c98f55ce3da07851d1744fea"
 
 [[files]]
 file = "config/sparsestructures.json5"
 hash = "38efacf697f5d607fd469a015e123e0ad7e60cc699bd84f8cd341e55c97542d2"
+
+[[files]]
+file = "config/stellaris-config.json"
+hash = "e72003019bd1486a5422139f9237da1d7b90f835214015b21b6e2c44faffc4e8"
+
+[[files]]
+file = "config/subtle_effects/environment.toml"
+hash = "9bfe986125ff4d438ee8a0eab1b50c39c00f1e171dbb9a8123b02e4a9e8a5b03"
 
 [[files]]
 file = "config/tombstone-client.toml"
@@ -1921,12 +2069,24 @@ file = "config/tombstone-common.toml"
 hash = "dcc89b0a8e4fffbf9f5a74a3a9a5782ad5c444cb9da93af7d2187e3a9fecbdbc"
 
 [[files]]
+file = "config/treechop-common.toml"
+hash = "623e2f17a7892b5457d59618093b6f8c734d1e2fcd78d28b5f514cefc7736a69"
+
+[[files]]
 file = "config/twilightforest-common.toml"
 hash = "79df1e9730257c4e805c23ede280510a939ffd8ac2a9802617b41866caa227ef"
 
 [[files]]
 file = "config/vampirism-common.toml"
 hash = "ad0faeb216f0c7b68184d81d8a970ae8c818f692ba803ad21c71af679640ec16"
+
+[[files]]
+file = "config/villagertradingplus/villagertradingplus-1.0-config.json5"
+hash = "46f42986ab66f76909d9a936d63f4238a2f69ea02c159b7066366ff832937394"
+
+[[files]]
+file = "config/waystones-common.toml"
+hash = "8dfa3f6a789d52008f80080070a033fd1ec76f562a61d1d5c8406bb2fe7d9260"
 
 [[files]]
 file = "config/xaero/lib/common.cfg"
@@ -2793,40 +2953,96 @@ file = "kubejs/assets/vyx/textures/gui/bossbar/boss_withered_abomination.png"
 hash = "752306ed784af904316293b59c3dc39cbdf139bffbeb7e1aed80ed671b410174"
 
 [[files]]
+file = "kubejs/assets/vyx/textures/item/crest_abyssalsovereign.png"
+hash = "ae8b2fdfdcf3a550c0a340311062fc1853a3c5b7b4e466cc53c2dc42d6a5fa06"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/crest_aegisvanguard.png"
+hash = "eeef0dd8bf113661f219b44b610b6067f3c46e3b741c3539d65d6e9b9cca7d87"
+
+[[files]]
 file = "kubejs/assets/vyx/textures/item/crest_arcanearcher.png"
-hash = "fb040b36f905ccb9f705de1f3e7977d847b6025f6348e23432e0888c9ec4c9f0"
+hash = "eb6773fbd0631badcce6061c564c68330ea0b76756f0bbb14a98b04fbda95924"
 
 [[files]]
 file = "kubejs/assets/vyx/textures/item/crest_astralnavigator.png"
-hash = "8a04bc09fbce3215ad4b4a781dfda77308405d0548c7ea9a5bf605d194f9a8cb"
+hash = "8a3a06ed707eab26c6af1a588c6be803748b420a21e71812e09611b65b6100b5"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/crest_astralthaumaturge.png"
+hash = "24f2a858118cffd3b0841e36bcf101c23f390b1cec1b5395e047d0c0a4c7c300"
 
 [[files]]
 file = "kubejs/assets/vyx/textures/item/crest_beastrider.png"
-hash = "1e6c1c366c69966deff9aa6161429a434e0f0f2e85ce700f29b2b88dde9f0662"
+hash = "52272024149f237b75b45c9ff473a82480031025bd83076bf3b8bab7aa173ca8"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/crest_biomachinist.png"
+hash = "83ba2672257f44f429d8fa176484a1b6ce74ef8bbb0322da51d5217feda621de"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/crest_bloodbinder.png"
+hash = "1dc6bea6885085d96bd546443a8ac213a4c7f4e9ccb85c4e9cc34a359b314e0d"
 
 [[files]]
 file = "kubejs/assets/vyx/textures/item/crest_bloodengineer.png"
-hash = "c6127e2f6e8a6276f905d4dcd16143468e0a0ef3cd52b3f0b267a8ccc51ab49a"
+hash = "2e464e3e8d36d14f51ccdbaf85642d42dc15f8285ee9c15f8243b9b93d1e9596"
 
 [[files]]
 file = "kubejs/assets/vyx/textures/item/crest_bloodknight.png"
-hash = "1a3c7be4e16296b24a457d19f80d628faaf145827d8b9fa4dba717c712b2a9df"
+hash = "80691394c4c2f1dfdf28944a544272489f61f13dfc0820d0ddb3397fadb3c783"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/crest_chronoartificer.png"
+hash = "628b11f8e55d2b7ecbec3b06a15d866f99e15bb73ae9d536371eb2c83cf9c270"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/crest_cursebreaker.png"
+hash = "07a9909d71b25b999f683fa7a881a0278c52a1cc15848fb05e7f82ba22f94611"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/crest_dimensionalstalker.png"
+hash = "5306f84713343c6eb5a5cd2cace6a7a50917311546ca0e55a70cd20ddf6abf04"
 
 [[files]]
 file = "kubejs/assets/vyx/textures/item/crest_dragonsmith.png"
-hash = "e61e27d89f1320a9583d0e7bde5f58aad2946f0136a8372088f8e92aa280cad3"
+hash = "64d1b21548b6505a5e467e24f3dffb84381efab78d5cdc10ae91f6dcf34101f6"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/crest_dreadmechanist.png"
+hash = "10c3418afaf304b6ac82492e97348459e27312ae0731711de2fabef8ba96702e"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/crest_frontierfleet.png"
+hash = "570186754a3ebd89431d133b1cd71ab78a52511a7214bf9ec2eaacfcf3a9043f"
 
 [[files]]
 file = "kubejs/assets/vyx/textures/item/crest_godslayer.png"
-hash = "9baec8eb4a0514943f61fbad89864b6dc3f53822b606cb1a3b151a0a7e05017a"
+hash = "c0fb7720d483a2121352e05e43c0764ed79510e8e51a107d112cbbe2c374d6b8"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/crest_grandartificer.png"
+hash = "5fa2bf8ab9735c78010952258b90bdcdc1984ab150b16fb17ec466dc8a403e00"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/crest_grandmagister.png"
+hash = "c80d23b00a34ba7ae0b15cbe5993284cbd98c86b1f31ad416c531358005f707d"
 
 [[files]]
 file = "kubejs/assets/vyx/textures/item/crest_gravehunter.png"
-hash = "07d97d679f0f0b46d4c3a9624ba672cc71d309c18c38ca6cebd46b898252e15b"
+hash = "18e1ea50ab975f3e6d07e2033668336e3cf4a84f7c39724ae1872e3e334507c6"
 
 [[files]]
 file = "kubejs/assets/vyx/textures/item/crest_hearthwitch.png"
 hash = "9946756cd5a6c4b6615a75f703243f9eac10e4798f2c709f29176e5d318e0593"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/crest_hexstalker.png"
+hash = "c38b9a1b1daa7dfec83ee3360635117bc274c883301a246c9458ce77e28dd7da"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/crest_ironcommando.png"
+hash = "b1471451891c353b761641bdf048728ce6794bf5e3a86ca1d7e513dcb12b29a2"
 
 [[files]]
 file = "kubejs/assets/vyx/textures/item/crest_lichregent.png"
@@ -2834,59 +3050,119 @@ hash = "46ebe015ed39f9cc2bab9664b4c763f825965efc76b79d8c6eeef61e504952b3"
 
 [[files]]
 file = "kubejs/assets/vyx/textures/item/crest_moonseer.png"
-hash = "6df11f3499d8e6939ee19f9001ca96dc32f4663524bce708a26003d5fc3aacdb"
+hash = "dfb9754efbc0a1c94fe787270560be18b22f5ebb94883179bd7cc8c3b2eb06b1"
 
 [[files]]
 file = "kubejs/assets/vyx/textures/item/crest_plaguewitch.png"
-hash = "273b7148b1ae996ed187abfa028e43137e17329b87dafde893ed2e1397473f44"
+hash = "23ca38d7dd7221a23cbaef3ffb999daa021611f5230d36b9a300623b38062c54"
 
 [[files]]
 file = "kubejs/assets/vyx/textures/item/crest_powertrooper.png"
-hash = "9a7142cd1cdc0b026c7b11f334f71443e91ceb6bc059b85e4c26f67e76a24c2a"
+hash = "fe25a68b7848c227ce9b7b7999490b3ec0770bd7d48de00eef5fedafc826d307"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/crest_radiantpaladin.png"
+hash = "83bbdfa5e418c6aa9210057ee828d66d9fbf40d3f08dd811fc52580bb1c7bda2"
 
 [[files]]
 file = "kubejs/assets/vyx/textures/item/crest_railmagnate.png"
 hash = "363f6d5c8869b21be44f3305103ea8b5984170b743f181b2846e814aca2f6fb7"
 
 [[files]]
+file = "kubejs/assets/vyx/textures/item/crest_relictamer.png"
+hash = "96cadc5e09f2809cda8756ba58fe844e5ecb01e16004624706404c1b1559ce36"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/crest_riftrail.png"
+hash = "c6a5eda17442f6ed2feb84d08f8e9cc6fc7340e9ec101139612819b24031216d"
+
+[[files]]
 file = "kubejs/assets/vyx/textures/item/crest_rocketeer.png"
-hash = "56d9d3fbce702816df3499bb909a95254750009ca69210655e192295d43d2ee0"
+hash = "d341802a44c67e174eb1002d974150cbe0baf52be88d4826aba5bbf60067beec"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/crest_runicmainframe.png"
+hash = "6bcd9bda60068a76d5f8f1a1b11c922492294c26c738f95a5bc808def5d6b8e1"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/crest_sanguineoverlord.png"
+hash = "aab9d0d99b08c62121245abbefd50603e15949f35496a1d8207f0681b384c849"
 
 [[files]]
 file = "kubejs/assets/vyx/textures/item/crest_siegemaster.png"
-hash = "ca89d869e962bfd1c1c34395ea2a60b101949017eeaa5caf64b76035148e2ff9"
+hash = "5866f53f7d41eac9a68167d238ad0423ebabec8bd7307d56c922fcb265738006"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/crest_singularityarch.png"
+hash = "4b13d430db1a88571b7b4775e0b474c6d0c80bdb31ee06a0e269f68dfd9a5575"
 
 [[files]]
 file = "kubejs/assets/vyx/textures/item/crest_skyraider.png"
-hash = "1ff7494963b07e23517f2db1fc4696875dc4896b00d898ce0ad44ede3701864e"
+hash = "bf42fa96d27406215256c2f6912c62d14bf94ae1941e5af2a721c5147f4d9bf2"
 
 [[files]]
 file = "kubejs/assets/vyx/textures/item/crest_soulmachinist.png"
-hash = "d9c8aa6069ba5fe66d1cef44a2e269dfb28ef7ce797f9afee403b9da2e8b5f68"
+hash = "ebdbb5206a20e013a43c2d3c089b215321b59a0dc4e1983d86b38f5df97df399"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/crest_soulreaver.png"
+hash = "3271ab6dc361f4c4a81aebdb232cf7b02506479b1fd39ca752b514bc7709a3f4"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/crest_soulskinner.png"
+hash = "38fa40be4db89d830569c4d75f2539a2f5b3ec09c8ac21899d6113734fe80e1d"
 
 [[files]]
 file = "kubejs/assets/vyx/textures/item/crest_spellwright.png"
-hash = "28315e1b61ad14b8239317a0f6b19b053d1ed17afc8fe7d31755e58c5695ff72"
+hash = "f3e99ce4118da3392c27f7b2dc24731e2b2e293e724bea3bcf3fe460952a4edb"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/crest_starforged.png"
+hash = "5a579a65778af96dd7f3f440c7ae29ff42822d3d69c9fa5fa75abb5adbe48609"
 
 [[files]]
 file = "kubejs/assets/vyx/textures/item/crest_technomancer.png"
-hash = "21bfb4624c59eaa9e25996df496284d9ce2d035288b8a43d26040b2e939c4ca5"
+hash = "53e164e4c73fde6044c2e0697c1efd7c30a4af289217f248ecdb816d789d0921"
 
 [[files]]
 file = "kubejs/assets/vyx/textures/item/crest_thaumicwarrior.png"
-hash = "83571c4f89f147cc91a6e543c11ce75c561e26dbb804295cc06a1e1d3be80bf4"
+hash = "5c9a3b1c341de9116ebc57b06e9309f264df56e36823c71698eb04844cd852eb"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/crest_tidecaller.png"
+hash = "51ad0a7723de846e3d599877303f944eeab77a72e433dfcb92ab18a76eecee94"
 
 [[files]]
 file = "kubejs/assets/vyx/textures/item/crest_treasurehunter.png"
-hash = "1b12eb334d84afcad57ea10922943e040dc918d0c185d37fa62640cc8f8ba1aa"
+hash = "a132d537efe7d87890ab292d771a75ab8ed8d5eb472051e73e50a3f158be231b"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/crest_undyingsovereign.png"
+hash = "2c1084fde62e3b9af50522a1eb14f8fb6571754bc3728726dcdf41fe5fecc80b"
 
 [[files]]
 file = "kubejs/assets/vyx/textures/item/crest_voidpilgrim.png"
-hash = "00d829c15d127e2fa6bac40946ae13efc3aa297f7191a8074d8521f94caf7447"
+hash = "36292856d366021cec62d5624b01706053ab92cd404cfb276118cad528d642c1"
 
 [[files]]
 file = "kubejs/assets/vyx/textures/item/crest_warlock.png"
-hash = "f2a661310574f27236d3adf7c13c79a814a34e8951b7c01861618eb0935e9534"
+hash = "fc9e85154b7acdc1b412af59371d9c1b6425abfff8415abcecf2d2573535b966"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/crest_warmaster.png"
+hash = "9b5ae6ff42cb2f18ae0b4153c012e76d0f24d2e8ecc12f739a21dcb7ea1f2122"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/crest_wildwarden.png"
+hash = "fb8c2d487d3bbcea4dfa0f42cc580d4cd7f1b233de955410b94a176e22504b43"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/crest_worldshaper.png"
+hash = "422b8e3e32a13f53c9a0bbbf34adbae3142b98c0d4a23a7720273e7f1e72420a"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/crest_wyrmbinder.png"
+hash = "c1e53856573a1df447c209e5353678798092064284e0e52bbed5e6f93eaf13ff"
 
 [[files]]
 file = "kubejs/assets/vyx/textures/item/emblem_archmage.png"
@@ -2903,6 +3179,10 @@ hash = "3f375e1a4d2ff7ceed8510a56aeed44ce0f83be1df06ab689a2369cf6a44efa8"
 [[files]]
 file = "kubejs/assets/vyx/textures/item/emblem_battlemage.png"
 hash = "c69c3f6b856c14f78c59bda4602f8b29dfccf16fbd972c6ab78d64ce3355ef85"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/emblem_beasttamer.png"
+hash = "b69717ee3ef07feef39a5201baf30446c4e6de793187981a4d26f5b7cfd4c39e"
 
 [[files]]
 file = "kubejs/assets/vyx/textures/item/emblem_bladeforged.png"
@@ -2926,11 +3206,15 @@ hash = "e2daf6d17e7e678e37ed8000d74a8da9bb8c2e4f62ea816dd88412f87e662172"
 
 [[files]]
 file = "kubejs/assets/vyx/textures/item/emblem_divine.png"
-hash = "d596216c276d3b382c32bd0b866cf866f6bc90c59bcca584b5f9916ca9b7bf78"
+hash = "29ba8199506c006b2a61c267cc44e0dd464812c8fe0496cd0aa5ae441d1cbf3f"
 
 [[files]]
 file = "kubejs/assets/vyx/textures/item/emblem_dragonlord.png"
-hash = "efb6f90a21834b3cd003f585dc8694b4133e5442594b977f22d19ca9f456b9be"
+hash = "3990a80121bb06fe0dbed1f5df5fcd1337866dbe7481a9d33c79a1fa0686176f"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/emblem_druid.png"
+hash = "11261cbb76f6afb5ec180145d6d1c0d524d94450c26c62dcb1e81d9c56c09005"
 
 [[files]]
 file = "kubejs/assets/vyx/textures/item/emblem_enchanter.png"
@@ -2949,6 +3233,10 @@ file = "kubejs/assets/vyx/textures/item/emblem_industrialist.png"
 hash = "dfa190aff84aa11e67f9ee5637847bab756dc555ca2980fe54ef0e68b62698ca"
 
 [[files]]
+file = "kubejs/assets/vyx/textures/item/emblem_mariner.png"
+hash = "c4c1289ff44735a873b64b872bdf15d2ba9e690c8ad1fd227d988c8829909cf3"
+
+[[files]]
 file = "kubejs/assets/vyx/textures/item/emblem_necromancer.png"
 hash = "0e75427c7f4cfe5eee0f29a0c1aba4248f42be7cc399dd3eda020eca1ba5382c"
 
@@ -2965,6 +3253,10 @@ file = "kubejs/assets/vyx/textures/item/emblem_pressure.png"
 hash = "dab74984686aa03efa70fda11382fc20c6d3a0d59b887c8256a2f7b53530d9f0"
 
 [[files]]
+file = "kubejs/assets/vyx/textures/item/emblem_primordial.png"
+hash = "4c500e650f4e1608f71825ebdaeeaca20aef385ce09577a3edc2543bc4a84748"
+
+[[files]]
 file = "kubejs/assets/vyx/textures/item/emblem_railbaron.png"
 hash = "5aa699755ce67f22ffcc8d33e095538b3f48d4663237f39fa9af8eb41774747a"
 
@@ -2974,7 +3266,7 @@ hash = "674e7de7f17f83fb34fb3b6e2d018871fd43b2902dd21df29ce3d7465d1b8255"
 
 [[files]]
 file = "kubejs/assets/vyx/textures/item/emblem_realmwalker.png"
-hash = "1701cf5e99a120150045e6cc0188f7819dd2c3619c7e3b831c9d8ba23c2bad1f"
+hash = "a778e04addea39c41eeea6fbcdf2ec6122b700f10c9d1d80bd95c8491bfd14ea"
 
 [[files]]
 file = "kubejs/assets/vyx/textures/item/emblem_reaper.png"
@@ -2985,8 +3277,12 @@ file = "kubejs/assets/vyx/textures/item/emblem_relichunter.png"
 hash = "be4a92f09c53f83d75805c5690667ed8c0059b492f6a1692deb93fac6001964d"
 
 [[files]]
+file = "kubejs/assets/vyx/textures/item/emblem_riftarcanist.png"
+hash = "6b66869dffc157ff47c893cc230852a3ea3b151f4fe22a3b2ffc819bdfb95bd9"
+
+[[files]]
 file = "kubejs/assets/vyx/textures/item/emblem_skycaptain.png"
-hash = "f3b12de734b7ad818296690ba3f8d9d6218c26bee658f784682124b84e074465"
+hash = "42597912e3cb498639c4e4e2085e19216504413901cc172138fbd8c1279eb6eb"
 
 [[files]]
 file = "kubejs/assets/vyx/textures/item/emblem_slayer.png"
@@ -3022,11 +3318,11 @@ hash = "f022d61d684e4448a994accd23b8ecb7f16a53536f57fffc691c8e7be0b00bf8"
 
 [[files]]
 file = "kubejs/assets/vyx/textures/item/emblem_werewolf.png"
-hash = "bcd801114988604963fa28fc847f97fb7ffc773ee8db9fb2496ecdfb0547ced8"
+hash = "f8f3f15527cd98391a7ade49bb2572e12ae415fbd3b33890bebf096401345609"
 
 [[files]]
 file = "kubejs/assets/vyx/textures/item/emblem_witch.png"
-hash = "ebd9cab793a7ff3f5db994a8d8873e533f9a502c94da24f48f4e4acfcfcdf7f4"
+hash = "f3d32d21c4561f5e710be1eb31053a974c58441a911a7fbed1516b3de4741a74"
 
 [[files]]
 file = "kubejs/assets/vyx/textures/item/keystone_ballistic.png"
@@ -3075,6 +3371,26 @@ hash = "36b51ee37665ab40ca67c455f16fcc876dbb8711dfd02fe5c286b3c9075225a4"
 [[files]]
 file = "kubejs/assets/vyx/textures/item/keystone_thaumic.png"
 hash = "e5f235e2e4ef84d3aa4af7fd0535aef7fc786e5698127a94c49a9021c0d5fefc"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/paragon_archmage.png"
+hash = "c4f44f18db9b695e06ba85a1c6a693120e1c46cf964dc99564378e7ceb4882ab"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/paragon_engineer.png"
+hash = "564d99a2ecaafe7457836151eba6454b1949825264c5935b89ed50ce809cca06"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/paragon_occultist.png"
+hash = "e327c134d32003a4329cecebf2388656ca498764600131b3f412e7bbdaaa4a4b"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/paragon_primordial.png"
+hash = "9135aef92aae3c048c87844674631a0e8931b28ea303b564b5d02b513c96cb29"
+
+[[files]]
+file = "kubejs/assets/vyx/textures/item/paragon_warrior.png"
+hash = "b2b4832f3dff2023c7a03ab0061db9b4fb6961c0064073064ca6a4e0ab5e21d8"
 
 [[files]]
 file = "kubejs/assets/vyx/textures/item/remembrance_briar_king.png"
@@ -3861,6 +4177,10 @@ file = "kubejs/server_scripts/vyx_addon_fixes.js"
 hash = "133d027a09991149d1368f566fbe553b1d8cb33f8962bd6e397fa219cea02bf1"
 
 [[files]]
+file = "kubejs/server_scripts/vyx_apex_recipes.js"
+hash = "de5846822891c8eb46f54b4117bf599ff3957c986499aca7ed60c261e75b342c"
+
+[[files]]
 file = "kubejs/server_scripts/vyx_ascendant_recipes.js"
 hash = "1179d81b8c71036f0e0e09c19135e3ed607aaa95a8048bacb06e48b7d50903db"
 
@@ -3898,11 +4218,11 @@ hash = "f54e5ae8e32dd68fa9ff4acf488b566ad1e22d3b254c993faefdae31bf79e5e9"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_crest_recipes.js"
-hash = "10e3eed27a53cd7f0b05716ca1c8d8cbe31e3a570668097f5f589eaa89bbe130"
+hash = "05c4aad07500d8c4f78b2b1c20557e8e3af5e0dcbf585cbf4ad5dc5ef85b82bb"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_crests.js"
-hash = "5ad45654bc2d5dbb4616fcdc5e24371c3d2f8eeb3ae516fe715a4d7566944a75"
+hash = "7fa495d3b9e43d5677f4c86e34d7bfe77f6e665d27296d50e818c1b9eead9033"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_damage_unification.js"
@@ -3946,7 +4266,7 @@ hash = "2ed4c4a28c229f52ea7a148ed86b6c0a734352967323a582e06e7ad837a18417"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_mob_targeting.js"
-hash = "07bdacd2ca1268827010902a0e46f1aee7d60f67a44555af39a461711685fa75"
+hash = "f092fa1b641aa5287ab92d33d7941e3eb403c7822ae22617c1dd47ad40c00427"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_new_integrations.js"
@@ -3965,8 +4285,8 @@ file = "kubejs/server_scripts/vyx_path_links_occultist.js"
 hash = "88b28668a89a5a837adc3980c53c7a3cd3ca5a28a43be331e9d546fad84e748f"
 
 [[files]]
-file = "kubejs/server_scripts/vyx_path_links_voyager.js"
-hash = "2c14000597c2f35adff62579e820c2e76e5c7658f41a7208753c98fbfaeb9728"
+file = "kubejs/server_scripts/vyx_path_links_primordial.js"
+hash = "15a2f7fb03d5cd19630e73a409894bd28859eda2f5508a7aedf70aa7e6867b5e"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_path_links_warrior.js"
@@ -3986,7 +4306,7 @@ hash = "036b2b24c1a75bcf64e88a925354244c4821d103e8cede3696407699e387c6f8"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_resonance.js"
-hash = "1ec875d57f0afcb3acc5be92e1ccfdd14ae7483b9b4fa37e32a035c88cb87031"
+hash = "d87483c6d9edbcd394bf753d64b0d5d23e2febc6a5564edcfd41a936a114fcbf"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_starter_chest.js"
@@ -4034,7 +4354,7 @@ hash = "b5f8ff40d4e1ceea206a67ee26b6f08b0e4e574114abf42bf4f4634b2f1e9e67"
 
 [[files]]
 file = "kubejs/startup_scripts/vyx_crests.js"
-hash = "89673ce92859aec64976677f5b50e9697856033693368b8ff7d37191a3a7936e"
+hash = "fc4d0abb42feb3df32fddc567f02661faa58438cd99a8f7add88b80797b91b71"
 
 [[files]]
 file = "kubejs/startup_scripts/vyx_items.js"
@@ -4042,7 +4362,7 @@ hash = "6d9ec0be1e9685b292e3adafe9a1cd14405f37e876c9b5d0687e4d9e3be065df"
 
 [[files]]
 file = "kubejs/startup_scripts/vyx_path_items.js"
-hash = "d3299f45cbc2468b56ee25850d8b08c22e015e566fd1b1b7210f355c631219bd"
+hash = "d90df8fa4580d5215b2a6e47c0ec6b91a095a4fae65fd14752b76b03d0dbaed0"
 
 [[files]]
 file = "kubejs/startup_scripts/vyx_resonance_data.js"

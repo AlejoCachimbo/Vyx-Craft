@@ -273,15 +273,35 @@ function vyxResDealMagicDamage(target, attacker, amount) {
   }
 }
 
-// The attuned Crest makes reactions with its favored school stronger.
+// The attuned Slot 2 buff (Apex Crest or Specialization Emblem) makes reactions with its favored school stronger.
 function vyxResCrestMult(player, schoolA, schoolB) {
   try {
-    var slug = player.persistentData ? String(player.persistentData.getString('vyx_crest') || '') : ''
-    var crest = slug ? (global.VYX_CRESTS || {})[slug] : null
-    if (crest && (crest.school === schoolA || crest.school === schoolB)) return global.VYX_RESONANCE.CREST_BONUS_MULT
+    var raw = player.persistentData ? String(player.persistentData.getString('vyx_crest') || '') : ''
+    if (!raw) return 1.0
+    var def = raw.indexOf('spec:') === 0
+      ? (global.VYX_SPEC_BUFFS || {})[raw.substring(5)]
+      : (global.VYX_CRESTS || {})[raw]
+    if (def && (def.school === schoolA || def.school === schoolB)) return global.VYX_RESONANCE.CREST_BONUS_MULT
   } catch (e) {
     vyxResErr('crestMult', e)
   }
+  return 1.0
+}
+
+function vyxResHarmonyLevel(player) {
+  try {
+    if (typeof global.vyxGetHarmonyLevel === 'function') {
+      return Number(global.vyxGetHarmonyLevel(player) || 0)
+    }
+  } catch (e) {
+    vyxResErr('harmonyLevel', e)
+  }
+  return 0
+}
+
+function vyxResHarmonyMult(harmonyLevel) {
+  if (harmonyLevel === 2) return 1.20
+  if (harmonyLevel === 1) return 1.10
   return 1.0
 }
 
@@ -456,7 +476,11 @@ EntityEvents.afterHurt(function (event) {
           var cdUntil = vyxResCooldowns.get(mobUuid) || 0
           if (nowTick >= cdUntil) {
             vyxResMarks.delete(mobUuid)
-            vyxResCooldowns.set(mobUuid, nowTick + cfg.COOLDOWN_TICKS)
+            var harmonyLevel = vyxResHarmonyLevel(attacker)
+            var rxCooldown = harmonyLevel === 2
+              ? Math.max(1, cfg.COOLDOWN_TICKS - 20)
+              : cfg.COOLDOWN_TICKS
+            vyxResCooldowns.set(mobUuid, nowTick + rxCooldown)
             var partner = null
             if (diffPlayer) {
               if (existing.player && existing.player.isAlive()) {
@@ -467,7 +491,8 @@ EntityEvents.afterHurt(function (event) {
             }
             var crestMult = vyxResCrestMult(attacker, existing.school, hit.school)
             if (partner && crestMult === 1.0) crestMult = vyxResCrestMult(partner, existing.school, hit.school)
-            vyxResTriggerReaction(reactionId, target, attacker, partner, dmg, diffPlayer, nowTick, crestMult)
+            var totalBonusMult = crestMult * vyxResHarmonyMult(harmonyLevel)
+            vyxResTriggerReaction(reactionId, target, attacker, partner, dmg, diffPlayer, nowTick, totalBonusMult)
             return
           }
         }

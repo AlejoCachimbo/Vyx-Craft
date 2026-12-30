@@ -6,7 +6,7 @@
 	autofocus_id: "6CB1E0192DEBEEDF"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 57
+	order_index: 80
 	quest_links: [
 		{
 			id: "3FDABED5372C1945"
@@ -27,27 +27,9 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "3F511BD8A69B685F"
-			linked_quest: "19A7EBB03194906A"
-			x: 2.5d
-			y: 8.0d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "4AE399E746A29477"
-			linked_quest: "5281D747FAE9F2ED"
-			x: 5.0d
-			y: 8.0d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
 			id: "7B27A7F725359B7D"
 			linked_quest: "29608B835C45634B"
-			x: 7.5d
+			x: 2.5d
 			y: 8.0d
 			shape: "hexagon"
 			size: 1.3d
@@ -56,7 +38,7 @@
 		{
 			id: "4841D798F0D9E4A2"
 			linked_quest: "1D38BE73B57A8374"
-			x: 10.0d
+			x: 5.0d
 			y: 8.0d
 			shape: "hexagon"
 			size: 1.3d
@@ -65,7 +47,7 @@
 		{
 			id: "6BC1EBDE6ED08394"
 			linked_quest: "1504ECC47182EC53"
-			x: 12.5d
+			x: 7.5d
 			y: 8.0d
 			shape: "hexagon"
 			size: 1.3d
@@ -79,7 +61,7 @@
 			x: 0.0d
 			y: 0.0d
 			shape: "gear"
-			size: 1.0d
+			size: 1.2d
 			tasks: [
 				{
 					type: "item"
@@ -435,7 +417,7 @@
 			x: 25.0d
 			y: 0.0d
 			shape: "octagon"
-			size: 1.0d
+			size: 1.2d
 			tasks: [
 				{
 					type: "item"

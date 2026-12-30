@@ -53,6 +53,15 @@
 			size: 1.3d
 			hide_dependency_lines: true
 		}
+		{
+			id: "2AAC6CBA43DC89EA"
+			linked_quest: "2C7EEF973786FCB9"
+			x: -10.0d
+			y: 7.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
 	]
 	quests: [
 		{
@@ -295,6 +304,134 @@
 				}
 			]
 			dependencies: [ "27A888C397DF9193" ]
+		}
+		{
+			id: "2EE2CE7E4D0CD954"
+			icon: { id: "minecolonies:supplycampdeployer" }
+			x: 0.0d
+			y: 7.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "minecolonies:supplycampdeployer", count: 1 }
+					count: 1
+					id: "2F72497465FFD061"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 40, id: "11146919E9A71A95" }
+				{
+					type: "item"
+					item: { id: "minecraft:oak_log", count: 1 }
+					count: 16
+					id: "1DFF48850E50988D"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:torch", count: 1 }
+					count: 16
+					id: "19E4ADA67664B66B"
+				}
+			]
+			dependencies: [ "13B7D958468AC8D5" ]
+		}
+		{
+			id: "59AADC2179C895DB"
+			icon: { id: "minecolonies:blockhuttownhall" }
+			x: -2.5d
+			y: 7.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "minecolonies:blockhuttownhall", count: 1 }
+					count: 1
+					id: "5A91990B335A5346"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 60, id: "3B577BCA3BBFF93C" }
+				{
+					type: "item"
+					item: { id: "minecolonies:clipboard", count: 1 }
+					count: 1
+					id: "64AC6F7C9BC67411"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:bread", count: 1 }
+					count: 8
+					id: "61DF10BA63A35146"
+				}
+			]
+			dependencies: [ "2EE2CE7E4D0CD954" ]
+		}
+		{
+			id: "18A56368C3C38B95"
+			icon: { id: "minecolonies:blockhutbuilder" }
+			x: -5.0d
+			y: 7.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "minecolonies:blockhutbuilder", count: 1 }
+					count: 1
+					id: "5F2B936C6CB77185"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 80, id: "237F74B1F8BFE78A" }
+				{
+					type: "item"
+					item: { id: "minecraft:iron_ingot", count: 1 }
+					count: 8
+					id: "2F09CC832E382609"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:cooked_beef", count: 1 }
+					count: 8
+					id: "33D7600DC7DCEE10"
+				}
+			]
+			dependencies: [ "59AADC2179C895DB" ]
+		}
+		{
+			id: "388260CF8626FB79"
+			icon: { id: "minecolonies:blockhutwarehouse" }
+			x: -7.5d
+			y: 7.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "minecolonies:blockhutwarehouse", count: 1 }
+					count: 1
+					id: "778C43EDBE56164C"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 110, id: "514E09DB49B97B28" }
+				{
+					type: "item"
+					item: { id: "minecolonies:ancienttome", count: 1 }
+					count: 2
+					id: "711DAA3C56C5A7E3"
+				}
+				{
+					type: "item"
+					item: { id: "pipez:item_pipe", count: 1 }
+					count: 8
+					id: "189B0D381165335D"
+				}
+			]
+			dependencies: [ "18A56368C3C38B95" ]
 		}
 		{
 			id: "2FC01D9ECFAEBAA9"

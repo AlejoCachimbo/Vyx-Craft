@@ -1,27 +1,45 @@
 {
 	id: "4C8A6C3770C2B90D"
 	filename: "guide_hybrid_treasurehunter"
-	group: "6B84502A8B330516"
+	group: "1E372F7E38E48D43"
 	icon: { id: "vyx:crest_treasurehunter" }
 	autofocus_id: "5CA70C1102758B91"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 32
+	order_index: 51
 	quest_links: [
 		{
 			id: "2F15C3B6E3878326"
 			linked_quest: "27A888C397DF9193"
-			x: -3.0d
+			x: -5.0d
 			y: 0.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
 		}
 		{
-			id: "142F510EA0935221"
-			linked_quest: "627E068B1DCB891F"
-			x: 2.5d
-			y: -5.0d
+			id: "75DF0F39C7F842C1"
+			linked_quest: "568EB550C644460F"
+			x: -2.5d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "662961609D3B0B82"
+			linked_quest: "18A90C8859855B6A"
+			x: -2.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "4EFB2BCF98EF8A57"
+			linked_quest: "3337B0D264067EB5"
+			x: -2.5d
+			y: 2.5d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -29,35 +47,8 @@
 		{
 			id: "2F95EB989F307ACE"
 			linked_quest: "6C2DEBA05A8627E4"
-			x: 5.0d
-			y: -5.0d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "2EBE24CA44397676"
-			linked_quest: "7240CA83234CCDFB"
-			x: 7.5d
-			y: -5.0d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "4ED1F4723A6D99EC"
-			linked_quest: "1CA83857E906D89F"
 			x: 2.5d
-			y: 5.0d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "25794DFF438CC447"
-			linked_quest: "331F45DF540B1E45"
-			x: 5.0d
-			y: 5.0d
+			y: -5.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -65,17 +56,17 @@
 		{
 			id: "134B733FB6A6EDCF"
 			linked_quest: "7FD7C7DB3F9650F8"
-			x: 7.5d
+			x: 2.5d
 			y: 5.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
 		}
 		{
-			id: "18499DE34B6DD38D"
-			linked_quest: "24EB9AA50AE8CA92"
-			x: 10.0d
-			y: 5.5d
+			id: "2C122AA44C48BD35"
+			linked_quest: "2F81EA342E05A7E3"
+			x: 5.0d
+			y: -5.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -91,25 +82,25 @@
 			size: 1.35d
 			tasks: [ { type: "checkmark", id: "72C66F0F360B45F1" } ]
 			rewards: [
-				{ type: "xp", xp: 30, id: "70B2A5FDF1CB7540" }
+				{ type: "xp", xp: 55, id: "70B2A5FDF1CB7540" }
 				{
 					type: "item"
-					item: { id: "minecraft:torch", count: 1 }
-					count: 24
+					item: { id: "relics:relic_experience_bottle", count: 1 }
+					count: 2
 					id: "6A617C4C224231A5"
 				}
 				{
 					type: "item"
-					item: { id: "minecraft:cooked_beef", count: 1 }
-					count: 6
+					item: { id: "waystones:return_scroll", count: 1 }
+					count: 2
 					id: "5FBFB5B40E6EAD3E"
 				}
 			]
-			dependencies: [ "27A888C397DF9193" ]
+			dependencies: [ "568EB550C644460F", "18A90C8859855B6A", "3337B0D264067EB5" ]
 		}
 		{
-			id: "22D92703635F3939"
-			icon: { id: "artifacts:lucky_scarf" }
+			id: "343BC3BB8C2C3A41"
+			icon: { id: "jewelry:citrine_ring" }
 			x: 2.5d
 			y: -2.5d
 			shape: "square"
@@ -117,81 +108,87 @@
 			tasks: [
 				{
 					type: "item"
-					item: { id: "artifacts:lucky_scarf", count: 1 }
+					item: { id: "jewelry:citrine_ring", count: 1 }
 					count: 1
-					id: "379ADFF88EFBA3CD"
+					id: "265EB99CD552B9BB"
 				}
 				{
 					type: "item"
-					item: { id: "jewelry:jade", count: 1 }
-					count: 4
-					id: "256E944E3BCA41D9"
+					item: { id: "undergarden:utherium_crystal", count: 1 }
+					count: 1
+					id: "3F25F9EE5CFB0C87"
 				}
 				{
 					type: "item"
-					item: { id: "relics:relic_experience_bottle", count: 1 }
-					count: 2
-					id: "774CE49BDFD56AFD"
+					item: { id: "deeperdarker:soul_crystal", count: 1 }
+					count: 1
+					id: "173124FD6A45A226"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 105, id: "291D2B38469AE426" }
-				{
-					type: "item"
-					item: { id: "jewelry:socket_mount", count: 1 }
-					count: 1
-					id: "1560396ABADE294C"
-				}
+				{ type: "xp", xp: 150, id: "5BC7AFEDD0C504E7" }
 				{
 					type: "item"
 					item: { id: "relics:relic_experience_bottle", count: 1 }
-					count: 4
-					id: "148335D3D2801B62"
+					count: 3
+					id: "27572EA3C51008E4"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_carrot", count: 1 }
+					count: 6
+					id: "65BC053C6ED0EF2A"
 				}
 			]
 			dependencies: [ "5CA70C1102758B91" ]
 		}
 		{
-			id: "10F3AF646E744416"
-			icon: { id: "relics:astral_satchel" }
-			x: 5.0d
-			y: -2.5d
+			id: "222303088D7500FE"
+			icon: { id: "waystones:warp_plate" }
+			x: 2.5d
+			y: 0.0d
 			shape: "square"
 			size: 1.0d
 			tasks: [
 				{
 					type: "item"
-					item: { id: "relics:kinetic_belt", count: 1 }
+					item: { id: "aether:enchanted_gravitite", count: 1 }
 					count: 1
-					id: "20C7DF3CF8618669"
+					id: "70E6830F5C1986B2"
 				}
 				{
 					type: "item"
-					item: { id: "relics:astral_satchel", count: 1 }
+					item: { id: "waystones:warp_plate", count: 1 }
 					count: 1
-					id: "6E64A69B36493024"
+					id: "32BB6736DB1A3208"
+				}
+				{
+					type: "item"
+					item: { id: "enderscape:nebulite", count: 1 }
+					count: 1
+					id: "46C2E1902B1B5920"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 165, id: "7DD8DEF089F228A2" }
+				{ type: "xp", xp: 160, id: "63E22EE8DE551020" }
 				{
 					type: "item"
-					item: { id: "relics:relic_experience_bottle", count: 1 }
-					count: 6
-					id: "7C82598413945AFB"
+					item: { id: "waystones:return_scroll", count: 1 }
+					count: 4
+					id: "19100385E5784D8D"
 				}
 				{
 					type: "item"
 					item: { id: "minecraft:ender_pearl", count: 1 }
 					count: 4
-					id: "7187A217011C4E8A"
+					id: "77857A6D9BDC491E"
 				}
 			]
-			dependencies: [ "22D92703635F3939" ]
+			dependencies: [ "5CA70C1102758B91" ]
 		}
 		{
-			id: "7493D26D7BCDFA5D"
-			icon: { id: "twilightforest:magic_map" }
+			id: "31CCFD7CC0D3F782"
+			icon: { id: "enderscape:mirror" }
 			x: 2.5d
 			y: 2.5d
 			shape: "square"
@@ -199,353 +196,103 @@
 			tasks: [
 				{
 					type: "item"
-					item: { id: "twilightforest:magic_map", count: 1 }
+					item: { id: "artifacts:power_glove", count: 1 }
 					count: 1
-					id: "3B3F44EC1C8C4235"
+					id: "39E0C86B90F5FDCD"
 				}
 				{
 					type: "item"
-					item: { id: "twilightforest:steeleaf_ingot", count: 1 }
-					count: 4
-					id: "62E72095245E878B"
+					item: { id: "forbidden_arcanus:aureal_bottle", count: 1 }
+					count: 1
+					id: "370AD417FC2ECA7F"
+				}
+				{
+					type: "item"
+					item: { id: "enderscape:mirror", count: 1 }
+					count: 1
+					id: "1B914327F2D04016"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 95, id: "362610A0A878A6D6" }
+				{ type: "xp", xp: 170, id: "14A70050B6E21501" }
 				{
 					type: "item"
-					item: { id: "twilightforest:torchberries", count: 1 }
-					count: 12
-					id: "5129201A5F8E8383"
+					item: { id: "enderscape:drift_jelly_bottle", count: 1 }
+					count: 2
+					id: "6BB64BBB9B2C149D"
 				}
 				{
 					type: "item"
-					item: { id: "minecraft:paper", count: 1 }
-					count: 16
-					id: "28C22C1C92193BC0"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 8
+					id: "1A9FFB4D98B9A829"
 				}
 			]
 			dependencies: [ "5CA70C1102758B91" ]
 		}
 		{
-			id: "47C2A802C5DB01C4"
-			icon: { id: "deep_aether:skyjade_ring" }
+			id: "60FFE74C316FBE93"
+			icon: { id: "cataclysm:ancient_metal_ingot" }
 			x: 5.0d
-			y: 2.5d
-			shape: "square"
+			y: 0.0d
+			shape: "diamond"
 			size: 1.0d
 			tasks: [
 				{
 					type: "item"
-					item: { id: "aether:zanite_ring", count: 1 }
+					item: { id: "cataclysm:ancient_metal_ingot", count: 1 }
 					count: 1
-					id: "405849B934EA66F0"
-				}
-				{
-					type: "item"
-					item: { id: "deep_aether:skyjade_ring", count: 1 }
-					count: 1
-					id: "225831548E5DAF21"
+					id: "7B819E4B95EE9F90"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 145, id: "297FF5E19393D337" }
+				{ type: "xp", xp: 260, id: "4B5C632823AA5184" }
 				{
 					type: "item"
-					item: { id: "aether:ambrosium_shard", count: 1 }
-					count: 12
-					id: "1F21734479634044"
+					item: { id: "relics:relic_experience_bottle", count: 1 }
+					count: 6
+					id: "202887F348D56F3C"
 				}
 				{
 					type: "item"
-					item: { id: "aether:cold_parachute", count: 1 }
-					count: 1
-					id: "70D71D31E584045C"
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 2
+					id: "30AFE3462D52AC2C"
 				}
 			]
-			dependencies: [ "7493D26D7BCDFA5D" ]
+			dependencies: [ "343BC3BB8C2C3A41", "222303088D7500FE", "31CCFD7CC0D3F782" ]
 		}
 		{
-			id: "30B23782821A99A9"
-			icon: { id: "deep_aether:stratus_ingot" }
+			id: "63C45FE02A8C4413"
+			icon: { id: "vyx:crest_treasurehunter" }
 			x: 7.5d
 			y: 0.0d
 			shape: "hexagon"
-			size: 1.2d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "deep_aether:stratus_ingot", count: 1 }
-					count: 2
-					id: "2821515B2C083513"
-				}
-				{
-					type: "item"
-					item: { id: "artifacts:cloud_in_a_bottle", count: 1 }
-					count: 1
-					id: "1B886E88D7901EE4"
-				}
-				{
-					type: "item"
-					item: { id: "jewelry:netherite_jade_ring", count: 1 }
-					count: 1
-					id: "4DCC4702EB0DF8F8"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 240, id: "2CD9E2CF83705B7F" }
-				{
-					type: "item"
-					item: { id: "deep_aether:bio_crystal", count: 1 }
-					count: 4
-					id: "7942C41443CBB37C"
-				}
-				{
-					type: "item"
-					item: { id: "relics:relic_experience_bottle", count: 1 }
-					count: 6
-					id: "1E24289CB7A206B8"
-				}
-			]
-			dependencies: [ "10F3AF646E744416", "47C2A802C5DB01C4" ]
-		}
-		{
-			id: "324A34D923E43FCA"
-			icon: { id: "twilightforest:maze_map_focus" }
-			x: 10.0d
-			y: -3.0d
-			shape: "diamond"
-			size: 1.0d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "twilightforest:maze_map_focus", count: 1 }
-					count: 1
-					id: "55FD52783C21D80D"
-				}
-				{
-					type: "item"
-					item: { id: "artifacts:digging_claws", count: 1 }
-					count: 1
-					id: "6A6CB15294B4DEA0"
-				}
-				{
-					type: "item"
-					item: { id: "relics:springy_boot", count: 1 }
-					count: 1
-					id: "2923968C7424B57B"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 290, id: "78C150373AE441AC" }
-				{
-					type: "item"
-					item: { id: "twilightforest:charm_of_keeping_1", count: 1 }
-					count: 1
-					id: "13B229F705B939A1"
-				}
-				{
-					type: "item"
-					item: { id: "relics:relic_experience_bottle", count: 1 }
-					count: 6
-					id: "674E47D101E6A1B5"
-				}
-			]
-			dependencies: [ "30B23782821A99A9" ]
-		}
-		{
-			id: "2383CB76A8DF1DB9"
-			icon: { id: "artifacts:antidote_vessel" }
-			x: 10.0d
-			y: 0.0d
-			shape: "diamond"
-			size: 1.0d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "undergarden:utherium_crystal", count: 1 }
-					count: 4
-					id: "64616E116D34B907"
-				}
-				{
-					type: "item"
-					item: { id: "artifacts:antidote_vessel", count: 1 }
-					count: 1
-					id: "6428AAC03C448FDB"
-				}
-				{
-					type: "item"
-					item: { id: "artifacts:night_vision_goggles", count: 1 }
-					count: 1
-					id: "69863F785E16E2BD"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 310, id: "10D55CCDF6A92637" }
-				{
-					type: "item"
-					item: { id: "undergarden:cloggrum_ingot", count: 1 }
-					count: 6
-					id: "1B502A40314C65BF"
-				}
-				{
-					type: "item"
-					item: { id: "relics:relic_experience_bottle", count: 1 }
-					count: 6
-					id: "1500023DE3EC6AB7"
-				}
-			]
-			dependencies: [ "30B23782821A99A9" ]
-		}
-		{
-			id: "47EFAE5E71AEC2DA"
-			icon: { id: "deeperdarker:soul_elytra" }
-			x: 10.0d
-			y: 3.0d
-			shape: "diamond"
-			size: 1.0d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "deeperdarker:soul_elytra", count: 1 }
-					count: 1
-					id: "29ED960760727F67"
-				}
-				{
-					type: "item"
-					item: { id: "deeperdarker:resonarium_plate", count: 1 }
-					count: 2
-					id: "5C0AB9FA45B2F90C"
-				}
-				{
-					type: "item"
-					item: { id: "reliquified_ars_nouveau:cloak_of_concealment", count: 1 }
-					count: 1
-					id: "7C279E03ECF6A80C"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 360, id: "59DE2EB4B80E5072" }
-				{
-					type: "item"
-					item: { id: "deeperdarker:reinforced_echo_shard", count: 1 }
-					count: 2
-					id: "2E78BD1FED3CC763"
-				}
-				{
-					type: "item"
-					item: { id: "relics:relic_experience_bottle", count: 1 }
-					count: 8
-					id: "2F24320FFECB741F"
-				}
-			]
-			dependencies: [ "30B23782821A99A9" ]
-		}
-		{
-			id: "15C358BDD67B0DC9"
-			icon: { id: "vyx:crest_treasurehunter" }
-			x: 12.5d
-			y: 0.0d
-			shape: "octagon"
-			size: 1.0d
+			size: 1.35d
 			tasks: [
 				{
 					type: "item"
 					item: { id: "vyx:crest_treasurehunter", count: 1 }
 					count: 1
-					id: "3D6765DA2878E728"
+					id: "1828F770AB9457B3"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 540, id: "27262D6F03747D5D" }
+				{ type: "xp", xp: 380, id: "6591A32B2A75B592" }
 				{
 					type: "item"
-					item: { id: "relics:relic_experience_bottle", count: 1 }
-					count: 12
-					id: "3A0F71F907B67F98"
-				}
-				{
-					type: "item"
-					item: { id: "jewelry:ruby", count: 1 }
+					item: { id: "minecraft:diamond", count: 1 }
 					count: 4
-					id: "117EAFE4F7B59D1A"
+					id: "156040941CB1BB6D"
 				}
-				{
-					type: "item"
-					item: { id: "jewelry:sapphire", count: 1 }
-					count: 4
-					id: "44191E2BEA4012FE"
-				}
-				{
-					type: "item"
-					item: { id: "minecraft:experience_bottle", count: 1 }
-					count: 24
-					id: "5886DF2347C071FE"
-				}
-			]
-			dependencies: [ "324A34D923E43FCA", "2383CB76A8DF1DB9", "47EFAE5E71AEC2DA" ]
-		}
-		{
-			id: "46008BD0E30C600E"
-			icon: { id: "aether:zanite_gemstone" }
-			x: 5.0d
-			y: 0.0d
-			shape: "hexagon"
-			size: 1.2d
-			tasks: [
-				{
-					type: "dimension"
-					dimension: "aether:the_aether"
-					id: "7DB4BC1CD4F38E01"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 155, id: "68291E81EB8CF61F" }
 				{
 					type: "item"
 					item: { id: "relics:relic_experience_bottle", count: 1 }
 					count: 4
-					id: "2280D7B073C1DC3B"
-				}
-				{
-					type: "item"
-					item: { id: "minecraft:golden_carrot", count: 1 }
-					count: 12
-					id: "5D53F764DDD7BC16"
+					id: "22E4B21F77F7C961"
 				}
 			]
-			dependencies: [ "7493D26D7BCDFA5D" ]
-		}
-		{
-			id: "2B8AB6BE1ED64C81"
-			icon: { id: "deeperdarker:heart_of_the_deep" }
-			x: 12.5d
-			y: 3.0d
-			shape: "hexagon"
-			size: 1.2d
-			tasks: [
-				{
-					type: "dimension"
-					dimension: "deeperdarker:otherside"
-					id: "1D9BAA3E9CFA8F8B"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 350, id: "64F3B18BA075A0A3" }
-				{
-					type: "item"
-					item: { id: "relics:relic_experience_bottle", count: 1 }
-					count: 8
-					id: "6CBBC8CE2467767F"
-				}
-				{
-					type: "item"
-					item: { id: "minecraft:experience_bottle", count: 1 }
-					count: 20
-					id: "3CFEC5D2DA0C6B4A"
-				}
-			]
-			dependencies: [ "30B23782821A99A9" ]
+			dependencies: [ "60FFE74C316FBE93" ]
 		}
 	]
 }

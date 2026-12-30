@@ -1,6 +1,6 @@
 # Vyx-Craft
 
-**Minecraft `1.21.1` · NeoForge `21.1.269` · 418 Mods · One shared questbook · 2,725 quests · 81 tabs · 10 groups · 5 Main Paths · 30 Specializations · 24 Advanced Specializations · 147 Scaled Bosses · 15 Ascendants**
+**Minecraft `1.21.1` · NeoForge `21.1.269` · 418 Mods · One shared questbook · 5 Main Paths · 30 Specializations · 50 Triple-Combined Apex Specializations (6 folders) · 147 Scaled Bosses · 15 Ascendants**
 
 ## Recommended RAM, Java & Shaders
 - **Java:** **Java 21** (required for both client and server)
@@ -26,9 +26,13 @@
 
 Start at **Welcome to Vyx-Craft** on the Campaign Map. To win, complete the [15 Main Story Boss contracts across Tiers 1–5](docs/PROGRESSION.md#main-story-bosses), then defeat **The Chaos Guardian** and recover a Chaos Shard. Claim **Champions of Vyx-Craft** below Welcome.
 
-The Hunt Board has **42 contracts**. The **27 Optional Bosses**, including The Ender Keeper and Lady Luna, support specific endgame unlocks and Specializations. Complete all 42 for **Master Hunter**, the optional 100% Hunt Board badge.
+The Hunt Board has **42 contracts** (**15 Main Story Bosses** + **27 Optional Bosses**). The 27 Optional Bosses, including The Ender Keeper and Lady Luna, unlock specific endgame items and appear as trials inside the **50 Apex Specialization** trees. Complete all 42 for **Master Hunter**, the optional 100% Hunt Board badge.
 
-Each of the **5 Main Paths** has **6 Specializations** branching directly from the same quest tree. The **24 Advanced Specializations** each combine two Specializations from different Main Paths. Craft your Crest with materials from both branches and right-click to attune it. Explore [Paths](docs/PATHS.md) for combinations, **Crossroads** for shared projects and the mod pages for detailed guides.
+The **5 Main Paths** (**Engineer**, **Archmage**, **Occultist**, **Warrior**, and **The Primordial**) each branch into **6 Specializations** (**30 total**), each ending in a highlighted **Tier-3 Gateway Milestone**. Travel is built into all 5 paths; **MineColonies** is an optional baseline line on the Campaign Map, and **Farmer's Delight + Campfire Feasts** are baseline utilities.
+
+**50 Triple-Combined Apex Specializations** span **6 sidebar folders**: `Apex • Pure Path Masters` (10), `Apex • Magitech & Industry` (8), `Apex • War, Steel & Ordnance` (8), `Apex • Blood, Soul & Dark Arts` (8), `Apex • Beasts, Wilds & Primal` (8), and `Apex • Arcana, Realms & Relics` (8). Every Specialization feeds exact 5 Apexes (1 Pure + 4 Cross-Path, zero pair overlap), and each Apex requires all 3 parent Tier-3 Gateways (unlockable together in 3-player **FTB Teams** co-op!).
+
+Equip your **2-Slot Active Buffs** right in game: **Slot 1** holds a Main Path Emblem (upgradable to a **Paragon Emblem** by finishing both Pure Masters of that path), and **Slot 2** holds a Specialization Emblem or **Apex Crest**. Matching parents trigger **Path Harmony** (`+10%` Resonance for 1–2 matching parents, `+20%` & `-1s` cooldown for 3/3 Pure Mastery). Run **`/vyx buffs`** to inspect active slots or **Shift+Right-Click** to clear one. Explore [Paths](docs/PATHS.md) for combinations, **Crossroads** for shared projects, and the mod pages for detailed guides.
 
 Open [the shared map guide](docs/VYX_CRAFT_PLAYBOOK.md#7-one-questbook-five-paths) for path locations, milestone rewards and optional joint projects. The [materials guide](docs/VYX_CRAFT_PLAYBOOK.md#shared-materials-and-recipe-changes) covers interchangeable ingredients and changed crafting patterns.
 

@@ -6,7 +6,7 @@
 	autofocus_id: "51737374F936F86E"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 69
+	order_index: 89
 	quest_links: [
 		{
 			id: "6A7054D92F84A0DF"
@@ -27,8 +27,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "19F832C46ED18FC6"
-			linked_quest: "193FDFBF94161579"
+			id: "78269B910C365101"
+			linked_quest: "5737F2D6244ADF11"
 			x: 2.5d
 			y: 8.0d
 			shape: "hexagon"
@@ -36,8 +36,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "7F2013DBE068C375"
-			linked_quest: "17E9C0E9EA682562"
+			id: "6FF76574F2C12721"
+			linked_quest: "7ED35F92907101B8"
 			x: 5.0d
 			y: 8.0d
 			shape: "hexagon"
@@ -45,8 +45,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "78269B910C365101"
-			linked_quest: "5737F2D6244ADF11"
+			id: "1369E73B16242AE2"
+			linked_quest: "5281D747FAE9F2ED"
 			x: 7.5d
 			y: 8.0d
 			shape: "hexagon"
@@ -54,9 +54,18 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "402FF9D5D2534B00"
-			linked_quest: "6F452E6A6BFC526B"
+			id: "7A5A4D4298A1DF45"
+			linked_quest: "4B000B503EEE4D22"
 			x: 10.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "39BD01B49F5662EB"
+			linked_quest: "4903A5671EDDA40E"
+			x: 12.5d
 			y: 8.0d
 			shape: "hexagon"
 			size: 1.3d
@@ -65,7 +74,16 @@
 		{
 			id: "613A93F3AAE11F38"
 			linked_quest: "33376FC64D560177"
-			x: 12.5d
+			x: 15.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2FF0D50A077BA1DE"
+			linked_quest: "122801CA8839D92B"
+			x: 17.5d
 			y: 8.0d
 			shape: "hexagon"
 			size: 1.3d
@@ -74,8 +92,8 @@
 		{
 			id: "10A660F31ECD6FC5"
 			linked_quest: "5DFAED126FE382A5"
-			x: 15.0d
-			y: 8.0d
+			x: 0.0d
+			y: 10.5d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -83,8 +101,8 @@
 		{
 			id: "138BE22CE0D1A9AF"
 			linked_quest: "283BECD3195AA87C"
-			x: 17.5d
-			y: 8.0d
+			x: 2.5d
+			y: 10.5d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true

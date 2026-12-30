@@ -1,54 +1,45 @@
 {
 	id: "244834B22ADFB330"
 	filename: "guide_hybrid_rocketeer"
-	group: "6B84502A8B330516"
+	group: "330499197C9E1389"
 	icon: { id: "vyx:crest_rocketeer" }
-	autofocus_id: "73B9EEEAA6AD2903"
+	autofocus_id: "5728589A22E9411E"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 27
+	order_index: 24
 	quest_links: [
 		{
 			id: "5E59553A0F053316"
 			linked_quest: "27A888C397DF9193"
-			x: -3.0d
+			x: -5.0d
 			y: 0.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
 		}
 		{
-			id: "31EAB6CABB3208A9"
-			linked_quest: "71808C3A1DB228AE"
-			x: 2.5d
-			y: -5.5d
+			id: "7ECAA5204263E0BB"
+			linked_quest: "2731F702D04A602D"
+			x: -2.5d
+			y: -2.5d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
 		}
 		{
-			id: "115FDD903FC73E0F"
-			linked_quest: "18D131FC8DE46434"
-			x: 5.0d
-			y: -5.5d
+			id: "141008CFC4296C80"
+			linked_quest: "44B45EEF46E26B6C"
+			x: -2.5d
+			y: 0.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
 		}
 		{
-			id: "74A8889EAA48DD95"
-			linked_quest: "4D3C764AF4EF6623"
-			x: 7.5d
-			y: -4.0d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "24BFCE81ED55492C"
-			linked_quest: "12C21C713D958CED"
-			x: 2.5d
-			y: 5.5d
+			id: "685EC5434D3A32ED"
+			linked_quest: "2AA571E5F1B2F6FE"
+			x: -2.5d
+			y: 2.5d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -56,17 +47,26 @@
 		{
 			id: "1F4656C0EA65273F"
 			linked_quest: "22E6E82E534CE37D"
-			x: 5.0d
-			y: 5.5d
+			x: 2.5d
+			y: -5.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
 		}
 		{
-			id: "2F527E80BE738D9C"
-			linked_quest: "449D599DEF92722E"
-			x: 10.0d
-			y: 4.0d
+			id: "615474A3E4C00D90"
+			linked_quest: "1EE4ECF109925716"
+			x: 2.5d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "4926C9FB91A56DC7"
+			linked_quest: "3A4861ED76B711D3"
+			x: 5.0d
+			y: -5.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -74,463 +74,231 @@
 	]
 	quests: [
 		{
-			id: "73B9EEEAA6AD2903"
+			id: "5728589A22E9411E"
 			icon: { id: "vyx:crest_rocketeer" }
 			x: 0.0d
 			y: 0.0d
 			shape: "hexagon"
 			size: 1.35d
-			tasks: [ { type: "checkmark", id: "32ED49BD133CA2B6" } ]
+			tasks: [ { type: "checkmark", id: "30BA5471F3A65776" } ]
 			rewards: [
-				{ type: "xp", xp: 30, id: "16161A1C9A1A9E2B" }
+				{ type: "xp", xp: 60, id: "67713F81DE54AE72" }
 				{
 					type: "item"
-					item: { id: "minecraft:iron_ingot", count: 1 }
-					count: 8
-					id: "75C413E37F89E07B"
+					item: { id: "stellaris:desh_ingot", count: 1 }
+					count: 4
+					id: "42DE4C27A05C4416"
 				}
 				{
 					type: "item"
-					item: { id: "minecraft:cooked_beef", count: 1 }
-					count: 6
-					id: "1E068333033B6F80"
+					item: { id: "aeronautics:aviators_goggles", count: 1 }
+					count: 1
+					id: "4317194246A39CB1"
 				}
 			]
-			dependencies: [ "27A888C397DF9193" ]
+			dependencies: [ "2731F702D04A602D", "44B45EEF46E26B6C", "2AA571E5F1B2F6FE" ]
 		}
 		{
-			id: "7AAF9FBDA152B371"
-			icon: { id: "powah:ender_gate_hardened" }
+			id: "6B237BB198673F8C"
+			icon: { id: "aeronautics:gyroscopic_propeller_bearing" }
 			x: 2.5d
-			y: -3.0d
+			y: -2.5d
 			shape: "square"
 			size: 1.0d
 			tasks: [
 				{
 					type: "item"
-					item: { id: "mekanism:electrolytic_separator", count: 1 }
-					count: 1
-					id: "6894B4DE6CCAF05A"
+					item: { id: "stellaris:desh_ingot", count: 1 }
+					count: 4
+					id: "29CCE2CF23403016"
 				}
 				{
 					type: "item"
-					item: { id: "powah:ender_gate_hardened", count: 1 }
+					item: { id: "aeronautics:gyroscopic_propeller_bearing", count: 1 }
 					count: 1
-					id: "414D99FB8A6D4D66"
+					id: "1A80EE479B414D08"
+				}
+				{
+					type: "item"
+					item: { id: "immersive_aircraft:enhanced_propeller", count: 1 }
+					count: 1
+					id: "20F8B07BE04FBB1B"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 110, id: "1672C74BEBADAF88" }
-				{
-					type: "item"
-					item: { id: "powah:dielectric_paste", count: 1 }
-					count: 16
-					id: "35A05883A0E5AA1F"
-				}
-				{
-					type: "item"
-					item: { id: "mekanism:alloy_infused", count: 1 }
-					count: 4
-					id: "4ACB418C0B4413B3"
-				}
-			]
-			dependencies: [ "73B9EEEAA6AD2903" ]
-		}
-		{
-			id: "6F685D2C7FD51697"
-			icon: { id: "mekanism:hdpe_sheet" }
-			x: 5.0d
-			y: -3.0d
-			shape: "square"
-			size: 1.0d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "mekanismgenerators:advanced_solar_generator", count: 1 }
-					count: 1
-					id: "30273815F0049332"
-				}
-				{
-					type: "item"
-					item: { id: "mekanism:hdpe_sheet", count: 1 }
-					count: 4
-					id: "4779A9C800DB237F"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 150, id: "7112848CEF658973" }
-				{
-					type: "item"
-					item: { id: "mekanism:hdpe_pellet", count: 1 }
-					count: 8
-					id: "7BEA1E6A0FC31856"
-				}
-				{
-					type: "item"
-					item: { id: "mekanism:enriched_redstone", count: 1 }
-					count: 4
-					id: "6DA230D467F150F8"
-				}
-			]
-			dependencies: [ "7AAF9FBDA152B371" ]
-		}
-		{
-			id: "7517A5E864CACC43"
-			icon: { id: "eternal_starlight:aethersent_ingot" }
-			x: 2.5d
-			y: 3.0d
-			shape: "square"
-			size: 1.0d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "astralsorcery:starmetal_ingot", count: 1 }
-					count: 4
-					id: "13ABA1A38F368D79"
-				}
-				{
-					type: "item"
-					item: { id: "eternal_starlight:aethersent_ingot", count: 1 }
-					count: 4
-					id: "531A4D7BCAE5727C"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 140, id: "704F974291D0CC34" }
-				{
-					type: "item"
-					item: { id: "astralsorcery:stardust", count: 1 }
-					count: 4
-					id: "1779FDDCBCB0A438"
-				}
-				{
-					type: "item"
-					item: { id: "eternal_starlight:thermal_springstone", count: 1 }
-					count: 6
-					id: "62CBA9021BEF958B"
-				}
-			]
-			dependencies: [ "73B9EEEAA6AD2903" ]
-		}
-		{
-			id: "3920967FA4577E2E"
-			icon: { id: "stellaris:oxygen_distributor" }
-			x: 5.0d
-			y: 3.0d
-			shape: "square"
-			size: 1.0d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "stellaris:oxygen_distributor", count: 1 }
-					count: 1
-					id: "6E280AB376E692F5"
-				}
-				{
-					type: "item"
-					item: { id: "ad_astra:oxygen_loader", count: 1 }
-					count: 1
-					id: "28FA7FCD55CBE7AF"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 210, id: "46EDBF2763D51C03" }
+				{ type: "xp", xp: 180, id: "1BDB2875C291EDE6" }
 				{
 					type: "item"
 					item: { id: "stellaris:oxygen_tank", count: 1 }
-					count: 2
-					id: "468F477500C7C168"
+					count: 1
+					id: "6E72DCADB983F2AA"
 				}
 				{
 					type: "item"
-					item: { id: "ad_astra:gas_tank", count: 1 }
-					count: 2
-					id: "216BF2FFAD870F25"
+					item: { id: "immersive_aircraft:hull_reinforcement", count: 1 }
+					count: 1
+					id: "36949E5F0E505832"
 				}
 			]
-			dependencies: [ "7517A5E864CACC43" ]
+			dependencies: [ "5728589A22E9411E" ]
 		}
 		{
-			id: "7A7E3E0802BD92C6"
-			icon: { id: "stellaris:radioactive_generator" }
-			x: 7.5d
-			y: -1.5d
-			shape: "hexagon"
-			size: 1.2d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "stellaris:radioactive_generator", count: 1 }
-					count: 1
-					id: "6841202F77D91134"
-				}
-				{
-					type: "item"
-					item: { id: "mekanism:ingot_uranium", count: 1 }
-					count: 8
-					id: "59BFC1B866027714"
-				}
-				{
-					type: "item"
-					item: { id: "powah:crystal_niotic", count: 1 }
-					count: 2
-					id: "624C51B2C1416E06"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 250, id: "5EF005D12577E7D7" }
-				{
-					type: "item"
-					item: { id: "stellaris:cable_t2", count: 1 }
-					count: 8
-					id: "71AF077917950F55"
-				}
-				{
-					type: "item"
-					item: { id: "powah:ender_gate_niotic", count: 1 }
-					count: 1
-					id: "18A256D10680F29A"
-				}
-			]
-			dependencies: [ "7AAF9FBDA152B371", "7517A5E864CACC43" ]
-		}
-		{
-			id: "601E0FEA882CB439"
-			icon: { id: "ad_astra_giselle_addon:fuel_loader" }
-			x: 7.5d
-			y: 1.5d
-			shape: "hexagon"
-			size: 1.2d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "ad_astra:fuel_refinery", count: 1 }
-					count: 1
-					id: "59F125FD0CEFF00A"
-				}
-				{
-					type: "item"
-					item: { id: "ad_astra_giselle_addon:fuel_loader", count: 1 }
-					count: 1
-					id: "7C5B5F72A9C4F264"
-				}
-				{
-					type: "item"
-					item: { id: "mekanism:quantum_entangloporter", count: 1 }
-					count: 1
-					id: "5568708CEE52ABB2"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 310, id: "2D80D44FB4E5FABB" }
-				{
-					type: "item"
-					item: { id: "ad_astra:desh_fluid_pipe", count: 1 }
-					count: 8
-					id: "5EA53D6AC44FF2D0"
-				}
-				{
-					type: "item"
-					item: { id: "mekanism:basic_mechanical_pipe", count: 1 }
-					count: 8
-					id: "16C0AF8A68427E5B"
-				}
-			]
-			dependencies: [ "6F685D2C7FD51697", "3920967FA4577E2E" ]
-		}
-		{
-			id: "23914357BE319AD5"
-			icon: { id: "ad_astra:cryo_freezer" }
-			x: 10.0d
-			y: -1.5d
-			shape: "diamond"
+			id: "52CE07A3B921407F"
+			icon: { id: "simulated:gyroscopic_mechanism" }
+			x: 2.5d
+			y: 0.0d
+			shape: "square"
 			size: 1.0d
 			tasks: [
 				{
 					type: "item"
-					item: { id: "ad_astra:cryo_freezer", count: 1 }
+					item: { id: "simulated:gyroscopic_mechanism", count: 1 }
 					count: 1
-					id: "675A89925728A0CC"
+					id: "52677C34F3473DEF"
 				}
 				{
 					type: "item"
-					item: { id: "stellaris:heavy_metal_ingot", count: 1 }
+					item: { id: "aeroworks:gyroscope", count: 1 }
+					count: 1
+					id: "6FBAA51FE5ED0738"
+				}
+				{
+					type: "item"
+					item: { id: "divinerpg:divine_shards", count: 1 }
 					count: 4
-					id: "6A810F20A1DC4A66"
+					id: "2A462F1A808DC910"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 185, id: "74F0C1A908898726" }
+				{
+					type: "item"
+					item: { id: "divinerpg:rupee_ingot", count: 1 }
+					count: 4
+					id: "1D30505FF56E5D9B"
+				}
+				{
+					type: "item"
+					item: { id: "aeroworks:control_stand", count: 1 }
+					count: 1
+					id: "4BBF31ED256EB1FF"
+				}
+			]
+			dependencies: [ "5728589A22E9411E" ]
+		}
+		{
+			id: "58A05899A317069C"
+			icon: { id: "draconicevolution:wyvern_core" }
+			x: 2.5d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "ad_astra:ostrum_ingot", count: 1 }
+					count: 2
+					id: "4AABC9D2C2711A64"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:wyvern_core", count: 1 }
+					count: 1
+					id: "186CEC2C6E4D32F9"
 				}
 				{
 					type: "item"
 					item: { id: "mekanism:alloy_atomic", count: 1 }
 					count: 2
-					id: "12ED050908218E0B"
+					id: "5DDDA63380B09C06"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 360, id: "4A05CD9FC6896B94" }
+				{ type: "xp", xp: 210, id: "16EF12B0A8E67507" }
 				{
 					type: "item"
-					item: { id: "ad_astra:ice_shard", count: 1 }
-					count: 12
-					id: "29D608F62C95CC33"
+					item: { id: "draconicevolution:draconium_ingot", count: 1 }
+					count: 4
+					id: "2E18DA4B05C6235E"
 				}
 				{
 					type: "item"
-					item: { id: "mekanism:ingot_refined_obsidian", count: 1 }
+					item: { id: "ad_astra:desh_ingot", count: 1 }
 					count: 4
-					id: "12F4B84DC8243D79"
+					id: "7E8DC6190669DBB7"
 				}
 			]
-			dependencies: [ "7A7E3E0802BD92C6", "601E0FEA882CB439" ]
+			dependencies: [ "5728589A22E9411E" ]
 		}
 		{
-			id: "2148A0BE6CECC78D"
-			icon: { id: "ad_astra_giselle_addon:module_space_breathing_unit" }
-			x: 10.0d
-			y: 1.5d
+			id: "5F431C1892DC1531"
+			icon: { id: "divinerpg:moon_clock" }
+			x: 5.0d
+			y: 0.0d
 			shape: "diamond"
 			size: 1.0d
 			tasks: [
 				{
-					type: "item"
-					item: {
-						id: "ad_astra_giselle_addon:module_space_breathing_unit"
-						count: 1
-					}
-					count: 1
-					id: "3A51D5DC30DA1E7E"
-				}
-				{
-					type: "item"
-					item: {
-						id: "ad_astra_giselle_addon:module_gravity_normalizing_unit"
-						count: 1
-					}
-					count: 1
-					id: "7F3055F99411F26D"
-				}
-				{
-					type: "item"
-					item: { id: "mekanism:module_base", count: 1 }
-					count: 2
-					id: "414A5A15ACE5AD24"
+					type: "kill"
+					entity: "divinerpg:lady_luna"
+					value: 1
+					id: "2AB06C79F555E660"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 380, id: "11EBCE8017BA6D50" }
+				{ type: "xp", xp: 320, id: "19307BBCB0E7452C" }
 				{
 					type: "item"
-					item: { id: "ad_astra_giselle_addon:oxygen_can", count: 1 }
-					count: 1
-					id: "3432E961F53F4446"
+					item: { id: "divinerpg:mortum_soul", count: 1 }
+					count: 4
+					id: "47BB5780036A7067"
 				}
 				{
 					type: "item"
-					item: { id: "mekanism:hdpe_sheet", count: 1 }
-					count: 4
-					id: "2E410011A86775A5"
+					item: { id: "draconicevolution:draconium_ingot", count: 1 }
+					count: 6
+					id: "5A688DFFA014BC07"
 				}
 			]
-			dependencies: [ "601E0FEA882CB439" ]
+			dependencies: [ "6B237BB198673F8C", "52CE07A3B921407F", "58A05899A317069C" ]
 		}
 		{
-			id: "1CC3AB9F06727E09"
+			id: "71343B75ACD002A9"
 			icon: { id: "vyx:crest_rocketeer" }
-			x: 12.5d
+			x: 7.5d
 			y: 0.0d
-			shape: "octagon"
-			size: 1.0d
+			shape: "hexagon"
+			size: 1.35d
 			tasks: [
 				{
 					type: "item"
 					item: { id: "vyx:crest_rocketeer", count: 1 }
 					count: 1
-					id: "60F58AAABC87DCC9"
+					id: "177646CD1797C6D7"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 550, id: "58BD9D58F17E0AA5" }
+				{ type: "xp", xp: 380, id: "31F6B09B0FC120FE" }
 				{
 					type: "item"
-					item: { id: "powah:ender_gate_spirited", count: 1 }
-					count: 1
-					id: "254C952B73A23F57"
+					item: { id: "stellaris:corronium_ingot", count: 1 }
+					count: 4
+					id: "66E8597F8D6C2BCA"
 				}
 				{
 					type: "item"
-					item: { id: "stellaris:big_oxygen_tank", count: 1 }
-					count: 1
-					id: "14FC676A68D4A6A5"
-				}
-				{
-					type: "item"
-					item: { id: "minecraft:experience_bottle", count: 1 }
-					count: 24
-					id: "120232957F96E5E8"
-				}
-			]
-			dependencies: [ "23914357BE319AD5", "2148A0BE6CECC78D" ]
-		}
-		{
-			id: "3290C57062DE55BE"
-			icon: { id: "ad_astra:moon_globe" }
-			x: 7.5d
-			y: 4.0d
-			shape: "hexagon"
-			size: 1.2d
-			tasks: [
-				{
-					type: "dimension"
-					dimension: "ad_astra:moon"
-					id: "1E0740F694CCB494"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 300, id: "4218B47A4A42C5C2" }
-				{
-					type: "item"
-					item: { id: "stellaris:oxygen_tank", count: 1 }
+					item: { id: "draconicevolution:awakened_draconium_ingot", count: 1 }
 					count: 2
-					id: "5A84C6B4789EA1AF"
+					id: "3B3011BBF23A2D4A"
 				}
 				{
 					type: "item"
-					item: { id: "minecraft:experience_bottle", count: 1 }
-					count: 18
-					id: "74C7425A917C622F"
+					item: { id: "aeronautics:levitite", count: 1 }
+					count: 4
+					id: "425540C1F4943B80"
 				}
 			]
-			dependencies: [ "601E0FEA882CB439" ]
-		}
-		{
-			id: "36938826B6B23650"
-			icon: { id: "ad_astra:mars_globe" }
-			x: 10.0d
-			y: -4.0d
-			shape: "hexagon"
-			size: 1.2d
-			tasks: [
-				{
-					type: "dimension"
-					dimension: "ad_astra:mars"
-					id: "1B9BCBDB15B49FAE"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 370, id: "73B8687CB244E2AC" }
-				{
-					type: "item"
-					item: { id: "oritech:steel_ingot", count: 1 }
-					count: 8
-					id: "447F101C5E12A9E3"
-				}
-				{
-					type: "item"
-					item: { id: "minecraft:experience_bottle", count: 1 }
-					count: 24
-					id: "6905C73D02F74D63"
-				}
-			]
-			dependencies: [ "7A7E3E0802BD92C6", "601E0FEA882CB439" ]
+			dependencies: [ "5F431C1892DC1531" ]
 		}
 	]
 }

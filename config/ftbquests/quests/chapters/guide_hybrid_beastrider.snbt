@@ -1,27 +1,45 @@
 {
 	id: "6BE475E33AB987EF"
 	filename: "guide_hybrid_beastrider"
-	group: "6B84502A8B330516"
+	group: "5B4E10FC88C842D4"
 	icon: { id: "vyx:crest_beastrider" }
 	autofocus_id: "2679D9B85C0D3100"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 22
+	order_index: 17
 	quest_links: [
 		{
 			id: "308CA405DC7BD4B1"
 			linked_quest: "27A888C397DF9193"
-			x: -3.0d
+			x: -5.0d
 			y: 0.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
 		}
 		{
-			id: "647D7804D46261CA"
-			linked_quest: "33376FC64D560177"
-			x: 0.0d
-			y: -3.0d
+			id: "70AAC55ACE3039A5"
+			linked_quest: "53BC4569F79D17B6"
+			x: -2.5d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "4B11B57E6C53B0E0"
+			linked_quest: "3480B5673A894E56"
+			x: -2.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "230062C544361ADB"
+			linked_quest: "4B12B6F8F6A8AA9B"
+			x: -2.5d
+			y: 2.5d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -29,26 +47,8 @@
 		{
 			id: "2C2737D1DCBB15ED"
 			linked_quest: "29A1A726E216BF1D"
-			x: 3.0d
-			y: -5.5d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "41C8424EA4201300"
-			linked_quest: "514728FF6B8D79ED"
-			x: 6.0d
-			y: -6.0d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "454EDADAEC9B5A95"
-			linked_quest: "1220EF6B38060360"
-			x: 0.0d
-			y: 3.0d
+			x: 2.5d
+			y: -5.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -56,17 +56,8 @@
 		{
 			id: "1AC4D26692E74A37"
 			linked_quest: "38B77B4BC0E2D4B3"
-			x: 3.0d
-			y: 5.5d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "1F7DD327A1A9370E"
-			linked_quest: "7755266026728F19"
-			x: 6.0d
-			y: 6.0d
+			x: 5.0d
+			y: -5.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -74,8 +65,8 @@
 		{
 			id: "2F22B19FB0698497"
 			linked_quest: "3A4861ED76B711D3"
-			x: 12.0d
-			y: 3.0d
+			x: 2.5d
+			y: 5.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -91,376 +82,160 @@
 			size: 1.35d
 			tasks: [ { type: "checkmark", id: "73CE81B43FFA8A92" } ]
 			rewards: [
-				{ type: "xp", xp: 35, id: "68E0CD39082CC09D" }
+				{ type: "xp", xp: 75, id: "68E0CD39082CC09D" }
 				{
 					type: "item"
 					item: { id: "iceandfire:dragon_meal", count: 1 }
-					count: 2
+					count: 6
 					id: "3ABC0A498F0F2010"
 				}
 				{
 					type: "item"
-					item: { id: "werewolves:wolf_berries", count: 1 }
-					count: 6
+					item: { id: "werewolves:pelt", count: 1 }
+					count: 4
 					id: "192F539FC277470D"
 				}
 			]
-			dependencies: [ "27A888C397DF9193" ]
+			dependencies: [ "53BC4569F79D17B6", "3480B5673A894E56", "4B12B6F8F6A8AA9B" ]
 		}
 		{
-			id: "21C697E2B5195F34"
-			icon: { id: "werewolves:pelt" }
-			x: 3.0d
+			id: "5CD9DD62E866F792"
+			icon: { id: "iceandfire:dragonsteel_fire_chestplate" }
+			x: 2.5d
 			y: -2.5d
 			shape: "square"
 			size: 1.0d
 			tasks: [
 				{
 					type: "item"
-					item: { id: "werewolves:pelt", count: 1 }
-					count: 4
-					id: "11010AC5C715B0D5"
+					item: { id: "werewolves:white_pelt_helmet", count: 1 }
+					count: 1
+					id: "533A244AEFA694E7"
 				}
 				{
 					type: "item"
-					item: { id: "werewolves:cracked_bone", count: 1 }
-					count: 4
-					id: "7FA7D20D3B82C82D"
+					item: { id: "iceandfire:dragonsteel_fire_chestplate", count: 1 }
+					count: 1
+					id: "6EA197232D38A39F"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:awakened_core", count: 1 }
+					count: 1
+					id: "28D1A20718AB86F6"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 85, id: "6412801931EC9B40" }
+				{ type: "xp", xp: 260, id: "622B2318D918CA18" }
 				{
 					type: "item"
-					item: { id: "werewolves:liver", count: 1 }
-					count: 4
-					id: "7F5462FB296F1E34"
+					item: { id: "vyx:keystone_beast", count: 1 }
+					count: 1
+					id: "55F03BF59EF69F7D"
 				}
 				{
 					type: "item"
-					item: { id: "minecraft:cooked_beef", count: 1 }
-					count: 8
-					id: "6C524E2617FA537D"
+					item: { id: "iceandfire:dragonsteel_lightning_ingot", count: 1 }
+					count: 2
+					id: "3E2A1A83BA8727C9"
 				}
 			]
 			dependencies: [ "2679D9B85C0D3100" ]
 		}
 		{
-			id: "366504773A505CBE"
-			icon: { id: "mutantmonsters:mutant_skeleton_rib" }
-			x: 6.0d
-			y: -3.5d
+			id: "2F1AF5961A0C7B29"
+			icon: { id: "iceandfire:dragonarmor_diamond_body" }
+			x: 2.5d
+			y: 0.0d
 			shape: "square"
 			size: 1.0d
 			tasks: [
 				{
 					type: "item"
-					item: { id: "mutantmonsters:mutant_skeleton_rib", count: 1 }
-					count: 4
-					id: "2CBCFFDC4FC21CDB"
+					item: { id: "iceandfire:dragonarmor_diamond_body", count: 1 }
+					count: 1
+					id: "4B9E7096477CF764"
 				}
 				{
 					type: "item"
-					item: { id: "vampirism:injection_empty", count: 1 }
-					count: 2
-					id: "661A7A323E196017"
+					item: { id: "crittersandcompanions:diamond_dragonfly_armor", count: 1 }
+					count: 1
+					id: "10B8FB7E4CE48D07"
+				}
+				{
+					type: "item"
+					item: { id: "species:crankbow", count: 1 }
+					count: 1
+					id: "5BF1000393E5CCA1"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 135, id: "538F4DEBE64CE84A" }
+				{ type: "xp", xp: 225, id: "28FBC872FF266F35" }
 				{
 					type: "item"
-					item: { id: "minecraft:golden_apple", count: 1 }
-					count: 2
-					id: "7EAA2424366A5DFA"
+					item: { id: "iceandfire:dragon_stick", count: 1 }
+					count: 1
+					id: "33DBE8BD271C833B"
 				}
 				{
 					type: "item"
-					item: { id: "minecraft:glass", count: 1 }
-					count: 12
-					id: "1BE009E4B4EE89BE"
+					item: { id: "crittersandcompanions:silk_lead", count: 1 }
+					count: 2
+					id: "1EE2E5220EEE9788"
 				}
 			]
-			dependencies: [ "21C697E2B5195F34" ]
+			dependencies: [ "2679D9B85C0D3100" ]
 		}
 		{
-			id: "3E4486B4BDC2DD54"
-			icon: { id: "iceandfire:dragon_stick" }
-			x: 3.0d
+			id: "41E1BC58953ADAAD"
+			icon: { id: "werewolves:werewolf_minion_charm" }
+			x: 2.5d
 			y: 2.5d
 			shape: "square"
 			size: 1.0d
 			tasks: [
 				{
 					type: "item"
-					item: { id: "iceandfire:dragon_meal", count: 1 }
-					count: 4
-					id: "3E77129E299BEF6D"
+					item: { id: "werewolves:werewolf_minion_charm", count: 1 }
+					count: 1
+					id: "7C9E5A9EEC32DE43"
 				}
 				{
 					type: "item"
-					item: { id: "iceandfire:dragon_stick", count: 1 }
+					item: { id: "wildernature:fur_cloak", count: 1 }
 					count: 1
-					id: "38D04B9F7E131CE2"
+					id: "769D860B2B0D285C"
+				}
+				{
+					type: "item"
+					item: { id: "naturalist:capture_net", count: 1 }
+					count: 1
+					id: "45FE36584F499598"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 90, id: "2C9CDCEC7643E611" }
+				{ type: "xp", xp: 215, id: "1B013353B492E480" }
 				{
 					type: "item"
-					item: { id: "iceandfire:dragon_meal", count: 1 }
-					count: 4
-					id: "51B72EBCEBEFF574"
+					item: { id: "wildernature:bison_horn", count: 1 }
+					count: 2
+					id: "7BFAE265598E8318"
 				}
 				{
 					type: "item"
-					item: { id: "minecraft:bone", count: 1 }
-					count: 12
-					id: "4E669D4AC1C2A8F4"
+					item: { id: "naturalist:antler", count: 1 }
+					count: 2
+					id: "566638DEF7ED6BA0"
 				}
 			]
 			dependencies: [ "2679D9B85C0D3100" ]
 		}
 		{
-			id: "6BFCBAE8C4278F70"
-			icon: { id: "iceandfire:dragonarmor_iron_body" }
-			x: 6.0d
-			y: 3.5d
-			shape: "square"
-			size: 1.0d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "iceandfire:diamond_hippogryph_armor", count: 1 }
-					count: 1
-					id: "1089A67EA7E57B2B"
-				}
-				{
-					type: "item"
-					item: { id: "iceandfire:dragonarmor_iron_body", count: 1 }
-					count: 1
-					id: "62D63BC40AAC13A7"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 145, id: "46AC3F68C3F8EBC2" }
-				{
-					type: "item"
-					item: { id: "iceandfire:dragonarmor_iron_head", count: 1 }
-					count: 1
-					id: "2BDFBCEF22A078A0"
-				}
-				{
-					type: "item"
-					item: { id: "iceandfire:dragonarmor_iron_neck", count: 1 }
-					count: 1
-					id: "637A9DD222E16F77"
-				}
-			]
-			dependencies: [ "3E4486B4BDC2DD54" ]
-		}
-		{
-			id: "1B339C93F1604089"
-			icon: { id: "iceandfire:summoning_crystal_fire" }
-			x: 9.0d
-			y: -2.0d
-			shape: "hexagon"
-			size: 1.2d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "werewolves:dark_pelt", count: 1 }
-					count: 2
-					id: "61A581CC80C2AAFE"
-				}
-				{
-					type: "item"
-					item: { id: "iceandfire:summoning_crystal_fire", count: 1 }
-					count: 1
-					id: "3ED623B2B2122243"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 200, id: "258D90F59AF88A83" }
-				{
-					type: "item"
-					item: { id: "werewolves:dark_pelt", count: 1 }
-					count: 2
-					id: "252A352248CF237B"
-				}
-				{
-					type: "item"
-					item: { id: "minecraft:ender_pearl", count: 1 }
-					count: 4
-					id: "7763987BA22EC94E"
-				}
-			]
-			dependencies: [ "21C697E2B5195F34", "3E4486B4BDC2DD54" ]
-		}
-		{
-			id: "49A0E541424AC00B"
-			icon: { id: "iceandfire:fire_dragon_blood" }
-			x: 9.0d
-			y: 2.0d
-			shape: "hexagon"
-			size: 1.2d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "create:blaze_burner", count: 1 }
-					count: 1
-					id: "27765C9C047C8395"
-				}
-				{
-					type: "item"
-					item: { id: "iceandfire:fire_dragon_blood", count: 1 }
-					count: 2
-					id: "68FAFC5295F93D97"
-				}
-				{
-					type: "item"
-					item: { id: "silentgear:crimson_steel_ingot", count: 1 }
-					count: 2
-					id: "200E54DB2C951AC3"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 220, id: "57488A0793C8FAFC" }
-				{
-					type: "item"
-					item: { id: "create:cinder_flour", count: 1 }
-					count: 8
-					id: "1B3F7DB3B2CAFDAB"
-				}
-				{
-					type: "item"
-					item: { id: "silentgear:crimson_iron_ingot", count: 1 }
-					count: 4
-					id: "62C024C6C56A248A"
-				}
-			]
-			dependencies: [ "366504773A505CBE", "6BFCBAE8C4278F70" ]
-		}
-		{
-			id: "204B2C51FFC988B4"
-			icon: { id: "iceandfire:dragonarmor_diamond_body" }
-			x: 12.0d
+			id: "7667F70EB6001F81"
+			icon: { id: "iceandfire:fire_dragon_heart" }
+			x: 5.0d
 			y: 0.0d
 			shape: "diamond"
-			size: 1.0d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "werewolves:white_pelt", count: 1 }
-					count: 2
-					id: "1492C52ABD542DF0"
-				}
-				{
-					type: "item"
-					item: { id: "draconicevolution:module_core", count: 1 }
-					count: 2
-					id: "4E1C93B2C70B4098"
-				}
-				{
-					type: "item"
-					item: { id: "iceandfire:dragonarmor_diamond_body", count: 1 }
-					count: 1
-					id: "2E8DE832BFFC4EF2"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 300, id: "693608EE91BAAA4B" }
-				{
-					type: "item"
-					item: { id: "draconicevolution:draconium_ingot", count: 1 }
-					count: 6
-					id: "3D08E0C96805EE84"
-				}
-				{
-					type: "item"
-					item: { id: "iceandfire:dragonbone", count: 1 }
-					count: 8
-					id: "6A7A55B45596337E"
-				}
-			]
-			dependencies: [ "1B339C93F1604089", "49A0E541424AC00B" ]
-		}
-		{
-			id: "262157CCE5494783"
-			icon: { id: "vyx:crest_beastrider" }
-			x: 14.5d
-			y: 0.0d
-			shape: "octagon"
-			size: 1.0d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "vyx:crest_beastrider", count: 1 }
-					count: 1
-					id: "1EE7C8F2BC8D2E03"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 480, id: "103F41673900D11C" }
-				{
-					type: "item"
-					item: { id: "iceandfire:dragon_meal", count: 1 }
-					count: 8
-					id: "2DC8CED796A9FB52"
-				}
-				{
-					type: "item"
-					item: { id: "werewolves:wolf_berries", count: 1 }
-					count: 8
-					id: "6708C417E995E6CF"
-				}
-				{
-					type: "item"
-					item: { id: "minecraft:experience_bottle", count: 1 }
-					count: 20
-					id: "471571BF9DCD8C19"
-				}
-			]
-			dependencies: [ "204B2C51FFC988B4" ]
-		}
-		{
-			id: "2EBBFBFE0BF80FB5"
-			icon: { id: "mutantmonsters:mutant_skeleton_rib" }
-			x: 6.0d
-			y: -1.0d
-			shape: "octagon"
-			size: 1.0d
-			tasks: [
-				{
-					type: "kill"
-					entity: "mutantmonsters:mutant_skeleton"
-					value: 1
-					id: "27F83EA12E157F47"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 150, id: "334CACE3629BA525" }
-				{
-					type: "item"
-					item: { id: "minecraft:bone", count: 1 }
-					count: 16
-					id: "49A349DAB23D596C"
-				}
-				{
-					type: "item"
-					item: { id: "minecraft:golden_apple", count: 1 }
-					count: 2
-					id: "6C93DF6345AF09B5"
-				}
-			]
-			dependencies: [ "366504773A505CBE" ]
-		}
-		{
-			id: "7667F70EB6001F81"
-			icon: { id: "iceandfire:fire_dragon_blood" }
-			x: 9.0d
-			y: 4.5d
-			shape: "octagon"
 			size: 1.0d
 			tasks: [
 				{
@@ -471,21 +246,65 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 250, id: "3A9849FBB08DBE72" }
+				{ type: "xp", xp: 330, id: "3A9849FBB08DBE72" }
 				{
 					type: "item"
-					item: { id: "iceandfire:dragonbone", count: 1 }
-					count: 8
+					item: { id: "iceandfire:fire_dragon_heart", count: 1 }
+					count: 1
 					id: "2D153CBD16799B86"
 				}
 				{
 					type: "item"
-					item: { id: "minecraft:experience_bottle", count: 1 }
-					count: 18
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 3
 					id: "61E4E2F288C72A59"
 				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 16
+					id: "630D4AA2745B9C7A"
+				}
 			]
-			dependencies: [ "49A0E541424AC00B" ]
+			dependencies: [ "5CD9DD62E866F792", "2F1AF5961A0C7B29", "41E1BC58953ADAAD" ]
+		}
+		{
+			id: "262157CCE5494783"
+			icon: { id: "vyx:crest_beastrider" }
+			x: 7.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:crest_beastrider", count: 1 }
+					count: 1
+					id: "1EE7C8F2BC8D2E03"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 450, id: "103F41673900D11C" }
+				{
+					type: "item"
+					item: { id: "iceandfire:dragonsteel_fire_ingot", count: 1 }
+					count: 4
+					id: "2DC8CED796A9FB52"
+				}
+				{
+					type: "item"
+					item: { id: "werewolves:white_pelt", count: 1 }
+					count: 4
+					id: "6708C417E995E6CF"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 24
+					id: "471571BF9DCD8C19"
+				}
+			]
+			dependencies: [ "7667F70EB6001F81" ]
 		}
 	]
 }

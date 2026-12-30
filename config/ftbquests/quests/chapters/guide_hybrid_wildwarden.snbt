@@ -1,0 +1,280 @@
+{
+	id: "32E1B212D15AA247"
+	filename: "guide_hybrid_wildwarden"
+	group: "4E98F8BC7E938368"
+	icon: { id: "vyx:crest_wildwarden" }
+	autofocus_id: "4B000B503EEE4D22"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 44
+	quest_links: [
+		{
+			id: "7E2C89CC74B7AA25"
+			linked_quest: "27A888C397DF9193"
+			x: -5.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "20882660D5D5AAAD"
+			linked_quest: "4B12B6F8F6A8AA9B"
+			x: -2.5d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "255F12303AE89F33"
+			linked_quest: "11D86E71BC9EE30B"
+			x: -2.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "24FBE38781DBE819"
+			linked_quest: "489772E55FA6869E"
+			x: -2.5d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "29215CC6C49BDAAD"
+			linked_quest: "51737374F936F86E"
+			x: 2.5d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "29C9D29D36B6E9FA"
+			linked_quest: "731D001EFC93BBED"
+			x: 2.5d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "17A875865CD307C6"
+			linked_quest: "53D9D96789B8FE13"
+			x: 5.0d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "4B000B503EEE4D22"
+			icon: { id: "vyx:crest_wildwarden" }
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [ { type: "checkmark", id: "45B3B178428C2423" } ]
+			rewards: [
+				{ type: "xp", xp: 40, id: "2A095FA4AE476524" }
+				{
+					type: "item"
+					item: { id: "minecraft:arrow", count: 1 }
+					count: 32
+					id: "18A32124F6829852"
+				}
+				{
+					type: "item"
+					item: { id: "farmersdelight:chicken_sandwich", count: 1 }
+					count: 4
+					id: "411F5A442FBFC2EF"
+				}
+			]
+			dependencies: [ "4B12B6F8F6A8AA9B", "11D86E71BC9EE30B", "489772E55FA6869E" ]
+		}
+		{
+			id: "19C59DEE667316DB"
+			icon: { id: "wildernature:diamond_ammunition" }
+			x: 2.5d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "naturalist:knapsack", count: 1 }
+					count: 1
+					id: "3066DE6798ECDEE9"
+				}
+				{
+					type: "item"
+					item: { id: "wildernature:diamond_ammunition", count: 1 }
+					count: 4
+					id: "48C53A1D5494546F"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 135, id: "3BE99769B7D0933A" }
+				{
+					type: "item"
+					item: { id: "naturalist:cooked_venison", count: 1 }
+					count: 8
+					id: "332D21F97B9533C7"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:arrow", count: 1 }
+					count: 24
+					id: "5245700F09ED8767"
+				}
+			]
+			dependencies: [ "4B000B503EEE4D22" ]
+		}
+		{
+			id: "13D726D117BD359D"
+			icon: { id: "simplybows:upgrades/enchanted_bow_string" }
+			x: 2.5d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "simplybows:upgrades/enchanted_bow_string", count: 1 }
+					count: 1
+					id: "406B0A5183AB14B8"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:brew_of_spikeskin", count: 1 }
+					count: 1
+					id: "1479A4AA301B6E9B"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 145, id: "27BDA46407FC97ED" }
+				{
+					type: "item"
+					item: { id: "hexalia:rustic_bottle", count: 1 }
+					count: 4
+					id: "78FAB3755E9CF1AC"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:amethyst_shard", count: 1 }
+					count: 6
+					id: "7330E33F8E07C24A"
+				}
+			]
+			dependencies: [ "4B000B503EEE4D22" ]
+		}
+		{
+			id: "4FF0CDAFFD45AE8E"
+			icon: { id: "wildernature:fur_cloak" }
+			x: 2.5d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "wildernature:fur_cloak", count: 1 }
+					count: 1
+					id: "7DAA02A285C1D1CB"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:clarity_idol", count: 1 }
+					count: 1
+					id: "3851790615C52FF2"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 150, id: "59CDC99AF89F6FC1" }
+				{
+					type: "item"
+					item: { id: "naturalist:fur", count: 1 }
+					count: 6
+					id: "4DEB48220B85EF7F"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:salt", count: 1 }
+					count: 8
+					id: "6CF83E5BD178452B"
+				}
+			]
+			dependencies: [ "4B000B503EEE4D22" ]
+		}
+		{
+			id: "54EEEE7ACE98B88F"
+			icon: { id: "block_factorys_bosses:sandworm_gauntlet" }
+			x: 5.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "block_factorys_bosses:sandworm_gauntlet", count: 1 }
+					count: 1
+					id: "367F69C49517EE0B"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 260, id: "5B0F374813C56FBD" }
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 20
+					id: "3EC58BFEEDDC3F3F"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_carrot", count: 1 }
+					count: 12
+					id: "531E1D71CEAA6C81"
+				}
+			]
+			dependencies: [ "19C59DEE667316DB", "13D726D117BD359D", "4FF0CDAFFD45AE8E" ]
+		}
+		{
+			id: "43AB99022B454A78"
+			icon: { id: "vyx:crest_wildwarden" }
+			x: 7.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:crest_wildwarden", count: 1 }
+					count: 1
+					id: "6576C8B28954E126"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 380, id: "15F2BCB9EFC187CB" }
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 24
+					id: "563A8BF9A6540219"
+				}
+				{
+					type: "item"
+					item: { id: "spartan_weaponry_unofficial:large_arrow_quiver", count: 1 }
+					count: 1
+					id: "3C8A802EC688BBDD"
+				}
+			]
+			dependencies: [ "54EEEE7ACE98B88F" ]
+		}
+	]
+}

@@ -1,0 +1,316 @@
+{
+	id: "4298A9D4ACAF95B5"
+	filename: "guide_hybrid_aegisvanguard"
+	group: "7F6E21F4ABA83194"
+	icon: { id: "vyx:crest_aegisvanguard" }
+	autofocus_id: "647D08E94B78661B"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 34
+	quest_links: [
+		{
+			id: "1654BE3F7F85063A"
+			linked_quest: "27A888C397DF9193"
+			x: -5.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "1D2CA837DE28ED6B"
+			linked_quest: "6EF0751129B06811"
+			x: -2.5d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2CA9F76CA32E9EFE"
+			linked_quest: "2AA571E5F1B2F6FE"
+			x: -2.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "1C6888C91E11B9D1"
+			linked_quest: "53BC4569F79D17B6"
+			x: -2.5d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "4F3E158953C35A33"
+			linked_quest: "473A445E61726DB9"
+			x: 2.5d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2F0525C067F5FACC"
+			linked_quest: "796658C75FB94085"
+			x: 2.5d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "603D99064B383B93"
+			linked_quest: "29A1A726E216BF1D"
+			x: 5.0d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "647D08E94B78661B"
+			icon: { id: "vyx:crest_aegisvanguard" }
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [ { type: "checkmark", id: "65622251C41FE9B0" } ]
+			rewards: [
+				{ type: "xp", xp: 40, id: "75C270539F585134" }
+				{
+					type: "item"
+					item: { id: "pneumaticcraft:ingot_iron_compressed", count: 1 }
+					count: 6
+					id: "19EFA62FDD320671"
+				}
+				{
+					type: "item"
+					item: { id: "werewolves:wolf_berries", count: 1 }
+					count: 8
+					id: "13750411564C6953"
+				}
+			]
+			dependencies: [ "6EF0751129B06811", "2AA571E5F1B2F6FE", "53BC4569F79D17B6" ]
+		}
+		{
+			id: "4269728B5BF199AA"
+			icon: { id: "pneumaticcraft:pneumatic_chestplate" }
+			x: 2.5d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "pneumaticcraft:pneumatic_chestplate", count: 1 }
+					count: 1
+					id: "564DC8D719117B47"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:draconium_core", count: 1 }
+					count: 2
+					id: "108A539208032FF8"
+				}
+				{
+					type: "item"
+					item: { id: "appliedpneumatics:me_pressure_interface_block", count: 1 }
+					count: 1
+					id: "1D344EC273B754DA"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 185, id: "2874D83753405E7A" }
+				{
+					type: "item"
+					item: { id: "pneumaticcraft:armor_upgrade", count: 1 }
+					count: 2
+					id: "36DE910813020B6C"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:draconium_ingot", count: 1 }
+					count: 4
+					id: "5687D33649AEF603"
+				}
+			]
+			dependencies: [ "647D08E94B78661B" ]
+		}
+		{
+			id: "1A4EF2F71EEAD486"
+			icon: { id: "werewolves:dark_pelt" }
+			x: 2.5d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "divinerpg:arlemite_ingot", count: 1 }
+					count: 4
+					id: "61E81F0E466FBC95"
+				}
+				{
+					type: "item"
+					item: { id: "werewolves:dark_pelt", count: 1 }
+					count: 4
+					id: "77774A72DA5C5136"
+				}
+				{
+					type: "item"
+					item: { id: "werewolves:white_pelt", count: 1 }
+					count: 2
+					id: "1F127F3D944A984E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 190, id: "47573EBAC5F64D18" }
+				{
+					type: "item"
+					item: { id: "werewolves:white_pelt_upgrade_smithing_template", count: 1 }
+					count: 1
+					id: "1969B8CBFF11A6DB"
+				}
+				{
+					type: "item"
+					item: { id: "divinerpg:rupee_ingot", count: 1 }
+					count: 2
+					id: "1846041ED443DB60"
+				}
+			]
+			dependencies: [ "647D08E94B78661B" ]
+		}
+		{
+			id: "3EC1EDA8975597E6"
+			icon: { id: "pneumaticcraft:printed_circuit_board" }
+			x: 2.5d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "pneumaticcraft:printed_circuit_board", count: 1 }
+					count: 2
+					id: "11CC9E247F3875A4"
+				}
+				{
+					type: "item"
+					item: { id: "ae2:wireless_receiver", count: 1 }
+					count: 1
+					id: "66FF12AD77A81855"
+				}
+				{
+					type: "item"
+					item: { id: "enderio:dark_steel_ingot", count: 1 }
+					count: 4
+					id: "26C784585751090D"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 185, id: "36BBFE5F34E1708A" }
+				{
+					type: "item"
+					item: { id: "ae2:engineering_processor", count: 1 }
+					count: 4
+					id: "4829E438D4F3A684"
+				}
+				{
+					type: "item"
+					item: { id: "pneumaticcraft:speed_upgrade", count: 1 }
+					count: 2
+					id: "4BC64498481584E5"
+				}
+			]
+			dependencies: [ "647D08E94B78661B" ]
+		}
+		{
+			id: "2F29FEBDFD3D4BC5"
+			icon: { id: "legendary_monsters:withered_bone" }
+			x: 5.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "legendary_monsters:withered_bone", count: 1 }
+					count: 1
+					id: "6C8A3EA1EE35FE5F"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 295, id: "5C6B15DA197A32E9" }
+				{
+					type: "item"
+					item: { id: "draconicevolution:wyvern_core", count: 1 }
+					count: 1
+					id: "4CFA634D88318D43"
+				}
+				{
+					type: "item"
+					item: { id: "werewolves:white_pelt", count: 1 }
+					count: 2
+					id: "4489F022A4B58A8D"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 20
+					id: "603B47D2C5E215B7"
+				}
+			]
+			dependencies: [ "4269728B5BF199AA", "1A4EF2F71EEAD486", "3EC1EDA8975597E6" ]
+		}
+		{
+			id: "7FE2E890CF31FC79"
+			icon: { id: "vyx:crest_aegisvanguard" }
+			x: 7.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:crest_aegisvanguard", count: 1 }
+					count: 1
+					id: "478B2032323507E4"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 380, id: "442310D16941E410" }
+				{
+					type: "item"
+					item: { id: "pneumaticcraft:printed_circuit_board", count: 1 }
+					count: 2
+					id: "5777F4DBC2DA35FD"
+				}
+				{
+					type: "item"
+					item: { id: "ae2:engineering_processor", count: 1 }
+					count: 4
+					id: "5541DA07C5810D4F"
+				}
+				{
+					type: "item"
+					item: { id: "divinerpg:rupee_ingot", count: 1 }
+					count: 2
+					id: "5989123716A59638"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 24
+					id: "4CF9C5A3BEFFF7FB"
+				}
+			]
+			dependencies: [ "2F29FEBDFD3D4BC5" ]
+		}
+	]
+}

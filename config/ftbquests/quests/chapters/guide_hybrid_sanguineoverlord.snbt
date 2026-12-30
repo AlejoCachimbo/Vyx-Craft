@@ -1,0 +1,298 @@
+{
+	id: "459E42608BDF673E"
+	filename: "guide_hybrid_sanguineoverlord"
+	group: "2F5426CF732A5765"
+	icon: { id: "vyx:crest_sanguineoverlord" }
+	autofocus_id: "51F559672407C7CA"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 35
+	quest_links: [
+		{
+			id: "204DBCC4C6654ECA"
+			linked_quest: "27A888C397DF9193"
+			x: -5.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "4043AC048FB802F6"
+			linked_quest: "63422BF1D43AB3D5"
+			x: -2.5d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "26E49DAAD965C9BD"
+			linked_quest: "275282FF29895524"
+			x: -2.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "494738709496BE00"
+			linked_quest: "7B47A696B550E5ED"
+			x: -2.5d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "3916CE61D6272D62"
+			linked_quest: "514728FF6B8D79ED"
+			x: 2.5d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "25DCE597BEBE6F8A"
+			linked_quest: "231A2403F1C95569"
+			x: 2.5d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "698DCFAB66CB5DEB"
+			linked_quest: "703819DC5C3CEBCE"
+			x: 5.0d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "51F559672407C7CA"
+			icon: { id: "vyx:crest_sanguineoverlord" }
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [ { type: "checkmark", id: "3205252609260C89" } ]
+			rewards: [
+				{ type: "xp", xp: 40, id: "7CA1E6309904FF3D" }
+				{
+					type: "item"
+					item: { id: "vampirism:blood_bottle", count: 1 }
+					count: 4
+					id: "4B1C28182E6F06C8"
+				}
+				{
+					type: "item"
+					item: { id: "neovitae:tabula_rasa", count: 1 }
+					count: 4
+					id: "149FF41166BA7B93"
+				}
+			]
+			dependencies: [ "63422BF1D43AB3D5", "275282FF29895524", "7B47A696B550E5ED" ]
+		}
+		{
+			id: "72BAD0D5D0D522A4"
+			icon: { id: "neovitae:tabula_robur" }
+			x: 2.5d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vampirism:blood_infused_iron_ingot", count: 1 }
+					count: 4
+					id: "3D968E590CB74D3D"
+				}
+				{
+					type: "item"
+					item: { id: "neovitae:tabula_robur", count: 1 }
+					count: 2
+					id: "21D5EA5B2CAF586A"
+				}
+				{
+					type: "item"
+					item: { id: "evilcraft:dark_tank", count: 1 }
+					count: 1
+					id: "561CA0702FCDF6FC"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 140, id: "14CD9BD8C30A1D44" }
+				{
+					type: "item"
+					item: { id: "evilcraft:condensed_blood", count: 1 }
+					count: 6
+					id: "54C12F8B253CA8F3"
+				}
+				{
+					type: "item"
+					item: { id: "vampirism:vampire_fang", count: 1 }
+					count: 4
+					id: "6A8D9BBDBD5CC674"
+				}
+			]
+			dependencies: [ "51F559672407C7CA" ]
+		}
+		{
+			id: "32AA321994D395E7"
+			icon: { id: "evilcraft:dark_power_gem" }
+			x: 2.5d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "neovitae:hellfire_forge", count: 1 }
+					count: 1
+					id: "550E79CE457B5B51"
+				}
+				{
+					type: "item"
+					item: { id: "evilcraft:dark_power_gem", count: 1 }
+					count: 2
+					id: "39D77C1FA172DD29"
+				}
+				{
+					type: "item"
+					item: { id: "cataclysm:black_steel_ingot", count: 1 }
+					count: 2
+					id: "4A7FD0B71EA6CCB6"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 150, id: "216CF268097D6F58" }
+				{
+					type: "item"
+					item: { id: "cataclysm:black_steel_ingot", count: 1 }
+					count: 2
+					id: "24955700E51F2D7D"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 8
+					id: "35CB10498B4F0644"
+				}
+			]
+			dependencies: [ "51F559672407C7CA" ]
+		}
+		{
+			id: "6FDD89073EBBFC30"
+			icon: { id: "vampirism:blood_infused_enhanced_iron_ingot" }
+			x: 2.5d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vampirism:blood_infused_enhanced_iron_ingot", count: 1 }
+					count: 2
+					id: "39F91427545B88F9"
+				}
+				{
+					type: "item"
+					item: { id: "vampiresdelight:blood_wine_bottle", count: 1 }
+					count: 2
+					id: "6A1B39A5C7A60F80"
+				}
+				{
+					type: "item"
+					item: { id: "cataclysm:desert_eye", count: 1 }
+					count: 1
+					id: "655CDA0602D39BD0"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 160, id: "26F4D9D4B38EE8EB" }
+				{
+					type: "item"
+					item: { id: "vampiresdelight:blood_pie", count: 1 }
+					count: 2
+					id: "7F37601A8609A668"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_carrot", count: 1 }
+					count: 6
+					id: "2D9261C8BFD48600"
+				}
+			]
+			dependencies: [ "51F559672407C7CA" ]
+		}
+		{
+			id: "69D78155D389F700"
+			icon: { id: "cataclysm:ancient_metal_ingot" }
+			x: 5.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "cataclysm:ancient_metal_ingot", count: 1 }
+					count: 1
+					id: "3EECBE33F8754C94"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 260, id: "55C0D3E9AD25BAC8" }
+				{
+					type: "item"
+					item: { id: "neovitae:tabula_robur", count: 1 }
+					count: 4
+					id: "23559C7065CD3867"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 16
+					id: "669D8F80ED40AB33"
+				}
+			]
+			dependencies: [ "72BAD0D5D0D522A4", "32AA321994D395E7", "6FDD89073EBBFC30" ]
+		}
+		{
+			id: "7F84F68C5EADA21C"
+			icon: { id: "vyx:crest_sanguineoverlord" }
+			x: 7.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:crest_sanguineoverlord", count: 1 }
+					count: 1
+					id: "561642ABDF591C81"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 380, id: "1381F5252941E5CC" }
+				{
+					type: "item"
+					item: { id: "vampiresdelight:blood_wine_bottle", count: 1 }
+					count: 4
+					id: "1F073F4A4177E49A"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 20
+					id: "7279C36D028C6538"
+				}
+			]
+			dependencies: [ "69D78155D389F700" ]
+		}
+	]
+}

@@ -1,27 +1,45 @@
 {
 	id: "5706E5F8E84617C1"
 	filename: "guide_hybrid_bloodknight"
-	group: "6B84502A8B330516"
+	group: "2F5426CF732A5765"
 	icon: { id: "vyx:crest_bloodknight" }
 	autofocus_id: "6F452E6A6BFC526B"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 21
+	order_index: 36
 	quest_links: [
 		{
 			id: "3ADB828290892FBC"
 			linked_quest: "27A888C397DF9193"
-			x: -3.0d
+			x: -5.0d
 			y: 0.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
 		}
 		{
-			id: "1A66AAE4F094A519"
-			linked_quest: "29608B835C45634B"
-			x: 0.0d
-			y: -3.0d
+			id: "2B0F4F21347E5DE2"
+			linked_quest: "63422BF1D43AB3D5"
+			x: -2.5d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "1C6C2242F478C052"
+			linked_quest: "2AC21B1A82779FD8"
+			x: -2.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "3F05CE3A9F705AE4"
+			linked_quest: "4E2FD695D53A602C"
+			x: -2.5d
+			y: 2.5d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -29,35 +47,8 @@
 		{
 			id: "612B4EF6AEBD07AA"
 			linked_quest: "514728FF6B8D79ED"
-			x: 3.0d
-			y: -5.5d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "16A88F23DFD56519"
-			linked_quest: "158D27A383F584E7"
-			x: 6.0d
-			y: -5.5d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "27AAAE7FD7F7AE3B"
-			linked_quest: "231A2403F1C95569"
-			x: 9.0d
-			y: -5.5d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "75D096008964A304"
-			linked_quest: "5DFAED126FE382A5"
-			x: 0.0d
-			y: 3.0d
+			x: 2.5d
+			y: -5.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -65,17 +56,17 @@
 		{
 			id: "21902D8BAD12D441"
 			linked_quest: "1F580C2320966BCF"
-			x: 3.0d
-			y: 5.5d
+			x: 2.5d
+			y: 5.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
 		}
 		{
-			id: "1B5838AE5DE9CE36"
-			linked_quest: "51737374F936F86E"
-			x: 6.0d
-			y: 5.5d
+			id: "11E7B45801D0B1D3"
+			linked_quest: "12F7A39B7BEA4E96"
+			x: 5.0d
+			y: -5.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -91,7 +82,7 @@
 			size: 1.35d
 			tasks: [ { type: "checkmark", id: "39DFCDF762DB101F" } ]
 			rewards: [
-				{ type: "xp", xp: 35, id: "4E6C2406D14BB7F9" }
+				{ type: "xp", xp: 40, id: "4E6C2406D14BB7F9" }
 				{
 					type: "item"
 					item: { id: "vampirism:blood_bottle", count: 1 }
@@ -100,17 +91,17 @@
 				}
 				{
 					type: "item"
-					item: { id: "silentgear:blueprint_paper", count: 1 }
+					item: { id: "silentgear:crimson_iron_ingot", count: 1 }
 					count: 4
 					id: "4E42125D7DB8D774"
 				}
 			]
-			dependencies: [ "27A888C397DF9193" ]
+			dependencies: [ "63422BF1D43AB3D5", "2AC21B1A82779FD8", "4E2FD695D53A602C" ]
 		}
 		{
-			id: "27CD091178045118"
-			icon: { id: "vampirism:blood_infused_iron_ingot" }
-			x: 3.0d
+			id: "3F4507F0CCD4D023"
+			icon: { id: "silentgear:crimson_steel_ingot" }
+			x: 2.5d
 			y: -2.5d
 			shape: "square"
 			size: 1.0d
@@ -119,367 +110,189 @@
 					type: "item"
 					item: { id: "vampirism:blood_infused_iron_ingot", count: 1 }
 					count: 4
-					id: "32A45783451B3ADC"
+					id: "6E0EFC5302243D02"
 				}
 				{
 					type: "item"
-					item: { id: "vampirism:umbrella", count: 1 }
-					count: 1
-					id: "213024182F18FDF0"
+					item: { id: "create_vampirism:bloody_mass", count: 1 }
+					count: 2
+					id: "1FAE7057BA64F973"
+				}
+				{
+					type: "item"
+					item: { id: "silentgear:crimson_steel_ingot", count: 1 }
+					count: 2
+					id: "7F3CE1858F0A317F"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 85, id: "197F6BA451F8EAB9" }
+				{ type: "xp", xp: 140, id: "26E30A0186DA961E" }
 				{
 					type: "item"
-					item: { id: "vampirism:vampire_orchid", count: 1 }
-					count: 4
-					id: "165CF2CD56F527AA"
+					item: { id: "silentgear:crimson_repair_kit", count: 1 }
+					count: 1
+					id: "544B38429AB65D15"
 				}
 				{
 					type: "item"
-					item: { id: "minecraft:iron_ingot", count: 1 }
-					count: 8
-					id: "281B40511E321761"
+					item: { id: "vampirism:vampire_fang", count: 1 }
+					count: 4
+					id: "4E3EAA6CB295C272"
 				}
 			]
 			dependencies: [ "6F452E6A6BFC526B" ]
 		}
 		{
-			id: "3DC7B5DF3FA2DDD3"
+			id: "3B36608CBEECB220"
+			icon: { id: "simplyswords:runic_claymore" }
+			x: 2.5d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "simplyswords:runic_claymore", count: 1 }
+					count: 1
+					id: "19323546CAB9053A"
+				}
+				{
+					type: "item"
+					item: { id: "hexerei:blood_sigil", count: 1 }
+					count: 1
+					id: "267943C7CCD50BCE"
+				}
+				{
+					type: "item"
+					item: { id: "hexerei:infused_fabric", count: 1 }
+					count: 2
+					id: "5693FED79512187B"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 150, id: "4E591754426C365A" }
+				{
+					type: "item"
+					item: { id: "simplyswords:runic_tablet", count: 1 }
+					count: 1
+					id: "487FEB5BC01ADF0C"
+				}
+				{
+					type: "item"
+					item: { id: "hexerei:dried_belladonna_flowers", count: 1 }
+					count: 4
+					id: "786F334A4A1CEE89"
+				}
+			]
+			dependencies: [ "6F452E6A6BFC526B" ]
+		}
+		{
+			id: "2EEDE0939809C860"
 			icon: { id: "vampiresdelight:blood_pie" }
-			x: 6.0d
-			y: -2.5d
+			x: 2.5d
+			y: 2.5d
 			shape: "square"
 			size: 1.0d
 			tasks: [
 				{
 					type: "item"
 					item: { id: "vampiresdelight:blood_pie", count: 1 }
-					count: 1
-					id: "47E5765350D3ECA1"
+					count: 2
+					id: "1FFBF55F7E100F71"
 				}
 				{
 					type: "item"
-					item: { id: "vampiresdelight:blood_sausage", count: 1 }
-					count: 2
-					id: "46192EEE730DDA1D"
+					item: { id: "hexalia:brew_of_bloodlust", count: 1 }
+					count: 1
+					id: "2162FC121CE07FE9"
+				}
+				{
+					type: "item"
+					item: { id: "hexerei:mixing_cauldron", count: 1 }
+					count: 1
+					id: "38C71B509373F4DA"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 120, id: "1EF052A87C6E3BAA" }
+				{ type: "xp", xp: 150, id: "192553CFEA1E016B" }
 				{
 					type: "item"
 					item: { id: "vampiresdelight:blood_syrup", count: 1 }
 					count: 4
-					id: "4780344DD18BA2C1"
+					id: "2BF5BE92FC4505DA"
 				}
 				{
 					type: "item"
-					item: { id: "farmersdelight:pie_crust", count: 1 }
-					count: 2
-					id: "557C7D41FE6172C7"
-				}
-			]
-			dependencies: [ "27CD091178045118" ]
-		}
-		{
-			id: "2AD1F3C9E8AA9E10"
-			icon: { id: "silentgear:chestplate_blueprint" }
-			x: 3.0d
-			y: 2.5d
-			shape: "square"
-			size: 1.0d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "silentgear:chestplate_blueprint", count: 1 }
-					count: 1
-					id: "23EB5692A712B200"
-				}
-				{
-					type: "item"
-					item: { id: "silentgear:crimson_iron_ingot", count: 1 }
-					count: 4
-					id: "21BE3D835E612200"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 85, id: "40DDB05914B7962F" }
-				{
-					type: "item"
-					item: { id: "silentgear:glowing_dust", count: 1 }
-					count: 6
-					id: "6926695843CB7A4A"
-				}
-				{
-					type: "item"
-					item: { id: "minecraft:iron_ingot", count: 1 }
+					item: { id: "minecraft:nether_wart", count: 1 }
 					count: 8
-					id: "1B3E24C9A3C76A0A"
+					id: "748CAF5FDA0D5387"
 				}
 			]
 			dependencies: [ "6F452E6A6BFC526B" ]
 		}
 		{
-			id: "717925B04208C0B4"
-			icon: { id: "simplyswords:diamond_claymore" }
-			x: 6.0d
-			y: 2.5d
-			shape: "square"
-			size: 1.0d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "spartan_weaponry_unofficial:diamond_greatsword", count: 1 }
-					count: 1
-					id: "42790E1BAA7354C2"
-				}
-				{
-					type: "item"
-					item: { id: "simplyswords:diamond_claymore", count: 1 }
-					count: 1
-					id: "53E310BCF4373627"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 120, id: "694C4B4CB52D7105" }
-				{
-					type: "item"
-					item: { id: "spartan_weaponry_unofficial:pole", count: 1 }
-					count: 2
-					id: "32DA7EDE7BA63A69"
-				}
-				{
-					type: "item"
-					item: { id: "minecraft:diamond", count: 1 }
-					count: 2
-					id: "608D2EA22B9E5B8E"
-				}
-			]
-			dependencies: [ "2AD1F3C9E8AA9E10" ]
-		}
-		{
-			id: "15816020E9703D43"
-			icon: { id: "create_vampirism:bloody_mass" }
-			x: 9.0d
-			y: -2.0d
-			shape: "hexagon"
-			size: 1.2d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "create_vampirism:bloody_mass", count: 1 }
-					count: 2
-					id: "58CF242FBF948C57"
-				}
-				{
-					type: "item"
-					item: { id: "silentgear:crimson_steel_ingot", count: 1 }
-					count: 2
-					id: "1921C99BB37815C8"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 190, id: "286DE1B04DEAEF5C" }
-				{
-					type: "item"
-					item: { id: "create:sturdy_sheet", count: 1 }
-					count: 4
-					id: "588901366DDB19BB"
-				}
-				{
-					type: "item"
-					item: { id: "silentgear:crimson_repair_kit", count: 1 }
-					count: 1
-					id: "15BE46A03E201118"
-				}
-			]
-			dependencies: [ "3DC7B5DF3FA2DDD3", "2AD1F3C9E8AA9E10" ]
-		}
-		{
-			id: "6D3565929B002A46"
-			icon: { id: "spartan_weaponry_unofficial:netherite_glaive" }
-			x: 9.0d
-			y: 2.0d
-			shape: "hexagon"
-			size: 1.2d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "neovitae:tabula_robur", count: 1 }
-					count: 2
-					id: "444CCB5298385907"
-				}
-				{
-					type: "item"
-					item: { id: "spartan_weaponry_unofficial:netherite_glaive", count: 1 }
-					count: 1
-					id: "2DF5FA3FFA8CDF2C"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 220, id: "58B5C1F5957BFF7B" }
-				{
-					type: "item"
-					item: { id: "neovitae:tabula_rasa", count: 1 }
-					count: 4
-					id: "79A958C97B97950F"
-				}
-				{
-					type: "item"
-					item: { id: "minecraft:netherite_scrap", count: 1 }
-					count: 1
-					id: "3E01152AE6C30797"
-				}
-			]
-			dependencies: [ "27CD091178045118", "717925B04208C0B4" ]
-		}
-		{
-			id: "22285A4449FDF0C5"
-			icon: { id: "simplyswords:runic_claymore" }
-			x: 12.0d
+			id: "580633B361AFEA36"
+			icon: { id: "block_factorys_bosses:knight_sword" }
+			x: 5.0d
 			y: 0.0d
 			shape: "diamond"
 			size: 1.0d
 			tasks: [
 				{
 					type: "item"
-					item: { id: "vampirism:blood_infused_enhanced_iron_ingot", count: 1 }
-					count: 2
-					id: "10F1EA61B7D26FDB"
-				}
-				{
-					type: "item"
-					item: { id: "neovitae:ingot_hellforged", count: 1 }
-					count: 2
-					id: "4FBDBFB405E64073"
-				}
-				{
-					type: "item"
-					item: { id: "simplyswords:runic_claymore", count: 1 }
+					item: { id: "block_factorys_bosses:knight_sword", count: 1 }
 					count: 1
-					id: "2CA7CF437140A52B"
+					id: "4B265FD41AB3C445"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 290, id: "4075F80FA51D1FC6" }
+				{ type: "xp", xp: 260, id: "39D1DB5A9C3D3802" }
 				{
 					type: "item"
-					item: { id: "vampiresdelight:blood_wine_bottle", count: 1 }
-					count: 2
-					id: "3DC63A6C6AB38E6E"
+					item: { id: "silentgear:crimson_steel_ingot", count: 1 }
+					count: 4
+					id: "3568255DD93499D0"
 				}
 				{
 					type: "item"
 					item: { id: "minecraft:experience_bottle", count: 1 }
-					count: 14
-					id: "17068813B2BB675E"
+					count: 16
+					id: "3DE0A05ABC48BE68"
 				}
 			]
-			dependencies: [ "15816020E9703D43", "6D3565929B002A46" ]
+			dependencies: [ "3F4507F0CCD4D023", "3B36608CBEECB220", "2EEDE0939809C860" ]
 		}
 		{
-			id: "5E71D80E64297B60"
+			id: "10AEBD929D728E97"
 			icon: { id: "vyx:crest_bloodknight" }
-			x: 15.0d
+			x: 7.5d
 			y: 0.0d
-			shape: "octagon"
-			size: 1.0d
+			shape: "hexagon"
+			size: 1.35d
 			tasks: [
 				{
 					type: "item"
 					item: { id: "vyx:crest_bloodknight", count: 1 }
 					count: 1
-					id: "1F5135D384E3B3AA"
+					id: "73D13D37F882D4FD"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 460, id: "7AFE044C66A5E79D" }
+				{ type: "xp", xp: 380, id: "6CCC8BF72D67D9FC" }
 				{
 					type: "item"
 					item: { id: "vampiresdelight:blood_pie", count: 1 }
 					count: 4
-					id: "44D90A87D5758DD8"
-				}
-				{
-					type: "item"
-					item: { id: "silentgear:crimson_steel_ingot", count: 1 }
-					count: 4
-					id: "7C53F6F49F1543B0"
+					id: "197F3E7BC8990E52"
 				}
 				{
 					type: "item"
 					item: { id: "minecraft:experience_bottle", count: 1 }
 					count: 20
-					id: "74502EE12F29561D"
+					id: "290B94D9A8B49054"
 				}
 			]
-			dependencies: [ "22285A4449FDF0C5" ]
-		}
-		{
-			id: "17FED696AED04971"
-			icon: { id: "vampirism:vampire_fang" }
-			x: 11.5d
-			y: -4.5d
-			shape: "octagon"
-			size: 1.0d
-			tasks: [
-				{
-					type: "kill"
-					entity: "vampirism:vampire_baron"
-					value: 1
-					id: "12056A4BA1E72730"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 210, id: "1861FB550F07F4AF" }
-				{
-					type: "item"
-					item: { id: "vampirism:blood_bottle", count: 1 }
-					count: 4
-					id: "4527DC7F76695185"
-				}
-				{
-					type: "item"
-					item: { id: "minecraft:experience_bottle", count: 1 }
-					count: 14
-					id: "5EE537B511F68B7E"
-				}
-			]
-			dependencies: [ "15816020E9703D43" ]
-		}
-		{
-			id: "3DC466E4E009212A"
-			icon: { id: "silentgear:crimson_steel_ingot" }
-			x: 12.0d
-			y: 2.5d
-			shape: "octagon"
-			size: 1.0d
-			tasks: [
-				{
-					type: "kill"
-					entity: "block_factorys_bosses:underworld_knight"
-					value: 1
-					id: "7AF34475DB568543"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 300, id: "44E3F25CCC121D3D" }
-				{
-					type: "item"
-					item: { id: "neovitae:tabula_robur", count: 1 }
-					count: 4
-					id: "61FC855438C54F20"
-				}
-				{
-					type: "item"
-					item: { id: "minecraft:experience_bottle", count: 1 }
-					count: 20
-					id: "54970DF072357EE9"
-				}
-			]
-			dependencies: [ "22285A4449FDF0C5" ]
+			dependencies: [ "580633B361AFEA36" ]
 		}
 	]
 }

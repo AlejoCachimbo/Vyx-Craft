@@ -1,27 +1,45 @@
 {
 	id: "43CE03D13A5D0906"
 	filename: "guide_hybrid_skyraider"
-	group: "6B84502A8B330516"
+	group: "7F6E21F4ABA83194"
 	icon: { id: "vyx:crest_skyraider" }
-	autofocus_id: "4AD22D1502BDF271"
+	autofocus_id: "7DDF0D2A8CC67DCF"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 30
+	order_index: 27
 	quest_links: [
 		{
 			id: "69FA38A5E5BC8141"
 			linked_quest: "27A888C397DF9193"
-			x: -3.0d
+			x: -5.0d
 			y: 0.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
 		}
 		{
-			id: "6A6D8CE7D80298C6"
-			linked_quest: "35E332BBAE2AA9BE"
-			x: 2.5d
-			y: -5.0d
+			id: "7F2FFB69E149EA43"
+			linked_quest: "19DE74088F707059"
+			x: -2.5d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "1EDA8A5520363955"
+			linked_quest: "44B45EEF46E26B6C"
+			x: -2.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2E13CCD2A73CB5C8"
+			linked_quest: "14062B13B2B2A95D"
+			x: -2.5d
+			y: 2.5d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -29,26 +47,8 @@
 		{
 			id: "1403491DB07F0623"
 			linked_quest: "645D1FD8FE0E84D4"
-			x: 5.0d
-			y: -6.0d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "2FAE3134D2481858"
-			linked_quest: "75F654D184F46919"
-			x: 9.5d
-			y: -4.5d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "2BB3D187758BDA73"
-			linked_quest: "22E5A6C238CFB3E2"
 			x: 2.5d
-			y: 5.0d
+			y: -5.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -56,17 +56,17 @@
 		{
 			id: "4CA866148CA67CC4"
 			linked_quest: "1EE4ECF109925716"
-			x: 5.0d
-			y: 6.0d
+			x: 2.5d
+			y: 5.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
 		}
 		{
-			id: "3A576BBACC20CA28"
-			linked_quest: "6BAC25EF610DCC89"
-			x: 9.5d
-			y: 4.5d
+			id: "1B5EB724FCA6E92B"
+			linked_quest: "24EB9AA50AE8CA92"
+			x: 5.0d
+			y: -5.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -74,33 +74,33 @@
 	]
 	quests: [
 		{
-			id: "4AD22D1502BDF271"
+			id: "7DDF0D2A8CC67DCF"
 			icon: { id: "vyx:crest_skyraider" }
 			x: 0.0d
 			y: 0.0d
 			shape: "hexagon"
 			size: 1.35d
-			tasks: [ { type: "checkmark", id: "5BFFB0EFD7FEDFA6" } ]
+			tasks: [ { type: "checkmark", id: "27AAD850D5399170" } ]
 			rewards: [
-				{ type: "xp", xp: 30, id: "57342D1C2EC96228" }
+				{ type: "xp", xp: 40, id: "1FE130B89958343A" }
 				{
 					type: "item"
-					item: { id: "minecraft:gunpowder", count: 1 }
-					count: 8
-					id: "5B4327AAF5353B3A"
+					item: { id: "createbigcannons:powder_charge", count: 1 }
+					count: 4
+					id: "1E6A0A6493985524"
 				}
 				{
 					type: "item"
-					item: { id: "create:iron_sheet", count: 1 }
-					count: 8
-					id: "23ADF00A47E6AA32"
+					item: { id: "immersive_aircraft:enhanced_propeller", count: 1 }
+					count: 2
+					id: "4F06C0465D5FE7F8"
 				}
 			]
-			dependencies: [ "27A888C397DF9193" ]
+			dependencies: [ "19DE74088F707059", "44B45EEF46E26B6C", "14062B13B2B2A95D" ]
 		}
 		{
-			id: "76DFF4E200A44BE3"
-			icon: { id: "createbigcannons:autocannon_ammo_container" }
+			id: "5058380A7AF30016"
+			icon: { id: "immersive_aircraft:warship" }
 			x: 2.5d
 			y: -2.5d
 			shape: "square"
@@ -108,75 +108,87 @@
 			tasks: [
 				{
 					type: "item"
-					item: { id: "createbigcannons:autocannon_ammo_container", count: 1 }
+					item: { id: "immersive_aircraft:warship", count: 1 }
 					count: 1
-					id: "731714DFCB517724"
+					id: "26D996FD7D388942"
 				}
 				{
 					type: "item"
-					item: { id: "createbigcannons:flak_autocannon_round", count: 1 }
-					count: 4
-					id: "6FFD707B7CF0D9D1"
+					item: { id: "createbigcannons:autocannon_ammo_container", count: 1 }
+					count: 1
+					id: "2A9B447743CE1FFB"
+				}
+				{
+					type: "item"
+					item: { id: "create_radar:sky_radar", count: 1 }
+					count: 1
+					id: "2F1EF817CC73DEB3"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 110, id: "53D083D348A7AC06" }
+				{ type: "xp", xp: 180, id: "211260FB932D8AA5" }
 				{
 					type: "item"
-					item: { id: "createbigcannons:empty_autocannon_cartridge", count: 1 }
-					count: 8
-					id: "3C5B1526C2A685FA"
+					item: { id: "createbigcannons:flak_autocannon_round", count: 1 }
+					count: 12
+					id: "1D52A35630966C46"
 				}
 				{
 					type: "item"
-					item: { id: "createbigcannons:shot_balls", count: 1 }
-					count: 4
-					id: "1EA6DC86EA8684F0"
+					item: { id: "immersive_aircraft:bomb_bay", count: 1 }
+					count: 1
+					id: "5F7E09253AEB88F3"
 				}
 			]
-			dependencies: [ "4AD22D1502BDF271" ]
+			dependencies: [ "7DDF0D2A8CC67DCF" ]
 		}
 		{
-			id: "7E8B94193FEDE841"
-			icon: { id: "cbc_at:wrought_iron_medium_rocket_rail" }
-			x: 5.0d
-			y: -3.5d
+			id: "7D736382887FF763"
+			icon: { id: "aeronautics:levitite" }
+			x: 2.5d
+			y: 0.0d
 			shape: "square"
 			size: 1.0d
 			tasks: [
 				{
 					type: "item"
-					item: { id: "cbc_at:wrought_iron_medium_rocket_rail", count: 1 }
-					count: 1
-					id: "6CFC222DCC4712D6"
+					item: { id: "aeronautics:levitite", count: 1 }
+					count: 2
+					id: "2BB58F43BDE64EE2"
 				}
 				{
 					type: "item"
-					item: { id: "cbc_at:hei_item", count: 1 }
-					count: 4
-					id: "78864ABA8FA2CCBC"
+					item: { id: "create_radar:sonar_sensor", count: 1 }
+					count: 1
+					id: "1ECBAAC26762AF03"
+				}
+				{
+					type: "item"
+					item: { id: "aquamirae:shell_horn", count: 1 }
+					count: 1
+					id: "768EAC1C12289BB5"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 165, id: "13E75ECA0FB8AA9F" }
+				{ type: "xp", xp: 185, id: "568B3E6139606994" }
 				{
 					type: "item"
-					item: { id: "cbc_at:wrought_iron_medium_rocket_rail_breech", count: 1 }
-					count: 1
-					id: "5BA0D345047D7B39"
+					item: { id: "simulated:docking_connector", count: 1 }
+					count: 2
+					id: "6CC3E270F29FCDE6"
 				}
 				{
 					type: "item"
-					item: { id: "cbc_at:apds_item", count: 1 }
-					count: 4
-					id: "2F3B0521F530BEE9"
+					item: { id: "aquamirae:abyssal_amethyst", count: 1 }
+					count: 2
+					id: "58E9F49EEFED1C81"
 				}
 			]
-			dependencies: [ "76DFF4E200A44BE3" ]
+			dependencies: [ "7DDF0D2A8CC67DCF" ]
 		}
 		{
-			id: "38A8B2F732F576D7"
-			icon: { id: "immersive_aircraft:bomb_bay" }
+			id: "3E4FC9209253A40A"
+			icon: { id: "aquamirae:tempest_trident" }
 			x: 2.5d
 			y: 2.5d
 			shape: "square"
@@ -184,349 +196,121 @@
 			tasks: [
 				{
 					type: "item"
-					item: { id: "immersive_aircraft:biplane", count: 1 }
+					item: { id: "cbc_at:heavy_autocannon_ammo_box", count: 1 }
 					count: 1
-					id: "5F4F7B6D5639F100"
+					id: "4D0785F5D35F0E43"
 				}
 				{
 					type: "item"
-					item: { id: "immersive_aircraft:bomb_bay", count: 1 }
+					item: { id: "aquamirae:tempest_trident", count: 1 }
 					count: 1
-					id: "3D404E2F52F95568"
+					id: "6A93CAE7991E5744"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:flak_autocannon_round", count: 1 }
+					count: 8
+					id: "15EA558CE8EAC5C8"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 115, id: "5358439231950A09" }
+				{ type: "xp", xp: 195, id: "479C2B7CFD0F7759" }
 				{
 					type: "item"
-					item: { id: "minecraft:tnt", count: 1 }
-					count: 4
-					id: "4F0049BD59520783"
+					item: { id: "cbc_at:ha_apds_item", count: 1 }
+					count: 8
+					id: "37415AD962CF9C1F"
 				}
 				{
 					type: "item"
-					item: { id: "immersive_aircraft:improved_landing_gear", count: 1 }
-					count: 1
-					id: "7F4863FBB1BF1235"
+					item: { id: "minecraft:prismarine_shard", count: 1 }
+					count: 12
+					id: "4C7492EEF6ABB8B5"
 				}
 			]
-			dependencies: [ "4AD22D1502BDF271" ]
+			dependencies: [ "7DDF0D2A8CC67DCF" ]
 		}
 		{
-			id: "1FB9D2EBD6111865"
-			icon: { id: "createpropulsion:rcs_thruster" }
+			id: "2A671665C30250ED"
+			icon: { id: "block_factorys_bosses:kraken_tooth" }
 			x: 5.0d
-			y: 3.5d
-			shape: "square"
-			size: 1.0d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "createpropulsion:rcs_thruster", count: 1 }
-					count: 2
-					id: "377C8FB88331F6FE"
-				}
-				{
-					type: "item"
-					item: { id: "aeronautics:smart_propeller", count: 1 }
-					count: 2
-					id: "2ED3DDA9BCBEC259"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 175, id: "608DEC9D52BD2E1F" }
-				{
-					type: "item"
-					item: { id: "createpropulsion:single_rcs_thruster", count: 1 }
-					count: 2
-					id: "389F8240AAE5A8B6"
-				}
-				{
-					type: "item"
-					item: { id: "create:redstone_link", count: 1 }
-					count: 4
-					id: "29DDA79EB76896BD"
-				}
-			]
-			dependencies: [ "38A8B2F732F576D7" ]
-		}
-		{
-			id: "102AC8937163D535"
-			icon: { id: "immersive_aircraft:rotary_cannon" }
-			x: 6.5d
-			y: -1.0d
-			shape: "hexagon"
-			size: 1.2d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "immersive_aircraft:rotary_cannon", count: 1 }
-					count: 1
-					id: "1FAFC8D5DF0E47BF"
-				}
-				{
-					type: "item"
-					item: { id: "musketmod:pistol", count: 1 }
-					count: 1
-					id: "2F52BC884006E57E"
-				}
-				{
-					type: "item"
-					item: { id: "immersiveengineering:glider", count: 1 }
-					count: 1
-					id: "34102A6D01AD9C4B"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 210, id: "108765ACD6707899" }
-				{
-					type: "item"
-					item: { id: "musketmod:cartridge", count: 1 }
-					count: 16
-					id: "48DD3E923FB0CC6C"
-				}
-				{
-					type: "item"
-					item: { id: "immersive_aircraft:gyroscope", count: 1 }
-					count: 1
-					id: "1E1FCAA43B7770A6"
-				}
-			]
-			dependencies: [ "76DFF4E200A44BE3", "38A8B2F732F576D7" ]
-		}
-		{
-			id: "652E36758CD6E5C3"
-			icon: { id: "createpropulsion:solid_fuel_thruster" }
-			x: 6.5d
-			y: 1.5d
-			shape: "hexagon"
-			size: 1.2d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "createbigcannons:drop_mortar_shell", count: 1 }
-					count: 2
-					id: "1DC59A76BB213CEE"
-				}
-				{
-					type: "item"
-					item: { id: "createpropulsion:solid_fuel_thruster", count: 1 }
-					count: 1
-					id: "7A720D50CE2C5FA8"
-				}
-				{
-					type: "item"
-					item: { id: "simulated:redstone_magnet", count: 1 }
-					count: 1
-					id: "1791DA0251C5F14A"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 235, id: "4A738AA7CB39E311" }
-				{
-					type: "item"
-					item: { id: "createbigcannons:powder_charge", count: 1 }
-					count: 4
-					id: "76A2D28CCA5B9C48"
-				}
-				{
-					type: "item"
-					item: { id: "createbigcannons:impact_fuze", count: 1 }
-					count: 4
-					id: "3C9F0C6D2E83F028"
-				}
-			]
-			dependencies: [ "76DFF4E200A44BE3", "1FB9D2EBD6111865" ]
-		}
-		{
-			id: "63F88D3A60A93EE8"
-			icon: { id: "create_radar:sky_radar" }
-			x: 9.5d
-			y: -2.0d
-			shape: "diamond"
-			size: 1.0d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "create_radar:sky_radar", count: 1 }
-					count: 1
-					id: "24C5F2DB202634FF"
-				}
-				{
-					type: "item"
-					item: { id: "create_radar:radar_warning_receiver", count: 1 }
-					count: 1
-					id: "5DBEB2B4A148410B"
-				}
-				{
-					type: "item"
-					item: { id: "aeroworks:throttle_quadrant_module", count: 1 }
-					count: 1
-					id: "727745E8051DAFF4"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 295, id: "6CA905B4435EB956" }
-				{
-					type: "item"
-					item: { id: "aeroworks:joystick_module", count: 1 }
-					count: 1
-					id: "7534D4A0FFAE4C83"
-				}
-				{
-					type: "item"
-					item: { id: "create_radar:radar_plate_block", count: 1 }
-					count: 4
-					id: "72EA9E4ECB1045CF"
-				}
-			]
-			dependencies: [ "7E8B94193FEDE841", "102AC8937163D535" ]
-		}
-		{
-			id: "480DFF83128175F6"
-			icon: { id: "createpropulsion:vector_core" }
-			x: 9.5d
-			y: 2.0d
-			shape: "diamond"
-			size: 1.0d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "createpropulsion:vector_core", count: 1 }
-					count: 1
-					id: "73B9D13997A4F856"
-				}
-				{
-					type: "item"
-					item: { id: "createbigcannons:ap_autocannon_round", count: 1 }
-					count: 8
-					id: "253FEDE325992DF1"
-				}
-				{
-					type: "item"
-					item: { id: "immersiveengineering:bullet_homing", count: 1 }
-					count: 4
-					id: "476E67EA3DF321CC"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 320, id: "726AB356D7C8C2E1" }
-				{
-					type: "item"
-					item: { id: "immersiveengineering:bullet_he", count: 1 }
-					count: 8
-					id: "25401A661DE2B98A"
-				}
-				{
-					type: "item"
-					item: { id: "createpropulsion:hush_kit", count: 1 }
-					count: 1
-					id: "620F8792A9E981DE"
-				}
-			]
-			dependencies: [ "652E36758CD6E5C3", "1FB9D2EBD6111865" ]
-		}
-		{
-			id: "66702117389B9093"
-			icon: { id: "vyx:crest_skyraider" }
-			x: 12.5d
 			y: 0.0d
-			shape: "octagon"
+			shape: "diamond"
 			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "block_factorys_bosses:kraken_tooth", count: 1 }
+					count: 1
+					id: "1C28B823B0141481"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 280, id: "3B650C2CCC8355AF" }
+				{
+					type: "item"
+					item: { id: "aquamirae:abyssal_amethyst", count: 1 }
+					count: 2
+					id: "1423E72BCEFAF6A0"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:steel_ingot", count: 1 }
+					count: 8
+					id: "149995D73F82747D"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 20
+					id: "56FC7204B2178F57"
+				}
+			]
+			dependencies: [ "5058380A7AF30016", "7D736382887FF763", "3E4FC9209253A40A" ]
+		}
+		{
+			id: "5E8679065F622B70"
+			icon: { id: "vyx:crest_skyraider" }
+			x: 7.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
 			tasks: [
 				{
 					type: "item"
 					item: { id: "vyx:crest_skyraider", count: 1 }
 					count: 1
-					id: "65BAC14653163FF5"
+					id: "12955AA76E34A6E8"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 520, id: "1BD35B6683F93A21" }
+				{ type: "xp", xp: 380, id: "25255BDF6E019A13" }
 				{
 					type: "item"
-					item: { id: "createbigcannons:powder_charge", count: 1 }
-					count: 8
-					id: "4C3D289A0AD1FF23"
-				}
-				{
-					type: "item"
-					item: { id: "immersive_aircraft:enhanced_propeller", count: 1 }
-					count: 1
-					id: "397D7D3AED17B24F"
-				}
-				{
-					type: "item"
-					item: { id: "minecraft:experience_bottle", count: 1 }
-					count: 24
-					id: "12756A7D0E376B4A"
-				}
-			]
-			dependencies: [ "63F88D3A60A93EE8", "480DFF83128175F6" ]
-		}
-		{
-			id: "682E8F9F3CE4BA1F"
-			icon: { id: "mowziesmobs:naga_fang" }
-			x: 4.0d
-			y: -1.0d
-			shape: "octagon"
-			size: 1.0d
-			tasks: [
-				{
-					type: "kill"
-					entity: "mowziesmobs:naga"
-					value: 2
-					id: "359C754EB3B47CCD"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 210, id: "78B1AF215C573155" }
-				{
-					type: "item"
-					item: { id: "minecraft:gunpowder", count: 1 }
-					count: 24
-					id: "105219AB56F15159"
-				}
-				{
-					type: "item"
-					item: { id: "minecraft:experience_bottle", count: 1 }
-					count: 14
-					id: "30C2E354C5596015"
-				}
-			]
-			dependencies: [ "102AC8937163D535" ]
-		}
-		{
-			id: "162BD0D49C2DAD57"
-			icon: { id: "twilightforest:carminite" }
-			x: 12.0d
-			y: -4.5d
-			shape: "octagon"
-			size: 1.0d
-			tasks: [
-				{
-					type: "kill"
-					entity: "twilightforest:ur_ghast"
-					value: 1
-					id: "1DADD49D3A39F681"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 275, id: "71D85CCD390F22B9" }
-				{
-					type: "item"
-					item: { id: "twilightforest:fiery_ingot", count: 1 }
+					item: { id: "createbigcannons:shrapnel_shell", count: 1 }
 					count: 4
-					id: "28B32085099D88D1"
+					id: "513BF7A48D3AABA9"
+				}
+				{
+					type: "item"
+					item: { id: "aeronautics:levitite", count: 1 }
+					count: 2
+					id: "32989AE999BB568F"
+				}
+				{
+					type: "item"
+					item: { id: "aquamirae:abyssal_amethyst", count: 1 }
+					count: 2
+					id: "341C131560618328"
 				}
 				{
 					type: "item"
 					item: { id: "minecraft:experience_bottle", count: 1 }
-					count: 18
-					id: "1B86851951B1FF1C"
+					count: 24
+					id: "1A2159D29870EAEE"
 				}
 			]
-			dependencies: [ "63F88D3A60A93EE8" ]
+			dependencies: [ "2A671665C30250ED" ]
 		}
 	]
 }

@@ -1,45 +1,45 @@
 {
 	id: "4816878358D96CD7"
 	filename: "guide_hybrid_soulmachinist"
-	group: "6B84502A8B330516"
+	group: "330499197C9E1389"
 	icon: { id: "vyx:crest_soulmachinist" }
 	autofocus_id: "43BF0DA005FD3AB5"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 11
+	order_index: 21
 	quest_links: [
 		{
 			id: "2CD3F4061FE7A00F"
 			linked_quest: "27A888C397DF9193"
-			x: -3.0d
+			x: -5.0d
 			y: 0.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
 		}
 		{
-			id: "1AA35D78D2B53D90"
-			linked_quest: "71808C3A1DB228AE"
-			x: 0.0d
+			id: "12F258A2422EFBA4"
+			linked_quest: "2731F702D04A602D"
+			x: -2.5d
 			y: -2.5d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
 		}
 		{
-			id: "32C91F98CB8A3ADE"
-			linked_quest: "257AB164D8AAF98E"
-			x: 0.0d
-			y: 2.5d
+			id: "7FD47A31361EC912"
+			linked_quest: "197B9FBEE9D9A9BA"
+			x: -2.5d
+			y: 0.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
 		}
 		{
-			id: "411E7762D947A75F"
-			linked_quest: "4D3C764AF4EF6623"
-			x: 2.5d
-			y: -5.5d
+			id: "72DC19E684C70849"
+			linked_quest: "718A481224A6A4B6"
+			x: -2.5d
+			y: 2.5d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -47,26 +47,8 @@
 		{
 			id: "16E574B0FAF47B76"
 			linked_quest: "18D131FC8DE46434"
-			x: 5.0d
-			y: -5.5d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "53D303752F84420A"
-			linked_quest: "6A88423E4728C582"
 			x: 2.5d
-			y: 5.5d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "5A29A8F5F3C2D9CD"
-			linked_quest: "12996B4D346FEEC3"
-			x: 5.0d
-			y: 5.5d
+			y: -5.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -74,7 +56,16 @@
 		{
 			id: "5F6A0215980C4460"
 			linked_quest: "7FC9D1C20C03B06B"
-			x: 8.0d
+			x: 2.5d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "1908D982C6D4DF12"
+			linked_quest: "26848BF2E0686D21"
+			x: 5.0d
 			y: -5.0d
 			shape: "hexagon"
 			size: 1.3d
@@ -91,7 +82,7 @@
 			size: 1.35d
 			tasks: [ { type: "checkmark", id: "408CE8A662A29745" } ]
 			rewards: [
-				{ type: "xp", xp: 50, id: "552D86CCB3C7D7A4" }
+				{ type: "xp", xp: 60, id: "552D86CCB3C7D7A4" }
 				{
 					type: "item"
 					item: { id: "mekanism:alloy_infused", count: 1 }
@@ -105,373 +96,209 @@
 					id: "2B04F390F861CEAF"
 				}
 			]
-			dependencies: [ "27A888C397DF9193" ]
+			dependencies: [ "2731F702D04A602D", "197B9FBEE9D9A9BA", "718A481224A6A4B6" ]
 		}
 		{
-			id: "5F050295A2C590CE"
-			icon: { id: "powah:thermo_generator_blazing" }
+			id: "53AE228039E081EE"
+			icon: { id: "occultism:dimensional_mineshaft" }
 			x: 2.5d
-			y: -3.0d
+			y: -2.5d
 			shape: "square"
 			size: 1.0d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "powah:thermo_generator_blazing", count: 1 }
-					count: 1
-					id: "705C2BA95A343CC7"
-				}
-				{
-					type: "item"
-					item: { id: "mekanism:chemical_oxidizer", count: 1 }
-					count: 1
-					id: "250005F0546A6510"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 145, id: "2E185C11B2BF0F5E" }
-				{
-					type: "item"
-					item: { id: "powah:energy_cable_blazing", count: 1 }
-					count: 8
-					id: "437990EF427173E6"
-				}
-				{
-					type: "item"
-					item: { id: "mekanism:basic_pressurized_tube", count: 1 }
-					count: 8
-					id: "5A3E2E4115B7DCB7"
-				}
-			]
-			dependencies: [ "43BF0DA005FD3AB5" ]
-		}
-		{
-			id: "7A44C353D6EFE336"
-			icon: { id: "mekmm:basic_oxidizing_factory" }
-			x: 5.0d
-			y: -3.0d
-			shape: "square"
-			size: 1.0d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "mekmm:basic_oxidizing_factory", count: 1 }
-					count: 1
-					id: "3FA72BCE764CAD53"
-				}
-				{
-					type: "item"
-					item: { id: "mekanism:electrolytic_separator", count: 1 }
-					count: 1
-					id: "6BD49FCC33D70D5E"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 185, id: "745D10BCFA140F40" }
-				{
-					type: "item"
-					item: { id: "mekanism:alloy_reinforced", count: 1 }
-					count: 4
-					id: "428E5B28EF66F67F"
-				}
-				{
-					type: "item"
-					item: { id: "mekanism:upgrade_speed", count: 1 }
-					count: 2
-					id: "7F35EB38AB54952A"
-				}
-			]
-			dependencies: [ "5F050295A2C590CE" ]
-		}
-		{
-			id: "77E5E84E1E2DDFBD"
-			icon: { id: "goety:arca" }
-			x: 2.5d
-			y: 3.0d
-			shape: "square"
-			size: 1.0d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "goety:cursed_infuser", count: 1 }
-					count: 1
-					id: "55E739B98D71ABDA"
-				}
-				{
-					type: "item"
-					item: { id: "goety:arca", count: 1 }
-					count: 1
-					id: "5225874B9910A115"
-				}
-				{
-					type: "item"
-					item: { id: "goety:cursed_ingot", count: 1 }
-					count: 4
-					id: "694793FBF9107483"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 155, id: "24E1199F5D1A0889" }
-				{
-					type: "item"
-					item: { id: "goety:totem_of_souls", count: 1 }
-					count: 1
-					id: "4634EC927D0597B6"
-				}
-				{
-					type: "item"
-					item: { id: "goety:ectoplasm", count: 1 }
-					count: 4
-					id: "721D0C396A7E37E8"
-				}
-			]
-			dependencies: [ "43BF0DA005FD3AB5" ]
-		}
-		{
-			id: "258C02CEAF2C56CD"
-			icon: { id: "thaumaturge:smelter_basic" }
-			x: 5.0d
-			y: 3.0d
-			shape: "square"
-			size: 1.0d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "thaumaturge:smelter_basic", count: 1 }
-					count: 1
-					id: "2A2BB80593D0340D"
-				}
-				{
-					type: "item"
-					item: { id: "thaumaturge:alembic", count: 1 }
-					count: 1
-					id: "262F10576EEC7B73"
-				}
-				{
-					type: "item"
-					item: { id: "thaumaturge:jar_normal", count: 1 }
-					count: 2
-					id: "54F0D599613A82EA"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 175, id: "1733B1DFB3E65535" }
-				{
-					type: "item"
-					item: { id: "thaumaturge:tube", count: 1 }
-					count: 8
-					id: "280DB17D1150953E"
-				}
-				{
-					type: "item"
-					item: { id: "thaumaturge:alumentum", count: 1 }
-					count: 4
-					id: "6DA76BE348CF294D"
-				}
-			]
-			dependencies: [ "77E5E84E1E2DDFBD" ]
-		}
-		{
-			id: "28613EF4A18D7690"
-			icon: { id: "powah:ender_gate_hardened" }
-			x: 5.0d
-			y: 0.0d
-			shape: "hexagon"
-			size: 1.2d
 			tasks: [
 				{
 					type: "item"
 					item: { id: "powah:ender_gate_hardened", count: 1 }
 					count: 1
-					id: "179EE3516280F431"
+					id: "4A6F0D23A1242657"
 				}
-				{
-					type: "item"
-					item: { id: "goety:soul_absorber", count: 1 }
-					count: 1
-					id: "603C3ECA068F1EE9"
-				}
-				{
-					type: "item"
-					item: { id: "thaumaturge:vis_battery", count: 1 }
-					count: 1
-					id: "383FB941495DB613"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 235, id: "54D9239AD9CB5CEF" }
-				{
-					type: "item"
-					item: { id: "powah:ender_cell_hardened", count: 1 }
-					count: 1
-					id: "481AE0F5F177697E"
-				}
-				{
-					type: "item"
-					item: { id: "thaumaturge:vis_resonator", count: 1 }
-					count: 1
-					id: "7ABCCCAC1EEE8C47"
-				}
-			]
-			dependencies: [ "5F050295A2C590CE", "77E5E84E1E2DDFBD" ]
-		}
-		{
-			id: "467B1CF061C46882"
-			icon: { id: "occultism:dimensional_mineshaft" }
-			x: 8.0d
-			y: -2.5d
-			shape: "hexagon"
-			size: 1.2d
-			tasks: [
 				{
 					type: "item"
 					item: { id: "occultism:dimensional_mineshaft", count: 1 }
 					count: 1
-					id: "7D0A0F852D013551"
+					id: "1D1ADED19FE010CE"
 				}
 				{
 					type: "item"
-					item: { id: "occultism:stable_wormhole", count: 1 }
+					item: { id: "goety:arca", count: 1 }
 					count: 1
-					id: "2C5253D89EBEC434"
-				}
-				{
-					type: "item"
-					item: { id: "mekanism:logistical_sorter", count: 1 }
-					count: 1
-					id: "5AD3B0908533D66B"
+					id: "1FE3C102E3ADFB9E"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 300, id: "41F080E7DEE8C6C5" }
+				{ type: "xp", xp: 175, id: "18211519A26D1E0B" }
 				{
 					type: "item"
 					item: { id: "occultism:miner_djinni_ores", count: 1 }
 					count: 1
-					id: "6A51A8B0FF6A447A"
+					id: "5C446189889CD989"
 				}
 				{
 					type: "item"
-					item: { id: "mekanism:basic_logistical_transporter", count: 1 }
-					count: 12
-					id: "63CEF80AC4B95CE2"
+					item: { id: "powah:energy_cable_blazing", count: 1 }
+					count: 8
+					id: "67130582EDAF31BA"
 				}
 			]
-			dependencies: [ "7A44C353D6EFE336", "28613EF4A18D7690" ]
+			dependencies: [ "43BF0DA005FD3AB5" ]
 		}
 		{
-			id: "6A9C6B9574677D14"
-			icon: { id: "thaumaturge:essentia_crystalizer" }
-			x: 8.0d
+			id: "61EADFDEBAD479F2"
+			icon: { id: "malum:soul_stained_steel_ingot" }
+			x: 2.5d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "goety:cursed_ingot", count: 1 }
+					count: 4
+					id: "28A089F12EB14BA8"
+				}
+				{
+					type: "item"
+					item: { id: "malum:soul_stained_steel_ingot", count: 1 }
+					count: 2
+					id: "2A2DD920A43EA3FB"
+				}
+				{
+					type: "item"
+					item: { id: "tombstone:essence_of_undeath", count: 1 }
+					count: 1
+					id: "79807223C0D0FDDF"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 175, id: "28295E2900996557" }
+				{
+					type: "item"
+					item: { id: "goety:totem_of_souls", count: 1 }
+					count: 1
+					id: "3D27D9E56DC341AF"
+				}
+				{
+					type: "item"
+					item: { id: "tombstone:grave_dust", count: 1 }
+					count: 8
+					id: "60B0BD4D609C59BB"
+				}
+			]
+			dependencies: [ "43BF0DA005FD3AB5" ]
+		}
+		{
+			id: "30DA036E00618396"
+			icon: { id: "mekanismgenerators:fission_reactor_port" }
+			x: 2.5d
 			y: 2.5d
-			shape: "diamond"
+			shape: "square"
 			size: 1.0d
 			tasks: [
 				{
 					type: "item"
 					item: { id: "mekanismgenerators:fission_reactor_port", count: 1 }
-					count: 2
-					id: "4A8335E872825428"
-				}
-				{
-					type: "item"
-					item: { id: "mekanism_extras:enriched_radiance", count: 1 }
-					count: 2
-					id: "19048D292E331E01"
-				}
-				{
-					type: "item"
-					item: { id: "thaumaturge:essentia_crystalizer", count: 1 }
 					count: 1
-					id: "339BB55938DC3259"
+					id: "76A609574BC7135E"
+				}
+				{
+					type: "item"
+					item: { id: "evilcraft:dark_tank", count: 1 }
+					count: 1
+					id: "1B66C09C5222004D"
+				}
+				{
+					type: "item"
+					item: { id: "malum:arcane_spirit", count: 1 }
+					count: 4
+					id: "55A447A406B26CA5"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 330, id: "34990F1AA055D3BF" }
+				{ type: "xp", xp: 185, id: "27E75F2C60754E51" }
 				{
 					type: "item"
 					item: { id: "mekanismgenerators:fission_reactor_casing", count: 1 }
 					count: 4
-					id: "51B51FB8D2E538AF"
+					id: "7C35AB5BB3FF3B43"
 				}
 				{
 					type: "item"
-					item: { id: "thaumaturge:ingot_thaumium", count: 1 }
-					count: 4
-					id: "475FDB5C15672445"
+					item: { id: "mekanism:upgrade_speed", count: 1 }
+					count: 2
+					id: "31B36E624E11BF21"
 				}
 			]
-			dependencies: [ "258C02CEAF2C56CD", "28613EF4A18D7690" ]
+			dependencies: [ "43BF0DA005FD3AB5" ]
 		}
 		{
-			id: "2DFBB1BAE742F30E"
-			icon: { id: "vyx:crest_soulmachinist" }
-			x: 11.0d
+			id: "186BB442805601A8"
+			icon: { id: "goety:void_shard" }
+			x: 5.0d
 			y: 0.0d
-			shape: "octagon"
+			shape: "diamond"
 			size: 1.0d
+			tasks: [
+				{
+					type: "kill"
+					entity: "goety:ender_keeper"
+					value: 1
+					id: "2B528D5BEA1B7CC8"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 290, id: "62163CE3714B213A" }
+				{
+					type: "item"
+					item: { id: "goety:void_shard", count: 1 }
+					count: 2
+					id: "4ED4E949D555B149"
+				}
+				{
+					type: "item"
+					item: { id: "occultism:iesnium_ingot", count: 1 }
+					count: 4
+					id: "777CA781A2BC0924"
+				}
+			]
+			dependencies: [ "53AE228039E081EE", "61EADFDEBAD479F2", "30DA036E00618396" ]
+		}
+		{
+			id: "1DD4C950E5D95E47"
+			icon: { id: "vyx:crest_soulmachinist" }
+			x: 7.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
 			tasks: [
 				{
 					type: "item"
 					item: { id: "vyx:crest_soulmachinist", count: 1 }
 					count: 1
-					id: "535319C2D3E500FE"
+					id: "1E27A1F8DE0698F3"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 540, id: "7B28F9757C38395C" }
-				{
-					type: "item"
-					item: { id: "occultism:iesnium_ingot", count: 1 }
-					count: 4
-					id: "5CFCE4B7FF6D9F02"
-				}
+				{ type: "xp", xp: 380, id: "1B49364443AB66AA" }
 				{
 					type: "item"
 					item: { id: "mekanism:alloy_atomic", count: 1 }
 					count: 4
-					id: "5F0E9CDE85170AE3"
+					id: "43CB66FCFB108F03"
 				}
 				{
 					type: "item"
 					item: { id: "powah:crystal_blazing", count: 1 }
 					count: 4
-					id: "37C1B2138DB389FD"
+					id: "615502A241F798C9"
 				}
-			]
-			dependencies: [ "467B1CF061C46882", "28613EF4A18D7690", "6A9C6B9574677D14" ]
-		}
-		{
-			id: "4E4F66481B12D8B5"
-			icon: { id: "goety:cursed_ingot" }
-			x: 7.5d
-			y: 0.0d
-			shape: "octagon"
-			size: 1.0d
-			tasks: [
-				{
-					type: "kill"
-					entity: "goety:hostile_redstone_golem"
-					value: 1
-					id: "15647EE592A2AD14"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 220, id: "1BE1FD35834E3FA9" }
 				{
 					type: "item"
-					item: { id: "occultism:spirit_attuned_gem", count: 1 }
+					item: { id: "malum:hallowed_gold_ingot", count: 1 }
 					count: 4
-					id: "1F38AAC0283639FB"
-				}
-				{
-					type: "item"
-					item: { id: "minecraft:experience_bottle", count: 1 }
-					count: 14
-					id: "1D50E37E440635C4"
+					id: "222E517218F0253A"
 				}
 			]
-			dependencies: [ "28613EF4A18D7690" ]
+			dependencies: [ "186BB442805601A8" ]
 		}
 	]
 }

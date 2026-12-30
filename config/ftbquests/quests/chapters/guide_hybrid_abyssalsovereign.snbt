@@ -1,0 +1,298 @@
+{
+	id: "326C6434A160D2B5"
+	filename: "guide_hybrid_abyssalsovereign"
+	group: "2F5426CF732A5765"
+	icon: { id: "vyx:crest_abyssalsovereign" }
+	autofocus_id: "69F8C1D870D210EB"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 41
+	quest_links: [
+		{
+			id: "36627025D12EC5C2"
+			linked_quest: "27A888C397DF9193"
+			x: -5.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "7587811044EA4B68"
+			linked_quest: "4BEC0D5BED8402EC"
+			x: -2.5d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "31A8970FFA217E44"
+			linked_quest: "14062B13B2B2A95D"
+			x: -2.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "673482A234F5609A"
+			linked_quest: "275282FF29895524"
+			x: -2.5d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "1A9D637F12A36D40"
+			linked_quest: "6A88423E4728C582"
+			x: 2.5d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "6AB5D7B489C9A264"
+			linked_quest: "24EB9AA50AE8CA92"
+			x: 2.5d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "6692505ADD10E096"
+			linked_quest: "231A2403F1C95569"
+			x: 5.0d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "69F8C1D870D210EB"
+			icon: { id: "vyx:crest_abyssalsovereign" }
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [ { type: "checkmark", id: "15F3CA683FD351FD" } ]
+			rewards: [
+				{ type: "xp", xp: 40, id: "1442CC877522B68B" }
+				{
+					type: "item"
+					item: { id: "aquamirae:fin", count: 1 }
+					count: 4
+					id: "116B2381E5B57FC7"
+				}
+				{
+					type: "item"
+					item: { id: "goety:ectoplasm", count: 1 }
+					count: 4
+					id: "2EA63A48C0F2863F"
+				}
+			]
+			dependencies: [ "4BEC0D5BED8402EC", "14062B13B2B2A95D", "275282FF29895524" ]
+		}
+		{
+			id: "73CF1AC9A2B4E82C"
+			icon: { id: "aquamirae:abyssal_amethyst" }
+			x: 2.5d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "goety:necro_staff", count: 1 }
+					count: 1
+					id: "2863B151D5D57CC3"
+				}
+				{
+					type: "item"
+					item: { id: "goety_cataclysm:abyssal_orb_focus", count: 1 }
+					count: 1
+					id: "22D2EEAE455D07C4"
+				}
+				{
+					type: "item"
+					item: { id: "aquamirae:abyssal_amethyst", count: 1 }
+					count: 2
+					id: "3E8B65E06595AC25"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 145, id: "277DE37A50A65702" }
+				{
+					type: "item"
+					item: { id: "aquamirae:shell_horn", count: 1 }
+					count: 1
+					id: "6B4C9BFC1A071DAB"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:prismarine_shard", count: 1 }
+					count: 8
+					id: "7354EA87B005A278"
+				}
+			]
+			dependencies: [ "69F8C1D870D210EB" ]
+		}
+		{
+			id: "2DFA4A29520CBA0C"
+			icon: { id: "aquamirae:tempest_trident" }
+			x: 2.5d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "aquamirae:tempest_trident", count: 1 }
+					count: 1
+					id: "221DD16E11576633"
+				}
+				{
+					type: "item"
+					item: { id: "cataclysm:abyssal_sacrifice", count: 1 }
+					count: 1
+					id: "37AA76A5B017D922"
+				}
+				{
+					type: "item"
+					item: { id: "evilcraft:bucket_blood", count: 1 }
+					count: 1
+					id: "186C30CE3007D63E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 160, id: "30E5A97CA03E93D6" }
+				{
+					type: "item"
+					item: { id: "minecraft:nautilus_shell", count: 1 }
+					count: 2
+					id: "694FBE71A82DF4FF"
+				}
+				{
+					type: "item"
+					item: { id: "evilcraft:condensed_blood", count: 1 }
+					count: 4
+					id: "273DA22471DB0F57"
+				}
+			]
+			dependencies: [ "69F8C1D870D210EB" ]
+		}
+		{
+			id: "3B61164231C6D934"
+			icon: { id: "goety_cataclysm:abyss_essence" }
+			x: 2.5d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "goety:rotting_focus", count: 1 }
+					count: 1
+					id: "15033FBB0E896EE7"
+				}
+				{
+					type: "item"
+					item: { id: "goety_cataclysm:abyss_essence", count: 1 }
+					count: 2
+					id: "6DF75C65C05E4CE3"
+				}
+				{
+					type: "item"
+					item: { id: "neovitae:blood_tank", count: 1 }
+					count: 1
+					id: "1408AB9003EB85A9"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 155, id: "13FEC2B6C6B3F81F" }
+				{
+					type: "item"
+					item: { id: "goety:spirit_fabric", count: 1 }
+					count: 4
+					id: "7661A777372C1A32"
+				}
+				{
+					type: "item"
+					item: { id: "neovitae:tabula_robur", count: 1 }
+					count: 2
+					id: "2E5F94DB802A3D78"
+				}
+			]
+			dependencies: [ "69F8C1D870D210EB" ]
+		}
+		{
+			id: "2B999B1A1D7405DA"
+			icon: { id: "cataclysm:abyssal_egg" }
+			x: 5.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "cataclysm:abyssal_egg", count: 1 }
+					count: 1
+					id: "4A46A66EA6E9C2A9"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 280, id: "7B510A148F88269C" }
+				{
+					type: "item"
+					item: { id: "aquamirae:abyssal_amethyst", count: 1 }
+					count: 4
+					id: "60C541177ADE8917"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 18
+					id: "4F8610C70B978FA8"
+				}
+			]
+			dependencies: [ "73CF1AC9A2B4E82C", "2DFA4A29520CBA0C", "3B61164231C6D934" ]
+		}
+		{
+			id: "6ED2EAA7C8EDECEB"
+			icon: { id: "vyx:crest_abyssalsovereign" }
+			x: 7.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:crest_abyssalsovereign", count: 1 }
+					count: 1
+					id: "7549EFCE56583375"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 380, id: "23B499C7CBF4F9D3" }
+				{
+					type: "item"
+					item: { id: "goety_cataclysm:abyss_essence", count: 1 }
+					count: 4
+					id: "4834C59A8933EB4C"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 20
+					id: "6F0F70E7F287CBC8"
+				}
+			]
+			dependencies: [ "2B999B1A1D7405DA" ]
+		}
+	]
+}

@@ -1,27 +1,45 @@
 {
 	id: "1CB1D941360066BD"
 	filename: "guide_hybrid_astralnavigator"
-	group: "6B84502A8B330516"
+	group: "1E372F7E38E48D43"
 	icon: { id: "vyx:crest_astralnavigator" }
 	autofocus_id: "2D76F9FEC5A63EE6"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 20
+	order_index: 52
 	quest_links: [
 		{
 			id: "73E1E63A9337E1FC"
 			linked_quest: "27A888C397DF9193"
-			x: -3.0d
+			x: -5.0d
 			y: 0.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
 		}
 		{
-			id: "548FEA5C5E1FD88D"
-			linked_quest: "25B92FD9E7B99752"
-			x: 2.5d
-			y: -5.0d
+			id: "622C62AFB869CBD1"
+			linked_quest: "121E9E857AF304C0"
+			x: -2.5d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "35854F263CE2A095"
+			linked_quest: "44B45EEF46E26B6C"
+			x: -2.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "3D3D09C7BA15006A"
+			linked_quest: "18A90C8859855B6A"
+			x: -2.5d
+			y: 2.5d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -29,26 +47,8 @@
 		{
 			id: "1ADA7F3428DA6116"
 			linked_quest: "7834EB88F459CDF5"
-			x: 5.0d
-			y: -5.0d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "335D61CFEFA1519E"
-			linked_quest: "7FD7C7DB3F9650F8"
-			x: 10.5d
-			y: -5.0d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "3C56E80BF801F88E"
-			linked_quest: "22E5A6C238CFB3E2"
 			x: 2.5d
-			y: 5.0d
+			y: -5.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -56,26 +56,17 @@
 		{
 			id: "454BCF5EB2F86A91"
 			linked_quest: "1EE4ECF109925716"
+			x: 2.5d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "335D61CFEFA1519E"
+			linked_quest: "7FD7C7DB3F9650F8"
 			x: 5.0d
-			y: 5.0d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "7B25180E555A64E7"
-			linked_quest: "6BAC25EF610DCC89"
-			x: 7.5d
-			y: 5.0d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "6F23EE1E80D1BFCF"
-			linked_quest: "7755266026728F19"
-			x: 10.5d
-			y: 5.0d
+			y: -5.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -91,25 +82,25 @@
 			size: 1.35d
 			tasks: [ { type: "checkmark", id: "5333DE9732DB0BF2" } ]
 			rewards: [
-				{ type: "xp", xp: 30, id: "6A76E12CDBC3B19E" }
+				{ type: "xp", xp: 55, id: "6A76E12CDBC3B19E" }
 				{
 					type: "item"
-					item: { id: "astralsorcery:marble_runed", count: 1 }
-					count: 8
+					item: { id: "astralsorcery:stardust", count: 1 }
+					count: 4
 					id: "2EBDB3E2FB403D51"
 				}
 				{
 					type: "item"
-					item: { id: "immersive_aircraft:propeller", count: 1 }
-					count: 2
+					item: { id: "aether:ambrosium_shard", count: 1 }
+					count: 8
 					id: "2D762A53437BB3D4"
 				}
 			]
-			dependencies: [ "27A888C397DF9193" ]
+			dependencies: [ "121E9E857AF304C0", "44B45EEF46E26B6C", "18A90C8859855B6A" ]
 		}
 		{
-			id: "3B2B83C813F81541"
-			icon: { id: "astralsorcery:grappling_wand" }
+			id: "65F13EAB0D6445C9"
+			icon: { id: "create_avionics:barometer" }
 			x: 2.5d
 			y: -2.5d
 			shape: "square"
@@ -117,75 +108,87 @@
 			tasks: [
 				{
 					type: "item"
-					item: { id: "astralsorcery:grappling_wand", count: 1 }
+					item: { id: "astralsorcery:lens", count: 1 }
 					count: 1
-					id: "78A1837207EA0B25"
+					id: "5360618A0B248BC6"
 				}
 				{
 					type: "item"
-					item: { id: "astralsorcery:blink_wand", count: 1 }
+					item: { id: "create_avionics:barometer", count: 1 }
 					count: 1
-					id: "6B172FECD6EC19E7"
+					id: "5EA62F23261CA982"
+				}
+				{
+					type: "item"
+					item: { id: "immersive_aircraft:warship", count: 1 }
+					count: 1
+					id: "1DEC22FE371B256D"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 125, id: "1CA5AE01CA38E339" }
+				{ type: "xp", xp: 155, id: "4473850B24057EB5" }
+				{
+					type: "item"
+					item: { id: "create:propeller", count: 1 }
+					count: 2
+					id: "1B502CAB9C268C9C"
+				}
 				{
 					type: "item"
 					item: { id: "astralsorcery:stardust", count: 1 }
-					count: 6
-					id: "4148E09CE45CC80F"
-				}
-				{
-					type: "item"
-					item: { id: "astralsorcery:glass_lens", count: 1 }
-					count: 2
-					id: "4C10304D3672DD92"
+					count: 4
+					id: "13FAD3F5E36900E5"
 				}
 			]
 			dependencies: [ "2D76F9FEC5A63EE6" ]
 		}
 		{
-			id: "6AB1F63035FE2BC9"
-			icon: { id: "astralsorcery:starlight_focus_celestial_crystal" }
-			x: 5.0d
-			y: -2.5d
+			id: "37E0E6C9E7363D3E"
+			icon: { id: "aeronautics:propeller_bearing" }
+			x: 2.5d
+			y: 0.0d
 			shape: "square"
 			size: 1.0d
 			tasks: [
 				{
 					type: "item"
-					item: { id: "astralsorcery:starlight_focus_celestial_crystal", count: 1 }
+					item: { id: "aeronautics:propeller_bearing", count: 1 }
 					count: 1
-					id: "1E3B91120DDC4209"
+					id: "522B7AB85E059CA1"
 				}
 				{
 					type: "item"
-					item: { id: "astralsorcery:resonating_gem", count: 1 }
-					count: 4
-					id: "59F7B6ECEC08F781"
+					item: { id: "deep_aether:skyjade", count: 1 }
+					count: 1
+					id: "2ABA0F272205555E"
+				}
+				{
+					type: "item"
+					item: { id: "enderscape:drift_leggings", count: 1 }
+					count: 1
+					id: "39248B30260E6609"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 180, id: "56F53FB83E76A342" }
+				{ type: "xp", xp: 165, id: "7D1D860C7A48F0D6" }
 				{
 					type: "item"
-					item: { id: "astralsorcery:linking_tool", count: 1 }
-					count: 1
-					id: "4B61D1A98CCB7C8B"
+					item: { id: "aether:ambrosium_shard", count: 1 }
+					count: 8
+					id: "4F87399F9552053E"
 				}
 				{
 					type: "item"
-					item: { id: "astralsorcery:prism", count: 1 }
+					item: { id: "enderscape:drift_jelly_bottle", count: 1 }
 					count: 2
-					id: "35747E407D3BFB71"
+					id: "35AB4AE690245D64"
 				}
 			]
-			dependencies: [ "3B2B83C813F81541" ]
+			dependencies: [ "2D76F9FEC5A63EE6" ]
 		}
 		{
-			id: "426476377AA33B7E"
-			icon: { id: "immersive_aircraft:quadrocopter" }
+			id: "6CFAD7499509ED99"
+			icon: { id: "eternal_starlight:seeking_eye" }
 			x: 2.5d
 			y: 2.5d
 			shape: "square"
@@ -193,315 +196,103 @@
 			tasks: [
 				{
 					type: "item"
-					item: { id: "immersive_aircraft:quadrocopter", count: 1 }
+					item: { id: "eternal_starlight:seeking_eye", count: 1 }
 					count: 1
-					id: "38927FBE1305EC34"
+					id: "1099A768D186EC83"
 				}
 				{
 					type: "item"
-					item: { id: "immersive_aircraft:gyroscope", count: 1 }
+					item: { id: "astralsorcery:rock_crystal", count: 1 }
 					count: 1
-					id: "5859F35D9E85C523"
+					id: "3B5CAA52C02934DE"
+				}
+				{
+					type: "item"
+					item: { id: "deeperdarker:resonarium", count: 1 }
+					count: 1
+					id: "7FF3E8799F1589FD"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 115, id: "5822C1FC5D724D9B" }
+				{ type: "xp", xp: 170, id: "2D862575E388E651" }
 				{
 					type: "item"
-					item: { id: "immersive_aircraft:enhanced_propeller", count: 1 }
-					count: 2
-					id: "1DD21210332DC776"
+					item: { id: "minecraft:amethyst_shard", count: 1 }
+					count: 8
+					id: "1742DBDD37E8F09E"
 				}
 				{
 					type: "item"
-					item: { id: "minecraft:coal_block", count: 1 }
-					count: 4
-					id: "6A30ABE09AB634F7"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 8
+					id: "317D3C0C31E2C3FF"
 				}
 			]
 			dependencies: [ "2D76F9FEC5A63EE6" ]
 		}
 		{
-			id: "4EBE3B0FAB4DAEF1"
-			icon: { id: "simulated:altitude_sensor" }
+			id: "2333A168CA975640"
+			icon: { id: "deep_aether:brass_dungeon_key" }
 			x: 5.0d
-			y: 2.5d
-			shape: "square"
-			size: 1.0d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "simulated:altitude_sensor", count: 1 }
-					count: 1
-					id: "3DA6D3734DC02152"
-				}
-				{
-					type: "item"
-					item: { id: "simulated:navigation_table", count: 1 }
-					count: 1
-					id: "58D24113F3B2431B"
-				}
-				{
-					type: "item"
-					item: { id: "simulated:docking_connector", count: 1 }
-					count: 2
-					id: "3864AF829FBA7F2E"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 165, id: "7D40410552744AD1" }
-				{
-					type: "item"
-					item: { id: "simulated:honey_glue", count: 1 }
-					count: 4
-					id: "2F040A324033F9D1"
-				}
-				{
-					type: "item"
-					item: { id: "create:redstone_link", count: 1 }
-					count: 4
-					id: "6D02A7300A21211B"
-				}
-			]
-			dependencies: [ "426476377AA33B7E" ]
-		}
-		{
-			id: "5900F79A266A548C"
-			icon: { id: "astralsorcery:altar_luminance" }
-			x: 7.5d
-			y: -2.0d
-			shape: "hexagon"
-			size: 1.2d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "aeronautics:smart_propeller", count: 1 }
-					count: 2
-					id: "5DA5D04E6A460687"
-				}
-				{
-					type: "item"
-					item: { id: "astralsorcery:altar_luminance", count: 1 }
-					count: 1
-					id: "328C0D81D12046DD"
-				}
-				{
-					type: "item"
-					item: { id: "createpropulsion:copycat_wing", count: 1 }
-					count: 4
-					id: "33B3CDF689E357D2"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 250, id: "703A764D7E68E736" }
-				{
-					type: "item"
-					item: { id: "astralsorcery:chalice", count: 1 }
-					count: 2
-					id: "5B2B98B0DED878F7"
-				}
-				{
-					type: "item"
-					item: { id: "aeronautics:white_envelope", count: 1 }
-					count: 16
-					id: "19F8C645B65C8E35"
-				}
-			]
-			dependencies: [ "3B2B83C813F81541", "4EBE3B0FAB4DAEF1" ]
-		}
-		{
-			id: "5B2619E145DAC95A"
-			icon: { id: "astralsorcery:celestial_gateway" }
-			x: 7.5d
-			y: 2.0d
+			y: 0.0d
 			shape: "diamond"
 			size: 1.0d
 			tasks: [
 				{
 					type: "item"
-					item: { id: "astralsorcery:celestial_gateway", count: 1 }
+					item: { id: "deep_aether:brass_dungeon_key", count: 1 }
 					count: 1
-					id: "50D51D1243A4548F"
-				}
-				{
-					type: "item"
-					item: { id: "eternal_starlight:aetherstrike_rocket", count: 1 }
-					count: 2
-					id: "6F6990583B9EEC6C"
-				}
-				{
-					type: "item"
-					item: { id: "aeroworks:control_stand", count: 1 }
-					count: 1
-					id: "56AF8EF2EECABFFE"
+					id: "2D17157F3320AAAC"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 265, id: "7A6FAEEEAB4A9FCF" }
+				{ type: "xp", xp: 240, id: "4F05A35C6F781FB2" }
 				{
 					type: "item"
-					item: { id: "aeroworks:joystick_module", count: 1 }
-					count: 1
-					id: "5E0F2AF3C85A60E2"
+					item: { id: "deep_aether:skyjade", count: 1 }
+					count: 4
+					id: "3AF5C5BDD05FAAAD"
 				}
 				{
 					type: "item"
-					item: { id: "eternal_starlight:aethersent_ingot", count: 1 }
-					count: 4
-					id: "44A8A45F71E68CCB"
+					item: { id: "minecraft:golden_carrot", count: 1 }
+					count: 8
+					id: "54834EDD23C03EC9"
 				}
 			]
-			dependencies: [ "6AB1F63035FE2BC9", "426476377AA33B7E" ]
+			dependencies: [ "65F13EAB0D6445C9", "37E0E6C9E7363D3E", "6CFAD7499509ED99" ]
 		}
 		{
-			id: "1ABC75482299677B"
-			icon: { id: "aeronautics:levitite" }
-			x: 10.5d
+			id: "638DEF61F102F30C"
+			icon: { id: "vyx:crest_astralnavigator" }
+			x: 7.5d
 			y: 0.0d
 			shape: "hexagon"
-			size: 1.2d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "aeronautics:levitite", count: 1 }
-					count: 4
-					id: "2264BF418F75ECD9"
-				}
-				{
-					type: "item"
-					item: { id: "appliedas:me_celestial_gateway", count: 1 }
-					count: 1
-					id: "20950A121A5CA9B2"
-				}
-				{
-					type: "item"
-					item: { id: "simulated:gyroscopic_mechanism", count: 1 }
-					count: 2
-					id: "11D12678D4844FD6"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 335, id: "5F7C99629D4B9CA8" }
-				{
-					type: "item"
-					item: { id: "aeronautics:gyroscopic_propeller_bearing", count: 1 }
-					count: 1
-					id: "2C5EC365DE9AB34B"
-				}
-				{
-					type: "item"
-					item: { id: "appliedas:astral_processor", count: 1 }
-					count: 4
-					id: "114D49D229300B2E"
-				}
-			]
-			dependencies: [ "5900F79A266A548C", "5B2619E145DAC95A" ]
-		}
-		{
-			id: "5A46E5F97845519E"
-			icon: { id: "vyx:crest_astralnavigator" }
-			x: 13.5d
-			y: 0.0d
-			shape: "octagon"
-			size: 1.0d
+			size: 1.35d
 			tasks: [
 				{
 					type: "item"
 					item: { id: "vyx:crest_astralnavigator", count: 1 }
 					count: 1
-					id: "4148327EB14AA912"
+					id: "430D42DD22BCCF3D"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 520, id: "6342D2FF8BE28339" }
+				{ type: "xp", xp: 380, id: "433AAA451970F371" }
 				{
 					type: "item"
-					item: { id: "aeronautics:levitite", count: 1 }
+					item: { id: "minecraft:diamond", count: 1 }
 					count: 4
-					id: "255E9A71DC7337CE"
+					id: "671320B61480485F"
 				}
 				{
 					type: "item"
 					item: { id: "astralsorcery:stardust", count: 1 }
 					count: 8
-					id: "5662835A0BCB9106"
-				}
-				{
-					type: "item"
-					item: { id: "simulated:honey_glue", count: 1 }
-					count: 4
-					id: "3157215063ED4B3D"
-				}
-				{
-					type: "item"
-					item: { id: "minecraft:experience_bottle", count: 1 }
-					count: 24
-					id: "17AF617AC9575F97"
+					id: "4587F5B68BD99F9F"
 				}
 			]
-			dependencies: [ "1ABC75482299677B" ]
-		}
-		{
-			id: "79170F038A0A4505"
-			icon: { id: "aether:zanite_gemstone" }
-			x: 7.5d
-			y: -4.5d
-			shape: "hexagon"
-			size: 1.2d
-			tasks: [
-				{
-					type: "dimension"
-					dimension: "aether:the_aether"
-					id: "2EE1132B1FBA3900"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 220, id: "3694B2648327B24A" }
-				{
-					type: "item"
-					item: { id: "astralsorcery:stardust", count: 1 }
-					count: 4
-					id: "602E32D13D52420A"
-				}
-				{
-					type: "item"
-					item: { id: "minecraft:experience_bottle", count: 1 }
-					count: 14
-					id: "2BEC2F5408B4EA02"
-				}
-			]
-			dependencies: [ "5900F79A266A548C" ]
-		}
-		{
-			id: "690B25487FFE5DEA"
-			icon: { id: "eternal_starlight:seeking_eye" }
-			x: 10.0d
-			y: 2.0d
-			shape: "hexagon"
-			size: 1.2d
-			tasks: [
-				{
-					type: "dimension"
-					dimension: "eternal_starlight:starlight"
-					id: "2E110FA30434B85A"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 265, id: "2985CE06B7C869FF" }
-				{
-					type: "item"
-					item: { id: "astralsorcery:starmetal_ingot", count: 1 }
-					count: 4
-					id: "100FCF08B7D658F3"
-				}
-				{
-					type: "item"
-					item: { id: "minecraft:experience_bottle", count: 1 }
-					count: 16
-					id: "4B72B1C317CEA8D0"
-				}
-			]
-			dependencies: [ "6AB1F63035FE2BC9", "426476377AA33B7E" ]
+			dependencies: [ "2333A168CA975640" ]
 		}
 	]
 }

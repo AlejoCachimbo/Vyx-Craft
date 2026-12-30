@@ -6,7 +6,7 @@
 	autofocus_id: "6A88423E4728C582"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 54
+	order_index: 81
 	quest_links: [
 		{
 			id: "26E4FAFDEA016404"
@@ -72,8 +72,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "6BB61F438BFF2ADF"
-			linked_quest: "43BF0DA005FD3AB5"
+			id: "28DA7B7F54EE4FCA"
+			linked_quest: "5410EB0FB2BD9B0D"
 			x: 2.5d
 			y: 13.0d
 			shape: "hexagon"
@@ -81,8 +81,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "229C5C8513526E22"
-			linked_quest: "736749CF1F00C74F"
+			id: "70778CBE6435C925"
+			linked_quest: "69F8C1D870D210EB"
 			x: 5.0d
 			y: 13.0d
 			shape: "hexagon"
@@ -90,8 +90,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "28DA7B7F54EE4FCA"
-			linked_quest: "5410EB0FB2BD9B0D"
+			id: "215F26CF46366E44"
+			linked_quest: "63612D1338E881D8"
 			x: 7.5d
 			y: 13.0d
 			shape: "hexagon"
@@ -99,8 +99,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "22D9B71BF488E709"
-			linked_quest: "1B3F677DCE7C2931"
+			id: "6DE9FAD33596B748"
+			linked_quest: "7BF321EAEAB4369E"
 			x: 10.0d
 			y: 13.0d
 			shape: "hexagon"
@@ -108,8 +108,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "4D18E942EA7183DC"
-			linked_quest: "39A98B8E216B36D3"
+			id: "24B0B627215BB53A"
+			linked_quest: "32DE62B0DC01653F"
 			x: 12.5d
 			y: 13.0d
 			shape: "hexagon"
@@ -117,8 +117,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "63079EAE5757E705"
-			linked_quest: "784F4CD417AFC4BD"
+			id: "426B99D9054C472F"
+			linked_quest: "50F1A1E8FD9ABAA3"
 			x: 15.0d
 			y: 13.0d
 			shape: "hexagon"
@@ -405,7 +405,7 @@
 			x: 17.5d
 			y: 0.0d
 			shape: "diamond"
-			size: 1.0d
+			size: 1.2d
 			tasks: [
 				{
 					type: "kill"
@@ -437,7 +437,7 @@
 			x: 20.0d
 			y: 0.0d
 			shape: "octagon"
-			size: 1.0d
+			size: 1.25d
 			tasks: [
 				{
 					type: "kill"
@@ -469,7 +469,7 @@
 			x: 22.5d
 			y: 0.0d
 			shape: "pentagon"
-			size: 1.0d
+			size: 1.2d
 			tasks: [
 				{
 					type: "item"
@@ -1085,7 +1085,7 @@
 			x: 17.5d
 			y: 2.5d
 			shape: "diamond"
-			size: 1.0d
+			size: 1.2d
 			tasks: [
 				{
 					type: "kill"
@@ -1155,7 +1155,7 @@
 			x: 17.5d
 			y: 5.0d
 			shape: "diamond"
-			size: 1.0d
+			size: 1.2d
 			tasks: [
 				{
 					type: "kill"
@@ -1187,7 +1187,7 @@
 			x: 20.0d
 			y: 5.0d
 			shape: "octagon"
-			size: 1.0d
+			size: 1.2d
 			tasks: [
 				{
 					type: "item"
@@ -1333,7 +1333,7 @@
 			x: 12.5d
 			y: 7.5d
 			shape: "diamond"
-			size: 1.0d
+			size: 1.15d
 			tasks: [
 				{
 					type: "item"
@@ -1397,7 +1397,7 @@
 			x: 17.5d
 			y: 7.5d
 			shape: "pentagon"
-			size: 1.0d
+			size: 1.15d
 			tasks: [
 				{
 					type: "item"

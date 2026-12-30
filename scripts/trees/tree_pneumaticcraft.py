@@ -10,7 +10,7 @@ TREES = [
         "title": "PneumaticCraft • Compressed Air & Drones",
         "icon": "pneumaticcraft:pressure_gauge",
         "links": [
-            {"to": "path_pressure", "x": 0.0, "y": -2.5},
+            {"to": "path_network", "x": 0.0, "y": -2.5},
             {"to": "ae2_storage_processing", "x": 22.5, "y": -2.5},
             {"to": "enderio", "x": 22.5, "y": 0.0},
             {"to": "immersive_engineering", "x": 22.5, "y": 2.5},

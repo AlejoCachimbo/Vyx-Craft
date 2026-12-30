@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""16x16 pixel art for the 35 path emblems and 12 keystones.
+"""16x16 pixel art for the 35 active path emblems, 5 Paragon emblems, and 12 keystones.
+
+Retired legacy emblem textures (voyager, pressure, starpath, governor, chef) are left untouched.
 
 Run: uv run --with pillow scripts/paths/generate_textures.py
 """
@@ -30,12 +32,16 @@ C = {
 
 # Medallion frames by main path: outline, rim shadow, rim mid, rim light, field, gem.
 FRAMES = {
-    "engineer":  ((44, 24, 14), (128, 68, 36), (196, 112, 56), (240, 190, 96), (50, 36, 32), (110, 232, 236)),
-    "archmage":  ((20, 16, 52), (62, 50, 146), (100, 104, 220), (176, 156, 252), (30, 24, 62), (232, 140, 250)),
-    "occultist": ((14, 8, 10), (86, 12, 26), (150, 24, 40), (214, 56, 62), (32, 18, 24), (250, 196, 120)),
-    "warrior":   ((30, 32, 40), (96, 106, 122), (158, 170, 186), (232, 238, 246), (42, 44, 56), (252, 214, 72)),
-    "voyager":   ((8, 34, 40), (20, 98, 108), (38, 158, 158), (126, 230, 214), (16, 28, 52), (255, 250, 200)),
+    "engineer":   ((44, 24, 14), (128, 68, 36), (196, 112, 56), (240, 190, 96), (50, 36, 32), (110, 232, 236)),
+    "archmage":   ((20, 16, 52), (62, 50, 146), (100, 104, 220), (176, 156, 252), (30, 24, 62), (232, 140, 250)),
+    "occultist":  ((14, 8, 10), (86, 12, 26), (150, 24, 40), (214, 56, 62), (32, 18, 24), (250, 196, 120)),
+    "warrior":    ((30, 32, 40), (96, 106, 122), (158, 170, 186), (232, 238, 246), (42, 44, 56), (252, 214, 72)),
+    "primordial": ((14, 34, 18), (38, 104, 48), (72, 164, 78), (154, 228, 120), (20, 34, 24), (252, 214, 72)),
+    "voyager":    ((8, 34, 40), (20, 98, 108), (38, 158, 158), (126, 230, 214), (16, 28, 52), (255, 250, 200)),
 }
+
+# Paragon gilded crest accents (outline, dark gold, mid gold, bright gold)
+PARAGON_GOLD = ((36, 22, 6), (164, 112, 18), (238, 188, 48), (255, 244, 156))
 
 # 10x10 symbols, placed at (3, 3) on the medallion.
 SYMBOLS = {
@@ -465,6 +471,67 @@ SYMBOLS = {
         "..WWWWWL..",
         "..LLLLLL..",
     ],
+    # ---- primordial & new specializations
+    "primordial": [  # antlered primal totem
+        "T........T",
+        ".T..gg..T.",
+        ".TTgWWgTT.",
+        "..TgYYgT..",
+        "...gWWg...",
+        "..eggWge..",
+        ".e.gYYg.e.",
+        "...eWWg...",
+        "..ee..ee..",
+        ".ee....ee.",
+    ],
+    "riftarcanist": [  # fractured planar rift
+        "....PP....",
+        "...PWWP...",
+        "..PMCCMP..",
+        ".PMWKKWMP.",
+        ".PMCWWCMP.",
+        ".pMCWWCMp.",
+        ".pMWKKWMp.",
+        "..pMCCMp..",
+        "...pPPp...",
+        "....pp....",
+    ],
+    "mariner": [  # abyssal trident
+        ".C..WW..C.",
+        ".C..CC..C.",
+        ".CC.CC.CC.",
+        "..CCCCCC..",
+        "...cCCc...",
+        "....cc....",
+        "...uccu...",
+        "....cc....",
+        "....cc....",
+        "....uu....",
+    ],
+    "beasttamer": [  # paw print with heart pad
+        ".Y......Y.",
+        "YY.Y..Y.YY",
+        "Y..Y..Y..Y",
+        "...YYYY...",
+        "..........",
+        "..BBOOBB..",
+        ".BBOYYOBB.",
+        ".BBYYYYBB.",
+        "..bbbbbb..",
+        "...bbbb...",
+    ],
+    "druid": [  # blossoming verdant sprig
+        "....MM....",
+        "...MWWM...",
+        ".gg.MM.gg.",
+        "ggge..eggg",
+        ".gggeeggg.",
+        "...egee...",
+        "....ee..g.",
+        "....ee.gg.",
+        "...egee...",
+        "...eee....",
+    ],
 }
 
 # Keystones: free silhouettes up to 14x14 (16x16 canvas); the 1 px outline is added by code.
@@ -693,7 +760,7 @@ def rgba(c):
     return (*c, 255)
 
 
-def medallion(main, is_main, rows):
+def medallion(main, is_main, rows, is_paragon=False):
     outline, shadow, mid, light, field, gem = FRAMES[main]
     img = Image.new("RGBA", (16, 16), (0, 0, 0, 0))
     px = img.load()
@@ -703,18 +770,22 @@ def medallion(main, is_main, rows):
             if r > 8.0:
                 continue
             if r > 6.9:
-                px[x, y] = rgba(outline)
+                px[x, y] = rgba(PARAGON_GOLD[0] if is_paragon else outline)
             elif r > 5.9:
                 d = (x - 7.5) + (y - 7.5)
-                px[x, y] = rgba(light if d < -3 else shadow if d > 3 else mid)
+                if is_paragon:
+                    px[x, y] = rgba(PARAGON_GOLD[3] if d < -3 else PARAGON_GOLD[1] if d > 3 else PARAGON_GOLD[2])
+                else:
+                    px[x, y] = rgba(light if d < -3 else shadow if d > 3 else mid)
             else:
                 px[x, y] = rgba(field)
-    if is_main:
-        # Richer frame: four gold-tipped corner prongs and four gems set in the rim.
+    if is_main or is_paragon:
+        p_out, p_dark, p_mid, p_light = PARAGON_GOLD if is_paragon else (outline, shadow, mid, light)
+        # Richer frame: four corner prongs and four gems set in the rim.
         for sx, sy in ((0, 0), (1, 0), (0, 1), (1, 1)):
             for dx, dy, tone in (
-                (0, 0, outline), (1, 0, outline), (2, 0, outline), (0, 1, outline), (0, 2, outline),
-                (1, 1, light), (2, 1, mid), (1, 2, mid), (3, 1, outline), (1, 3, outline),
+                (0, 0, p_out), (1, 0, p_out), (2, 0, p_out), (0, 1, p_out), (0, 2, p_out),
+                (1, 1, p_light), (2, 1, p_mid), (1, 2, p_mid), (3, 1, p_out), (1, 3, p_out),
                 (2, 2, gem),
             ):
                 x = 15 - dx if sx else dx
@@ -722,6 +793,17 @@ def medallion(main, is_main, rows):
                 px[x, y] = rgba(tone)
         for x, y in ((7, 1), (8, 1), (1, 7), (1, 8), (14, 7), (14, 8), (7, 14), (8, 14)):
             px[x, y] = rgba(gem)
+    if is_paragon:
+        # Crowned crest peak + side wings in gilded gold, marking Paragon Ascension.
+        g_out, g_dark, g_mid, g_light = PARAGON_GOLD
+        crown = [
+            (5, 0, g_light), (6, 0, g_out), (7, 0, g_light), (8, 0, g_light), (9, 0, g_out), (10, 0, g_light),
+            (5, 1, g_mid), (6, 1, g_light), (7, 1, gem), (8, 1, gem), (9, 1, g_light), (10, 1, g_mid),
+            (4, 0, g_out), (11, 0, g_out),
+            (6, 15, g_dark), (7, 15, g_mid), (8, 15, g_mid), (9, 15, g_dark),
+        ]
+        for x, y, tone in crown:
+            px[x, y] = rgba(tone)
     for gy, row in enumerate(rows):
         for gx, ch in enumerate(row):
             if ch in C:
@@ -755,11 +837,12 @@ def build():
         for slug in [main] + [s[0] for s in specials]:
             check_grid(slug, SYMBOLS[slug], 10)
             icons[f"emblem_{slug}"] = medallion(main, slug == main, SYMBOLS[slug])
+        icons[f"paragon_{main}"] = medallion(main, True, SYMBOLS[main], is_paragon=True)
     for name in KEYSTONES:
         outline, rows = KEYSTONE_ART[name]
         check_grid(name, rows, 16)
         icons[name] = keystone(outline, rows)
-    assert len(icons) == 5 + len(SPECIAL) + len(KEYSTONES) == 47
+    assert len(icons) == 5 + 5 + len(SPECIAL) + len(KEYSTONES) == 52
     return icons
 
 
@@ -799,7 +882,8 @@ def main():
         with Image.open(OUT_DIR / f"{name}.png") as im:
             colours = im.getcolors(256)
             alphas = {c[1][3] for c in colours}
-            if im.size != (16, 16) or im.mode != "RGBA" or alphas != {0, 255} or len(colours) > 17:
+            max_cols = 24 if name.startswith("paragon_") else 17
+            if im.size != (16, 16) or im.mode != "RGBA" or alphas != {0, 255} or len(colours) > max_cols:
                 bad.append((name, im.size, im.mode, alphas, len(colours)))
     print(f"{len(icons)} textures written, problems: {bad or 'none'}")
     print(f"sheet: {SHEET_PATH}")

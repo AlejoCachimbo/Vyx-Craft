@@ -1,0 +1,280 @@
+{
+	id: "6F902E300225EAB1"
+	filename: "guide_hybrid_soulskinner"
+	group: "4E98F8BC7E938368"
+	icon: { id: "vyx:crest_soulskinner" }
+	autofocus_id: "7CCDA17B602B44DB"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 48
+	quest_links: [
+		{
+			id: "4C77EAACB5C82646"
+			linked_quest: "27A888C397DF9193"
+			x: -5.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "67F3F3D4AFBDEB26"
+			linked_quest: "718A481224A6A4B6"
+			x: -2.5d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "495D6BB2BD654E2C"
+			linked_quest: "53BC4569F79D17B6"
+			x: -2.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2F75D78213FDADF9"
+			linked_quest: "3337B0D264067EB5"
+			x: -2.5d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "653D9EF49070913F"
+			linked_quest: "26848BF2E0686D21"
+			x: 2.5d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "3FDD758D9BDB2E35"
+			linked_quest: "29A1A726E216BF1D"
+			x: 2.5d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "1FFE30B4BDD1FE91"
+			linked_quest: "2F81EA342E05A7E3"
+			x: 5.0d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "7CCDA17B602B44DB"
+			icon: { id: "vyx:crest_soulskinner" }
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [ { type: "checkmark", id: "6BA8A0FC1C429B4E" } ]
+			rewards: [
+				{ type: "xp", xp: 40, id: "66E81B181117A31B" }
+				{
+					type: "item"
+					item: { id: "malum:wicked_spirit", count: 1 }
+					count: 4
+					id: "796202823FA15CDC"
+				}
+				{
+					type: "item"
+					item: { id: "waystones:warp_dust", count: 1 }
+					count: 4
+					id: "4B23D3D8A20E8C5B"
+				}
+			]
+			dependencies: [ "718A481224A6A4B6", "53BC4569F79D17B6", "3337B0D264067EB5" ]
+		}
+		{
+			id: "2990D4B29830CC5F"
+			icon: { id: "malum:wicked_spirit" }
+			x: 2.5d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "malum:wicked_spirit", count: 1 }
+					count: 4
+					id: "21BF429A2790BF5A"
+				}
+				{
+					type: "item"
+					item: { id: "werewolves:werewolf_minion_charm", count: 1 }
+					count: 1
+					id: "4722BBC334DF685E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 145, id: "315BE5F1FC8A4B1A" }
+				{
+					type: "item"
+					item: { id: "malum:soul_stained_steel_ingot", count: 1 }
+					count: 2
+					id: "1690A5839D5D9FFD"
+				}
+				{
+					type: "item"
+					item: { id: "werewolves:dark_pelt", count: 1 }
+					count: 1
+					id: "704D778B83A8C69C"
+				}
+			]
+			dependencies: [ "7CCDA17B602B44DB" ]
+		}
+		{
+			id: "161C552EDF0833EC"
+			icon: { id: "waystones:warp_dust" }
+			x: 2.5d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "werewolves:white_pelt_helmet", count: 1 }
+					count: 1
+					id: "2DA75D6CEFE9C4F4"
+				}
+				{
+					type: "item"
+					item: { id: "waystones:warp_dust", count: 1 }
+					count: 4
+					id: "101D2FAFBE8AB27F"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 150, id: "742CEC3081C8AE5D" }
+				{
+					type: "item"
+					item: { id: "waystones:bound_scroll", count: 1 }
+					count: 2
+					id: "383B048130487A8B"
+				}
+				{
+					type: "item"
+					item: { id: "werewolves:werewolf_tooth", count: 1 }
+					count: 2
+					id: "7AC08B64665B9AA8"
+				}
+			]
+			dependencies: [ "7CCDA17B602B44DB" ]
+		}
+		{
+			id: "1ECC9E422820AB51"
+			icon: { id: "forbidden_arcanus:soul_extractor" }
+			x: 2.5d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "forbidden_arcanus:soul_extractor", count: 1 }
+					count: 1
+					id: "7710A2278E26290D"
+				}
+				{
+					type: "item"
+					item: { id: "enderscape:shadoline_ingot", count: 1 }
+					count: 2
+					id: "56E598D377EFF4FD"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 165, id: "4C4D7CD4E728B771" }
+				{
+					type: "item"
+					item: { id: "forbidden_arcanus:aureal_bottle", count: 1 }
+					count: 2
+					id: "241D6B6E40DD543D"
+				}
+				{
+					type: "item"
+					item: { id: "enderscape:nebulite", count: 1 }
+					count: 2
+					id: "7B220B8990201238"
+				}
+			]
+			dependencies: [ "7CCDA17B602B44DB" ]
+		}
+		{
+			id: "5BFA6EE36331FD07"
+			icon: { id: "darkdoppelganger:shadow_orb" }
+			x: 5.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "darkdoppelganger:shadow_orb", count: 1 }
+					count: 1
+					id: "21AD2BA05B56C0DC"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 290, id: "5D4381836142BC9E" }
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 24
+					id: "1FB260B93D55C6C1"
+				}
+				{
+					type: "item"
+					item: { id: "malum:malignant_pewter_ingot", count: 1 }
+					count: 2
+					id: "1970EEF8CE545A6F"
+				}
+			]
+			dependencies: [ "2990D4B29830CC5F", "161C552EDF0833EC", "1ECC9E422820AB51" ]
+		}
+		{
+			id: "2B6113C513D5AC7D"
+			icon: { id: "vyx:crest_soulskinner" }
+			x: 7.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:crest_soulskinner", count: 1 }
+					count: 1
+					id: "27C841A041572667"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 380, id: "1EBD7437E8319E93" }
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 24
+					id: "795DD291110698B5"
+				}
+				{
+					type: "item"
+					item: { id: "enderscape:nebulite", count: 1 }
+					count: 4
+					id: "2C45D23A26478EAB"
+				}
+			]
+			dependencies: [ "5BFA6EE36331FD07" ]
+		}
+	]
+}

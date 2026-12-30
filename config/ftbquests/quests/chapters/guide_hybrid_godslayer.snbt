@@ -1,54 +1,54 @@
 {
 	id: "1FE1A86FD7ACCCEF"
 	filename: "guide_hybrid_godslayer"
-	group: "6B84502A8B330516"
+	group: "5B4E10FC88C842D4"
 	icon: { id: "vyx:crest_godslayer" }
 	autofocus_id: "1F9F5F4999A6228E"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 31
+	order_index: 16
 	quest_links: [
 		{
 			id: "73206B46090A4878"
 			linked_quest: "27A888C397DF9193"
-			x: -3.0d
+			x: -5.0d
 			y: 0.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
 		}
 		{
-			id: "12C1C5244133377E"
-			linked_quest: "36159BF5FAF4BD6A"
+			id: "1462F55085154230"
+			linked_quest: "568EB550C644460F"
+			x: -2.5d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "5E843F7BDD60DCA8"
+			linked_quest: "7B47A696B550E5ED"
+			x: -2.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "5E7F120595030AC2"
+			linked_quest: "2AA571E5F1B2F6FE"
+			x: -2.5d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "34909487F85A1AD4"
+			linked_quest: "6C2DEBA05A8627E4"
 			x: 2.5d
 			y: -5.0d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "6BBFFE0E892424F8"
-			linked_quest: "703819DC5C3CEBCE"
-			x: 5.0d
-			y: -5.0d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "65B7B5CE7BD7F81D"
-			linked_quest: "19C88FA818894CD1"
-			x: 10.0d
-			y: -4.5d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "10C64F188C246D03"
-			linked_quest: "5DE3B5885240606D"
-			x: 2.5d
-			y: 5.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -57,7 +57,7 @@
 			id: "6AA231D0F4F93EC1"
 			linked_quest: "796658C75FB94085"
 			x: 5.0d
-			y: 5.0d
+			y: -5.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -65,8 +65,8 @@
 		{
 			id: "3EA1FDC7149CFD4F"
 			linked_quest: "3A4861ED76B711D3"
-			x: 10.0d
-			y: 4.5d
+			x: 2.5d
+			y: 5.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -82,25 +82,25 @@
 			size: 1.35d
 			tasks: [ { type: "checkmark", id: "4976D662F7042731" } ]
 			rewards: [
-				{ type: "xp", xp: 30, id: "4312759E7C6D9346" }
+				{ type: "xp", xp: 75, id: "4312759E7C6D9346" }
 				{
 					type: "item"
-					item: { id: "minecraft:golden_apple", count: 1 }
-					count: 2
+					item: { id: "relics:relic_experience_bottle", count: 1 }
+					count: 8
 					id: "7C761A237279F275"
 				}
 				{
 					type: "item"
-					item: { id: "minecraft:arrow", count: 1 }
-					count: 24
+					item: { id: "draconicevolution:wyvern_energy_core", count: 1 }
+					count: 1
 					id: "4F9ABAFEDAF4BB0B"
 				}
 			]
-			dependencies: [ "27A888C397DF9193" ]
+			dependencies: [ "568EB550C644460F", "7B47A696B550E5ED", "2AA571E5F1B2F6FE" ]
 		}
 		{
-			id: "660C0038CCB73039"
-			icon: { id: "cataclysm:monstrous_eye" }
+			id: "205DF8E36CE0CA2B"
+			icon: { id: "relics:ring_of_the_seven_deadly_sins" }
 			x: 2.5d
 			y: -2.5d
 			shape: "square"
@@ -108,324 +108,134 @@
 			tasks: [
 				{
 					type: "item"
-					item: { id: "cataclysm:monstrous_eye", count: 1 }
+					item: { id: "relics:ring_of_the_seven_deadly_sins", count: 1 }
 					count: 1
-					id: "19CD968198FD10BA"
+					id: "223EFB145E5AA7CF"
 				}
 				{
 					type: "item"
-					item: { id: "legendary_monsters:eye_of_frost", count: 1 }
+					item: { id: "jewelry:netherite_ruby_necklace", count: 1 }
 					count: 1
-					id: "10015CA82D3ADA27"
+					id: "23500C14D0749E07"
+				}
+				{
+					type: "item"
+					item: { id: "cataclysm:ignitium_chestplate", count: 1 }
+					count: 1
+					id: "2A5091945EA9953F"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 115, id: "336943512DDE1306" }
+				{ type: "xp", xp: 250, id: "2EC62E650F839995" }
 				{
 					type: "item"
-					item: { id: "minecraft:golden_carrot", count: 1 }
-					count: 8
-					id: "3F46E6CEB558010C"
+					item: { id: "relics:relic_experience_bottle", count: 1 }
+					count: 12
+					id: "69EC429AA9B030F2"
 				}
 				{
 					type: "item"
-					item: { id: "minecraft:ender_pearl", count: 1 }
-					count: 4
-					id: "405AA8C5F103F641"
+					item: { id: "l2hostility:charm_of_looting_2", count: 1 }
+					count: 1
+					id: "6324EB0FA463F4E7"
 				}
 			]
 			dependencies: [ "1F9F5F4999A6228E" ]
 		}
 		{
-			id: "3A9B40B98327D5AB"
-			icon: { id: "bosses_of_mass_destruction:brimstone_nectar" }
-			x: 5.0d
-			y: -2.5d
-			shape: "square"
-			size: 1.0d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "bosses_of_mass_destruction:brimstone_nectar", count: 1 }
-					count: 1
-					id: "17704B96F1F58494"
-				}
-				{
-					type: "item"
-					item: { id: "mowziesmobs:naga_fang", count: 1 }
-					count: 2
-					id: "616C285A532A4104"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 175, id: "42A7ADC09AC49B10" }
-				{
-					type: "item"
-					item: { id: "mowziesmobs:dart", count: 1 }
-					count: 16
-					id: "1C91DE98F638FDDA"
-				}
-				{
-					type: "item"
-					item: { id: "minecraft:ghast_tear", count: 1 }
-					count: 2
-					id: "6EA56615EE7DA334"
-				}
-			]
-			dependencies: [ "660C0038CCB73039" ]
-		}
-		{
-			id: "1FB73036194868BD"
-			icon: { id: "draconicevolution:module_core" }
+			id: "20F058C5034D6690"
+			icon: { id: "divinerpg:halite_helmet" }
 			x: 2.5d
-			y: 2.5d
+			y: 0.0d
 			shape: "square"
 			size: 1.0d
 			tasks: [
 				{
 					type: "item"
-					item: { id: "divinerpg:shadow_bar", count: 1 }
+					item: { id: "draconicevolution:awakened_draconium_ingot", count: 1 }
 					count: 4
-					id: "287FCD45095DF351"
+					id: "6DF090F1B0705050"
 				}
 				{
 					type: "item"
-					item: { id: "draconicevolution:module_core", count: 1 }
-					count: 2
-					id: "5E1EEA42C2A9622C"
+					item: { id: "divinerpg:halite_helmet", count: 1 }
+					count: 1
+					id: "75A1DDFD0A7EBC20"
 				}
-			]
-			rewards: [
-				{ type: "xp", xp: 135, id: "71D07012A1BA1195" }
-				{
-					type: "item"
-					item: { id: "draconicevolution:draconium_ingot", count: 1 }
-					count: 6
-					id: "633BAE5FFAB85F88"
-				}
-				{
-					type: "item"
-					item: { id: "divinerpg:arlemite_ingot", count: 1 }
-					count: 4
-					id: "463E232DCD2D526C"
-				}
-			]
-			dependencies: [ "1F9F5F4999A6228E" ]
-		}
-		{
-			id: "451376B720729708"
-			icon: { id: "draconicevolution:wyvern_chestpiece" }
-			x: 5.0d
-			y: 2.5d
-			shape: "hexagon"
-			size: 1.2d
-			tasks: [
 				{
 					type: "item"
 					item: { id: "draconicevolution:wyvern_chestpiece", count: 1 }
 					count: 1
-					id: "2AF82725F5CB4019"
-				}
-				{
-					type: "item"
-					item: { id: "draconicevolution:item_wyvern_shield_capacity", count: 1 }
-					count: 1
-					id: "6956A4C21FAAC23E"
+					id: "6982C44FBA0670AC"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 265, id: "62B34AEB4A04F688" }
+				{ type: "xp", xp: 270, id: "6A20107469333E4A" }
 				{
 					type: "item"
-					item: { id: "draconicevolution:item_wyvern_shield_recovery", count: 1 }
+					item: { id: "vyx:keystone_divine", count: 1 }
 					count: 1
-					id: "534D5F6FB8E1DEAD"
-				}
-				{
-					type: "item"
-					item: { id: "draconicevolution:draconium_core", count: 1 }
-					count: 2
-					id: "33942ACBE7EA66E7"
-				}
-			]
-			dependencies: [ "1FB73036194868BD" ]
-		}
-		{
-			id: "2D9BDC437295309D"
-			icon: { id: "bosses_of_mass_destruction:charged_ender_pearl" }
-			x: 7.5d
-			y: 0.0d
-			shape: "hexagon"
-			size: 1.2d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "cataclysm:ancient_metal_ingot", count: 1 }
-					count: 4
-					id: "7810F115B7569A83"
+					id: "65DC7D850E489F97"
 				}
 				{
 					type: "item"
 					item: { id: "divinerpg:eden_gem", count: 1 }
 					count: 4
-					id: "6FC2E70F94074EF2"
-				}
-				{
-					type: "item"
-					item: { id: "bosses_of_mass_destruction:charged_ender_pearl", count: 1 }
-					count: 1
-					id: "4DC3830EA66E21B8"
+					id: "34CAAF09545FC993"
 				}
 			]
-			rewards: [
-				{ type: "xp", xp: 310, id: "7B569BC23AA9ADDD" }
-				{
-					type: "item"
-					item: { id: "bosses_of_mass_destruction:crystal_fruit", count: 1 }
-					count: 2
-					id: "1E3563A0A805CCF0"
-				}
-				{
-					type: "item"
-					item: { id: "minecraft:experience_bottle", count: 1 }
-					count: 14
-					id: "6653FEC43DCBADC0"
-				}
-			]
-			dependencies: [ "3A9B40B98327D5AB", "451376B720729708" ]
+			dependencies: [ "1F9F5F4999A6228E" ]
 		}
 		{
-			id: "470618BA75298EC2"
-			icon: { id: "draconicevolution:wyvern_capacitor" }
-			x: 10.0d
-			y: -2.0d
-			shape: "diamond"
+			id: "5DE15612EEBBEE72"
+			icon: { id: "draconicevolution:item_wyvern_flight" }
+			x: 2.5d
+			y: 2.5d
+			shape: "square"
 			size: 1.0d
 			tasks: [
 				{
 					type: "item"
-					item: { id: "draconicevolution:wyvern_capacitor", count: 1 }
+					item: { id: "aquamirae:maze_rose", count: 1 }
 					count: 1
-					id: "1E9DAE78EE9FC4C5"
-				}
-				{
-					type: "item"
-					item: { id: "divinerpg:arcanium", count: 1 }
-					count: 4
-					id: "1EFE4AA33DDF7139"
-				}
-				{
-					type: "item"
-					item: { id: "legendary_monsters:eye_of_annihilation", count: 1 }
-					count: 1
-					id: "20713D5F6146F4D8"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 385, id: "1954F73E112E69D0" }
-				{
-					type: "item"
-					item: { id: "cataclysm:flame_eye", count: 1 }
-					count: 1
-					id: "4DA9882F8DC24047"
-				}
-				{
-					type: "item"
-					item: { id: "minecraft:golden_apple", count: 1 }
-					count: 3
-					id: "17CC1859D24BFCE8"
-				}
-			]
-			dependencies: [ "2D9BDC437295309D" ]
-		}
-		{
-			id: "2FA8911C8BA062F9"
-			icon: { id: "cataclysm:bulwark_of_the_flame" }
-			x: 10.0d
-			y: 2.0d
-			shape: "diamond"
-			size: 1.0d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "cataclysm:bulwark_of_the_flame", count: 1 }
-					count: 1
-					id: "545452778AC46698"
+					id: "2830FD45030AA1C9"
 				}
 				{
 					type: "item"
 					item: { id: "draconicevolution:item_wyvern_flight", count: 1 }
 					count: 1
-					id: "1052EA5B6BD0A8AC"
+					id: "199956F2B873695E"
 				}
 				{
 					type: "item"
-					item: { id: "divinerpg:skythern_gem", count: 1 }
-					count: 4
-					id: "286E4D9141FAB72F"
+					item: { id: "bosses_of_mass_destruction:charged_ender_pearl", count: 1 }
+					count: 1
+					id: "1523A013BBAD793A"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 430, id: "4C7DA514FBCB16AF" }
+				{ type: "xp", xp: 240, id: "4848C896BDC1BFC1" }
 				{
 					type: "item"
-					item: { id: "draconicevolution:draconium_ingot", count: 1 }
-					count: 8
-					id: "59DFFA1BD057C0F4"
-				}
-				{
-					type: "item"
-					item: { id: "minecraft:enchanted_golden_apple", count: 1 }
-					count: 1
-					id: "5636F90B67E01116"
-				}
-			]
-			dependencies: [ "2D9BDC437295309D" ]
-		}
-		{
-			id: "3A216A0231832369"
-			icon: { id: "vyx:crest_godslayer" }
-			x: 12.5d
-			y: 0.0d
-			shape: "octagon"
-			size: 1.0d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "vyx:crest_godslayer", count: 1 }
-					count: 1
-					id: "3CF55E7DB535EE8D"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 600, id: "1558E58C492BA4F4" }
-				{
-					type: "item"
-					item: { id: "draconicevolution:draconium_core", count: 1 }
-					count: 4
-					id: "372C2EDB8E4DF2EF"
-				}
-				{
-					type: "item"
-					item: { id: "minecraft:enchanted_golden_apple", count: 1 }
-					count: 1
-					id: "6B41C871F2708F85"
+					item: { id: "relics:relic_experience_bottle", count: 1 }
+					count: 12
+					id: "1ABE98E7329EAE0F"
 				}
 				{
 					type: "item"
 					item: { id: "minecraft:experience_bottle", count: 1 }
-					count: 32
-					id: "312855EFEA924D7D"
+					count: 16
+					id: "4CDE26604B94CE0E"
 				}
 			]
-			dependencies: [ "470618BA75298EC2", "2FA8911C8BA062F9" ]
+			dependencies: [ "1F9F5F4999A6228E" ]
 		}
 		{
 			id: "4B0F06C222607B6B"
-			icon: { id: "cataclysm:desert_eye" }
-			x: 7.5d
-			y: -2.5d
-			shape: "octagon"
+			icon: { id: "cataclysm:ancient_metal_ingot" }
+			x: 5.0d
+			y: 0.0d
+			shape: "diamond"
 			size: 1.0d
 			tasks: [
 				{
@@ -436,7 +246,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 320, id: "1395705BF44B7A2D" }
+				{ type: "xp", xp: 350, id: "1395705BF44B7A2D" }
 				{
 					type: "item"
 					item: { id: "cataclysm:ancient_metal_ingot", count: 1 }
@@ -445,44 +255,56 @@
 				}
 				{
 					type: "item"
-					item: { id: "minecraft:experience_bottle", count: 1 }
-					count: 20
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 3
 					id: "4BF4A031C1CADB04"
 				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 16
+					id: "1F8D0025F4778343"
+				}
 			]
-			dependencies: [ "2D9BDC437295309D" ]
+			dependencies: [ "205DF8E36CE0CA2B", "20F058C5034D6690", "5DE15612EEBBEE72" ]
 		}
 		{
-			id: "34744882C63CC12B"
-			icon: { id: "legendary_monsters:corrupted_soul" }
-			x: 12.5d
-			y: -4.5d
-			shape: "octagon"
-			size: 1.0d
+			id: "3A216A0231832369"
+			icon: { id: "vyx:crest_godslayer" }
+			x: 7.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
 			tasks: [
 				{
-					type: "kill"
-					entity: "legendary_monsters:the_obliterator"
-					value: 1
-					id: "3841778D408E3384"
+					type: "item"
+					item: { id: "vyx:crest_godslayer", count: 1 }
+					count: 1
+					id: "3CF55E7DB535EE8D"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 400, id: "2B56B754CB3FF256" }
+				{ type: "xp", xp: 450, id: "1558E58C492BA4F4" }
 				{
 					type: "item"
-					item: { id: "minecraft:golden_apple", count: 1 }
+					item: { id: "draconicevolution:awakened_draconium_ingot", count: 1 }
 					count: 4
-					id: "43B14DF589F4BEEF"
+					id: "372C2EDB8E4DF2EF"
+				}
+				{
+					type: "item"
+					item: { id: "relics:relic_experience_bottle", count: 1 }
+					count: 16
+					id: "6B41C871F2708F85"
 				}
 				{
 					type: "item"
 					item: { id: "minecraft:experience_bottle", count: 1 }
 					count: 24
-					id: "14D323E2B419B4C0"
+					id: "312855EFEA924D7D"
 				}
 			]
-			dependencies: [ "470618BA75298EC2" ]
+			dependencies: [ "4B0F06C222607B6B" ]
 		}
 	]
 }

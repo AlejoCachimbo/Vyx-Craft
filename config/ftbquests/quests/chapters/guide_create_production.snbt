@@ -6,7 +6,7 @@
 	autofocus_id: "7755266026728F19"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 35
+	order_index: 60
 	quest_links: [
 		{
 			id: "59A32E16F79C54DF"
@@ -54,8 +54,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "7739BE6B0EAA09AE"
-			linked_quest: "1B08B8F7FFD04B90"
+			id: "53788A7C195B2BE5"
+			linked_quest: "22E5A6C238CFB3E2"
 			x: 10.0d
 			y: 8.0d
 			shape: "hexagon"
@@ -72,8 +72,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "60D8CBB46C96E96D"
-			linked_quest: "18895E8CB33E98FD"
+			id: "7BE2316A2379B611"
+			linked_quest: "19A7EBB03194906A"
 			x: 15.0d
 			y: 8.0d
 			shape: "hexagon"
@@ -81,8 +81,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "16CB1A1FD513A255"
-			linked_quest: "2D76F9FEC5A63EE6"
+			id: "25DF799F325D8BB8"
+			linked_quest: "6EA5241C90EC679B"
 			x: 17.5d
 			y: 8.0d
 			shape: "hexagon"
@@ -90,8 +90,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "7EA1D700B25305D4"
-			linked_quest: "2679D9B85C0D3100"
+			id: "49CFCCC653E39616"
+			linked_quest: "63612D1338E881D8"
 			x: 0.0d
 			y: 10.5d
 			shape: "hexagon"
@@ -99,18 +99,9 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "481A3C928F04C06D"
-			linked_quest: "762319C79E3719A6"
+			id: "2EF36E9C572333E7"
+			linked_quest: "52709185F366D163"
 			x: 2.5d
-			y: 10.5d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "5949D18CBA3B5473"
-			linked_quest: "48F52F8D397824CC"
-			x: 5.0d
 			y: 10.5d
 			shape: "hexagon"
 			size: 1.3d
@@ -119,34 +110,7 @@
 		{
 			id: "13F31290643A0E20"
 			linked_quest: "29608B835C45634B"
-			x: 7.5d
-			y: 10.5d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "53788A7C195B2BE5"
-			linked_quest: "22E5A6C238CFB3E2"
-			x: 10.0d
-			y: 10.5d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "6CA4FEAEB0E2264E"
-			linked_quest: "3A8D91C03D7C2A94"
-			x: 12.5d
-			y: 10.5d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "2A35E706F86A5987"
-			linked_quest: "35E332BBAE2AA9BE"
-			x: 15.0d
+			x: 5.0d
 			y: 10.5d
 			shape: "hexagon"
 			size: 1.3d
@@ -155,7 +119,16 @@
 		{
 			id: "7261E466BF50C746"
 			linked_quest: "1220EF6B38060360"
-			x: 17.5d
+			x: 7.5d
+			y: 10.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2A35E706F86A5987"
+			linked_quest: "35E332BBAE2AA9BE"
+			x: 10.0d
 			y: 10.5d
 			shape: "hexagon"
 			size: 1.3d

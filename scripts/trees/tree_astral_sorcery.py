@@ -12,7 +12,7 @@ TREES = [
         "links": [
             {"to": "main_archmage", "x": -3.0, "y": -2.5},
             {"to": "path_stargazer", "x": 22.5, "y": 0.0},
-            {"to": "path_starpath", "x": 22.5, "y": -2.5},
+            {"to": "path_atomic", "x": 22.5, "y": -2.5},
             {"to": "ae2_storage_processing", "x": 20.0, "y": 2.5},
             {"to": "stellaris", "x": 22.5, "y": -5.0},
             {"to": "ad_astra", "x": 22.5, "y": 2.5},

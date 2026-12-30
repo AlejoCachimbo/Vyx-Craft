@@ -10,9 +10,20 @@ import sys
 sys.dont_write_bytecode = True
 from quest_paths import PATHS
 from hunt_notes import HUNTS as BOUNTIES, KILL_ICONS, OPTIONAL_TIERS, STORY_TIERS
-from paths.registry import HYBRIDS, KEYSTONES, MAIN_PATHS, SPECIAL
+from paths.registry import (
+    APEX_GROUPS,
+    HYBRIDS,
+    KEYSTONES,
+    MAIN_BUFFS,
+    MAIN_PATHS,
+    RETIRED_CREST_SLUGS,
+    RETIRED_MAIN_SLUGS,
+    RETIRED_SPEC_SLUGS,
+    SPECIAL,
+)
 
 HERE = Path(__file__).resolve().parent
+APEX_GROUP_KEYS = {k for k, _ in APEX_GROUPS}
 
 
 def load_trees(folder, pattern):
@@ -25,7 +36,7 @@ def load_trees(folder, pattern):
 CHAPTER_GROUPS = [
     ("core", "Campaign & Hunts"),
     ("main", "The Five Paths"),
-    ("hybrids", "Advanced Specializations"),
+    *APEX_GROUPS,
     ("engineering", "Mods • Technology"),
     ("transport", "Mods • Vehicles & Create"),
     ("magic", "Mods • Magic"),
@@ -38,43 +49,92 @@ CHAPTER_GROUPS = [
 PATH_TREES = load_trees("paths", "path_*.py")
 # Old page slugs remain valid link targets and save seeds.
 BRANCHES = {p["slug"]: p for p in PATH_TREES if p["slug"].removeprefix("path_") in SPECIAL}
+GATEWAY_IDS = {
+    slug.removeprefix("path_"): branch["gateway"]
+    for slug, branch in BRANCHES.items()
+    if "gateway" in branch
+}
+
+
+def apex_for_spec(spec):
+    """Return the 5 Apex slugs for a Specialization, Pure Path Master first."""
+    return sorted(
+        (name for name, data in HYBRIDS.items() if spec in data[1]),
+        key=lambda name: (not HYBRIDS[name][3], name),
+    )
 
 
 def merge_branches(tree):
     """Translate each branch as a unit, keeping its dependencies and original FTB seeds.
 
-    A few internal joins use hide to suppress crossing lines. Each branch stays
-    visibly connected to the trunk, and all prerequisite checks still apply.
+    Marks each Specialization's Gateway Milestone and places its 5 Apex Specialization
+    jump-links along the outer edge of its zone (Pure Path Master first).
     """
+    main_slug = tree["slug"].removeprefix("main_")
     quests = list(tree["quests"])
-    links = []
+    links = list(tree.get("links", []))
     same_page = {"path_" + spec for spec, *_ in tree["branches"]} | {tree["slug"]}
-    seen_targets = set()
+    seen_mod_targets = {h["to"] for h in links}
+
     for spec, anchor, dx, dy in tree["branches"]:
         slug = "path_" + spec
         branch = BRANCHES[slug]
+        gw_id = branch.get("gateway")
+        assert gw_id and any(q["id"] == gw_id for q in branch["quests"]), (
+            f"Branch {slug} must define a valid 'gateway' quest id"
+        )
         for i, q in enumerate(branch["quests"]):
             deps = [slug + "/" + dep for dep in q["deps"]] or [anchor]
-            quests.append(dict(q, id=slug + "/" + q["id"], deps=deps,
-                               title=q["title"] if i else f"{branch['title']} • {q['title']}",
-                               x=dx + q["x"], y=dy + q["y"],
-                               legacy=q.get("legacy", f"guide_{slug}:{q['id']}")))
+            is_gw = q["id"] == gw_id
+            subtitle = q["subtitle"]
+            if is_gw and "gateway" not in subtitle.lower():
+                subtitle = f"{subtitle} • Gateway"
+            shape = "hexagon" if is_gw else q.get("shape", "circle")
+            size = max(1.25, q.get("size", 1.0)) if is_gw else q.get("size", 1.0)
+            quests.append(dict(
+                q,
+                id=slug + "/" + q["id"],
+                deps=deps,
+                title=q["title"] if i else f"{branch['title']} • {q['title']}",
+                subtitle=subtitle,
+                shape=shape,
+                size=size,
+                x=dx + q["x"],
+                y=dy + q["y"],
+                legacy=q.get("legacy", f"guide_{slug}:{q['id']}"),
+            ))
+        branch_links_emitted = []
         for hop in branch["links"]:
             target = hop["to"]
-            if target in same_page or target in seen_targets:
+            if target in same_page or target in seen_mod_targets:
                 continue
-            seen_targets.add(target)
-            links.append(dict(hop, x=dx + hop["x"], y=dy + hop["y"], origin=slug))
-        # The outermost column of each zone is reserved for that branch's Crests.
-        right = dx + max(n["x"] for n in branch["quests"] + branch["links"]) + 2.5
-        combos = [name for name, data in HYBRIDS.items() if spec in data[1:3]]
+            seen_mod_targets.add(target)
+            emitted = dict(hop, x=dx + hop["x"], y=dy + hop["y"], origin=slug)
+            links.append(emitted)
+            branch_links_emitted.append(emitted)
+
+        # Outermost column of each branch zone holds its 5 Apex Specialization links
+        # (Pure Path Master at top, then 4 Cross-Path Hybrids, spacing 2.0 vertically).
+        branch_xs = [dx + n["x"] for n in branch["quests"]] + [n["x"] for n in branch_links_emitted]
+        right = max(branch_xs) + 2.5
+        combos = apex_for_spec(spec)
         for i, name in enumerate(combos):
             target = "hybrid_" + name
-            if target in seen_targets:
-                continue
-            seen_targets.add(target)
-            links.append(dict(to=target, x=right, y=dy + 2.5 * (i - (len(combos) - 1) / 2),
-                              origin=slug))
+            links.append(dict(
+                to=target,
+                x=right,
+                y=dy + 2.0 * (i - (len(combos) - 1) / 2),
+                origin=f"{slug}:apex",
+            ))
+
+    # Place 2 Pure Path Master jump-links right beyond the trunk's Paragon capstone.
+    paragon_q = next((q for q in tree["quests"] if q.get("paragon") or q["id"].endswith("_paragon")), None)
+    if paragon_q and main_slug in MAIN_BUFFS:
+        pure_a, pure_b = MAIN_BUFFS[main_slug][4]
+        px, py = paragon_q["x"] + 2.5, paragon_q["y"]
+        links.append(dict(to="hybrid_" + pure_a, x=px, y=py - 1.25, origin=f"{tree['slug']}:paragon"))
+        links.append(dict(to="hybrid_" + pure_b, x=px, y=py + 1.25, origin=f"{tree['slug']}:paragon"))
+
     return dict(tree, quests=quests, links=links)
 
 
@@ -83,13 +143,14 @@ ALL_TREES += load_trees("trees", "tree_*.py")
 
 
 def cross_links():
-    """Return links from mod guides to the specific branches and Crest pages using them."""
+    """Return links from mod guides to the specific branches and Apex pages using them."""
     pages = {t["slug"]: t for t in ALL_TREES}
     extra = {slug: [] for slug in pages}
     for page in PATH_TREES:
         for hop in page.get("links", []):
             if not hop["to"].startswith(("path_", "main_", "hybrid_")):
-                extra[hop["to"]].append(page["slug"])
+                if hop["to"] in extra:
+                    extra[hop["to"]].append(page["slug"])
     out = {}
     for slug, targets in extra.items():
         page = pages[slug]
@@ -103,6 +164,9 @@ def cross_links():
 
 RETIRED_GUIDES = (
     *("guide_path_" + slug for slug in SPECIAL),
+    *("guide_path_" + slug for slug in RETIRED_SPEC_SLUGS),
+    *("guide_main_" + slug for slug in RETIRED_MAIN_SLUGS),
+    *("guide_hybrid_" + slug for slug in RETIRED_CREST_SLUGS),
     "guide_silent_gear_combat",
     "guide_immersive_aircraft_flight",
     # Split into one page per mod.
@@ -169,7 +233,7 @@ def build():
         # legacy: seed of the quest this one replaces, so finished progress carries over.
         seed = legacy or f"{section}:{key.split('/')[-1]}"
         qid = uid("quest:" + seed)
-        assert key not in quests
+        assert key not in quests, f"Duplicate quest key: {key}"
         if isinstance(target, str):
             tasks = [stack(t) for t in target.split()]
         else:
@@ -191,9 +255,9 @@ def build():
         lang[f"quest.{qid}.quest_desc"] = note.split("|")
 
     add("welcome", "Welcome to Vyx-Craft", "Start here • 15 Story Bosses and the Chaos Guardian",
-        "Check here, then open the Hunt Board before your first fight. Complete the 15 rounded squares and check Story Champion. The 27 diamonds are optional and count toward Master Hunter.|"
+        "Check here, then open the Hunt Board before your first fight. Complete the 15 rounded squares and check Story Champion. The 27 diamonds are optional and count toward Master Hunter and Apex Specialization trials.|"
         "Follow the Campaign Map to the Stellaris Moon. Visit Mars or build the Fusion Crafting Core, defeat the Chaos Guardian in the End and hold a Chaos Shard. With both victories, claim Champions of Vyx-Craft here.|"
-        "Explore The Five Paths and the mod guides freely. Hold quest items before spending them.",
+        "Explore The Five Paths (Engineer, Archmage, Occultist, Warrior, Primordial) and the mod guides freely. Hold quest items before spending them.",
         0, 0, "", {"type": "checkmark"}, 5, "bread*3 torch*8", section=HOME,
         icon="vyx:tier_5_catalyst", shape="hexagon", size=1.7)
     add("materials", "A shared workbench", "Materials • Check EMI for variations",
@@ -223,14 +287,14 @@ def build():
         icon="sophisticatedbackpacks:netherite_backpack", shape="square")
     add("team_play", "Play as a team", "Getting started • Parties, claims & sleep",
         "Press Shift+J to open FTB Teams and create or join a party. Press Ctrl+J to open FTB Chunks to claim and chunk-load your base — claimed chunks also block Dimensional Surge waves.|"
-        "Quest progress is shared across your team, while every player claims their own rewards. Everyone online in the Overworld must sleep to skip the night.|"
+        "Quest progress is shared across your team, while every player claims their own rewards. Three teammates finishing different Gateway Milestones unlock shared Apex Specializations together!|"
         "Campfire Feasts: right-click a lit campfire or stove with a cooked meal, then let friends sneak nearby within 30 seconds for a 10-minute Raid Meal buff. Waystone Contracts: sneak and right-click a Waystone with Warp Dust to start a 12-minute team job.",
         -2.5, -5, "welcome", {"type": "checkmark"}, 15, "cooked_beef*4 torch*8", section=HOME,
         icon="minecraft:red_bed", shape="square")
-    add("world_systems", "How this world works", "Getting started • Pack systems overview",
-        "Progression runs across five tiers (T1–T5) linked by craftable Tier Catalysts (check EMI for solo and multi-path recipes). Cross-mod or teammate elemental hits trigger Elemental Resonance combos.|"
-        "Follow a Crest link at the end of a branch to an Advanced Specialization. Combine two Specializations from different paths, forge the Crest and right-click it to attune. Only one Crest can be active. Boss kills trigger Boss Echoes that feed the mod gear you carry, and 15 optional Ascendants wait on their own ladder.|"
-        "Dimensional Surges strike visited realms, plus a 1 in 8 Blood Moon chance each Overworld night after day 3. Sleep to end a Blood Moon, or run /vyxsurge off to opt out.",
+    add("world_systems", "How this world works", "Getting started • 2-Slot Buffs, Apex Paths & Surges",
+        "Progression runs across five tiers (T1–T5) linked by craftable Tier Catalysts (check EMI). Cross-mod or teammate elemental hits trigger Elemental Resonance combos.|"
+        "2-Slot Active Buffs: Right-click any earned Main Path or Paragon Emblem for Slot 1, and any Specialization Emblem or 3-way Apex Crest for Slot 2 (Shift+Right-Click clears a slot; run /vyx buffs to inspect). Matching your Slot 1 Main Path to your Slot 2 Apex grants Path Harmony (+10% or +20% Resonance power).|"
+        "Reach each Specialization's hexagonal Tier-3 Gateway Milestone to unlock its 5 Apex Specializations (1 Pure Path Master + 4 Cross-Path Hybrids). Dimensional Surges strike visited realms, plus a 1 in 8 Blood Moon chance after day 3 (/vyxsurge off opts out).",
         -5.0, -5, "welcome", {"type": "checkmark"}, 15, "experience_bottle*4 torch*8", section=HOME,
         icon="vyx:tier_1_catalyst", shape="square")
     add("relic_training", "Relic training", "Optional • Hunt supplies",
@@ -239,6 +303,28 @@ def build():
     add("compasses", "Chart the frontier", "Getting started • Navigation",
         "Use Nature’s Compass to find biomes. Share dangerous locations with your party and mark them on Xaero’s map.",
         0, 5, "welcome", "naturescompass:naturescompass", 20, "paper*12", section=HOME)
+
+    # Optional Baseline MineColonies Branch (available to every Main Path from the Campaign Map)
+    add("colony_camp", "Found a Colony", "Optional Baseline • MineColonies for any Path",
+        "MineColonies is open to every Path—build a railway depot, a wizard academy, a blood-tithe town, or a fortified border keep.|"
+        "Craft and place a Supply Camp (or Supply Ship) to claim your starter building tools and Town Hall block. Over 20 architectural styles are installed.",
+        0, 7.5, "compasses", "minecolonies:supplycampdeployer", 40, "oak_log*16 torch*16", section=HOME,
+        icon="minecolonies:supplycampdeployer", shape="square")
+    add("colony_townhall", "The Town Hall", "Optional Baseline • Claim your settlement",
+        "Place your Town Hall with the Build Tool to establish colony borders and invite your first citizens. Pair colony claims cleanly with FTB Chunks.|"
+        "Use the Clipboard and Resource Scroll to track what your colonists ask for.",
+        -2.5, 7.5, "colony_camp", "minecolonies:blockhuttownhall", 60, "minecolonies:clipboard bread*8", section=HOME,
+        icon="minecolonies:blockhuttownhall", shape="square")
+    add("colony_builder", "Builder's Hut & Citizens", "Optional Baseline • Grow your town",
+        "Build a Builder's Hut first so citizens can construct houses, guard towers, farms and workshops while you explore.|"
+        "Guard Villagers and MineColonies guards pair nicely with any combat or occult playstyle.",
+        -5.0, 7.5, "colony_townhall", "minecolonies:blockhutbuilder", 80, "iron_ingot*8 cooked_beef*8", section=HOME,
+        icon="minecolonies:blockhutbuilder", shape="square")
+    add("colony_warehouse", "Warehouse & Logistics", "Optional Baseline • Supply your Path",
+        "Construct a Warehouse and Courier's Hut to automate town inventory, then tie it into Create trains, AE2 networks, or Crossroads Joint Projects.|"
+        "Follow the link to the left for the full MineColonies guide.",
+        -7.5, 7.5, "colony_builder", "minecolonies:blockhutwarehouse", 110, "minecolonies:ancienttome*2 pipez:item_pipe*8", section=HOME,
+        icon="minecolonies:blockhutwarehouse", shape="square")
 
     def visit(key, title, detail, dimension, icon, x, y, deps, xp, gift):
         add(key, title, "Campaign • Visit this dimension", detail, x, y, deps,
@@ -260,7 +346,6 @@ def build():
     add("aether_trophy", "Skyjade for the workshop", "Aether • Optional",
         "Collect Skyjade in the Deep Aether biomes. Pair it with a Medal of Honor and blank rune for three Upgrade Orbs.",
         9.5, 4.5, "t2_aether", "deep_aether:skyjade", 95, "golden_carrot*4")
-    # The actual End portal checks the eyes. No particular eye should gate the book.
     add("routes", "Choose your next realm", "Campaign • Any one of the three first realms",
         "For the Undergarden or Eternal Starlight, combine four T2 realm materials, a T2 trophy and a T2 catalyst with the ingredients shown in EMI.|"
         "For the Otherside, take a Heart of the Deep to the Ancient City portal. A Warden can drop one. The backup recipe uses T3 materials.|"
@@ -304,7 +389,7 @@ def build():
     add("intro", "The Hunt Board", "15 Main Story Bosses • 27 optional hunts",
         "Check here to open all 42 contracts at once. The three rows of rounded squares above Story Champion are the 15 Main Story Bosses. Complete them in any order. Check each contract for a kill or a trophy to hold before spending it.|"
         "Claim Story Champion and defeat the Chaos Guardian on the Campaign Map to win. Story tiers suggest an order and can differ from combat difficulty.|"
-        "The 27 diamonds below are optional. Many supply gear or materials for specific Specializations. Finish all 42 contracts for the Master Hunter badge.",
+        "The 27 diamonds below are optional. Many supply gear, trophies, or boss trials for the 50 Apex Specializations. Finish all 42 contracts for the Master Hunter badge.",
         0, -11, "welcome", {"type": "checkmark"}, 5, "arrow*8", section=HUNTS,
         icon="minecraft:crossbow", shape="hexagon", size=1.3)
 
@@ -322,7 +407,6 @@ def build():
                 subtitle = f"{label} • T{tier} • " + ("Defeat the boss" if icon else "Hold the trophy")
                 gift = ("farmersdelight:chicken_sandwich*2", "golden_carrot*6", "experience_bottle*8",
                         "golden_apple*2", "diamond*3")[tier - 1]
-                # These three contracts received replacement IDs in an earlier release.
                 section = HUNTS + "_revised" if key in {"b_yeti", "b_eots", "b_ender_guardian"} else HUNTS
                 add(key, name, subtitle, note, (col - (columns - 1) / 2) * 2.5, top + row * 2.5,
                     "intro", target, (50, 90, 145, 230, 340)[tier - 1], gift, section=section,
@@ -333,10 +417,9 @@ def build():
     optional = contracts(OPTIONAL_TIERS, False)
     add("story_champion", "Story Champion", "Victory pillar • All 15 Main Story Bosses",
         "Check here once all 15 rounded squares above are complete. Follow the link to the Campaign Map and defeat the Chaos Guardian if you still need a Chaos Shard.|"
-        "Claim Champions of Vyx-Craft when both pillars are complete. The 27 diamonds below are optional hunts for Master Hunter.",
+        "Claim Champions of Vyx-Craft when both pillars are complete. The 27 diamonds below are optional hunts for Master Hunter and Apex trials.",
         0, 0, " ".join(story), {"type": "checkmark"}, 500, "golden_apple*4", section=HUNTS,
         icon="minecraft:golden_helmet", shape="hexagon", size=1.5, hide=True)
-    # Master Hunter keeps its original Campaign seed even though it appears on the Hunt Board.
     add("master_hunter", "Master Hunter", "Optional • 100% Hunt Board completion",
         "Complete all 42 contracts to earn this badge. Check the 15 rounded squares and 27 diamonds for any missing kills or trophies.|"
         "You can claim Champions of Vyx-Craft with Story Champion and the Chaos Guardian alone. Return for this challenge whenever your team is ready.",
@@ -344,23 +427,47 @@ def build():
         icon="minecraft:dragon_head", shape="hexagon", size=1.6, hide=True)
     add("victory", "Champions of Vyx-Craft", "Victory • Story Champion and the Chaos Guardian",
         "Claim Story Champion on the Hunt Board for all 15 Main Story Bosses. Defeat the Chaos Guardian in the End and hold a Chaos Shard to complete the Campaign Map.|"
-        "Check here to win and display the dragon head above your base. Your world stays open for the 27 optional hunts and the Master Hunter badge.",
+        "Check here to win and display the dragon head above your base. Your world stays open for the 27 optional hunts, the 50 Apex Specializations, and the 5 Path Paragons.",
         0, 2.5, "t5_chaos story_champion", {"type": "checkmark"}, 500, "dragon_head",
         icon="minecraft:nether_star", shape="hexagon", size=1.65, hide=True)
+
+    # Precompute Gateway quest keys (one per Specialization) and Apex capstone keys
+    gateway_keys = {
+        spec: f"guide_main_{SPECIAL[spec][0]}/path_{spec}/{GATEWAY_IDS[spec]}"
+        for spec in SPECIAL
+    }
+    apex_capstone_keys = {}
+    for tree in ALL_TREES:
+        if tree["slug"].startswith("hybrid_"):
+            apex_slug = tree["slug"].removeprefix("hybrid_")
+            apex_capstone_keys[apex_slug] = f"guide_{tree['slug']}/{tree['quests'][-1]['id']}"
 
     groups = {HUNTS: ["intro", *story, "story_champion", *optional, "master_hunter"]}
     for tree in ALL_TREES:
         slug = tree["slug"]
         group = "guide_" + slug
         groups[group] = []
-        for q in tree["quests"]:
+        is_apex = slug.startswith("hybrid_")
+        apex_slug = slug.removeprefix("hybrid_") if is_apex else ""
+        is_main = slug.startswith("main_")
+        main_slug = slug.removeprefix("main_") if is_main else ""
+
+        for idx, q in enumerate(tree["quests"]):
             key = group + "/" + q["id"]
             dep_keys = [group + "/" + d for d in q.get("deps", [])]
+            if is_apex and idx == 0 and not dep_keys:
+                # Hard 3-parent Gateway prerequisite for every Apex Specialization!
+                parents = HYBRIDS[apex_slug][1]
+                dep_keys = [gateway_keys[p] for p in parents]
+            elif is_main and (q.get("paragon") or q["id"].endswith("_paragon")):
+                # Main Path Paragon requires Main Path Legend + BOTH Pure Path Master capstones!
+                pure_a, pure_b = MAIN_BUFFS[main_slug][4]
+                dep_keys = [*dep_keys, apex_capstone_keys[pure_a], apex_capstone_keys[pure_b]]
             deps_str = " ".join(dep_keys) if dep_keys else "welcome"
             shape = q.get("shape", "circle")
-            size = 1.35 if (shape == "hexagon" and not q.get("deps")) else (1.2 if shape == "hexagon" else 1.0)
+            default_size = 1.35 if (shape == "hexagon" and idx == 0) else (1.2 if shape == "hexagon" else 1.0)
+            size = max(default_size, q.get("size", 1.0))
             paragraphs = q["desc"]
-            # Keep the two mod-guide references to the campaign in sync with this book.
             if slug == "wild_hunts" and q["id"] == "wh_intro":
                 paragraphs = ["Open all 44 Wild Hunts here. These extra hunts run from Tier 1 to Tier 5 "
                               "and do not count toward the 42 Hunt Board contracts.", *paragraphs[1:]]
@@ -409,13 +516,28 @@ def build():
         link(groups["guide_combat_mastery"][0], -7.5, -5.0, "main:"),
         link(groups["guide_path_crossroads"][0], -7.5, -2.5, "main:"),
         link(groups["guide_ascendants"][0], -5.0, -7.5, "main:"),
+        link(groups["guide_minecolonies_frontier"][0], -10.0, 7.5, "main:"),
     ]
     board["quest_links"] = [link("welcome", -3, -11), link("victory", 3, 0)]
     chapters = [main, board]
-    # Order chapters grouped cleanly by CHAPTER_GROUPS order
+
     group_order = {gk: idx for idx, (gk, _) in enumerate(CHAPTER_GROUPS)}
-    # Crossroads joins the five paths, so it comes after them.
-    ordered_trees = sorted(ALL_TREES, key=lambda t: (group_order[t["group"]], t["slug"] == "path_crossroads"))
+    # Keep Pure Masters ordered by Main Path and Crossroads after the five paths.
+    apex_order = {slug: i for i, slug in enumerate(HYBRIDS)}
+    main_order = {slug: i for i, slug in enumerate(MAIN_PATHS)}
+
+    def tree_sort_key(t):
+        s = t["slug"]
+        go = group_order[t["group"]]
+        if s.startswith("main_"):
+            return (go, 0, main_order.get(s.removeprefix("main_"), 99), s)
+        if s == "path_crossroads":
+            return (go, 1, 0, s)
+        if s.startswith("hybrid_"):
+            return (go, 0, apex_order.get(s.removeprefix("hybrid_"), 99), s)
+        return (go, 0, 0, s)
+
+    ordered_trees = sorted(ALL_TREES, key=tree_sort_key)
     entries = {t["slug"]: groups["guide_" + t["slug"]][0] for t in ALL_TREES}
     old_entries = {}
     for spec, (parent, *_) in SPECIAL.items():
@@ -423,15 +545,32 @@ def build():
         root = BRANCHES[slug]["quests"][0]["id"]
         entries[slug] = f"guide_main_{parent}/{slug}/{root}"
         old_entries[slug] = f"guide_{slug}/{root}"
+
     more = cross_links()
     for order, tree in enumerate(ordered_trees, 2):
-        name = "guide_" + tree["slug"]
+        slug = tree["slug"]
+        name = "guide_" + slug
+        is_apex = slug.startswith("hybrid_")
         guide = chapter(name, tree["title"], tree["icon"], groups[name], order, tree["group"])
-        guide["quest_links"] = [link("welcome", -3.0, 0.0, name + ":")]
-        # Several branches can link to the same mod guide from different positions.
-        for hop in tree.get("links", []) + more[tree["slug"]]:
-            origin = "guide_" + hop.get("origin", tree["slug"]) + ":"
+        welcome_x = -5.0 if is_apex else -3.0
+        guide["quest_links"] = [link("welcome", welcome_x, 0.0, name + ":")]
+
+        if is_apex:
+            # Automatically place the 3 parent Gateway jump-links right beside intro!
+            apex_slug = slug.removeprefix("hybrid_")
+            parents = HYBRIDS[apex_slug][1]
+            for idx, parent_spec in enumerate(parents):
+                gw_key = gateway_keys[parent_spec]
+                guide["quest_links"].append(
+                    link(gw_key, -2.5, (idx - 1) * 2.5, f"{name}:gw_{parent_spec}:")
+                )
+
+        for hop in tree.get("links", []) + more[slug]:
             target = hop["to"]
+            # Skip redundant path_* links on Apex pages (replaced by the 3 Gateway jump-links above)
+            if is_apex and target.startswith("path_"):
+                continue
+            origin = "guide_" + hop.get("origin", slug) + ":"
             guide["quest_links"].append(link(entries[target], hop["x"], hop["y"], origin, old_entries.get(target)))
         chapters.append(guide)
     return chapters, lang, chapter_groups_data
@@ -466,25 +605,69 @@ def ftb_escape(value):
 
 
 def paths_doc():
-    """Generate the player guide from the path and Crest registry."""
-    out = ["# Vyx-Craft paths", "",
-           "Generated by `scripts/generate-quests.py` from `scripts/paths/registry.py`.", "",
-           f"Each of the **{len(MAIN_PATHS)} Main Paths** has six Specialization branches on the same page. "
-           f"Explore any of the **{len(SPECIAL)} Specializations** and follow the Crest links at the ends of their branches "
-           f"to discover **{len(HYBRIDS)} Advanced Specializations**.", ""]
+    """Generate the player guide from the path, Specialization, and 50 Apex registry."""
+    out = [
+        "# Vyx-Craft Paths & Apex Specializations",
+        "",
+        "Generated by `scripts/generate-quests.py` from `scripts/paths/registry.py`.",
+        "",
+        f"Vyx-Craft features **{len(MAIN_PATHS)} Main Paths**, **{len(SPECIAL)} Specializations** (6 per Main Path), "
+        f"and **{len(HYBRIDS)} Triple-Combined Apex Specializations** (10 Pure Path Masters + 40 Cross-Path Hybrids). "
+        f"Every single Specialization leads into **exactly 5 Apex Specializations** (1 Pure Path Master + 4 Cross-Path Hybrids) "
+        f"with **zero pair overlaps** across all {len(HYBRIDS)} Apex trees.",
+        "",
+        "## 2-Slot Active Buff System & Path Harmony",
+        "",
+        "- **Slot 1 (1 active):** Right-click any completed **Main Path Emblem** (or its ascended **Paragon Emblem**, unlocked by completing both Pure Path Masters of that Main Path).",
+        "- **Slot 2 (1 active):** Right-click any completed **Specialization Emblem** (Tier 2–3) **or** any **Apex Specialization Crest** (Tier 3–5).",
+        "- **Path Harmony:** Matching 1–2 Apex parents to your Slot 1 Main Path grants **+10% Elemental Resonance damage**; matching all 3 (Pure Path Master + matching Main Path) grants **+20% Resonance damage and -1s Resonance cooldown**.",
+        "- **Controls:** Right-click to attune (60s swap cooldown), **Shift + Right-Click** to clear a slot anytime, or run `/vyx buffs` to inspect your active build.",
+        "",
+        "| Main Path | Standard Buff (Slot 1) | Paragon Ascension (Slot 1) | Pure Masters Required |",
+        "| :--- | :--- | :--- | :--- |",
+    ]
+    for m_slug, (m_title, _, _) in MAIN_PATHS.items():
+        std_b, std_t, par_b, par_t, (pa, pb), _ = MAIN_BUFFS[m_slug]
+        out.append(
+            f"| **{m_title}** | {std_b} — {std_t} | {par_b} — {par_t} | "
+            f"{HYBRIDS[pa][0]} + {HYBRIDS[pb][0]} |"
+        )
+    out.append("")
+
     for slug, (title, tagline, specials) in MAIN_PATHS.items():
-        out += [f"## {title}", "", tagline + ".", "", "| Specialization | Focus | Leads to |", "| :--- | :--- | :--- |"]
+        out += [f"## {title}", "", tagline + ".", "", "| Specialization | Focus | 5 Apex Unlocks (★ = Pure Master) |", "| :--- | :--- | :--- |"]
         for s_slug, s_title, focus, _ in specials:
-            leads = ", ".join(h[0] for h in HYBRIDS.values() if s_slug in h[1:3])
+            leads = ", ".join(
+                ("★ " if HYBRIDS[h][3] else "") + HYBRIDS[h][0]
+                for h in apex_for_spec(s_slug)
+            )
             out.append(f"| **{s_title}** | {focus} | {leads} |")
         out.append("")
-    out += ["## Advanced Specializations", "",
-            "Combine two Specializations from different Main Paths. Follow their shared page to forge a Crest and right-click it to attune. You can have one Crest active at a time. Right-click it again to remove it.", "",
-            "| Advanced Specialization | Joins | Play style | Always on | Trait |", "| :--- | :--- | :--- | :--- | :--- |"]
-    for title, a, b, style, bonus, trait in HYBRIDS.values():
-        out.append(f"| **{title}** | {SPECIAL[a][1]} + {SPECIAL[b][1]} | {style} | {bonus} | {trait} |")
-    out += ["", "## Keystones", "", "Each keystone is crafted from a pairing of mods, and late recipes of those mods need it. Check EMI for the recipe.", "",
-            "| Keystone | Joins |", "| :--- | :--- |"]
+
+    out += [
+        "## The 50 Apex Specializations",
+        "",
+        "Each Apex Specialization requires **all 3 parent Tier-3 Gateway Milestones** before unlocking. "
+        "Forge the Apex Crest and right-click it to attune into Slot 2.",
+        "",
+    ]
+    for gkey, gtitle in APEX_GROUPS:
+        out += [f"### {gtitle}", "", "| Apex Specialization | 3 Parent Specializations | Play Style | Always On | Trait |", "| :--- | :--- | :--- | :--- | :--- |"]
+        for h_slug, (title, parents, fg, is_pure, style, bonus, trait, _) in HYBRIDS.items():
+            if fg != gkey:
+                continue
+            p_str = " + ".join(SPECIAL[p][1] for p in parents)
+            out.append(f"| **{title}** | {p_str} | {style} | {bonus} | {trait} |")
+        out.append("")
+
+    out += [
+        "## Keystones",
+        "",
+        "Each keystone is crafted from a pairing of mods, and late recipes of those mods need it. Check EMI for the recipe.",
+        "",
+        "| Keystone | Joins |",
+        "| :--- | :--- |",
+    ]
     out += [f"| **{title}** | {mods} |" for title, mods in KEYSTONES.values()]
     return "\n".join(out) + "\n"
 
@@ -506,10 +689,10 @@ def render():
         js += [f"  // {title}", f"  event.shapeless('{count}x {output}', ["]
         js += [f"    '{item}'," for item in inputs.split()]
         js.append(f"  ]).id('vyx:joint_{a}_{b}')")
-    crests = ["// Generated by scripts/generate-quests.py from the Advanced Specialization pages.",
+    crests = ["// Generated by scripts/generate-quests.py from the 50 Apex Specialization pages.",
               "ServerEvents.recipes(event => {"]
     for tree in ALL_TREES:
-        if tree["group"] == "hybrids":
+        if tree["group"] in APEX_GROUP_KEYS:
             name = tree["slug"].removeprefix("hybrid_")
             crests += [f"  event.shapeless('vyx:crest_{name}', {json.dumps(tree['crest'])}).id('vyx:crest/{name}')"]
     return {BOOK / "data.snbt": snbt(data) + "\n",

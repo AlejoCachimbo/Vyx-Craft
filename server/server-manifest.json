@@ -1,6 +1,6 @@
 {
   "name": "Vyx Craft",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "minecraft": "1.21.1",
   "neoforge": "21.1.269",
   "rawBase": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main",
@@ -2216,6 +2216,12 @@
       "size": 3549
     },
     {
+      "path": "config/aether-common.toml",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/aether-common.toml",
+      "sha256": "9666a89c954060f769ad31865cc1765776b093b091695e9f8cf8bbcd2547f630",
+      "size": 1378
+    },
+    {
       "path": "config/almostunified/duplicates.json",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/almostunified/duplicates.json",
       "sha256": "ec7a1d33fed4f0033370787834f3f5686e9eaf547e9e440ae3d19cea8f650fd8",
@@ -2244,6 +2250,12 @@
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/apotheosis/enchantments.cfg",
       "sha256": "53d6a29d2c1e8dc313d25ba0d7f241486be11bd0ac88aa9da5888a547997c896",
       "size": 135238
+    },
+    {
+      "path": "config/apothic_spawners.cfg",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/apothic_spawners.cfg",
+      "sha256": "371caa3a104495df31fc19be138b2e5c92de62d8ab630f9a6f20cf7d6c7a47a5",
+      "size": 1112
     },
     {
       "path": "config/ars_nouveau-common.toml",
@@ -2282,10 +2294,22 @@
       "size": 5881
     },
     {
+      "path": "config/combat_roll/server.json5",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/combat_roll/server.json5",
+      "sha256": "5e8371038d0bd55919031eafeb49e6ce1396fbc8508d56e78972cf8e3e4468b4",
+      "size": 1280
+    },
+    {
       "path": "config/curios-client.toml",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/curios-client.toml",
       "sha256": "b3054e6545122927ec0caade058c0dfb97ad85ee40b9530ada2450551171a97b",
       "size": 742
+    },
+    {
+      "path": "config/deeperdarker-common.toml",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/deeperdarker-common.toml",
+      "sha256": "2742f84193e75d964b1766907703b2428bfeb74b2c8cf42ea79d70ff2fc68832",
+      "size": 821
     },
     {
       "path": "config/dungeonconfig/dungeonconfig.json5",
@@ -2308,8 +2332,14 @@
     {
       "path": "config/enhancedai/server.toml",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/enhancedai/server.toml",
-      "sha256": "e7085d7d83c9908f9477721e0a960de9fff1cc23280f1c6b9c1eb1963bcd5aac",
-      "size": 75382
+      "sha256": "73f8592f69fcf820842c0fd353fd4f87e3cf3ac95316919ca7dbb80dfc4d410f",
+      "size": 75378
+    },
+    {
+      "path": "config/eternal_starlight.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/eternal_starlight.json",
+      "sha256": "440f06af233989923bd09254e1f6695639dfb1cf0144433951bb90ce8bf3a271",
+      "size": 5686
     },
     {
       "path": "config/fml.toml",
@@ -2320,14 +2350,14 @@
     {
       "path": "config/ftbchunks-world.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbchunks-world.snbt",
-      "sha256": "683238e729dd2b798e5549711b292b0224e0c46de005e9a16213ee00d05a1e10",
+      "sha256": "5e0749286f37b8337d2a8f3834b80a364b6a155457e9c13fc61abea09b0e8645",
       "size": 9515
     },
     {
       "path": "config/ftbquests/quests/chapter_groups.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapter_groups.snbt",
-      "sha256": "7ec632fd110696f5a3b443629b540103917b05d3f6da084cdc17beca571574ba",
-      "size": 636
+      "sha256": "81898f6d5a0e3e87337c69107222caf3700304185e670e9cbc6b18c01b812a94",
+      "size": 1001
     },
     {
       "path": "config/ftbquests/quests/chapters/00_boss_bounties.snbt",
@@ -2338,482 +2368,638 @@
     {
       "path": "config/ftbquests/quests/chapters/00_main_campaign.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/00_main_campaign.snbt",
-      "sha256": "05835193bd313f575d0caae8251d2f4065aa36b47796301eb9b2a3d77015c04d",
-      "size": 16277
+      "sha256": "7beb14a7563c71db6a811e42260cf9dc80976c6944891e8d604ad80c400f48b6",
+      "size": 19019
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_ad_astra.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_ad_astra.snbt",
-      "sha256": "70d665dd6beab89d2e17ccc7363536f0e02b975e7960004bdd57256718a9cd77",
-      "size": 23682
+      "sha256": "14eb723b43106969921d703e79d4881d68c7c46a11025e0c7a698a12ac61ddc8",
+      "size": 23369
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_ae2_storage_processing.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_ae2_storage_processing.snbt",
-      "sha256": "12c8f75adbec555175caa645f20bccc50cae4d06e839854935671a71a98e1066",
-      "size": 33601
+      "sha256": "8c119822fb36f17fa5b921ae77664ebd3084c889fc064dd2bf0ee3a5140a3756",
+      "size": 33759
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_aeronautics.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_aeronautics.snbt",
-      "sha256": "cb927f1cedb58dc60c0cb43bce3e008ced409938b0a6d67f2bc8ee332b2db1c5",
-      "size": 27498
+      "sha256": "1e06ffa01d655b5b4f8bb58c8e91305469d4fc7e5bc1bc8939fe67d5c0d50e26",
+      "size": 27969
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_apotheosis_mastery.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_apotheosis_mastery.snbt",
-      "sha256": "13e7b9d5b8899630a882077e4c1fbe8866ceca01441fd98518cb49e8db5a5eb7",
-      "size": 29162
+      "sha256": "f8d5632901e76bf4193d99e0e75d15d5e413e685a1d46070b9c5bbd25f031355",
+      "size": 29165
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_ars_nouveau.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_ars_nouveau.snbt",
-      "sha256": "f5eba7dd6ef7bcecacfa89a0c7ff7fb9a98f05871164da3d7f2c90f0c4c976f1",
-      "size": 35931
+      "sha256": "2f36fe0dfcab624ed271323e19536b749597cc809ed355684f9338be28f86155",
+      "size": 36404
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_arsenal_combat.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_arsenal_combat.snbt",
-      "sha256": "a1a49bc7814c68ec3a1cc5fe1e9401ee7374439e9154a30807e918dd258e65a7",
-      "size": 32236
+      "sha256": "479a1efd1241cf0dca4a6a7848f240d8acdc7868a78f9fb128c5a3394f4697b5",
+      "size": 32552
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_artifacts.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_artifacts.snbt",
-      "sha256": "e3426bf5a4f144f245d0be1cb58e39946b811fcb2b7ccfc44e2b79a2d9a88528",
+      "sha256": "d9ea63f54c9ef5cac50f6071fe789943ee8a52c0f7a13970f4442e0703d501d2",
       "size": 16703
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_ascendants.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_ascendants.snbt",
-      "sha256": "130a96722e544b175ea68e65e421f16bfd12c84f2bd7abba8072f604caa98065",
-      "size": 22941
+      "sha256": "d6b9d11c796aeda92be05c605643278ae83bcf60208cbbc70735ad9c95535b17",
+      "size": 22628
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_astral_sorcery.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_astral_sorcery.snbt",
-      "sha256": "bd8018fa8ed3e5cac8c4aaa7fef8805ba778240ae3a6869e65f5f97cc849ca3d",
-      "size": 29319
+      "sha256": "b7c0526a1d73e7a70c5af91df9a260b8b5e83665901749ba04e05d6c46eca10a",
+      "size": 29792
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_big_cannons.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_big_cannons.snbt",
-      "sha256": "88723cdea662a375f23ba45114eb6f52bd6034e12c1cfa77f7ac8b696330d817",
-      "size": 28326
+      "sha256": "4b90ea57a549ad8b1d1cea603b7432451601c4ae5d70616c8f32849883db1fac",
+      "size": 28797
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_combat_mastery.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_combat_mastery.snbt",
-      "sha256": "d4b98d7b15c1026735c7ae27629419d7371404d372808e5283ba74f98ab39b55",
-      "size": 13613
+      "sha256": "be6ccb848f22bc1c20b80539018a69266a2427c77e35ea8b0133b72ca5d502f7",
+      "size": 13298
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_create_addons.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_create_addons.snbt",
-      "sha256": "05877ea4254fb6a70eface2be5ef1f87787bef53fdb9710f5bf9552c46bee36c",
-      "size": 25834
+      "sha256": "8927b15bdeb36514a6a7362d80425cc6e4c56eefccec6dc4ff1fe73872ed5ea1",
+      "size": 25202
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_create_production.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_create_production.snbt",
-      "sha256": "1d294b9fe562c1b9659eb5bda951b12d0dbfbaee18eba235ff7347e457b43d0f",
-      "size": 35215
+      "sha256": "5c696761e2c6892ac5d70171e587b0f0d2f2ce5e55238be3c07f83dd724ec495",
+      "size": 34738
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_crossmod_bridges.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_crossmod_bridges.snbt",
-      "sha256": "5b40493fded2fd361d37a3460fd9f82c37cf5a388c8f08e2493a1084b781d0be",
+      "sha256": "175a274224800dc9a9ddb57e8a91d2336b6a44b5354bbf49ebe0e7b3147b685a",
       "size": 38199
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_divinerpg.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_divinerpg.snbt",
-      "sha256": "db3105da3574f6122e1b1f1b22cda8309e7f388a5278627db83978d6e6873aff",
-      "size": 27373
+      "sha256": "1a3dced39e3a4bd4b10d34baddc2eb93345715fafb2e10baa8fd48ead19f417c",
+      "size": 27848
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_enchanting.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_enchanting.snbt",
-      "sha256": "ac4139d4ad3eb4e3f6a36a1f5c72568e8f97aa6c5d6fa86317d72df501923067",
-      "size": 30113
+      "sha256": "5a07d86b4b23d41731ce642bf6fefa5abe070dc294b0d73d3e1a802e4f4f42d2",
+      "size": 30429
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_enderio.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_enderio.snbt",
-      "sha256": "1416bda0ff7987bdd627f3362cb50c0bf3261b4ab7a9d27ab5a0f98a681f5cdc",
-      "size": 25689
+      "sha256": "278846677b0a8cbb5279d7edf3794434bd67ce9c8bba1c5f483d587399e3434b",
+      "size": 25375
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_evilcraft.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_evilcraft.snbt",
-      "sha256": "59f0ed40d615cd3d71a3bc26c9b2b1cd465969a3be76d5c7d5e1f15825905961",
-      "size": 18700
+      "sha256": "90f6dcfc0cef3f114edc906a0e9c7cbae56b27f6e9d7eba4eb255b5e86ba730c",
+      "size": 18384
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_forbidden_arcanus.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_forbidden_arcanus.snbt",
-      "sha256": "6a4d043103382b06d54a623171800f1d4353caffb494de16433e06a8aed3db44",
-      "size": 20709
+      "sha256": "a10c478d1218b555dd52d81bd5ade7ebb46d4433e42c8a373b8db33963c50cf0",
+      "size": 21656
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_fusion.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_fusion.snbt",
-      "sha256": "3a9117acf3884d27b6bf7735de0a555902c4c87d3d755cb7821aad88b46b2b79",
-      "size": 46728
+      "sha256": "19d084f2e7584bf1b33e4c5dcfc0b51734a990dfcf6fc8d553c4cc3a52913069",
+      "size": 46887
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_goety.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_goety.snbt",
-      "sha256": "7a93068db16953468862bc1259af276aabe523814b1d9c1566b452f03c4bfe0c",
-      "size": 29218
+      "sha256": "9fcb7fa252fd53813a7dce288456b6f2e15fa8e6735efa04b58423300b0ce1f1",
+      "size": 29221
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_hexalia.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hexalia.snbt",
-      "sha256": "1fc91ec634969169fd49d84090240e82ff707b70c50889486a460857822b7d4d",
-      "size": 27266
+      "sha256": "59f5bcb1d68117eb93c20f8b2083dc5942e048abf897c695dedf352b36bf23ac",
+      "size": 27739
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_hexerei.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hexerei.snbt",
-      "sha256": "7baf4415472abaa79e6715d7a98b0dc7262c962114bffce47265dd21ddb1d65b",
-      "size": 23591
+      "sha256": "f0a3d100d3b3e06ec90d954d717328ba9365dc7aca58e80917d85eaa06f04adb",
+      "size": 24066
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_hnn_transport.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hnn_transport.snbt",
-      "sha256": "aab2cd05b32ba46c8b16e759236e6555fbccb7529c71f23abc059d467710a023",
-      "size": 29856
+      "sha256": "be5307159fb839b9dc5037b9efe6c3104cf7e6168718b12b9ecfe65daa5ba364",
+      "size": 29384
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/guide_hybrid_abyssalsovereign.snbt",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_abyssalsovereign.snbt",
+      "sha256": "778cbdc7a56ab4a776370403f9e6b164ce5a09ff4b941f93685e8d982757f389",
+      "size": 6034
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/guide_hybrid_aegisvanguard.snbt",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_aegisvanguard.snbt",
+      "sha256": "07f9e343b02516b6b421a385518f941b223d13d98ed39c2164d31c1b890e08c0",
+      "size": 6560
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_hybrid_arcanearcher.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_arcanearcher.snbt",
-      "sha256": "07cae71a9bc6d6ee9319bad8d2f6ca421323c735ff124ab7173c0f6c5a496dea",
-      "size": 10584
+      "sha256": "78b4e96b05c664c6e2a2e832209941302730f2ba12491cc8a9171bc6e87e54de",
+      "size": 6483
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_hybrid_astralnavigator.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_astralnavigator.snbt",
-      "sha256": "cd57ab888d68732ee940700040d3a88f0ac44af3fa8c4024a838640ca022cfe5",
-      "size": 10448
+      "sha256": "4f0a0edaee46ec431e58cba4292495fb692c7b685ca0f60616b53f0c920f03c6",
+      "size": 6042
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/guide_hybrid_astralthaumaturge.snbt",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_astralthaumaturge.snbt",
+      "sha256": "23ffc4f69f0eef568116685987b2777427e4359cff4127ea22a0e123568f7284",
+      "size": 6343
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_hybrid_beastrider.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_beastrider.snbt",
-      "sha256": "d05e79691b737f4c345c2cfe010b586bc81b12eaef17460248a6ca961fe7a058",
-      "size": 9922
+      "sha256": "290de51c9e0ec42a7fe054a691b108331e691c9ae6367378c63a7724c22f4c8e",
+      "size": 6354
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/guide_hybrid_biomachinist.snbt",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_biomachinist.snbt",
+      "sha256": "55d100d03e2fec1c277b5ccb4ea0df7e052cb8d42a1622ab942d08d06da07dbd",
+      "size": 6218
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/guide_hybrid_bloodbinder.snbt",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_bloodbinder.snbt",
+      "sha256": "58adfdf1cfda4f0d2f1a157e34fe7f01601edc891b85573a9b315d808f12989e",
+      "size": 6233
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_hybrid_bloodengineer.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_bloodengineer.snbt",
-      "sha256": "f7015c7d3a5a3c06b8bf2e926d1f66f8a1a743287dc89c43c10b3c9f9aeeae54",
-      "size": 10518
+      "sha256": "dd6fc06fba8cfcb2d70049fd1ea8c3c8ac48e8888fedcec64fb17dd87a67112e",
+      "size": 6137
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_hybrid_bloodknight.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_bloodknight.snbt",
-      "sha256": "7b74f5007578977374be5fae0c1c151bc70cdb2db153ea800e9a6c01e75f6a1d",
-      "size": 9926
+      "sha256": "1a2b92edc9a4cace5c13845f2782c1a91ecec507220fa5ef9222b4cdaa488d28",
+      "size": 6097
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/guide_hybrid_chronoartificer.snbt",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_chronoartificer.snbt",
+      "sha256": "e3a3194929aacc8e9f98f0762d7251f85a8417bb34b19272812a6e987771de82",
+      "size": 6032
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/guide_hybrid_cursebreaker.snbt",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_cursebreaker.snbt",
+      "sha256": "9773bff1c4177781e540fccf1d5e28ed581820e2ef7f8dad53f489c396e1b8ef",
+      "size": 5628
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/guide_hybrid_dimensionalstalker.snbt",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_dimensionalstalker.snbt",
+      "sha256": "edb63b15ad6a0e185d2c15146d59f84edb87320150839b24063bc9995c8b7a2b",
+      "size": 6028
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_hybrid_dragonsmith.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_dragonsmith.snbt",
-      "sha256": "fd4a796afafad0db9aa256d31e394e74706b165961ffc6f0b986f99c60360c61",
-      "size": 9897
+      "sha256": "f1183697b0b6d4c06e3bca5db596935ac38db414cbf8918e251567cdb8b053a2",
+      "size": 6596
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/guide_hybrid_dreadmechanist.snbt",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_dreadmechanist.snbt",
+      "sha256": "0cb116db1c567ff018b26245e63c731851e2ea43623775d83ec802eb22830a93",
+      "size": 6029
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/guide_hybrid_frontierfleet.snbt",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_frontierfleet.snbt",
+      "sha256": "923588fd48c4f7ae934475989aab181d1aeb940b1b2ecb225f4259fd3f97dd62",
+      "size": 5976
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_hybrid_godslayer.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_godslayer.snbt",
-      "sha256": "46913b0add52faaa6a1a8640494289872d4b969e87f91a1ae47468bef0b48043",
-      "size": 10086
+      "sha256": "0080150deaf294c908dae2c60304233a3bd46cecb976234d825357bd0274a002",
+      "size": 6427
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/guide_hybrid_grandartificer.snbt",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_grandartificer.snbt",
+      "sha256": "ac3e73ba8f46b6f96d8d5c3d7bcc1e62e8c5a14b16b84d007e2bde537c2d3ce3",
+      "size": 6461
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/guide_hybrid_grandmagister.snbt",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_grandmagister.snbt",
+      "sha256": "dfe7becac87128e6bb8e72134cf82fdca90a90dc5377fdc4b3f63e70ac477986",
+      "size": 6405
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_hybrid_gravehunter.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_gravehunter.snbt",
-      "sha256": "463bd22312025ae25df531a49926ff628f4c9f9fed208e2c7548eae3e6e6b294",
-      "size": 11190
+      "sha256": "045456e2979dfd3c9b84a925b778092d975c6c347e8e23b7a1666eaebbf4a463",
+      "size": 6190
     },
     {
-      "path": "config/ftbquests/quests/chapters/guide_hybrid_hearthwitch.snbt",
-      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_hearthwitch.snbt",
-      "sha256": "b18d75e4321d349108545a748c893d453e7a13fafb834b04fa253ef73a3b3523",
-      "size": 8591
+      "path": "config/ftbquests/quests/chapters/guide_hybrid_hexstalker.snbt",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_hexstalker.snbt",
+      "sha256": "d5518066a24839620780cbd9519f25da5f72afb68009e2b7ecd28aaa1bf53b50",
+      "size": 5681
     },
     {
-      "path": "config/ftbquests/quests/chapters/guide_hybrid_lichregent.snbt",
-      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_lichregent.snbt",
-      "sha256": "f65229d495702a210c590a48e0d2ce1a7bcb054d6ac3925b687cab5413e9d315",
-      "size": 9940
+      "path": "config/ftbquests/quests/chapters/guide_hybrid_ironcommando.snbt",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_ironcommando.snbt",
+      "sha256": "5f0e35c20544da4f24648d48f5c31a1ffc6993cd6cfc1784dafda081d6789a33",
+      "size": 6669
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_hybrid_moonseer.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_moonseer.snbt",
-      "sha256": "e18850f550c4455e0e111523423498aacc8b70165c6c04b1a8cee2d049d0f3cd",
-      "size": 10456
+      "sha256": "e2ceea8be9ea915f314dd3e16f0073b11aa03729ced107bcff8d2b18f2a3d4da",
+      "size": 5597
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_hybrid_plaguewitch.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_plaguewitch.snbt",
-      "sha256": "f61d334e18896ca29c6bb9fea2e05c4ebc66dd906629c21f40df28b3f96c7c80",
-      "size": 10580
+      "sha256": "cbe391d41294e8b270915d84e041f9095f1e69b74d682ee75998e2c97a70ae55",
+      "size": 6004
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_hybrid_powertrooper.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_powertrooper.snbt",
-      "sha256": "be880b64551c01fd64feff0dac3ededf1041db8722e14337e967cfd3d26cb79f",
-      "size": 11089
+      "sha256": "a5838da3fdce8297296fb9c0a171d1f9265e1a2b5c6c4e761de3fa6ae760727b",
+      "size": 6347
     },
     {
-      "path": "config/ftbquests/quests/chapters/guide_hybrid_railmagnate.snbt",
-      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_railmagnate.snbt",
-      "sha256": "bc854c06ed1ecd71216ab54a2a07aac17fa4883e21fb5ff68a720c84ad23ae90",
-      "size": 8644
+      "path": "config/ftbquests/quests/chapters/guide_hybrid_radiantpaladin.snbt",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_radiantpaladin.snbt",
+      "sha256": "385fa8000e4c08b6f78db1073665e277132c769c333560624dc501c0c6e20c54",
+      "size": 6539
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/guide_hybrid_relictamer.snbt",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_relictamer.snbt",
+      "sha256": "e791885869902783c2f824efbe4632f2e7c4d9c7bcca43e2ea017132c7d5a918",
+      "size": 5688
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/guide_hybrid_riftrail.snbt",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_riftrail.snbt",
+      "sha256": "a4538a0101f4e79825223da0e7c56fc26c15287b2bd67ab600c75ab0832d4acf",
+      "size": 6193
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_hybrid_rocketeer.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_rocketeer.snbt",
-      "sha256": "0ce83f3d1372efcea01748970c6ee14976c39262aa6388b3f20fc02d5f402062",
-      "size": 10916
+      "sha256": "4fd4cd1450d1d1ad685ca2faed0ecdfb4a8aaaed8056601df4be620dfdd5897a",
+      "size": 6195
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/guide_hybrid_runicmainframe.snbt",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_runicmainframe.snbt",
+      "sha256": "fc3b5b74139dd1ede651fd9629d6e721f2a5dc2be65b574dd0285865d03100c7",
+      "size": 6039
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/guide_hybrid_sanguineoverlord.snbt",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_sanguineoverlord.snbt",
+      "sha256": "f0b1038567b5d66ba6755b10377ab68f2dfbd0651227f6794a7d1b827c9271ba",
+      "size": 6112
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_hybrid_siegemaster.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_siegemaster.snbt",
-      "sha256": "c5eadf455d8d5a0019871a1a12dd804a9ac548e4323bdc03eb8d9dcd552b2b66",
-      "size": 9943
+      "sha256": "75ec95d9555ab9700a713d14518a7f8e00f96929086ccf370ab2555a5a8a2a6c",
+      "size": 6553
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/guide_hybrid_singularityarch.snbt",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_singularityarch.snbt",
+      "sha256": "541f021f13f6a4eb1ff9fc198ff1c67259790b426e2cdbb0e597c9313e766a88",
+      "size": 6335
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_hybrid_skyraider.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_skyraider.snbt",
-      "sha256": "f45dc1eb29cedbb8c28260f3bbf152b8e4f21276a9a383f7ddd58ef0d8a1c66a",
-      "size": 11032
+      "sha256": "df114b6ed9797d32b920e748664aba7fa078a01e20fb38705f4b95bc54615295",
+      "size": 6497
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_hybrid_soulmachinist.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_soulmachinist.snbt",
-      "sha256": "8a4af6c7e8eed1a1f230fe4e18f231c063fa2b3eca4476cca9c7185785fb6751",
-      "size": 9732
+      "sha256": "f62001285577d1071aeb488a9e6838060c42cb4cd43d67f705213502b3a1f701",
+      "size": 6157
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/guide_hybrid_soulreaver.snbt",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_soulreaver.snbt",
+      "sha256": "8b5e19385901bd74111fcbdf65d870d93f7f1679161abd6370ee8eb798878674",
+      "size": 6035
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/guide_hybrid_soulskinner.snbt",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_soulskinner.snbt",
+      "sha256": "45fedf9421ce4625ebce883d72750430633769d2c964ef102fa32529d0a8ce57",
+      "size": 5652
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_hybrid_spellwright.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_spellwright.snbt",
-      "sha256": "c7b6777120c911bb4c790ea39eedcdf4815390927af409ca7cbd1d295f7f350e",
-      "size": 9907
+      "sha256": "3b2c36c88c75125ae995bf082ab05aa31e862492f7444e3c45933b03b5f11ec5",
+      "size": 6258
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/guide_hybrid_starforged.snbt",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_starforged.snbt",
+      "sha256": "d4cd786da1f9abb37ccbc718b167297c3016ebed87274e7d3d7ff960d3c95851",
+      "size": 6066
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_hybrid_technomancer.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_technomancer.snbt",
-      "sha256": "0e1df070c2fb5e817761b4eb88a17c9ad391f0d3278323acb8c2692736821732",
-      "size": 8615
+      "sha256": "0f121842892fe5c94c9052763bd40a8cdca58eec8f7c289d516f7969f9d05cee",
+      "size": 6244
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_hybrid_thaumicwarrior.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_thaumicwarrior.snbt",
-      "sha256": "19852fbc242d7b6b51f5eb36b269340947480cddbfeb59bc8181a7281df6940d",
-      "size": 11641
+      "sha256": "7e6313bf7bf8d391e39da1625f8d92b2e959c78964a24bfd2392bb6c7b2c450c",
+      "size": 6505
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/guide_hybrid_tidecaller.snbt",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_tidecaller.snbt",
+      "sha256": "4e17ec71177af7f2461928dcd31b8189188d1589eb2c605d07f5d47de3202e39",
+      "size": 5616
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_hybrid_treasurehunter.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_treasurehunter.snbt",
-      "sha256": "d0421bda264e3d2d1e36b3684e23f3f98daabe386627aa5555aff3c6e05834d8",
-      "size": 11215
+      "sha256": "56f5e0704ef6f7887c3a0a78695cce2f62b3042f494039e4c1174feeb0c77671",
+      "size": 6038
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/guide_hybrid_undyingsovereign.snbt",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_undyingsovereign.snbt",
+      "sha256": "dff88469da7acd648cb995c559ebdc40335533500c8237417af274da951e51fc",
+      "size": 6338
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_hybrid_voidpilgrim.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_voidpilgrim.snbt",
-      "sha256": "d671a05aacc6f7afc44f2545fc6c099869ddb6236ecf19ca50f9a3047a992495",
-      "size": 11142
+      "sha256": "73983c1a9e45438f40fe76be4c9b632e21b1b65af4a31e7210a885f14de80248",
+      "size": 5975
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_hybrid_warlock.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_warlock.snbt",
-      "sha256": "d384a6a312aad5ca9c1e10321e7ab1c5e197371f4fccbbe1fe06631549714910",
-      "size": 10357
+      "sha256": "cdafff6d916afc85d75feefb4cd3187c2046d1eb6c3d9f39bff3de0decbed02b",
+      "size": 5976
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/guide_hybrid_warmaster.snbt",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_warmaster.snbt",
+      "sha256": "260cc763991b8d58a8f01b393cd5e55d0a45d9b8791e085e80361e745de3b0ed",
+      "size": 6472
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/guide_hybrid_wildwarden.snbt",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_wildwarden.snbt",
+      "sha256": "6d07d9fe938084644372596b709547adc79c737ddaccb03ee60a22eade05186b",
+      "size": 5692
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/guide_hybrid_worldshaper.snbt",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_worldshaper.snbt",
+      "sha256": "c8e328a163ff33c2a8a51230c94edd33f18aeb211d08395ed0c574054961a853",
+      "size": 6274
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/guide_hybrid_wyrmbinder.snbt",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_hybrid_wyrmbinder.snbt",
+      "sha256": "f9e42f67c88b2131047145c6f44b39044e430ea41289c2ee81b4deb4365022b0",
+      "size": 5708
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_iceandfire.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_iceandfire.snbt",
-      "sha256": "6d38b749fe262c0b8b6852798e93b3808b27ce54c32ac005f7f2b6d677b07296",
-      "size": 36484
+      "sha256": "e4a081832dcbfa33d51d65abb79f48f67b3ca59e3696b655b24cc55674141d7c",
+      "size": 37120
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_immersive_engineering.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_immersive_engineering.snbt",
-      "sha256": "2c0209767d38f2d20b2e508c051e162ef7440e8d9c7459b46eeee64c756bead4",
-      "size": 28046
+      "sha256": "4490227adfa957f2847c88f95675e4b18ebe4c500bc6b1d6b538392ab1c739c7",
+      "size": 28204
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_irons_spellbooks.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_irons_spellbooks.snbt",
-      "sha256": "7f248d24be7a7a7ad42ef5bfaa8c7dd8af3b30a401f5b5d11d6f7eadee806938",
-      "size": 41125
+      "sha256": "1ee4d7243f533ebd1da154e6e6177385fc7fab3d8aa2df29fe2f28eb024e6c65",
+      "size": 40965
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_kitchen.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_kitchen.snbt",
-      "sha256": "ec75fc81b67f6a08f1c9ece0526829156480604bc38b4ef4f1101685402f6439",
-      "size": 23729
+      "sha256": "3a61ec43ea6f407718341b453bb5a6a2f53f6d8ce2294725211f17b5ef0a2295",
+      "size": 23413
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_main_archmage.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_main_archmage.snbt",
-      "sha256": "13f74849a816db8cfb19422883c29daacd57e01eb576b4623d80da26d95ad6a9",
-      "size": 92250
+      "sha256": "96f995db92908aa2296d7c2a45a9246d2ac3006d6bbd3215ac7e8af42ac9f2a3",
+      "size": 94890
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_main_engineer.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_main_engineer.snbt",
-      "sha256": "4c774813ad7a001848e916d32226c6d44bebedb3b006ef96b4f0d6832101dd0a",
-      "size": 89712
+      "sha256": "3461dda476353aede3d30e0d9ff0c549b3c3e94c4de84bfe74992d327cf13cc5",
+      "size": 114149
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_main_occultist.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_main_occultist.snbt",
-      "sha256": "9d11503e2663150ac348d2f972f90e9477ea4c9789cf746cedf212b841a12e9c",
-      "size": 92988
+      "sha256": "ac6f8d0c3b6bf36b8be43dd766fd45f608dd390726dcd820355349aecbdd5f32",
+      "size": 97531
     },
     {
-      "path": "config/ftbquests/quests/chapters/guide_main_voyager.snbt",
-      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_main_voyager.snbt",
-      "sha256": "0662ee192de1e2d84d9c73016eec79a02307891d61ce10a77b3273954ee5bc3a",
-      "size": 97689
+      "path": "config/ftbquests/quests/chapters/guide_main_primordial.snbt",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_main_primordial.snbt",
+      "sha256": "d2bcc35082664d4124a6f3ffdaf27b639ae83c21cefd5e40a685a23000807690",
+      "size": 84343
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_main_warrior.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_main_warrior.snbt",
-      "sha256": "ed27a624b7168463bde29f2c991e8d178e11e4bc1249b10ac55cf2e78746cc16",
-      "size": 93478
+      "sha256": "9c9ff60a57bdea7975f4ba479fbc4a393d8ee5a5e5be4b49e2bcc2fae0fd0a98",
+      "size": 97306
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_malum.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_malum.snbt",
-      "sha256": "6d3623a60ce49e54b9414d911bce0a837bbe0b3ac1358c75470ea60a5c24e175",
-      "size": 20161
+      "sha256": "73504a2c175d18ab68d51a03c317cbfd5c3e0cf3db39e34d3292f31a716fd2e7",
+      "size": 20789
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_mekanism_atomic.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_mekanism_atomic.snbt",
-      "sha256": "d071b77e33c802310b300605dd4788a358f3f014fd3111113b55e8118a347cb9",
-      "size": 45547
+      "sha256": "dc3807258a46ecdf7d163f7d5bd1b068c3b641ed518ce94020fac08ebceb8d4e",
+      "size": 45389
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_minecolonies_frontier.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_minecolonies_frontier.snbt",
-      "sha256": "2bb47b754d3297d05fdb69b6d8f2a8d69286f56718fd1348d2fb8ee7ca71214a",
-      "size": 36506
+      "sha256": "ed297408ecea2a7e70e03d4225caaf8580ada4ecfdb6e79aaaa1de0790534769",
+      "size": 36035
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_neovitae_sanguine.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_neovitae_sanguine.snbt",
-      "sha256": "60972884890e890d413b46eadfbabeb005ca007cd6ccd9792bbda88069d966d7",
-      "size": 37765
+      "sha256": "d31efe9f9aa6accb66762513947340e9d346e2e7ffc44f0a81e514b2d155faaa",
+      "size": 38244
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_occultism.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_occultism.snbt",
-      "sha256": "289f22932beb011bbbfc714d3ebc3dc334e442b9ed25855c287a2b6ee427a0f9",
-      "size": 27189
+      "sha256": "269076ddf5594c6ed868bd019671a31c602a0352e2b1afc6fb3d5983d8923084",
+      "size": 27347
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_oritech.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_oritech.snbt",
-      "sha256": "c2f74786a1a23fb2a3ee7ad51bdc40ed81b3b820cebb1b5309870f41262b3ae7",
-      "size": 20273
+      "sha256": "6e45db60c0fe9e406cf9442f64e00095732d70c330fda6f40e83b6afd6fadc7b",
+      "size": 20116
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_path_crossroads.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_path_crossroads.snbt",
-      "sha256": "90f9c13cf129355ae35e0c8270a0a5b1bc79b6f6a4d6ca9d35dcea192a0fa66d",
-      "size": 18224
+      "sha256": "24015e3ad07eec9c2cab88a5418f2506d0aee09838c4deca5eeb2674102e92f8",
+      "size": 18371
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_pneumaticcraft.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_pneumaticcraft.snbt",
-      "sha256": "f8556cf8be034c37282132d6caea966c9fb54f2301b6e348b929c3eeb85dd138",
-      "size": 26988
+      "sha256": "04ae9b2251c16ada84afb3e40ae86e105db9f88fa676a663d44caebb1ae4ca12",
+      "size": 27145
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_powah.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_powah.snbt",
-      "sha256": "73c902779ebffa6add9bef2b735f233d1d73cc551e56874aa826eb01cf5fc274",
-      "size": 17511
+      "sha256": "c6d0d32f4bc636fdd9bfc22a48916227514b58f1c155141e545b18f112865473",
+      "size": 17197
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_realms_t2.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_realms_t2.snbt",
-      "sha256": "9ca41f650f3eeb0bb30510d7fad069486cc9897379f306b4e5a815df7243f8f1",
-      "size": 28276
+      "sha256": "1b7e28b148764dc05c47431fe95ba3ae5ad5435b730c0c34f906b8508fededdf",
+      "size": 28275
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_realms_t3.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_realms_t3.snbt",
-      "sha256": "bbb1e393e3702d37fbf28fa0f52504bee53432468a4f9d329dca26e42eab613a",
-      "size": 27845
+      "sha256": "9254eb3d31da85917b090dafad4f91ece7ac1f7412f75d6ec4c5606268a116c9",
+      "size": 27686
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_realms_t4.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_realms_t4.snbt",
-      "sha256": "16af110bdaed6ea0855ea4fc788a291fc6c85288a55bbcf84233e7a42a5f6969",
-      "size": 30353
+      "sha256": "c30c2aa010228974eae6053cd366bba9fa688ab22dc4846d3e239d839806b3ee",
+      "size": 31301
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_relics.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_relics.snbt",
-      "sha256": "1a1c06a27a452e8bcc2ec7200d5ee956c0a90b04e736050c7c7b9acabf2322e5",
-      "size": 21909
+      "sha256": "6634b4fbb115d35b01cd65fe0ed6b4dc17b4894f672294d238efcda101010402",
+      "size": 22539
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_rpg_adventure.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_rpg_adventure.snbt",
-      "sha256": "9a1a77e747bc046f9bfe1635cf3cffb49fe5a33394d506af28fed67c7001065a",
-      "size": 26403
+      "sha256": "8d04883f8cacbee72778e6f879ddec2d4bee09cfad5d11919047af489e78348e",
+      "size": 26088
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_silent_gear_forging.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_silent_gear_forging.snbt",
-      "sha256": "73db5071becefc6a9ba20aad70052bc2cbc86ab80cde4e0b55189119d9cae29b",
-      "size": 47602
+      "sha256": "485e2faee70a722776a334c94584bb895cef3d011853a450273759a41122f7e2",
+      "size": 47760
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_steam_n_rails.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_steam_n_rails.snbt",
-      "sha256": "6ca92fd10818d47583480c6f44b996e48620d8df0311c9edbae62ce7cf2b6964",
-      "size": 20629
+      "sha256": "cb86127a775bdf4f1c261df3060a751534e9041ec592da2d66cbfc6a9c6cc100",
+      "size": 21100
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_stellaris.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_stellaris.snbt",
-      "sha256": "3050d1e2bceb3b27fd70fe9a356af42ab3cc54db3be408309a45c9f5fd227469",
-      "size": 40930
+      "sha256": "6fcf5ec53672a559cbd8ce52ede1332878d027b99d228dda79a1bb57b4835b28",
+      "size": 40931
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_thaumaturge.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_thaumaturge.snbt",
-      "sha256": "2e3622df69b54cafe8336d12415301d0329b41ffdf8135bc143c54d3e3b5f839",
-      "size": 19598
+      "sha256": "eafac41e16baf689b9388d0f6a6b67cb57251b5c1a846bfc7efb20a5f0531615",
+      "size": 19756
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_tombstone_necromancy.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_tombstone_necromancy.snbt",
-      "sha256": "b759a12424a53d6e364e465b5de346c696d6c822123909e173a59291fcb44b8b",
-      "size": 32620
+      "sha256": "dceeab4a5c5bc2a2e2cd816c2143eeffd78a68737ba65169064fe073e5d10165",
+      "size": 32143
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_vampirism.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_vampirism.snbt",
-      "sha256": "0952f406ed5963dc5e63d9e7e50b234366e8fa452efc7170ca1b5db47b47bb9e",
-      "size": 26864
+      "sha256": "304bbbc4d9883f1d2117feae5c96540914f65c6654571d188db4d150558f8289",
+      "size": 27184
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_werewolves.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_werewolves.snbt",
-      "sha256": "57aa8af66ea43b7ec15a006e470e5030bc37e84ab86ef9f8430cb9c6107688ed",
-      "size": 19294
+      "sha256": "504277b0898384c625e911609956a041f1719e879242432541c90ca2e43675d1",
+      "size": 19768
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_wild_hunts.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/guide_wild_hunts.snbt",
-      "sha256": "93ee49f1977163bfb33b834be0eaf541d6a61772ca2245cd407e5864ee89ff6e",
-      "size": 31388
+      "sha256": "da60f1b3684a5fcf0d618875cb95205d5d4566292df8ef39f604311c507d953d",
+      "size": 32023
     },
     {
       "path": "config/ftbquests/quests/data.snbt",
@@ -2824,14 +3010,26 @@
     {
       "path": "config/ftbquests/quests/lang/en_us.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/lang/en_us.snbt",
-      "sha256": "1f1a3852275cd464d031cb763bac16a9e80d32105301b55cd86f9dc5fda3ac52",
-      "size": 1615344
+      "sha256": "35d422f9c999f011601ac3a8b78df5db92a9a13111f125689b2e13dd016bf77d",
+      "size": 1649740
+    },
+    {
+      "path": "config/goety/goety.toml",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/goety/goety.toml",
+      "sha256": "0356fd5ed68015edc2c6aa085f3c058bd3429323f8ce52f19b6db49d221fb0bc",
+      "size": 11475
     },
     {
       "path": "config/iceandfire/iaf-common.json",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/iceandfire/iaf-common.json",
       "sha256": "e7715d187f2b73f9d03ef3cc6e2fd66a374029b54ad0dd77a55681c37c4c1c59",
       "size": 232
+    },
+    {
+      "path": "config/immersive_aircraft.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/immersive_aircraft.json",
+      "sha256": "e6b68cf800d59347f47e6da10901517db033ad3c60b07a9b94eeff023a3127de",
+      "size": 1806
     },
     {
       "path": "config/irons_spellbooks_spell_config/irons_spellbooks/abyssal_shroud.json",
@@ -4892,6 +5090,12 @@
       "size": 1175
     },
     {
+      "path": "config/pneumaticcraft-common.toml",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/pneumaticcraft-common.toml",
+      "sha256": "e829e081f36cbdb8813bd895108da18f3179c47627c796b1d03c9118b01eec22",
+      "size": 23313
+    },
+    {
       "path": "config/powah.json5",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/powah.json5",
       "sha256": "ccc0d22d0d84452114ad1135cbffa97ae6306a9c10987d515f832266071ae252",
@@ -4922,6 +5126,12 @@
       "size": 946
     },
     {
+      "path": "config/stellaris-config.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/stellaris-config.json",
+      "sha256": "e72003019bd1486a5422139f9237da1d7b90f835214015b21b6e2c44faffc4e8",
+      "size": 515
+    },
+    {
       "path": "config/tombstone-client.toml",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/tombstone-client.toml",
       "sha256": "5461b61d34d4d594ab8eb38f32db01f574d6871cb037c1fcedab30ce41953586",
@@ -4934,6 +5144,12 @@
       "size": 1188
     },
     {
+      "path": "config/treechop-common.toml",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/treechop-common.toml",
+      "sha256": "623e2f17a7892b5457d59618093b6f8c734d1e2fcd78d28b5f514cefc7736a69",
+      "size": 9295
+    },
+    {
       "path": "config/twilightforest-common.toml",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/twilightforest-common.toml",
       "sha256": "79df1e9730257c4e805c23ede280510a939ffd8ac2a9802617b41866caa227ef",
@@ -4944,6 +5160,18 @@
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/vampirism-common.toml",
       "sha256": "ad0faeb216f0c7b68184d81d8a970ae8c818f692ba803ad21c71af679640ec16",
       "size": 1886
+    },
+    {
+      "path": "config/villagertradingplus/villagertradingplus-1.0-config.json5",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/villagertradingplus/villagertradingplus-1.0-config.json5",
+      "sha256": "46f42986ab66f76909d9a936d63f4238a2f69ea02c159b7066366ff832937394",
+      "size": 3065
+    },
+    {
+      "path": "config/waystones-common.toml",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/waystones-common.toml",
+      "sha256": "8dfa3f6a789d52008f80080070a033fd1ec76f562a61d1d5c8406bb2fe7d9260",
+      "size": 6279
     },
     {
       "path": "config/xaero/lib/common.cfg",
@@ -5954,6 +6182,12 @@
       "size": 626
     },
     {
+      "path": "kubejs/server_scripts/vyx_apex_recipes.js",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_apex_recipes.js",
+      "sha256": "de5846822891c8eb46f54b4117bf599ff3957c986499aca7ed60c261e75b342c",
+      "size": 18549
+    },
+    {
       "path": "kubejs/server_scripts/vyx_ascendant_recipes.js",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_ascendant_recipes.js",
       "sha256": "1179d81b8c71036f0e0e09c19135e3ed607aaa95a8048bacb06e48b7d50903db",
@@ -6010,14 +6244,14 @@
     {
       "path": "kubejs/server_scripts/vyx_crest_recipes.js",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_crest_recipes.js",
-      "sha256": "10e3eed27a53cd7f0b05716ca1c8d8cbe31e3a570668097f5f589eaa89bbe130",
-      "size": 6082
+      "sha256": "05c4aad07500d8c4f78b2b1c20557e8e3af5e0dcbf585cbf4ad5dc5ef85b82bb",
+      "size": 12960
     },
     {
       "path": "kubejs/server_scripts/vyx_crests.js",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_crests.js",
-      "sha256": "5ad45654bc2d5dbb4616fcdc5e24371c3d2f8eeb3ae516fe715a4d7566944a75",
-      "size": 37416
+      "sha256": "7fa495d3b9e43d5677f4c86e34d7bfe77f6e665d27296d50e818c1b9eead9033",
+      "size": 71330
     },
     {
       "path": "kubejs/server_scripts/vyx_damage_unification.js",
@@ -6082,7 +6316,7 @@
     {
       "path": "kubejs/server_scripts/vyx_mob_targeting.js",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_mob_targeting.js",
-      "sha256": "07bdacd2ca1268827010902a0e46f1aee7d60f67a44555af39a461711685fa75",
+      "sha256": "f092fa1b641aa5287ab92d33d7941e3eb403c7822ae22617c1dd47ad40c00427",
       "size": 6481
     },
     {
@@ -6110,10 +6344,10 @@
       "size": 4092
     },
     {
-      "path": "kubejs/server_scripts/vyx_path_links_voyager.js",
-      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_path_links_voyager.js",
-      "sha256": "2c14000597c2f35adff62579e820c2e76e5c7658f41a7208753c98fbfaeb9728",
-      "size": 5295
+      "path": "kubejs/server_scripts/vyx_path_links_primordial.js",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_path_links_primordial.js",
+      "sha256": "15a2f7fb03d5cd19630e73a409894bd28859eda2f5508a7aedf70aa7e6867b5e",
+      "size": 7244
     },
     {
       "path": "kubejs/server_scripts/vyx_path_links_warrior.js",
@@ -6142,8 +6376,8 @@
     {
       "path": "kubejs/server_scripts/vyx_resonance.js",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_resonance.js",
-      "sha256": "1ec875d57f0afcb3acc5be92e1ccfdd14ae7483b9b4fa37e32a035c88cb87031",
-      "size": 18583
+      "sha256": "d87483c6d9edbcd394bf753d64b0d5d23e2febc6a5564edcfd41a936a114fcbf",
+      "size": 19362
     },
     {
       "path": "kubejs/server_scripts/vyx_starter_chest.js",
@@ -6214,8 +6448,8 @@
     {
       "path": "kubejs/startup_scripts/vyx_crests.js",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/startup_scripts/vyx_crests.js",
-      "sha256": "89673ce92859aec64976677f5b50e9697856033693368b8ff7d37191a3a7936e",
-      "size": 16240
+      "sha256": "fc4d0abb42feb3df32fddc567f02661faa58438cd99a8f7add88b80797b91b71",
+      "size": 63102
     },
     {
       "path": "kubejs/startup_scripts/vyx_items.js",
@@ -6226,8 +6460,8 @@
     {
       "path": "kubejs/startup_scripts/vyx_path_items.js",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/startup_scripts/vyx_path_items.js",
-      "sha256": "d3299f45cbc2468b56ee25850d8b08c22e015e566fd1b1b7210f355c631219bd",
-      "size": 3220
+      "sha256": "d90df8fa4580d5215b2a6e47c0ec6b91a095a4fae65fd14752b76b03d0dbaed0",
+      "size": 5651
     },
     {
       "path": "kubejs/startup_scripts/vyx_resonance_data.js",
@@ -6257,7 +6491,11 @@
     "config/ftbquests/quests/chapters/11_arcane_citadel_archon.snbt",
     "config/ftbquests/quests/chapters/12_industrial_governor.snbt",
     "config/ftbquests/quests/chapters/guide_dragons_mythos.snbt",
+    "config/ftbquests/quests/chapters/guide_hybrid_hearthwitch.snbt",
+    "config/ftbquests/quests/chapters/guide_hybrid_lichregent.snbt",
+    "config/ftbquests/quests/chapters/guide_hybrid_railmagnate.snbt",
     "config/ftbquests/quests/chapters/guide_immersive_aircraft_flight.snbt",
+    "config/ftbquests/quests/chapters/guide_main_voyager.snbt",
     "config/ftbquests/quests/chapters/guide_malum_evilcraft.snbt",
     "config/ftbquests/quests/chapters/guide_path_artillerist.snbt",
     "config/ftbquests/quests/chapters/guide_path_atomic.snbt",
@@ -6292,6 +6530,7 @@
     "config/ftbquests/quests/chapters/guide_powah_oritech_power.snbt",
     "config/ftbquests/quests/chapters/guide_relics_artifacts.snbt",
     "config/ftbquests/quests/chapters/guide_silent_gear_combat.snbt",
-    "config/ftbquests/quests/chapters/guide_thaumaturge_arcanus.snbt"
+    "config/ftbquests/quests/chapters/guide_thaumaturge_arcanus.snbt",
+    "kubejs/server_scripts/vyx_path_links_voyager.js"
   ]
 }

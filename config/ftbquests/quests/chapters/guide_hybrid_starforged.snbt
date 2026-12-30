@@ -1,0 +1,298 @@
+{
+	id: "557E708E6D596397"
+	filename: "guide_hybrid_starforged"
+	group: "1E372F7E38E48D43"
+	icon: { id: "vyx:crest_starforged" }
+	autofocus_id: "157B3FF7D09F91C4"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 54
+	quest_links: [
+		{
+			id: "1ABD3441C773FCC1"
+			linked_quest: "27A888C397DF9193"
+			x: -5.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2BAF170E0A74AA85"
+			linked_quest: "2731F702D04A602D"
+			x: -2.5d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "74D9797410F2A1D3"
+			linked_quest: "121E9E857AF304C0"
+			x: -2.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "622C54C53A74FF25"
+			linked_quest: "3480B5673A894E56"
+			x: -2.5d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "251BE12A8F022DCE"
+			linked_quest: "18D131FC8DE46434"
+			x: 2.5d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "380197D8B8E5A92A"
+			linked_quest: "7834EB88F459CDF5"
+			x: 2.5d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "512E5FE54417365B"
+			linked_quest: "3A4861ED76B711D3"
+			x: 5.0d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "157B3FF7D09F91C4"
+			icon: { id: "vyx:crest_starforged" }
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [ { type: "checkmark", id: "1DABC07E98974436" } ]
+			rewards: [
+				{ type: "xp", xp: 55, id: "7581F5FEBADD9278" }
+				{
+					type: "item"
+					item: { id: "mekanism:ingot_osmium", count: 1 }
+					count: 8
+					id: "27A53C3C217BFA5B"
+				}
+				{
+					type: "item"
+					item: { id: "astralsorcery:stardust", count: 1 }
+					count: 4
+					id: "34C5F30695C32E00"
+				}
+			]
+			dependencies: [ "2731F702D04A602D", "121E9E857AF304C0", "3480B5673A894E56" ]
+		}
+		{
+			id: "5A84EBD577CF6E8C"
+			icon: { id: "powah:energizing_orb" }
+			x: 2.5d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "powah:energizing_orb", count: 1 }
+					count: 1
+					id: "11445AC463482A95"
+				}
+				{
+					type: "item"
+					item: { id: "astralsorcery:stardust", count: 1 }
+					count: 1
+					id: "7741CF8829EE3E9A"
+				}
+				{
+					type: "item"
+					item: { id: "eternal_starlight:aethersent_ingot", count: 1 }
+					count: 1
+					id: "2F439777F4DCCB0F"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 160, id: "2B712884F97D65B3" }
+				{
+					type: "item"
+					item: { id: "powah:steel_energized", count: 1 }
+					count: 4
+					id: "22D708DC06C8F56F"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:redstone", count: 1 }
+					count: 16
+					id: "2D92355DBF53FCD2"
+				}
+			]
+			dependencies: [ "157B3FF7D09F91C4" ]
+		}
+		{
+			id: "77CFC4CFD64F4000"
+			icon: { id: "draconicevolution:draconium_ingot" }
+			x: 2.5d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "astralsorcery:altar_resonance", count: 1 }
+					count: 1
+					id: "4498A67303165758"
+				}
+				{
+					type: "item"
+					item: { id: "iceandfire:fire_dragon_blood", count: 1 }
+					count: 1
+					id: "20800815018370CD"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:draconium_ingot", count: 1 }
+					count: 1
+					id: "1319009307645A87"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 175, id: "1222BDB25B6E75BC" }
+				{
+					type: "item"
+					item: { id: "iceandfire:dragon_meal", count: 1 }
+					count: 4
+					id: "63146C67672F0D41"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:blaze_powder", count: 1 }
+					count: 8
+					id: "1CCA63CDB5D0C0B5"
+				}
+			]
+			dependencies: [ "157B3FF7D09F91C4" ]
+		}
+		{
+			id: "74831B90A86DB185"
+			icon: { id: "iceandfire:dragonsteel_fire_ingot" }
+			x: 2.5d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "mekanism:alloy_infused", count: 1 }
+					count: 1
+					id: "140AD70ECDD7D6D6"
+				}
+				{
+					type: "item"
+					item: { id: "iceandfire:dragonsteel_fire_ingot", count: 1 }
+					count: 1
+					id: "4E3B98D6BE443338"
+				}
+				{
+					type: "item"
+					item: { id: "ad_astra:oxygen_distributor", count: 1 }
+					count: 1
+					id: "7CCE9C09C40E7DE5"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 180, id: "7ACA6D08031BFA7C" }
+				{
+					type: "item"
+					item: { id: "mekanism:ingot_osmium", count: 1 }
+					count: 8
+					id: "350DFEE87A50CE1A"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:gold_ingot", count: 1 }
+					count: 6
+					id: "53D58EB035A80EA7"
+				}
+			]
+			dependencies: [ "157B3FF7D09F91C4" ]
+		}
+		{
+			id: "55E6E4E843B97527"
+			icon: { id: "block_factorys_bosses:dragon_skull" }
+			x: 5.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "block_factorys_bosses:dragon_skull", count: 1 }
+					count: 1
+					id: "3FA5D92644D6AB94"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 270, id: "13D367BD5B6511C4" }
+				{
+					type: "item"
+					item: { id: "draconicevolution:draconium_ingot", count: 1 }
+					count: 4
+					id: "6F0C85B95F0B4BCC"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 2
+					id: "10684AE1745EEDC3"
+				}
+			]
+			dependencies: [ "5A84EBD577CF6E8C", "77CFC4CFD64F4000", "74831B90A86DB185" ]
+		}
+		{
+			id: "18A8D37D208D6BD8"
+			icon: { id: "vyx:crest_starforged" }
+			x: 7.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:crest_starforged", count: 1 }
+					count: 1
+					id: "748BB86331EAC97B"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 380, id: "13CDEAC9F175DCB4" }
+				{
+					type: "item"
+					item: { id: "minecraft:diamond", count: 1 }
+					count: 4
+					id: "569F23A76FB79FAB"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:draconium_ingot", count: 1 }
+					count: 4
+					id: "4B501DCB33492075"
+				}
+			]
+			dependencies: [ "55E6E4E843B97527" ]
+		}
+	]
+}

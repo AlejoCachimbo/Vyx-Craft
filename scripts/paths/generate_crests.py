@@ -1,11 +1,15 @@
 #!/usr/bin/env python3
-"""16x16 pixel art for the 24 Advanced Specialization Crests.
+"""16x16 pixel art for the 50 Triple Apex Crests (10 Pure Path Masters + 40 Cross-Path Hybrids).
 
-A Crest is a cut shield-shaped rune stone, split along a diagonal: the top-left half of the frame
-carries the colours of the first parent's main path, the bottom-right half those of the second.
+A Crest is a cut shield-shaped rune stone:
+  - Cross-path Apexes split the border into 3 radial/tri-color segments matching their 3 parent paths.
+  - Pure Path Master Apexes use their main path's frame accented with gilded gold corners & peak.
+
+Retired legacy crest textures (hearthwitch, lichregent, railmagnate) are left untouched on disk.
 
 Run: uv run --with pillow scripts/paths/generate_crests.py
 """
+import math
 import sys
 from pathlib import Path
 
@@ -317,18 +321,377 @@ SYMBOLS = {
         "BBBBBBBbbb",
         "yyyyyyyyyy",
     ],
+    # ---- 8 new Pure Path Masters ----
+    "grandartificer": [  # gilded winged brass cog
+        "W...YY...W",
+        "LW.YYYY.WL",
+        "LLYYWWYYLL",
+        ".LYYCCYYL.",
+        "..YCWWCY..",
+        "..YCWWCY..",
+        ".LYYCCYYL.",
+        "..YYYYyy..",
+        "..YY..yy..",
+        "...yyyy...",
+    ],
+    "singularityarch": [  # antimatter singularity orb inside brass rings
+        "...GGGG...",
+        ".GGCCCCGG.",
+        ".GCWWWWCG.",
+        "GCWPPPPWCG",
+        "GCWPWWPWCG",
+        "GCWPPPPWCG",
+        "GCWCCCCWCG",
+        ".GCWWWWCG.",
+        ".GGccccGG.",
+        "...SSSS...",
+    ],
+    "grandmagister": [  # crowned spellbook overflowing with starlight
+        "..Y.YY.y..",
+        "..YYYYyy..",
+        "..........",
+        "PPTTTTTTPP",
+        "PMTWTTWTMP",
+        "PPTTMMTTPP",
+        "PMTWTTWTMP",
+        "PPTTTTTTPP",
+        "pPGGGGGGPp",
+        "..pppppp..",
+    ],
+    "astralthaumaturge": [  # void-ringed celestial eye over a rift
+        "...YYYY...",
+        ".YYPPPPYY.",
+        "YPPMMMMPPY",
+        "YPMWWWWMPY",
+        "YPMWKKWMPY",
+        "YPMWWWWMPY",
+        "YPPMMMMPPY",
+        ".YYPPPPYY.",
+        "...CCCC...",
+        "..cCCCCc..",
+    ],
+    "bloodbinder": [  # crimson pentacle chalice
+        "..YRRRRy..",
+        "..YWRRry..",
+        ".WWYYYYWW.",
+        "W..RRRR..W",
+        "WRRRRRRRRW",
+        "W.R.YY.R.W",
+        "..R.Yy.R..",
+        "..RYYYYR..",
+        ".W.yyyy.W.",
+        "...WWWW...",
+    ],
+    "undyingsovereign": [  # vampiric crowned skull with soul eyes
+        "Y..RYYR..y",
+        "YY.YYYY.yy",
+        "YYYYRRYYyy",
+        ".TTTTTTTT.",
+        "TWWTTTTTTB",
+        "TRRKTTRRKB",
+        "TCWKTTCWKB",
+        ".TTTKKTTB.",
+        "..TKTKTB..",
+        "..TTTTBB..",
+    ],
+    "warmaster": [  # crossed sword, arrow & cannon barrel
+        "W...GG...Y",
+        "LW.LGGS.YY",
+        ".LW.GG.YY.",
+        "..LWWWWY..",
+        ".G.LWWL.G.",
+        "GGGGLLGGGG",
+        "..YG..GY..",
+        ".bbY..Ybb.",
+        "bb..GG..bb",
+        "...G..G...",
+    ],
+    "worldshaper": [  # living globe wrapped in ocean & vine
+        "...CCCC...",
+        ".CCgGGgCC.",
+        "CCggWWggCC",
+        "CCgGGGGgCC",
+        "cCCeYYeCCc",
+        "cCCeYYeCCc",
+        "cCgGGGGgCc",
+        ".CggccggC.",
+        ".ccggggcc.",
+        "...eeee...",
+    ],
+    # ---- 2 new Magitech & Industry ----
+    "biomachinist": [  # verdant brass flask with gear collar
+        "...YYYY...",
+        "..YY..yy..",
+        "...LLLL...",
+        "..LLggLL..",
+        ".LggMMggL.",
+        "LggMWWMggL",
+        "LggMMMMgeL",
+        "LgggeegeeL",
+        ".LeeeeeeL.",
+        "..LLLLLL..",
+    ],
+    "riftrail": [  # portal arch framing perspective steel rails
+        "..PPPPPP..",
+        ".PPCCCCPP.",
+        "PPCWWWWCPP",
+        "PC..LL..CP",
+        "PC..bb..CP",
+        "PC.L..L.CP",
+        "PC.BBBB.CP",
+        "PCL....LCP",
+        "PBBBBBBBBP",
+        "ppBBBBBBpp",
+    ],
+    # ---- 3 new War, Steel & Ordnance ----
+    "radiantpaladin": [  # golden sunburst shield with white cross
+        "..YYYYYY..",
+        ".YYWWWWYY.",
+        "YYWWYYWWYY",
+        "YWYYWWYYWY",
+        "YWWWWWWWWY",
+        "YWYYWWYYWY",
+        ".YWWYYWWY.",
+        "..YWWWWY..",
+        "...YYYY...",
+        "....yy....",
+    ],
+    "ironcommando": [  # armored rail front with sniper crosshairs
+        "....RR....",
+        "..LLRRLL..",
+        ".LGGWWGGL.",
+        "RLGWWWWGLR",
+        "RLGWRRWGLR",
+        ".LGGWWGGL.",
+        ".SSSSSSSS.",
+        "RRRRRRRRrr",
+        "..L.RR.L..",
+        ".L.L..L.L.",
+    ],
+    "aegisvanguard": [  # glowing blue chevron shield with claw slash
+        ".CCCCCCCC.",
+        "CCWWLLWWCC",
+        "CWLLWWLLWC",
+        "CWLWWWWLWC",
+        "CWLWRRWLWC",
+        "CWLRRWLWCC",
+        ".CRRLWWCC.",
+        "..RLWWCC..",
+        "...CCCC...",
+        "....cc....",
+    ],
+    # ---- 4 new Blood, Soul & Dark Arts ----
+    "sanguineoverlord": [  # crimson crown floating over blood drop
+        "Y...YY...y",
+        "YY.YYYY.yy",
+        "YYRRRRRRyy",
+        "....RR....",
+        "...RRRR...",
+        "..RWRRRR..",
+        ".RWRRRRRr.",
+        ".RRRRRRrr.",
+        "..RRRRrr..",
+        "...rrrr...",
+    ],
+    "soulreaver": [  # glowing crimson-soul scythe blade
+        ".CCWWWWb..",
+        "CCWWWWWRb.",
+        "CWRRRRWRb.",
+        "cR....Rb..",
+        "......Bb..",
+        ".....Bb...",
+        "....Bb.C..",
+        "...Bb.CC..",
+        "..Bb..c...",
+        ".Bb.......",
+    ],
+    "abyssalsovereign": [  # drowned skull crowning a trident
+        "..TTTTTT..",
+        ".TWWTTTTT.",
+        "TKKKTTKKKB",
+        "TCWKTTCWKB",
+        ".TTTKKTTB.",
+        "C..BBBB..C",
+        "CC..cc..CC",
+        ".CC.cc.CC.",
+        "...cccc...",
+        "....cc....",
+    ],
+    "dreadmechanist": [  # soul-green cog around a demonic eye
+        "....gg....",
+        ".gg.gg.gg.",
+        ".ggPPPPgg.",
+        "..PMWWMP..",
+        "ggPWKKWPgg",
+        "ggPWKKWPgg",
+        "..PMWWMP..",
+        ".eePPPPee.",
+        ".ee.ee.ee.",
+        "....ee....",
+    ],
+    # ---- 7 new Beasts, Wilds & Primal ----
+    "wildwarden": [  # drawn bow framing a green paw
+        "..BBB.....",
+        "..W.bBB...",
+        ".gW.g.bB..",
+        ".gWg.g.bB.",
+        "gWBBBBBBLW",
+        "gWbbgbbBLW",
+        ".gWggg.bB.",
+        "..Wggg.bB.",
+        "..W.bBB...",
+        "..BBB.....",
+    ],
+    "wyrmbinder": [  # dragon eye coiled with sea serpent wave
+        "...eeee...",
+        ".eeggggee.",
+        "egYYKKYYge",
+        "gOYYKKYYOg",
+        ".eeggggee.",
+        "C..cccc..C",
+        "CCcCCCCcCC",
+        ".CCCCCCCC.",
+        "..cc..cc..",
+        ".uu....uu.",
+    ],
+    "cursebreaker": [  # cracked purple hex seal over bright potion
+        "P...LL...p",
+        ".P.LLLL.p.",
+        "..P.LL.p..",
+        "..LWggWL..",
+        ".LggWWggL.",
+        "LggWWWWggL",
+        ".LgWWWWgL.",
+        "..LLWWLL..",
+        ".p.LLLL.P.",
+        "p...YY...P",
+    ],
+    "tidecaller": [  # curling ocean wave beneath a glyph star
+        "....MM....",
+        "...MWWM...",
+        "....MM....",
+        "..CCCCCC..",
+        ".CCWWWWCC.",
+        "CCWWccWWCC",
+        "CCcCCCCcCC",
+        "cCCc..cCCc",
+        ".ccu..ucc.",
+        "..uuuuuu..",
+    ],
+    "soulskinner": [  # spectral wolf mask split by a rift slash
+        "L...WW...P",
+        "LL..PP..PP",
+        "LSL.CC.PSP",
+        "LLLLCCPPPP",
+        "LLCLLCCYPP",
+        "LLLLCCPPPP",
+        ".LLWWWWPP.",
+        "..LWKKWP..",
+        "...WWWW...",
+        "....CC....",
+    ],
+    "relictamer": [  # feathered winged jewelled ring
+        "W...CC...W",
+        "LW.CWCC.WL",
+        "LLW.CC.WLL",
+        ".L.YYYY.L.",
+        "..YY..YY..",
+        ".YY....yy.",
+        ".Y......y.",
+        ".YY....yy.",
+        "..YY..yy..",
+        "...yyyy...",
+    ],
+    "hexstalker": [  # crossed cursed dagger dripping flame
+        "O........R",
+        "LO......RL",
+        ".LO....RL.",
+        "..Lg..gR..",
+        "...gWWg...",
+        "..PPWWPP..",
+        ".Y.GLLG.Y.",
+        "..YG..GY..",
+        ".bbY..Ybb.",
+        "bb..gg..bb",
+    ],
+    # ---- 5 new Arcana, Realms & Relics ----
+    "starforged": [  # radiant star inside an anvil silhouette
+        "....WW....",
+        "...YWWy...",
+        "WYYWWWWYYW",
+        "...YWWy...",
+        "....CC....",
+        "LWWLLLLLLL",
+        ".GLLLLLLGG",
+        "...SGGGS..",
+        "...LLLGG..",
+        "..LGGGGGS.",
+    ],
+    "frontierfleet": [  # brass rail wheel crossed with cannon muzzle
+        "........SS",
+        "...YY..LGS",
+        ".yYYYYLGGS",
+        ".YY..YLGS.",
+        "YY.YY.YY..",
+        "YY.YY.YY..",
+        ".YY..YY...",
+        ".yYYYYy...",
+        "...yy..B..",
+        "...bb..BB.",
+    ],
+    "runicmainframe": [  # purple AE2 node framed by vampire fangs
+        "...CCCC...",
+        "..CWCCWC..",
+        ".PPCCCCPP.",
+        "P..LLLL..P",
+        "P.WWLLWW.P",
+        "P..W..W..P",
+        "P..R..R..P",
+        "PPP.PP.PPP",
+        "PMP.PM.PMP",
+        "ppp.pp.ppp",
+    ],
+    "dimensionalstalker": [  # portal ring with wolf ears & red eyes
+        "P.L....L.p",
+        "PPLLLLLLpp",
+        "PLRRLLRRLp",
+        "P.LLLLLL.p",
+        "p.PMMMMP.P",
+        "p.MPPPPM.P",
+        "p.MPMMPM.P",
+        "p.PMMMMP.P",
+        ".pPPPPPPp.",
+        "..pppppp..",
+    ],
+    "chronoartificer": [  # golden hourglass filled with soul flame
+        "YYYYYYYYyy",
+        ".LWWWWWGL.",
+        "..LCCCCL..",
+        "...CWCC...",
+        "....CC....",
+        "....gg....",
+        "...gWWg...",
+        "..gGGGGg..",
+        ".LggggggL.",
+        "YYYYYYYYyy",
+    ],
 }
 
 
-def tones(slug):
-    """Frame (light, mid, shadow) for each half. Same main path twice: a bright and a dim version."""
-    _, a, b = HYBRIDS[slug][:3]
-    main_a, main_b = SPECIAL[a][0], SPECIAL[b][0]
-    first = tuple(FRAMES[main_a][i] for i in (3, 2, 1))
-    second = tuple(FRAMES[main_b][i] for i in (3, 2, 1))
-    if main_a == main_b:
-        second = (second[1], second[2], FRAMES[main_b][0])
-    return first, second
+PURE_GOLD = ((44, 28, 6), (174, 118, 22), (242, 192, 52), (255, 246, 168))
+
+
+def tones_triple(slug):
+    """Frame (light, mid, shadow) triples for the 3 parent paths (and is_pure flag)."""
+    entry = HYBRIDS[slug]
+    parents = entry[1]
+    is_pure = bool(entry[3])
+    t = []
+    for p in parents:
+        main_p = SPECIAL[p][0]
+        f = FRAMES[main_p]
+        t.append((f[3], f[2], f[1]))
+    return t, is_pure
 
 
 def inside(x, y):
@@ -344,28 +707,57 @@ def depth(x, y):
     return 3
 
 
+def sector_index(x, y):
+    """Split shield border into 3 balanced sectors (0=top-left, 1=top-right, 2=bottom)."""
+    ang = math.atan2(y - 7.5, x - 7.5)  # [-pi, pi]
+    if -math.pi <= ang < -math.pi / 2:
+        return 0
+    if -math.pi / 2 <= ang < math.pi / 6:
+        return 1
+    return 2
+
+
 def stone(slug):
     img = Image.new("RGBA", (16, 16), (0, 0, 0, 0))
     px = img.load()
-    first, second = tones(slug)
+    triples, is_pure = tones_triple(slug)
     for y in range(16):
         for x in range(16):
             if not inside(x, y):
                 continue
             d = depth(x, y)
-            top_left = x + y < 15
-            light, mid, shadow = first if top_left else second
-            if d == 0:
-                tone = OUTLINE
-            elif d == 1:
-                tone = light if top_left else mid
-            elif d == 2:
-                tone = mid if top_left else shadow
+            if is_pure:
+                light, mid, shadow = triples[0]
+                if d == 0:
+                    tone = PURE_GOLD[0]
+                elif d == 1:
+                    tone = light if x + y < 15 else mid
+                elif d == 2:
+                    tone = mid if x + y < 15 else shadow
+                else:
+                    tone = FIELD if x + y < 17 else FIELD_DEEP
             else:
-                tone = FIELD if x + y < 17 else FIELD_DEEP
-            # The cut: a dark seam through the frame where the two halves meet.
-            if x + y == 15 and d in (1, 2):
-                tone = OUTLINE
+                sec = sector_index(x, y)
+                light, mid, shadow = triples[sec]
+                if d == 0:
+                    tone = OUTLINE
+                elif d == 1:
+                    tone = light
+                elif d == 2:
+                    tone = mid if sec == 0 else shadow
+                else:
+                    tone = FIELD if x + y < 17 else FIELD_DEEP
+            px[x, y] = rgba(tone)
+    if is_pure:
+        # Gilded gold corners & bottom point distinguishing Pure Path Master Apexes
+        for x, y, tone in (
+            (3, 0, PURE_GOLD[3]), (4, 0, PURE_GOLD[2]), (11, 0, PURE_GOLD[2]), (12, 0, PURE_GOLD[3]),
+            (1, 1, PURE_GOLD[3]), (14, 1, PURE_GOLD[3]),
+            (7, 0, PURE_GOLD[3]), (8, 0, PURE_GOLD[3]),
+            (7, 1, PURE_GOLD[2]), (8, 1, PURE_GOLD[2]),
+            (6, 14, PURE_GOLD[2]), (9, 14, PURE_GOLD[2]),
+            (7, 15, PURE_GOLD[3]), (8, 15, PURE_GOLD[3]),
+        ):
             px[x, y] = rgba(tone)
     return img
 
@@ -406,7 +798,9 @@ def contact_sheet(icons):
 
 
 def main():
-    assert set(SYMBOLS) == set(HYBRIDS) and len(HYBRIDS) == 24
+    missing = set(HYBRIDS) - set(SYMBOLS)
+    assert not missing, f"missing crest symbols: {sorted(missing)}"
+    assert len(HYBRIDS) == 50, f"expected 50 active crests, got {len(HYBRIDS)}"
     icons = {f"crest_{slug}": crest(slug) for slug in HYBRIDS}
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     for name, img in icons.items():

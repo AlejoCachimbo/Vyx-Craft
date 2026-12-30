@@ -1,0 +1,280 @@
+{
+	id: "1569E5015F759507"
+	filename: "guide_hybrid_relictamer"
+	group: "4E98F8BC7E938368"
+	icon: { id: "vyx:crest_relictamer" }
+	autofocus_id: "450BFB748F3F4C39"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 49
+	quest_links: [
+		{
+			id: "6156E89EE13AA44A"
+			linked_quest: "27A888C397DF9193"
+			x: -5.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2174840B6DBCEA0F"
+			linked_quest: "568EB550C644460F"
+			x: -2.5d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "3D27FB5F41DB0E0C"
+			linked_quest: "4B12B6F8F6A8AA9B"
+			x: -2.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "7B0F4FB5D2311D85"
+			linked_quest: "44B45EEF46E26B6C"
+			x: -2.5d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "4C884C1A495F773F"
+			linked_quest: "6C2DEBA05A8627E4"
+			x: 2.5d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "7C75CCC67C733A34"
+			linked_quest: "1EE4ECF109925716"
+			x: 2.5d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "66F5C50A9F94F50D"
+			linked_quest: "7240CA83234CCDFB"
+			x: 5.0d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "450BFB748F3F4C39"
+			icon: { id: "vyx:crest_relictamer" }
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [ { type: "checkmark", id: "61906D7C55ACC0D7" } ]
+			rewards: [
+				{ type: "xp", xp: 40, id: "194985B783DD5E34" }
+				{
+					type: "item"
+					item: { id: "relics:relic_experience_bottle", count: 1 }
+					count: 4
+					id: "5F0DA23DB2EC4A10"
+				}
+				{
+					type: "item"
+					item: { id: "create:brass_sheet", count: 1 }
+					count: 8
+					id: "5193F5C418ED8AC0"
+				}
+			]
+			dependencies: [ "568EB550C644460F", "4B12B6F8F6A8AA9B", "44B45EEF46E26B6C" ]
+		}
+		{
+			id: "4AE0289699FE2FB6"
+			icon: { id: "relics:pet_bone" }
+			x: 2.5d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "relics:pet_bone", count: 1 }
+					count: 1
+					id: "1E884AB2FE7DE0E0"
+				}
+				{
+					type: "item"
+					item: { id: "crittersandcompanions:silk_lead", count: 1 }
+					count: 1
+					id: "2A1EAA83457A9A6F"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 135, id: "40BD2A29A327CC8D" }
+				{
+					type: "item"
+					item: { id: "relics:relic_experience_bottle", count: 1 }
+					count: 4
+					id: "2682955B51256F83"
+				}
+				{
+					type: "item"
+					item: { id: "crittersandcompanions:dragonfly_wing", count: 1 }
+					count: 2
+					id: "1042E466F8139627"
+				}
+			]
+			dependencies: [ "450BFB748F3F4C39" ]
+		}
+		{
+			id: "3B4C9B76AF2CFA89"
+			icon: { id: "aeronautics:smart_propeller" }
+			x: 2.5d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "iceandfire:hippogryph_egg", count: 1 }
+					count: 1
+					id: "5DEEFDA7FA5B850D"
+				}
+				{
+					type: "item"
+					item: { id: "aeronautics:smart_propeller", count: 1 }
+					count: 1
+					id: "4AD2882768E8AB8F"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 160, id: "507371805F39AA4B" }
+				{
+					type: "item"
+					item: { id: "immersive_aircraft:gyroscope", count: 1 }
+					count: 1
+					id: "259604CEB3331068"
+				}
+				{
+					type: "item"
+					item: { id: "create:precision_mechanism", count: 1 }
+					count: 2
+					id: "6D53FA027AFB6D12"
+				}
+			]
+			dependencies: [ "450BFB748F3F4C39" ]
+		}
+		{
+			id: "33DA84C594B0326D"
+			icon: { id: "immersive_aircraft:biplane" }
+			x: 2.5d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "artifacts:helium_flamingo", count: 1 }
+					count: 1
+					id: "48A5EBD46160B0D2"
+				}
+				{
+					type: "item"
+					item: { id: "immersive_aircraft:biplane", count: 1 }
+					count: 1
+					id: "25965A8EA05C733E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 155, id: "4F23EC7279620F31" }
+				{
+					type: "item"
+					item: { id: "artifacts:lucky_scarf", count: 1 }
+					count: 1
+					id: "25BA41AA04EAC326"
+				}
+				{
+					type: "item"
+					item: { id: "immersive_aircraft:improved_landing_gear", count: 1 }
+					count: 1
+					id: "481C98F591502B49"
+				}
+			]
+			dependencies: [ "450BFB748F3F4C39" ]
+		}
+		{
+			id: "5AD4E615F41FD0CE"
+			icon: { id: "deep_aether:brass_dungeon_key" }
+			x: 5.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "deep_aether:brass_dungeon_key", count: 1 }
+					count: 1
+					id: "397F01CB4D4B5C63"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 270, id: "111523EFF43A93BE" }
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 20
+					id: "7FF704B7F2D54432"
+				}
+				{
+					type: "item"
+					item: { id: "deep_aether:skyjade", count: 1 }
+					count: 4
+					id: "6345778C896B97E4"
+				}
+			]
+			dependencies: [ "4AE0289699FE2FB6", "3B4C9B76AF2CFA89", "33DA84C594B0326D" ]
+		}
+		{
+			id: "5B76667E42CAB4EF"
+			icon: { id: "vyx:crest_relictamer" }
+			x: 7.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:crest_relictamer", count: 1 }
+					count: 1
+					id: "640EE9270CA13CD7"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 380, id: "1A8EF6C1585726A1" }
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 24
+					id: "31C0DF0FBACE92EC"
+				}
+				{
+					type: "item"
+					item: { id: "relics:relic_experience_bottle", count: 1 }
+					count: 8
+					id: "7E9C4132E9217728"
+				}
+			]
+			dependencies: [ "5AD4E615F41FD0CE" ]
+		}
+	]
+}

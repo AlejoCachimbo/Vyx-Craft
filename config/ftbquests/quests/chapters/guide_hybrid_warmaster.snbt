@@ -1,0 +1,316 @@
+{
+	id: "7239F433C29E50CE"
+	filename: "guide_hybrid_warmaster"
+	group: "5B4E10FC88C842D4"
+	icon: { id: "vyx:crest_warmaster" }
+	autofocus_id: "4903A5671EDDA40E"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 15
+	quest_links: [
+		{
+			id: "58202FC6F65F398C"
+			linked_quest: "27A888C397DF9193"
+			x: -5.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "4C56C20376A24397"
+			linked_quest: "2AC21B1A82779FD8"
+			x: -2.5d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "51EDFC4B4B6612C7"
+			linked_quest: "11D86E71BC9EE30B"
+			x: -2.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "6910CC207DD3086A"
+			linked_quest: "19DE74088F707059"
+			x: -2.5d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "23A0A502728D269A"
+			linked_quest: "1F580C2320966BCF"
+			x: 2.5d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "5B7497BCD10C9943"
+			linked_quest: "51737374F936F86E"
+			x: 5.0d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "17A9FEDD01F353B1"
+			linked_quest: "645D1FD8FE0E84D4"
+			x: 2.5d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "4903A5671EDDA40E"
+			icon: { id: "vyx:crest_warmaster" }
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [ { type: "checkmark", id: "18F8CA2BC1FBEA5F" } ]
+			rewards: [
+				{ type: "xp", xp: 75, id: "718F9CD9D0B1B69F" }
+				{
+					type: "item"
+					item: { id: "silentgear:tyrian_steel_ingot", count: 1 }
+					count: 4
+					id: "7EB7CFFA58466608"
+				}
+				{
+					type: "item"
+					item: { id: "cbc_at:apdsfs_item", count: 1 }
+					count: 4
+					id: "2D7C54AA514BE88B"
+				}
+			]
+			dependencies: [ "2AC21B1A82779FD8", "11D86E71BC9EE30B", "19DE74088F707059" ]
+		}
+		{
+			id: "4BEFA801F3219868"
+			icon: { id: "spartan_weaponry_unofficial:netherite_greatsword" }
+			x: 2.5d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "silentgear:tyrian_steel_block", count: 1 }
+					count: 1
+					id: "6E67135625CC5F1B"
+				}
+				{
+					type: "item"
+					item: {
+						id: "spartan_weaponry_unofficial:longbow_netherite_strengthened"
+						count: 1
+					}
+					count: 1
+					id: "15C6BA3E1F6D1792"
+				}
+				{
+					type: "item"
+					item: { id: "spartan_weaponry_unofficial:netherite_greatsword", count: 1 }
+					count: 1
+					id: "40CA3DE190484080"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 230, id: "75F383075E252B7B" }
+				{
+					type: "item"
+					item: { id: "spartan_weaponry_unofficial:huge_bolt_quiver", count: 1 }
+					count: 1
+					id: "6F11336EAF3E2E90"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:arrow", count: 1 }
+					count: 32
+					id: "24ACD7CA0D5BE050"
+				}
+			]
+			dependencies: [ "4903A5671EDDA40E" ]
+		}
+		{
+			id: "2CBE6A5E288497DC"
+			icon: { id: "immersiveengineering:railgun" }
+			x: 2.5d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "immersiveengineering:railgun", count: 1 }
+					count: 1
+					id: "2BE84A8D0EDAC6DD"
+				}
+				{
+					type: "item"
+					item: { id: "create_radar:fire_controller", count: 1 }
+					count: 1
+					id: "49B9AD12AA6F3E49"
+				}
+				{
+					type: "item"
+					item: { id: "simplybows:echo_bow/echo_bow", count: 1 }
+					count: 1
+					id: "735EE7761DC4AC19"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 240, id: "4D878FD651472337" }
+				{
+					type: "item"
+					item: { id: "cbc_at:apdsfs_item", count: 1 }
+					count: 8
+					id: "4274DDCA469CF4E0"
+				}
+				{
+					type: "item"
+					item: {
+						id: "immersiveengineering:toolupgrade_railgun_capacitors"
+						count: 1
+					}
+					count: 1
+					id: "1CED42EFAA2A6EA5"
+				}
+			]
+			dependencies: [ "4903A5671EDDA40E" ]
+		}
+		{
+			id: "4D367967B1A97817"
+			icon: { id: "createbigcannons:quickfiring_mechanism" }
+			x: 2.5d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createbigcannons:quickfiring_mechanism", count: 1 }
+					count: 1
+					id: "334EC715831ADF7E"
+				}
+				{
+					type: "item"
+					item: { id: "cbc_at:apdsfs_item", count: 1 }
+					count: 4
+					id: "65AE683A9BEEC3A9"
+				}
+				{
+					type: "item"
+					item: { id: "immersive_armors:wither_chestplate", count: 1 }
+					count: 1
+					id: "21CEBF2D2E8D8D4D"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 230, id: "3CC76044AFD01CD0" }
+				{
+					type: "item"
+					item: { id: "vyx:keystone_ballistic", count: 1 }
+					count: 1
+					id: "3F8BEC15E4C48B33"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_carrot", count: 1 }
+					count: 12
+					id: "6EEFC6FD9D2FF4F1"
+				}
+			]
+			dependencies: [ "4903A5671EDDA40E" ]
+		}
+		{
+			id: "5193C19408F6F172"
+			icon: { id: "cataclysm:gauntlet_of_guard" }
+			x: 5.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "cataclysm:gauntlet_of_guard", count: 1 }
+					count: 1
+					id: "26D1A2B58ACB8C84"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 350, id: "599CF07B623CE5A1" }
+				{
+					type: "item"
+					item: { id: "vyx:keystone_ballistic", count: 1 }
+					count: 1
+					id: "26A27A9E542BB760"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 3
+					id: "723CE7C87F8A4F77"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 16
+					id: "2F803202F0C19423"
+				}
+			]
+			dependencies: [ "4BEFA801F3219868", "2CBE6A5E288497DC", "4D367967B1A97817" ]
+		}
+		{
+			id: "41A0A3C203AD811D"
+			icon: { id: "vyx:crest_warmaster" }
+			x: 7.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:crest_warmaster", count: 1 }
+					count: 1
+					id: "651B3B419A336DE4"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 450, id: "5FE8C0A62B5845CB" }
+				{
+					type: "item"
+					item: { id: "silentgear:tyrian_steel_ingot", count: 1 }
+					count: 6
+					id: "2990CE4D021B8D65"
+				}
+				{
+					type: "item"
+					item: { id: "cbc_at:apdsfs_item", count: 1 }
+					count: 8
+					id: "2DA653AA78F4D09B"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 24
+					id: "3D1E0227EB4767F5"
+				}
+			]
+			dependencies: [ "5193C19408F6F172" ]
+		}
+	]
+}

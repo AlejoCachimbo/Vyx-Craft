@@ -1,0 +1,304 @@
+{
+	id: "59D2C6521F573D43"
+	filename: "guide_hybrid_biomachinist"
+	group: "330499197C9E1389"
+	icon: { id: "vyx:crest_biomachinist" }
+	autofocus_id: "58511A2E3F4ECB62"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 25
+	quest_links: [
+		{
+			id: "16EB4DE429BFEE22"
+			linked_quest: "27A888C397DF9193"
+			x: -5.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "5525BC8CD2BF53D1"
+			linked_quest: "4DE40E6FE5772CB7"
+			x: -2.5d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "688C0B7EBFAD16F9"
+			linked_quest: "25E418A603091C24"
+			x: -2.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "5FB1208076479450"
+			linked_quest: "489772E55FA6869E"
+			x: -2.5d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "34BA148807CA5DB5"
+			linked_quest: "75F654D184F46919"
+			x: 2.5d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "16A6B9C0226F5DEC"
+			linked_quest: "5BA2BB9A3FD1B776"
+			x: 2.5d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "4B836B71A6AA7DC9"
+			linked_quest: "731D001EFC93BBED"
+			x: 5.0d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "58511A2E3F4ECB62"
+			icon: { id: "vyx:crest_biomachinist" }
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [ { type: "checkmark", id: "64A7DAE8DB73C18E" } ]
+			rewards: [
+				{ type: "xp", xp: 60, id: "6F61B2E3D8C84ABF" }
+				{
+					type: "item"
+					item: { id: "ars_nouveau:source_gem", count: 1 }
+					count: 8
+					id: "1BDB1F59E354AB01"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:censer", count: 1 }
+					count: 1
+					id: "36C77314819EEE87"
+				}
+			]
+			dependencies: [ "4DE40E6FE5772CB7", "25E418A603091C24", "489772E55FA6869E" ]
+		}
+		{
+			id: "761A03A435984557"
+			icon: { id: "ars_creo:starbuncle_wheel" }
+			x: 2.5d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createdieselgenerators:oil_barrel", count: 1 }
+					count: 1
+					id: "3E3AFFC7A0F8C86E"
+				}
+				{
+					type: "item"
+					item: { id: "ars_creo:starbuncle_wheel", count: 1 }
+					count: 1
+					id: "13CEE9DD8A2D81E6"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:biosteel_ingot", count: 1 }
+					count: 2
+					id: "273E06A8FE4B5AED"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 165, id: "157EE7F3B4A06087" }
+				{
+					type: "item"
+					item: { id: "ars_nouveau:source_jar", count: 1 }
+					count: 2
+					id: "41881FB25D493F92"
+				}
+				{
+					type: "item"
+					item: { id: "createdieselgenerators:oil_barrel", count: 1 }
+					count: 1
+					id: "5088B8FFE8010868"
+				}
+			]
+			dependencies: [ "58511A2E3F4ECB62" ]
+		}
+		{
+			id: "555F54438F6BE849"
+			icon: { id: "hexalia:verdant_grimoire" }
+			x: 2.5d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "ars_nouveau:vitalic_sourcelink", count: 1 }
+					count: 1
+					id: "259CE4B49C503C0D"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:verdant_grimoire", count: 1 }
+					count: 1
+					id: "620F187996FEFE35"
+				}
+				{
+					type: "item"
+					item: { id: "hexerei:dried_sage_bundle", count: 1 }
+					count: 1
+					id: "2E2EC9269F459DCE"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 165, id: "10D5DD41823C1DAA" }
+				{
+					type: "item"
+					item: { id: "ars_nouveau:source_gem_block", count: 1 }
+					count: 1
+					id: "6B1AD7531D5E6DFF"
+				}
+				{
+					type: "item"
+					item: { id: "hexerei:belladonna_flowers", count: 1 }
+					count: 4
+					id: "5D7972BAED5C3298"
+				}
+			]
+			dependencies: [ "58511A2E3F4ECB62" ]
+		}
+		{
+			id: "59DA52A1FFD7DAA8"
+			icon: { id: "twilightforest:ironwood_ingot" }
+			x: 2.5d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createaddition:electric_motor", count: 1 }
+					count: 1
+					id: "1A44A19E310BD34B"
+				}
+				{
+					type: "item"
+					item: { id: "twilightforest:ironwood_ingot", count: 1 }
+					count: 4
+					id: "28885501533407BF"
+				}
+				{
+					type: "item"
+					item: { id: "undergarden:cloggrum_ingot", count: 1 }
+					count: 4
+					id: "67FEA7C36BB3F9A5"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 175, id: "7A4E0EC006215D01" }
+				{
+					type: "item"
+					item: { id: "twilightforest:steeleaf_ingot", count: 1 }
+					count: 4
+					id: "3EA6E46C5F415A72"
+				}
+				{
+					type: "item"
+					item: { id: "undergarden:froststeel_ingot", count: 1 }
+					count: 2
+					id: "2DD635CE945ACCD9"
+				}
+			]
+			dependencies: [ "58511A2E3F4ECB62" ]
+		}
+		{
+			id: "623EC2BF7BEFEE94"
+			icon: { id: "twilightforest:snow_queen_trophy" }
+			x: 5.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "twilightforest:snow_queen_trophy", count: 1 }
+					count: 1
+					id: "65E9D8D12D1FFF92"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 240, id: "5C1CB5B8BA11ABAE" }
+				{
+					type: "item"
+					item: { id: "twilightforest:fiery_ingot", count: 1 }
+					count: 4
+					id: "57B3939FE58300CA"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:biosteel_ingot", count: 1 }
+					count: 4
+					id: "5331F17F683D6133"
+				}
+			]
+			dependencies: [ "761A03A435984557", "555F54438F6BE849", "59DA52A1FFD7DAA8" ]
+		}
+		{
+			id: "615066CE602D5E56"
+			icon: { id: "vyx:crest_biomachinist" }
+			x: 7.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:crest_biomachinist", count: 1 }
+					count: 1
+					id: "738D03948E55A596"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 380, id: "4DC7AA00FBD5AB99" }
+				{
+					type: "item"
+					item: { id: "ars_nouveau:source_gem_block", count: 1 }
+					count: 2
+					id: "23B258A7624AF2A7"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:biosteel_ingot", count: 1 }
+					count: 4
+					id: "34029F4B77DFFA6B"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 16
+					id: "1FE438E9C7FC03C0"
+				}
+			]
+			dependencies: [ "623EC2BF7BEFEE94" ]
+		}
+	]
+}

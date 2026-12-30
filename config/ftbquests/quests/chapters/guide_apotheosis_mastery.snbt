@@ -6,7 +6,7 @@
 	autofocus_id: "36917625F891BE48"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 62
+	order_index: 88
 	quest_links: [
 		{
 			id: "4E6F9CA6E2941B30"
@@ -27,8 +27,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "6645C924410DAEA9"
-			linked_quest: "23B16F6B65460E9D"
+			id: "70803F093E96118C"
+			linked_quest: "239134982F6760AD"
 			x: 2.5d
 			y: 8.0d
 			shape: "hexagon"
@@ -36,8 +36,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "53079379A1010009"
-			linked_quest: "3D84FC6CD143AA40"
+			id: "6645C924410DAEA9"
+			linked_quest: "23B16F6B65460E9D"
 			x: 5.0d
 			y: 8.0d
 			shape: "hexagon"
@@ -45,8 +45,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "1277BDBA915681A4"
-			linked_quest: "17E9C0E9EA682562"
+			id: "1D74CD5B75C89255"
+			linked_quest: "41F240C8DF3856C4"
 			x: 7.5d
 			y: 8.0d
 			shape: "hexagon"
@@ -54,8 +54,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "641D85C51F8AA089"
-			linked_quest: "5737F2D6244ADF11"
+			id: "2F7630FB8795F772"
+			linked_quest: "1BD39423C41B9749"
 			x: 10.0d
 			y: 8.0d
 			shape: "hexagon"
@@ -72,18 +72,9 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "2D2DCD49B2A73B5D"
-			linked_quest: "5DE3B5885240606D"
-			x: 15.0d
-			y: 8.0d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
 			id: "710B442509C69F9E"
 			linked_quest: "5DFAED126FE382A5"
-			x: 17.5d
+			x: 15.0d
 			y: 8.0d
 			shape: "hexagon"
 			size: 1.3d
@@ -92,6 +83,15 @@
 		{
 			id: "22713C6A3ACB7F79"
 			linked_quest: "627E068B1DCB891F"
+			x: 17.5d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2D2DCD49B2A73B5D"
+			linked_quest: "5DE3B5885240606D"
 			x: 0.0d
 			y: 10.5d
 			shape: "hexagon"
@@ -106,7 +106,7 @@
 			x: 0.0d
 			y: 0.0d
 			shape: "hexagon"
-			size: 1.35d
+			size: 1.4d
 			tasks: [
 				{
 					type: "item"
@@ -298,7 +298,7 @@
 			x: 15.0d
 			y: 0.0d
 			shape: "square"
-			size: 1.0d
+			size: 1.15d
 			tasks: [
 				{
 					type: "item"
@@ -330,7 +330,7 @@
 			x: 17.5d
 			y: 0.0d
 			shape: "square"
-			size: 1.0d
+			size: 1.15d
 			tasks: [
 				{
 					type: "item"
@@ -432,7 +432,7 @@
 			x: 25.0d
 			y: 0.0d
 			shape: "square"
-			size: 1.0d
+			size: 1.15d
 			tasks: [
 				{
 					type: "item"
@@ -496,7 +496,7 @@
 			x: 30.0d
 			y: 0.0d
 			shape: "octagon"
-			size: 1.0d
+			size: 1.5d
 			tasks: [
 				{
 					type: "item"
@@ -950,7 +950,7 @@
 			x: 25.0d
 			y: -5.0d
 			shape: "pentagon"
-			size: 1.0d
+			size: 1.2d
 			tasks: [
 				{
 					type: "item"
@@ -1384,7 +1384,7 @@
 			x: 27.5d
 			y: 5.0d
 			shape: "pentagon"
-			size: 1.0d
+			size: 1.25d
 			tasks: [
 				{
 					type: "item"

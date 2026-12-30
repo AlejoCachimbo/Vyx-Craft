@@ -18,8 +18,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "6CFA4561BEDA4CE8"
-			linked_quest: "5281D747FAE9F2ED"
+			id: "5BB6CC1FD2570F45"
+			linked_quest: "51F559672407C7CA"
 			x: 0.0d
 			y: 12.5d
 			shape: "hexagon"
@@ -27,8 +27,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "292CAD886E248E20"
-			linked_quest: "1F9F5F4999A6228E"
+			id: "6CFA4561BEDA4CE8"
+			linked_quest: "5281D747FAE9F2ED"
 			x: 2.5d
 			y: 12.5d
 			shape: "hexagon"
@@ -36,9 +36,18 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "2D0BBDB9895965AC"
-			linked_quest: "33376FC64D560177"
+			id: "42665FD6B1609B59"
+			linked_quest: "7BF321EAEAB4369E"
 			x: 5.0d
+			y: 12.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "23EFBBA4D1468CB7"
+			linked_quest: "716758D36A604862"
+			x: 7.5d
 			y: 12.5d
 			shape: "hexagon"
 			size: 1.3d
@@ -47,7 +56,34 @@
 		{
 			id: "78D383A191A68F0B"
 			linked_quest: "3F9D82B68D9C1A45"
-			x: 7.5d
+			x: 10.0d
+			y: 12.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2D0BBDB9895965AC"
+			linked_quest: "33376FC64D560177"
+			x: 12.5d
+			y: 12.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "428CA4345531EE8E"
+			linked_quest: "122801CA8839D92B"
+			x: 15.0d
+			y: 12.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "69C080B0F65BE113"
+			linked_quest: "67218A0E542C7D17"
+			x: 17.5d
 			y: 12.5d
 			shape: "hexagon"
 			size: 1.3d
@@ -56,8 +92,8 @@
 		{
 			id: "2D64318DFAA182BB"
 			linked_quest: "36159BF5FAF4BD6A"
-			x: 10.0d
-			y: 12.5d
+			x: 0.0d
+			y: 15.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true

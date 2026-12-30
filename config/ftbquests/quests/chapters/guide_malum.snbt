@@ -6,7 +6,7 @@
 	autofocus_id: "26848BF2E0686D21"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 56
+	order_index: 82
 	quest_links: [
 		{
 			id: "39891EB916A24A79"
@@ -36,8 +36,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "25A8800EB3134B2C"
-			linked_quest: "5281D747FAE9F2ED"
+			id: "59522F0AED70664A"
+			linked_quest: "43BF0DA005FD3AB5"
 			x: 5.0d
 			y: 3.0d
 			shape: "hexagon"
@@ -45,9 +45,36 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "10F30299CF635B4D"
-			linked_quest: "33376FC64D560177"
+			id: "25A8800EB3134B2C"
+			linked_quest: "5281D747FAE9F2ED"
 			x: 7.5d
+			y: 3.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "401D39AA52EDC11E"
+			linked_quest: "7D8EB4766C34942C"
+			x: 10.0d
+			y: 3.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "248259269FAD22EB"
+			linked_quest: "7CCDA17B602B44DB"
+			x: 12.5d
+			y: 3.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "4C807424E8F5ED06"
+			linked_quest: "50F1A1E8FD9ABAA3"
+			x: 15.0d
 			y: 3.0d
 			shape: "hexagon"
 			size: 1.3d
@@ -56,7 +83,7 @@
 		{
 			id: "41085267DBABB353"
 			linked_quest: "3F9D82B68D9C1A45"
-			x: 10.0d
+			x: 17.5d
 			y: 3.0d
 			shape: "hexagon"
 			size: 1.3d
@@ -65,8 +92,8 @@
 		{
 			id: "60146143FCCE79AE"
 			linked_quest: "1D38BE73B57A8374"
-			x: 12.5d
-			y: 3.0d
+			x: 0.0d
+			y: 5.5d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -74,8 +101,8 @@
 		{
 			id: "3E9E1ED526FFE946"
 			linked_quest: "1504ECC47182EC53"
-			x: 15.0d
-			y: 3.0d
+			x: 2.5d
+			y: 5.5d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -83,8 +110,17 @@
 		{
 			id: "2B605CCE3E8774E7"
 			linked_quest: "257AB164D8AAF98E"
-			x: 17.5d
-			y: 3.0d
+			x: 5.0d
+			y: 5.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "10F30299CF635B4D"
+			linked_quest: "33376FC64D560177"
+			x: 7.5d
+			y: 5.5d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -97,7 +133,7 @@
 			x: 0.0d
 			y: 0.0d
 			shape: "gear"
-			size: 1.0d
+			size: 1.3d
 			tasks: [
 				{
 					type: "item"
@@ -479,7 +515,7 @@
 			x: 27.5d
 			y: 0.0d
 			shape: "octagon"
-			size: 1.0d
+			size: 1.3d
 			tasks: [
 				{
 					type: "item"
@@ -791,7 +827,7 @@
 			x: 27.5d
 			y: -2.5d
 			shape: "octagon"
-			size: 1.0d
+			size: 1.2d
 			tasks: [
 				{
 					type: "item"

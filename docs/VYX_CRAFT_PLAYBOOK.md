@@ -1,6 +1,6 @@
 # Vyx-Craft Master Playbook & Player Guide
 
-**Minecraft `1.21.1` · NeoForge `21.1.269` · 418 Mods · One shared questbook · 2,725 quests · 81 tabs · 10 groups · 5 Main Paths · 30 Specializations · 24 Advanced Specializations · 147 Scaled Bosses · 15 Ascendants**
+**Minecraft `1.21.1` · NeoForge `21.1.269` · 418 Mods · One shared questbook · 5 Main Paths · 30 Specializations · 50 Triple-Combined Apex Specializations (6 folders) · 147 Scaled Bosses · 15 Ascendants**
 
 **How to win** — Check **Welcome to Vyx-Craft** in FTB Quests. Complete the [15 Main Story Boss contracts across Tiers 1–5](PROGRESSION.md#main-story-bosses) and finish the space campaign by defeating **The Chaos Guardian** in the End and recovering a Chaos Shard. Claim **Champions of Vyx-Craft** just below Welcome. You can keep playing after winning.
 
@@ -139,7 +139,7 @@ Your hit marks the target with its element for 6 seconds. A hit of another eleme
 | Overload | Tech + any other | Short stun, charges your energy items |
 | Overcharge | Arcane + any other | Restores Iron's and Ars mana and Thaumaturge vis |
 
-Every damage mod takes part, from Iron's Spells and Goety to Astral Sorcery, Immersive Engineering and Create Big Cannons. Each Crest also favors one element: reactions with it deal `15%` more damage, even when your partner has the Crest.
+Every damage mod takes part, from Iron's Spells and Goety to Astral Sorcery, Immersive Engineering and Create Big Cannons. Each Specialization Emblem / Apex Crest also favors one element, and **Path Harmony** boosts Resonance by **`+10%`** (1–2 matching parents) or **`+20%` & `-1s` cooldown** (3/3 Pure Mastery).
 
 ### Boss Echoes & Dimensional Surges
 - **Boss Echoes:** a boss kill also feeds the mods each participant uses, such as energy items, mana, Neo Vitae blood, Goety soul energy, PneumaticCraft air, Relics experience, and food for your MineColonies citizens. Vampires are fed by the kill.
@@ -163,8 +163,8 @@ In Tier 4 and 5 dimensions L2Hostility levels already make mobs much tougher, so
 ### Boss Roster & Elden Remembrance Recipes
 | Tier | Bosses & Where to Find Them | Key Trophy / Tag | Prestige Remembrance Unlock (`vyx_remembrances.js`) |
 |---|---|---|---|
-| **T1** | **Ferrous Wroughtnaut** (Underground), **Umvuthi** (Savanna), **Bronze Automaton** *(Mobs of Mythology)*, **Void Blossom** *(BOMD Caves)*, **Yeti & Pirate Captain** *(Bosses' Rise)*, **Naga / Twilight Lich / Minoshroom**, **Aether Slider**, **Starlight Gatekeeper**, **Cloud Golem / Skeletosaurus / Dune Sentinel** | `#vyx:boss_t1` | Wrought Helmet → `4× Sigils`; Automaton Head → `3× Precision Mechanisms`; Void Thorn → `4× Source Gem Blocks`; Yeti Ice → `4× Crimson Steel`; Lich Trophy → `1× Warp Stone` |
-| **T2** | **Frostmaw & Sculptor** *(Mowzie's)*, **Captain Cornelia** *(Aquamirae)*, **Night Lich** *(BOMD Cold Towers)*, **Corrupted Champion / Lich** *(The Graveyard)*, **Sandworm & Kraken** *(Bosses' Rise)*, **Lord Pumpkinhead & Krampus** *(Born in Chaos)*, **Hydra / Ur-Ghast / Alpha Yeti / Snow Queen**, **Valkyrie Queen & Sun Spirit**, **Eye of the Storm** *(Deep Aether Brass Dungeon)*, **Netherite Monstrosity**, **Legendary Monsters T2** | `#vyx:boss_t2` | Frostmaw Crystal → `8× Relic XP`; Cornelia Amethyst → `2× Apothic Seashelves`; Graveyard Corruption → `4× Soul-Stained Steel`; Ancient Anima → `4× Legendary Ink`; Hydra Trophy → `4× Powah Ender Cores`; Victory Medal / Medal of Honor → `2–3× Upgrade Orbs` |
+| **T1** | **Ferrous Wroughtnaut** (Underground), **Umvuthi** (Savanna), **Bronze Automaton** *(Mobs of Mythology)*, **Void Blossom** *(BOMD Caves)*, **Yeti & Pirate Captain** *(Bosses' Rise)*, **Naga / Twilight Lich / Minoshroom / Ur-Ghast**, **Aether Slider**, **Starlight Gatekeeper**, **Cloud Golem / Skeletosaurus / Dune Sentinel** | `#vyx:boss_t1` | Wrought Helmet → `4× Sigils`; Automaton Head → `3× Precision Mechanisms`; Void Thorn → `4× Source Gem Blocks`; Yeti Ice → `4× Crimson Steel`; Lich Trophy → `1× Warp Stone` |
+| **T2** | **Frostmaw & Sculptor** *(Mowzie's)*, **Captain Cornelia** *(Aquamirae)*, **Night Lich** *(BOMD Cold Towers)*, **Corrupted Champion / Lich** *(The Graveyard)*, **Sandworm & Kraken** *(Bosses' Rise)*, **Lord Pumpkinhead & Krampus** *(Born in Chaos)*, **Hydra / Alpha Yeti / Snow Queen**, **Valkyrie Queen & Sun Spirit**, **Eye of the Storm** *(Deep Aether Brass Dungeon)*, **Netherite Monstrosity**, **Legendary Monsters T2** | `#vyx:boss_t2` | Frostmaw Crystal → `8× Relic XP`; Cornelia Amethyst → `2× Apothic Seashelves`; Graveyard Corruption → `4× Soul-Stained Steel`; Ancient Anima → `4× Legendary Ink`; Hydra Trophy → `4× Powah Ender Cores`; Victory Medal / Medal of Honor → `2–3× Upgrade Orbs` |
 | **T3** | **Wither: Reincarnated** *(Overhauled multi-phase Wither)*, **Ice & Fire Fire/Ice/Lightning Dragons**, **Nether Gauntlet** *(BOMD)*, **Underworld Knight & Infernal Dragon** *(Bosses' Rise)*, **Dark Doppelganger**, **Forgotten Guardian** *(Undergarden)*, **Starlight Golem / Lunar Monstrosity / Permafrost**, **Ancient Remnant / Maledictus / The Leviathan / Scylla** *(Cataclysm)*, **Withered Abomination / Lava Eater / Shulker Mimic**, **Goety Apostle**, **DivineRPG Eden/Wildwood/Arcana** | `#vyx:boss_t3` | Fire and ice hearts make `3× Fluxite` and `3× Legendary Ink`; lightning heart + Aethersent + energized steel makes `3× Niotic Crystals`; Infernal Dragon Skull → `3× Fire Dragonsteel`; Shadow Orb + reinforced echo shard → `2× Eldritch Manuscripts`; Corrupted Soul + Withered Horn + Froststeel → `2× Runic Tablets`; Goety Forbidden Fragment → `4× Marid Essence`; DivineRPG Eden Heart → `1× Astral Celestial Crystal` |
 | **T4** | **The Warden** *(Ancient Cities / Otherside)*, **Ender Dragon** *(YUNG's End Island)*, **Obsidilith** *(BOMD End Pillars)*, **The Harbinger** *(Cataclysm Ancient Factory)*, **Goety Ender Keeper**, **DivineRPG Twilight/Mortum** | `#vyx:boss_t4` | Warden Carapace + Soul Crystal → `2× Echoing Sculkshelves`; Witherite + Void Core + `#vyx:realm_t5` → `2× Wyvern Cores`; Goety Void Echo → `3× Ender IO Octadic Capacitors`; DivineRPG Mortum Heart → `6× Draconium Ingots` |
 | **T5** | **Ignis** *(Nether Burning Arena)*, **Ender Guardian** *(End Ruined Citadel)*, **Chaos Guardian** *(End Chaos Island, 10,000 blocks)* | `vyx:tier_5_catalyst` / `draconicevolution:chaos_shard` | Ignitium Ingot + Desh → `2× Godforged Pearls`; Chaos Shard → Ultimate Pack Finale |
@@ -173,7 +173,7 @@ In Tier 4 and 5 dimensions L2Hostility levels already make mobs much tougher, so
 
 ## 5. Intertwined Crafting & Synergy Accelerators
 
-Vyx-Craft balances **crunchy cross-mod recipes** ([`vyx_intertwined_recipes.js`](../kubejs/server_scripts/vyx_intertwined_recipes.js)) with **non-locking domain tags** (`#vyx:tech_t1`–`#vyx:tech_t4`, `#vyx:wizardry_t1`–`#vyx:wizardry_t4`, `#vyx:dark_t1`–`#vyx:dark_t4`, `#vyx:bruiser_t1`–`#vyx:bruiser_t4`, `#vyx:colony_t1`–`#vyx:colony_t2`), **12 Keystones** ([`vyx_new_integrations.js`](../kubejs/server_scripts/vyx_new_integrations.js)), and **2×–8× Synergy Accelerators** ([`vyx_synergies.js`](../kubejs/server_scripts/vyx_synergies.js)):
+Vyx-Craft balances **crunchy cross-mod recipes** ([`vyx_intertwined_recipes.js`](../kubejs/server_scripts/vyx_intertwined_recipes.js)) with **non-locking domain tags** (`#vyx:tech_t1`–`#vyx:tech_t4`, `#vyx:wizardry_t1`–`#vyx:wizardry_t4`, `#vyx:dark_t1`–`#vyx:dark_t4`, `#vyx:bruiser_t1`–`#vyx:bruiser_t4`, `#vyx:colony_t1`–`#vyx:colony_t2`), **12 Keystones** ([`vyx_new_integrations.js`](../kubejs/server_scripts/vyx_new_integrations.js)), **64 Apex Synergy Recipes** ([`vyx_apex_recipes.js`](../kubejs/server_scripts/vyx_apex_recipes.js)), and **2×–8× Synergy Accelerators** ([`vyx_synergies.js`](../kubejs/server_scripts/vyx_synergies.js)):
 
 - **Tech Intertwining:**
   - `oritech:machine_core_2` unites **Create Brass Casing + Powah Dielectric Casing + `#vyx:boss_t1`** *(2× yield via synergy)*.
@@ -245,16 +245,22 @@ Every melee weapon in the pack (including **Simply Swords**, **Simply Swords: Ca
 
 **Campaign Map** holds the story. Start at **Welcome to Vyx-Craft**. Follow the story to the right or use the shortcuts to open your hunts and paths. The links on every page jump to related pages and share the same progress.
 
-Check **The hunt board** before fighting the Warden or Ender Dragon so those kills count. Hold quest items such as the Skor Gauntlet, Brass Dungeon Key and Gauntlet of Guard before using them. Alongside the 15 Main Story Bosses, the board offers **27 Optional Bosses**, including The Ender Keeper and Lady Luna. Pursue them for specific endgame unlocks and Specializations. Clear all 42 contracts for **Master Hunter**, the optional 100% Hunt Board badge.
+Check **The hunt board** before fighting the Warden or Ender Dragon so those kills count. Hold quest items such as the Skor Gauntlet, Brass Dungeon Key and Gauntlet of Guard before using them. Alongside the 15 Main Story Bosses, the board offers **27 Optional Bosses**, including The Ender Keeper and Lady Luna — they are also featured as trials inside the **50 Apex Specialization** trees. Clear all 42 contracts for **Master Hunter**, the optional 100% Hunt Board badge.
 
-The book has four layers. The full list with every bonus is in **[Paths](PATHS.md)**.
+The book has four layers. The full auto-generated list with every bonus is in **[Paths](PATHS.md)**.
 
 | Layer | What the pages hold |
 |---|---|
-| **5 Main Paths** | Engineer, Archmage, Occultist, Warrior and Voyager each have a single quest tree with six connected Specialization branches. |
-| **30 Specializations** | Follow a branch on its Main Path tree to learn how its mods work together and earn its Emblem. |
-| **24 Advanced Specializations** | Combine two Specializations across Main Paths. Network Architect + Source Weaver leads to Technomancer. Craft the Crest from both branches’ materials and right-click to attune it. Only one Crest can be active. |
+| **5 Main Paths** | **Engineer**, **Archmage**, **Occultist**, **Warrior**, and **The Primordial** each have a single quest tree with six connected Specialization branches (travel is baked into the 5 paths; **MineColonies** is optional on the Campaign Map and **Farmer's Delight + Campfire Feasts** are baseline). |
+| **30 Specializations** | Follow a branch on its Main Path tree to its highlighted **Tier-3 Gateway Milestone** and earn its Emblem (`vyx:emblem_<slug>`). |
+| **50 Triple-Combined Apex Specializations** | Organized into **6 sidebar folders**: `Apex • Pure Path Masters` (10), `Apex • Magitech & Industry` (8), `Apex • War, Steel & Ordnance` (8), `Apex • Blood, Soul & Dark Arts` (8), `Apex • Beasts, Wilds & Primal` (8), and `Apex • Arcana, Realms & Relics` (8). Exact **5 per Specialization** (1 Pure + 4 Cross-Path) with **0 pair overlap**. Each requires **all 3 parent Tier-3 Gateways** (3-player **FTB Teams** can split one Gateway each to unlock it together!). |
 | **Mod pages** | One detailed page per big mod, from its first item to its endgame. Links under the page show which paths use it. |
+
+**2-Slot Active Buff System, Paragon Ascension & Path Harmony:**
+- **Slot 1:** Equip 1 Main Path Emblem (`vyx:emblem_<main>`). Completing **both Pure Path Masters** of that path upgrades it to a **Paragon Emblem** (`vyx:paragon_<main>`).
+- **Slot 2:** Equip 1 Specialization Emblem (`vyx:emblem_<spec>`) **or** 1 Apex Crest (`vyx:crest_<apex>`).
+- **Path Harmony:** Matching Slot 2's parents to Slot 1 grants **`+10%` Resonance** (1–2 matching parents) or **`+20%` Resonance & `-1s` cooldown** (3/3 Pure Mastery).
+- **Commands & Clearing:** Run **`/vyx buffs`** to inspect your active slots and Harmony bonus; **Shift+Right-Click** to clear a slot.
 
 **Crossroads** holds the 12 keystones and the shared projects. A keystone is crafted from a pairing of mods and late recipes of those mods need it. If you skip one of the mods, craft the keystone from Tier 4 boss materials instead: four catalysts, a Tier 4 trophy, a Nether Star and one vanilla item. This route costs more.
 

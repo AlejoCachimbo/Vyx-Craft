@@ -6,7 +6,7 @@
 	autofocus_id: "796658C75FB94085"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 70
+	order_index: 96
 	quest_links: [
 		{
 			id: "1FDD8939D278FD9D"
@@ -36,9 +36,36 @@
 			hide_dependency_lines: true
 		}
 		{
+			id: "3BBA0297FF661904"
+			linked_quest: "41F240C8DF3856C4"
+			x: 0.0d
+			y: 10.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "173DD64BD53CDAD6"
+			linked_quest: "647D08E94B78661B"
+			x: 2.5d
+			y: 10.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "6380A3D821239A18"
+			linked_quest: "736749CF1F00C74F"
+			x: 5.0d
+			y: 10.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
 			id: "5F14AB54A5698595"
 			linked_quest: "1F9F5F4999A6228E"
-			x: 0.0d
+			x: 7.5d
 			y: 10.5d
 			shape: "hexagon"
 			size: 1.3d
@@ -47,7 +74,7 @@
 		{
 			id: "21D959D8AB0DFE7F"
 			linked_quest: "36159BF5FAF4BD6A"
-			x: 2.5d
+			x: 10.0d
 			y: 10.5d
 			shape: "hexagon"
 			size: 1.3d
@@ -181,7 +208,7 @@
 			x: 7.5d
 			y: 0.0d
 			shape: "octagon"
-			size: 1.0d
+			size: 1.2d
 			tasks: [
 				{
 					type: "kill"
@@ -379,7 +406,7 @@
 			x: 22.5d
 			y: 0.0d
 			shape: "hexagon"
-			size: 1.2d
+			size: 1.3d
 			tasks: [
 				{
 					type: "item"
@@ -417,7 +444,7 @@
 			x: 25.0d
 			y: 0.0d
 			shape: "pentagon"
-			size: 1.0d
+			size: 1.2d
 			tasks: [ { type: "checkmark", id: "53310730E53B17CF" } ]
 			rewards: [
 				{ type: "xp", xp: 500, id: "438A75706F719189" }
@@ -518,7 +545,7 @@
 			x: 5.0d
 			y: -2.5d
 			shape: "octagon"
-			size: 1.0d
+			size: 1.2d
 			tasks: [
 				{
 					type: "kill"
@@ -984,7 +1011,7 @@
 			x: 22.5d
 			y: -5.0d
 			shape: "octagon"
-			size: 1.0d
+			size: 1.2d
 			tasks: [
 				{
 					type: "kill"
@@ -1342,7 +1369,7 @@
 			x: 24.0d
 			y: 7.5d
 			shape: "octagon"
-			size: 1.0d
+			size: 1.3d
 			tasks: [
 				{
 					type: "kill"

@@ -47,6 +47,7 @@ CLIENT_ONLY_PREFIXES = (
     "config/defaultoptions/",
     "config/sound_physics_remastered/",
     "config/simplytooltips/",
+    "config/subtle_effects/",
 )
 CLIENT_ONLY_FILES = {
     "vyx-auto-update.ps1",
@@ -63,6 +64,7 @@ CLIENT_ONLY_FILES = {
     "config/legendarytooltips.toml",
     "config/equipmentcompare.toml",
     "config/defaultoptions-common.toml",
+    "config/sodiumdynamiclights-client.toml",
 }
 
 

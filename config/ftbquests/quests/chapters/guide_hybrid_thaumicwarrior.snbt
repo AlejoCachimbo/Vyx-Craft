@@ -1,27 +1,45 @@
 {
 	id: "3572E68C6BC59D65"
 	filename: "guide_hybrid_thaumicwarrior"
-	group: "6B84502A8B330516"
+	group: "7F6E21F4ABA83194"
 	icon: { id: "vyx:crest_thaumicwarrior" }
 	autofocus_id: "17E9C0E9EA682562"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 15
+	order_index: 30
 	quest_links: [
 		{
 			id: "2334C44A0CEE493F"
 			linked_quest: "27A888C397DF9193"
-			x: -3.0d
+			x: -5.0d
 			y: 0.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
 		}
 		{
-			id: "1EB91E005B67002D"
-			linked_quest: "611596B9EF6F5BBC"
-			x: 2.5d
-			y: -5.0d
+			id: "2AAA1ADDE932257F"
+			linked_quest: "401A6F2EB56CF54F"
+			x: -2.5d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "757AD9A601EF7777"
+			linked_quest: "2AC21B1A82779FD8"
+			x: -2.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "3EB7F9C575A5EFC6"
+			linked_quest: "1A72FB9CD46C5A57"
+			x: -2.5d
+			y: 2.5d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -29,35 +47,8 @@
 		{
 			id: "7B7DB43BC197A4D4"
 			linked_quest: "12996B4D346FEEC3"
-			x: 5.0d
-			y: -5.0d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "774DF4BA666A0579"
-			linked_quest: "6F2B14F2E4CCEE1D"
-			x: 7.5d
-			y: -5.0d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "5CFDFB00305E5511"
-			linked_quest: "7FC9D1C20C03B06B"
-			x: 10.5d
-			y: -5.0d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "7F377058A2FA39AA"
-			linked_quest: "5DFAED126FE382A5"
 			x: 2.5d
-			y: 5.0d
+			y: -5.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -65,26 +56,17 @@
 		{
 			id: "20371C89771D12FD"
 			linked_quest: "1F580C2320966BCF"
+			x: 2.5d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "774DF4BA666A0579"
+			linked_quest: "6F2B14F2E4CCEE1D"
 			x: 5.0d
-			y: 5.0d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "48F4DA189014A6B9"
-			linked_quest: "36917625F891BE48"
-			x: 7.5d
-			y: 5.0d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "49B75960A54AE9C1"
-			linked_quest: "51737374F936F86E"
-			x: 10.5d
-			y: 5.0d
+			y: -5.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -100,7 +82,7 @@
 			size: 1.35d
 			tasks: [ { type: "checkmark", id: "5C02C047086E551C" } ]
 			rewards: [
-				{ type: "xp", xp: 30, id: "192017822942F65C" }
+				{ type: "xp", xp: 40, id: "192017822942F65C" }
 				{
 					type: "item"
 					item: { id: "thaumaturge:salis_mundus", count: 1 }
@@ -109,460 +91,226 @@
 				}
 				{
 					type: "item"
-					item: { id: "silentgear:blueprint_paper", count: 1 }
-					count: 8
+					item: { id: "irons_spellbooks:arcane_ingot", count: 1 }
+					count: 2
 					id: "7A144F40CF80E8BD"
 				}
 			]
-			dependencies: [ "27A888C397DF9193" ]
+			dependencies: [ "401A6F2EB56CF54F", "2AC21B1A82779FD8", "1A72FB9CD46C5A57" ]
 		}
 		{
-			id: "4A1A7AE6EE18A4B6"
-			icon: { id: "thaumaturge:plate_thaumium" }
-			x: 2.5d
-			y: -2.5d
-			shape: "square"
-			size: 1.0d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "thaumaturge:plate_thaumium", count: 1 }
-					count: 4
-					id: "23D221274A807EBB"
-				}
-				{
-					type: "item"
-					item: { id: "thaumaturge:wand_cap_thaumium", count: 1 }
-					count: 1
-					id: "1C2A0F13B970D6A0"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 115, id: "5F1AE03FE83FFF41" }
-				{
-					type: "item"
-					item: { id: "thaumaturge:ingot_thaumium", count: 1 }
-					count: 4
-					id: "631484AA0FB0DBB7"
-				}
-				{
-					type: "item"
-					item: { id: "thaumaturge:nitor_yellow", count: 1 }
-					count: 2
-					id: "24A8745E9E0275A5"
-				}
-			]
-			dependencies: [ "17E9C0E9EA682562" ]
-		}
-		{
-			id: "15D28CCCE6E2EB89"
-			icon: { id: "thaumaturge:focal_manipulator" }
-			x: 5.0d
-			y: -2.5d
-			shape: "square"
-			size: 1.0d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "thaumaturge:focal_manipulator", count: 1 }
-					count: 1
-					id: "1F9AE5BC85B5FAD7"
-				}
-				{
-					type: "item"
-					item: { id: "thaumaturge:focus_1", count: 1 }
-					count: 1
-					id: "6E55953704939544"
-				}
-				{
-					type: "item"
-					item: { id: "thaumaturge:vis_resonator", count: 1 }
-					count: 1
-					id: "119C7EC0A157650E"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 165, id: "21E1F2160E482032" }
-				{
-					type: "item"
-					item: { id: "thaumaturge:wand_rod_greatwood", count: 1 }
-					count: 1
-					id: "7F458DBCBA1AEC88"
-				}
-				{
-					type: "item"
-					item: { id: "thaumaturge:alumentum", count: 1 }
-					count: 4
-					id: "1EF8921065363656"
-				}
-			]
-			dependencies: [ "4A1A7AE6EE18A4B6" ]
-		}
-		{
-			id: "2C42348602D039F3"
-			icon: { id: "silentgear:katana_blueprint" }
-			x: 2.5d
-			y: 2.5d
-			shape: "square"
-			size: 1.0d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "silentgear:katana_blueprint", count: 1 }
-					count: 1
-					id: "2F5ACA0C79CEE406"
-				}
-				{
-					type: "item"
-					item: { id: "silentgear:crimson_steel_ingot", count: 1 }
-					count: 4
-					id: "3E419C07F89254BD"
-				}
-				{
-					type: "item"
-					item: { id: "silentgear:blazing_dust", count: 1 }
-					count: 4
-					id: "4F96C85FA7370BF0"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 120, id: "1965E33D8C3C83EE" }
-				{
-					type: "item"
-					item: { id: "silentgear:glowing_dust", count: 1 }
-					count: 8
-					id: "2C276BBDA66E33D4"
-				}
-				{
-					type: "item"
-					item: { id: "silentgear:crimson_repair_kit", count: 1 }
-					count: 1
-					id: "265E0AB1B4051647"
-				}
-			]
-			dependencies: [ "17E9C0E9EA682562" ]
-		}
-		{
-			id: "54283D25AE05912F"
-			icon: { id: "apotheosis:reforging_table" }
-			x: 5.0d
-			y: 2.5d
-			shape: "square"
-			size: 1.0d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "apotheosis:reforging_table", count: 1 }
-					count: 1
-					id: "761A60A8FE38D984"
-				}
-				{
-					type: "item"
-					item: { id: "apotheosis:sigil_of_socketing", count: 1 }
-					count: 2
-					id: "65B8ED1BF542B948"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 170, id: "1A36C314705DABA6" }
-				{
-					type: "item"
-					item: { id: "apotheosis:gem_dust", count: 1 }
-					count: 8
-					id: "7393326613E0C2CC"
-				}
-				{
-					type: "item"
-					item: { id: "minecraft:amethyst_shard", count: 1 }
-					count: 8
-					id: "7BDA9F55521689D5"
-				}
-			]
-			dependencies: [ "2C42348602D039F3" ]
-		}
-		{
-			id: "7A7A7ACC6819D008"
+			id: "3B89B26F1EA74744"
 			icon: { id: "thaumaturge:fortress_chest" }
-			x: 7.5d
-			y: -2.0d
-			shape: "hexagon"
-			size: 1.2d
+			x: 2.5d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
 			tasks: [
 				{
 					type: "item"
 					item: { id: "thaumaturge:fortress_chest", count: 1 }
 					count: 1
-					id: "6BD68F500AC4235C"
+					id: "124E6E93F9C3EEA6"
 				}
 				{
 					type: "item"
-					item: { id: "irons_spellbooks:arcane_rune", count: 1 }
-					count: 2
-					id: "1428712340309195"
-				}
-				{
-					type: "item"
-					item: { id: "irons_spellbooks:mana_upgrade_orb", count: 1 }
-					count: 1
-					id: "1661594F6C10D2F8"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 235, id: "2CC2F0C4A4B13B60" }
-				{
-					type: "item"
-					item: { id: "thaumaturge:fortress_helm", count: 1 }
-					count: 1
-					id: "31B51C25056658AB"
-				}
-				{
-					type: "item"
-					item: { id: "irons_spellbooks:blank_rune", count: 1 }
+					item: { id: "thaumaturge:plate_thaumium", count: 1 }
 					count: 4
-					id: "715A0EA30D47B8E0"
-				}
-			]
-			dependencies: [ "4A1A7AE6EE18A4B6", "54283D25AE05912F" ]
-		}
-		{
-			id: "141C9E21D83421AE"
-			icon: { id: "irons_spellbooks:mana_ring" }
-			x: 7.5d
-			y: 2.0d
-			shape: "diamond"
-			size: 1.0d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "irons_spellbooks:mana_ring", count: 1 }
-					count: 1
-					id: "4C40FD531E5283C3"
+					id: "199EAF993D36A06B"
 				}
 				{
 					type: "item"
-					item: { id: "thaumaturge:focus_pouch", count: 1 }
-					count: 1
-					id: "3C04ACD49B9A7236"
-				}
-				{
-					type: "item"
-					item: { id: "simplyswords:runic_longsword", count: 1 }
-					count: 1
-					id: "68141D2D185BC275"
+					item: { id: "silentgear:crimson_steel_ingot", count: 1 }
+					count: 2
+					id: "1CCF88EC2C62D3B3"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 245, id: "2AF874C95C2CF7BA" }
+				{ type: "xp", xp: 185, id: "75D30844E944AD3C" }
 				{
 					type: "item"
-					item: { id: "irons_spellbooks:rare_ink", count: 1 }
-					count: 2
-					id: "2C06A508C3611C13"
+					item: { id: "thaumaturge:amulet_vis_crafted", count: 1 }
+					count: 1
+					id: "77710F774FBC83D8"
 				}
 				{
 					type: "item"
-					item: { id: "thaumaturge:focus_2", count: 1 }
-					count: 1
-					id: "1598E0FED7F8CD95"
+					item: { id: "silentgear:glowing_dust", count: 1 }
+					count: 8
+					id: "22AF8AD0533609BB"
 				}
 			]
-			dependencies: [ "15D28CCCE6E2EB89", "2C42348602D039F3" ]
+			dependencies: [ "17E9C0E9EA682562" ]
 		}
 		{
-			id: "40FE2143CB817101"
-			icon: { id: "thaumaturge:amulet_vis_crafted" }
-			x: 10.5d
-			y: -2.0d
+			id: "1347D01B9F3E17EE"
+			icon: { id: "simplyswords:runic_longsword" }
+			x: 2.5d
+			y: 0.0d
 			shape: "square"
 			size: 1.0d
 			tasks: [
 				{
 					type: "item"
-					item: { id: "thaumaturge:amulet_vis_crafted", count: 1 }
+					item: { id: "simplyswords:runic_longsword", count: 1 }
 					count: 1
-					id: "5EC79BDD8236B760"
+					id: "2F31A964217AFAA3"
 				}
 				{
 					type: "item"
-					item: { id: "spartan_weaponry_unofficial:netherite_longsword", count: 1 }
+					item: { id: "irons_spellbooks:mana_ring", count: 1 }
 					count: 1
-					id: "3CFB37AEF0B92C00"
+					id: "1CBF432A05F2260B"
 				}
 				{
 					type: "item"
-					item: { id: "occultism:spirit_attuned_gem", count: 1 }
+					item: { id: "apotheosis:sigil_of_socketing", count: 1 }
 					count: 2
-					id: "7D1E07394D9E1B48"
+					id: "17F5EB4A0D88BEBD"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 290, id: "6B82E58AFFEFB982" }
+				{ type: "xp", xp: 190, id: "49E3EEF4F61F3176" }
 				{
 					type: "item"
-					item: { id: "thaumaturge:thaumium_shield", count: 1 }
-					count: 1
-					id: "7665C4D675D9AB87"
+					item: { id: "irons_spellbooks:arcane_rune", count: 1 }
+					count: 2
+					id: "141102BA91C44B84"
 				}
 				{
 					type: "item"
-					item: { id: "occultism:spirit_attuned_crystal", count: 1 }
-					count: 2
-					id: "48B0A4F5C822CA24"
+					item: { id: "apotheosis:gem_dust", count: 1 }
+					count: 8
+					id: "39315A8C581784E6"
 				}
 			]
-			dependencies: [ "7A7A7ACC6819D008", "141C9E21D83421AE" ]
+			dependencies: [ "17E9C0E9EA682562" ]
 		}
 		{
-			id: "5C066AD949525449"
+			id: "61E666385E3EE998"
 			icon: { id: "thaumaturge:plate_void" }
-			x: 10.5d
-			y: 2.0d
-			shape: "hexagon"
-			size: 1.2d
+			x: 2.5d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
 			tasks: [
 				{
 					type: "item"
 					item: { id: "thaumaturge:plate_void", count: 1 }
 					count: 3
-					id: "3055F0DEEBAB0FAF"
+					id: "5D1723BA5DBEAC85"
 				}
 				{
 					type: "item"
-					item: { id: "silentgear:tyrian_steel_ingot", count: 1 }
-					count: 2
-					id: "3117033F9DE5010D"
-				}
-				{
-					type: "item"
-					item: { id: "apotheosis:sigil_of_enhancement", count: 1 }
+					item: { id: "thaumaturge:focal_manipulator", count: 1 }
 					count: 1
-					id: "7F1D05A5DDA407F0"
+					id: "5C5668F6DF56EEB8"
+				}
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:mana_upgrade_orb", count: 1 }
+					count: 1
+					id: "31BB1F26BD8F3AD3"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 340, id: "1B952444FC63A4FA" }
-				{
-					type: "item"
-					item: { id: "thaumaturge:wand_cap_void", count: 1 }
-					count: 1
-					id: "6C2F819888609AB0"
-				}
-				{
-					type: "item"
-					item: { id: "silentgear:azure_repair_kit", count: 1 }
-					count: 1
-					id: "1DF8D5B3A8BA47BB"
-				}
-			]
-			dependencies: [ "7A7A7ACC6819D008", "141C9E21D83421AE" ]
-		}
-		{
-			id: "6E57938AB2F13130"
-			icon: { id: "vyx:crest_thaumicwarrior" }
-			x: 13.5d
-			y: 0.0d
-			shape: "octagon"
-			size: 1.0d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "vyx:crest_thaumicwarrior", count: 1 }
-					count: 1
-					id: "1BCC731BABF000EE"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 550, id: "375CD750697229DE" }
-				{
-					type: "item"
-					item: { id: "thaumaturge:salis_mundus", count: 1 }
-					count: 8
-					id: "4E9C765EB45CFC56"
-				}
-				{
-					type: "item"
-					item: { id: "silentgear:blazing_dust", count: 1 }
-					count: 8
-					id: "177BE19A34012DD3"
-				}
-				{
-					type: "item"
-					item: { id: "irons_spellbooks:arcane_ingot", count: 1 }
-					count: 4
-					id: "218526996713ADD2"
-				}
-				{
-					type: "item"
-					item: { id: "minecraft:experience_bottle", count: 1 }
-					count: 24
-					id: "14D6F19F7DB40D8A"
-				}
-			]
-			dependencies: [ "40FE2143CB817101", "5C066AD949525449" ]
-		}
-		{
-			id: "247FEEF2450FB5DE"
-			icon: { id: "thaumaturge:salis_mundus" }
-			x: 5.0d
-			y: 0.5d
-			shape: "octagon"
-			size: 1.0d
-			tasks: [
-				{
-					type: "kill"
-					entity: "thaumaturge:cultist_leader"
-					value: 1
-					id: "2E35D6ED9AFEC5B5"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 190, id: "7C61709D07824B3D" }
-				{
-					type: "item"
-					item: { id: "thaumaturge:ingot_thaumium", count: 1 }
-					count: 3
-					id: "7CDE9EFA541FDB10"
-				}
-				{
-					type: "item"
-					item: { id: "minecraft:experience_bottle", count: 1 }
-					count: 12
-					id: "2D6C1DBD7A71845C"
-				}
-			]
-			dependencies: [ "7A7A7ACC6819D008" ]
-		}
-		{
-			id: "514B46CF63BF3068"
-			icon: { id: "cataclysm:black_steel_ingot" }
-			x: 13.0d
-			y: 4.5d
-			shape: "octagon"
-			size: 1.0d
-			tasks: [
-				{
-					type: "kill"
-					entity: "cataclysm:maledictus"
-					value: 1
-					id: "77ADB14A6BA9D706"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 340, id: "6DD62CA7A4AA0451" }
+				{ type: "xp", xp: 195, id: "17465E60F3BA7DF2" }
 				{
 					type: "item"
 					item: { id: "thaumaturge:ingot_void", count: 1 }
 					count: 2
-					id: "4F2340071E424DB9"
+					id: "4971D59948119F99"
+				}
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:epic_ink", count: 1 }
+					count: 2
+					id: "215DA7C907E4AFA1"
+				}
+			]
+			dependencies: [ "17E9C0E9EA682562" ]
+		}
+		{
+			id: "2D80CCB0D34C6957"
+			icon: { id: "legendary_monsters:corrupted_soul" }
+			x: 5.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "legendary_monsters:corrupted_soul", count: 1 }
+					count: 1
+					id: "596B590CAF39930B"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 285, id: "5ECCAB4C3F55BF40" }
+				{
+					type: "item"
+					item: { id: "silentgear:tyrian_steel_ingot", count: 1 }
+					count: 2
+					id: "364F1B0F46BD875A"
+				}
+				{
+					type: "item"
+					item: { id: "thaumaturge:salis_mundus", count: 1 }
+					count: 6
+					id: "794EC767C439BCF5"
 				}
 				{
 					type: "item"
 					item: { id: "minecraft:experience_bottle", count: 1 }
 					count: 20
-					id: "2E12D5D3ADC45066"
+					id: "1794C9B92D34599E"
 				}
 			]
-			dependencies: [ "5C066AD949525449" ]
+			dependencies: [ "3B89B26F1EA74744", "1347D01B9F3E17EE", "61E666385E3EE998" ]
+		}
+		{
+			id: "626D07C2D2118D5A"
+			icon: { id: "vyx:crest_thaumicwarrior" }
+			x: 7.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:crest_thaumicwarrior", count: 1 }
+					count: 1
+					id: "452E8F7172DD4039"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 380, id: "393CA155438C7AE0" }
+				{
+					type: "item"
+					item: { id: "thaumaturge:salis_mundus", count: 1 }
+					count: 8
+					id: "305B9BD3F1B2A9CD"
+				}
+				{
+					type: "item"
+					item: { id: "silentgear:tyrian_steel_ingot", count: 1 }
+					count: 2
+					id: "15F62258A46A066A"
+				}
+				{
+					type: "item"
+					item: { id: "irons_spellbooks:arcane_ingot", count: 1 }
+					count: 4
+					id: "48E69B34897D7DA9"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 24
+					id: "7BC70140419C397B"
+				}
+			]
+			dependencies: [ "2D80CCB0D34C6957" ]
 		}
 	]
 }

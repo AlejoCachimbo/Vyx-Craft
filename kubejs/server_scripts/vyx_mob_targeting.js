@@ -3,7 +3,7 @@
 //   1. Mobs can smoothly switch aggro to a different player who attacks them or
 //      moves significantly closer (with a short cooldown to prevent thrashing).
 //   2. Mobs cleanly drop aggro and stop chasing once their targeted player gets
-//      too far away (28 blocks for regular mobs, 56 blocks for bosses).
+//      too far away (38 blocks for regular mobs, 56 blocks for bosses).
 // Never turns passive/neutral mobs hostile — only manages mobs already targeting a player.
 
 var VyxMobClass = Java.loadClass('net.minecraft.world.entity.Mob')
@@ -70,7 +70,7 @@ EntityEvents.afterHurt(function (event) {
     if (!level || level.isClientSide()) return
 
     var isBoss = vyxIsBossMob(entity)
-    var maxSwitchDist = isBoss ? 52.0 : 26.0
+    var maxSwitchDist = isBoss ? 52.0 : 34.0
     var attackerDistSq = entity.distanceToSqr(attacker)
     if (attackerDistSq > maxSwitchDist * maxSwitchDist) return
 
@@ -79,7 +79,7 @@ EntityEvents.afterHurt(function (event) {
     var lastSwitch = pdata.getLong('vyx_retarget_tick')
     var currentInvalid = !vyxIsValidPlayerTarget(current) || current.level !== level
     var currentDistSq = currentInvalid ? 1e12 : entity.distanceToSqr(current)
-    var maxChase = isBoss ? 56.0 : 28.0
+    var maxChase = isBoss ? 56.0 : 38.0
 
     // Prevent rapid back-and-forth thrashing unless current target is gone/too far
     if (!currentInvalid && currentDistSq <= maxChase * maxChase && (now - lastSwitch) < 25) {
@@ -131,9 +131,9 @@ LevelEvents.tick(function (event) {
       if (!target || !target.isPlayer()) continue
 
       var isBoss = vyxIsBossMob(entity)
-      var maxChase = isBoss ? 56.0 : 28.0
+      var maxChase = isBoss ? 56.0 : 38.0
       var maxChaseSq = maxChase * maxChase
-      var retargetMax = isBoss ? 28.0 : 18.0
+      var retargetMax = isBoss ? 28.0 : 22.0
       var retargetMaxSq = retargetMax * retargetMax
       var proximityAdvantage = isBoss ? 6.0 : 4.5
 

@@ -1,0 +1,298 @@
+{
+	id: "3F26A38805E4BE3F"
+	filename: "guide_hybrid_chronoartificer"
+	group: "1E372F7E38E48D43"
+	icon: { id: "vyx:crest_chronoartificer" }
+	autofocus_id: "32DE62B0DC01653F"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 58
+	quest_links: [
+		{
+			id: "3697358A3B9F0CFA"
+			linked_quest: "27A888C397DF9193"
+			x: -5.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "7D43D53CEA067F2D"
+			linked_quest: "2731F702D04A602D"
+			x: -2.5d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "3FCED90E3EB7EC39"
+			linked_quest: "2A7ED448133F6EF0"
+			x: -2.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2F6F8C8A1AF76F79"
+			linked_quest: "4BEC0D5BED8402EC"
+			x: -2.5d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "509EA646282C2CC7"
+			linked_quest: "18D131FC8DE46434"
+			x: 2.5d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2A35A0E55A13B407"
+			linked_quest: "66CD37AB98B37359"
+			x: 2.5d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "1F7A3AE84A53F9CF"
+			linked_quest: "6A88423E4728C582"
+			x: 5.0d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "32DE62B0DC01653F"
+			icon: { id: "vyx:crest_chronoartificer" }
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [ { type: "checkmark", id: "1479185B11D6FDBF" } ]
+			rewards: [
+				{ type: "xp", xp: 55, id: "6906607A3F465F59" }
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_dust", count: 1 }
+					count: 4
+					id: "249B49E056E82D03"
+				}
+				{
+					type: "item"
+					item: { id: "goety:ectoplasm", count: 1 }
+					count: 4
+					id: "2C301957F61CEAA5"
+				}
+			]
+			dependencies: [ "2731F702D04A602D", "2A7ED448133F6EF0", "4BEC0D5BED8402EC" ]
+		}
+		{
+			id: "72C1E7EF44B98862"
+			icon: { id: "apotheosis:reforging_table" }
+			x: 2.5d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "powah:reactor_nitro", count: 1 }
+					count: 1
+					id: "3C61594E8BD7D6A0"
+				}
+				{
+					type: "item"
+					item: { id: "create_enchantment_industry:blaze_enchanter", count: 1 }
+					count: 1
+					id: "74950640C0A5022F"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:reforging_table", count: 1 }
+					count: 1
+					id: "204C254FDB2F3585"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 170, id: "54EE7777022C4226" }
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_dust", count: 1 }
+					count: 6
+					id: "634D779A2D69BCAB"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 8
+					id: "65C25DE77DA569B0"
+				}
+			]
+			dependencies: [ "32DE62B0DC01653F" ]
+		}
+		{
+			id: "654C8D834827B039"
+			icon: { id: "goety:soul_mender" }
+			x: 2.5d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "tombstone:book_of_disenchantment", count: 1 }
+					count: 1
+					id: "3879AFD5984B1769"
+				}
+				{
+					type: "item"
+					item: { id: "goety:soul_mender", count: 1 }
+					count: 1
+					id: "21EE70F91EAC806F"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:sigil_of_enhancement", count: 1 }
+					count: 1
+					id: "1D52D698CC1DC9A7"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 165, id: "3C2CB2AF50B9C12E" }
+				{
+					type: "item"
+					item: { id: "goety:ectoplasm", count: 1 }
+					count: 6
+					id: "2511CBC5B98AEEA9"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:lapis_lazuli", count: 1 }
+					count: 8
+					id: "3BEA0503B2040B4C"
+				}
+			]
+			dependencies: [ "32DE62B0DC01653F" ]
+		}
+		{
+			id: "7C1E978762395104"
+			icon: { id: "mekanism:digital_miner" }
+			x: 2.5d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "mekanism:digital_miner", count: 1 }
+					count: 1
+					id: "5316FE90C73CCE1E"
+				}
+				{
+					type: "item"
+					item: { id: "goety:arca", count: 1 }
+					count: 1
+					id: "4166F7FC18994FCD"
+				}
+				{
+					type: "item"
+					item: { id: "tombstone:receptacle_of_soul", count: 1 }
+					count: 1
+					id: "698139595117D460"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 175, id: "2134F90288AB9962" }
+				{
+					type: "item"
+					item: { id: "mekanism:ingot_osmium", count: 1 }
+					count: 8
+					id: "7764FFEE26FFF5C3"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:soul_sand", count: 1 }
+					count: 8
+					id: "16FB9BD32A5689FA"
+				}
+			]
+			dependencies: [ "32DE62B0DC01653F" ]
+		}
+		{
+			id: "1F10A0F4011DFC8C"
+			icon: { id: "bosses_of_mass_destruction:ancient_anima" }
+			x: 5.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "bosses_of_mass_destruction:ancient_anima", count: 1 }
+					count: 1
+					id: "70B5754C3EC67848"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 255, id: "401EE05C9C31F2A9" }
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_dust", count: 1 }
+					count: 8
+					id: "17D5960BDB46E985"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 2
+					id: "2DCDCD824B2B6CAD"
+				}
+			]
+			dependencies: [ "72C1E7EF44B98862", "654C8D834827B039", "7C1E978762395104" ]
+		}
+		{
+			id: "661748D09A074BB6"
+			icon: { id: "vyx:crest_chronoartificer" }
+			x: 7.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:crest_chronoartificer", count: 1 }
+					count: 1
+					id: "63DF2AE9BCA93C19"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 380, id: "3655E03145C39287" }
+				{
+					type: "item"
+					item: { id: "minecraft:diamond", count: 1 }
+					count: 4
+					id: "64CC9668C91A86EA"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 16
+					id: "50423F7233F8DE50"
+				}
+			]
+			dependencies: [ "1F10A0F4011DFC8C" ]
+		}
+	]
+}

@@ -1,0 +1,310 @@
+{
+	id: "1846CE9D5B8C79D6"
+	filename: "guide_hybrid_grandartificer"
+	group: "5B4E10FC88C842D4"
+	icon: { id: "vyx:crest_grandartificer" }
+	autofocus_id: "52709185F366D163"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 9
+	quest_links: [
+		{
+			id: "3A802E6EFE1AEBB6"
+			linked_quest: "27A888C397DF9193"
+			x: -5.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2F05807D7EC07D47"
+			linked_quest: "359B3B437ECE1F94"
+			x: -2.5d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "166C29DC884CECCD"
+			linked_quest: "2812780BC0292A76"
+			x: -2.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "651D54CE90533888"
+			linked_quest: "44B45EEF46E26B6C"
+			x: -2.5d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "53D03F3D49729710"
+			linked_quest: "7755266026728F19"
+			x: 2.5d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2D89B56A095B27FE"
+			linked_quest: "6E28C89187045C60"
+			x: 5.0d
+			y: -5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "23B3FAAA7E2ABC99"
+			linked_quest: "1EE4ECF109925716"
+			x: 2.5d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "52709185F366D163"
+			icon: { id: "vyx:crest_grandartificer" }
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [ { type: "checkmark", id: "2F6132661D915705" } ]
+			rewards: [
+				{ type: "xp", xp: 75, id: "257A659E6F50ECA0" }
+				{
+					type: "item"
+					item: { id: "create:brass_ingot", count: 1 }
+					count: 8
+					id: "33444A61B638ABF8"
+				}
+				{
+					type: "item"
+					item: { id: "railways:track_monorail", count: 1 }
+					count: 16
+					id: "1A6EE025C5EB7E71"
+				}
+			]
+			dependencies: [ "359B3B437ECE1F94", "2812780BC0292A76", "44B45EEF46E26B6C" ]
+		}
+		{
+			id: "557CCB573030007A"
+			icon: { id: "create_mobile_packages:mobile_packager" }
+			x: 2.5d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create:rotation_speed_controller", count: 1 }
+					count: 1
+					id: "5C95BB60708FF22C"
+				}
+				{
+					type: "item"
+					item: { id: "create_mobile_packages:mobile_packager", count: 1 }
+					count: 1
+					id: "69CFCD36449CCB70"
+				}
+				{
+					type: "item"
+					item: { id: "railways:track_monorail", count: 1 }
+					count: 16
+					id: "7035E4869C03ED19"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 200, id: "29A8C1C831A7ED83" }
+				{
+					type: "item"
+					item: { id: "create:brass_funnel", count: 1 }
+					count: 4
+					id: "64C03995D9E1557D"
+				}
+				{
+					type: "item"
+					item: { id: "create:chain_conveyor", count: 1 }
+					count: 2
+					id: "6854299D1C2D524A"
+				}
+			]
+			dependencies: [ "52709185F366D163" ]
+		}
+		{
+			id: "28FE5A383BDEF874"
+			icon: { id: "createrailwaysnavigator:train_station_clock" }
+			x: 2.5d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createrailwaysnavigator:train_station_clock", count: 1 }
+					count: 1
+					id: "67E75338D8A62DD9"
+				}
+				{
+					type: "item"
+					item: { id: "createpropulsion:liquid_vector_thruster", count: 1 }
+					count: 1
+					id: "6D94D17218AD5892"
+				}
+				{
+					type: "item"
+					item: { id: "create_submarine:water_thruster", count: 1 }
+					count: 1
+					id: "2A1EBB6C6A3A463D"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 220, id: "3177AD7D028A9A90" }
+				{
+					type: "item"
+					item: { id: "createpropulsion:liquid_vector_thruster", count: 1 }
+					count: 1
+					id: "115909AACE7BCDD0"
+				}
+				{
+					type: "item"
+					item: { id: "railways:fuel_tank", count: 1 }
+					count: 2
+					id: "27145678B4ECCCC0"
+				}
+			]
+			dependencies: [ "52709185F366D163" ]
+		}
+		{
+			id: "5ACA564F95AECA04"
+			icon: { id: "aeronautics:gyroscopic_propeller_bearing" }
+			x: 2.5d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create_connected:control_chip", count: 1 }
+					count: 1
+					id: "49C7EF908DAE1C88"
+				}
+				{
+					type: "item"
+					item: { id: "aeronautics:gyroscopic_propeller_bearing", count: 1 }
+					count: 1
+					id: "5FBB0961599B3E3A"
+				}
+				{
+					type: "item"
+					item: { id: "create_sa:brass_jetpack_chestplate", count: 1 }
+					count: 1
+					id: "249B9C3D84B86140"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 210, id: "662DD43C0CA86B0C" }
+				{
+					type: "item"
+					item: { id: "create:precision_mechanism", count: 1 }
+					count: 4
+					id: "3A61DB36F8D88FF3"
+				}
+				{
+					type: "item"
+					item: { id: "create:brass_sheet", count: 1 }
+					count: 8
+					id: "2F5F722A5409D0CB"
+				}
+			]
+			dependencies: [ "52709185F366D163" ]
+		}
+		{
+			id: "1E53CD691E95AEC2"
+			icon: { id: "cataclysm:essence_of_the_storm" }
+			x: 5.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "cataclysm:essence_of_the_storm", count: 1 }
+					count: 1
+					id: "2118591E259B222F"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 320, id: "5318A94EA314A727" }
+				{
+					type: "item"
+					item: { id: "vyx:keystone_skyforged", count: 1 }
+					count: 1
+					id: "3E1EF78A84B92331"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 3
+					id: "216C2753015EA3E5"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 16
+					id: "3EAE06A812430572"
+				}
+			]
+			dependencies: [ "557CCB573030007A", "28FE5A383BDEF874", "5ACA564F95AECA04" ]
+		}
+		{
+			id: "3061A041D8AB802C"
+			icon: { id: "vyx:crest_grandartificer" }
+			x: 7.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:crest_grandartificer", count: 1 }
+					count: 1
+					id: "5FDAA6ED95C012FA"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 450, id: "7A0C24D118893CC8" }
+				{
+					type: "item"
+					item: { id: "create_connected:control_chip", count: 1 }
+					count: 2
+					id: "7F5F28D68A80273B"
+				}
+				{
+					type: "item"
+					item: { id: "aeronautics:gyroscopic_propeller_bearing", count: 1 }
+					count: 1
+					id: "2FD4E014E916CC91"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 24
+					id: "6AD483B8328FC2CE"
+				}
+			]
+			dependencies: [ "1E53CD691E95AEC2" ]
+		}
+	]
+}

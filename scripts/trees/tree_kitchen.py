@@ -7,7 +7,7 @@ TREES = [
         "title": "Grand Kitchen • Cooking, Automation & Delights",
         "icon": "farmersdelight:cooking_pot",
         "links": [
-            {"to": "path_chef", "x": 17.5, "y": -2.5},
+            {"to": "path_druid", "x": 17.5, "y": -2.5},
             {"to": "create_production", "x": 7.5, "y": -5.0},
             {"to": "path_witch", "x": 17.5, "y": 2.5},
         ],

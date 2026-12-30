@@ -1,27 +1,45 @@
 {
 	id: "295610F5496BF41E"
 	filename: "guide_hybrid_plaguewitch"
-	group: "6B84502A8B330516"
+	group: "2F5426CF732A5765"
 	icon: { id: "vyx:crest_plaguewitch" }
 	autofocus_id: "5410EB0FB2BD9B0D"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 18
+	order_index: 38
 	quest_links: [
 		{
 			id: "5489760B79CF2DFB"
 			linked_quest: "27A888C397DF9193"
-			x: -3.0d
+			x: -5.0d
 			y: 0.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
 		}
 		{
-			id: "67F339F1ADFB293F"
-			linked_quest: "2D797929FD5933F2"
-			x: 2.5d
-			y: -5.0d
+			id: "514F385BF45A574E"
+			linked_quest: "4E2FD695D53A602C"
+			x: -2.5d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "3AA4A82F2267EEC0"
+			linked_quest: "4BEC0D5BED8402EC"
+			x: -2.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "5515021252019034"
+			linked_quest: "489772E55FA6869E"
+			x: -2.5d
+			y: 2.5d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -29,35 +47,8 @@
 		{
 			id: "7ED260DF3CC379EA"
 			linked_quest: "12F7A39B7BEA4E96"
-			x: 5.0d
-			y: -5.0d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "53A0C16365641041"
-			linked_quest: "731D001EFC93BBED"
-			x: 7.5d
-			y: -5.0d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "3C22BE643718A8A1"
-			linked_quest: "6F2B14F2E4CCEE1D"
-			x: 10.5d
-			y: -5.0d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "724B28325C622349"
-			linked_quest: "3F9D82B68D9C1A45"
 			x: 2.5d
-			y: 5.0d
+			y: -5.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -65,17 +56,17 @@
 		{
 			id: "3AC8E39BCDD4D3F8"
 			linked_quest: "6A88423E4728C582"
-			x: 5.0d
+			x: 2.5d
 			y: 5.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
 		}
 		{
-			id: "2045726F51494F98"
-			linked_quest: "5FCC8F22D7281B8A"
-			x: 7.5d
-			y: 5.0d
+			id: "53A0C16365641041"
+			linked_quest: "731D001EFC93BBED"
+			x: 5.0d
+			y: -5.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -91,25 +82,25 @@
 			size: 1.35d
 			tasks: [ { type: "checkmark", id: "160F3DD98A7FA6E1" } ]
 			rewards: [
-				{ type: "xp", xp: 30, id: "4DEE508485F4E516" }
+				{ type: "xp", xp: 40, id: "4DEE508485F4E516" }
 				{
 					type: "item"
-					item: { id: "hexerei:sage_seed", count: 1 }
-					count: 4
+					item: { id: "tombstone:grave_dust", count: 1 }
+					count: 8
 					id: "78CFDAA9742598B7"
 				}
 				{
 					type: "item"
-					item: { id: "tombstone:grave_dust", count: 1 }
-					count: 6
+					item: { id: "goety:ectoplasm", count: 1 }
+					count: 4
 					id: "18AC56233BE8CF33"
 				}
 			]
-			dependencies: [ "27A888C397DF9193" ]
+			dependencies: [ "4E2FD695D53A602C", "4BEC0D5BED8402EC", "489772E55FA6869E" ]
 		}
 		{
-			id: "118F28E06EC56C57"
-			icon: { id: "hexerei:infused_fabric" }
+			id: "52E9E6458DB662F5"
+			icon: { id: "tombstone:voodoo_poppet" }
 			x: 2.5d
 			y: -2.5d
 			shape: "square"
@@ -119,125 +110,43 @@
 					type: "item"
 					item: { id: "hexerei:infused_fabric", count: 1 }
 					count: 4
-					id: "60796C07CF98C9BD"
+					id: "110CE84FE9CF0606"
 				}
 				{
 					type: "item"
-					item: { id: "hexerei:dried_belladonna_flowers", count: 1 }
+					item: { id: "goety:cursed_ingot", count: 1 }
 					count: 4
-					id: "52D7FC355A2DCA5E"
-				}
-				{
-					type: "item"
-					item: { id: "hexerei:blood_sigil", count: 1 }
-					count: 1
-					id: "3165E35EE1332C29"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 115, id: "4058B82EFC685CDD" }
-				{
-					type: "item"
-					item: { id: "hexerei:blood_bottle", count: 1 }
-					count: 4
-					id: "19A065EF59044107"
-				}
-				{
-					type: "item"
-					item: { id: "hexerei:herb_jar", count: 1 }
-					count: 2
-					id: "29126592ADC49FF0"
-				}
-			]
-			dependencies: [ "5410EB0FB2BD9B0D" ]
-		}
-		{
-			id: "37C880FB85F91F0C"
-			icon: { id: "hexalia:foul_sac" }
-			x: 5.0d
-			y: -2.5d
-			shape: "square"
-			size: 1.0d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "hexalia:ghost_powder", count: 1 }
-					count: 4
-					id: "7F4F762C23826841"
-				}
-				{
-					type: "item"
-					item: { id: "hexalia:foul_sac", count: 1 }
-					count: 1
-					id: "376CCF60AA27A04A"
-				}
-				{
-					type: "item"
-					item: { id: "farmersdelight:bone_broth", count: 1 }
-					count: 2
-					id: "28296FC7BDBEAEFF"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 155, id: "5D3A2D74B711C32F" }
-				{
-					type: "item"
-					item: { id: "hexalia:rustic_bottle", count: 1 }
-					count: 4
-					id: "66E8F5CB2845337D"
-				}
-				{
-					type: "item"
-					item: { id: "hexalia:siren_paste", count: 1 }
-					count: 4
-					id: "54304F0BAC366A73"
-				}
-			]
-			dependencies: [ "118F28E06EC56C57" ]
-		}
-		{
-			id: "1614C0F22C4E9C3F"
-			icon: { id: "tombstone:voodoo_poppet" }
-			x: 2.5d
-			y: 2.5d
-			shape: "square"
-			size: 1.0d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "tombstone:grave_dust", count: 1 }
-					count: 8
-					id: "1E31FEA370C21934"
+					id: "6DF4CD7E41A4CD55"
 				}
 				{
 					type: "item"
 					item: { id: "tombstone:voodoo_poppet", count: 1 }
 					count: 1
-					id: "686A97DD8C6C2A10"
+					id: "38C273CDDCDF6819"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 115, id: "798AC12EF6C05D3A" }
+				{ type: "xp", xp: 140, id: "7B6EC7A82525527C" }
 				{
 					type: "item"
-					item: { id: "tombstone:magic_scroll", count: 1 }
-					count: 4
-					id: "7D19CADB3A36F4C9"
+					item: { id: "goety:brew_bag", count: 1 }
+					count: 1
+					id: "1794321C176B6F10"
 				}
 				{
 					type: "item"
-					item: { id: "tombstone:grave_plate", count: 1 }
-					count: 2
-					id: "289849B361F874A1"
+					item: { id: "hexerei:dried_belladonna_flowers", count: 1 }
+					count: 4
+					id: "2540DC072369629B"
 				}
 			]
 			dependencies: [ "5410EB0FB2BD9B0D" ]
 		}
 		{
-			id: "2CCFF756E7F966EB"
-			icon: { id: "goety:weakening_focus" }
-			x: 5.0d
-			y: 2.5d
+			id: "3B3EE443ECD9D2AF"
+			icon: { id: "goety:wither_skull_focus" }
+			x: 2.5d
+			y: 0.0d
 			shape: "square"
 			size: 1.0d
 			tasks: [
@@ -245,283 +154,145 @@
 					type: "item"
 					item: { id: "goety:swarm_focus", count: 1 }
 					count: 1
-					id: "73C0AEDCDDBF181C"
-				}
-				{
-					type: "item"
-					item: { id: "goety:weakening_focus", count: 1 }
-					count: 1
-					id: "126CEC44A73737CB"
-				}
-				{
-					type: "item"
-					item: { id: "goety:cursed_ingot", count: 1 }
-					count: 4
-					id: "74458FA378C1D4B4"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 170, id: "75C1C8A15711CB80" }
-				{
-					type: "item"
-					item: { id: "goety:ectoplasm", count: 1 }
-					count: 8
-					id: "214B8D2714C2E2DF"
-				}
-				{
-					type: "item"
-					item: { id: "goety:empty_focus", count: 1 }
-					count: 2
-					id: "572EE7A73435C255"
-				}
-			]
-			dependencies: [ "1614C0F22C4E9C3F" ]
-		}
-		{
-			id: "59DFE87AB07E48D0"
-			icon: { id: "hexalia:brew_of_gravebloom" }
-			x: 7.5d
-			y: -2.0d
-			shape: "hexagon"
-			size: 1.2d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "hexalia:brew_of_gravebloom", count: 1 }
-					count: 1
-					id: "7FF9E843E389EEC6"
-				}
-				{
-					type: "item"
-					item: { id: "goety:brew_bag", count: 1 }
-					count: 1
-					id: "407903EB171E7B4A"
-				}
-				{
-					type: "item"
-					item: { id: "tombstone:scroll_of_purification", count: 1 }
-					count: 1
-					id: "7BE28A13CF974692"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 230, id: "6A8AA6893C30B298" }
-				{
-					type: "item"
-					item: { id: "hexalia:brew_of_bloodlust", count: 1 }
-					count: 1
-					id: "5E7798F264E112F7"
-				}
-				{
-					type: "item"
-					item: { id: "goety:cauldron_ladle", count: 1 }
-					count: 1
-					id: "2E236C9FC7088679"
-				}
-			]
-			dependencies: [ "37C880FB85F91F0C", "1614C0F22C4E9C3F" ]
-		}
-		{
-			id: "3D3CA1B8750163D7"
-			icon: { id: "irons_spellbooks:plagued_chestplate" }
-			x: 7.5d
-			y: 2.0d
-			shape: "diamond"
-			size: 1.0d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "irons_spellbooks:plagued_chestplate", count: 1 }
-					count: 1
-					id: "24A5F9BA35B79D59"
-				}
-				{
-					type: "item"
-					item: { id: "irons_spellbooks:poisonward_ring", count: 1 }
-					count: 1
-					id: "4DD3044D428677E7"
-				}
-				{
-					type: "item"
-					item: { id: "hexerei:witch_helmet", count: 1 }
-					count: 1
-					id: "293FC35D711A4B52"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 255, id: "637AAB67EC124271" }
-				{
-					type: "item"
-					item: { id: "irons_spellbooks:nature_rune", count: 1 }
-					count: 2
-					id: "27133701A00FF529"
-				}
-				{
-					type: "item"
-					item: { id: "irons_spellbooks:rare_ink", count: 1 }
-					count: 2
-					id: "13AC544A34A0792C"
-				}
-			]
-			dependencies: [ "118F28E06EC56C57", "2CCFF756E7F966EB" ]
-		}
-		{
-			id: "5D6DB266F16530B7"
-			icon: { id: "goety:wither_skull_focus" }
-			x: 10.5d
-			y: 0.0d
-			shape: "hexagon"
-			size: 1.2d
-			tasks: [
-				{
-					type: "item"
-					item: { id: "hexalia:wither_candle_skull", count: 1 }
-					count: 1
-					id: "2EA4B4CC838232EB"
+					id: "1613BBBFDEDE1350"
 				}
 				{
 					type: "item"
 					item: { id: "goety:wither_skull_focus", count: 1 }
 					count: 1
-					id: "2F746D04005F5A9E"
+					id: "7A39E6E9C6FEC317"
 				}
 				{
 					type: "item"
-					item: { id: "goety_cataclysm:cursed_grave_focus", count: 1 }
-					count: 1
-					id: "52160564CB60AA50"
+					item: { id: "undergarden:utherium_crystal", count: 1 }
+					count: 2
+					id: "3933D7EEB70667C6"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 330, id: "59BD01C7AC98EE4F" }
+				{ type: "xp", xp: 150, id: "5920416AACBFF2A5" }
 				{
 					type: "item"
-					item: { id: "goety:dark_ingot", count: 1 }
-					count: 4
-					id: "357E35A13F724E84"
+					item: { id: "undergarden:cloggrum_ingot", count: 1 }
+					count: 6
+					id: "63960332B6FAB3E5"
 				}
 				{
 					type: "item"
-					item: { id: "tombstone:impregnated_diamond", count: 1 }
-					count: 2
-					id: "109C2F395AC02BD0"
+					item: { id: "goety:spirit_fabric", count: 1 }
+					count: 4
+					id: "2EB6D62693C1BEF9"
 				}
 			]
-			dependencies: [ "59DFE87AB07E48D0", "3D3CA1B8750163D7" ]
+			dependencies: [ "5410EB0FB2BD9B0D" ]
 		}
 		{
-			id: "6A9F87DDA953C4B1"
-			icon: { id: "vyx:crest_plaguewitch" }
-			x: 13.5d
-			y: 0.0d
-			shape: "octagon"
+			id: "62A06750A646DAD6"
+			icon: { id: "hexalia:brew_of_gravebloom" }
+			x: 2.5d
+			y: 2.5d
+			shape: "square"
 			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "hexalia:ghost_powder", count: 1 }
+					count: 4
+					id: "2B0CA8230FA571AE"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:brew_of_gravebloom", count: 1 }
+					count: 1
+					id: "1DE41A8BB6E3CD3F"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:wither_candle_skull", count: 1 }
+					count: 1
+					id: "615A4709DADB9950"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 150, id: "6FB5D8C5BCDE6A43" }
+				{
+					type: "item"
+					item: { id: "hexalia:foul_sac", count: 1 }
+					count: 2
+					id: "40994123318DE637"
+				}
+				{
+					type: "item"
+					item: { id: "hexalia:mandrake_stew", count: 1 }
+					count: 2
+					id: "7610C3B26A9FA688"
+				}
+			]
+			dependencies: [ "5410EB0FB2BD9B0D" ]
+		}
+		{
+			id: "18EE1D2E733025DA"
+			icon: { id: "legendary_monsters:withered_bone" }
+			x: 5.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "legendary_monsters:withered_bone", count: 1 }
+					count: 1
+					id: "616E977983CB9058"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 260, id: "72842094E5556967" }
+				{
+					type: "item"
+					item: { id: "tombstone:grave_dust", count: 1 }
+					count: 12
+					id: "2333ACBF28ABA4C2"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 16
+					id: "1871002EDF196DE5"
+				}
+			]
+			dependencies: [ "52E9E6458DB662F5", "3B3EE443ECD9D2AF", "62A06750A646DAD6" ]
+		}
+		{
+			id: "516C5D79C9D17EF5"
+			icon: { id: "vyx:crest_plaguewitch" }
+			x: 7.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
 			tasks: [
 				{
 					type: "item"
 					item: { id: "vyx:crest_plaguewitch", count: 1 }
 					count: 1
-					id: "392AC7C652B51E95"
+					id: "3E1F3DC48EDAB9FB"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 500, id: "2947CEF2D673A36D" }
+				{ type: "xp", xp: 380, id: "772A620BE3B42397" }
 				{
 					type: "item"
-					item: { id: "hexerei:infused_fabric", count: 1 }
-					count: 6
-					id: "603010399B76734E"
-				}
-				{
-					type: "item"
-					item: { id: "hexalia:ghost_powder", count: 1 }
-					count: 6
-					id: "767F02738D62B197"
-				}
-				{
-					type: "item"
-					item: { id: "tombstone:grave_dust", count: 1 }
-					count: 8
-					id: "600C0694498C5DEE"
-				}
-				{
-					type: "item"
-					item: { id: "goety:cursed_ingot", count: 1 }
-					count: 6
-					id: "157030F018A05B52"
+					item: { id: "hexalia:brew_of_gravebloom", count: 1 }
+					count: 2
+					id: "711F9713E0DF5EB7"
 				}
 				{
 					type: "item"
 					item: { id: "minecraft:experience_bottle", count: 1 }
-					count: 24
-					id: "58ECC56334C7CD0C"
+					count: 20
+					id: "3CCD8B15D4A738C6"
 				}
 			]
-			dependencies: [ "5D6DB266F16530B7" ]
-		}
-		{
-			id: "2D9DB03C3A9DB7D5"
-			icon: { id: "bosses_of_mass_destruction:void_thorn" }
-			x: 5.0d
-			y: 0.0d
-			shape: "octagon"
-			size: 1.0d
-			tasks: [
-				{
-					type: "kill"
-					entity: "bosses_of_mass_destruction:void_blossom"
-					value: 1
-					id: "7465B36810C9741F"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 175, id: "7F9CB379542B6D00" }
-				{
-					type: "item"
-					item: { id: "hexalia:salt", count: 1 }
-					count: 8
-					id: "438703F5AA48FCBD"
-				}
-				{
-					type: "item"
-					item: { id: "minecraft:experience_bottle", count: 1 }
-					count: 12
-					id: "4C2200D18410AF79"
-				}
-			]
-			dependencies: [ "2CCFF756E7F966EB" ]
-		}
-		{
-			id: "272EA9A5A43A28CB"
-			icon: { id: "goety:ectoplasm" }
-			x: 10.5d
-			y: -2.5d
-			shape: "octagon"
-			size: 1.0d
-			tasks: [
-				{
-					type: "kill"
-					entity: "goety:wither_necromancer"
-					value: 1
-					id: "1475BF35EF779C77"
-				}
-			]
-			rewards: [
-				{ type: "xp", xp: 310, id: "30C4DB7FE2EC93E9" }
-				{
-					type: "item"
-					item: { id: "tombstone:grave_dust", count: 1 }
-					count: 8
-					id: "59A4EE0505661BDB"
-				}
-				{
-					type: "item"
-					item: { id: "minecraft:experience_bottle", count: 1 }
-					count: 18
-					id: "1697910BA9439229"
-				}
-			]
-			dependencies: [ "5D6DB266F16530B7" ]
+			dependencies: [ "18EE1D2E733025DA" ]
 		}
 	]
 }
