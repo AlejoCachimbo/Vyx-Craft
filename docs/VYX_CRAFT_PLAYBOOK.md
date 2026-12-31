@@ -1,6 +1,6 @@
 # Vyx-Craft Master Playbook & Player Guide
 
-**Minecraft `1.21.1` · NeoForge `21.1.269` · 425 Mods · One shared questbook · 5 Main Paths · 30 Specializations · 50 Triple-Combined Apex Specializations (6 folders) · 147 Scaled Bosses · 15 Ascendants**
+**Minecraft `1.21.1` · NeoForge `21.1.269` · 426 Mods · One shared questbook · 5 Main Paths · 30 Specializations · 50 Triple-Combined Apex Specializations (6 folders) · 147 Scaled Bosses · 15 Ascendants**
 
 **How to win** — Check **Welcome to Vyx-Craft** in FTB Quests. Complete the [15 Main Story Boss contracts across Tiers 1–5](PROGRESSION.md#main-story-bosses) and finish the space campaign by defeating **The Chaos Guardian** in the End and recovering a Chaos Shard. Claim **Champions of Vyx-Craft** just below Welcome. You can keep playing after winning.
 
@@ -9,7 +9,7 @@
 ## 1. Quick Start, RAM, Shaders & Multiplayer Setup
 
 ### Client Setup (Prism Launcher)
-1. Import **`Vyx-Craft-0.1.8.mrpack`** into Prism Launcher (`Add Instance → Import`).
+1. Import **`Vyx-Craft-0.1.9.mrpack`** into Prism Launcher (`Add Instance → Import`).
 2. **Keep the instance updated:** In Prism, open **Edit Instance**, go to **Settings**, then **Custom Commands**, enable **Custom commands**, and set **Pre-launch command** to `powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$INST_MC_DIR/vyx-auto-update.ps1"` on Windows or `bash "$INST_MC_DIR/vyx-auto-update.sh"` on Linux/macOS. Prism runs it before each launch. It downloads changed mods and configs and leaves your saves, options, and added mods alone.
 3. **Java:** Java 21 (Temurin or Zulu recommended).
 4. **Client RAM & GC:** `6144–10240 MiB` (`6–10 GB`) with Java 21 **tuned low-pause G1GC** (`-XX:+UseG1GC -XX:MaxGCPauseMillis=50`, preset in [`prism/client-ram.cfg`](../prism/client-ram.cfg)) for smooth frametimes without Generational ZGC crashes.
@@ -42,6 +42,7 @@ Before upgrading a shared world, stop the server and back up the save. Update ev
 - **Map & Waypoints:** **Xaero's Minimap**, **Xaero's World Map**, and **XaeroPlus** handle minimap, fullscreen world mapping, cave mode, and cross-dimension boss/Waystone waypoints (FTB Chunks' built-in minimap HUD is pre-disabled in [`config/ftbchunks-client.snbt`](../config/ftbchunks-client.snbt) so there is zero HUD overlap while keeping FTB Chunks base claiming & force-loading active).
 - **Keybinds:** the pack ships one conflict-checked layout with Shift/Ctrl/Alt families. See [`KEYBINDS.md`](KEYBINDS.md) or the **Controls & Keybinds** quest next to Welcome. Keys you changed yourself are kept.
 - **FTB Teams:** Click the top-left inventory icon (or run `/ftbteams party create`) to form a Party. Party members share quest progress across the entire map and can work on different paths. Each member claims their own rewards.
+- **Faster ladders:** look up while climbing to go up about four times faster. To slide down fast, look down and let go of forward. The steeper you look, the faster you move.
 - **Lootr & Starter Sovereign Pack:** Every dungeon, structure, and stronghold chest generates **private per-player loot**—nobody steals your party's early Relics, Spellbooks, or End Remastered Eyes. Every player automatically receives their own unique **✦ Vyx-Craft Sovereign Pack ✦** on first join (120-slot / 7-upgrade Astral Obsidian & Cyan Netherite Backpack, pre-fitted with Everlasting, 4× Stack, Crafting, and Sleeping upgrades, and pre-packed with every essential mod guidebook, compasses, Waystones, starter tools, and rations).
 - **Smart Monsters, Zero Base Griefing:**
   - `Enhanced AI` makes monsters genuinely tactical, while [`kubejs/server_scripts/vyx_base_protection.js`](../kubejs/server_scripts/vyx_base_protection.js) blocks miner tunneling, Ravager wall-smashing, and creeper wall-breaching.
@@ -238,7 +239,7 @@ Armor sets that were far off their tier were moved too: Refined Obsidian, Dark M
 ### Tuned Magic & Tech Numerical Power Curves
 Beyond recipe & dimension gating, Vyx-Craft directly dials in numerical scaling so upgrading tiers feels dramatically stronger:
 - **Ars Nouveau ([`defaultconfigs/ars_nouveau-server.toml`](../defaultconfigs/ars_nouveau-server.toml)):** Novice starts disciplined (`75` max mana, `4` regen), while upgrading Spell Book tiers (`+125` max mana, `+4` regen per tier) and unlocking deep glyphs (`+20` max mana, `+0.5` regen per glyph) scales into massive Archmage pools.
-- **Iron's Spells 'n Spellbooks ([`defaultconfigs/irons_spellbooks-server.toml`](../defaultconfigs/irons_spellbooks-server.toml) + [`config/irons_spellbooks_spell_config/`](../config/irons_spellbooks_spell_config/irons_spellbooks/)):** `spellGriefing = false` protects bases, `swordsCooldownMultiplier = 0.85` rewards Arcane Spellblades, and 34 core spells are power-tiered: **T1 Starter Spells (`0.85×`) → T2 Baseline (`1.00×`) → T3 High-Tier Spells (`1.20×`) → T4–5 Apex & Eldritch Spells (`1.40×`)**.
+- **Iron's Spells 'n Spellbooks ([`config/irons_spellbooks-server.toml`](../config/irons_spellbooks-server.toml) + [`config/irons_spellbooks_spell_config/`](../config/irons_spellbooks_spell_config/irons_spellbooks/)):** `spellGriefing = false` protects bases, `swordsCooldownMultiplier = 0.75` rewards Arcane Spellblades, and 34 core spells are power-tiered: **T1 Starter Spells (`0.85×`) → T2 Baseline (`1.00×`) → T3 High-Tier Spells (`1.20×`) → T4–5 Apex & Eldritch Spells (`1.40×`)**.
 - **Powah! ([`config/powah.json5`](../config/powah.json5)):** Steep 7-tier exponential FE/t curve—Starter/Basic/Hardened generators stay lean (`15–1,600 FE/t`), Blazing holds Tier 2, and **Niotic (`16k FE/t` reactor, Eternal Starlight) → Spirited (`48k`) → Nitro (`160k`, Enderscape)** surge dramatically.
 - **Oritech ([`config/oritech-common.toml`](../config/oritech-common.toml)):** Early Basic (`24 RF/t`) & Bio (`48 RF/t`) generators stay modest while Fuel (`384 RF/t`) and **Nuclear Reactors (`45,000 RF/t`, `1.5×` pulse output)** deliver huge late-game leaps.
 

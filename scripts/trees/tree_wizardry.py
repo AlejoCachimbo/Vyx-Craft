@@ -1416,7 +1416,7 @@ TREES = [
                 "reward": "irons_spellbooks:arcane_ingot*3 irons_spellbooks:rare_ink*2",
                 "desc": [
                     "Craft an Amethyst Rapier, or build a Magehunter on a Create Sequenced Assembly from a Netherite Sword with a diamond, mana filling, and pressing, to step into the Arcane Spellblade archetype.",
-                    "Imbue a fast utility or burst scroll (like Teleport, Shockwave, or Blood Slash) directly onto your blade at the Arcane Anvil so right-click triggers it seamlessly mid-combo. Spells cast from a blade recharge 15% faster than from a spell book.",
+                    "Imbue a fast utility or burst scroll (like Teleport, Shockwave, or Blood Slash) directly onto your blade at the Arcane Anvil so right-click triggers it seamlessly mid-combo. Spells cast from a blade recharge 25% faster than from a spell book.",
                 ],
             },
             {

@@ -1,6 +1,6 @@
 {
   "name": "Vyx Craft",
-  "version": "0.1.8",
+  "version": "0.1.9",
   "minecraft": "1.21.1",
   "neoforge": "21.1.269",
   "rawBase": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main",
@@ -1452,6 +1452,12 @@
       "size": 5660012
     },
     {
+      "path": "mods/fasterladderclimbing-0.2.14.jar",
+      "url": "https://cdn.modrinth.com/data/ylYAPOKe/versions/zid0KBLi/fasterladderclimbing-0.2.14.jar",
+      "sha1": "11c268baadfc3daf31ac91135b4f34cf25217a42",
+      "size": 18756
+    },
+    {
       "path": "mods/ferritecore-7.0.3-neoforge.jar",
       "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/x7kQWVju/ferritecore-7.0.3-neoforge.jar",
       "sha1": "9563692efb708b6b568df27a01ec52f6311928ef",
@@ -2849,7 +2855,7 @@
     {
       "path": "config/fancymenu/customization/title_screen_layout.txt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/fancymenu/customization/title_screen_layout.txt",
-      "sha256": "f8d3417bcfdaeb042c03c65658da0aa814f005a44f555fb41c8a1e8660bcde36",
+      "sha256": "ce7e9bb02f81eefc18fe20e7bd5e67624391187660604ba9fbff01124714bfeb",
       "size": 9973
     },
     {
@@ -3540,7 +3546,7 @@
     {
       "path": "config/ftbquests/quests/lang/en_us.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/lang/en_us.snbt",
-      "sha256": "62e4ffbb312e60721ca5857b1e263ce24c2f2b1b91b1eb48b603e4308f49506b",
+      "sha256": "add4812a590fe5e53456418eada3471fa4004901332329186ded76b3a95fd56a",
       "size": 1692717
     },
     {
@@ -3573,6 +3579,12 @@
       "sha256": "f65194bce5049bdbcfd9fc535ccc981d1e6b954ba9b79a44cf93f67b694aac57",
       "size": 354,
       "once": true
+    },
+    {
+      "path": "config/irons_spellbooks-server.toml",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/irons_spellbooks-server.toml",
+      "sha256": "f37164cbc68c599d80b805ebc65a93ea5b7e6ed5a1b9f016d65c977aa057f755",
+      "size": 5335
     },
     {
       "path": "config/irons_spellbooks_spell_config/irons_spellbooks/abyssal_shroud.json",
@@ -3833,7 +3845,7 @@
     {
       "path": "config/modernfix-mixins.properties",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/modernfix-mixins.properties",
-      "sha256": "784ea72169b1af939800616d416726e4eb66e0f0254774ea74f1f290112ed097",
+      "sha256": "175b2c6e8d3092188ecfae6aee616e8e67477117b3e8be535d22a530dd620bc6",
       "size": 847
     },
     {
@@ -5739,8 +5751,14 @@
     {
       "path": "config/tectonic.json",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/tectonic.json",
-      "sha256": "44100bbab84ce8d1eeac4b84cbb51301c5b4eea0e8ec40f58e853a6630e81b92",
-      "size": 1461
+      "sha256": "1bc22676806de75b22672eb0e950d155fcc670f97954fc1ea607ca297b1bc15c",
+      "size": 1462
+    },
+    {
+      "path": "config/terrablender.toml",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/terrablender.toml",
+      "sha256": "c47a5d816443265ecf2257364b0a8509c91489a23f06368bce4c76a0022043fa",
+      "size": 961
     },
     {
       "path": "config/tombstone-client.toml",
@@ -5840,7 +5858,7 @@
     {
       "path": "defaultconfigs/irons_spellbooks-server.toml",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/defaultconfigs/irons_spellbooks-server.toml",
-      "sha256": "03f46efeab68e1b5f09fdc32c89eacb57c489938d4f1e3cb675628763f9d6374",
+      "sha256": "e5a6f65fdf1f8d02f1bf937ab4986b403fc237dba93a1fd71181065534320446",
       "size": 612
     },
     {
@@ -8566,6 +8584,12 @@
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/data/legendary_monsters/worldgen/structure_set/warped_fungussus_nest.json",
       "sha256": "d1e4c4aa989f8fd3f1451850ad76d1b3f23a779e501f1df1068e3f283d626f45",
       "size": 241
+    },
+    {
+      "path": "kubejs/data/lithostitched/lithostitched/fast_noise_config/region/overworld.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/data/lithostitched/lithostitched/fast_noise_config/region/overworld.json",
+      "sha256": "d9c6987c35d194996aaa8bcc1c239af066197180edbebcb1a9fef06a9a7b2227",
+      "size": 165
     },
     {
       "path": "kubejs/data/minecraft/kubejs/recipe_schema/smithing_transform.json",
