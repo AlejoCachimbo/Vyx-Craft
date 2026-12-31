@@ -1,0 +1,884 @@
+{
+	id: "13D48F5CD181B6D1"
+	filename: "guide_living_world"
+	group: "1A105E2CDCA4BF61"
+	icon: { id: "hybrid_aquatic:diving_helmet" }
+	autofocus_id: "1994D2162821315A"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 99
+	quest_links: [
+		{
+			id: "363ABFA9D1572B66"
+			linked_quest: "27A888C397DF9193"
+			x: -3.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2712E8D4FEC1D36C"
+			linked_quest: "158D27A383F584E7"
+			x: 15.0d
+			y: 2.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "74D5DDB300FCF4B2"
+			linked_quest: "12F7A39B7BEA4E96"
+			x: 15.0d
+			y: 5.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "44FCA78617035092"
+			linked_quest: "2C7EEF973786FCB9"
+			x: 15.0d
+			y: 7.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "3F6FD9DBEEADB5D0"
+			linked_quest: "4A8D4E6EC14FD71F"
+			x: 12.5d
+			y: 7.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "19E9A593D5F947E3"
+			linked_quest: "331F45DF540B1E45"
+			x: 15.0d
+			y: -7.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "1994D2162821315A"
+			icon: { id: "explorerscompass:explorerscompass" }
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "explorerscompass:explorerscompass", count: 1 }
+					count: 1
+					id: "7AD2F94C008A73DC"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 25, id: "582F16F3D92FBBB9" }
+				{
+					type: "item"
+					item: { id: "minecraft:paper", count: 1 }
+					count: 12
+					id: "78CAB4E3F36156E5"
+				}
+			]
+			dependencies: [ "27A888C397DF9193" ]
+		}
+		{
+			id: "6812DEA41CDC67CB"
+			icon: { id: "regions_unexplored:wisteria_log" }
+			x: 2.5d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "biome"
+					biome: "regions_unexplored:wisteria_grove"
+					id: "1B130BE7B4974428"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 40, id: "252D5372B51BC3DE" }
+				{
+					type: "item"
+					item: { id: "minecraft:torch", count: 1 }
+					count: 8
+					id: "32D24EA4B9F0785E"
+				}
+			]
+			dependencies: [ "1994D2162821315A" ]
+		}
+		{
+			id: "44F81BA65FCE14D7"
+			icon: { id: "regions_unexplored:magnolia_log" }
+			x: 5.0d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "regions_unexplored:magnolia_log", count: 1 }
+					count: 8
+					id: "6DD6011770980DC3"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 50, id: "737ACDC23D33A92D" }
+				{
+					type: "item"
+					item: { id: "regions_unexplored:magnolia_planks", count: 1 }
+					count: 8
+					id: "7240BF6DE7C468AB"
+				}
+			]
+			dependencies: [ "6812DEA41CDC67CB" ]
+		}
+		{
+			id: "6857DFAE75F10508"
+			icon: { id: "regions_unexplored:purple_coneflower" }
+			x: 7.5d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "regions_unexplored:purple_coneflower", count: 1 }
+					count: 8
+					id: "7BE1EA05D2A6DF8C"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 60, id: "1204EDA2D8D3F6E1" }
+				{
+					type: "item"
+					item: { id: "minecraft:honeycomb", count: 1 }
+					count: 2
+					id: "5CD43F7465B7997E"
+				}
+			]
+			dependencies: [ "44F81BA65FCE14D7" ]
+		}
+		{
+			id: "4041B0A750A1D9D4"
+			icon: { id: "minecraft:grass_block" }
+			x: 0.0d
+			y: -2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [ { type: "checkmark", id: "7D78BAD46A516D14" } ]
+			rewards: [
+				{ type: "xp", xp: 20, id: "444A939AED9BC6C4" }
+				{
+					type: "item"
+					item: { id: "minecraft:bread", count: 1 }
+					count: 4
+					id: "267F01890420EEA8"
+				}
+			]
+			dependencies: [ "1994D2162821315A" ]
+		}
+		{
+			id: "54805F1C1D462B04"
+			icon: { id: "minecraft:snow_block" }
+			x: 2.5d
+			y: -2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "biome"
+					biome: "minecraft:jagged_peaks"
+					id: "197CC8D9072884D9"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 60, id: "37B3AB20380FC3C8" }
+				{
+					type: "item"
+					item: { id: "minecraft:cooked_beef", count: 1 }
+					count: 4
+					id: "580632E0F1966155"
+				}
+			]
+			dependencies: [ "4041B0A750A1D9D4" ]
+		}
+		{
+			id: "2FED42AB61D94B68"
+			icon: { id: "minecraft:packed_ice" }
+			x: 5.0d
+			y: -2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "biome"
+					biome: "minecraft:snowy_slopes"
+					id: "3C422D0644DC6231"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 70, id: "71C5B04501122961" }
+				{
+					type: "item"
+					item: { id: "minecraft:leather", count: 1 }
+					count: 4
+					id: "1088A8599F2DA431"
+				}
+			]
+			dependencies: [ "54805F1C1D462B04" ]
+		}
+		{
+			id: "359B9930E6B9F8AC"
+			icon: { id: "hybrid_aquatic:rose_coral" }
+			x: 0.0d
+			y: -5.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "biome"
+					biome: "hybrid_aquatic:coral_reef"
+					id: "711F8E5F4750D865"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 80, id: "2F9A00A054AEF336" }
+				{
+					type: "item"
+					item: { id: "minecraft:kelp", count: 1 }
+					count: 16
+					id: "3CCA0E6BA3C6E1D0"
+				}
+			]
+			dependencies: [ "4041B0A750A1D9D4" ]
+		}
+		{
+			id: "1E1A8615A0BEF392"
+			icon: { id: "hybrid_aquatic:raw_fish_meat" }
+			x: 2.5d
+			y: -5.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "hybrid_aquatic:raw_fish_meat", count: 1 }
+					count: 4
+					id: "355DF423FA9E36F8"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 90, id: "3EE10D611950B9CB" }
+				{
+					type: "item"
+					item: { id: "minecraft:cod", count: 1 }
+					count: 4
+					id: "1578D9A9FFDDBA89"
+				}
+			]
+			dependencies: [ "359B9930E6B9F8AC" ]
+		}
+		{
+			id: "6D57409488E279A9"
+			icon: { id: "hybrid_aquatic:diving_suit" }
+			x: 5.0d
+			y: -5.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "hybrid_aquatic:diving_suit", count: 1 }
+					count: 1
+					id: "2D4EF3D9F6BE7873"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 130, id: "1F2FEF9CB46FEDB9" }
+				{
+					type: "item"
+					item: { id: "minecraft:copper_ingot", count: 1 }
+					count: 8
+					id: "2DC67DFB5C5F4EFE"
+				}
+			]
+			dependencies: [ "1E1A8615A0BEF392" ]
+		}
+		{
+			id: "2E7F9E39F976363A"
+			icon: { id: "hybrid_aquatic:crab_pot" }
+			x: 7.5d
+			y: -5.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "hybrid_aquatic:crab_pot", count: 1 }
+					count: 1
+					id: "5B5AC6F870BA5064"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 110, id: "1DDFD4EB702B65A0" }
+				{
+					type: "item"
+					item: { id: "minecraft:string", count: 1 }
+					count: 8
+					id: "3BBA18516C1DB5A2"
+				}
+			]
+			dependencies: [ "6D57409488E279A9" ]
+		}
+		{
+			id: "2A65103B929AEC82"
+			icon: { id: "hybrid_aquatic:oyster_block" }
+			x: 10.0d
+			y: -5.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "hybrid_aquatic:oyster_block", count: 1 }
+					count: 4
+					id: "4D0FFBD2D0D3741C"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 120, id: "4E55281FEE81FCF5" }
+				{
+					type: "item"
+					item: { id: "minecraft:prismarine_shard", count: 1 }
+					count: 8
+					id: "141A1C44668BBAA6"
+				}
+			]
+			dependencies: [ "6D57409488E279A9" ]
+		}
+		{
+			id: "48B213ACD3C567AD"
+			icon: { id: "hybrid_aquatic:nautilus_helmet" }
+			x: 12.5d
+			y: -5.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "hybrid_aquatic:nautilus_helmet", count: 1 }
+					count: 1
+					id: "50C2688E2801B59E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 120, id: "4E7EED5C4CB3A497" }
+				{
+					type: "item"
+					item: { id: "minecraft:leather", count: 1 }
+					count: 6
+					id: "68791173D42F46A6"
+				}
+			]
+			dependencies: [ "2A65103B929AEC82" ]
+		}
+		{
+			id: "4059E028A1F7D507"
+			icon: { id: "hybrid_aquatic:glowing_hook" }
+			x: 15.0d
+			y: -5.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "hybrid_aquatic:glowing_hook", count: 1 }
+					count: 1
+					id: "38787D33AC7E6599"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 140, id: "5FD0BA4AA5BC8F0D" }
+				{
+					type: "item"
+					item: { id: "minecraft:glow_ink_sac", count: 1 }
+					count: 2
+					id: "25FF52D09C99A349"
+				}
+			]
+			dependencies: [ "2E7F9E39F976363A" ]
+		}
+		{
+			id: "75343954C81BC75B"
+			icon: { id: "hybrid_aquatic:raw_tentacle" }
+			x: 7.5d
+			y: -2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "biome"
+					biome: "hybrid_aquatic:trench"
+					id: "7F302B5E47ECFCAC"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 150, id: "451B58643E737E16" }
+				{
+					type: "item"
+					item: { id: "minecraft:cooked_cod", count: 1 }
+					count: 8
+					id: "447A08038088B5F2"
+				}
+			]
+			dependencies: [ "1E1A8615A0BEF392" ]
+		}
+		{
+			id: "180E808D8AAA475A"
+			icon: { id: "hybrid_aquatic:karkinos_claw" }
+			x: 10.0d
+			y: -2.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "kill"
+					entity: "hybrid_aquatic:karkinos"
+					value: 1
+					id: "1E47B8E12ABF7BC9"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 220, id: "740D54F600A2621D" }
+				{
+					type: "item"
+					item: { id: "minecraft:golden_carrot", count: 1 }
+					count: 4
+					id: "7749433AC8C7270C"
+				}
+			]
+			dependencies: [ "75343954C81BC75B" ]
+		}
+		{
+			id: "458E709799B31824"
+			icon: { id: "hybrid_aquatic:ominous_conch" }
+			x: 10.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "kill"
+					entity: "hybrid_aquatic:shell_beast"
+					value: 1
+					id: "125EACAB79EB003B"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 260, id: "7C10F83334CAB726" }
+				{
+					type: "item"
+					item: { id: "minecraft:golden_carrot", count: 1 }
+					count: 8
+					id: "148E28E1F9D90553"
+				}
+			]
+			dependencies: [ "180E808D8AAA475A" ]
+		}
+		{
+			id: "63FA4338B479955F"
+			icon: { id: "hybrid_aquatic:reinforced_diving_helmet" }
+			x: 12.5d
+			y: -2.5d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "hybrid_aquatic:reinforced_diving_helmet", count: 1 }
+					count: 1
+					id: "2653679A72B3A12B"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 200, id: "3565887C06649EA6" }
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 8
+					id: "4115F0DFFE443A04"
+				}
+			]
+			dependencies: [ "180E808D8AAA475A", "2A65103B929AEC82" ]
+		}
+		{
+			id: "54CDABA07202A86A"
+			icon: { id: "hybrid_aquatic:crystalline_sulfur" }
+			x: 15.0d
+			y: -2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "hybrid_aquatic:crystalline_sulfur", count: 1 }
+					count: 1
+					id: "3CE386E1F7E2EC82"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 160, id: "2AB359166DFA3914" }
+				{
+					type: "item"
+					item: { id: "minecraft:gunpowder", count: 1 }
+					count: 8
+					id: "23FBBD36972D9784"
+				}
+			]
+			dependencies: [ "180E808D8AAA475A" ]
+		}
+		{
+			id: "232565750F556831"
+			icon: { id: "regions_unexplored:blue_bioshroom_stem" }
+			x: 2.5d
+			y: 2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "biome"
+					biome: "regions_unexplored:bioshroom_caves"
+					id: "1FEE9BBD732C2B6E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 80, id: "1A9ABFDA7AE6DD54" }
+				{
+					type: "item"
+					item: { id: "minecraft:brown_mushroom", count: 1 }
+					count: 8
+					id: "263ABCD5174D9929"
+				}
+			]
+			dependencies: [ "6812DEA41CDC67CB" ]
+		}
+		{
+			id: "4909B21E6A6C0F5D"
+			icon: { id: "regions_unexplored:blue_bioshroom_stem" }
+			x: 5.0d
+			y: 2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "regions_unexplored:blue_bioshroom_stem", count: 1 }
+					count: 8
+					id: "374BAFD0B09B8586"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 90, id: "17D83A68BAF0DCE7" }
+				{
+					type: "item"
+					item: { id: "regions_unexplored:blue_bioshroom_planks", count: 1 }
+					count: 8
+					id: "6E4F9A5B47FD341F"
+				}
+			]
+			dependencies: [ "232565750F556831" ]
+		}
+		{
+			id: "6FDC792134202695"
+			icon: { id: "regions_unexplored:palm_log" }
+			x: 7.5d
+			y: 2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "regions_unexplored:palm_log", count: 1 }
+					count: 8
+					id: "4376BBA1A72AA72E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 70, id: "48174D8E037B02FD" }
+				{
+					type: "item"
+					item: { id: "minecraft:sand", count: 1 }
+					count: 16
+					id: "17924DD8951B0300"
+				}
+			]
+			dependencies: [ "6857DFAE75F10508" ]
+		}
+		{
+			id: "2EC0948AD6F40A4A"
+			icon: { id: "minecraft:redstone" }
+			x: 10.0d
+			y: 2.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "biome"
+					biome: "regions_unexplored:redstone_caves"
+					id: "77AEB88B39FEAE81"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 120, id: "2F96DEA138568187" }
+				{
+					type: "item"
+					item: { id: "minecraft:redstone", count: 1 }
+					count: 16
+					id: "78CF2B6783B9F4CD"
+				}
+			]
+			dependencies: [ "4909B21E6A6C0F5D" ]
+		}
+		{
+			id: "44B1A6F160366523"
+			icon: { id: "yungscavebiomes:ancient_sandstone" }
+			x: 2.5d
+			y: 5.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "biome"
+					biome: "yungscavebiomes:lost_caves"
+					id: "6808F36AC711CB19"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 110, id: "55969BD5682F1E87" }
+				{
+					type: "item"
+					item: { id: "minecraft:sand", count: 1 }
+					count: 16
+					id: "15044DC7D60FA2DD"
+				}
+			]
+			dependencies: [ "232565750F556831" ]
+		}
+		{
+			id: "21B12C2894B80449"
+			icon: { id: "yungscavebiomes:prickly_peach_cactus" }
+			x: 5.0d
+			y: 5.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "yungscavebiomes:prickly_peach_cactus", count: 1 }
+					count: 2
+					id: "5D81202B28626068"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 100, id: "3E23807055B10FBD" }
+				{
+					type: "item"
+					item: { id: "minecraft:cactus", count: 1 }
+					count: 4
+					id: "1349939CDE0C5A04"
+				}
+			]
+			dependencies: [ "44B1A6F160366523" ]
+		}
+		{
+			id: "42723D15175D7A5C"
+			icon: { id: "yungscavebiomes:ancient_sandstone" }
+			x: 7.5d
+			y: 5.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "kill"
+					entity: "yungscavebiomes:sand_snapper"
+					value: 1
+					id: "39D58A5CEF0381C6"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 150, id: "1D506F869432EA0F" }
+				{
+					type: "item"
+					item: { id: "minecraft:iron_ingot", count: 1 }
+					count: 4
+					id: "68A76C03E5072ACF"
+				}
+			]
+			dependencies: [ "44B1A6F160366523" ]
+		}
+		{
+			id: "10250A01467DFA81"
+			icon: { id: "yungscavebiomes:ancient_armor_trim_smithing_template" }
+			x: 10.0d
+			y: 5.0d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "yungscavebiomes:ancient_armor_trim_smithing_template"
+						count: 1
+					}
+					count: 1
+					id: "3A9B8EF89EEC8866"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 180, id: "6450F6335A7F05DF" }
+				{
+					type: "item"
+					item: { id: "minecraft:copper_ingot", count: 1 }
+					count: 8
+					id: "3E8FA0BAD9B4C725"
+				}
+			]
+			dependencies: [ "42723D15175D7A5C" ]
+		}
+		{
+			id: "712116AD21FBA6D1"
+			icon: { id: "yungscavebiomes:rare_ice" }
+			x: 5.0d
+			y: 7.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "biome"
+					biome: "yungscavebiomes:frosted_caves"
+					id: "4F8802CD6B93383E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 130, id: "40EE11530F90146F" }
+				{
+					type: "item"
+					item: { id: "minecraft:ice", count: 1 }
+					count: 16
+					id: "7186F235834CB762"
+				}
+			]
+			dependencies: [ "44B1A6F160366523" ]
+		}
+		{
+			id: "51B985A6BDBD1467"
+			icon: { id: "yungscavebiomes:ice_sheet" }
+			x: 7.5d
+			y: 7.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "kill"
+					entity: "yungscavebiomes:ice_cube"
+					value: 1
+					id: "69E39A8DF1D41198"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 150, id: "27A0674FD3F32F89" }
+				{
+					type: "item"
+					item: { id: "minecraft:snowball", count: 1 }
+					count: 16
+					id: "1D0199323D1D7E39"
+				}
+			]
+			dependencies: [ "712116AD21FBA6D1" ]
+		}
+		{
+			id: "152F34F9DC63FBC0"
+			icon: { id: "yungscavebiomes:rare_ice" }
+			x: 10.0d
+			y: 7.5d
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "yungscavebiomes:rare_ice", count: 1 }
+					count: 4
+					id: "5123F896F95E7DD7"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 160, id: "1555E3BC1A2E370C" }
+				{
+					type: "item"
+					item: { id: "minecraft:blue_ice", count: 1 }
+					count: 4
+					id: "7E9DA7CCBA8C30A8"
+				}
+			]
+			dependencies: [ "712116AD21FBA6D1" ]
+		}
+		{
+			id: "70AE8086A751AF61"
+			icon: { id: "hybrid_aquatic:diving_helmet" }
+			x: 12.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "regions_unexplored:magnolia_log", count: 1 }
+					count: 1
+					id: "23C6C60126483A1F"
+				}
+				{
+					type: "item"
+					item: { id: "hybrid_aquatic:diving_helmet", count: 1 }
+					count: 1
+					id: "2183E4BC0E48542E"
+				}
+				{
+					type: "item"
+					item: { id: "yungscavebiomes:ancient_sandstone", count: 1 }
+					count: 1
+					id: "22589816EA5E78E3"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 300, id: "20BB889E65003CFA" }
+				{
+					type: "item"
+					item: { id: "minecraft:golden_carrot", count: 1 }
+					count: 8
+					id: "171DE6551839EF1C"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 16
+					id: "147E0F26F2A8B3C4"
+				}
+			]
+			dependencies: [
+				"6857DFAE75F10508"
+				"63FA4338B479955F"
+				"10250A01467DFA81"
+				"152F34F9DC63FBC0"
+			]
+		}
+	]
+}

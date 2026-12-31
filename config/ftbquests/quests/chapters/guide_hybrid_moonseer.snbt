@@ -82,7 +82,7 @@
 			size: 1.35d
 			tasks: [ { type: "checkmark", id: "1DC37230E9322C56" } ]
 			rewards: [
-				{ type: "xp", xp: 40, id: "194B75231D1D8D7C" }
+				{ type: "xp", xp: 60, id: "194B75231D1D8D7C" }
 				{
 					type: "item"
 					item: { id: "astralsorcery:stardust", count: 1 }
@@ -120,7 +120,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 140, id: "52D7AE6C2E8036EA" }
+				{ type: "xp", xp: 170, id: "52D7AE6C2E8036EA" }
 				{
 					type: "item"
 					item: { id: "astralsorcery:stardust", count: 1 }
@@ -158,7 +158,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 150, id: "2657FD283C40BD46" }
+				{ type: "xp", xp: 180, id: "2657FD283C40BD46" }
 				{
 					type: "item"
 					item: { id: "hexalia:mandrake_stew", count: 1 }
@@ -214,7 +214,7 @@
 		}
 		{
 			id: "7814D693C7B13235"
-			icon: { id: "divinerpg:moon_clock" }
+			icon: { id: "eternal_starlight:lunar_berries" }
 			x: 5.0d
 			y: 0.0d
 			shape: "diamond"
@@ -222,7 +222,7 @@
 			tasks: [
 				{
 					type: "kill"
-					entity: "divinerpg:lady_luna"
+					entity: "eternal_starlight:lunar_monstrosity"
 					value: 1
 					id: "66B99B76F62744F2"
 				}

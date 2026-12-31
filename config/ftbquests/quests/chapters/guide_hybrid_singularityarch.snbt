@@ -85,8 +85,8 @@
 				{ type: "xp", xp: 75, id: "11D10C2500F759F5" }
 				{
 					type: "item"
-					item: { id: "mekanism:alloy_atomic", count: 1 }
-					count: 4
+					item: { id: "mekanism:ingot_osmium", count: 1 }
+					count: 8
 					id: "1F2D776ECFACFF92"
 				}
 				{
@@ -129,14 +129,14 @@
 				{ type: "xp", xp: 240, id: "604DF37F4AB52877" }
 				{
 					type: "item"
-					item: { id: "mekanism:alloy_atomic", count: 1 }
-					count: 4
+					item: { id: "oritech:biosteel_ingot", count: 1 }
+					count: 8
 					id: "178EE33DE2CA931B"
 				}
 				{
 					type: "item"
-					item: { id: "oritech:plutonium_pellet", count: 1 }
-					count: 2
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 12
 					id: "62235E061AB45B09"
 				}
 			]
@@ -174,13 +174,13 @@
 				{
 					type: "item"
 					item: { id: "megacells:sky_steel_ingot", count: 1 }
-					count: 8
+					count: 4
 					id: "3F8E6351EFCB081C"
 				}
 				{
 					type: "item"
-					item: { id: "powah:crystal_nitro", count: 1 }
-					count: 2
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 12
 					id: "46452A03F1EBAE4A"
 				}
 			]
@@ -249,21 +249,15 @@
 				{ type: "xp", xp: 340, id: "64D965DF16688B51" }
 				{
 					type: "item"
-					item: { id: "vyx:keystone_pressure", count: 1 }
-					count: 1
-					id: "6AB637B0E4F54E75"
-				}
-				{
-					type: "item"
 					item: { id: "minecraft:golden_apple", count: 1 }
 					count: 3
-					id: "16D63AF58906E61C"
+					id: "6AB637B0E4F54E75"
 				}
 				{
 					type: "item"
 					item: { id: "minecraft:experience_bottle", count: 1 }
 					count: 16
-					id: "7E790A65CC81B904"
+					id: "16D63AF58906E61C"
 				}
 			]
 			dependencies: [ "1A8C38BEE1D5FABC", "66C668122A98A45E", "66C82008562D9A3E" ]
@@ -287,21 +281,15 @@
 				{ type: "xp", xp: 450, id: "2BFE2C0FBDEA5F46" }
 				{
 					type: "item"
-					item: { id: "mekanism:pellet_antimatter", count: 1 }
-					count: 1
+					item: { id: "megacells:sky_steel_ingot", count: 1 }
+					count: 8
 					id: "5E8EFE9D72E21D76"
-				}
-				{
-					type: "item"
-					item: { id: "megacells:cell_component_1m", count: 1 }
-					count: 1
-					id: "2CC3E1A6959A6131"
 				}
 				{
 					type: "item"
 					item: { id: "minecraft:experience_bottle", count: 1 }
 					count: 24
-					id: "43FE5EA0F2302628"
+					id: "2CC3E1A6959A6131"
 				}
 			]
 			dependencies: [ "71C8E7B90FD8914F" ]

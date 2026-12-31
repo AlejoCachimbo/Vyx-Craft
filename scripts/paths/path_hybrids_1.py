@@ -47,9 +47,9 @@ TREES = [
                 "xp": 60,
                 "shape": "hexagon",
                 "desc": [
-                    "Technomancer fuses Cybernetic Architect, Source Weaver, and Stargazer into a starlight-powered AE2 Source network that routes glyphs, wireless channels, and celestial energy as one system. Unlocking this page requires completing all three parent Tier-3 Gateway Milestones (Cybernetic Architect, Source Weaver, and Stargazer — solo or shared across your FTB Team).",
-                    "Always-On Bonus (Slot 2): +12% spell power, +75 max mana. Trait: Killing with a spell grants Haste II for 10s; +10% bonus spell power under the night sky.",
-                    "Path Harmony: Matching Engineer or Archmage in Slot 1 grants +10% Elemental Resonance damage while this Crest is attuned in Slot 2.",
+                    "Technomancer joins Cybernetic Architect, Source Weaver, and Stargazer. Your ME network stores Source and Prismatic Lumen, and your glyph spells do the damage. The three parent Tier 3 Gateway Milestones open this page.",
+                    "Slot 2 bonus: +12% spell power, +75 max mana. Trait: Killing with a spell grants Haste II for 10s. You also get +10% bonus spell power under the night sky. Only one Slot 2 buff can be attuned at a time.",
+                    "Path Harmony: attune Engineer or Archmage in Slot 1 for +10% Elemental Resonance damage while this Crest is attuned in Slot 2.",
                 ],
             },
             {
@@ -59,14 +59,14 @@ TREES = [
                 "x": 2.5,
                 "y": -2.5,
                 "deps": ["tm_intro"],
-                "item": "ae2:interface arseng:cable_source_acceptor ars_nouveau:alchemical_sourcelink",
+                "item": "arseng:me_source_jar arseng:cable_source_acceptor ars_nouveau:alchemical_sourcelink",
                 "icon": "arseng:cable_source_acceptor",
-                "reward": "arseng:me_source_jar ae2:fluix_smart_cable*16",
+                "reward": "arseng:source_storage_cell_4k ae2:fluix_smart_cable*16",
                 "xp": 160,
                 "shape": "square",
                 "desc": [
-                    "Pair an ME Interface and an Ars Energistique Cable Source Acceptor with an Alchemical Sourcelink so potion-fed Source flows directly onto your ME cable bus alongside crafting requests.",
-                    "Link the sourcelink with a Dominion Wand to ditch bulky jar chains and feed your spell lines straight from digital drives.",
+                    "Build the Source chain in this order. An Alchemical Sourcelink consumes potions from adjacent potion jars and sends Source to nearby Source Jars.",
+                    "Put an ME Source Jar on your ME network to store Source in cells. An ME Source Converter (cable form) on the cable feeds Ars machines that sit away from the jar.",
                 ],
             },
             {
@@ -76,14 +76,14 @@ TREES = [
                 "x": 2.5,
                 "y": 0.0,
                 "deps": ["tm_intro"],
-                "item": "ars_nouveau:rotating_spell_turret astralsorcery:resonating_gem eternal_starlight:aethersent_ingot",
+                "item": "ars_nouveau:rotating_spell_turret ars_nouveau:spell_prism astralsorcery:resonating_gem",
                 "icon": "ars_nouveau:rotating_spell_turret",
-                "reward": "ars_nouveau:spell_prism*2 astralsorcery:aquamarine*8",
+                "reward": "astralsorcery:aquamarine*8 ars_nouveau:source_gem*4",
                 "xp": 175,
                 "shape": "square",
                 "desc": [
-                    "Combine an Adjustable Spell Turret with Astral Sorcery Resonating Gems and Eternal Starlight Aethersent to anchor open-sky firing lanes powered by starlight.",
-                    "Bounce turret beams through Spell Prisms under the night sky to sweep mob arenas and harvest farms while staying ready for your nocturnal spell-power bonus.",
+                    "Place an Adjustable Spell Turret where it can see the target area and link it to a Source Jar. Inscribe a projectile spell on Spell Parchment, then power the turret with a redstone signal.",
+                    "Use a Spell Prism to bounce your own projectile spells around a corner. Keep the Resonating Gem for Astral Sorcery infusions at the same night sky base. Astral crafting works at night, and this Crest adds 10% spell power then.",
                 ],
             },
             {
@@ -93,14 +93,14 @@ TREES = [
                 "x": 2.5,
                 "y": 2.5,
                 "deps": ["tm_intro"],
-                "item": "appliedas:constellation_core extendedae:wireless_connect computercraft:redstone_relay",
+                "item": "appliedas:constellation_core extendedae:wireless_connect extendedae:wireless_hub",
                 "icon": "appliedas:constellation_core",
-                "reward": "extendedae:wireless_tool computercraft:cable*16",
+                "reward": "extendedae:wireless_tool ae2:fluix_smart_cable*8",
                 "xp": 180,
                 "shape": "square",
                 "desc": [
-                    "Link an Applied Astral Constellation Core across your base with ExtendedAE ME Wireless Connectors and a CC: Tweaked Redstone Relay.",
-                    "Run a short Lua pulse loop on the relay to gate starlight infusions, toggle automated spell turrets, and keep distant observatory chunks wired into one clean AE2 trunk.",
+                    "Install the Constellation Core in your ME network. It stores Prismatic Lumen, and attunements that use lumen spend it when the craft completes.",
+                    "Link a second subnet with an ME Wireless Connector, and use a Wireless Hub to extend wireless terminal access to your observatory.",
                 ],
             },
             {
@@ -113,11 +113,11 @@ TREES = [
                 "item": "bosses_of_mass_destruction:obsidian_heart",
                 "icon": "bosses_of_mass_destruction:obsidian_heart",
                 "reward": "astralsorcery:starmetal_ingot*4 minecraft:experience_bottle*16",
-                "xp": 260,
+                "xp": 300,
                 "shape": "diamond",
                 "desc": [
-                    "Explore the outer End islands to locate an Obsidilith Arena and shatter its active shielding runes. Bring reliable flight or ender pearls, blast protection, and ranged spell pressure to break the monument down.",
-                    "Loot the Obsidian Heart from the arena chest after victory to prove your starlight-networked caster can crack an ancient arcane construct.",
+                    "Find an Obsidilith Arena on the outer End islands. The Obsidilith shields itself and teleports, so bring ranged spells and a way back if you fall.",
+                    "Open the arena chest after the kill. It can hold an Obsidian Heart. Hold one Heart to finish this trial.",
                 ],
             },
             {
@@ -134,8 +134,8 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.35,
                 "desc": [
-                    "Craft the Crest of the Technomancer shapelessly from an ME Interface, ME Wireless Connector, Rotating Spell Turret, Cable Source Acceptor, Starmetal Ingot, and a Tier 3 Catalyst (check EMI).",
-                    "Right-click the Crest to attune it into Slot 2 for +12% spell power, +75 max mana, Haste II for 10s on spell kills, and +10% bonus spell power under the night sky. Pair with Engineer or Archmage in Slot 1 for Path Harmony (+10% Resonance damage).",
+                    "Craft the Crest of the Technomancer in any crafting grid from an ME Interface, an ME Wireless Connector, an Adjustable Spell Turret, a Cable Source Acceptor, a Starmetal Ingot, and a Tier 3 Catalyst. Check EMI for the shapeless recipe.",
+                    "Right-click the Crest to attune it in Slot 2 for +12% spell power and +75 max mana. Spell kills grant Haste II for 10s, and you get +10% spell power under the night sky. Engineer or Archmage in Slot 1 gives Path Harmony. Shift and right click clears Slot 2.",
                 ],
             },
         ],
@@ -176,9 +176,9 @@ TREES = [
                 "xp": 60,
                 "shape": "hexagon",
                 "desc": [
-                    "Spellwright unites Contraption Engineer, Grand Enchanter, and Thaumic Scholar into kinetic enchanting lines, Apotheosis gem-cutting belts, and aspect-driven factories. Unlocking this page requires completing all three parent Tier-3 Gateway Milestones (Contraption Engineer, Grand Enchanter, and Thaumic Scholar).",
-                    "Always-On Bonus (Slot 2): +1.5 luck, +0.75 block reach, +40 max mana. Trait: Every mined block has a 6% chance to grant 6 XP and restore 5 mana.",
-                    "Path Harmony: Matching Engineer or Archmage in Slot 1 grants +10% Elemental Resonance damage while this Crest is attuned in Slot 2.",
+                    "Spellwright joins Contraption Engineer, Grand Enchanter, and Thaumic Scholar. Create machines cut your gems and move your parts while Apotheosis and Thaumaturge gear carry the build. The three parent Tier 3 Gateway Milestones open this page.",
+                    "Slot 2 bonus: +1.5 luck, +0.75 block reach, +40 max mana. Trait: Every mined block has a 6% chance to grant 6 XP and restore 5 mana. Only one Slot 2 buff can be attuned at a time.",
+                    "Path Harmony: attune Engineer or Archmage in Slot 1 for +10% Elemental Resonance damage while this Crest is attuned in Slot 2.",
                 ],
             },
             {
@@ -194,8 +194,8 @@ TREES = [
                 "xp": 160,
                 "shape": "square",
                 "desc": [
-                    "Set a Create Enchantment Industry Gem Cutter over a depot or belt fed by a Fluid Tank of Crystal Essence, and let a Mechanical Arm and Brass Chutes keep gems and salvaged affix loot moving nonstop.",
-                    "Wear Engineer's Goggles to verify essence costs and purity tiers before each automated cut.",
+                    "Place the Gem Cutter with a Fluid Tank two blocks below it. Fill the tank with Crystal Essence. The cutter reads that tank, and a tank that is too small blocks the most expensive cuts.",
+                    "Feed Apotheosis gems in on a depot or belt and let a Mechanical Arm load the cutter. Brass Chutes move cut gems onward. Wear Engineer Goggles to read essence costs before a run.",
                 ],
             },
             {
@@ -211,8 +211,8 @@ TREES = [
                 "xp": 175,
                 "shape": "square",
                 "desc": [
-                    "Surround your Apothic Enchanting setup with Echoing Deepshelves and Gem-Fused Slates beside a Thaumaturge Vis Resonator so high-arcana enchanting and arcane crafting share one fortified study.",
-                    "Keeping ambient Vis steady lets you weave aspected gear alongside perfect enchants and socketing sigils.",
+                    "Ring your enchanting table with Echoing Deepshelves and Gem-Fused Slates so the table reaches its top level. Put a Vis Resonator by your arcane workbench to check local Vis before you craft.",
+                    "Use the same room for both jobs. Enchant and socket gear at the table first. Then do Thaumic infusions at the workbench while the Vis level is high.",
                 ],
             },
             {
@@ -222,14 +222,14 @@ TREES = [
                 "x": 2.5,
                 "y": 2.5,
                 "deps": ["swr_intro"],
-                "item": "create:mechanical_mixer thaumaturge:smelter_basic forbidden_arcanus:aureal_bottle",
+                "item": "create:mechanical_mixer thaumaturge:smelter_basic thaumaturge:alembic",
                 "icon": "thaumaturge:smelter_basic",
                 "reward": "thaumaturge:tube*8 thaumaturge:alumentum*4",
                 "xp": 175,
                 "shape": "square",
                 "desc": [
-                    "Route surplus factory scrap and cobblestone into a Thaumaturge Essentia Smeltery next to a Create Mechanical Mixer and basin, keeping an Aureal Bottle ready for Forbidden & Arcanus rituals.",
-                    "Heated mixing bridges Brass, Salis Mundus, and Essentia Crystals straight into Thaumium production.",
+                    "Run scrap through an Essentia Smeltery to break it into essentia slurry. An Arcane Alembic distills the slurry, and Bellows on the side make the smelter faster.",
+                    "Keep a Mechanical Mixer and Basin next in line for your Create mixes. Thaumium itself is made in a Crucible, so spend slurry on aspects first and melt Thaumium there.",
                 ],
             },
             {
@@ -242,11 +242,11 @@ TREES = [
                 "item": "mobs_of_mythology:automaton_head",
                 "icon": "mobs_of_mythology:automaton_head",
                 "reward": "create:precision_mechanism*3 minecraft:experience_bottle*12",
-                "xp": 220,
+                "xp": 300,
                 "shape": "diamond",
                 "desc": [
-                    "Track down an Automaton Structure in mountain biomes and dismantle the Bronze Automaton guarding it. Bring sturdy armor, food, and knockback control for its heavy melee swings.",
-                    "Hold the Automaton Head before spending it — it can also craft three Create Precision Mechanisms with a gear and gold ingot.",
+                    "Find an Automaton Structure and kill the Automaton inside. It hits hard in melee, so keep knockback resistance and healing ready.",
+                    "Hold the Automaton Head it drops to finish the trial. You can later craft the Head with Automaton Gear and a Gold Ingot for three Precision Mechanisms.",
                 ],
             },
             {
@@ -263,8 +263,8 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.35,
                 "desc": [
-                    "Craft the Crest of the Spellwright shapelessly from a Mechanical Arm, Infuser, Brass Bookshelf, Gem-Fused Slate, Vis Battery, and a Tier 3 Catalyst (check EMI).",
-                    "Right-click the Crest to attune it into Slot 2 for +1.5 luck, +0.75 block reach, +40 max mana, and a 6% chance per mined block to grant 6 XP and restore 5 mana. Pair with Engineer or Archmage in Slot 1 for Path Harmony (+10% Resonance damage).",
+                    "Craft the Crest of the Spellwright in any crafting grid from a Mechanical Arm, an Infuser, a Brass Bookshelf, a Gem-Fused Slate, a Vis Battery, and a Tier 3 Catalyst. Check EMI for the shapeless recipe.",
+                    "Right-click the Crest to attune it in Slot 2 for +1.5 luck, +0.75 block reach, and +40 max mana. Mined blocks have a 6% chance to grant 6 XP and restore 5 mana. Engineer or Archmage in Slot 1 gives Path Harmony. Shift and right click clears Slot 2.",
                 ],
             },
         ],
@@ -305,9 +305,9 @@ TREES = [
                 "xp": 60,
                 "shape": "hexagon",
                 "desc": [
-                    "Soul Machinist binds Atomic & Orbital Scientist, Demonologist, and Soul Reaper so fission and antimatter reactors run on spirit-mined uranium, Goety soul reservoirs, and harvested Malum spirits. Unlocking this page requires completing all three parent Tier-3 Gateway Milestones (Atomic & Orbital Scientist, Demonologist, and Soul Reaper).",
-                    "Always-On Bonus (Slot 2): +5 armor, +2 armor toughness, +4% crit chance. Trait: Falling below 40% health grants Absorption II for 10s (80s CD); kills below 30% HP restore 20 soul energy.",
-                    "Path Harmony: Matching Engineer or Occultist in Slot 1 grants +10% Elemental Resonance damage while this Crest is attuned in Slot 2.",
+                    "Soul Machinist joins Atomic and Orbital Scientist, Demonologist, and Soul Reaper. Reactors make your power, miner spirits dig your ores, and Malum spirits craft your dark alloys. The three parent Tier 3 Gateway Milestones open this page.",
+                    "Slot 2 bonus: +5 armor, +2 armor toughness, +4% crit chance. Trait: Falling below 40% health grants Absorption II for 10s (80s CD). Kills below 30% HP restore 20 soul energy. Only one Slot 2 buff can be attuned at a time.",
+                    "Path Harmony: attune Engineer or Occultist in Slot 1 for +10% Elemental Resonance damage while this Crest is attuned in Slot 2.",
                 ],
             },
             {
@@ -323,8 +323,8 @@ TREES = [
                 "xp": 175,
                 "shape": "square",
                 "desc": [
-                    "Power your chemical hall wirelessly through Hardened Ender Gates while an Occultism Dimensional Mineshaft pulls uranium, osmium, and Iesnium out of the spirit world and a Goety Arca banks home Soul Energy.",
-                    "Eliminating cable clutter around your chalk circles keeps both rituals and fuel refinement safe to run side by side.",
+                    "Staff a Dimensional Mineshaft with a miner spirit in the top lamp slot. Put the ores you want in the bottom slots. Empty the output often, or pull it out with hoppers.",
+                    "An Arca stores and gives out your Soul Energy for Goety work, so nearby rituals do not need you to carry a Totem. Hardened Ender Gates move FE through the air between linked gates, which keeps cable out of chalk circles.",
                 ],
             },
             {
@@ -340,8 +340,8 @@ TREES = [
                 "xp": 175,
                 "shape": "square",
                 "desc": [
-                    "Forge Cursed Metal Ingots beside Malum Soul-Stained Steel and Corail Tombstone Essence of Undeath to bridge dark contracts with scythe-harvested spirit alloys.",
-                    "These reagents feed both Goety ritual gear and Malum's spirit crafting altars.",
+                    "Stock the two alloys for two different jobs. Cursed Ingots craft Goety gear and ritual parts. Soul-Stained Steel is Malum spirit steel for its weapons and armor.",
+                    "Essence of Undeath is a Tombstone crafting input. Below 40% health this Crest grants Absorption II, and kills while you are below 30% health restore 20 Goety soul energy. Plan fights around that low health window.",
                 ],
             },
             {
@@ -351,14 +351,14 @@ TREES = [
                 "x": 2.5,
                 "y": 2.5,
                 "deps": ["sm_intro"],
-                "item": "mekanismgenerators:fission_reactor_port evilcraft:dark_tank malum:arcane_spirit*4",
+                "item": "mekanismgenerators:fission_reactor_port malum:arcane_spirit*4 malum:wicked_spirit*2",
                 "icon": "mekanismgenerators:fission_reactor_port",
                 "reward": "mekanismgenerators:fission_reactor_casing*4 mekanism:upgrade_speed*2",
                 "xp": 185,
                 "shape": "square",
                 "desc": [
-                    "Pair Fission Reactor Ports with an EvilCraft Dark Tank and bottled Malum Arcane Spirits so bulk coolant buffers and spirit infusions share one fortified containment bay.",
-                    "Route spirit-mined fissile fuel carefully and monitor waste tanks before pushing reactor burn rates.",
+                    "Build the fission reactor casing multiblock and put Reactor Ports in the casing walls. Ports pass fuel, coolant, and waste in and out. Check EMI for the full casing layout.",
+                    "The same hall crafts Iesnium in this pack. Enriched Refined Obsidian plus one Arcane Spirit, one Wicked Spirit, and Otherstone make three Iesnium Ingots. Check EMI.",
                 ],
             },
             {
@@ -374,8 +374,8 @@ TREES = [
                 "xp": 290,
                 "shape": "diamond",
                 "desc": [
-                    "Locate a Final Terminal in the End, clear the Void Key frames for four Void Shards, and activate the roof Void Shrine to summon The Ender Keeper. Recall servants before it drains them and blink away from its pull-and-burst explosion.",
-                    "Defeat The Ender Keeper for kill credit and check the shrine afterward for a Shrouded Blueprint.",
+                    "Find a Final Terminal in the End. Void Keys unlock its locked Void Frames, and the Void Shrine on the roof summons the Ender Keeper.",
+                    "Kill the Ender Keeper for credit. Check the terminal vaults afterward for a Shrouded Blueprint.",
                 ],
             },
             {
@@ -392,8 +392,8 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.35,
                 "desc": [
-                    "Craft the Crest of the Soul Machinist shapelessly from a Fission Reactor Port, Hardened Ender Gate, Stable Wormhole, Cursed Metal Ingot, Hallowed Gold Ingot, and a Tier 3 Catalyst (check EMI).",
-                    "Right-click the Crest to attune it into Slot 2 for +5 armor, +2 armor toughness, +4% crit chance, Absorption II below 40% HP (80s CD), and 20 soul energy on kills below 30% HP. Pair with Engineer or Occultist in Slot 1 for Path Harmony (+10% Resonance damage).",
+                    "Craft the Crest of the Soul Machinist in any crafting grid from a Fission Reactor Port, a Hardened Ender Gate, a Stable Wormhole, a Cursed Ingot, a Hallowed Gold Ingot, and a Tier 3 Catalyst. Check EMI for the shapeless recipe.",
+                    "Right-click the Crest to attune it in Slot 2 for +5 armor, +2 armor toughness, and +4% crit chance. Below 40% health you get Absorption II for 10s (80s CD), and kills below 30% HP restore 20 soul energy. Engineer or Occultist in Slot 1 gives Path Harmony. Shift and right click clears Slot 2.",
                 ],
             },
         ],
@@ -434,9 +434,9 @@ TREES = [
                 "xp": 60,
                 "shape": "hexagon",
                 "desc": [
-                    "Blood Engineer combines Heavy Industrialist, Blood Mage, and Contraption Engineer into pressurized blood refineries where pumps, mechanical mixers, oil barrels, and sacrificial altars share one fluid network. Unlocking this page requires completing all three parent Tier-3 Gateway Milestones (Heavy Industrialist, Blood Mage, and Contraption Engineer).",
-                    "Always-On Bonus (Slot 2): +6 max health, +6% attack damage, +0.5 block reach. Trait: Melee hits have a 12% chance to heal 2.5 health and apply brief Haste I.",
-                    "Path Harmony: Matching Engineer or Occultist in Slot 1 grants +10% Elemental Resonance damage while this Crest is attuned in Slot 2.",
+                    "Blood Engineer joins Heavy Industrialist, Blood Mage, and Contraption Engineer. Pumps and pipes move EvilCraft Blood and NeoVitae Essentia Vitae between one altar hall and your Create lines. The three parent Tier 3 Gateway Milestones open this page.",
+                    "Slot 2 bonus: +6 max health, +6% attack damage, +0.5 block reach. Trait: Melee hits have a 12% chance to heal 2.5 health and apply brief Haste I. Only one Slot 2 buff can be attuned at a time.",
+                    "Path Harmony: attune Engineer or Occultist in Slot 1 for +10% Elemental Resonance damage while this Crest is attuned in Slot 2.",
                 ],
             },
             {
@@ -452,8 +452,8 @@ TREES = [
                 "xp": 160,
                 "shape": "square",
                 "desc": [
-                    "Drive an Immersive Engineering Fluid Pump off LV power to pull liquid blood from an EvilCraft Sanguinary Pedestal straight into a NeoVitae Ara Vitae upgraded with Displacement Runes.",
-                    "Displacement Runes multiply piped transfer rates so your industrial pumps never outpace the altar's internal buffer.",
+                    "Put a tank next to the Sanguinary Pedestal. The pedestal drains blood from blood stains in the area and puts Blood into nearby tanks.",
+                    "Pipe that tank to a NeoVitae Ara Vitae with a powered Fluid Pump. Each Displacement Rune on the altar moves 1.2 times more Essentia Vitae per pulse, in and out.",
                 ],
             },
             {
@@ -469,8 +469,8 @@ TREES = [
                 "xp": 165,
                 "shape": "square",
                 "desc": [
-                    "In Vyx-Craft, a Create Mechanical Mixer over a Basin converts EvilCraft Blood and NeoVitae Essentia Vitae 1:1 with zero loss, and turns Condensed Blood directly into Essentia Vitae.",
-                    "Pipe that output into a Create Spout to fill Smooth Stone into Tabula Rasa and upgrade slates continuously on a moving belt.",
+                    "In this pack a Mechanical Mixer turns one Condensed Blood into 500 mB of Essentia Vitae. Check EMI for the exact recipe.",
+                    "Feed that fluid to a Spout over Smooth Stone. 500 mB makes one Tabula Rasa. A second spout pass with 1000 mB of EvilCraft Blood turns it into Tabula Robur.",
                 ],
             },
             {
@@ -482,12 +482,12 @@ TREES = [
                 "deps": ["be_intro"],
                 "item": "createdieselgenerators:oil_barrel*2 createaddition:electric_motor oritech:fluid_pipe*6",
                 "icon": "createdieselgenerators:oil_barrel",
-                "reward": "createaddition:copper_spool*4 oritech:fluid_pipe*12",
+                "reward": "createaddition:copper_spool*4 immersiveengineering:fluid_pipe*12",
                 "xp": 170,
                 "shape": "square",
                 "desc": [
-                    "Stack Create Diesel Generators Oil Barrels to store deep blood reserves, branch lines with Oritech Fluid Pipes, and power your kinetic mixers directly off your FE grid using an Electric Motor.",
-                    "One unified refinery floor can run biodiesel fermentation, slate spouting, and blood repair chests side by side.",
+                    "Power the line with an Electric Motor, which turns FE power into rotation for mixers and pumps. Run fluid lines between Oil Barrels with Oritech Fluid Pipes.",
+                    "Use this FE rotation for the mixer and spout in the previous quest. One power line then runs blood conversion and slate filling side by side.",
                 ],
             },
             {
@@ -497,14 +497,14 @@ TREES = [
                 "x": 5.0,
                 "y": 0.0,
                 "deps": ["be_bridge_a", "be_bridge_b", "be_bridge_c"],
-                "item": "graveyard:corruption",
+                "item": {"type": "kill", "entity": "graveyard:lich", "value": 1},
                 "icon": "graveyard:corruption",
                 "reward": "evilcraft:blood_waxed_coal*8 neovitae:tabula_robur*2",
-                "xp": 220,
+                "xp": 300,
                 "shape": "diamond",
                 "desc": [
-                    "Find a Lich Prison on deep or frozen oceans, assemble the three Bone Staff fragments with a full Vial of Blood at night, and wake the Corrupted Champion.",
-                    "Hold Corruption afterward — it fuels EvilCraft Dark Power Gems and satisfies early dark ritual slots.",
+                    "Find a Graveyard altar. Fill a Vial of Blood by killing villagers with a Bone Dagger, lay the two staff ends and the middle piece in order on the altar, and pour the vial at night.",
+                    "Kill the Corrupted Champion for credit. Corruption also drops from graveyard mobs and crypts, so this quest asks for the Champion kill itself, not a chance drop.",
                 ],
             },
             {
@@ -521,8 +521,8 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.35,
                 "desc": [
-                    "Craft the Crest of the Blood Engineer shapelessly from a Fluid Pump, Oritech Fluid Pipe, Displacement Rune, Condensed Blood, Create Spout, and a Tier 3 Catalyst (check EMI).",
-                    "Right-click the Crest to attune it into Slot 2 for +6 max health, +6% attack damage, +0.5 block reach, and a 12% chance on melee hits to heal 2.5 health and apply Haste I. Pair with Engineer or Occultist in Slot 1 for Path Harmony (+10% Resonance damage).",
+                    "Craft the Crest of the Blood Engineer in any crafting grid from a Fluid Pump, an Oritech Fluid Pipe, a Displacement Rune, Condensed Blood, a Create Spout, and a Tier 3 Catalyst. Check EMI for the shapeless recipe.",
+                    "Right-click the Crest to attune it in Slot 2 for +6 max health, +6% attack damage, and +0.5 block reach. Melee hits have a 12% chance to heal 2.5 health and apply Haste I. Engineer or Occultist in Slot 1 gives Path Harmony. Shift and right click clears Slot 2.",
                 ],
             },
         ],
@@ -563,9 +563,9 @@ TREES = [
                 "xp": 60,
                 "shape": "hexagon",
                 "desc": [
-                    "Power Trooper unites Cybernetic Architect, Relic Hunter, and Artillerist into pneumatic exo-armor backed by wireless AE2 logistics, leveled relics, and radar-guided artillery. Unlocking this page requires completing all three parent Tier-3 Gateway Milestones (Cybernetic Architect, Relic Hunter, and Artillerist).",
-                    "Always-On Bonus (Slot 2): +4 armor, +10% projectile damage, +1.5 luck. Trait: Sprinting hits apply Weakness for 4s; kills have a 4% chance to drop a Relic Experience Bottle.",
-                    "Path Harmony: Matching Engineer or Warrior in Slot 1 grants +10% Elemental Resonance damage while this Crest is attuned in Slot 2.",
+                    "Power Trooper joins Cybernetic Architect, Relic Hunter, and Artillerist. Pneumatic exo armor and wireless ME storage back a gun line that fights at long range, then bayonets at close range. The three parent Tier 3 Gateway Milestones open this page.",
+                    "Slot 2 bonus: +4 armor, +10% projectile damage, +1.5 luck. Trait: Sprinting hits apply Weakness for 4s. Kills have a 4% chance to drop a Relic Experience Bottle. Only one Slot 2 buff can be attuned at a time.",
+                    "Path Harmony: attune Engineer or Warrior in Slot 1 for +10% Elemental Resonance damage while this Crest is attuned in Slot 2.",
                 ],
             },
             {
@@ -581,8 +581,8 @@ TREES = [
                 "xp": 165,
                 "shape": "square",
                 "desc": [
-                    "Charge a Pneumatic Helmet and carry an HNN Deep Learner while hunting with Relic Experience Bottles so every raid upgrades both your leveled relics and your base Loot Fabricator data models.",
-                    "Pair helmet armor upgrades with high-luck curios to stack passive drops on every dungeon clear.",
+                    "Wear a Pneumatic Helmet charged in a Charging Station and fit upgrades as you earn them. Carry a Deep Learner curio on mob hunts so kills record data for Hostile Networks models.",
+                    "Throw Relic Experience Bottles to feed relic XP to your relics. In this pack one bottle plus a Logic Processor, a Cast Iron Ingot, and Plastic also crafts three Printed Circuit Boards. Check EMI.",
                 ],
             },
             {
@@ -598,8 +598,8 @@ TREES = [
                 "xp": 170,
                 "shape": "square",
                 "desc": [
-                    "Stock Autocannon Ammo Containers for sustained salvo fire while a Musket with Bayonet and Artifacts Power Glove anchor your close-range counter-charge when enemies breach inside artillery range.",
-                    "Sprinting bayonet strikes trigger the Power Trooper's Weakness debuff without sacrificing ranged pressure.",
+                    "Keep Autocannon Ammo Containers stocked at your gun line for sustained fire. Carry a Musket with Bayonet for the fight once enemies close the range.",
+                    "Sprint and strike in melee. Sprinting melee hits apply Weakness for 4 seconds with this Crest, which slows the mob that reached your cannons.",
                 ],
             },
             {
@@ -615,8 +615,8 @@ TREES = [
                 "xp": 180,
                 "shape": "square",
                 "desc": [
-                    "Compress an Applied Pneumatics Air Cell Shell to tie pressurized reserves into AE2, then armor a Create Radar Auto Yaw Controller bunker in Immersive Engineering Steel Sheetmetal.",
-                    "Data-linked turrets lock down approaches while your squad reloads exo-armor on the fly.",
+                    "Build an ME Air Storage Cell from the Air Cell Shell so your network can stock compressed air for PneumaticCraft gear. A Portable Air Cell carries that air with you.",
+                    "Aim a Cannon Mount with an Auto Yaw Controller through a Data Link. Armor the controller bunker with Steel Sheetmetal so stray shots do not take the drive out first.",
                 ],
             },
             {
@@ -626,14 +626,14 @@ TREES = [
                 "x": 5.0,
                 "y": 0.0,
                 "deps": ["ptp_bridge_a", "ptp_bridge_b", "ptp_bridge_c"],
-                "item": "cataclysm:ancient_metal_ingot",
+                "item": {"type": "kill", "entity": "cataclysm:ancient_remnant", "value": 1},
                 "icon": "cataclysm:ancient_metal_ingot",
                 "reward": "pneumaticcraft:volume_upgrade*2 relics:relic_experience_bottle*6",
-                "xp": 260,
+                "xp": 300,
                 "shape": "diamond",
                 "desc": [
-                    "Follow an Eye of Desert to a Cursed Pyramid, clear the tomb guards, and bring down the Ancient Remnant. Pack knockback resistance, strong armor, and sustained healing for its sweeping melee slams.",
-                    "Break down the dropped Ancient Metal Block into ingots and hold one to verify your exo-suit and gunline.",
+                    "Follow an Eye of Desert to a Cursed Pyramid and kill the Ancient Remnant. Pack knockback resistance and steady healing for its sweeping melee slams.",
+                    "The boss drops an Ancient Metal Block. Break it into nine ingots in a crafting grid and keep one ingot as a trophy.",
                 ],
             },
             {
@@ -650,8 +650,8 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.35,
                 "desc": [
-                    "Craft the Crest of the Power Trooper shapelessly from an Armor Upgrade, Air Cell Shell, Relic Experience Bottle, Proximity Fuze, Auto Yaw Controller, and a Tier 3 Catalyst (check EMI).",
-                    "Right-click the Crest to attune it into Slot 2 for +4 armor, +10% projectile damage, +1.5 luck, Weakness on sprinting hits, and a 4% chance on kill to drop a Relic Experience Bottle. Pair with Engineer or Warrior in Slot 1 for Path Harmony (+10% Resonance damage).",
+                    "Craft the Crest of the Power Trooper in any crafting grid from an Armor Upgrade, an Air Cell Shell, a Relic Experience Bottle, a Proximity Fuze, an Auto Yaw Controller, and a Tier 3 Catalyst. Check EMI for the shapeless recipe.",
+                    "Right-click the Crest to attune it in Slot 2 for +4 armor, +10% projectile damage, and +1.5 luck. Sprinting hits apply Weakness for 4s, and kills have a 4% chance to drop a Relic Experience Bottle. Engineer or Warrior in Slot 1 gives Path Harmony. Shift and right click clears Slot 2.",
                 ],
             },
         ],
@@ -692,9 +692,9 @@ TREES = [
                 "xp": 60,
                 "shape": "hexagon",
                 "desc": [
-                    "Orbital Vanguard unites Atomic & Orbital Scientist, Sky & Sea Architect, and Divine Champion so atmosphere-to-orbit rockets, winged craft, and Draconic supremacy conquer every sky and planet. Unlocking this page requires completing all three parent Tier-3 Gateway Milestones (Atomic & Orbital Scientist, Sky & Sea Architect, and Divine Champion).",
-                    "Always-On Bonus (Slot 2): +8 safe fall distance, +4 armor, +2 armor toughness. Trait: Resistance I on other planets, in orbit, or while flying above Y=160.",
-                    "Path Harmony: Matching Engineer or Warrior in Slot 1 grants +10% Elemental Resonance damage while this Crest is attuned in Slot 2.",
+                    "Orbital Vanguard joins Atomic and Orbital Scientist, Sky and Sea Architect, and Divine Champion. Rockets and airships do the travel, and Draconic gear covers the pilot. The three parent Tier 3 Gateway Milestones open this page.",
+                    "Slot 2 bonus: +8 safe fall distance, +4 armor, +2 armor toughness. Trait: Resistance I on other planets, in orbit, or while flying above Y=160. Only one Slot 2 buff can be attuned at a time.",
+                    "Path Harmony: attune Engineer or Warrior in Slot 1 for +10% Elemental Resonance damage while this Crest is attuned in Slot 2.",
                 ],
             },
             {
@@ -710,8 +710,8 @@ TREES = [
                 "xp": 180,
                 "shape": "square",
                 "desc": [
-                    "Couple Stellaris Desh metallurgy with Create Aeronautics Gyroscopic Propeller Bearings and Immersive Aircraft Enhanced Propellers to push atmospheric craft straight up toward your launch pads.",
-                    "Above Y=160 your Crest's Resistance I kicks in, turning high-altitude skies into home turf.",
+                    "Fit a Gyroscopic Propeller Bearing on a propeller ship. It tries to keep the propeller upright, which helps a top heavy ship stay level. A redstone signal resets its tilt to zero.",
+                    "Desh Ingots craft a Stellaris big fuel tank upgrade and jet suit parts. An Enhanced Propeller belongs on an Immersive Aircraft plane, so build that plane as your second flyer.",
                 ],
             },
             {
@@ -721,14 +721,14 @@ TREES = [
                 "x": 2.5,
                 "y": 0.0,
                 "deps": ["rkt_intro"],
-                "item": "simulated:gyroscopic_mechanism aeroworks:gyroscope divinerpg:divine_shards*4",
+                "item": "simulated:gyroscopic_mechanism aeroworks:gyroscope draconicevolution:item_wyvern_flight",
                 "icon": "simulated:gyroscopic_mechanism",
                 "reward": "divinerpg:rupee_ingot*4 aeroworks:control_stand",
                 "xp": 185,
                 "shape": "square",
                 "desc": [
-                    "Pair Simulated Gyroscopic Mechanisms and an Aeroworks Gyroscope with DivineRPG Divine Shards to outfit boss-ready interceptors and sky platforms.",
-                    "Steady pitch and roll lets you engage airborne titans and realm guardians from stable high-altitude perches.",
+                    "A Gyroscopic Mechanism is an ingredient in the Gyroscopic Propeller Bearing from the last quest. Fit one bearing for each drive shaft you need to stabilize.",
+                    "Slot a Wyvern Flight Module into a Draconic chestplate for personal flight. Fly yourself to the ship, then let the ship do long trips. Keep the Aeroworks Gyroscope as cockpit stock for Aeroworks control builds.",
                 ],
             },
             {
@@ -741,11 +741,11 @@ TREES = [
                 "item": "ad_astra:ostrum_ingot*2 draconicevolution:wyvern_core mekanism:alloy_atomic*2",
                 "icon": "draconicevolution:wyvern_core",
                 "reward": "draconicevolution:draconium_ingot*4 ad_astra:desh_ingot*4",
-                "xp": 210,
+                "xp": 195,
                 "shape": "square",
                 "desc": [
-                    "Fuse Ad Astra Ostrum and Mekanism Atomic Alloys beside a Draconic Evolution Wyvern Core to bridge deep-space alloys directly into Wyvern and Awakened power tiers.",
-                    "This link turns planetary mining runs straight into endgame boss-slaying hardware.",
+                    "This pack refines Draconium with a superheated Create Mixer. Two Draconium Dust, one Stellaris Desh Ingot, and one Atomic Alloy make four Draconium Ingots. Check EMI.",
+                    "The gated Wyvern Core pattern is RCR/DBD/RNR: four Tier 5 realm items, one Tier 4 Catalyst, two Draconium Cores, one Tier 4 boss item, and one Nether Star. Ostrum Ingots press into plates for Ad Astra Venus builds.",
                 ],
             },
             {
@@ -761,8 +761,8 @@ TREES = [
                 "xp": 320,
                 "shape": "diamond",
                 "desc": [
-                    "Climb to the fourth layer of Vethea, bring melee, ranged, and arcana weapons, and activate a Lunic Altar with a Moon Clock. Match your attack type to Lady Luna's color: melee against red, ranged against green, and arcana against blue.",
-                    "Defeat Lady Luna for kill credit and claim her Ever-series drops as proof of orbital and divine mastery.",
+                    "Climb to the fourth layer of Vethea and activate a Lunic Altar with a Moon Clock. Lady Luna takes only one damage type at a time. Red means melee, green means ranged, and blue means arcana.",
+                    "Match your weapon to her color and swap when she changes. Kill her for credit. The Ever weapons are her trophy drops.",
                 ],
             },
             {
@@ -774,13 +774,13 @@ TREES = [
                 "deps": ["rkt_trial"],
                 "item": "vyx:crest_rocketeer",
                 "icon": "vyx:crest_rocketeer",
-                "reward": "stellaris:corronium_ingot*4 draconicevolution:awakened_draconium_ingot*2 aeronautics:levitite*4",
+                "reward": "stellaris:corronium_ingot*4 draconicevolution:draconium_core*2 aeronautics:levitite*4",
                 "xp": 380,
                 "shape": "hexagon",
                 "size": 1.35,
                 "desc": [
-                    "Craft the Crest of the Orbital Vanguard shapelessly from a Desh Ingot, Ostrum Ingot, Gyroscopic Propeller Bearing, Enhanced Propeller, Wyvern Core, and a Tier 3 Catalyst (check EMI).",
-                    "Right-click the Crest to attune it into Slot 2 for +8 safe fall distance, +4 armor, +2 armor toughness, and Resistance I on other planets, in orbit, or while flying above Y=160. Pair with Engineer or Warrior in Slot 1 for Path Harmony (+10% Resonance damage).",
+                    "Craft the Crest of the Orbital Vanguard in any crafting grid from a Desh Ingot, an Ostrum Ingot, a Gyroscopic Propeller Bearing, an Enhanced Propeller, a Wyvern Core, and a Tier 3 Catalyst. Check EMI for the shapeless recipe.",
+                    "Right-click the Crest to attune it in Slot 2 for +8 safe fall distance, +4 armor, and +2 armor toughness. You get Resistance I on other planets, in orbit, or while flying above Y=160. Engineer or Warrior in Slot 1 gives Path Harmony. Shift and right click clears Slot 2.",
                 ],
             },
         ],
@@ -817,13 +817,13 @@ TREES = [
                 "deps": [],
                 "item": {"type": "checkmark"},
                 "icon": "vyx:crest_biomachinist",
-                "reward": "ars_nouveau:source_gem*8 hexalia:censer",
+                "reward": "ars_nouveau:source_gem*8 ars_nouveau:magebloom_fiber*8",
                 "xp": 60,
                 "shape": "hexagon",
                 "desc": [
-                    "Bio-Machinist merges Heavy Industrialist, Source Weaver, and Verdant Druid into Source-fueled biodiesel refineries, botanical automation, and living factories spanning three distinct Main Paths. Unlocking this page requires completing all three parent Tier-3 Gateway Milestones (Heavy Industrialist, Source Weaver, and Verdant Druid).",
-                    "Always-On Bonus (Slot 2): +4 max health, +8% spell power, +40 max mana. Trait: Regeneration I outdoors; spell kills restore 20 mana and grant Haste I for 8s.",
-                    "Path Harmony: Matching Engineer, Archmage, or Primordial in Slot 1 grants +10% Elemental Resonance damage while this Crest is attuned in Slot 2.",
+                    "Bio-Machinist joins Heavy Industrialist, Source Weaver, and Verdant Druid. Starbuncle rotation and FE motors run a farm line, and Agronomic Sourcelinks turn garden growth into Source. The three parent Tier 3 Gateway Milestones open this page.",
+                    "Slot 2 bonus: +4 max health, +8% spell power, +40 max mana. Trait: Regeneration I outdoors. Spell kills restore 20 mana and grant Haste I for 8s. Only one Slot 2 buff can be attuned at a time.",
+                    "Path Harmony: attune Engineer, Archmage, or Primordial in Slot 1 for +10% Elemental Resonance damage while this Crest is attuned in Slot 2.",
                 ],
             },
             {
@@ -835,12 +835,12 @@ TREES = [
                 "deps": ["bm_intro"],
                 "item": "createdieselgenerators:oil_barrel ars_creo:starbuncle_wheel oritech:biosteel_ingot*2",
                 "icon": "ars_creo:starbuncle_wheel",
-                "reward": "ars_nouveau:source_jar*2 createdieselgenerators:oil_barrel",
+                "reward": "ars_nouveau:source_jar*2 mekanism:bio_fuel*8",
                 "xp": 165,
                 "shape": "square",
                 "desc": [
-                    "Spin local belts and mixers with an Ars Creo Starbuncle Wheel beside Create Diesel Generators Oil Barrels and Oritech Biosteel processing so arcane motion drives your industrial fuel reserves.",
-                    "Compact living kinetics eliminate remote boiler lines next to your imbuement chambers.",
+                    "Put a Gold Block in front of a Starbuncle Wheel. The wheel turns Create shafts, and the gold block raises its speed.",
+                    "Stock Bio Fuel by crushing seeds, mushrooms, or melons. In this pack two Bio Fuel, one Source Gem, one Mutavis, and one Iron Ingot craft two Biosteel Ingots. Check EMI.",
                 ],
             },
             {
@@ -850,14 +850,14 @@ TREES = [
                 "x": 2.5,
                 "y": 0.0,
                 "deps": ["bm_intro"],
-                "item": "ars_nouveau:vitalic_sourcelink hexalia:verdant_grimoire hexerei:dried_sage_bundle",
+                "item": "ars_nouveau:agronomic_sourcelink hexalia:verdant_grimoire ars_nouveau:magebloom",
                 "icon": "hexalia:verdant_grimoire",
-                "reward": "ars_nouveau:source_gem_block hexerei:belladonna_flowers*4",
+                "reward": "ars_nouveau:magebloom_fiber*8 ars_nouveau:source_gem*4",
                 "xp": 165,
                 "shape": "square",
                 "desc": [
-                    "Feed a Vitalic Sourcelink beside your Hexalia herb gardens and Hexerei sage bundles, consulting your Verdant Grimoire to turn blooming flora into constant Source and protective brews.",
-                    "Fighting outdoors activates Regeneration I while spell kills feed mana and Haste straight back into harvesting or combat.",
+                    "Plant Mageblooms and other crops within 15 blocks of an Agronomic Sourcelink. Growing crops make Source, and Mageblooms give a bonus. The sourcelink sends Source to jars within 5 blocks.",
+                    "Keep a Verdant Grimoire at the garden for Hexalia work. Do not bonemeal the crops for Source. Bonemealing does not grant Source from this sourcelink.",
                 ],
             },
             {
@@ -867,14 +867,14 @@ TREES = [
                 "x": 2.5,
                 "y": 2.5,
                 "deps": ["bm_intro"],
-                "item": "createaddition:electric_motor twilightforest:ironwood_ingot*4 undergarden:cloggrum_ingot*4",
+                "item": "createaddition:electric_motor create:mechanical_saw twilightforest:ironwood_ingot*4",
                 "icon": "twilightforest:ironwood_ingot",
                 "reward": "twilightforest:steeleaf_ingot*4 undergarden:froststeel_ingot*2",
                 "xp": 175,
                 "shape": "square",
                 "desc": [
-                    "Process Twilight Forest Ironwood and Undergarden Cloggrum beside FE-driven Create Additions Electric Motors to weave outer-realm botanical metals straight into heavy machine frames.",
-                    "Cloggrum also feeds prediction matrices while Ironwood and Steeleaf stock durable field gear.",
+                    "Drive a Mechanical Saw line with an Electric Motor to harvest a planted druid garden plot at rotation speed. Feed power from your FE line, not a water wheel.",
+                    "Ironwood Ingots from the Twilight Forest craft durable realm gear for those harvest runs. The reward stocks Steeleaf and Froststeel for the same kind of travel gear.",
                 ],
             },
             {
@@ -886,12 +886,12 @@ TREES = [
                 "deps": ["bm_bridge_a", "bm_bridge_b", "bm_bridge_c"],
                 "item": "twilightforest:snow_queen_trophy",
                 "icon": "twilightforest:snow_queen_trophy",
-                "reward": "twilightforest:fiery_ingot*4 oritech:biosteel_ingot*4",
-                "xp": 240,
+                "reward": "twilightforest:fiery_ingot*4 twilightforest:steeleaf_ingot*4",
+                "xp": 300,
                 "shape": "diamond",
                 "desc": [
-                    "Clear an Alpha Yeti to lift the Twilight Glacier curse, ascend the Aurora Palace, and defeat the Snow Queen. Pack knockback resistance, feather falling, and ranged spells or shots to strike past her floating ice sled.",
-                    "Hold the Snow Queen Trophy to seal dominion over the Twilight summits and claim fresh Biosteel and Fiery Ingots.",
+                    "Clear the Alpha Yeti to lift the glacier curse around the Aurora Palace. Kill the Snow Queen inside and take her trophy.",
+                    "Bring knockback resistance and a ranged weapon for her floating ice sled. Hold the Snow Queen Trophy to finish the trial.",
                 ],
             },
             {
@@ -908,8 +908,8 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.35,
                 "desc": [
-                    "Craft the Crest of the Bio-Machinist shapelessly from an Oil Barrel, Biosteel Ingot, Source Gem Block, Starbuncle Wheel, Hexalia Censer, and a Tier 3 Catalyst (check EMI).",
-                    "Right-click the Crest to attune it into Slot 2 for +4 max health, +8% spell power, +40 max mana, Regeneration I outdoors, and 20 mana + Haste I on spell kills. Pair with Engineer, Archmage, or Primordial in Slot 1 for Path Harmony (+10% Resonance damage).",
+                    "Craft the Crest of the Bio-Machinist in any crafting grid from an Oil Barrel, a Biosteel Ingot, a Source Gem Block, a Starbuncle Wheel, a Hexalia Censer, and a Tier 3 Catalyst. Check EMI for the shapeless recipe.",
+                    "Right-click the Crest to attune it in Slot 2 for +4 max health, +8% spell power, and +40 max mana. You get Regeneration I outdoors, and spell kills restore 20 mana and grant Haste I for 8s. Engineer, Archmage, or Primordial in Slot 1 gives Path Harmony. Shift and right click clears Slot 2.",
                 ],
             },
         ],
@@ -950,9 +950,9 @@ TREES = [
                 "xp": 60,
                 "shape": "hexagon",
                 "desc": [
-                    "Rift Express joins Rail Baron, Rift Arcanist, and Grand Enchanter into portal-jumping Waystone railways and enchanted inter-realm logistics. Unlocking this page requires completing all three parent Tier-3 Gateway Milestones (Rail Baron, Rift Arcanist, and Grand Enchanter).",
-                    "Always-On Bonus (Slot 2): +1.5 luck, +8% movement speed, +40 max mana. Trait: Speed I and Haste I near teammates or trains; take 8% less damage outside the Overworld.",
-                    "Path Harmony: Matching Engineer or Archmage in Slot 1 grants +10% Elemental Resonance damage while this Crest is attuned in Slot 2.",
+                    "Rift Express joins Rail Baron, Rift Arcanist, and Grand Enchanter. One station handles train freight, player warps, and packed enchanted deliveries. The three parent Tier 3 Gateway Milestones open this page.",
+                    "Slot 2 bonus: +1.5 luck, +8% movement speed, +40 max mana. Trait: Speed I and Haste I near teammates or trains. Take 8% less damage outside the Overworld. Only one Slot 2 buff can be attuned at a time.",
+                    "Path Harmony: attune Engineer or Archmage in Slot 1 for +10% Elemental Resonance damage while this Crest is attuned in Slot 2.",
                 ],
             },
             {
@@ -968,8 +968,8 @@ TREES = [
                 "xp": 165,
                 "shape": "square",
                 "desc": [
-                    "Anchor major Steam 'n' Rails junctions with Waystones and Warp Stones fueled by Enderscape Nebulite so trains handle bulk freight while players warp instantly between outer-realm depots.",
-                    "Use Track Couplers at portal staging yards to split and recombine inter-dimensional consists cleanly.",
+                    "Make the junction handle three jobs. Trains haul bulk freight through it, and Track Couplers join cars when you rebuild consists at the station.",
+                    "A Warp Stone teleports you to a bound Waystone. Enderscape Nebulite fuels a Mirestone mirror warp to a linked lodestone. Keep all three systems at one station.",
                 ],
             },
             {
@@ -985,8 +985,8 @@ TREES = [
                 "xp": 180,
                 "shape": "square",
                 "desc": [
-                    "Pair a Forbidden & Arcanus Eternal Stella with Enchanted Gravitite and Apothic Seashelves to protect expedition gear from wear and keep high-tier enchanting hubs operating across Aether and End outposts.",
-                    "Combined with your Crest's planar damage reduction, long-distance rift runs become routine.",
+                    "Apply an Eternal Stella through the smithing apply modifier to make a piece of expedition gear unbreakable. Spend it on the tool or armor you cannot afford to lose.",
+                    "Enchanted Gravitite crafts Aether flight gear, and a Seashelf lifts your enchanting power at the outpost table. This Crest cuts damage taken outside the Overworld by 8%.",
                 ],
             },
             {
@@ -1002,8 +1002,8 @@ TREES = [
                 "xp": 175,
                 "shape": "square",
                 "desc": [
-                    "Carry a Create Railways Navigator and Mobile Packager while your central hub runs an automated CEI Infuser, letting field teams request enchanted supplies and books right from any platform.",
-                    "Stay close to trains or teammates to keep Speed I and Haste I active while loading shipments.",
+                    "Plan train routes on a Railways Navigator at the hub station. A Mobile Packager packs items for delivery, and a Robo Bee carries the package to its postbox.",
+                    "Run stored enchantments through a Create Enchantment Industry Infuser before you pack them. Speed I and Haste I from this Crest stay on near trains and teammates, so loading runs faster.",
                 ],
             },
             {
@@ -1013,14 +1013,14 @@ TREES = [
                 "x": 5.0,
                 "y": 0.0,
                 "deps": ["rr_bridge_a", "rr_bridge_b", "rr_bridge_c"],
-                "item": "darkdoppelganger:shadow_orb",
+                "item": {"type": "kill", "entity": "darkdoppelganger:dark_doppelganger", "value": 1},
                 "icon": "darkdoppelganger:shadow_orb",
                 "reward": "enderscape:nebulite*6 minecraft:experience_bottle*16",
                 "xp": 280,
                 "shape": "diamond",
                 "desc": [
-                    "Build a Shadow Altar in The End using obsidian, crying obsidian, eyes of ender, and a lodestone, then awaken the Dark Doppelganger with a Shadow Orb. Pack top End gear and healing — the boss mirrors its challenger.",
-                    "Hold the Shadow Orb (guaranteed recipe or 50% boss drop) to prove you can outrun and outduel your own reflection across the rift.",
+                    "Craft a Shadow Altar from Obsidian, Crying Obsidian, Ender Eyes, and a Lodestone. It only wakes in the End, so build it there.",
+                    "Craft a Shadow Orb and place it on the altar to wake the Dark Doppelganger. Kill it for credit. The boss can also drop a fresh Shadow Orb in this pack.",
                 ],
             },
             {
@@ -1037,8 +1037,8 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.35,
                 "desc": [
-                    "Craft the Crest of the Rift Express shapelessly from a Track Coupler, Mobile Packager, Warp Stone, Nebulite, Gem-Fused Slate, and a Tier 3 Catalyst (check EMI).",
-                    "Right-click the Crest to attune it into Slot 2 for +1.5 luck, +8% movement speed, +40 max mana, Speed I and Haste I near teammates or trains, and 8% less damage outside the Overworld. Pair with Engineer or Archmage in Slot 1 for Path Harmony (+10% Resonance damage).",
+                    "Craft the Crest of the Rift Express in any crafting grid from a Track Coupler, a Mobile Packager, a Warp Stone, Nebulite, a Gem-Fused Slate, and a Tier 3 Catalyst. Check EMI for the shapeless recipe.",
+                    "Right-click the Crest to attune it in Slot 2 for +1.5 luck, +8% movement speed, and +40 max mana. You get Speed I and Haste I near teammates or trains, and take 8% less damage outside the Overworld. Engineer or Archmage in Slot 1 gives Path Harmony. Shift and right click clears Slot 2.",
                 ],
             },
         ],

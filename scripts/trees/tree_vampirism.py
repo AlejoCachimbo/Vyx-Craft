@@ -30,7 +30,7 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.2,
                 "desc": [
-                    "Find vampires in the Vampire Forest or at night and collect a Vampire Fang. To become a Level 1 Vampire, let a vampire bite you until you contract Sanguinare Vampiris, then wait about 20 minutes for the transformation.",
+                    "Find vampires in the Vampire Forest or at night and collect a Vampire Fang. To become a Level 1 Vampire, let a vampire bite you until you contract Sanguinare Vampiris, then wait for the transformation. It takes about 15 minutes on average, anywhere from about 7 to 23 minutes at random.",
                     "You can also craft a Sanguinare Injection from an empty Syringe and eight Vampire Fangs, or take the lower branch to become a Vampire Hunter instead. Vampires do not drown and zombies ignore them, but sunlight and water weaken them.",
                 ],
             },
@@ -43,11 +43,11 @@ TREES = [
                 "deps": ["vp_fang"],
                 "item": "vampirism:blood_bottle",
                 "icon": "vampirism:blood_bottle",
-                "reward": "vampirism:blood_bottle*3 minecraft:cooked_beef*4",
+                "reward": "vampirism:blood_bottle minecraft:cooked_beef*4",
                 "xp": 45,
                 "shape": "square",
                 "desc": [
-                    "Hold Alt+Q near villagers or blood-bearing animals to feed. Keep empty Glass Bottles or Blood Bottles on your hotbar so excess blood fills them automatically.",
+                    "Hold V near villagers or blood-bearing animals to feed. Keep empty Glass Bottles or Blood Bottles on your hotbar so excess blood fills them automatically.",
                     "Avoid villagers who carry garlic or poison, and watch for Vampire Hunters guarding villages. At Level 4 you unlock the Infect action to turn villagers or players from behind.",
                 ],
             },
@@ -119,7 +119,7 @@ TREES = [
                 "size": 1.15,
                 "desc": [
                     "Explore the Vampire Forest to find and defeat a Vampire Baron. Barons drop Pure Blood (tiers 0 through 4), which is required for Altar of Infusion rituals from Level 5 onward.",
-                    "You can use higher-purity blood in place of lower-purity blood during rituals. Collect Vampire Books from chests or barons and Human Hearts from advanced hunters to complete your climb to Level 14.",
+                    "You can use higher-purity blood in place of lower-purity blood during rituals. Collect Vampire Books from chests or barons and Human Hearts from hunters to complete your climb to Level 14.",
                 ],
             },
             {
@@ -255,7 +255,7 @@ TREES = [
                 "deps": ["vp_altar_infusion"],
                 "item": "vampirism:blood_infused_iron_ingot*3 vampirism:heart_seeker_normal",
                 "icon": "vampirism:heart_seeker_normal",
-                "reward": "vampirism:blood_infused_iron_ingot*4 vampirism:blood_bottle*2",
+                "reward": "vampirism:blood_infused_iron_ingot*2 vampirism:blood_bottle*2",
                 "xp": 130,
                 "shape": "square",
                 "desc": [
@@ -361,7 +361,7 @@ TREES = [
                 "deps": ["vp_garlic"],
                 "item": "vampirism:stake vampirism:vampire_blood_bottle",
                 "icon": "vampirism:stake",
-                "reward": "vampirism:stake*2 vampirism:garlic*6",
+                "reward": "vampirism:stake vampirism:garlic*6",
                 "xp": 75,
                 "shape": "square",
                 "desc": [
@@ -430,7 +430,7 @@ TREES = [
                 "deps": ["vp_crossbow"],
                 "item": "vampirism:basic_tech_crossbow vampirism:tech_crossbow_ammo_package",
                 "icon": "vampirism:basic_tech_crossbow",
-                "reward": "vampirism:tech_crossbow_ammo_package*2 minecraft:diamond*2",
+                "reward": "vampirism:tech_crossbow_ammo_package minecraft:diamond*2",
                 "xp": 210,
                 "shape": "diamond",
                 "size": 1.15,
@@ -471,7 +471,7 @@ TREES = [
                 "shape": "square",
                 "desc": [
                     "Unlock Basic Alchemy and craft an Alchemical Cauldron from iron, stone bricks, and garlic, plus an Alchemy Table from basalt and planks.",
-                    "Boil Pure Salt Water and Purified Garlic in the cauldron, then craft weapon oils on the Alchemy Table to coat blades against vampires or werewolves.",
+                    "Cook garlic and water in the cauldron for Pure Salt, and refine Purified Garlic there too, then craft weapon oils on the Alchemy Table to coat blades against vampires or werewolves.",
                 ],
             },
             {
@@ -487,8 +487,8 @@ TREES = [
                 "xp": 125,
                 "shape": "square",
                 "desc": [
-                    "Bless Pure Salt Water at a village priest or automate it with Create Vampirism's Holy Blessing to stock Holy Water. Splash bottles burn vampires on impact.",
-                    "Combine Holy Water with planks and sticks to craft a Wooden Crucifix, then upgrade to Iron and Golden Crucifixes as you learn Crucifix Wielder skills to hold vampires at bay.",
+                    "Buy Holy Water from a vampire-hunting priest villager, bless Pure Salt Water at a church altar once you have the skill, or automate it with Create Vampirism's Holy Blessing to stock Holy Water. Splash bottles burn vampires on impact.",
+                    "Combine Holy Water with planks and sticks to craft a Wooden Crucifix, then upgrade to Enhanced and Ultimate Crucifixes as you learn Crucifix Wielder skills to hold vampires at bay.",
                 ],
             },
             {
@@ -592,7 +592,7 @@ TREES = [
                 "xp": 175,
                 "shape": "gear",
                 "desc": [
-                    "Craft a Blood Filling Station from Create Sturdy Sheets, Iron Sheets, and a Spout. Pipe blood from Blood Containers or Sieves through Create fluid lines.",
+                    "Craft a Blood Filling Station from Obsidian Plates, Iron Plates, and a Spout. Pipe blood from Blood Containers or Sieves through Create fluid lines.",
                     "With Create Vampirism, you can mix iron ingots with 250 mB of blood in a Basin for Blood-Infused Iron, or mix Pure Salt Water with a reusable Holy Blessing to automate Holy Water.",
                 ],
             },
@@ -609,7 +609,7 @@ TREES = [
                 "xp": 240,
                 "shape": "gear",
                 "desc": [
-                    "Run a Sturdy Sheet through six Sequenced Assembly loops deploying Curse of Vampires to build a Blood Generator for automated blood supply.",
+                    "Run an Obsidian Plate through six Sequenced Assembly loops deploying Curse of Vampires to build a Blood Generator for automated blood supply.",
                     "Once your Mechanical Crafters are ready, you can also craft the Vampire Blaster (using Human Hearts) or the Holy Blaster (using Ultimate Holy Water) for heavy faction firepower.",
                 ],
             },

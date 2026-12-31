@@ -43,7 +43,7 @@ TREES = [
                 "deps": ["ca_connected_gears"],
                 "item": "create_connected:item_silo*2 create_connected:fluid_vessel*2 create_connected:inventory_bridge",
                 "icon": "create_connected:item_silo",
-                "reward": "create_connected:item_silo*4 create_connected:inventory_access_port*2",
+                "reward": "create_connected:item_silo*2 create_connected:inventory_access_port*2",
                 "xp": 60,
                 "shape": "square",
                 "desc": [
@@ -60,7 +60,7 @@ TREES = [
                 "deps": ["ca_connected_storage"],
                 "item": "create_connected:empty_fan_catalyst create_connected:kinetic_battery",
                 "icon": "create_connected:empty_fan_catalyst",
-                "reward": "create_connected:empty_fan_catalyst*2 create_connected:brake",
+                "reward": "create_connected:empty_fan_catalyst create_connected:brake",
                 "xp": 95,
                 "shape": "hexagon",
                 "desc": [
@@ -115,7 +115,7 @@ TREES = [
                 "xp": 265,
                 "shape": "octagon",
                 "desc": [
-                    "Craft an AE Bridge from an AE2 Interface, Brass Sheets, and an Engineering Processor to link Create's Stock Network directly into Applied Energistics 2 storage and autocrafting.",
+                    "Craft an AE Bridge from an AE2 Interface, Brass Sheets, Iron Sheets, Engineering Processors, a Stock Link, and a Stock Ticker to link Create's Stock Network directly into Applied Energistics 2 storage and autocrafting.",
                     "Use Request Patterns to let AE2 order goods from your Create warehouse, so both systems share one stockpile.",
                 ],
             },
@@ -136,8 +136,8 @@ TREES = [
                 "xp": 95,
                 "shape": "square",
                 "desc": [
-                    "Craft an Oil Scanner (Andesite Alloy, Iron Sheets, Iron Ingots, Compass) and right-click chunks until you locate a rich underground Crude Oil deposit.",
-                    "Drill a pipe down to bedrock with a Pumpjack Hole at the surface, assemble a Pumpjack Bearing, Crank, and Head above it, and power the Crank to extract Crude Oil.",
+                    "Craft an Oil Scanner (Andesite Alloy, Iron Sheets, Iron Ingots, and a Clock) and right-click chunks until you locate a rich underground Crude Oil deposit.",
+                    "Run a straight pipe down to bedrock with a Pumpjack Hole at its foot, assemble a Pumpjack Bearing, Head, and a second Bearing above it, glue the contraption, and power the Crank. Attach a Mechanical Pump to extract the Crude Oil.",
                 ],
             },
             {
@@ -170,7 +170,7 @@ TREES = [
                 "xp": 175,
                 "shape": "square",
                 "desc": [
-                    "Craft a Diesel Engine from Engine Pistons, Flint and Steel, Brass, and Iron Sheets, and pipe in Diesel, Gasoline, or Biodiesel for instant high-torque rotation.",
+                    "Craft a Diesel Engine from Engine Pistons, Flint and Steel, a Brass Block, Polished Blackstone Slabs, and a Fluid Tank, and pipe in Diesel, Gasoline, or Biodiesel for instant high-torque rotation.",
                     "Snap an Engine Turbocharger onto the top to boost RPM and stress output, or attach an Engine Silencer if the engine noise fills your workshop.",
                 ],
             },
@@ -226,7 +226,7 @@ TREES = [
                 "shape": "square",
                 "desc": [
                     "Right-click with an Ore Vein Finder to detect nearby deep ore or fluid veins, then place a Sample Drill on the target chunk to identify the exact resource and record it in your Vein Atlas.",
-                    "Once located, a vein supplies unlimited raw ore or fluid as long as you keep the drill head powered and supplied.",
+                    "Once located, a vein keeps supplying raw ore or fluid for a very long time while you keep the drill head powered and fed.",
                 ],
             },
             {
@@ -243,7 +243,7 @@ TREES = [
                 "shape": "hexagon",
                 "desc": [
                     "Assemble a Drilling Machine for solid ore veins or a Fluid Well Extractor for liquid veins using Mechanical Crafters.",
-                    "Insert a Drill Head, supply rotational power (and drilling fluid such as Water or Lava when required by the vein), and belt the output straight into your Create crushing line.",
+                    "Insert a Drill Head, supply rotational power and any drilling fluid the vein recipe requires (the hardest ore veins require lava), and belt the output straight into your Create crushing line.",
                 ],
             },
             {
@@ -260,7 +260,7 @@ TREES = [
                 "shape": "diamond",
                 "desc": [
                     "Upgrade your Drilling Machine from standard Iron Drills to Diamond and Netherite Drill Heads.",
-                    "Higher-tier drill heads mine faster and are required to tap rare late-game veins including Redstone, Diamond, Emerald, and Ancient Debris.",
+                    "The Netherite Drill is required for the Netherite vein (Ancient Debris) and the Hardened Diamond vein, and both of those also require lava as drilling fluid. Other veins accept the standard, Diamond, or Netherite drill.",
                 ],
             },
             {
@@ -441,7 +441,7 @@ TREES = [
                 "xp": 230,
                 "shape": "diamond",
                 "desc": [
-                    "Feed Liquid Experience into a Blaze Enchanter to enchant tools and imprint Enchanting Templates automatically, and use a Blaze Forger to combine enchanted books and gear without anvil 'Too Expensive' limits.",
+                    "Loot a Blaze Upgrade Smithing Template from bastion or Nether fortress chests, then copy it with blaze rods and netherrack. Both machines are smithing upgrades on a Blaze Burner: an Enchanting Table becomes a Blaze Enchanter, and an Anvil becomes a Blaze Forger. Feed Liquid Experience into a Blaze Enchanter to enchant tools and imprint Enchanting Templates automatically, and use a Blaze Forger to combine enchanted books and gear without anvil 'Too Expensive' limits.",
                     "Feed Experience Cakes to super-enchant items past normal vanilla level caps.",
                 ],
             },

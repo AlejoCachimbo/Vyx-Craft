@@ -129,14 +129,14 @@
 				{ type: "xp", xp: 240, id: "4C59410AAB3DA6BA" }
 				{
 					type: "item"
-					item: { id: "occultism:marid_essence", count: 1 }
-					count: 1
+					item: { id: "occultism:iesnium_ingot", count: 1 }
+					count: 2
 					id: "13662B868BAA6487"
 				}
 				{
 					type: "item"
 					item: { id: "evilcraft:dark_power_gem", count: 1 }
-					count: 4
+					count: 2
 					id: "713BDD82B130238A"
 				}
 			]
@@ -249,14 +249,14 @@
 				{ type: "xp", xp: 350, id: "12A36BE75A006E55" }
 				{
 					type: "item"
-					item: { id: "goety:unholy_blood", count: 1 }
-					count: 1
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 3
 					id: "4CE444F46B4A3B13"
 				}
 				{
 					type: "item"
-					item: { id: "vyx:keystone_coven", count: 1 }
-					count: 1
+					item: { id: "goety:ectoplasm", count: 1 }
+					count: 8
 					id: "26A512C1B828EDD9"
 				}
 				{
@@ -287,14 +287,14 @@
 				{ type: "xp", xp: 450, id: "4309237D939EA4C0" }
 				{
 					type: "item"
-					item: { id: "goety:unholy_blood", count: 1 }
-					count: 1
+					item: { id: "occultism:iesnium_ingot", count: 1 }
+					count: 4
 					id: "13BF9C31840D3E84"
 				}
 				{
 					type: "item"
-					item: { id: "occultism:iesnium_ingot", count: 1 }
-					count: 4
+					item: { id: "goety:soul_emerald", count: 1 }
+					count: 2
 					id: "32F1DCFA3ECF0AAC"
 				}
 				{

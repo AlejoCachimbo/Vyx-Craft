@@ -10,7 +10,7 @@ var VyxFeastSoundSource = Java.loadClass('net.minecraft.sounds.SoundSource')
 var VyxFeastBuiltInReg = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
 
 var VyxFeastFakePlayer = null
-try { VyxFeastFakePlayer = Java.loadClass('net.neoforged.neoforge.common.util.FakePlayer') } catch (e) {}
+try { VyxFeastFakePlayer = Java.loadClass('net.neoforged.neoforge.common.util.FakePlayer') } catch (e) { console.error('[Vyx CampfireFeasts] FakePlayer unavailable: ' + e) }
 
 var VYX_FEAST_MOD_ID = VyxFeastRL.fromNamespaceAndPath('vyx', 'raid_feast')
 var VYX_FEAST_MEAL_TAG_RL = VyxFeastRL.parse('farmersdelight:meals')
@@ -27,6 +27,7 @@ var VYX_FEAST_MAX_PENDING_UPGRADES = 128
 var VYX_FEAST_PD_EXP = 'vyx_feast_exp'
 var VYX_FEAST_PD_HP = 'vyx_feast_hp'
 var VYX_FEAST_PD_CD = 'vyx_feast_cd'
+var VYX_FEAST_SP_PENDING = 'vyx_feast_pending_upgrades'
 
 var VYX_FEAST_BLOCKS = {
   'minecraft:campfire': true,
@@ -66,6 +67,34 @@ var VYX_FEAST_FALLBACK_MEALS = {
   'farmersdelight:honey_glazed_ham': true,
   'farmersdelight:shepherds_pie': true,
   'farmersdelight:gleaming_salad': true,
+  'vampiresdelight:orchid_cream_soup': true,
+  'vampiresdelight:black_mushroom_soup': true,
+  'vampiresdelight:garlic_soup': true,
+  'vampiresdelight:borscht': true,
+  'vampiresdelight:orchid_curry': true,
+  'vampiresdelight:black_mushroom_noodles': true,
+  'eternal_starlight_delight:aurora_deer_dice_steak_pasta': true,
+  'eternal_starlight_delight:starmina_noodle_soup': true,
+  'eternal_starlight_delight:aurora_deer_steak_special_lunch': true,
+  'eternal_starlight_delight:starlit_salad': true,
+  'eternal_starlight_delight:nocturnal_millet_rice': true,
+  'eternal_starlight_delight:starlight_soup': true,
+  'eternal_starlight_delight:sacred_starlight_soup': true,
+  'eternal_starlight_delight:marimold_stew': true,
+}
+
+// Cooked Hybrid Aquatic seafood: campfire-ready dishes that belong at a feast.
+var VYX_FEAST_EXTRA_MEALS = {
+  'hybrid_aquatic:cooked_clam': true,
+  'hybrid_aquatic:cooked_crab': true,
+  'hybrid_aquatic:cooked_crayfish': true,
+  'hybrid_aquatic:cooked_fish_meat': true,
+  'hybrid_aquatic:cooked_fish_steak': true,
+  'hybrid_aquatic:cooked_lobster': true,
+  'hybrid_aquatic:cooked_lobster_tail': true,
+  'hybrid_aquatic:cooked_mussel': true,
+  'hybrid_aquatic:cooked_shrimp': true,
+  'hybrid_aquatic:cooked_tentacle': true,
 }
 
 var vyxFeastReady = false
@@ -102,7 +131,9 @@ function vyxFeastIsFake(player) {
   try {
     if (VyxFeastFakePlayer && player instanceof VyxFeastFakePlayer) return true
     if (typeof player.isFakePlayer === 'function' && player.isFakePlayer()) return true
-  } catch (e) {}
+  } catch (e) {
+    vyxFeastErr('isFake', e)
+  }
   return false
 }
 
@@ -111,7 +142,9 @@ function vyxFeastPlayerName(player) {
   try {
     if (player.username) return String(player.username)
     if (typeof player.getName === 'function') return String(player.getName().getString())
-  } catch (e) {}
+  } catch (e) {
+    vyxFeastErr('playerName', e)
+  }
   return 'Someone'
 }
 
@@ -184,6 +217,8 @@ function vyxFeastIsLitFeastBlock(block) {
 
 function vyxFeastIsMeal(item) {
   if (!item || item.isEmpty()) return false
+  var mealId = String(item.id)
+  if (VYX_FEAST_EXTRA_MEALS[mealId]) return true
   try {
     if (typeof item.hasTag === 'function') {
       return Boolean(item.hasTag(VYX_FEAST_MEAL_TAG_RL))
@@ -191,7 +226,7 @@ function vyxFeastIsMeal(item) {
   } catch (e) {
     vyxFeastErr('mealTag', e)
   }
-  return Boolean(VYX_FEAST_FALLBACK_MEALS[String(item.id)])
+  return Boolean(VYX_FEAST_FALLBACK_MEALS[mealId])
 }
 
 function vyxFeastGetLevelByDim(server, dimId) {
@@ -269,7 +304,9 @@ function vyxFeastApplyHealthModifier(player, hpBonus) {
           attrCap = Number(aVal.getMaxValue())
         }
       }
-    } catch (ce) {}
+    } catch (ce) {
+      vyxFeastErr('attrCap', ce)
+    }
 
     var applied = bonus
     if (attrCap > 0) {
@@ -322,6 +359,8 @@ function vyxFeastSyncPlayer(player, notifyOnExpire) {
   var pending = vyxFeastPendingUpgrades.get(pUuid)
   if (pending) {
     vyxFeastPendingUpgrades.delete(pUuid)
+    var pendingServer = player.server || (player.level ? player.level.server : null)
+    if (pendingServer) vyxFeastSavePending(pendingServer)
     if (now < pending.exp && (pending.exp - now) <= VYX_FEAST_DURATION_TICKS && player.persistentData) {
       player.persistentData.putLong(VYX_FEAST_PD_EXP, pending.exp)
       player.persistentData.putInt(VYX_FEAST_PD_HP, pending.hp)
@@ -384,6 +423,36 @@ function vyxFeastGrantRaidMeal(player, isCoop, now) {
   vyxFeastTrackedBuffs.add(String(player.uuid))
 }
 
+// Offline co-op upgrades live in server persistent data so a restart
+// cannot delete an upgrade a player earned before logging out.
+function vyxFeastSavePending(server) {
+  if (!server || !server.persistentData) return
+  try {
+    var pendingObj = {}
+    vyxFeastPendingUpgrades.forEach(function (pendingVal, pendingKey) { pendingObj[pendingKey] = pendingVal })
+    server.persistentData.putString(VYX_FEAST_SP_PENDING, JSON.stringify(pendingObj))
+  } catch (e) {
+    vyxFeastErr('savePending', e)
+  }
+}
+
+function vyxFeastLoadPending(server) {
+  if (!server || !server.persistentData) return
+  try {
+    vyxFeastPendingUpgrades.clear()
+    if (!server.persistentData.contains(VYX_FEAST_SP_PENDING)) return
+    var pendingRaw = String(server.persistentData.getString(VYX_FEAST_SP_PENDING) || '')
+    if (!pendingRaw) return
+    var pendingParsed = JSON.parse(pendingRaw)
+    var pendingKeys = Object.keys(pendingParsed || {})
+    for (var pendingIdx = 0; pendingIdx < pendingKeys.length && vyxFeastPendingUpgrades.size < VYX_FEAST_MAX_PENDING_UPGRADES; pendingIdx++) {
+      vyxFeastPendingUpgrades.set(pendingKeys[pendingIdx], pendingParsed[pendingKeys[pendingIdx]])
+    }
+  } catch (e) {
+    vyxFeastErr('loadPending', e)
+  }
+}
+
 function vyxFeastUpgradePlayerToCoop(server, uuidStr, joinerName, now) {
   var exp = now + VYX_FEAST_DURATION_TICKS
   var target = vyxFeastFindOnlinePlayer(server, uuidStr)
@@ -393,6 +462,7 @@ function vyxFeastUpgradePlayerToCoop(server, uuidStr, joinerName, now) {
       if (!oldest.done) vyxFeastPendingUpgrades.delete(oldest.value)
     }
     vyxFeastPendingUpgrades.set(uuidStr, { exp: exp, hp: 4, grantAbsorption: true })
+    vyxFeastSavePending(server)
     return
   }
 
@@ -469,7 +539,8 @@ function vyxFeastHandleRightClick(event) {
     item.shrink(1)
     if (container && !container.isEmpty()) {
       var ret = container.copy()
-      if (!player.inventory.add(ret) && player.block) {
+      player.inventory.add(ret)
+      if (!ret.isEmpty() && player.block) {
         player.block.popItem(ret)
       }
     }
@@ -585,7 +656,9 @@ function vyxFeastProcessSessions(server, now, emitParticles) {
       var sneaking = false
       try {
         sneaking = Boolean(p.isShiftKeyDown() || (typeof p.isCrouching === 'function' && p.isCrouching()))
-      } catch (se) {}
+      } catch (se) {
+        vyxFeastErr('sneakCheck', se)
+      }
       if (!sneaking) continue
 
       var dx = Number(p.x) - cx
@@ -639,6 +712,7 @@ ServerEvents.tick(function (event) {
   if (!vyxFeastReady) {
     // First tick after a start or /reload: pick up Raid Meals that are still running.
     vyxFeastReady = true
+    vyxFeastLoadPending(event.server)
     var online = vyxFeastToArray(event.server.players)
     for (var o = 0; o < online.length; o++) vyxFeastSyncPlayer(online[o], false)
   }

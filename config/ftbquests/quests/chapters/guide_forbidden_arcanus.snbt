@@ -473,7 +473,7 @@
 				{
 					type: "item"
 					item: { id: "forbidden_arcanus:draco_arcanus_arrow", count: 1 }
-					count: 16
+					count: 8
 					id: "2A15E3AA2F20E9D8"
 				}
 			]
@@ -619,7 +619,7 @@
 				{
 					type: "item"
 					item: { id: "forbidden_arcanus:obsidiansteel_ingot", count: 1 }
-					count: 4
+					count: 2
 					id: "26CEBFC2835721B7"
 				}
 				{
@@ -759,7 +759,7 @@
 				{
 					type: "item"
 					item: { id: "forbidden_arcanus:dark_matter", count: 1 }
-					count: 2
+					count: 1
 					id: "6655470C4D7F4381"
 				}
 			]
@@ -867,7 +867,7 @@
 				{
 					type: "item"
 					item: { id: "forbidden_arcanus:corrupti_dust", count: 1 }
-					count: 4
+					count: 2
 					id: "3F760BACEE9403A7"
 				}
 			]

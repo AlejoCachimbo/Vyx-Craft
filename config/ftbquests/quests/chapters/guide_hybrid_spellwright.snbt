@@ -208,7 +208,7 @@
 				}
 				{
 					type: "item"
-					item: { id: "forbidden_arcanus:aureal_bottle", count: 1 }
+					item: { id: "thaumaturge:alembic", count: 1 }
 					count: 1
 					id: "2BA20821DF63AC26"
 				}
@@ -246,7 +246,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 220, id: "31AF0C6FFEAC4E44" }
+				{ type: "xp", xp: 300, id: "31AF0C6FFEAC4E44" }
 				{
 					type: "item"
 					item: { id: "create:precision_mechanism", count: 1 }

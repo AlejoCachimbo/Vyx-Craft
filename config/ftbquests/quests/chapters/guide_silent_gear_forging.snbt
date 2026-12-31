@@ -176,7 +176,7 @@
 		{
 			id: "4C4AEEE1D65B6162"
 			icon: { id: "silentgear:alloy_forge" }
-			x: 5.0d
+			x: 7.5d
 			y: 0.0d
 			shape: "hexagon"
 			size: 1.2d
@@ -209,12 +209,12 @@
 					id: "7A7B1008FD8BEBCE"
 				}
 			]
-			dependencies: [ "7455DA4110D57BB8" ]
+			dependencies: [ "7BF54AAB71B05373" ]
 		}
 		{
 			id: "7BF54AAB71B05373"
 			icon: { id: "silentgear:crimson_steel_ingot" }
-			x: 7.5d
+			x: 5.0d
 			y: 0.0d
 			shape: "square"
 			size: 1.0d
@@ -241,7 +241,7 @@
 					id: "2EE40D0403227F61"
 				}
 			]
-			dependencies: [ "4C4AEEE1D65B6162" ]
+			dependencies: [ "7455DA4110D57BB8" ]
 		}
 		{
 			id: "412C94BE8570DF66"
@@ -279,7 +279,7 @@
 					id: "5B91892F8F4AD761"
 				}
 			]
-			dependencies: [ "7BF54AAB71B05373" ]
+			dependencies: [ "4C4AEEE1D65B6162" ]
 		}
 		{
 			id: "5072B5DC6E4441BB"
@@ -1474,8 +1474,8 @@
 				}
 				{
 					type: "item"
-					item: { id: "spartan_weaponry_unofficial:weapon_oil", count: 1 }
-					count: 2
+					item: { id: "minecraft:iron_ingot", count: 1 }
+					count: 8
 					id: "126ECF54C5ECB848"
 				}
 			]
@@ -1518,8 +1518,8 @@
 				}
 				{
 					type: "item"
-					item: { id: "spartan_weaponry_unofficial:weapon_oil", count: 1 }
-					count: 2
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 8
 					id: "284937D367AB477E"
 				}
 			]

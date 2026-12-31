@@ -982,7 +982,7 @@
 			size: 1.4d
 			tasks: [ { type: "checkmark", id: "58C74AA8CF8B5706" } ]
 			rewards: [
-				{ type: "xp", xp: 1000, id: "765514741E6C8DAA" }
+				{ type: "xp", xp: 600, id: "765514741E6C8DAA" }
 				{
 					type: "item"
 					item: { id: "vyx:paragon_engineer", count: 1 }
@@ -1150,7 +1150,7 @@
 				{
 					type: "item"
 					item: { id: "create:encased_fan", count: 1 }
-					count: 2
+					count: 1
 					id: "23EB8667DC7C1713"
 				}
 			]
@@ -1188,7 +1188,7 @@
 				{
 					type: "item"
 					item: { id: "create_connected:item_silo", count: 1 }
-					count: 4
+					count: 1
 					id: "24DD1D3285912217"
 				}
 				{
@@ -1226,7 +1226,7 @@
 				{
 					type: "item"
 					item: { id: "create:mechanical_crafter", count: 1 }
-					count: 6
+					count: 3
 					id: "201BA1DDC04660D0"
 				}
 				{
@@ -1686,7 +1686,7 @@
 				{
 					type: "item"
 					item: { id: "create:railway_casing", count: 1 }
-					count: 4
+					count: 2
 					id: "2929B99882AAE8E8"
 				}
 				{
@@ -1774,7 +1774,7 @@
 				{
 					type: "item"
 					item: { id: "create:track_signal", count: 1 }
-					count: 4
+					count: 2
 					id: "537F678E3537383A"
 				}
 			]
@@ -1856,7 +1856,7 @@
 				{
 					type: "item"
 					item: { id: "create:packager", count: 1 }
-					count: 2
+					count: 1
 					id: "22435A1528637250"
 				}
 			]
@@ -2026,7 +2026,7 @@
 				{
 					type: "item"
 					item: { id: "createrailwaysnavigator:advanced_display", count: 1 }
-					count: 4
+					count: 1
 					id: "6607621288588B0B"
 				}
 				{
@@ -2361,7 +2361,7 @@
 				{
 					type: "item"
 					item: { id: "aeronautics:white_envelope", count: 1 }
-					count: 16
+					count: 8
 					id: "1A5C8D12EF9303FC"
 				}
 				{
@@ -2815,7 +2815,7 @@
 				{
 					type: "item"
 					item: { id: "immersiveengineering:cokebrick", count: 1 }
-					count: 18
+					count: 9
 					id: "6D90081205CEE1B1"
 				}
 				{
@@ -2853,7 +2853,7 @@
 				{
 					type: "item"
 					item: { id: "immersiveengineering:blastbrick", count: 1 }
-					count: 18
+					count: 9
 					id: "251CF6B495284B52"
 				}
 				{
@@ -3532,7 +3532,7 @@
 				{ type: "xp", xp: 165, id: "1CD00BB67DBFDC8E" }
 				{
 					type: "item"
-					item: { id: "mekanism:alloy_atomic", count: 1 }
+					item: { id: "mekanism:alloy_reinforced", count: 1 }
 					count: 2
 					id: "7815FA0A31F4C66D"
 				}
@@ -3829,7 +3829,7 @@
 				{
 					type: "item"
 					item: { id: "mekanismgenerators:fusion_reactor_frame", count: 1 }
-					count: 8
+					count: 4
 					id: "508AD30371975C89"
 				}
 				{
@@ -3868,7 +3868,7 @@
 				{
 					type: "item"
 					item: { id: "mekanism:sps_casing", count: 1 }
-					count: 4
+					count: 2
 					id: "6209E43C574D1EA7"
 				}
 				{
@@ -4520,7 +4520,7 @@
 				{
 					type: "item"
 					item: { id: "enderio:conduit_binder", count: 1 }
-					count: 16
+					count: 8
 					id: "1088BE4CA0EE11CF"
 				}
 				{

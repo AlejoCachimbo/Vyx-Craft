@@ -36,8 +36,8 @@ TREES = [
                 "deps": [],
                 "item": {"type": "checkmark"},
                 "icon": "vyx:crest_treasurehunter",
-                "reward": "relics:relic_experience_bottle*2 waystones:return_scroll*2",
-                "xp": 55,
+                "reward": "minecraft:golden_carrot*8 minecraft:experience_bottle*8",
+                "xp": 60,
                 "shape": "hexagon",
                 "desc": [
                     "Treasure Hunter fuses Relic Hunter, Realm Stalker, and Rift Arcanist into a planar vault-raider who leaps between outer dimensions, cracks ancient structures, and stacks leveled curios. Unlocking this Apex requires all three parent Tier-3 Gateway Milestones (linked to your left).",
@@ -53,12 +53,12 @@ TREES = [
                 "deps": ["th_intro"],
                 "item": "jewelry:citrine_ring undergarden:utherium_crystal deeperdarker:soul_crystal",
                 "icon": "jewelry:citrine_ring",
-                "reward": "relics:relic_experience_bottle*3 minecraft:golden_carrot*6",
-                "xp": 150,
+                "reward": "minecraft:golden_carrot*6 minecraft:experience_bottle*8",
+                "xp": 160,
                 "shape": "square",
                 "desc": [
-                    "Pair a Citrine Ring with Utherium Crystal from the Undergarden and a Soul Crystal from the Otherside. Outer-realm loot tables reward high luck and fast clearing, so keep your relic slots leveled before diving deeper.",
-                    "Stockpile extra Utherium and Soul Crystals in a backpack upgrade while scanning distant structures for rare Jewelry mounts and Artifact campsites.",
+                    "Wear a Citrine Ring for luck, then run Undergarden and Otherside structures. Gather Utherium Crystals in the Undergarden (smelt Utherium items or unpack Utherium blocks, check EMI) and Soul Crystals in the Otherside, where they drop from Stalkers and temple fountains, and spend both on gear for those dimensions before you push deeper.",
+                    "Luck raises loot rolls, and this crest adds 10% less damage taken outside the Overworld. The 5% Relic Experience Bottle drop on kills pays for curio levels while you farm. Keep Regalium Crystal and Zanite Gemstone: the Treasure Hunter pack recipe (vyx:apex/treasurehunter_1) turns a Relic Experience Bottle, a Steelleaf Ingot, Regalium, and Zanite into 2 Socket Mounts, not Citrine. Citrine itself comes from gem veins.",
                 ],
             },
             {
@@ -74,8 +74,8 @@ TREES = [
                 "xp": 160,
                 "shape": "square",
                 "desc": [
-                    "Link Enchanted Gravitite from the Aether, Nebulite from Enderscape, and a Waystones Warp Plate to turn scattered dimension portals into one fast loop. Drop paired Warp Plates inside distant treasure rooms to haul loot back home effortlessly.",
-                    "Keep a Return Scroll hotbarred whenever raiding the outer End islands or Otherside cities so a bad ambush never costs your haul.",
+                    "Craft a Warp Plate from a Dormant Shard, Holystone Bricks, and Warp Dust. Place it at your base waystone, carry an Enderscape Mirror to track dimension, distance, and coordinates back to its set point, and keep Enchanted Gravitite gear from the Aether for sky vaults.",
+                    "Warp between waystones instead of flying home with a full inventory. Keep a Return Scroll in your hotbar as backup for the End islands and Otherside cities, where the 10% damage reduction outside the Overworld helps most.",
                 ],
             },
             {
@@ -91,8 +91,8 @@ TREES = [
                 "xp": 170,
                 "shape": "square",
                 "desc": [
-                    "Combine an Artifacts Power Glove with an Aureal Bottle from Forbidden and Arcanus and an Enderscape Mirror. The Mirror snaps you back to your anchor after raiding perilous ledges, while Aureal empowers your rift-forged relics.",
-                    "Pair this setup with Roller Skates or a Cross Necklace when sweeping underground ruins and multi-floor dungeons.",
+                    "Equip a Power Glove in a Curio slot for melee damage, carry an Enderscape Mirror for the trip back to your anchor, and stock Aureal Bottles for Forbidden and Arcanus forge work. Each item covers a different job: glove for fights, mirror for escape, bottles for crafting.",
+                    "Pair the glove with Roller Skates or a Cross Necklace when you sweep multi floor dungeons. An Aureal Bottle is arcane crystal dust around a strong regeneration potion, so stock a few before long raids.",
                 ],
             },
             {
@@ -104,12 +104,12 @@ TREES = [
                 "deps": ["th_bridge_a", "th_bridge_b", "th_bridge_c"],
                 "item": "cataclysm:ancient_metal_ingot",
                 "icon": "cataclysm:ancient_metal_ingot",
-                "reward": "relics:relic_experience_bottle*6 minecraft:golden_apple*2",
-                "xp": 260,
+                "reward": "minecraft:golden_apple*2 minecraft:experience_bottle*8",
+                "xp": 300,
                 "shape": "diamond",
                 "desc": [
-                    "Follow an Eye of Desert to a Cursed Pyramid and raid the tomb of the Ancient Remnant. Pack knockback resistance, strong armor, and healing to weather the Koboleton guards and the colossal bone guardian inside.",
-                    "Break down the Ancient Metal Block drop into ingots and hold one to clear this optional Hunt Board trial. No vault in the pack stays sealed once a Treasure Hunter clears the Cursed Pyramid.",
+                    "Throw an Eye of Desert to find a Cursed Pyramid (check EMI for the eye recipe). Bring knockback resistance and healing for the Koboleton guards and the Ancient Remnant inside. The boss drops an Ancient Metal Block.",
+                    "Craft the block into 9 Ancient Metal Ingots and hold one ingot to finish this trial. The ingots also drop from pyramid guards, so a full clear still counts either way.",
                 ],
             },
             {
@@ -121,13 +121,13 @@ TREES = [
                 "deps": ["th_trial"],
                 "item": "vyx:crest_treasurehunter",
                 "icon": "vyx:crest_treasurehunter",
-                "reward": "minecraft:diamond*4 relics:relic_experience_bottle*4",
+                "reward": "minecraft:diamond*4 minecraft:experience_bottle*8",
                 "xp": 380,
                 "shape": "hexagon",
                 "size": 1.35,
                 "desc": [
                     "Shape the Crest of the Treasure Hunter from a Relic Experience Bottle, Cross Necklace, Forgotten Ingot, Warp Plate, Mirror, and Tier 3 Catalyst (check EMI for the exact shapeless recipe).",
-                    "Right-click the Crest to attune it into Slot 2 (Shift+Right-Click clears). Enjoy +2.5 luck, +8% movement speed, 10% damage reduction outside the Overworld, and bonus Relic Experience Bottle drops on kills.",
+                    "Right-click the Crest to attune it into Slot 2 (Shift+Right-Click clears). You keep +2.5 luck, +8% movement speed, 10% damage reduction outside the Overworld, and bonus Relic Experience Bottle drops on kills.",
                 ],
             },
         ],
@@ -164,7 +164,7 @@ TREES = [
                 "item": {"type": "checkmark"},
                 "icon": "vyx:crest_astralnavigator",
                 "reward": "astralsorcery:stardust*4 aether:ambrosium_shard*8",
-                "xp": 55,
+                "xp": 60,
                 "shape": "hexagon",
                 "desc": [
                     "Astral Navigator unites Stargazer, Sky and Sea Architect, and Realm Stalker into a high-altitude explorer steering starlight-guided airships across every outer sky. Unlocking this Apex requires all three parent Tier-3 Gateway Milestones (linked to your left).",
@@ -180,12 +180,12 @@ TREES = [
                 "deps": ["an_intro"],
                 "item": "astralsorcery:lens create_avionics:barometer immersive_aircraft:warship",
                 "icon": "create_avionics:barometer",
-                "reward": "create:propeller*2 astralsorcery:stardust*4",
-                "xp": 155,
+                "reward": "astralsorcery:stardust*4 minecraft:golden_carrot*6",
+                "xp": 160,
                 "shape": "square",
                 "desc": [
-                    "Fit a Warship with a Create Avionics Barometer and guide your routes with an Astral Sorcery Crystal Lens. High-altitude starlight collectors gather far stronger energy above the clouds, right where your airship shines.",
-                    "Use your ship deck as a mobile night-sky platform to chart constellations and launch directly toward floating structures.",
+                    "Build an Immersive Aircraft Warship, a flying fortress that is slow but heavily armed. Fit a Create Avionics Barometer to read your altitude, and use an Astral Sorcery Lens in starlight crafting on deck. Park above Y=180 to trigger this crest Regeneration I while you work.",
+                    "The crest also gives +8 safe fall distance, so a fall from the deck is rarely lethal. Chart constellations from the deck at night, where starlight collectors gather the most starlight.",
                 ],
             },
             {
@@ -201,8 +201,8 @@ TREES = [
                 "xp": 165,
                 "shape": "square",
                 "desc": [
-                    "Pair a Create Aeronautics Propeller Bearing with Skyjade from Deep Aether and Drift Leggings from Enderscape. Between low-gravity End hopping and buoyant Aether currents, controlled drift matters as much as raw thrust.",
-                    "Keep spare repair materials aboard so your craft can bounce from cloud islands to End highlands without forced landings.",
+                    "Build a Create Aeronautics Propeller Bearing for a propeller driven craft. Use Skyjade from Deep Aether ore and dungeon loot for sky gear, and Drift Leggings from Enderscape for controlled falls in the End highlands.",
+                    "Keep repair materials for the craft aboard. +8 safe fall distance and Regeneration I above Y=180 keep long hops between cloud islands and End highlands safe.",
                 ],
             },
             {
@@ -218,8 +218,8 @@ TREES = [
                 "xp": 170,
                 "shape": "square",
                 "desc": [
-                    "Gather a Seeking Eye, a raw Astral Rock Crystal, and Resonarium from the Otherside. Starlight realms demand both precise orientation and durable gear that holds up far beyond the Overworld.",
-                    "Mark every portal and floating island anchor on Xaero's map as you connect your sky routes into one network.",
+                    "Carry a Seeking Eye from Eternal Starlight to track its portal, a raw Rock Crystal for Astral Sorcery crafting, and Resonarium from the Otherside for sculk gear. Mark portals and floating islands on your map as you link the routes.",
+                    "These three items cover navigation, crafting, and survival in the three skies this apex uses. The 8% damage reduction outside the Overworld applies in all of them.",
                 ],
             },
             {
@@ -232,11 +232,11 @@ TREES = [
                 "item": "deep_aether:brass_dungeon_key",
                 "icon": "deep_aether:brass_dungeon_key",
                 "reward": "deep_aether:skyjade*4 minecraft:golden_carrot*8",
-                "xp": 240,
+                "xp": 280,
                 "shape": "diamond",
                 "desc": [
-                    "Sail across Deep Aether cloud biomes to find a Brass Dungeon and challenge the Eye of the Storm. Pack knockback resistance and reliable ranged attacks to push back its wind charges across the high arena.",
-                    "Hold the Brass Dungeon Key before opening the treasure room to clear this optional Hunt Board trial. The skies of the Aether bow to a true Astral Navigator.",
+                    "Find a Brass Dungeon in Deep Aether and fight the Eye of the Storm inside. It drops the Brass Dungeon Key after you beat it, and the key opens the treasure room. Bring knockback resistance and ranged damage for its wind attacks.",
+                    "Hold the Brass Dungeon Key to finish this trial. It is a guaranteed drop from this boss, not a chest find.",
                 ],
             },
             {
@@ -254,7 +254,7 @@ TREES = [
                 "size": 1.35,
                 "desc": [
                     "Forge the Crest of the Astral Navigator from a Starmetal Ingot, Aethersent Ingot, Gyroscopic Propeller Bearing, Barometer, Enchanted Gravitite, and Tier 3 Catalyst (check EMI for the exact shapeless recipe).",
-                    "Right-click the Crest to attune it into Slot 2 (Shift+Right-Click clears). Enjoy +8 safe fall distance, +8% movement speed, airborne Regeneration I, and 8% damage reduction outside the Overworld.",
+                    "Right-click the Crest to attune it into Slot 2 (Shift+Right-Click clears). You keep +8 safe fall distance, +8% movement speed, airborne Regeneration I, and 8% damage reduction outside the Overworld.",
                 ],
             },
         ],
@@ -291,7 +291,7 @@ TREES = [
                 "item": {"type": "checkmark"},
                 "icon": "vyx:crest_voidpilgrim",
                 "reward": "thaumaturge:salis_mundus*4 occultism:otherworld_ashes*4",
-                "xp": 55,
+                "xp": 60,
                 "shape": "hexagon",
                 "desc": [
                     "Void Pilgrim binds Thaumic Scholar, Realm Stalker, and Demonologist into an eldritch planar caster who reads forbidden aspects in dark realms and turns bound spirits into spell fuel. Unlocking this Apex requires all three parent Tier-3 Gateway Milestones (linked to your left).",
@@ -308,11 +308,11 @@ TREES = [
                 "item": "thaumaturge:thaumometer twilightforest:carminite undergarden:forgotten_ingot",
                 "icon": "thaumaturge:thaumometer",
                 "reward": "thaumaturge:salis_mundus*4 minecraft:obsidian*4",
-                "xp": 155,
+                "xp": 160,
                 "shape": "square",
                 "desc": [
-                    "Carry a Thaumometer into the Twilight Forest and Undergarden to gather Carminite and Forgotten Metal alongside rare outer-realm aspects. Foreign materials fuel higher-tier Thaumaturge infusions without stalling in the Overworld.",
-                    "Record every strange block and guardian you encounter so your Thaumonomicon research accelerates while you explore.",
+                    "Carry a Thaumometer into the Twilight Forest and the Undergarden. Scan new blocks and creatures for aspects, take Carminite from the Ur-Ghast and the Dark Tower boss in the Twilight Forest, and dig Forgotten Metal in the Undergarden for infusion ingredients.",
+                    "Foreign materials feed higher tier Thaumaturge research without more trips home. Scan everything you pass: each new aspect source speeds up your Thaumonomicon work.",
                 ],
             },
             {
@@ -328,8 +328,8 @@ TREES = [
                 "xp": 170,
                 "shape": "square",
                 "desc": [
-                    "Claim a Heart of the Deep, Gold Chalk, and an Occultism Soul Gem to bridge the Otherside and the Otherworld. A Soul Gem lets you relocate summoned assistants between remote bases and dark-realm outposts.",
-                    "Keep a clean ritual platform shielded behind claimed chunks so Dimensional Surges never interrupt a pentacle mid-summon.",
+                    "Craft a Heart of the Deep (check EMI for the recipe) for the deep bridge step, lay Gold Chalk circles for Occultism rituals at your base, and use a Soul Gem to hold and move a bound spirit between bases.",
+                    "Keep the ritual area claimed and clear of other players, so a Dimensional Surge cannot interrupt a pentacle. Spell kills with this crest restore 25 mana and 12 soul energy, so ritual minions pay part of their own cost.",
                 ],
             },
             {
@@ -345,8 +345,8 @@ TREES = [
                 "xp": 175,
                 "shape": "square",
                 "desc": [
-                    "Join a Void Jar, an Occultism Dimensional Matrix, and an Aureal Bottle to keep volatile essentia and occult reagents under tight control. Void Jars silently vent excess while the Matrix organizes every bound catalyst.",
-                    "This compact altar core lets you shift between infusion crafting and demon binding without juggling overflowing chests.",
+                    "Store essentia in Thaumaturge jars, with a Void Jar for essentia you want destroyed instead of stored. An Occultism Dimensional Matrix is a storage system component, used with a Storage Controller base (check EMI), and Aureal Bottles stockpile arcane dust and regeneration potion for forge recipes.",
+                    "Build the storage controller before a big ritual setup, so chalk, soul gems, and sacrifice items live in one network. Store volatile essentia away from your main storage in labeled jars.",
                 ],
             },
             {
@@ -362,8 +362,8 @@ TREES = [
                 "xp": 290,
                 "shape": "diamond",
                 "desc": [
-                    "Locate a Final Terminal in The End, unlock the arena frames with Void Keys, and collect four Void Shards to awaken The Ender Keeper at the roof Void Shrine. Bring blink mobility and strong burst damage.",
-                    "Recall any summons before the Keeper drains them for healing, and blink clear of its imploding pull. Defeating The Ender Keeper clears this optional Hunt Board trial and proves your mastery over the Void.",
+                    "Find a Final Terminal in The End (a Final Terminal Explorer Map helps), unlock its Void Vaults and Void Frames with Void Keys, and charge the Void Shrine with four Void Shards to call the Ender Keeper.",
+                    "Keep your distance: the Keeper drags nearby creatures toward itself, drains their health, then explodes. Use Launch or Grapple style mobility spells to escape the pull, and do not leave servants in its pull range.",
                 ],
             },
             {
@@ -381,7 +381,7 @@ TREES = [
                 "size": 1.35,
                 "desc": [
                     "Weave the Crest of the Void Pilgrim from an Eldritch Eye, Eternal Stella, Reinforced Echo Shard, Iesnium Ingot, Purple Chalk, and Tier 3 Catalyst (check EMI for the exact shapeless recipe).",
-                    "Right-click the Crest to attune it into Slot 2 (Shift+Right-Click clears). Enjoy +9% spell power, +50 max mana, +5% movement speed, 10% damage reduction outside the Overworld, and mana plus soul energy on spell kills.",
+                    "Right-click the Crest to attune it into Slot 2 (Shift+Right-Click clears). You keep +9% spell power, +50 max mana, +5% movement speed, 10% damage reduction outside the Overworld, and mana plus soul energy on spell kills.",
                 ],
             },
         ],
@@ -418,7 +418,7 @@ TREES = [
                 "item": {"type": "checkmark"},
                 "icon": "vyx:crest_starforged",
                 "reward": "mekanism:ingot_osmium*8 astralsorcery:stardust*4",
-                "xp": 55,
+                "xp": 60,
                 "shape": "hexagon",
                 "desc": [
                     "Starforged fuses Atomic and Orbital Scientist, Stargazer, and Dragonlord into an armored titan tempering Dragonsteel inside nuclear and starlight forges. Unlocking this Apex requires all three parent Tier-3 Gateway Milestones (linked to your left).",
@@ -438,8 +438,8 @@ TREES = [
                 "xp": 160,
                 "shape": "square",
                 "desc": [
-                    "Run a Powah Energizing Orb alongside Astral Stardust and Aethersent Ingots from Eternal Starlight. This pairing feeds both celestial crafting altars and high-voltage rocket infrastructure from one foundry room.",
-                    "Stockpile Blazing Crystals early so your orbit-ready gear and endgame cores never stall on power.",
+                    "Use a Powah Energizing Orb to charge crystals for your power network. Spend Stardust on Astral Sorcery crafting and Aethersent Ingots from Eternal Starlight on starlight gear, all in one foundry room.",
+                    "Stockpile Blazing Crystals by energizing blaze rods or blaze powder (check EMI). The apex recipe for this path turns Refined Obsidian, Starmetal, Dragonbone, and a Niotic Crystal into Energite Ingots, so keep one of each in stock.",
                 ],
             },
             {
@@ -455,8 +455,8 @@ TREES = [
                 "xp": 175,
                 "shape": "square",
                 "desc": [
-                    "Link a Starlight Crafting Altar, Fire Dragon Blood, and raw Draconium Ingots. Dragonfire and starlight share the same high-energy tier, letting you bridge Ice and Fire armor straight toward Wyvern and Fusion crafting.",
-                    "Keep extra Dragon Blood on hand whenever preparing lightning or fire Dragonsteel batches for your party.",
+                    "Build a Starlight Crafting Altar (Resonance tier) for Astral Sorcery. Make Fire Dragon Blood in a Dragonforge from fire dragon scales and a glass bottle, then forge an iron ingot with that blood in the Dragonforge to make Fire Dragonsteel Ingots (check EMI). Keep Draconium Ingots from Draconic Evolution for the fusion crafting line that follows.",
+                    "Dragonsteel and draconium are two separate metal lines. Work on both in the same base so armor upgrades do not wait on one mod. This crest halves burn time and adds Resistance I under the night sky.",
                 ],
             },
             {
@@ -472,8 +472,8 @@ TREES = [
                 "xp": 180,
                 "shape": "square",
                 "desc": [
-                    "Combine Infused Alloys, Fire Dragonsteel, and an Ad Astra Oxygen Distributor to turn a Dragonforge into an off-world workshop. Half burn time and tough dragon plating pair seamlessly with pressurized orbital bases.",
-                    "Build your smelting bay inside a sealed oxygen dome before scaling up toward fission reactors or Mars expeditions.",
+                    "Craft Infused Alloy, the first Mekanism alloy, on your way to stronger alloys. Wear Fire Dragonsteel armor for the burn time trait, and place an Ad Astra Oxygen Distributor to supply oxygen at an orbit or planet base.",
+                    "Do not build the dragonforge inside an oxygen dome. Smelt dragonsteel at your main base, then wear the finished armor in space, where Resistance I applies.",
                 ],
             },
             {
@@ -486,11 +486,11 @@ TREES = [
                 "item": "block_factorys_bosses:dragon_skull",
                 "icon": "block_factorys_bosses:dragon_skull",
                 "reward": "draconicevolution:draconium_ingot*4 minecraft:golden_apple*2",
-                "xp": 270,
+                "xp": 310,
                 "shape": "diamond",
                 "desc": [
-                    "Seek a Dragon Tower across plains, jungles, swamps, or savannas and challenge the Infernal Dragon. Bring fire resistance, cover against aerial fire volleys, and strong ranged pressure.",
-                    "Hold the Ashlord Skull guaranteed on victory to clear this optional Hunt Board trial—it even crafts three Fire Dragonsteel Ingots with a Netherite ingot and blaze rod.",
+                    "Find a Dragon Tower for Ashlord, the Infernal Dragon (Block Factory's Bosses). Bring fire resistance and ranged damage for its fireball volleys and phase change. It drops the Ashlord Skull.",
+                    "The skull plus a Netherite Ingot and a Blaze Rod crafts 3 Fire Dragonsteel Ingots (pack recipe). Hold the skull to finish this trial.",
                 ],
             },
             {
@@ -502,13 +502,13 @@ TREES = [
                 "deps": ["sf_trial"],
                 "item": "vyx:crest_starforged",
                 "icon": "vyx:crest_starforged",
-                "reward": "minecraft:diamond*4 draconicevolution:draconium_ingot*4",
+                "reward": "minecraft:diamond*4 iceandfire:dragonsteel_fire_ingot*2",
                 "xp": 380,
                 "shape": "hexagon",
                 "size": 1.35,
                 "desc": [
                     "Temper the Crest of the Starforged from an Atomic Alloy, Blazing Crystal, Starmetal Ingot, Fire Dragonsteel Ingot, Wyvern Core, and Tier 3 Catalyst (check EMI for the exact shapeless recipe).",
-                    "Right-click the Crest to attune it into Slot 2 (Shift+Right-Click clears). Enjoy +4 armor, +4 armor toughness, halved burn time, Resistance I in space or under the night sky, and +12% melee damage against burning foes.",
+                    "Right-click the Crest to attune it into Slot 2 (Shift+Right-Click clears). You keep +4 armor, +4 armor toughness, halved burn time, Resistance I in space or under the night sky, and +12% melee damage against burning foes.",
                 ],
             },
         ],
@@ -545,7 +545,7 @@ TREES = [
                 "item": {"type": "checkmark"},
                 "icon": "vyx:crest_frontierfleet",
                 "reward": "create:track*16 musketmod:cartridge*16",
-                "xp": 55,
+                "xp": 60,
                 "shape": "hexagon",
                 "desc": [
                     "Frontier Fleet unites Rail Baron, Artillerist, and Beast Tamer into an armored expeditionary force: supply trains carrying cannon mounts escorted by mounted scouts and wild packs. Unlocking this Apex requires all three parent Tier-3 Gateway Milestones (linked to your left).",
@@ -562,11 +562,11 @@ TREES = [
                 "item": "create:track_station tracks:track_mount createbigcannons:he_shell",
                 "icon": "tracks:track_mount",
                 "reward": "create:track*16 minecraft:iron_ingot*8",
-                "xp": 155,
+                "xp": 160,
                 "shape": "square",
                 "desc": [
-                    "Pair a Create Train Station with a Track Mount and high-explosive shells from Create Big Cannons. Fortified rail depots let your party deliver ordnance and clear dangerous frontiers before setting up permanent camps.",
-                    "Stockpile ammunition boxes alongside station coal so remote outposts stay supplied automatically.",
+                    "Build a Create Train Station on your rail line and fit a Track Mount, which attaches suspension tracks or drive wheels to a mount. Load Create Big Cannons high explosive shells into a cannon on the train car, and station the gun where the line passes a frontier you need cleared.",
+                    "Keep spare shells and coal at the station so the train can resupply outposts. This crest adds +10% projectile damage when you fire from the train.",
                 ],
             },
             {
@@ -578,12 +578,12 @@ TREES = [
                 "deps": ["ff_intro"],
                 "item": "immersiveengineering:revolver wildernature:bison_horn species:kinetic_core",
                 "icon": "immersiveengineering:revolver",
-                "reward": "musketmod:cartridge*16 naturalist:fur*4",
+                "reward": "minecraft:iron_ingot*8 naturalist:fur*4",
                 "xp": 160,
                 "shape": "square",
                 "desc": [
-                    "Arm yourself with an Immersive Engineering Revolver, gather a Wilder Nature Bison Horn, and harness a Species Kinetic Core. Mounted gunplay keeps you clear of heavy ground slams while your companions soak hits with Resistance I.",
-                    "Keep quick-loading ammo pouches ready so you can fire cleanly between dashes and saddle maneuvers.",
+                    "Use an Immersive Engineering Revolver as your mounted sidearm, a Wilder Nature Bison Horn dropped by bison for the kit, and a Species Kinetic Core for Species weapons and gear. Fire from horseback or dragonback while your companions take the hits.",
+                    "This crest gives mounts and nearby companions Resistance I, and Speed I plus Haste I near teammates. Load revolver ammo before every ride.",
                 ],
             },
             {
@@ -596,11 +596,11 @@ TREES = [
                 "item": "create:package_frogport naturalist:whistle crittersandcompanions:grappling_hook",
                 "icon": "naturalist:whistle",
                 "reward": "minecraft:golden_carrot*8 minecraft:bone*8",
-                "xp": 155,
+                "xp": 160,
                 "shape": "square",
                 "desc": [
-                    "Link a Create Package Frogport with a Naturalist Whistle and a Critters and Companions Grappling Hook. Frogports keep your rail hubs sorted while the whistle calls tamed allies straight to the front.",
-                    "Use the grappling hook to vault across ravines, rail bridges, and canyon depots ahead of the caravan.",
+                    "Place a Create Package Frogport beside a Chain Conveyor at your hub, give it an address, and addressed packages are carried to the frogport with the matching address. Call tamed allies with a Naturalist Whistle, and use a Critters and Companions Grappling Hook to cross ravines and rail bridges ahead of the caravan.",
+                    "Frogports route by address: pack goods at one end, and the frog on the chain network delivers them to the matching frogport. Keep bones for taming on the same trip.",
                 ],
             },
             {
@@ -613,11 +613,11 @@ TREES = [
                 "item": "block_factorys_bosses:sandworm_gauntlet",
                 "icon": "block_factorys_bosses:sandworm_gauntlet",
                 "reward": "createbigcannons:he_shell*4 minecraft:golden_carrot*8",
-                "xp": 240,
+                "xp": 285,
                 "shape": "diamond",
                 "desc": [
-                    "Scout wide Overworld deserts for a sunken Sandworm Nest and face Sirok, The Sandworm. Bring mobility, poison antidotes, and high burst damage while staying clear of its burrowing lunges.",
-                    "Hold the Sirok Gauntlet guaranteed on victory to clear this optional Hunt Board trial and secure the desert frontier for your fleet.",
+                    "Scout wide Overworld deserts for a Sandworm Nest and face Sirok, the Sandworm. Stay mobile against its burrowing lunges and bring poison removal. It drops the Sirok Gauntlet.",
+                    "Hold the gauntlet to finish this trial and secure the desert route from sandworm attacks.",
                 ],
             },
             {
@@ -635,7 +635,7 @@ TREES = [
                 "size": 1.35,
                 "desc": [
                     "Assemble the Crest of the Frontier Fleet from a Conductor Whistle, Train Navigator, Cannon Mount, Fire Controller, Fur Cloak, and Tier 3 Catalyst (check EMI for the exact shapeless recipe).",
-                    "Right-click the Crest to attune it into Slot 2 (Shift+Right-Click clears). Enjoy +10% projectile damage, +15% knockback resistance, +4 max health, Resistance I for mounts and companions, and Speed I plus Haste I near teammates.",
+                    "Right-click the Crest to attune it into Slot 2 (Shift+Right-Click clears). You keep +10% projectile damage, +15% knockback resistance, +4 max health, Resistance I for mounts and companions, and Speed I plus Haste I near teammates.",
                 ],
             },
         ],
@@ -672,7 +672,7 @@ TREES = [
                 "item": {"type": "checkmark"},
                 "icon": "vyx:crest_runicmainframe",
                 "reward": "ae2:fluix_crystal*8 vampirism:blood_bottle*2",
-                "xp": 55,
+                "xp": 60,
                 "shape": "hexagon",
                 "desc": [
                     "Runic Mainframe unites Cybernetic Architect, Thaumic Scholar, and Vampire Lord into a nocturnal automation engine where AE2 drives feed Thaumic infusions and crimson generators. Unlocking this Apex requires all three parent Tier-3 Gateway Milestones (linked to your left).",
@@ -692,8 +692,8 @@ TREES = [
                 "xp": 160,
                 "shape": "square",
                 "desc": [
-                    "Connect an AE2 Pattern Provider beside a Thaumaturge Crucible and keep Goggles of Revealing equipped to read live aspect levels. Digital autocrafting removes tedious ingredient sorting from large infusion recipes.",
-                    "Route common catalysts through dedicated ME drawers so your nocturnal laboratory runs cleanly while you hunt.",
+                    "Build an ME subnet beside your Thaumaturge workshop. A Pattern Provider autocrafts Thaumium plates and other infusion inputs, an Interface stocks the parts, and you still hand feed the Crucible: throw items into it and keep essentia jars filled. Wear Goggles of Revealing to read aspect levels at the crucible.",
+                    "This split saves the sorting, not the ritual. Keep common catalysts in dedicated ME drawers so each infusion starts with every ingredient one click away.",
                 ],
             },
             {
@@ -703,14 +703,14 @@ TREES = [
                 "x": 2.5,
                 "y": 0.0,
                 "deps": ["rm_intro"],
-                "item": "forbidden_arcanus:mundabitur_dust vampirism:altar_infusion create_vampirism:blood_filling_station_block",
+                "item": "thaumaturge:salis_mundus*4 vampirism:altar_infusion create_vampirism:blood_filling_station_block",
                 "icon": "vampirism:altar_infusion",
                 "reward": "vampirism:blood_bottle*4 thaumaturge:salis_mundus*4",
                 "xp": 165,
                 "shape": "square",
                 "desc": [
-                    "Pair Mundabitur Dust with a Vampirism Altar of Infusion and a Create Vampirism Blood Filling Station. Automating blood bottling frees your Vampire Lord progression from manual tank runs.",
-                    "Keep the chamber tucked underground away from direct sunlight so you can tune pumps and rituals safely at any hour.",
+                    "Use a Create Vampirism Blood Filling Station to fill Blood Bottles from your blood tank without manual runs. Salis Mundus from Thaumaturge feeds your research, and vampire rituals are performed at a Vampirism Altar of Infusion (check the guide book for its ritual list).",
+                    "Keep the filling station next to the tank, and the altar in a separate dark room. Bottled blood is the input both vampire upgrades and blood magic recipes draw from.",
                 ],
             },
             {
@@ -726,8 +726,8 @@ TREES = [
                 "xp": 170,
                 "shape": "square",
                 "desc": [
-                    "Combine an Ender IO Soul Binder with a Vampirism Blood Container and an Iron's Blood Rune. Binding trapped mob souls beside high-capacity blood reserves bridges dark conduits straight into spell-ready runic hardware.",
-                    "Bundle your blood pipes alongside item and power conduits in a single block space to keep the mainframe tight and clean.",
+                    "Use an Ender IO Soul Binder to bind mob souls into Soul Vials for spawner and energy work. A Vampirism Blood Container carries bulk blood to your altar, and an Iron's Blood Rune unlocks blood spells for your spellbook.",
+                    "Run blood pipes, item conduits, and power cables in one trench to the mainframe room. With this crest, kills heal 8% of your max health and restore 20 mana.",
                 ],
             },
             {
@@ -740,11 +740,11 @@ TREES = [
                 "item": "legendary_monsters:corrupted_soul",
                 "icon": "legendary_monsters:corrupted_soul",
                 "reward": "minecraft:experience_bottle*12 minecraft:golden_apple*2",
-                "xp": 265,
+                "xp": 305,
                 "shape": "diamond",
                 "desc": [
-                    "Craft an Eye of Ghost from soul torches and an ender pearl to locate the underground Collapsed Kingdom. Defeat the Possessed Paladin across both phases with disciplined shield timing and steady burst healing.",
-                    "Hold the Corrupted Soul drop to clear this optional Hunt Board trial—it also pairs with Froststeel and a Withered Horn for Runic Tablets.",
+                    "Craft an Eye of Ghost from 4 Soul Torches around an Ender Pearl and throw it to find the Collapsed Kingdom. Defeat both phases of the Posessed Paladin (that spelling is the mod one) with shield timing. It drops a Corrupted Soul.",
+                    "Corrupted Soul plus Froststeel Ingot, Withered Horn, and a Diamond crafts 2 Runic Tablets (pack recipe). Hold the soul to finish this trial.",
                 ],
             },
             {
@@ -762,7 +762,7 @@ TREES = [
                 "size": 1.35,
                 "desc": [
                     "Compile the Crest of the Runic Mainframe from an ME Controller, ExtendedAE Wireless Hub, Infusion Matrix, Blood-Infused Iron Ingot, Blood Generator, and Tier 3 Catalyst (check EMI for the exact shapeless recipe).",
-                    "Right-click the Crest to attune it into Slot 2 (Shift+Right-Click clears). Enjoy +8% spell power, +50 max mana, +3 armor, and 8% max health plus 20 mana restored on kills.",
+                    "Right-click the Crest to attune it into Slot 2 (Shift+Right-Click clears). You keep +8% spell power, +50 max mana, +3 armor, and 8% max health plus 20 mana restored on kills.",
                 ],
             },
         ],
@@ -780,7 +780,7 @@ TREES = [
             "twilightforest:fiery_ingot",
             "vampirism:heart_seeker_normal",
             "vampirism:vampire_cloak_black_red",
-            "mobs_of_mythology:basilisk_head",
+            "naturalist:antler",
             "vyx:tier_3_catalyst",
         ],
         "links": [
@@ -799,7 +799,7 @@ TREES = [
                 "item": {"type": "checkmark"},
                 "icon": "vyx:crest_dimensionalstalker",
                 "reward": "twilightforest:ironwood_ingot*4 naturalist:hide*4",
-                "xp": 55,
+                "xp": 60,
                 "shape": "hexagon",
                 "desc": [
                     "Dimensional Stalker blends Realm Stalker, Vampire Lord, and Beast Tamer into an immortal night predator prowling outer dimensions with empowered minions and mythical companions. Unlocking this Apex requires all three parent Tier-3 Gateway Milestones (linked to your left).",
@@ -816,11 +816,11 @@ TREES = [
                 "item": "undergarden:froststeel_ingot vampirism:blood_bottle graveyard:bone_dagger",
                 "icon": "graveyard:bone_dagger",
                 "reward": "vampirism:blood_bottle*4 minecraft:cooked_beef*6",
-                "xp": 155,
+                "xp": 160,
                 "shape": "square",
                 "desc": [
-                    "Pair Froststeel from the Undergarden with a Vampirism Blood Bottle and a Graveyard Bone Dagger. Dim dimensions like the Twilight Forest and Undergarden shield you from harsh sunlight while Froststeel slows fleeing prey.",
-                    "Stock fresh blood bottles before every planar expedition so you never drop hunger mid-ambush.",
+                    "Gather Froststeel Ingots in the Undergarden for cold resistant gear. Fill Blood Bottles for vampire upgrades, and use a Graveyard Bone Dagger as a cheap night weapon while you explore dim dimensions.",
+                    "The Undergarden has no direct sun underground, which suits vampire work. Restock blood bottles before every trip outside the Overworld, where this crest cuts damage by 8%.",
                 ],
             },
             {
@@ -836,8 +836,8 @@ TREES = [
                 "xp": 165,
                 "shape": "square",
                 "desc": [
-                    "Combine a Vampire Minion Upgrade, a Naturalist Tooth Dagger, and a Species Werefang. Your Apex Crest turns every kill into sustain for you and fresh buffs for nearby tamed companions.",
-                    "Mix aggressive melee beasts with sturdy mounts so enemies are surrounded before they can focus you down.",
+                    "Earn a Vampire Minion Upgrade (Simple) as a reward from Vampire Lord tasks, and give it to a vampire minion. Fight beside it with a Naturalist Tooth Dagger or a Species Werefang dropped by the Bewereager.",
+                    "This crest heals you for 8% of max health on kills and buffs nearby pets, so a minion plus a melee beast keeps both healing loops running. Stock bones and hides to replace losses.",
                 ],
             },
             {
@@ -853,8 +853,8 @@ TREES = [
                 "xp": 160,
                 "shape": "square",
                 "desc": [
-                    "Collect Amaramber from Eternal Starlight, a Naturalist Antler, and a Wilder Nature Truffle Bag. Scouting wildlife across multiple realms unlocks useful crafting drops and reliable expedition rations.",
-                    "Keep a spare whistle and lead tucked in your Sovereign Pack when relocating rare outer-realm companions.",
+                    "Collect Amaramber Ingots from Eternal Starlight for gear, a Naturalist Antler from deer for crafting, and a Wilder Nature Truffle Bag for foraging supplies. Work a loop: Starlight portal, Undergarden, then wild animal areas for antlers.",
+                    "Keep a whistle and a lead for moving tame animals between realms. The crest ingredient list for this apex uses an Antler, so stock a spare.",
                 ],
             },
             {
@@ -867,11 +867,11 @@ TREES = [
                 "item": "born_in_chaos_v1:krampus_horn",
                 "icon": "born_in_chaos_v1:krampus_horn",
                 "reward": "minecraft:golden_apple*2 minecraft:experience_bottle*10",
-                "xp": 245,
+                "xp": 290,
                 "shape": "diamond",
                 "desc": [
-                    "Patrol snowy plains, taigas, and frozen peaks after dark to track down Krampus and his henchmen. Clear the pack quickly, bring knockback defense, and punish Krampus between heavy bag slams.",
-                    "Hold the Krampus Horn guaranteed on victory to clear this optional Hunt Board trial. The night hunt belongs to your pack now.",
+                    "Hunt Krampus in cold biomes at night. It fights with Krampus Henchmen, and it drops a Krampus Horn. Bring knockback resistance and burst damage to clear the pack first.",
+                    "Hold the Krampus Horn to finish this trial. This is a night hunt, so bring food and a way back to your portal.",
                 ],
             },
             {
@@ -888,8 +888,8 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.35,
                 "desc": [
-                    "Bind the Crest of the Dimensional Stalker from a Warden Carapace, Fiery Ingot, Heart Seeker, Vampire Cloak, Basilisk Head, and Tier 3 Catalyst (check EMI for the exact shapeless recipe).",
-                    "Right-click the Crest to attune it into Slot 2 (Shift+Right-Click clears). Enjoy +6% attack damage, +6% movement speed, +4 max health, 8% damage reduction outside the Overworld, and kill-heal sustain that buffs nearby pets.",
+                    "Bind the Crest of the Dimensional Stalker from a Warden Carapace, Fiery Ingot, Heart Seeker, Vampire Cloak, Naturalist Antler, and Tier 3 Catalyst (check EMI for the exact shapeless recipe).",
+                    "Right-click the Crest to attune it into Slot 2 (Shift+Right-Click clears). You keep +6% attack damage, +6% movement speed, +4 max health, 8% damage reduction outside the Overworld, and kill-heal sustain that buffs nearby pets.",
                 ],
             },
         ],
@@ -926,7 +926,7 @@ TREES = [
                 "item": {"type": "checkmark"},
                 "icon": "vyx:crest_chronoartificer",
                 "reward": "apotheosis:gem_dust*4 goety:ectoplasm*4",
-                "xp": 55,
+                "xp": 60,
                 "shape": "hexagon",
                 "desc": [
                     "Chrono-Artificer unites Atomic and Orbital Scientist, Grand Enchanter, and Necromancer into a reactor-driven master of Apotheosis affixes and immortal undead armies. Unlocking this Apex requires all three parent Tier-3 Gateway Milestones (linked to your left).",
@@ -946,8 +946,8 @@ TREES = [
                 "xp": 170,
                 "shape": "square",
                 "desc": [
-                    "Pair a Powah Nitro Reactor with a Blaze Enchanter and an Apotheosis Reforging Table. Endless electrical power and liquid XP turn mythic rerolling into a fast industrial routine instead of a rare splurge.",
-                    "Store your best enchant books inside an Ender Library right beside your reforging hall so upgrades take seconds.",
+                    "Power your enchanting hall with a Powah Nitro Reactor. Use a Blaze Enchanter to enchant gear with experience nuggets, and an Apotheosis Reforging Table to reroll affixes on the result. Reactor power runs the hall, the enchanter makes the gear, the table fixes bad rolls.",
+                    "Store finished books in an Ender Library beside the table. Below 40% health this crest grants Absorption II, which covers mistakes while you test new affixes.",
                 ],
             },
             {
@@ -963,8 +963,8 @@ TREES = [
                 "xp": 165,
                 "shape": "square",
                 "desc": [
-                    "Link a Corail Tombstone Book of Disenchantment with a Goety Soul Mender and a Sigil of Enhancement. Salvaged boss drops yield clean enchantments while Soul Energy repairs your favorite enchanted gear indefinitely.",
-                    "Keep a pile of Sigils ready for refining mythic armor worn alongside your Strength-boosted undead servants.",
+                    "Salvage boss drops with a Corail Tombstone Book of Disenchantment, then enhance the keepers with Apotheosis Sigils of Enhancement. Build a Goety Soul Mender next to the table for undead gear work.",
+                    "Disenchanting strips enchantments off an item and returns them as books, so a keeper keeps the item after a bad roll. Keep spare sigils ready for mythic armor you wear with your undead servants.",
                 ],
             },
             {
@@ -980,8 +980,8 @@ TREES = [
                 "xp": 175,
                 "shape": "square",
                 "desc": [
-                    "Set up a Mekanism Digital Miner near a Goety Arca and keep a Receptacle of Soul on your belt. Targeted ore mining feeds your nuclear fuel cycle while the Arca banks safe remote Soul Energy.",
-                    "With your emergency Absorption shield active below 40% health, even deep reactor maintenance and boss arenas stay forgiving.",
+                    "Set a Mekanism Digital Miner to quarry ores, including uranium for your reactor fuel, and power it from your reactor line. Bank Goety souls in an Arca and carry a Receptacle of Soul for Corail Tombstone soul work.",
+                    "The miner and the soul stores are separate stations in one power room. Below 40% health Absorption II triggers, and nearby undead summons gain Strength I.",
                 ],
             },
             {
@@ -994,11 +994,11 @@ TREES = [
                 "item": "bosses_of_mass_destruction:ancient_anima",
                 "icon": "bosses_of_mass_destruction:ancient_anima",
                 "reward": "apotheosis:gem_dust*8 minecraft:golden_apple*2",
-                "xp": 255,
+                "xp": 295,
                 "shape": "diamond",
                 "desc": [
-                    "Follow Soul Stars to a Night Lich Tower in cold biomes. Bring ranged damage, mobility along the tower rim, and burst resistance to break through its telegraphed volley attacks.",
-                    "Hold the Ancient Anima drop to clear this optional Hunt Board trial—it also crafts four Legendary Ink with epic ink and a diamond.",
+                    "Use a Soul Star (check EMI) to locate a Night Lich Tower in a cold biome. The Lich drops Ancient Anima. Fight from the tower rim with ranged damage and keep moving through its volleys.",
+                    "Keep the anima: with Epic Ink and a Diamond it crafts 4 Legendary Ink in a pack recipe. Holding the anima completes this trial, and the ink feeds your spellwork.",
                 ],
             },
             {
@@ -1016,7 +1016,7 @@ TREES = [
                 "size": 1.35,
                 "desc": [
                     "Forge the Crest of the Chrono-Artificer from a Fission Reactor Casing, Ender Core, Ender Library, Godforged Pearl, Necro Staff, and Tier 3 Catalyst (check EMI for the exact shapeless recipe).",
-                    "Right-click the Crest to attune it into Slot 2 (Shift+Right-Click clears). Enjoy +4 armor, +1.5 luck, +50 max mana, emergency Absorption II below 40% health, and Strength I for nearby undead summons.",
+                    "Right-click the Crest to attune it into Slot 2 (Shift+Right-Click clears). You keep +4 armor, +1.5 luck, +50 max mana, emergency Absorption II below 40% health, and Strength I for nearby undead summons.",
                 ],
             },
         ],

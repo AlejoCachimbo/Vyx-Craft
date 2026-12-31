@@ -2,14 +2,14 @@
 // Recipes are available to solo players and teams regardless of quest progress.
 ServerEvents.recipes(event => {
   // Warehouse sorters
-  event.shapeless('8x pipez:item_pipe', [
+  event.shapeless('16x pipez:item_pipe', [
     '#c:plates/iron',
     '#c:plates/brass',
     'ae2:logic_processor',
     'minecraft:glass',
   ]).id('vyx:joint_1_12')
   // Airmail
-  event.shapeless('2x immersive_aircraft:propeller', [
+  event.shapeless('3x immersive_aircraft:propeller', [
     'create:propeller',
     'farmersdelight:canvas',
     '#c:plates/brass',

@@ -156,7 +156,7 @@
 				{
 					type: "item"
 					item: { id: "irons_spellbooks:arcane_essence", count: 1 }
-					count: 6
+					count: 4
 					id: "791775DD10EAE63A"
 				}
 				{
@@ -340,7 +340,7 @@
 				{
 					type: "item"
 					item: { id: "irons_spellbooks:rare_ink", count: 1 }
-					count: 3
+					count: 1
 					id: "26F692C664A6A499"
 				}
 				{
@@ -378,7 +378,7 @@
 				{
 					type: "item"
 					item: { id: "irons_spellbooks:epic_ink", count: 1 }
-					count: 2
+					count: 1
 					id: "592ACFB9E845D0B6"
 				}
 				{
@@ -416,7 +416,7 @@
 				{
 					type: "item"
 					item: { id: "irons_spellbooks:shriving_stone", count: 1 }
-					count: 2
+					count: 1
 					id: "58856120BCE9FE69"
 				}
 				{
@@ -454,7 +454,7 @@
 				{
 					type: "item"
 					item: { id: "irons_spellbooks:blank_rune", count: 1 }
-					count: 4
+					count: 1
 					id: "5C731596FC1765C6"
 				}
 				{
@@ -638,13 +638,13 @@
 				{
 					type: "item"
 					item: { id: "irons_spellbooks:arcane_ingot", count: 1 }
-					count: 4
+					count: 2
 					id: "69CFF7DF8B5CE755"
 				}
 				{
 					type: "item"
 					item: { id: "irons_spellbooks:magic_cloth", count: 1 }
-					count: 4
+					count: 2
 					id: "23D20A887A15007D"
 				}
 			]
@@ -1502,13 +1502,13 @@
 				{
 					type: "item"
 					item: { id: "apotheosis:gem_dust", count: 1 }
-					count: 8
+					count: 4
 					id: "7BEA79184A5D584A"
 				}
 				{
 					type: "item"
 					item: { id: "apotheosis:sigil_of_socketing", count: 1 }
-					count: 2
+					count: 1
 					id: "6DD28363B0495201"
 				}
 			]
@@ -1818,7 +1818,7 @@
 				{
 					type: "item"
 					item: { id: "cataclysm_spellbooks:abyssal_rune", count: 1 }
-					count: 2
+					count: 1
 					id: "2D77E7C4D2269715"
 				}
 				{

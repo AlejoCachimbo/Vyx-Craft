@@ -247,9 +247,11 @@ ServerEvents.recipes(event => {
   ]).id('vyx:syn_colony_wizardry_ink')
 
   // MineColonies Ancient Tome + Dark Magic -> 4x Occultism Spirit Attuned Gem
+  // Dark token is a fixed item, not #vyx:dark_t1: that tag contains the output
+  // itself, which would let 1 gem + tome + diamond multiply into 4 gems.
   event.shapeless('4x occultism:spirit_attuned_gem', [
     'minecolonies:ancienttome',
-    '#vyx:dark_t1',
+    'evilcraft:dark_gem',
     'minecraft:diamond',
   ]).id('vyx:syn_colony_dark_spirit_gem')
 

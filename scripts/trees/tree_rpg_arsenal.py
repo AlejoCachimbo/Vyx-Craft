@@ -74,8 +74,8 @@ TREES = [
                 "xp": 50,
                 "shape": "square",
                 "desc": [
-                    "Craft or pull out your Spyglass and look through it at wildlife, monsters, plants, and bosses to scan entries directly into your built-in Field Guide journal (press your Field Guide keybind to browse unlocked pages and loot drops).",
-                    "Treat the Field Guide as your living bestiary across the Overworld and modded dimensions. Logging local fauna also sets you up for the Wildlife & Herds branch above, where pelts, companions, and lodge trophies await.",
+                    "Craft a Spyglass from an Amethyst Shard and two Copper Ingots. Use it to scout wildlife, monsters, structures, and landing sites from a safe distance before you walk in.",
+                    "Scouting herds and dens from far away helps you plan hunts instead of stumbling into a boss arena unprepared. The Wildlife branch below puts those sightings to work for pelts, companions, and lodge trophies.",
                 ],
             },
             {
@@ -91,7 +91,7 @@ TREES = [
                 "xp": 60,
                 "shape": "square",
                 "desc": [
-                    "Craft a Target Dummy from a hay bale, armor stand, and sticks, then place it in your training yard. Strike it with any melee weapon, bow, firearm, or spell to display live hit numbers and rolling DPS.",
+                    "Craft a Target Dummy from a hay block and an armor stand, then place it in your training yard. Strike it with any melee weapon, bow, firearm, or spell to display live hit numbers and rolling DPS.",
                     "You can even dress the Target Dummy in armor sets to test armor penetration and crit multipliers against Tier 1 through Tier 5 defenses. Use it whenever you forge a new Simply Swords blade or Silent Gear alloy to verify your real damage output before challenging a boss.",
                 ],
             },
@@ -125,8 +125,8 @@ TREES = [
                 "xp": 100,
                 "shape": "circle",
                 "desc": [
-                    "Craft a Warp Stone from four purple dye, four ender pearls, and an emerald in the center. Hold right-click to channel a reusable teleport directly to any Waystone you have activated, even across dimensions.",
-                    "Unlike single-use scrolls, the Warp Stone recharges on a short cooldown and never breaks. Always pack it before stepping into Twilight Forest, the Aether, or the Nether so you can return home to repair gear and unload loot.",
+                    "Craft a Warp Stone from four amethyst shards, four ender pearls, and an emerald in the center. Hold right-click to channel a reusable teleport directly to any Waystone you have activated, even across dimensions.",
+                    "Unlike single-use scrolls, the Warp Stone is reusable but loses durability on each warp. Always pack it before stepping into Twilight Forest, the Aether, or the Nether so you can return home to repair gear and unload loot.",
                 ],
             },
             {
@@ -281,7 +281,7 @@ TREES = [
                 "xp": 55,
                 "shape": "circle",
                 "desc": [
-                    "Craft a Capture Net from sticks and string to scoop up small Naturalist creatures like butterflies, caterpillars, fireflies, and snails without harming them. Right-click again to release them into a sanctuary or greenhouse at home.",
+                    "Craft a Capture Net from bamboo and string to scoop up small Naturalist creatures like butterflies, caterpillars, fireflies, and snails without harming them. Right-click again to release them into a sanctuary or greenhouse at home.",
                     "The rewarded Knapsack offers classic rustic storage while Glow Goop from fireflies lights up camps and trails. Collecting living specimens is also a fun way to fill out your Field Guide and decorate your settlement.",
                 ],
             },
@@ -315,7 +315,7 @@ TREES = [
                 "xp": 95,
                 "shape": "circle",
                 "desc": [
-                    "Collect Silk from Leaf Insects and Silk Cocoons added by Critters & Companions, then braid it into a Silk Lead. Unlike vanilla leads, silk tethers hold strong when escorting newly tamed companions back to base.",
+                    "Collect Silk from Jumping Spiders and Silk Cocoons added by Critters & Companions, then braid it with Glow Goop into a Silk Lead. Unlike vanilla leads, silk tethers hold strong when escorting newly tamed companions back to base.",
                     "Explore rivers, forests, and swamps to meet Ferrets, Red Pandas, Otters, and Giant Dragonflies. The rewarded Acorn Hat offers a whimsical early wilderness headpiece while you build out your menagerie.",
                 ],
             },
@@ -332,7 +332,7 @@ TREES = [
                 "xp": 130,
                 "shape": "diamond",
                 "desc": [
-                    "Craft Iron Dragonfly Armor from iron ingots and leather (check EMI) and equip it onto a tamed Dragonfly companion. Armor sharply boosts your companion's survivability against stray skeletons and nocturnal ambushes.",
+                    "Craft Iron Dragonfly Armor from three iron ingots and equip it onto a tamed Dragonfly companion. Armor sharply boosts your companion's survivability against stray skeletons and nocturnal ambushes.",
                     "You also receive a Sea-Pearl Necklace—found by diving for clams and sea bunnies—which grants aquatic agility, plus Diamond Dragonfly Armor for when your winged scout joins you in tougher Tier 2–3 regions.",
                 ],
             },
@@ -397,11 +397,11 @@ TREES = [
                 "deps": ["gem_rings"],
                 "item": "jewelry:netherite_ruby_necklace",
                 "icon": "jewelry:netherite_ruby_necklace",
-                "reward": "jewelry:unique_crit_ring minecraft:netherite_scrap*2",
+                "reward": "jewelry:ruby*2 jewelry:sapphire*2 minecraft:netherite_scrap*2",
                 "xp": 260,
                 "shape": "hexagon",
                 "desc": [
-                    "Upgrade your favorite gemstone rings and necklaces on a Smithing Table with a Netherite Ingot and upgrade template to forge Netherite Jewelry with substantially stronger stat rolls.",
+                    "Craft Netherite jewelry in a crafting grid: rings use a gem, gold ingots, and a Netherite Ingot, while necklaces use a gem, a Netherite Ingot, string, and gold nuggets.",
                     "Beyond craftable Netherite pieces, keep looting high-tier dungeons for Unique Rings and Necklaces (Attack, Archer, Crit, Tank, Arcane, Fire, Frost, and Healing). Stacking two Unique Rings with a Netherite Necklace makes a huge difference against Tier 4 and Tier 5 bosses.",
                 ],
             },
@@ -418,7 +418,7 @@ TREES = [
                 "xp": 290,
                 "shape": "diamond",
                 "desc": [
-                    "Upgrade your standard Feeding Upgrade with gold, redstone, and repeaters into an Advanced Feeding Upgrade. You can set precise hunger and health thresholds so your backpack feeds you Golden Carrots or Farmer's Delight feasts the instant your health dips.",
+                    "Upgrade your standard Feeding Upgrade with a diamond, gold, and redstone into an Advanced Feeding Upgrade. You can set precise hunger and health thresholds so your backpack feeds you Golden Carrots or Farmer's Delight feasts the instant your health dips.",
                     "Combine it with the rewarded Advanced Magnet and Void Upgrade to vacuum valuables while automatically trashing cobblestone, rotten flesh, or junk drops. With seven bays on a Netherite Backpack, you never have to pause a raid to sort inventory.",
                 ],
             },
@@ -438,7 +438,7 @@ TREES = [
                 "xp": 70,
                 "shape": "square",
                 "desc": [
-                    "Craft the Wildernature Field Guide from a book, leather, and wilderness materials (see EMI) to inspect detailed profiles on deer, bison, swift foxes, cassowaries, turkeys, and forest scavengers.",
+                    "Earn the Wildernature Field Guide from the Welcome to Wildernature guild commission for visiting Plains (it is also packed in your starter Eccentric Tome) to inspect detailed profiles on deer, bison, swift foxes, cassowaries, turkeys, and forest scavengers.",
                     "Knowing where herds graze and how burrows or hollow caches spawn helps you harvest pelts, truffles, and unique drops cleanly instead of hunting blind across the continent.",
                 ],
             },
@@ -455,7 +455,7 @@ TREES = [
                 "xp": 95,
                 "shape": "circle",
                 "desc": [
-                    "Tailor a Fur Cloak from Wildernature pelts and Thick Leather to wrap yourself in true frontier style. Check EMI for the exact stitching layout.",
+                    "Earn a Fur Cloak as the reward for the Winter Pelt guild commission (hunt 30 Swift Foxes on the Wildernature Bounty Board).",
                     "Pair the Fur Cloak with your backpack and camp gear when trekking across snowy peaks or taigas. The rewarded Hollow Cache also lets you hide compact trail stashes in natural log pockets along your exploration routes.",
                 ],
             },
@@ -478,8 +478,8 @@ TREES = [
             },
             {
                 "id": "herd_horn",
-                "title": "Tooting Bison Horn",
-                "subtitle": "Sound the frontier rally horn crafted from mighty bison",
+                "title": "Bison Horn",
+                "subtitle": "Blast a horn dropped by mighty bison to scatter monsters",
                 "x": 15.0,
                 "y": -5.0,
                 "deps": ["wild_bounty_board"],
@@ -489,7 +489,7 @@ TREES = [
                 "xp": 145,
                 "shape": "diamond",
                 "desc": [
-                    "Track wild bison across open plains to harvest a Bison Horn and craft the Tooting Bison Horn. Blowing it echoes across the valley, rallying nearby party members before a dungeon push or hunt.",
+                    "Track wild bison across open plains and harvest a Bison Horn from one you defeat. Blowing it (10 second cooldown) pushes nearby monsters back and clears their target.",
                     "You also earn a Pathfinder's Call and Bursts of Experience to feed straight into your Pufferfish's Skills tree or enchanting setup.",
                 ],
             },
@@ -694,7 +694,7 @@ TREES = [
                 "shape": "hexagon",
                 "desc": [
                     "Craft an Iron Longsword from iron ingots and sticks (check EMI for Simply Swords patterns) to feel how Better Combat transforms melee fighting. Every weapon class carries its own swing arc, combo sequence, and reach.",
-                    "Vyx-Craft balances bosses across five distinct tiers—starting with Tier 1 Frontier (~7–10 weapon DMG). From this root you can climb the Melee Spine, branch upward into the full Ranged & Blackpowder Arsenal, or dive downward into modular Silent Gear forging and Immersive Armors.",
+                    "Vyx-Craft balances bosses across five distinct tiers, starting with Tier 1 Frontier. From this root you can climb the Melee Spine, branch upward into the full Ranged & Blackpowder Arsenal, or dive downward into modular Silent Gear forging and Immersive Armors.",
                 ],
             },
             {
@@ -716,19 +716,19 @@ TREES = [
             },
             {
                 "id": "spartan_iron_arms",
-                "title": "Spartan Halberd & Weapon Oils",
+                "title": "Spartan Halberd Arms",
                 "subtitle": "Control space with two-handed reach and shield-breaking traits",
                 "x": 5.0,
                 "y": 0.0,
                 "deps": ["spartan_handles"],
                 "item": "spartan_weaponry_unofficial:iron_halberd",
                 "icon": "spartan_weaponry_unofficial:iron_halberd",
-                "reward": "spartan_weaponry_unofficial:weapon_oil*2 minecraft:iron_ingot*6",
+                "reward": "minecraft:iron_ingot*6 minecraft:experience_bottle*4",
                 "xp": 50,
                 "shape": "circle",
                 "desc": [
                     "Forge an Iron Halberd using a Spartan Pole and iron ingots. Halberds combine extended reach with heavy overhead chops and Shield Breach traits, letting you punish pillagers and dungeon knights safely outside their swing radius.",
-                    "You also receive Weapon Oil—brew potion effects into Weapon Oil in a crafting grid and apply it to any Spartan weapon for temporary poison, weakness, or instant-damage blade coatings.",
+                    "Keep spare Poles in storage. Most Spartan polearms and heavy weapons start from the same Pole you just crafted.",
                 ],
             },
             {
@@ -768,7 +768,7 @@ TREES = [
             {
                 "id": "spartan_diamond",
                 "title": "Diamond Spartan Greatsword",
-                "subtitle": "Wide sweeping cleaves built for Tier 2 Contested fronts",
+                "subtitle": "Wide sweeping cleaves built for Tier 2 Skyfire fronts",
                 "x": 12.5,
                 "y": 0.0,
                 "deps": ["simply_diamond"],
@@ -785,7 +785,7 @@ TREES = [
             {
                 "id": "tier2_netherite",
                 "title": "Tier 2: Netherite Claymore",
-                "subtitle": "Enter Contested scaling (~11–16 DMG) for mid-game bosses",
+                "subtitle": "Enter Skyfire scaling for mid-game bosses",
                 "x": 15.0,
                 "y": 0.0,
                 "deps": ["spartan_diamond"],
@@ -812,7 +812,7 @@ TREES = [
                 "xp": 185,
                 "shape": "diamond",
                 "desc": [
-                    "Hunt down a Runic Tablet from dungeon chests or boss loot and combine it with a Diamond or Netherite weapon (check EMI for Simply Swords Runic recipes) to forge a Runic Katana or your preferred Runic class.",
+                    "Win a Runic Tablet from Tier 2 to 4 bosses or Tier 3 dungeon chests, or craft one (Froststeel Ingots, a Sigil of Socketing, Tier 2 Bruiser items and Tier 2 Catalysts), and upgrade a Netherite weapon with it on a Smithing Table to forge a Runic Katana or your preferred Runic class.",
                     "Runic weapons awaken innate elemental and arcane procs on top of normal enchantments and Apotheosis sockets. Also keep an eye out for Simply Swords Unique relics like Emberblade, Frostfall, Tempest, and Mjolnir in treasure vaults.",
                 ],
             },
@@ -829,8 +829,8 @@ TREES = [
                 "xp": 225,
                 "shape": "hexagon",
                 "desc": [
-                    "Obtain Black Steel Ingots from Cataclysm's dungeons or Deepling foes (or Ancient Metal from the Ancient Remnant's pyramid) and forge a Simply Cataclysm Claymore, Halberd, or Glaive.",
-                    "Tier 3 Perilous bosses (2.75x HP, 1.80x DMG)—spanning the Undergarden, Eternal Starlight, Ancient Remnant, Leviathan, and Maledictus—expect ~16–23 weapon DMG. Simply Cataclysm lets you bring Cataclysm's metals into every Better Combat moveset.",
+                    "Obtain Black Steel Ingots from Cataclysm's dungeons or Draugr foes (or Ancient Metal from the Ancient Remnant's pyramid) and forge a Simply Cataclysm Claymore, Halberd, or Glaive.",
+                    "Tier 3 Perilous bosses (2.75x HP, 1.80x DMG) span the Undergarden, Eternal Starlight, Ancient Remnant, Leviathan, and Maledictus. Simply Cataclysm lets you bring Cataclysm's metals into every Better Combat moveset.",
                 ],
             },
             {
@@ -847,7 +847,7 @@ TREES = [
                 "shape": "circle",
                 "desc": [
                     "Forge L2 Complements alloys—such as Shulkerate, Poseidite, and Sculkium (crafted using Warden drops and resonant materials)—and smith them into an L2 Sculkium Spear, Claw, or Scythe.",
-                    "Sculkium weapons break through heavy defenses and scale squarely into Tier 4 Abyssal combat (2.95x boss HP, ~23–30 DMG), where the Warden, Ender Dragon, Harbinger, and high-level L2Hostility elites punish under-geared fighters.",
+                    "Sculkium weapons scale squarely into Tier 4 Abyssal combat (3.85x boss HP), where the Warden, Ender Dragon, Harbinger, and high-level L2Hostility elites punish under-geared fighters.",
                 ],
             },
             {
@@ -887,7 +887,7 @@ TREES = [
             {
                 "id": "tier5_capstone",
                 "title": "Tier 5: Cosmic Pinnacle Arms",
-                "subtitle": "Command Ignitium & Eternium (~32–48+ DMG) for the final bosses",
+                "subtitle": "Command Ignitium & Eternium for the final bosses",
                 "x": 30.0,
                 "y": 0.0,
                 "deps": ["cataclysm_boss_weapons"],
@@ -898,7 +898,7 @@ TREES = [
                 "shape": "hexagon",
                 "desc": [
                     "Smith a Simply Cataclysm Ignitium Greathammer (or Claymore/Halberd) using Ignitium Ingots, and pair it with the rewarded Eternium Ingots to craft L2 Weaponry's unbreakable Eternium arms.",
-                    "You have reached Tier 5 Cosmic scaling (3.85x boss HP, 2.20x boss DMG). Armed with Ignitium, Eternium, maxed Silent Gear alloys, and full Jewelry/Skills synergies, you are ready to face Ignis, the Ender Guardian, and the Chaos Guardian.",
+                    "You have reached Tier 5 Cosmic scaling (5.00x boss HP, 2.55x boss DMG). Armed with Ignitium, Eternium, maxed Silent Gear alloys, and full Jewelry/Skills synergies, you are ready to face Ignis, the Ender Guardian, and the Chaos Guardian.",
                 ],
             },
             # =================================================================
@@ -918,7 +918,7 @@ TREES = [
                 "shape": "circle",
                 "desc": [
                     "Craft a classic Bow from three sticks and three string to begin your ranged arsenal. Having a reliable projectile option lets you pull dangerous dungeon rooms safely and chip down flying mobs.",
-                    "In Vyx-Craft, a custom 5-tier ranged scaling system boosts bows, crossbows, muskets, and throwing weapons from 1.18x at Tier 2 all the way up to 1.85x at Tier 5 so archers and gunslingers stay just as lethal as melee builds through the Chaos Guardian.",
+                    "In Vyx-Craft, a custom 5-tier ranged scaling system boosts bows, crossbows, muskets, and throwing weapons from 1.22x for Diamond and Steel Spartan ranged weapons at Tier 2 all the way up to 1.85x for Eternium throwables at Tier 5 so archers and gunslingers stay just as lethal as melee builds through the Chaos Guardian.",
                 ],
             },
             {
@@ -952,7 +952,7 @@ TREES = [
                 "shape": "circle",
                 "desc": [
                     "Craft an Iron-Strengthened Longbow using a Spartan Handle, sticks, string, and iron ingots. Longbows take a fraction longer to draw than vanilla bows in exchange for far flatter trajectories and harder impacts.",
-                    "Upgrading this line to Diamond or Steel unlocks Vyx-Craft's 1.18x Tier 2 ranged scaling, while Netherite Longbows jump to 1.35x. From here you can also branch straight up into Blackpowder Firearms.",
+                    "Upgrading this line to Diamond or Steel unlocks Vyx-Craft's 1.22x Tier 2 ranged scaling, while Netherite Longbows jump to 1.38x. From here you can also branch straight up into Blackpowder Firearms.",
                 ],
             },
             {
@@ -1002,8 +1002,8 @@ TREES = [
                 "xp": 130,
                 "shape": "circle",
                 "desc": [
-                    "Craft a Diamond-Strengthened Heavy Crossbow from a vanilla crossbow, handle, wood, and diamonds, then load it with Spartan Bolts. Unlike standard crossbows, Heavy Crossbows punch straight through heavily armored mobs at long range.",
-                    "Diamond and Steel Spartan ranged weapons gain Vyx-Craft's 1.18x Tier 2 ranged multiplier (climbing to 1.35x at Netherite). Pair it with Quick Charge III and the rewarded Bolt Quiver for relentless sniper pressure.",
+                    "Craft a Diamond-Strengthened Heavy Crossbow from a bow, tripwire hook, planks, a handle, and diamonds, then load it with Spartan Bolts. Unlike standard crossbows, Heavy Crossbows punch straight through heavily armored mobs at long range.",
+                    "Diamond and Steel Spartan ranged weapons gain Vyx-Craft's 1.22x Tier 2 ranged multiplier (climbing to 1.38x at Netherite). Pair it with Quick Charge III and the rewarded Bolt Quiver for relentless sniper pressure.",
                 ],
             },
             {
@@ -1026,7 +1026,7 @@ TREES = [
             {
                 "id": "simply_bows",
                 "title": "Simply Bows: Unique Relics",
-                "subtitle": "Hunt Tier 3 elemental bows with 1.40x ranged scaling",
+                "subtitle": "Hunt Tier 3 elemental bows with 1.45x ranged scaling",
                 "x": 17.5,
                 "y": -2.5,
                 "deps": ["better_crossbows_netherite"],
@@ -1036,8 +1036,8 @@ TREES = [
                 "xp": 220,
                 "shape": "diamond",
                 "desc": [
-                    "Explore dungeon vaults, treasure rooms, and boss chests—or check EMI for pack recipes—to obtain a Simply Bows Unique Bow. These stylized bows unleash special elemental themes ranging from blossom, vine, and bee swarms to ice, echo, and cosmic shots.",
-                    "Simply Bows weapons carry Vyx-Craft's 1.40x Tier 3 Perilous ranged scaling, making them ideal companions for Eternal Starlight, the Undergarden, and mid-game dragon hunts.",
+                    "Explore dungeon vaults and treasure rooms to obtain a Simply Bows Unique Bow (they are chest loot with no crafting recipe). These stylized bows unleash special elemental themes ranging from blossom, vine, and bee swarms to ice and echo shots.",
+                    "Simply Bows weapons carry Vyx-Craft's 1.45x Tier 3 Perilous ranged scaling, making them ideal companions for Eternal Starlight, the Undergarden, and mid-game dragon hunts.",
                 ],
             },
             {
@@ -1090,8 +1090,8 @@ TREES = [
                 "xp": 85,
                 "shape": "circle",
                 "desc": [
-                    "Craft a Flintlock Pistol from iron ingots, flint and steel, and wood planks. Hold right-click to load a cartridge, then right-click again to fire a blistering lead ball.",
-                    "All Musket Mod firearms benefit from Vyx-Craft's 1.28x Tier 2 ranged multiplier. Because the Pistol is one-handed, you can keep a loaded sidearm in your offhand for an instant burst between Better Combat melee combos.",
+                    "Craft a Flintlock Pistol from an iron ingot, an iron nugget, flint and steel, and a stick. Hold right-click to load a cartridge, then right-click again to fire a blistering lead ball.",
+                    "All Musket Mod firearms benefit from Vyx-Craft's 1.30x Tier 2 ranged multiplier. Because the Pistol is one-handed, you can keep a loaded sidearm in your offhand for an instant burst between Better Combat melee combos.",
                 ],
             },
             {
@@ -1108,7 +1108,7 @@ TREES = [
                 "shape": "hexagon",
                 "desc": [
                     "Forge an Infantry Musket from iron ingots, flint and steel, and planks. Compared to the Pistol, the Musket boasts far higher bullet velocity, tighter accuracy, and massive single-shot stopping power.",
-                    "Enchant your Musket with Quick Charge, Power/Damage equivalents supported in this pack, or Unbreaking, and use Combat Roll immediately after firing to create distance while reloading behind cover.",
+                    "Reload behind cover and use Combat Roll immediately after firing to create distance while the Musket reloads.",
                 ],
             },
             {
@@ -1124,7 +1124,7 @@ TREES = [
                 "xp": 135,
                 "shape": "diamond",
                 "desc": [
-                    "Craft a Blunderbuss from copper or iron barrels, flint and steel, and planks (check EMI). Instead of a single slug, it discharges a wide cone of scorching pellets.",
+                    "Craft a Blunderbuss from copper ingots, an iron nugget, flint and steel, and planks. Instead of a single slug, it discharges a wide cone of scorching pellets.",
                     "Point-blank Blunderbuss shots deal devastating burst damage to large Tier 1–2 bosses and clear tight dungeon doorways full of zombies or pillagers in one deafening blast.",
                 ],
             },
@@ -1141,8 +1141,8 @@ TREES = [
                 "xp": 170,
                 "shape": "diamond",
                 "desc": [
-                    "Attach a Spyglass to your Musket (via Smithing Table with a Musket Upgrade Smithing Template or crafting grid—check EMI) to build the Scoped Musket.",
-                    "Aiming down the scope zooms cleanly onto distant tower archers, necromancers, and perched bosses while preserving full 1.28x Tier 2 firearm scaling. Pair it with Archer Jewelry for lethal first-strike ambushes.",
+                    "Attach a Spyglass to your Musket at a Smithing Table with a Musket Upgrade Smithing Template to build the Scoped Musket.",
+                    "Aiming down the scope zooms cleanly onto distant tower archers, necromancers, and perched bosses while preserving full 1.30x Tier 2 firearm scaling. Pair it with Archer Jewelry for lethal first-strike ambushes.",
                 ],
             },
             {
@@ -1195,7 +1195,7 @@ TREES = [
                 "xp": 45,
                 "shape": "circle",
                 "desc": [
-                    "Craft a Sturdy Repair Kit from iron ingots, flint, and sticks (upgradeable later into Crimson and Azure Repair Kits for higher capacity and efficiency). Combine raw ingots or gems with the Repair Kit in a crafting grid to store repair material inside it.",
+                    "Craft a Sturdy Repair Kit from five iron ingots, an iron rod, and a diamond (upgradeable later into Crimson and Azure Repair Kits for higher capacity and efficiency). Combine raw ingots or gems with the Repair Kit in a crafting grid to store repair material inside it.",
                     "Whenever a Silent Gear blade, bow, or chestplate runs low—or even reaches 0 durability—combine it with your filled Repair Kit in any 2x2 grid to restore it instantly with zero anvil XP penalty. Silent Gear items never shatter completely.",
                 ],
             },
@@ -1246,7 +1246,7 @@ TREES = [
                 "xp": 100,
                 "shape": "square",
                 "desc": [
-                    "Mine Crimson Iron Ore in the Nether, smelt the raw ore into ingots, and build a Salvager from four Crimson Iron ingots, an iron block, two obsidian, and a piston. Also smelt Blaze Gold by combining gold with blaze powder.",
+                    "Mine Crimson Iron Ore in the Nether, smelt the raw ore into ingots, and build a Salvager from four Crimson Iron ingots, an iron block, one obsidian, and a piston. Also smelt Blaze Gold by combining gold with blaze powder.",
                     "Drop worn looted weapons, vanilla armor, or older Silent Gear builds into the Salvager to reclaim base ingots and compound parts without waste. Crimson Iron is also your gateway to Crimson Steel and the Metal Alloyer.",
                 ],
             },
@@ -1297,7 +1297,7 @@ TREES = [
                 "xp": 210,
                 "shape": "square",
                 "desc": [
-                    "Craft a Recrystallizer using Crimson Steel, diamonds, upgrade bases, and a Spellsteel Sigil keystone (press R in EMI for the exact recipe) to fuse two to four crystalline materials into Hybrid Gems.",
+                    "Craft a Recrystallizer from Azure Electrum Ingots around an Emerald and the Spellsteel keystone, with Purpur Block corners and a Gold Block base (press R in EMI for the exact recipe), to fuse two to four crystalline materials into Hybrid Gems.",
                     "Graded Hybrid Gems crafted from Diamond, Emerald, Bort, Quartz, and modded crystals make phenomenal Tip Upgrades and Coatings, pushing your Silent Gear sword or armor past standard Netherite into true Tier 4–5 territory.",
                 ],
             },
@@ -1314,7 +1314,7 @@ TREES = [
                 "xp": 260,
                 "shape": "square",
                 "desc": [
-                    "Craft a Starlight Charger using Azure Silver, obsidian, polished stone, and a Spellsteel Sigil keystone (press R in EMI for the exact recipe), then build its open-sky multiblock pillar ring (Tier 3 requires Azure Electrum/Tyrian pillars).",
+                    "Craft a Starlight Charger from Quartz Blocks and Glass around the Spellsteel keystone, with Polished Blackstone sides and a Blaze Gold storage block base (press R in EMI for the exact recipe), then build its open-sky multiblock pillar ring (Tier 3 needs Tyrian Steel blocks on all four pillars; Azure Electrum pillars give Tier 2).",
                     "Insert MAX-graded ingots with Blaze, Azure, or Starmetal Dust during the night to imbue them with Starcharged Tiers 1–3. Combining MAX Grade + Starcharged 3 + Compound Alloying is the secret to crafting god-tier Silent Gear weapons.",
                 ],
             },
@@ -1332,13 +1332,13 @@ TREES = [
                 "shape": "hexagon",
                 "desc": [
                     "Craft Chestplate, Helmet, Leggings, Boots, and Coating Blueprints to build a full custom Silent Gear armor suit. Use Starcharged Tyrian Steel or Azure Electrum alloys as the main plates, add a Fluffy Fabric Lining for comfort traits, and apply a Netherite or Hybrid Coating on a Smithing Table.",
-                    "With the rewarded Azure Repair Kit in your backpack, your custom endgame armor stays permanently repaired, fireproof, and tailored with exactly the speed, magic resistance, and armor toughness you need for Tier 4–5 bosses.",
+                    "Use the rewarded Azure Repair Kit to repair pieces in a crafting grid, and a Netherite coating (from the previous step) for fire protection, tailored with exactly the speed, magic resistance, and armor toughness you need for Tier 4–5 bosses.",
                 ],
             },
             {
                 "id": "sg_custom_elytra",
                 "title": "Custom Silent Gear Elytra",
-                "subtitle": "Forge armored, trait-stacked wings that never break in flight",
+                "subtitle": "Forge armored, trait-stacked wings you can repair in the field",
                 "x": 25.0,
                 "y": 2.5,
                 "deps": ["sg_custom_armor"],
@@ -1348,8 +1348,8 @@ TREES = [
                 "xp": 370,
                 "shape": "hexagon",
                 "desc": [
-                    "Craft an Elytra Blueprint (check EMI—using Blueprint Paper and Phantom Membranes/feathers) to forge modular Silent Gear Elytra Wings from high-grade fabrics, membranes, and metallic bindings.",
-                    "Unlike fragile vanilla Elytra, Silent Gear Elytra inherit armor points, material traits, coatings, and instant Repair Kit maintenance—letting you dive-bomb Cataclysm bosses and glide across the End without ever risking broken wings.",
+                    "Craft an Elytra Blueprint from Blueprint Paper, gold ingots, a vanilla Elytra, and Phantom Membranes to forge modular Silent Gear Elytra Wings from high-grade fabrics, membranes, and metallic bindings.",
+                    "Unlike vanilla Elytra, Silent Gear Elytra inherit armor points, material traits, and coatings, and can be repaired with Repair Kits when they break—letting you dive-bomb Cataclysm bosses and glide across the End.",
                 ],
             },
             # =================================================================
@@ -1368,7 +1368,7 @@ TREES = [
                 "xp": 55,
                 "shape": "circle",
                 "desc": [
-                    "Craft a Warrior Chestplate from Immersive Armors — it uses Werewolves Pelts instead of leather (press R in EMI for the exact recipe). Wearing pieces of the Warrior set grants a Berserk trait that increases your melee attack damage as your health drops.",
+                    "Craft a Warrior Chestplate from Immersive Armors — it is built from a Leather Chestplate, iron ingots, and a Werewolves Pelt. Wearing pieces of the Warrior set grants a Berserk trait that increases your melee attack damage as your health drops.",
                     "Immersive Armors offers distinct tactical sets—Bone, Slime, Wooden, Warrior, Heavy, Prismarine, Steampunk, Wither, and Divine—giving you creative alternatives to plain iron and diamond progression.",
                 ],
             },
@@ -1419,7 +1419,7 @@ TREES = [
                 "xp": 190,
                 "shape": "hexagon",
                 "desc": [
-                    "Craft the Divine Chestplate using gold, prismarine, and radiant components (check EMI). Each piece builds up a recharging Divine Shield that completely absorbs an incoming hit on a short cooldown.",
+                    "Craft the Divine Chestplate from a Robe Chestplate, a Totem of Undying, and gold ingots. The Divine set can deflect a hit once a minute.",
                     "Mix and match Divine pieces with Wither Armor (which inflicts Wither on attackers) or custom Silent Gear armor plates to survive punishing Tier 2 and Tier 3 boss mechanics.",
                 ],
             },
@@ -1453,7 +1453,7 @@ TREES = [
                 "xp": 380,
                 "shape": "hexagon",
                 "desc": [
-                    "Forge the Bulwark of the Flame from Ignitium Ingots and a Netherite Shield after conquering Ignis. Blocking absorbs ferocious boss strikes, and sneaking while raising the Bulwark unleashes a fiery shield-bash charge that slams enemies skyward.",
+                    "Forge the Bulwark of the Flame from Nether Bricks, Ignitium Ingots, Blaze Rods, and a Shield after conquering Ignis. Blocking absorbs ferocious boss strikes, and releasing the block while sneaking charges you forward to damage enemies in front.",
                     "Pair the Bulwark of the Flame with Ignitium Armor or Starcharged Tyrian Steel Silent Gear to stand unshaken in front of Tier 5 calamities—completing your mastery of defense across Vyx-Craft.",
                 ],
             },

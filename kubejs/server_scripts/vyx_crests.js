@@ -28,7 +28,7 @@ var VyxCrestArsCap = null
 var VyxCrestEnergyCap = null
 var VyxCrestTamable = null
 
-try { VyxCrestFakePlayer = Java.loadClass('net.neoforged.neoforge.common.util.FakePlayer') } catch (e) {}
+try { VyxCrestFakePlayer = Java.loadClass('net.neoforged.neoforge.common.util.FakePlayer') } catch (e) { console.error('[Vyx Buffs] FakePlayer unavailable: ' + e) }
 try {
   VyxCrestIronsMagic = Java.loadClass('io.redspace.ironsspellbooks.api.magic.MagicData')
   VyxCrestSyncMana = Java.loadClass('io.redspace.ironsspellbooks.network.SyncManaPacket')
@@ -36,13 +36,13 @@ try {
 } catch (e) {
   console.error('[Vyx Buffs] Iron\'s Spellbooks MagicData unavailable: ' + e)
 }
-try { VyxCrestFTBTeams = Java.loadClass('dev.ftb.mods.ftbteams.api.FTBTeamsAPI') } catch (e) {}
-try { VyxCrestGoetyIOwned = Java.loadClass('com.Polarice3.Goety.api.entities.IOwned') } catch (e) {}
-try { VyxCrestGoetySouls = Java.loadClass('com.Polarice3.Goety.utils.SEHelper') } catch (e) {}
-try { VyxCrestVampMinion = Java.loadClass('de.teamlapen.vampirism.api.entity.minion.IMinionEntity') } catch (e) {}
-try { VyxCrestArsCap = Java.loadClass('com.hollingsworth.arsnouveau.setup.registry.CapabilityRegistry') } catch (e) {}
-try { VyxCrestEnergyCap = Java.loadClass('net.neoforged.neoforge.capabilities.Capabilities$EnergyStorage').ITEM } catch (e) {}
-try { VyxCrestTamable = Java.loadClass('net.minecraft.world.entity.TamableAnimal') } catch (e) {}
+try { VyxCrestFTBTeams = Java.loadClass('dev.ftb.mods.ftbteams.api.FTBTeamsAPI') } catch (e) { console.error('[Vyx Buffs] Optional class unavailable (dev.ftb.mods.ftbteams.api.FTBTeamsAPI): ' + e) }
+try { VyxCrestGoetyIOwned = Java.loadClass('com.Polarice3.Goety.api.entities.IOwned') } catch (e) { console.error('[Vyx Buffs] Optional class unavailable (com.Polarice3.Goety.api.entities.IOwned): ' + e) }
+try { VyxCrestGoetySouls = Java.loadClass('com.Polarice3.Goety.utils.SEHelper') } catch (e) { console.error('[Vyx Buffs] Optional class unavailable (com.Polarice3.Goety.utils.SEHelper): ' + e) }
+try { VyxCrestVampMinion = Java.loadClass('de.teamlapen.vampirism.api.entity.minion.IMinionEntity') } catch (e) { console.error('[Vyx Buffs] Optional class unavailable (de.teamlapen.vampirism.api.entity.minion.IMinionEntity): ' + e) }
+try { VyxCrestArsCap = Java.loadClass('com.hollingsworth.arsnouveau.setup.registry.CapabilityRegistry') } catch (e) { console.error('[Vyx Buffs] Optional class unavailable (com.hollingsworth.arsnouveau.setup.registry.CapabilityRegistry): ' + e) }
+try { VyxCrestEnergyCap = Java.loadClass('net.neoforged.neoforge.capabilities.Capabilities$EnergyStorage').ITEM } catch (e) { console.error('[Vyx Buffs] Energy capability unavailable: ' + e) }
+try { VyxCrestTamable = Java.loadClass('net.minecraft.world.entity.TamableAnimal') } catch (e) { console.error('[Vyx Buffs] Optional class unavailable (net.minecraft.world.entity.TamableAnimal): ' + e) }
 
 var VYX_BUFF_SWITCH_COOLDOWN_TICKS = 1200  // 60 seconds per slot
 var VYX_ARCANE_MARK_TICKS = 120            // 6 seconds
@@ -80,6 +80,7 @@ var vyxCrestErrOnce = {}
 var vyxCrestActiveDamageGuard = false
 
 function vyxCrestErr(ctx, err) {
+  if (typeof vyxCrestErrOnce === 'undefined' || !vyxCrestErrOnce) vyxCrestErrOnce = {}
   if (!vyxCrestErrOnce[ctx]) {
     vyxCrestErrOnce[ctx] = true
     console.error('[Vyx Buffs] ' + ctx + ': ' + err)
@@ -106,7 +107,9 @@ function vyxCrestIsShiftDown(player) {
   try {
     if (typeof player.isShiftKeyDown === 'function') return !!player.isShiftKeyDown()
     if (typeof player.isCrouching === 'function') return !!player.isCrouching()
-  } catch (e) {}
+  } catch (e) {
+    vyxCrestErr('isShiftDown', e)
+  }
   return false
 }
 
@@ -259,7 +262,7 @@ function vyxClampVitals(player) {
         if (Number(md.getMana()) > maxM) {
           md.setMana(maxM)
           if (!vyxCrestIsFake(player) && VyxCrestPacketDist && VyxCrestSyncMana) {
-            try { VyxCrestPacketDist.sendToPlayer(player, new VyxCrestSyncMana(md)) } catch (se) {}
+            try { VyxCrestPacketDist.sendToPlayer(player, new VyxCrestSyncMana(md)) } catch (se) { vyxCrestErr('syncManaClamp', se) }
           }
         }
       }
@@ -294,6 +297,7 @@ function vyxVerifyModSet(player, def, modRLMap) {
   for (var i = 0; i < mods.length; i++) {
     var attr = player.getAttribute(mods[i].attr)
     var rl = modRLMap[mods[i].attr]
+    // A null attribute means this player type lacks it; resyncing every second cannot fix that.
     if (attr && rl && !attr.hasModifier(rl)) return false
   }
   return true
@@ -439,7 +443,9 @@ function vyxCrestIsProjectileDamage(source, attacker) {
       })
       if (isProjTag) return true
     }
-  } catch (e) {}
+  } catch (e) {
+    vyxCrestErr('projTagCheck', e)
+  }
 
   return false
 }
@@ -456,7 +462,9 @@ function vyxCrestIsUndead(entity) {
   try {
     if (typeof entity.isInvertedHealAndHarm === 'function' && entity.isInvertedHealAndHarm()) return true
     if (typeof entity.hasTag === 'function' && entity.hasTag('minecraft:undead')) return true
-  } catch (e) {}
+  } catch (e) {
+    vyxCrestErr('isUndead', e)
+  }
   return false
 }
 
@@ -499,14 +507,18 @@ function vyxCrestIsOutdoors(player) {
 function vyxCrestIsSubmerged(player) {
   try {
     return !!(player.isUnderWater() || player.isInWater())
-  } catch (e) {}
+  } catch (e) {
+    vyxCrestErr('isSubmerged', e)
+  }
   return false
 }
 
 function vyxCrestIsWet(player) {
   try {
     return !!(player.isUnderWater() || player.isInWater() || player.isInWaterOrRain())
-  } catch (e) {}
+  } catch (e) {
+    vyxCrestErr('isWet', e)
+  }
   return false
 }
 
@@ -537,7 +549,9 @@ function vyxCrestIsHoldingTool(player) {
       id.indexOf('paxel') >= 0 ||
       id.indexOf('shears') >= 0
     )
-  } catch (e) {}
+  } catch (e) {
+    vyxCrestErr('isHoldingTool', e)
+  }
   return false
 }
 
@@ -568,7 +582,9 @@ function vyxCrestIsNaturalTerrain(player) {
     if (typeof below.hasTag === 'function') {
       return !!(below.hasTag('minecraft:dirt') || below.hasTag('minecraft:sand'))
     }
-  } catch (e) {}
+  } catch (e) {
+    vyxCrestErr('isNaturalTerrain', e)
+  }
   return false
 }
 
@@ -581,7 +597,9 @@ function vyxCrestIsInDarkness(player) {
       return Number(level.getMaxLocalRawBrightness(pos)) <= 7
     }
     return !level.canSeeSky(pos)
-  } catch (e) {}
+  } catch (e) {
+    vyxCrestErr('isInDarkness', e)
+  }
   return false
 }
 
@@ -636,7 +654,7 @@ function vyxCrestRestoreMana(player, amount) {
     if (gained > 0.0001) {
       info.md.setMana(next)
       if (!vyxCrestIsFake(player) && VyxCrestPacketDist && VyxCrestSyncMana) {
-        try { VyxCrestPacketDist.sendToPlayer(player, new VyxCrestSyncMana(info.md)) } catch (se) {}
+        try { VyxCrestPacketDist.sendToPlayer(player, new VyxCrestSyncMana(info.md)) } catch (se) { vyxCrestErr('syncManaRestore', se) }
       }
     }
     return gained
@@ -658,7 +676,9 @@ function vyxCrestRestoreManaPct(player, pct) {
       if (ars && Number(ars.getMaxMana()) > 0) {
         ars.addMana(Number(ars.getMaxMana()) * pct)
       }
-    } catch (e) {}
+    } catch (e) {
+      vyxCrestErr('restoreManaPctArs', e)
+    }
   }
 }
 
@@ -673,7 +693,9 @@ function vyxCrestChargeHeldFE(player, amount) {
         var added = Number(cap.receiveEnergy(remaining, false))
         if (added > 0) remaining -= added
       }
-    } catch (e) {}
+    } catch (e) {
+      vyxCrestErr('chargeFEStack', e)
+    }
   }
   tryStack(player.mainHandItem)
   tryStack(player.offHandItem)
@@ -714,7 +736,9 @@ function vyxCrestIsOwnedByPlayer(entity, player) {
         if (String(o) === pUuidStr) return true
       }
     }
-  } catch (e) {}
+  } catch (e) {
+    vyxCrestErr('ownedUUID', e)
+  }
   try {
     if (VyxCrestGoetyIOwned && entity instanceof VyxCrestGoetyIOwned) {
       hasOwnerInfo = true
@@ -723,7 +747,9 @@ function vyxCrestIsOwnedByPlayer(entity, player) {
       var trueOwner = entity.getTrueOwner()
       if (trueOwner != null && String(trueOwner.uuid) === pUuidStr) return true
     }
-  } catch (e) {}
+  } catch (e) {
+    vyxCrestErr('ownedGoety', e)
+  }
   try {
     if (VyxCrestVampMinion && entity instanceof VyxCrestVampMinion) {
       hasOwnerInfo = true
@@ -738,8 +764,12 @@ function vyxCrestIsOwnedByPlayer(entity, player) {
         }
       }
     }
-  } catch (e) {}
-  return !hasOwnerInfo
+  } catch (e) {
+    vyxCrestErr('ownedVamp', e)
+  }
+  // No owner information means we cannot prove this entity is yours. Buffing it
+  // anyway would empower other players' pets and servants that wander past.
+  return false
 }
 
 function vyxCrestCheckCooldown(player, key, cdTicks) {
@@ -764,15 +794,17 @@ function vyxCrestDropRelicXP(entity, chance) {
   }
 }
 
-function vyxCrestCleanse(player, healAmt) {
-  player.heal(healAmt)
+// Removes one harmful effect. With a cooldown key, the cooldown starts only when there is something to remove.
+function vyxCrestCleanse(player, healAmt, cdKey, cdTicks) {
   var active = player.getActiveEffects()
   if (!active) return
   var it = typeof active.values === 'function' ? active.values().iterator() : active.iterator()
   while (it.hasNext()) {
     var holder = it.next().getEffect()
     if (holder && holder.value().getCategory() === VyxCrestEffectCategory.HARMFUL) {
+      if (cdKey && !vyxCrestCheckCooldown(player, cdKey, cdTicks)) return
       player.removeEffect(holder)
+      player.heal(healAmt)
       return
     }
   }
@@ -808,6 +840,13 @@ function vyxCrestTriggerWarriorEmpower(player) {
   vyxCrestWarriorEmpower.set(String(player.uuid), now + VYX_WARRIOR_EMPOWER_TICKS)
   if (mainKey === 'paragon_warrior') {
     player.potionEffects.add('minecraft:resistance', VYX_WARRIOR_EMPOWER_TICKS, 0, true, false)
+  }
+}
+
+// Combat Roll also triggers it. The listener lives in startup_scripts/vyx_crests.js, so /reload never adds a second one.
+if (global.VYX_CREST_HOOKS) {
+  global.VYX_CREST_HOOKS.onRoll = function (rollPlayer) {
+    try { vyxCrestTriggerWarriorEmpower(rollPlayer) } catch (re) { vyxCrestErr('rollEmpower', re) }
   }
 }
 
@@ -930,13 +969,15 @@ function vyxCrestIncomingDamage(target, source, dmg) {
   vyxCrestActiveDamageGuard = true
   try {
     var mult = 1.0
+    var tidIn = global.vyxGetDamageTypeId(source)
     var outsideOW = vyxCrestIsOutsideOverworld(target.level)
     var attacker = source.actual
     var fromBoss = !!(attacker && vyxCrestIsBoss(attacker))
 
     if (slot2.indexOf('spec:') === 0) {
       var sp = slot2.substring(5)
-      if (sp === 'riftarcanist' && outsideOW) mult *= 0.94
+      if (sp === 'artillerist' && (tidIn === 'minecraft:explosion' || tidIn === 'minecraft:player_explosion' || tidIn === 'minecraft:fireball' || tidIn.indexOf('explosion') >= 0)) mult *= 0.90
+      else if (sp === 'riftarcanist' && outsideOW) mult *= 0.94
       else if (sp === 'realmwalker' && vyxCrestIsOuterRealm(target.level)) mult *= 0.93
       else if (sp === 'divine' && fromBoss) mult *= 0.94
     } else {
@@ -1159,9 +1200,11 @@ PlayerEvents.loggedOut(event => {
   try {
     var uuid = String(event.player.uuid)
     vyxCrestWarriorEmpower.delete(uuid)
+    // Running cooldowns stay: a relog must not reset them. Finished ones go.
     var prefix = uuid + ':'
-    vyxCrestTraitCooldowns.forEach(function (_v, k) {
-      if (k.indexOf(prefix) === 0) vyxCrestTraitCooldowns.delete(k)
+    var logoutNow = vyxCrestNow(event.player.level)
+    vyxCrestTraitCooldowns.forEach(function (cdReadyAt, k) {
+      if (k.indexOf(prefix) === 0 && logoutNow >= cdReadyAt) vyxCrestTraitCooldowns.delete(k)
     })
     var suffix = ':' + uuid
     vyxCrestArcaneMarks.forEach(function (_v, k) {
@@ -1323,7 +1366,7 @@ EntityEvents.afterHurt(event => {
     // ---- Slot 1 on-hit triggers ----
     if (aMain === 'occultist' && (isMelee || isSpell) && Math.random() < 0.10) {
       attacker.heal(2.0)
-    } else if (aMain === 'paragon_occultist' && Math.random() < 0.15) {
+    } else if (aMain === 'paragon_occultist' && (isMelee || isSpell || isProj) && tid !== 'minecraft:wither' && tid !== 'minecraft:poison' && Math.random() < 0.15) {
       attacker.heal(3.0)
       if (VyxCrestGoetySouls) VyxCrestGoetySouls.increaseSouls(attacker, 15)
     }
@@ -1362,7 +1405,7 @@ EntityEvents.afterHurt(event => {
         attacker.potionEffects.add('minecraft:haste', 60, 0, true, false)
       }
     } else if (aSlot2 === 'dragonsmith') {
-      if (target.isLiving() && isMelee && target.isOnFire()) {
+      if (target.isLiving() && isMelee) {
         target.setRemainingFireTicks(Math.max(Number(target.remainingFireTicks || 0), 80))
       }
     } else if (aSlot2 === 'thaumicwarrior') {
@@ -1421,6 +1464,7 @@ EntityEvents.death(event => {
     if (!aMain && !aSlot2) return
 
     var isSpell = vyxCrestIsSpellDamage(source)
+    var isMeleeKill = vyxCrestIsMeleeDamage(source, attacker)
     var isBoss = vyxCrestIsBoss(entity)
     var isUndead = vyxCrestIsUndead(entity)
     var attHpFrac = Number(attacker.getMaxHealth()) > 0
@@ -1446,7 +1490,7 @@ EntityEvents.death(event => {
     } else if (aSlot2 === 'spec:sourceweaver') {
       if (isSpell) attacker.potionEffects.add('minecraft:haste', 120, 0, false, true)
     } else if (aSlot2 === 'spec:thaumic') {
-      vyxCrestRestoreMana(attacker, 10)
+      if (typeof entity.isMonster === 'function' && entity.isMonster()) vyxCrestRestoreMana(attacker, 10)
     } else if (aSlot2 === 'spec:enchanter') {
       if (Math.random() < 0.05) attacker.giveExperiencePoints(12)
     } else if (aSlot2 === 'spec:vampire') {
@@ -1502,7 +1546,7 @@ EntityEvents.death(event => {
         if (VyxCrestGoetySouls) VyxCrestGoetySouls.increaseSouls(attacker, 15)
       }
     } else if (aSlot2 === 'dreadmechanist') {
-      if (VyxCrestGoetySouls) VyxCrestGoetySouls.increaseSouls(attacker, 12)
+      if ((isSpell || isMeleeKill) && VyxCrestGoetySouls) VyxCrestGoetySouls.increaseSouls(attacker, 12)
     } else if (aSlot2 === 'tidecaller') {
       if (isSpell) {
         attacker.potionEffects.add('minecraft:speed', 160, 0, false, true)
@@ -1548,8 +1592,7 @@ ItemEvents.foodEaten(event => {
     if (!entity || !entity.isPlayer() || entity.level.isClientSide()) return
     var slot2 = vyxCrestGetAttuned(entity)
     if (slot2 !== 'cursebreaker') return
-    if (!vyxCrestCheckCooldown(entity, 'cursebreaker_eat', 400)) return
-    vyxCrestCleanse(entity, 2.0)
+    vyxCrestCleanse(entity, 2.0, 'cursebreaker_eat', 400)
   } catch (e) {
     vyxCrestErr('foodEaten', e)
   }
@@ -1577,6 +1620,8 @@ function vyxCrestHasNearbyTeammate(player) {
 
 function vyxCrestExtendRegen(player, amp) {
   var existing = player.potionEffects.getActive('minecraft:regeneration')
+  var exAmp = existing && existing.amplifier != null ? Number(existing.amplifier) : (existing && typeof existing.getAmplifier === 'function' ? Number(existing.getAmplifier()) : 0)
+  if (existing && exAmp > amp) return
   if (!existing || Number(existing.duration) <= 25) {
     var nextDur = existing ? (Number(existing.duration) + 50) : 100
     player.potionEffects.add('minecraft:regeneration', nextDur, amp, true, false)
@@ -1603,7 +1648,8 @@ function vyxCrestUpdateNightSpellPower(player, bonus) {
   var spAttr = player.getAttribute('irons_spellbooks:spell_power')
   if (!spAttr) return
   if (bonus > 0) {
-    if (!spAttr.hasModifier(VYX_NIGHT_SP_RL)) {
+    var curNight = spAttr.getModifier(VYX_NIGHT_SP_RL)
+    if (!curNight || Math.abs(Number(curNight.getAmount()) - bonus) > 0.0001) {
       spAttr.addOrReplacePermanentModifier(new VyxCrestAttrMod(VYX_NIGHT_SP_RL, bonus, VyxCrestAttrOp.ADD_MULTIPLIED_BASE))
     }
   } else if (spAttr.hasModifier(VYX_NIGHT_SP_RL)) {
@@ -1632,7 +1678,9 @@ function vyxCrestTickPlayer(player) {
           var ex = Number(fd.getExhaustionLevel())
           if (ex > 0) fd.setExhaustion(Math.max(0, ex - 0.12))
         }
-      } catch (e) {}
+      } catch (e) {
+        vyxCrestErr('engineerHunger', e)
+      }
     }
   } else if (mainKey === 'occultist' || mainKey === 'paragon_occultist') {
     if (vyxCrestIsInDarkness(player)) {
@@ -1656,9 +1704,13 @@ function vyxCrestTickPlayer(player) {
       player.potionEffects.add('minecraft:speed', 45, 0, true, false)
       player.potionEffects.add('minecraft:haste', 45, 0, true, false)
     }
+  } else if (slot2 === 'spec:skycaptain') {
+    var scHp = Number(player.getMaxHealth()) > 0 ? Number(player.getHealth()) / Number(player.getMaxHealth()) : 1.0
+    if (!player.onGround() && scHp < 0.30 && vyxCrestCheckCooldown(player, 'spec_skycaptain_fall', 600)) {
+      player.potionEffects.add('minecraft:slow_falling', 120, 0, false, true)
+    }
   } else if (slot2 === 'spec:atomic') {
-    var hpF = Number(player.getMaxHealth()) > 0 ? Number(player.getHealth()) / Number(player.getMaxHealth()) : 0
-    if (vyxCrestIsOtherPlanet(player.level) || hpF > 0.80) {
+    if (vyxCrestIsOtherPlanet(player.level) || Number(player.y) > 160.0) {
       player.potionEffects.add('minecraft:resistance', 45, 0, true, false)
     }
   } else if (slot2 === 'spec:stargazer') {
@@ -1720,7 +1772,7 @@ function vyxCrestTickPlayer(player) {
   } else if (slot2 === 'technomancer') {
     if (vyxCrestIsNightOpenSky(player)) nightSPBonus = Math.max(nightSPBonus, 0.10)
   } else if (slot2 === 'rocketeer') {
-    if (vyxCrestIsOtherPlanet(player.level) || (!!(player.abilities && player.abilities.flying) && Number(player.y) > 160.0)) {
+    if (vyxCrestIsOtherPlanet(player.level) || (!player.onGround() && Number(player.y) > 160.0)) {
       player.potionEffects.add('minecraft:resistance', 45, 0, true, false)
     }
   } else if (slot2 === 'biomachinist') {
@@ -1769,6 +1821,10 @@ function vyxCrestTickPlayer(player) {
         rMount.potionEffects.add('minecraft:regeneration', 60, 0, true, false)
       }
     }
+  } else if (slot2 === 'radiantpaladin') {
+    if (player.isBlocking() && vyxCrestCheckCooldown(player, 'radiantpaladin', 600)) {
+      player.potionEffects.add('minecraft:absorption', 160, 0, false, true)
+    }
   } else if (slot2 === 'astralnavigator') {
     var isGliding = player.isFallFlying()
     var isFlying = !!(player.abilities && player.abilities.flying)
@@ -1798,8 +1854,10 @@ function vyxCrestTickPlayer(player) {
 
 ServerEvents.tick(event => {
   var hooks = global.vyxCombatHooks
-  if (hooks && (!hooks.pipeline || !hooks.pipeline._vyxCrestWrapped) && !Array.isArray(hooks.incomingHooks)) {
-    vyxCrestAttachDamageHooks()
+  if (hooks && !Array.isArray(hooks.incomingHooks)) {
+    var needPipelineWrap = !hooks.pipeline || !hooks.pipeline._vyxCrestWrapped
+    var needRangedWrap = typeof hooks.rangedBonus === 'function' && !hooks.rangedBonus._vyxCrestWrapped
+    if (needPipelineWrap || needRangedWrap) vyxCrestAttachDamageHooks()
   }
 
   var tick = Number(event.server.tickCount)

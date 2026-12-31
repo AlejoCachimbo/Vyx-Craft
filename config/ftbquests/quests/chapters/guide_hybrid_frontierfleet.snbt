@@ -82,7 +82,7 @@
 			size: 1.35d
 			tasks: [ { type: "checkmark", id: "617572BA8395F2CC" } ]
 			rewards: [
-				{ type: "xp", xp: 55, id: "31EC30814281E6F8" }
+				{ type: "xp", xp: 60, id: "31EC30814281E6F8" }
 				{
 					type: "item"
 					item: { id: "create:track", count: 1 }
@@ -126,7 +126,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 155, id: "1E853E0010E4C2E9" }
+				{ type: "xp", xp: 160, id: "1E853E0010E4C2E9" }
 				{
 					type: "item"
 					item: { id: "create:track", count: 1 }
@@ -173,8 +173,8 @@
 				{ type: "xp", xp: 160, id: "46BAB10FE7815BFB" }
 				{
 					type: "item"
-					item: { id: "musketmod:cartridge", count: 1 }
-					count: 16
+					item: { id: "minecraft:iron_ingot", count: 1 }
+					count: 8
 					id: "72C00290170B6E03"
 				}
 				{
@@ -214,7 +214,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 155, id: "121CEBCA2BC81BE1" }
+				{ type: "xp", xp: 160, id: "121CEBCA2BC81BE1" }
 				{
 					type: "item"
 					item: { id: "minecraft:golden_carrot", count: 1 }
@@ -246,7 +246,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 240, id: "274CC0EBDC0F2394" }
+				{ type: "xp", xp: 285, id: "274CC0EBDC0F2394" }
 				{
 					type: "item"
 					item: { id: "createbigcannons:he_shell", count: 1 }

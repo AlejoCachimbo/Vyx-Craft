@@ -414,13 +414,13 @@
 				{
 					type: "item"
 					item: { id: "apotheosis:sigil_of_withdrawal", count: 1 }
-					count: 2
+					count: 1
 					id: "63C0738DE9BDF200"
 				}
 				{
 					type: "item"
 					item: { id: "apotheosis:sigil_of_unnaming", count: 1 }
-					count: 2
+					count: 1
 					id: "677B52634CC3085D"
 				}
 			]
@@ -510,7 +510,7 @@
 				{
 					type: "item"
 					item: { id: "apotheosis:godforged_pearl", count: 1 }
-					count: 2
+					count: 1
 					id: "153B924CE48D7CB2"
 				}
 				{
@@ -548,7 +548,7 @@
 				{
 					type: "item"
 					item: { id: "apotheosis:timeworn_fabric", count: 1 }
-					count: 6
+					count: 4
 					id: "2C3DA083F06603E2"
 				}
 				{
@@ -1028,7 +1028,7 @@
 				{
 					type: "item"
 					item: { id: "apotheosis:spawner_rune", count: 1 }
-					count: 2
+					count: 1
 					id: "6D878AD39B20C91B"
 				}
 				{
@@ -1162,7 +1162,7 @@
 				{
 					type: "item"
 					item: { id: "apotheosis:infused_spawner_rune", count: 1 }
-					count: 2
+					count: 1
 					id: "7CAA6FF022F44702"
 				}
 				{

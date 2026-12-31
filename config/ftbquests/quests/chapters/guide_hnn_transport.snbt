@@ -121,7 +121,7 @@
 				{
 					type: "item"
 					item: { id: "hostilenetworks:prediction_matrix", count: 1 }
-					count: 16
+					count: 4
 					id: "50C335DBCA3AA5D1"
 				}
 			]
@@ -527,13 +527,13 @@
 				{
 					type: "item"
 					item: { id: "immersive_aircraft:hull", count: 1 }
-					count: 2
+					count: 1
 					id: "2A7ADA9D8855C3B2"
 				}
 				{
 					type: "item"
 					item: { id: "immersive_aircraft:sail", count: 1 }
-					count: 2
+					count: 1
 					id: "114DB0A91AE362EC"
 				}
 			]
@@ -1205,7 +1205,7 @@
 				{
 					type: "item"
 					item: { id: "computercraft:cable", count: 1 }
-					count: 16
+					count: 8
 					id: "3BE2E90F22738BDC"
 				}
 			]
@@ -1371,7 +1371,7 @@
 				{
 					type: "item"
 					item: { id: "computercraft:disk", count: 1 }
-					count: 3
+					count: 1
 					id: "69820D836336FC27"
 				}
 				{
@@ -1409,7 +1409,7 @@
 				{
 					type: "item"
 					item: { id: "computercraft:redstone_relay", count: 1 }
-					count: 2
+					count: 1
 					id: "1C8F013D2A101246"
 				}
 				{

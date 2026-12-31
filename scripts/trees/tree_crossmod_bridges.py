@@ -23,7 +23,7 @@ TREES = [
                 "xp": 40,
                 "shape": "hexagon",
                 "desc": [
-                    "Vyx-Craft is engineered around true cross-mod synthesis rather than isolated silos. Every major discipline feeds into shared tier tags (#vyx:tech_t1..t4, #vyx:wizardry_t1..t4, #vyx:dark_t1..t4, #vyx:bruiser_t1..t3), so progressing in any sibling mod unlocks milestones across the entire pack without soft-locking your playstyle.",
+                    "Vyx-Craft is engineered around true cross-mod synthesis rather than isolated silos. Every major discipline feeds into shared tier tags (#vyx:tech_t1..t4, #vyx:wizardry_t1..t4, #vyx:dark_t1..t4, #vyx:bruiser_t1..t4), so progressing in any sibling mod unlocks milestones across the entire pack without soft-locking your playstyle.",
                     "Combining complementary mods also unlocks optional 2x, 4x, and 8x synergy recipes — from Create-stamped AE2 processors to Ars-Thaumaturge Arcane Essence and Soulforge Prediction Matrices. Follow the five wings radiating from this central spine to master every bridge in Vyx-Craft!",
                 ],
             },
@@ -58,7 +58,7 @@ TREES = [
                 "shape": "hexagon",
                 "desc": [
                     "Vyx-Craft unifies EvilCraft Blood, Neo Vitae Essentia Vitae, and Iron's Spellbooks Blood Vials under shared fluid tags (#c:blood and #neovitae:essentia_vitae), lossless 1:1 crafting conversions, and automated Create Mechanical Mixer fluid loops.",
-                    "That means blood harvested in an EvilCraft Dark Tank can fuel a Neo Vitae Ara Vitae, fill Iron's Spellbooks Blood Vials for crimson spellcasting, or scale into infinite lag-free LP through Sanguine Neural Networks and Hostile Neural Networks simulations.",
+                    "That means blood harvested in an EvilCraft Dark Tank can fuel a Neo Vitae Ara Vitae, fill Iron's Spellbooks Blood Vials for crimson spellcasting, or feed LP production through Sanguine Neural Networks and Hostile Neural Networks simulations.",
                 ],
             },
             {
@@ -226,7 +226,7 @@ TREES = [
                 "deps": ["cm_ca_alternator", "cm_ca_electric_motor"],
                 "item": "createaddition:modular_accumulator",
                 "icon": "createaddition:modular_accumulator",
-                "reward": "createaddition:modular_accumulator*2 createaddition:capacitor*4",
+                "reward": "createaddition:modular_accumulator createaddition:capacitor*4",
                 "xp": 145,
                 "shape": "hexagon",
                 "desc": [
@@ -247,7 +247,7 @@ TREES = [
                 "xp": 175,
                 "shape": "hexagon",
                 "desc": [
-                    "Mount a Tesla Coil two blocks above a Create Depot or Mechanical Belt and feed it FE to zap passing items with high-voltage arcs — automating Charged Certus Quartz for AE2, recharging FE tools/batteries, and performing energized crafting without manual AE2 Chargers.",
+                    "Mount a Tesla Coil above a Create Depot or Mechanical Belt and feed it FE to zap passing items with high-voltage arcs — automating Charged Certus Quartz for AE2, recharging FE tools/batteries, and performing energized crafting without manual AE2 Chargers.",
                     "Supply a Redstone signal to switch the Tesla Coil into perimeter defense mode, discharging stunning lightning arcs at hostile mobs approaching your base walls or dungeon entrances.",
                 ],
             },
@@ -281,7 +281,7 @@ TREES = [
                 "xp": 75,
                 "shape": "square",
                 "desc": [
-                    "Turn overflowing Create Harvester farms or Ars Nouveau Agronomic fields into industrial fuel! Compact seeds in a heated Basin with a Mechanical Press to extract Seed Oil, and mix plant matter (leaves, saplings, crops) with Seed Oil to produce dense Biomass.",
+                    "Turn overflowing Create Harvester farms or Ars Nouveau Agronomic fields into industrial fuel! Compact seeds in a Basin with a Mechanical Press to extract Seed Oil, and mix plant matter (leaves, saplings, crops) with Seed Oil to produce dense Biomass.",
                     "Press Biomass into Biomass Pellets for long-burning furnace fuel, or pipe Seed Oil onward into Bioethanol fermentation to supercharge your Steam Boilers.",
                 ],
             },
@@ -311,7 +311,7 @@ TREES = [
                 "deps": ["cm_ca_bioethanol"],
                 "item": "createaddition:straw create:blaze_burner",
                 "icon": "createaddition:straw",
-                "reward": "createaddition:straw*4 create:mechanical_pump*4",
+                "reward": "createaddition:straw create:mechanical_pump*4",
                 "xp": 140,
                 "shape": "diamond",
                 "desc": [
@@ -369,7 +369,7 @@ TREES = [
                 "xp": 145,
                 "shape": "circle",
                 "desc": [
-                    "Pipez Universal Pipes combine Item, Fluid, Energy, and Mekanism Gas transfer in a single block space — and with Vyx-Craft's Warehouse Sorter recipe (Iron Plate + Brass Plate + AE2 Logic Processor + Glass → 8x Item Pipe), scaling pipe grids is effortless.",
+                    "Pipez Universal Pipes combine Item, Fluid, Energy, and Mekanism Gas transfer in a single block space. With Vyx-Craft's Warehouse Sorter recipe (Iron Plate + Brass Plate + AE2 Logic Processor + Glass, yielding 16x Item Pipe), scaling pipe grids is effortless.",
                     "Socket Advanced or Ultimate Upgrades into extracting Pipez faces to unlock tag/NBT filtering, round-robin distribution, and blazing throughput between Mekanism machines, Sophisticated Storage Links, and AE2 Interfaces.",
                 ],
             },
@@ -382,7 +382,7 @@ TREES = [
                 "deps": ["cm_am_storage_bus", "cm_magitech"],
                 "item": "appmek:chemical_cell_housing",
                 "icon": "appmek:chemical_cell_housing",
-                "reward": "appmek:chemical_cell_housing*2 mekanism:alloy_infused*8",
+                "reward": "appmek:chemical_cell_housing mekanism:alloy_infused*8",
                 "xp": 185,
                 "shape": "hexagon",
                 "desc": [
@@ -467,7 +467,7 @@ TREES = [
                 "deps": ["cm_am_chem_cells_high", "cm_am_chem_p2p"],
                 "item": "mekanism:radioactive_waste_barrel",
                 "icon": "mekanism:radioactive_waste_barrel",
-                "reward": "mekanism:radioactive_waste_barrel*4 mekanism:ultimate_pressurized_tube*8",
+                "reward": "mekanism:radioactive_waste_barrel mekanism:ultimate_pressurized_tube*8",
                 "xp": 340,
                 "shape": "diamond",
                 "desc": [
@@ -514,7 +514,7 @@ TREES = [
             },
             {
                 "id": "cm_ae_cable_acceptor",
-                "title": "Cable Source Acceptor & Network Ingest",
+                "title": "ME Source Converter & Network Ingest",
                 "subtitle": "Absorb Sourcelink output straight into ME cables anywhere in your base",
                 "x": 15.0,
                 "y": 2.5,
@@ -525,7 +525,7 @@ TREES = [
                 "xp": 185,
                 "shape": "square",
                 "desc": [
-                    "Place your block-form Source Acceptor or sleek Cable Source Acceptor within range of Agronomic, Volcanic, Vitalic, Alchemical, or Mycelial Sourcelinks (or target it directly with a Dominion Wand from any Source Relay).",
+                    "Place an ME Source Converter, as a block or as a cable part, within range of Agronomic, Volcanic, Vitalic, Alchemical, or Mycelial Sourcelinks (or target it directly with a Dominion Wand from any Source Relay).",
                     "Every drop of generated Source converts straight into digital AE2 Source stored on your ME Source Cells — letting you centralize Source farms in one chunk while powering magic setups anywhere on your ME network.",
                 ],
             },
@@ -555,7 +555,7 @@ TREES = [
                 "deps": ["cm_ae_cable_acceptor"],
                 "item": "arseng:source_cell_housing",
                 "icon": "arseng:source_cell_housing",
-                "reward": "arseng:source_cell_housing*2 ae2:cell_component_4k",
+                "reward": "arseng:source_cell_housing ae2:cell_component_4k",
                 "xp": 200,
                 "shape": "square",
                 "desc": [
@@ -660,7 +660,7 @@ TREES = [
                 "deps": ["cm_sn_blood_tags"],
                 "item": "irons_spellbooks:blood_vial",
                 "icon": "irons_spellbooks:blood_vial",
-                "reward": "irons_spellbooks:blood_vial*4 minecraft:glass_bottle*8",
+                "reward": "irons_spellbooks:blood_vial minecraft:glass_bottle*8",
                 "xp": 115,
                 "shape": "circle",
                 "desc": [
@@ -699,7 +699,7 @@ TREES = [
                 "shape": "circle",
                 "desc": [
                     "EvilCraft Dark Tanks hold massive fluid volumes, retain their blood when broken, and can auto-fill items directly from your inventory when sneak-right-clicked. Combine two Dark Tanks in a crafting grid to double their capacity!",
-                    "Feed EvilCraft Condensed Blood alongside Malum Wicked Spirits and Hex Ash to unlock Vyx-Craft's dark-magic synergy shortcuts: 2x Malum Wicked Spirits, 2x Neo Vitae Tabula Robur, and 4x Corail Tombstone Grave's Dust.",
+                    "Craft 2x Malum Wicked Spirits from Crushed Dark Gem, EvilCraft Condensed Blood, and Hex Ash. Craft 2x Neo Vitae Tabula Robur from Condensed Blood, a Wicked Spirit, and Tabula Rasa. Craft 4x Grave's Dust from a Wicked Spirit, Crushed Dark Gem, Bone Meal, and Soul Sand.",
                 ],
             },
             {
@@ -728,7 +728,7 @@ TREES = [
                 "deps": ["cm_blood_network"],
                 "item": "hostilenetworks:prediction_matrix",
                 "icon": "hostilenetworks:prediction_matrix",
-                "reward": "hostilenetworks:prediction_matrix*8 hostilenetworks:blank_data_model*2",
+                "reward": "hostilenetworks:prediction_matrix hostilenetworks:blank_data_model*2",
                 "xp": 195,
                 "shape": "square",
                 "desc": [
@@ -919,7 +919,7 @@ TREES = [
                 "deps": ["cm_digital_arcane"],
                 "item": "iceandfire:dragonbone",
                 "icon": "iceandfire:dragonbone",
-                "reward": "iceandfire:dragonbone*8 create:crushing_wheel*2",
+                "reward": "iceandfire:dragonbone create:crushing_wheel*2",
                 "xp": 260,
                 "shape": "square",
                 "desc": [
@@ -940,7 +940,7 @@ TREES = [
                 "xp": 310,
                 "shape": "circle",
                 "desc": [
-                    "Bottle Fire, Ice, and Lightning Dragon Blood from defeated dragons (or farm them via Hostile/Create loops) and run them through Create Spouts and Deployers to imbue Dragonbone weapons and elemental crafting intermediates automatically.",
+                    "Bottle Fire, Ice, and Lightning Dragon Blood at a Dragonforge with elemental dragon scales and a glass bottle, then spend them on dragonsteel and dragonbone gear.",
                     "Keep each elemental Dragon Blood segregated in labeled Fluid Tanks or partitioned AE2 Fluid Cells so Fire, Ice, and Lightning recipes never cross-contaminate on your assembly line.",
                 ],
             },

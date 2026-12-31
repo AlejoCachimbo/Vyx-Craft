@@ -5,6 +5,9 @@ biomeColorRain = true
 [biomes]
 mushroomSporeDensity = 0.5
 mushroomSporeBiomes = [
+    "terralith:cave/fungal_caves",
+    "regions_unexplored:bioshroom_caves",
+    "regions_unexplored:fungal_fen",
     "minecraft:mushroom_fields",
     "twilightforest:mushroom_forest",
     "twilightforest:dense_mushroom_forest",
@@ -17,6 +20,18 @@ mushroomSporeBiomes = [
 ]
 pollenDensity = 0.75
 pollenBiomes = [
+    "terralith:blooming_valley",
+    "terralith:blooming_plateau",
+    "terralith:lavender_valley",
+    "terralith:sakura_valley",
+    "regions_unexplored:flower_fields",
+    "regions_unexplored:clover_plains",
+    "regions_unexplored:poppy_fields",
+    "regions_unexplored:orchard",
+    "terralith:lavender_forest",
+    "terralith:sakura_grove",
+    "regions_unexplored:wisteria_grove",
+    "regions_unexplored:magnolia_woodland",
     "minecraft:flower_forest",
     "minecraft:sunflower_plains",
     "twilightforest:enchanted_forest",
@@ -101,10 +116,24 @@ fireflyType = "ORIGINAL"
 fireflySoundVolume = 1.0
 onlyAllowInHabitatBiomes = false
 habitatBiomes = [
+    "terralith:orchid_swamp",
+    "terralith:warm_river",
+    "regions_unexplored:fen",
+    "regions_unexplored:marsh",
+    "regions_unexplored:bayou",
+    "regions_unexplored:old_growth_bayou",
+    "regions_unexplored:willow_forest",
+    "regions_unexplored:muddy_river",
+    "hybrid_aquatic:tropical_river",
+    "terralith:moonlight_grove",
+    "terralith:moonlight_valley",
+    "terralith:valley_clearing",
+    "regions_unexplored:wisteria_grove",
+    "regions_unexplored:magnolia_woodland",
     "minecraft:swamp",
     "minecraft:mangrove_swamp"
 ]
-habitatBiomeDensity = 3
+habitatBiomeDensity = 5
 
 [waterfalls]
 waterfallsEnabled = true

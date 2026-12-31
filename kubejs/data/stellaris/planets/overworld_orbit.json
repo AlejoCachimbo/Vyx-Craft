@@ -1,7 +1,7 @@
 {
   "system": "solar_system",
   "level": "stellaris:earth_orbit",
-  "name": "Mars Orbit",
+  "name": "Earth Orbit",
   "translatable": "stellaris.planet.earth",
   "mainPlanet": "minecraft:overworld",
   "oxygen": false,

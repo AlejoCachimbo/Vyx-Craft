@@ -35,6 +35,13 @@ TREES = [
             {"to": "path_sourceweaver", "x": 10.0, "y": 13.0},
             {"to": "path_bladeforged", "x": 12.5, "y": 13.0},
             {"to": "path_beasttamer", "x": 15.0, "y": 13.0},
+            {"to": "path_contraption", "x": -2.5, "y": 13.0},
+            {"to": "path_railbaron", "x": -2.5, "y": 15.5},
+            {"to": "path_enchanter", "x": 0.0, "y": 15.5},
+            {"to": "path_ranger", "x": 2.5, "y": 15.5},
+            {"to": "path_realmwalker", "x": 5.0, "y": 15.5},
+            {"to": "path_relichunter", "x": 7.5, "y": 15.5},
+            {"to": "path_slayer", "x": 10.0, "y": 15.5},
         ],
         "quests": [
             # =================================================================
@@ -44,37 +51,37 @@ TREES = [
             {
                 "id": "cr_joint_1_12",
                 "title": "Joint Project: Warehouse Sorters",
-                "subtitle": "Engineer & Colony Governor • Shapeless 8x Item Pipe",
+                "subtitle": "Engineer & Colony Governor • Shapeless 16x Item Pipe",
                 "x": 0.0,
                 "y": -3.0,
                 "deps": [],
-                "item": "pipez:item_pipe*8",
+                "item": "pipez:item_pipe*16",
                 "icon": "pipez:item_pipe",
                 "reward": "pipez:basic_upgrade*2 minecraft:chest*2",
                 "xp": 75,
                 "shape": "square",
                 "legacy": "00_main_campaign:joint_1_12",
                 "desc": [
-                    "Combine an Iron Plate, a Brass Plate, an AE2 Logic Processor and Glass in a shapeless recipe to craft eight Pipez Item Pipes at once.",
+                    "Combine an Iron Plate, a Brass Plate, an AE2 Logic Processor and Glass in a shapeless recipe to craft sixteen Pipez Item Pipes at once.",
                     "Use the pipes to send factory output to a buffer chest by the MineColonies Warehouse so Couriers can distribute stock automatically.",
                 ],
             },
             {
                 "id": "cr_joint_12_8",
                 "title": "Joint Project: Airmail",
-                "subtitle": "Sky Captain & Grand Chef • Shapeless 2x Propeller",
+                "subtitle": "Sky Captain & Grand Chef • Shapeless 3x Propeller",
                 "x": 2.5,
                 "y": -3.0,
                 "deps": [],
-                "item": "immersive_aircraft:propeller*2",
+                "item": "immersive_aircraft:propeller*3",
                 "icon": "immersive_aircraft:propeller",
                 "reward": "immersive_aircraft:sail*2 farmersdelight:canvas*4",
                 "xp": 65,
                 "shape": "square",
                 "legacy": "00_main_campaign:joint_12_8",
                 "desc": [
-                    "Combine a Create Propeller, Farmer's Delight Canvas and a Brass Plate in a shapeless recipe to craft two Immersive Aircraft Propellers.",
-                    "Fit out two aircraft for the supply route between the colony and the airfield, trading workshop parts for kitchen canvas.",
+                    "Combine a Create Propeller, Farmer's Delight Canvas and a Brass Plate in a shapeless recipe to craft three Immersive Aircraft Propellers.",
+                    "Fit out aircraft for the supply route between the colony and the airfield, trading workshop parts for kitchen canvas.",
                 ],
             },
             {
@@ -403,4 +410,4 @@ for _quest in TREES[0]["quests"]:
     _quest["hide"] = not _quest["deps"]
     if _quest["id"].startswith("cr_ks_"):
         _quest["desc"].append(
-            "Skipping one of these mods? The second recipe uses four Tier 4 Catalysts, a Tier 4 boss trophy and a Nether Star.")
+            "Skipping one of these mods? The second recipe uses four Tier 4 Catalysts, a keystone-specific item in the center, a Tier 4 boss trophy and a Nether Star. Check EMI.")

@@ -82,7 +82,7 @@
 			size: 1.35d
 			tasks: [ { type: "checkmark", id: "5C02C047086E551C" } ]
 			rewards: [
-				{ type: "xp", xp: 40, id: "192017822942F65C" }
+				{ type: "xp", xp: 60, id: "192017822942F65C" }
 				{
 					type: "item"
 					item: { id: "thaumaturge:salis_mundus", count: 1 }
@@ -249,7 +249,7 @@
 				{ type: "xp", xp: 285, id: "5ECCAB4C3F55BF40" }
 				{
 					type: "item"
-					item: { id: "silentgear:tyrian_steel_ingot", count: 1 }
+					item: { id: "thaumaturge:ingot_thaumium", count: 1 }
 					count: 2
 					id: "364F1B0F46BD875A"
 				}

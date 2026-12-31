@@ -386,17 +386,17 @@ SYMBOLS = {
         ".YY....yy.",
         "..yyyyyy..",
     ],
-    "slayer": [  # trophy cup
-        "YYYYYYYYyy",
-        "Y.YWYYYy.y",
-        "Y.YWYYYy.y",
-        ".YYWYYYyy.",
-        "...YYYy...",
-        "....Yy....",
-        "....Yy....",
-        "...YYyy...",
-        "..BBBBbb..",
-        "..BBBBbb..",
+    "slayer": [  # sword driven up through a crown (boss slayer)
+        "....WW....",
+        "...LWWL...",
+        ".Y..WW..y.",
+        ".YY.WW.YYy",
+        "YYYYWWyyyy",
+        "YRRRWWRRRy",
+        ".YYYYYYyy.",
+        "....WW....",
+        "...LWWL...",
+        ".....W....",
     ],
     # ---- voyager
     "starpath": [  # rocket

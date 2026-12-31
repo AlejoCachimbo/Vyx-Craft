@@ -754,7 +754,7 @@
 				{
 					type: "item"
 					item: { id: "astralsorcery:lumen_filament", count: 1 }
-					count: 8
+					count: 1
 					id: "1C132EA2A8A974CB"
 				}
 				{
@@ -818,7 +818,7 @@
 				{
 					type: "item"
 					item: { id: "astralsorcery:focus_relay", count: 1 }
-					count: 4
+					count: 1
 					id: "33E158425DD155F2"
 				}
 				{
@@ -920,7 +920,7 @@
 				{
 					type: "item"
 					item: { id: "astralsorcery:illumination_powder", count: 1 }
-					count: 16
+					count: 1
 					id: "322F082C9373C7D5"
 				}
 				{
@@ -1086,7 +1086,7 @@
 		}
 		{
 			id: "3F56408E022B4D48"
-			icon: { id: "astralsorcery:enchantment_amulet" }
+			icon: { id: "astralsorcery:knowledge_share" }
 			x: 10.0d
 			y: 2.5d
 			shape: "square"
@@ -1094,15 +1094,9 @@
 			tasks: [
 				{
 					type: "item"
-					item: { id: "astralsorcery:enchantment_amulet", count: 1 }
-					count: 1
-					id: "747631AD7FED60FB"
-				}
-				{
-					type: "item"
 					item: { id: "astralsorcery:knowledge_share", count: 1 }
 					count: 1
-					id: "5B08C6395E96846B"
+					id: "747631AD7FED60FB"
 				}
 			]
 			rewards: [
@@ -1192,13 +1186,13 @@
 				{
 					type: "item"
 					item: { id: "appliedas:astral_fluix_crystal", count: 1 }
-					count: 4
+					count: 1
 					id: "1847BB1E3C7B0DEF"
 				}
 				{
 					type: "item"
 					item: { id: "appliedas:lumen_processor", count: 1 }
-					count: 2
+					count: 1
 					id: "2EFC56D8680A0025"
 				}
 			]
@@ -1236,7 +1230,7 @@
 				{
 					type: "item"
 					item: { id: "appliedas:me_lumen_filament", count: 1 }
-					count: 2
+					count: 1
 					id: "576F543180D408DE"
 				}
 			]
@@ -1356,7 +1350,7 @@
 				{
 					type: "item"
 					item: { id: "appliedas:starlight_acceleration_card", count: 1 }
-					count: 2
+					count: 1
 					id: "366B4615BF9E9B67"
 				}
 				{

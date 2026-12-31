@@ -82,7 +82,7 @@
 			size: 1.35d
 			tasks: [ { type: "checkmark", id: "4D93B21A7B1E8CD6" } ]
 			rewards: [
-				{ type: "xp", xp: 40, id: "7EDD04611B0EC58A" }
+				{ type: "xp", xp: 60, id: "7EDD04611B0EC58A" }
 				{
 					type: "item"
 					item: { id: "malum:spirit_jar", count: 1 }
@@ -126,7 +126,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 145, id: "23885E476D47AE98" }
+				{ type: "xp", xp: 170, id: "23885E476D47AE98" }
 				{
 					type: "item"
 					item: { id: "malum:wicked_spirit", count: 1 }
@@ -175,7 +175,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 155, id: "26B64C06866F4BDE" }
+				{ type: "xp", xp: 180, id: "26B64C06866F4BDE" }
 				{
 					type: "item"
 					item: { id: "minecraft:golden_apple", count: 1 }
@@ -219,7 +219,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 155, id: "4C06292AA18A06D4" }
+				{ type: "xp", xp: 190, id: "4C06292AA18A06D4" }
 				{
 					type: "item"
 					item: { id: "malum:eldritch_spirit", count: 1 }
@@ -251,7 +251,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 265, id: "7C1F66AE79F20B6F" }
+				{ type: "xp", xp: 300, id: "7C1F66AE79F20B6F" }
 				{
 					type: "item"
 					item: { id: "malum:wicked_spirit", count: 1 }

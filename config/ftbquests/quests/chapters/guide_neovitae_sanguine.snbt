@@ -967,8 +967,8 @@
 				{ type: "xp", xp: 75, id: "63E4A0F1730E6AD6" }
 				{
 					type: "item"
-					item: { id: "neovitae:throwing_dagger", count: 1 }
-					count: 16
+					item: { id: "neovitae:raw_spiritus", count: 1 }
+					count: 4
 					id: "328D3408BB9CC8E0"
 				}
 				{
@@ -1201,8 +1201,8 @@
 				{ type: "xp", xp: 215, id: "2C351201C295656E" }
 				{
 					type: "item"
-					item: { id: "neovitae:raw_crystal_shard", count: 1 }
-					count: 6
+					item: { id: "neovitae:raw_spiritus", count: 1 }
+					count: 4
 					id: "411806C66BC1F41D"
 				}
 				{

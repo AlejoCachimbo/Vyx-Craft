@@ -82,7 +82,7 @@
 			size: 1.35d
 			tasks: [ { type: "checkmark", id: "65622251C41FE9B0" } ]
 			rewards: [
-				{ type: "xp", xp: 40, id: "75C270539F585134" }
+				{ type: "xp", xp: 60, id: "75C270539F585134" }
 				{
 					type: "item"
 					item: { id: "pneumaticcraft:ingot_iron_compressed", count: 1 }
@@ -217,7 +217,7 @@
 				{ type: "xp", xp: 185, id: "36BBFE5F34E1708A" }
 				{
 					type: "item"
-					item: { id: "ae2:engineering_processor", count: 1 }
+					item: { id: "ae2:logic_processor", count: 1 }
 					count: 4
 					id: "4829E438D4F3A684"
 				}
@@ -249,8 +249,8 @@
 				{ type: "xp", xp: 295, id: "5C6B15DA197A32E9" }
 				{
 					type: "item"
-					item: { id: "draconicevolution:wyvern_core", count: 1 }
-					count: 1
+					item: { id: "draconicevolution:draconium_ingot", count: 1 }
+					count: 4
 					id: "4CFA634D88318D43"
 				}
 				{

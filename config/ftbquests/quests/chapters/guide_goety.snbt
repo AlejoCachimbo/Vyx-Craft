@@ -526,7 +526,7 @@
 				{ type: "xp", xp: 60, id: "62C5F1088D99CB97" }
 				{
 					type: "item"
-					item: { id: "goety:empty_focus", count: 1 }
+					item: { id: "goety:magic_fabric", count: 1 }
 					count: 2
 					id: "45134EC791CC06EB"
 				}
@@ -931,7 +931,7 @@
 					id: "285B2726D2EBE847"
 				}
 			]
-			dependencies: [ "3B707B926ACBB3C7" ]
+			dependencies: [ "3B707B926ACBB3C7", "28A2E2546F64A6D6" ]
 		}
 		{
 			id: "7392FB7D063F6705"
@@ -1039,7 +1039,7 @@
 					id: "130ABE5A19F869B9"
 				}
 			]
-			dependencies: [ "5A7D0C49EEABD576" ]
+			dependencies: [ "3B707B926ACBB3C7" ]
 		}
 		{
 			id: "691ED90CD8A60322"

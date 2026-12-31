@@ -1,7 +1,9 @@
 [sodiumdynamiclights]
 	#Lighting mode
 	#Allowed Values: OFF, SLOW, FAST, REALTIME
-	mode = "REALTIME"
+	#FAST instead of REALTIME: with 425 mods, per-frame light updates for every
+	#torch and item in dense bases cost measurable FPS for no visible gain.
+	mode = "FAST"
 	#Enable entities light source.
 	entities = true
 	#Enable first-person player light source.

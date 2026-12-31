@@ -82,7 +82,7 @@
 			size: 1.35d
 			tasks: [ { type: "checkmark", id: "27AAD850D5399170" } ]
 			rewards: [
-				{ type: "xp", xp: 40, id: "1FE130B89958343A" }
+				{ type: "xp", xp: 60, id: "1FE130B89958343A" }
 				{
 					type: "item"
 					item: { id: "createbigcannons:powder_charge", count: 1 }
@@ -114,7 +114,7 @@
 				}
 				{
 					type: "item"
-					item: { id: "createbigcannons:autocannon_ammo_container", count: 1 }
+					item: { id: "immersive_aircraft:bomb_bay", count: 1 }
 					count: 1
 					id: "2A9B447743CE1FFB"
 				}
@@ -135,7 +135,7 @@
 				}
 				{
 					type: "item"
-					item: { id: "immersive_aircraft:bomb_bay", count: 1 }
+					item: { id: "immersive_aircraft:propeller", count: 1 }
 					count: 1
 					id: "5F7E09253AEB88F3"
 				}
@@ -179,8 +179,8 @@
 				}
 				{
 					type: "item"
-					item: { id: "aquamirae:abyssal_amethyst", count: 1 }
-					count: 2
+					item: { id: "aquamirae:fin", count: 1 }
+					count: 4
 					id: "58E9F49EEFED1C81"
 				}
 			]
@@ -249,8 +249,8 @@
 				{ type: "xp", xp: 280, id: "3B650C2CCC8355AF" }
 				{
 					type: "item"
-					item: { id: "aquamirae:abyssal_amethyst", count: 1 }
-					count: 2
+					item: { id: "aquamirae:fin", count: 1 }
+					count: 4
 					id: "1423E72BCEFAF6A0"
 				}
 				{

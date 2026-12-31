@@ -560,7 +560,7 @@
 				{ type: "xp", xp: 115, id: "2535218A3C6B178D" }
 				{
 					type: "item"
-					item: { id: "powah:binding_card_dim", count: 1 }
+					item: { id: "powah:binding_card", count: 1 }
 					count: 1
 					id: "2C6C9EC45DACB9D5"
 				}
@@ -587,7 +587,7 @@
 				{
 					type: "item"
 					item: { id: "powah:ender_core", count: 1 }
-					count: 2
+					count: 1
 					id: "455292678AE5B8FF"
 				}
 				{
@@ -811,7 +811,7 @@
 				{
 					type: "item"
 					item: { id: "powah:dry_ice", count: 1 }
-					count: 8
+					count: 4
 					id: "19665904C960B853"
 				}
 				{

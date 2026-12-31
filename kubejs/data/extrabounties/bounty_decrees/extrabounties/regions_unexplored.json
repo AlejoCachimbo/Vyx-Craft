@@ -1,0 +1,15 @@
+{
+  "requires": [
+    "regions_unexplored"
+  ],
+  "objectives": [
+    "treasures",
+    "resources",
+    "regions_unexplored_any"
+  ],
+  "rewards": [
+    "decree",
+    "rarities",
+    "regions_unexplored_any"
+  ]
+}

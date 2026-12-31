@@ -124,7 +124,7 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.2,
                 "desc": [
-                    "Upgrade your Luminous altar in place into the Iridescent Crafting Altar. This craft requires all five basic lumen types carried in over your lumen network plus focused Armara starlight.",
+                    "Upgrade your Luminous altar in place into the Iridescent Crafting Altar. This craft requires all five basic lumen types carried in over your lumen network plus focused Armara starlight. In Vyx-Craft the recipe also needs a Starbound Alloy keystone.",
                     "Expand the base with an outer ring of Sooty and Runed Marble and four low corner pillars. This altar unlocks Artifact Enhancements and endgame recipes.",
                 ],
             },
@@ -300,7 +300,7 @@ TREES = [
                 "xp": 180,
                 "shape": "hexagon",
                 "desc": [
-                    "Craft a Starlight Focus Crystal from an Attuned Crystal (its size and cut carry over). Placed under open sky, it projects a colored fan of light, reveals focal beams to the bare eye, and grants flight to players standing near it.",
+                    "Craft a Starlight Focus Crystal from an Attuned Crystal (its size and cut carry over). Set into a focal point column matching its constellation under open sky, it projects a colored fan of light, reveals focal beams to the bare eye, and grants flight to players standing near it.",
                     "Use the Linking Tool to route starlight beams through Lenses and Prisms into altars and machines over clear line of sight.",
                 ],
             },
@@ -333,7 +333,7 @@ TREES = [
                 "deps": ["as_flowers", "as_resonance"],
                 "item": "astralsorcery:lumen_array astralsorcery:lumen_filament",
                 "icon": "astralsorcery:lumen_array",
-                "reward": "astralsorcery:lumen_filament*8 astralsorcery:liquid_starlight_bucket",
+                "reward": "astralsorcery:lumen_filament astralsorcery:liquid_starlight_bucket",
                 "xp": 155,
                 "shape": "square",
                 "desc": [
@@ -367,7 +367,7 @@ TREES = [
                 "deps": ["as_resonance"],
                 "item": "astralsorcery:focus_relay",
                 "icon": "astralsorcery:focus_relay",
-                "reward": "astralsorcery:focus_relay*4 astralsorcery:marble_pillar*8",
+                "reward": "astralsorcery:focus_relay astralsorcery:marble_pillar*8",
                 "xp": 110,
                 "shape": "circle",
                 "desc": [
@@ -388,7 +388,7 @@ TREES = [
                 "xp": 170,
                 "shape": "square",
                 "desc": [
-                    "Supply a Lumen Crystallizer with Liquid Starlight, incoming lumen, and a catalyst (sapling for Aevitas, ingot for Armara, arrow for Discidia, stone for Evorsio, feather for Vicio, or a crystal for Prismatic).",
+                    "Supply a Lumen Crystallizer with Liquid Starlight, incoming lumen, and a catalyst (sapling for Aevitas, ingot for Armara, arrow for Discidia, stone for Evorsio, feather for Vicio, or a crystal for Prismatic). In Vyx-Craft the recipe also needs a Celestial Circuit keystone.",
                     "Break the grown Lumen Crystal Cluster by hand to harvest a Lumen Crystal; the cluster only shrinks by one stage instead of disappearing.",
                 ],
             },
@@ -421,7 +421,7 @@ TREES = [
                 "deps": ["as_illumination"],
                 "item": "astralsorcery:cave_illuminator astralsorcery:illumination_powder",
                 "icon": "astralsorcery:cave_illuminator",
-                "reward": "astralsorcery:illumination_powder*16 astralsorcery:nocturnal_powder*8",
+                "reward": "astralsorcery:illumination_powder astralsorcery:nocturnal_powder*8",
                 "xp": 85,
                 "shape": "circle",
                 "desc": [
@@ -459,7 +459,7 @@ TREES = [
                 "xp": 135,
                 "shape": "square",
                 "desc": [
-                    "Craft the Illumination Wand (powered by Lucerna focus for unlimited flare lights), Formation Wand (quick structural building), and Conversion Wand (swap blocks in place).",
+                    "Craft the Illumination Wand (hanging lights wherever you point), Formation Wand (quick structural building), and Conversion Wand (swap blocks in place).",
                     "Round out your mobility kit with the Traversal Wand for short-range blinking and the Impulsion Wand for launching across terrain.",
                 ],
             },
@@ -493,7 +493,7 @@ TREES = [
                 "xp": 175,
                 "shape": "hexagon",
                 "desc": [
-                    "Name or dye a Celestial Gateway before placing it on its full structure under open sky. Every active gateway appears as a colored star when you step onto any other gateway.",
+                    "Name or dye a Celestial Gateway before placing it on its full structure under open sky. In Vyx-Craft the recipe also needs a Starbound Alloy keystone. Every active gateway appears as a colored star when you step onto any other gateway.",
                     "Stand on the plate, look at a destination star, and hold Right-Click or Sneak to teleport there at zero cost, even across dimensions.",
                 ],
             },
@@ -504,14 +504,14 @@ TREES = [
                 "x": 10.0,
                 "y": 2.5,
                 "deps": ["as_luminance"],
-                "item": "astralsorcery:enchantment_amulet astralsorcery:knowledge_share",
-                "icon": "astralsorcery:enchantment_amulet",
+                "item": "astralsorcery:knowledge_share",
+                "icon": "astralsorcery:knowledge_share",
                 "reward": "astralsorcery:shifting_star minecraft:experience_bottle*12",
                 "xp": 175,
                 "shape": "square",
                 "desc": [
-                    "Craft a Resplendent Prism to wear as an amulet. It rolls bonuses that add levels to existing enchantments, grant new ones, or rarely raise every enchantment on an item at once (re-rollable in Liquid Starlight).",
-                    "Use a Scroll of Written Expertise to copy your Astral Tome research progress to teammates in co-op.",
+                    "Use a Scroll of Written Expertise to copy your Astral Tome research progress to teammates in co-op. Sneak right-click with a blank scroll to write your knowledge onto it.",
+                    "The Resplendent Prism amulet from this tier needs a Celestial Circuit keystone in this pack, so craft it after the Celestial Circuit quest. It rolls bonuses that add levels to existing enchantments, grant new ones, or rarely raise every enchantment on an item at once (re-rollable in Liquid Starlight).",
                 ],
             },
             # =================================================================
@@ -543,7 +543,7 @@ TREES = [
                 "deps": ["as_applied_cube", "as_starmetal"],
                 "item": "appliedas:astral_fluix_crystal appliedas:astral_processor appliedas:lumen_processor",
                 "icon": "appliedas:astral_processor",
-                "reward": "appliedas:astral_fluix_crystal*4 appliedas:lumen_processor*2",
+                "reward": "appliedas:astral_fluix_crystal appliedas:lumen_processor",
                 "xp": 175,
                 "shape": "square",
                 "desc": [
@@ -560,7 +560,7 @@ TREES = [
                 "deps": ["as_applied_fluix", "as_lumen_array"],
                 "item": "appliedas:lumen_storage_cell_1k appliedas:me_lumen_filament",
                 "icon": "appliedas:lumen_storage_cell_16k",
-                "reward": "appliedas:lumen_cell_housing*2 appliedas:me_lumen_filament*2",
+                "reward": "appliedas:lumen_cell_housing*2 appliedas:me_lumen_filament",
                 "xp": 195,
                 "shape": "hexagon",
                 "desc": [
@@ -611,12 +611,12 @@ TREES = [
                 "deps": ["as_applied_machines"],
                 "item": "appliedas:starlight_acceleration_card appliedas:me_celestial_gateway",
                 "icon": "appliedas:starlight_acceleration_card",
-                "reward": "appliedas:starlight_acceleration_card*2 appliedas:constellation_relay",
+                "reward": "appliedas:starlight_acceleration_card appliedas:constellation_relay",
                 "xp": 250,
                 "shape": "square",
                 "desc": [
                     "Craft Starlight Acceleration Cards and install up to two per Applied Astralsorcery machine to double processing speed.",
-                    "Build an ME Celestial Gateway under open sky and insert an AE2 Spatial Storage Cell (larger than 5 blocks per side) to open a portal directly into your spatial pocket dimension.",
+                    "Build an ME Celestial Gateway under open sky and insert an AE2 Spatial Storage Cell (larger than 5 blocks per side) to open a portal directly into your spatial pocket dimension. In Vyx-Craft the ME Gateway recipe also needs a Celestial Circuit keystone.",
                 ],
             },
             # =================================================================

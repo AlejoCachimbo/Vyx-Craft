@@ -25,8 +25,8 @@ TREES = [
                 "xp": 15,
                 "reward": "minecraft:cooked_beef*6 minecraft:torch*16",
                 "desc": [
-                    "Check this box to open all 44 Wild Hunts—every major non-mini boss in Vyx-Craft outside the 36 main Hunt Board contracts. Rows are arranged from Tier 1 at the top to Tier 5 at the bottom.",
-                    "Most hunts track a direct kill. Two duel bosses (The Gatekeeper and Tongbi, the Sculptor) surrender instead of dying, so their contracts check their unique duel rewards instead. Wild Hunts are completely optional and never required for Champions of Vyx-Craft.",
+                    "Check this box to open all 44 Wild Hunts. These are major bosses outside the 42 main Hunt Board contracts. Rows are arranged from Tier 1 at the top to Tier 5 at the bottom.",
+                    "Most hunts track a direct kill. Two duel bosses, The Gatekeeper and Tongbi the Sculptor, have contracts that check their unique duel rewards instead of a kill. Wild Hunts are completely optional and never required for Champions of Vyx-Craft.",
                 ],
             },
             # =================================================================
@@ -83,7 +83,7 @@ TREES = [
                 "reward": "farmersdelight:chicken_sandwich*2 minecraft:ender_pearl*2",
                 "desc": [
                     "Climb a Lich Tower in the Twilight Forest after defeating the Naga.",
-                    "Knock the Lich's glowing ender pearls back to break all five shields before finishing it in melee.",
+                    "Break its six shield points with magic damage over 2 (for example Twilight Scepter bolts or spells), then finish it in melee.",
                 ],
             },
             {
@@ -125,19 +125,19 @@ TREES = [
             {
                 "id": "wh_gatekeeper",
                 "title": "The Gatekeeper",
-                "subtitle": "Tier 1 Wild Hunt • Duel reward (Orb of Prophecy)",
+                "subtitle": "Tier 1 Wild Hunt • Win the duel",
                 "x": 15.5,
                 "y": -7.5,
                 "shape": "diamond",
                 "deps": ["wh_intro"],
                 "hide": True,
-                "item": "eternal_starlight:orb_of_prophecy",
+                "item": {"type": "advancement", "advancement": "eternal_starlight:challenge_gatekeeper", "criterion": ""},
                 "icon": "eternal_starlight:orb_of_prophecy",
                 "xp": 65,
                 "reward": "farmersdelight:chicken_sandwich*2 minecraft:amethyst_shard*8",
                 "desc": [
                     "Find a Portal Ruin in the Overworld (use a Seeking Eye or explore surface ruins) and speak with The Gatekeeper to accept a duel.",
-                    "The Gatekeeper surrenders instead of dying in a standard duel, so this hunt checks the Orb of Prophecy from the victory loot chest.",
+                    "The Gatekeeper surrenders instead of dying, so this hunt completes when you earn the Duke it out! advancement for passing the trial.",
                 ],
             },
             {
@@ -503,7 +503,7 @@ TREES = [
                 "reward": "eternal_starlight:aethersent_ingot*4 minecraft:experience_bottle*8",
                 "desc": [
                     "Locate a Golem Forge in Eternal Starlight and awaken the immobile Starlight Golem inside.",
-                    "Its shield blocks normal hits until it overheats—dodge its beams and punish during its cooldown window.",
+                    "Its shield blocks normal hits until it overheats—deactivate the nearby Energy Blocks to drop the shield, dodge its beams, and punish during its recharge pause.",
                 ],
             },
             {

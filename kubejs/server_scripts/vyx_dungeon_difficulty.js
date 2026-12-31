@@ -25,9 +25,11 @@ const VYX_DUNGEON_TIERS = {
   5: { hp: 3.60, dmg: 2.15, armorAdd: 12, armorCap: 26 },
 }
 
-// In Tier 4 and 5 dimensions L2Hostility already adds about 2 to 2.8 times the health and 1.6 to 2 times the
-// damage on top, so these mobs get less from this script. Structures in calmer dimensions use the table above.
+// L2Hostility already scales mobs by dimension (about 1.4 to 1.8 times the health in Tier 2 and 3, 2 to 2.8 times
+// in Tier 4 and 5), so these mobs get less from this script. Structures in calmer dimensions use the table above.
 const VYX_DIM_TIERS_HIGH = {
+  2: { hp: 1.15, dmg: 1.08, armorAdd: 3, armorCap: 14 },
+  3: { hp: 1.20, dmg: 1.10, armorAdd: 6, armorCap: 18 },
   4: { hp: 2.00, dmg: 1.45, armorAdd: 9, armorCap: 22 },
   5: { hp: 2.40, dmg: 1.60, armorAdd: 12, armorCap: 26 },
 }
@@ -44,6 +46,7 @@ const VYX_DIM_BASE_TIER = {
   'divinerpg:arcana': 3,
   'deeperdarker:otherside': 4,
   'minecraft:the_end': 4,
+  'neovitae:dungeon': 3,
   'thaumaturge:outer_lands': 4,
   'divinerpg:apalachia': 4,
   'divinerpg:skythern': 4,
@@ -178,6 +181,11 @@ const VYX_STRUCT_TIER_2 = [
   'legendary_monsters:mossy_temple',
   'legendary_monsters:shulker_tower',
   'legendary_monsters:ruined_pyramid',
+  'terralith:mage_tower',
+  'terralith:mage_complex',
+  'terralith:spire',
+  'terralith:underground/frosted_dungeon',
+  'terralith:underground/sunken_tower',
 ]
 
 function vyxMatchPrefix(id, list) {

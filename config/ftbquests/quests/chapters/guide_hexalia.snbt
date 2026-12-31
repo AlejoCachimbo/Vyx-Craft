@@ -217,13 +217,13 @@
 				{
 					type: "item"
 					item: { id: "hexalia:salt", count: 1 }
-					count: 16
+					count: 1
 					id: "656D9CC26FF2B4FA"
 				}
 				{
 					type: "item"
 					item: { id: "hexalia:ritual_brazier", count: 1 }
-					count: 3
+					count: 1
 					id: "6A89E617217FAF8E"
 				}
 			]
@@ -331,7 +331,7 @@
 				{
 					type: "item"
 					item: { id: "hexalia:celestial_crystal", count: 1 }
-					count: 3
+					count: 1
 					id: "1922373EE750BD91"
 				}
 				{
@@ -475,7 +475,7 @@
 				{
 					type: "item"
 					item: { id: "hexalia:spirit_powder", count: 1 }
-					count: 4
+					count: 1
 					id: "626F964B1B01CC42"
 				}
 			]
@@ -545,7 +545,7 @@
 				{
 					type: "item"
 					item: { id: "hexalia:mutavis", count: 1 }
-					count: 4
+					count: 1
 					id: "33E9242B01266601"
 				}
 				{
@@ -703,13 +703,13 @@
 				{
 					type: "item"
 					item: { id: "hexalia:menders_salve", count: 1 }
-					count: 2
+					count: 1
 					id: "6AEAD7B234E13D2C"
 				}
 				{
 					type: "item"
 					item: { id: "hexalia:brineglow_salve", count: 1 }
-					count: 2
+					count: 1
 					id: "119E135DA876BF0F"
 				}
 			]
@@ -779,7 +779,7 @@
 				{
 					type: "item"
 					item: { id: "hexalia:salt_lamp", count: 1 }
-					count: 2
+					count: 1
 					id: "2838C524665834C1"
 				}
 			]
@@ -893,7 +893,7 @@
 				{
 					type: "item"
 					item: { id: "hexalia:rustic_bottle", count: 1 }
-					count: 6
+					count: 1
 					id: "648DD6913CEFA189"
 				}
 				{
@@ -1037,7 +1037,7 @@
 				{
 					type: "item"
 					item: { id: "hexalia:galeberries_cookie", count: 1 }
-					count: 4
+					count: 1
 					id: "17DDB657193BB597"
 				}
 			]
@@ -1069,7 +1069,7 @@
 				{
 					type: "item"
 					item: { id: "hexalia:silk_fiber", count: 1 }
-					count: 8
+					count: 1
 					id: "18F8392AE24FA130"
 				}
 				{
@@ -1139,7 +1139,7 @@
 				{
 					type: "item"
 					item: { id: "hexalia:silk_idol", count: 1 }
-					count: 2
+					count: 1
 					id: "6933DEE275559C02"
 				}
 				{
@@ -1385,7 +1385,7 @@
 				{
 					type: "item"
 					item: { id: "hexalia:herb_jar", count: 1 }
-					count: 2
+					count: 1
 					id: "18A156BA501A4B42"
 				}
 				{

@@ -1031,7 +1031,7 @@
 			size: 1.4d
 			tasks: [ { type: "checkmark", id: "5AD93ABF70D43E0B" } ]
 			rewards: [
-				{ type: "xp", xp: 1000, id: "39C99505488C4D53" }
+				{ type: "xp", xp: 600, id: "39C99505488C4D53" }
 				{
 					type: "item"
 					item: { id: "vyx:paragon_occultist", count: 1 }
@@ -1236,8 +1236,8 @@
 				{ type: "xp", xp: 200, id: "5016CE972C26C8FC" }
 				{
 					type: "item"
-					item: { id: "apotheosis:gem_dust", count: 1 }
-					count: 6
+					item: { id: "evilcraft:hardened_blood_shard", count: 1 }
+					count: 4
 					id: "751F8BB412389551"
 				}
 				{
@@ -1924,7 +1924,7 @@
 				}
 				{
 					type: "item"
-					item: { id: "vampirism:blood_infused_iron_ingot", count: 1 }
+					item: { id: "vampirism:blood_bottle", count: 1 }
 					count: 4
 					id: "7533A1EA81208F05"
 				}
@@ -2500,8 +2500,8 @@
 				{ type: "xp", xp: 145, id: "58B2BB291F3E79AB" }
 				{
 					type: "item"
-					item: { id: "hexalia:rustic_oven", count: 1 }
-					count: 1
+					item: { id: "hexalia:rustic_bottle", count: 1 }
+					count: 4
 					id: "10747748595CD3EA"
 				}
 				{
@@ -2550,7 +2550,7 @@
 				}
 			]
 			hide_dependency_lines: true
-			dependencies: [ "3CB21ED49A48893B", "1341E2A29F967685" ]
+			dependencies: [ "1341E2A29F967685" ]
 		}
 		{
 			id: "38BC7349851EDF08"
@@ -2676,7 +2676,7 @@
 			id: "2C6D98C6662E9D4F"
 			icon: { id: "tombstone:scroll_of_preservation" }
 			x: 58.0d
-			y: -16.5d
+			y: -21.5d
 			shape: "diamond"
 			size: 1.0d
 			tasks: [
@@ -2708,13 +2708,13 @@
 					id: "15F8F41009DC7E66"
 				}
 			]
-			dependencies: [ "4E2FD695D53A602C", "38BC7349851EDF08" ]
+			dependencies: [ "38BC7349851EDF08" ]
 		}
 		{
 			id: "31E4132969CE4A9B"
 			icon: { id: "goety:witch_cauldron" }
 			x: 58.0d
-			y: -9.5d
+			y: -19.0d
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [
@@ -2888,7 +2888,7 @@
 					id: "5417BD9FC0CC3478"
 				}
 			]
-			dependencies: [ "31E4132969CE4A9B" ]
+			dependencies: [ "50F17EA7290ECDBA" ]
 		}
 		{
 			id: "3F9D82B68D9C1A45"
@@ -3337,8 +3337,8 @@
 				{ type: "xp", xp: 140, id: "230EF367EC17ADCB" }
 				{
 					type: "item"
-					item: { id: "irons_spellbooks:arcane_essence", count: 1 }
-					count: 8
+					item: { id: "irons_spellbooks:common_ink", count: 1 }
+					count: 2
 					id: "1D6A2D5F60B0E9F0"
 				}
 				{
@@ -3679,8 +3679,8 @@
 				{ type: "xp", xp: 185, id: "7E1D80BF354E4DCD" }
 				{
 					type: "item"
-					item: { id: "evilcraft:dark_blood_brick", count: 1 }
-					count: 16
+					item: { id: "evilcraft:dark_gem", count: 1 }
+					count: 4
 					id: "39046EA1528DF823"
 				}
 				{
@@ -3729,8 +3729,8 @@
 				}
 				{
 					type: "item"
-					item: { id: "goety:ectoplasm", count: 1 }
-					count: 6
+					item: { id: "malum:hex_ash", count: 1 }
+					count: 4
 					id: "5EF8F023A10D8EBD"
 				}
 			]

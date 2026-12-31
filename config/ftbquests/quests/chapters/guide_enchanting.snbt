@@ -113,13 +113,13 @@
 				{
 					type: "item"
 					item: { id: "apothic_enchanting:hellshelf", count: 1 }
-					count: 2
+					count: 1
 					id: "450A24728998FC14"
 				}
 				{
 					type: "item"
 					item: { id: "apothic_enchanting:seashelf", count: 1 }
-					count: 2
+					count: 1
 					id: "61F9F8D8E2954F72"
 				}
 			]
@@ -145,7 +145,7 @@
 				{
 					type: "item"
 					item: { id: "apothic_enchanting:infused_hellshelf", count: 1 }
-					count: 2
+					count: 1
 					id: "6D0F742C31007278"
 				}
 				{
@@ -177,7 +177,7 @@
 				{
 					type: "item"
 					item: { id: "apothic_enchanting:infused_seashelf", count: 1 }
-					count: 2
+					count: 1
 					id: "2DDD4D6121CE4BC4"
 				}
 				{
@@ -285,7 +285,7 @@
 				{
 					type: "item"
 					item: { id: "apothic_enchanting:dormant_deepshelf", count: 1 }
-					count: 2
+					count: 1
 					id: "4AF42EAB5D2D9B55"
 				}
 				{
@@ -317,7 +317,7 @@
 				{
 					type: "item"
 					item: { id: "apothic_enchanting:deepshelf", count: 1 }
-					count: 2
+					count: 1
 					id: "15BBAC135DA795D9"
 				}
 				{
@@ -425,7 +425,7 @@
 				{
 					type: "item"
 					item: { id: "apothic_enchanting:endshelf", count: 1 }
-					count: 2
+					count: 1
 					id: "517245D2DA762E36"
 				}
 				{
@@ -571,7 +571,7 @@
 				{
 					type: "item"
 					item: { id: "minecraft:amethyst_cluster", count: 1 }
-					count: 4
+					count: 1
 					id: "729938A38A35273F"
 				}
 			]
@@ -915,7 +915,7 @@
 				{
 					type: "item"
 					item: { id: "apothic_enchanting:improved_scrap_tome", count: 1 }
-					count: 2
+					count: 1
 					id: "16D11DCE1F08A49A"
 				}
 				{
@@ -947,7 +947,7 @@
 				{
 					type: "item"
 					item: { id: "apothic_enchanting:extraction_tome", count: 1 }
-					count: 2
+					count: 1
 					id: "64A9D3725A6E3F16"
 				}
 				{
@@ -979,7 +979,7 @@
 				{
 					type: "item"
 					item: { id: "apothic_enchanting:prismatic_web", count: 1 }
-					count: 2
+					count: 1
 					id: "4A499AE86EE5A5E6"
 				}
 				{
@@ -1055,7 +1055,7 @@
 				{
 					type: "item"
 					item: { id: "evilcraft:blook", count: 1 }
-					count: 4
+					count: 1
 					id: "691D93BECD4B59B2"
 				}
 				{

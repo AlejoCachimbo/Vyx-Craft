@@ -97,6 +97,7 @@ global.VYX_BOSSES = {
   'cataclysm:coralssus': { tier: 2, mini: true, color: 'PINK' },
   'cataclysm:clawdian': { tier: 2, mini: true, color: 'BLUE' },
   'cataclysm:aptrgangr': { tier: 2, mini: true, color: 'BLUE' },
+  'hybrid_aquatic:karkinos': { tier: 2, mini: true, color: 'BLUE' },
   'thaumaturge:taintacle_giant': { tier: 2, mini: true, color: 'PURPLE' },
   'thaumaturge:cultist_portal_greater': { tier: 2, color: 'RED', hp: 1.0 },
   'goety:heresiarch': { tier: 2, mini: true, native: true },
@@ -136,6 +137,7 @@ global.VYX_BOSSES = {
   'divinerpg:termasect': { tier: 3, native: true, hp: 1.05, dmg: 1.15 },
   'divinerpg:parasecta': { tier: 3, native: true, hp: 1.10, dmg: 1.10 },
   'divinerpg:dramix': { tier: 3, native: true, hp: 0.95, dmg: 0.90 },
+  'hybrid_aquatic:shell_beast': { tier: 3, mini: true, color: 'RED' },
   'cataclysm:the_prowler': { tier: 3, mini: true, color: 'RED' },
   'cataclysm:ender_golem': { tier: 3, mini: true, color: 'PURPLE' },
   'goety:wither_necromancer': { tier: 3, mini: true, native: true },
@@ -259,5 +261,5 @@ try {
     }
   })
 } catch (e) {
-  console.error('[Vyx BossRegistry] FinalizeSpawnEvent hook unavailable: ' + e)
+  console.warn('[Vyx BossRegistry] FinalizeSpawnEvent hook unavailable: ' + e)
 }

@@ -82,7 +82,7 @@
 			size: 1.35d
 			tasks: [ { type: "checkmark", id: "1D6FAE864B839741" } ]
 			rewards: [
-				{ type: "xp", xp: 40, id: "1BF95FFDBB6ADE43" }
+				{ type: "xp", xp: 60, id: "1BF95FFDBB6ADE43" }
 				{
 					type: "item"
 					item: { id: "apotheosis:gem_dust", count: 1 }
@@ -129,14 +129,14 @@
 				{ type: "xp", xp: 185, id: "6F272ED66A829486" }
 				{
 					type: "item"
-					item: { id: "apotheosis:sigil_of_socketing", count: 1 }
-					count: 2
+					item: { id: "apotheosis:gem_dust", count: 1 }
+					count: 8
 					id: "50C338DD261A9A2A"
 				}
 				{
 					type: "item"
-					item: { id: "divinerpg:rupee_ingot", count: 1 }
-					count: 2
+					item: { id: "apothic_enchanting:deepshelf", count: 1 }
+					count: 4
 					id: "23E3D77460F886C4"
 				}
 			]

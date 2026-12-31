@@ -68,7 +68,7 @@ TREES = [{'slug': 'powah',
               'reward': 'powah:capacitor_basic*4 minecraft:lava_bucket',
               'desc': ['Upgrade your starter generator into the Basic tier using Basic Capacitors and '
                        'Dielectric Casings. A Basic Thermo Generator outputs 90 FE/t continuously when '
-                       'placed over lava or magma with water piped in, while Basic Furnators hit 160 FE/t.',
+                       'placed over lava with water piped in, while Basic Furnators hit 160 FE/t.',
                        'Pair a Basic Thermo Generator with an infinite water sink to run your Energizing '
                        'Rods, AE2 storage network, and early Oritech Pulverizer completely hands-free.'],
               'legacy': 'guide_powah_oritech_power:pow_basic'},
@@ -88,7 +88,7 @@ TREES = [{'slug': 'powah',
                        'to 420 FE/t, Thermo Generators to 280 FE/t, and Reactors to 1,600 FE/t.',
                        'Energized Steel also serves as a Tech Tier 1 component in Vyx-Craft and powers '
                        'cross-mod shortcuts like the 2x Oritech Machine Core 2 and 3x Occultism Spirit '
-                       'Capacitor recipes.'],
+                       'Attuned Gem recipes.'],
               'legacy': 'guide_powah_oritech_power:pow_hardened'},
              {'id': 'pow_blazing',
               'title': 'Blazing Crystals',
@@ -168,7 +168,7 @@ TREES = [{'slug': 'powah',
               'icon': 'powah:reactor_spirited',
               'xp': 290,
               'reward': 'powah:capacitor_spirited*2 powah:energizing_rod_spirited*1',
-              'desc': ['Energize emerald blocks in your Energizing Orb to forge Spirited Crystals, then '
+              'desc': ['Energize an Emerald in your Energizing Orb to forge a Spirited Crystal, then '
                        'upgrade your reactor array to Spirited tier. At 1.50x scaling, a Spirited Reactor '
                        'unleashes 48,000 FE/t with a 75,000,000 FE buffer and 300,000 FE/t transfer.',
                        'Keep Dry Ice stocked in the solid coolant slot and feed redstone and coal via '
@@ -189,7 +189,7 @@ TREES = [{'slug': 'powah',
                        'Energizing Rods to Spirited or Nitro first so the 20M FE infusion finishes in '
                        'seconds.',
                        "Nitro tier marks Vyx-Craft's Enderscape endgame power ceiling (1.85x curve) and "
-                       'counts as a Tier 3 Tech component for interdimensional and orbital crafting.'],
+                       'counts as a Tier 4 Tech component for interdimensional and orbital crafting.'],
               'legacy': 'guide_powah_oritech_power:pow_nitro_crystal'},
              {'id': 'pow_reactor_nitro',
               'title': 'Nitro Reactor Mastery',
@@ -237,8 +237,8 @@ TREES = [{'slug': 'powah',
               'reward': 'powah:energy_hopper_hardened*1 powah:steel_energized*4',
               'desc': ['Place Hardened Energy Cells between your generators and hungry machines so '
                        'burst-draw devices like Energizing Rods and Laser Arms always have a deep reserve.',
-                       'Craft a matching Battery and shift-right-click it in hand to toggle auto-charging '
-                       'for powered drills, jetpacks, and tools in your inventory.'],
+                       'Craft a matching Battery to carry FE for powered drills, jetpacks, and tools in '
+                       'your inventory.'],
               'legacy': 'guide_powah_oritech_power:pow_energy_cell'},
              {'id': 'pow_binding_card',
               'title': 'Binding & Dimensional Cards',
@@ -252,9 +252,9 @@ TREES = [{'slug': 'powah',
               'reward': 'powah:aerial_pearl*2 minecraft:ender_pearl*4',
               'desc': ['Craft a Blank Card into a Binding Card, then right-click while holding it to bind '
                        'the card to your player UUID.',
-                       'Once you obtain an Ender Core from the Twilight Forest, upgrade your Binding Card '
-                       'into a Dimensional Binding Card (enabled in Vyx-Craft) so wireless charging '
-                       'reaches you across the Nether, Aether, Undergarden, End, and planets.'],
+                       'Use a bound Binding Card on an Enderman or Endermite to turn it into a '
+                       'Dimensional Binding Card, so wireless charging reaches you across the '
+                       'Nether, Aether, Undergarden, End, and planets.'],
               'legacy': 'guide_powah_oritech_power:pow_binding_card'},
              {'id': 'pow_player_tx',
               'title': 'Player Transmitter',
@@ -265,7 +265,7 @@ TREES = [{'slug': 'powah',
               'deps': ['pow_binding_card'],
               'item': 'powah:player_transmitter_hardened',
               'xp': 115,
-              'reward': 'powah:binding_card_dim*1',
+              'reward': 'powah:binding_card*1',
               'desc': ['Craft an Aerial Pearl and right-click a live Zombie or Husk with it to create a '
                        'Player Aerial Pearl, then assemble a Hardened Player Transmitter.',
                        'Power the transmitter and insert your bound Binding Card. Your Exo-Suit, Jetpack, '
@@ -281,12 +281,12 @@ TREES = [{'slug': 'powah',
               'deps': ['pow_blazing', 'pow_player_tx'],
               'item': 'powah:ender_core',
               'xp': 165,
-              'reward': 'powah:ender_core*2 minecraft:ender_eye*4',
+              'reward': 'powah:ender_core minecraft:ender_eye*4',
               'desc': ['In Vyx-Craft, the Powah! Ender Core is gated behind Twilight Forest Carminite, '
                        'Dielectric Casings, an Eye of Ender, and Tier 2 boss trophies.',
                        'Boss remembrance shortcut: a Twilight Hydra Trophy combined with a Blaze Rod and '
                        'Eye of Ender yields four Ender Cores at once! Ender Cores also unlock Ender Cells, '
-                       'Dimensional Binding Cards, Warp Stones, and Tesseracts.'],
+                       'Warp Stones, and Tesseracts.'],
               'legacy': 'guide_powah_oritech_power:pow_ender_core'},
              {'id': 'pow_ender_cell',
               'title': 'Ender Cell Cloud Grid',
@@ -345,7 +345,7 @@ TREES = [{'slug': 'powah',
               'reward': 'powah:uraninite*8 powah:dielectric_casing*2',
               'xp': 45,
               'shape': 'square',
-              'desc': ['Mine Uraninite Ore (Poor, Normal, or Dense veins underground) and smelt Raw '
+              'desc': ['Mine Uraninite Ore (Poor, Regular, or Dense veins underground) and smelt Raw '
                        'Uraninite into Uraninite. You can also energize Uranium ingots in an Energizing '
                        'Orb.',
                        'Uraninite is the primary fuel for every Powah! Reactor tier, from Starter all the '
@@ -390,7 +390,7 @@ TREES = [{'slug': 'powah',
               'deps': ['pow_reactor_blazing'],
               'item': 'powah:dry_ice*4',
               'icon': 'powah:dry_ice',
-              'reward': 'powah:dry_ice*8 minecraft:blue_ice*4',
+              'reward': 'powah:dry_ice*4 minecraft:blue_ice*4',
               'xp': 75,
               'shape': 'diamond',
               'desc': ['Energize two Blue Ice in an Energizing Orb (10,000 FE) to produce Dry Ice. Feed '
@@ -588,8 +588,8 @@ TREES = [{'slug': 'powah',
               'reward': 'oritech:fluxite*4 oritech:energite_ingot*4',
               'desc': ['The Atomic Forge does not accept standard cables—it runs on raw high-energy pulses '
                        'fired from Enderic Laser Arms pointed at its top receiver.',
-                       'Feed three inputs into the Atomic Forge to synthesize Energite, Super AI Chips, '
-                       'Overcharged Crystals, and Prometheum Ingots. Need extra Fluxite fast? Combine a '
+                       'Feed three inputs into the Atomic Forge to synthesize Super AI Chips, Heisenberg '
+                       'Compensators, and Prometheum Ingots. Need extra Fluxite fast? Combine a '
                        'Fire Dragon Heart with any Tech Tier 2 part for three Fluxite via remembrance '
                        'crafting.'],
               'legacy': 'guide_powah_oritech_power:ori_atomic_forge'},
@@ -624,8 +624,8 @@ TREES = [{'slug': 'powah',
                        'monitored by Sensors, with the Accelerator Controller launching particles around '
                        'the track. Wider rings allow much higher collision speeds before particles '
                        'destabilize.',
-                       'Collide target items at required velocities to forge Plutonium Pellets, Strange '
-                       'Matter, and Heisenberg Compensators. Supply massive Powah! Niotic or Spirited '
+                       'Collide target items at required velocities to forge Overcharged Crystals and '
+                       'Plutonium Dust. Supply massive Powah! Niotic or Spirited '
                        'power so the motors never brown out mid-run.'],
               'legacy': 'guide_powah_oritech_power:ori_accelerator'},
              {'id': 'ori_reactor',
@@ -658,7 +658,7 @@ TREES = [{'slug': 'powah',
               'deps': ['ori_pulverizer'],
               'item': 'oritech:machine_extender',
               'xp': 50,
-              'reward': 'oritech:machine_extender*2 oritech:machine_plating_block*8',
+              'reward': 'oritech:machine_extender oritech:machine_plating_block*8',
               'desc': ['Every Oritech machine exposes designated addon ports highlighted when you hold an '
                        'addon or Machine Extender. Place Machine Extenders on those ports to chain '
                        'additional upgrade slots around tight factory corners.',
@@ -710,8 +710,7 @@ TREES = [{'slug': 'powah',
               'xp': 135,
               'reward': 'oritech:target_designator*1 oritech:enderic_lens*2',
               'desc': ['Build an Enderic Laser Arm and aim it with a Target Designator. Firing a powered '
-                       'laser at Amethyst Clusters or Budding Amethyst transforms them into Overcharged '
-                       'Crystals and harvests Fluxite automatically.',
+                       'laser at an Amethyst Cluster harvests Fluxite automatically.',
                        'You will also point Enderic Lasers at your Atomic Forge to fuel high-tier '
                        'synthesis, and you can deploy a Deep Drill atop bedrock resource nodes for '
                        'infinite passive ore extraction.'],
@@ -777,7 +776,7 @@ TREES = [{'slug': 'powah',
               'item': 'oritech:machine_ultimate_addon oritech:superconductor*4',
               'icon': 'oritech:machine_ultimate_addon',
               'xp': 310,
-              'reward': 'oritech:superconductor*8 oritech:fluxite*4',
+              'reward': 'oritech:superconductor*4 oritech:fluxite*4',
               'desc': ['Craft the Machine Ultimate Addon to combine huge speed, efficiency, and capacity '
                        'bonuses into a single addon slot on your Core 6 factories.',
                        'Upgrade heavy power trunks to Superconductors so massive reactor outputs flow into '
@@ -796,8 +795,8 @@ TREES = [{'slug': 'powah',
               'desc': ['Forge the Oritech Jetpack for agile vertical flight around multiblock towers, '
                        'nether fortresses, and sky islands. Charge it in an Oritech Charger Block or '
                        'automatically via a Powah! Player Transmitter.',
-                       'Pair it with the rewarded Hand Drill—an unbreakable FE-powered mining tool that '
-                       'chews through stone and ores as long as your battery stays topped up.'],
+                       'Pair it with the rewarded Hand Drill, an FE-powered mining tool with 1,000 '
+                       'durability that chews through stone and ores while your battery stays topped up.'],
               'legacy': 'guide_powah_oritech_power:ori_jetpack'},
              {'id': 'ori_exo_head_feet',
               'title': 'Exo Helmet & Exo Boots',
@@ -851,7 +850,7 @@ TREES = [{'slug': 'powah',
               'legacy': 'guide_powah_oritech_power:ori_exo_jetpack'},
              {'id': 'ori_chainsaw',
               'title': 'Powered Chainsaw',
-              'subtitle': 'Oritech Weapons • Tier 3 Perilous Cleaver',
+              'subtitle': 'Oritech Weapons • Electric Cleaver',
               'x': 22.5,
               'y': 5.0,
               'shape': 'square',
@@ -859,10 +858,9 @@ TREES = [{'slug': 'powah',
               'item': 'oritech:chainsaw',
               'xp': 235,
               'reward': 'oritech:energite_ingot*4 minecraft:experience_bottle*16',
-              'desc': ['Craft the Oritech Chainsaw—an electric heavy blade that fells entire trees and '
-                       "tears through armored foes. In Vyx-Craft's combat balance, Oritech Chainsaw, "
-                       'Electric Mace, and Promethium weapons sit in Tier 3 Perilous scaling (1.50x up to '
-                       '23 DMG, high enchantability).',
+              'desc': ['Craft the Oritech Chainsaw, an electric heavy blade that fells entire trees and '
+                       'tears through armored foes. In live gear stats it deals 12 damage with 22 '
+                       'enchantability.',
                        'Keep it wirelessly topped up with a Player Transmitter or carry a charged Powah! '
                        'Battery so the blade never stalls mid-boss.'],
               'legacy': 'guide_powah_oritech_power:ori_chainsaw'},
@@ -877,8 +875,7 @@ TREES = [{'slug': 'powah',
               'xp': 265,
               'reward': 'oritech:portable_laser*1 oritech:fluxite*2',
               'desc': ['Forge the Electric Mace to pair Exo Jetpack dives with devastating electrified '
-                       "smash attacks. Like the Chainsaw, it benefits from Vyx-Craft's Tier 3 Perilous "
-                       'weapon tuning and full Apothic enchanting compatibility.',
+                       'smash attacks. In live gear stats it deals 24 damage with 15 enchantability.',
                        'You also receive a Portable Laser reward—an energetic ranged beam tool great for '
                        'clearing tough blocks or picking off flyers from afar.'],
               'legacy': 'guide_powah_oritech_power:ori_electric_mace'},
@@ -893,9 +890,9 @@ TREES = [{'slug': 'powah',
               'icon': 'oritech:promethium_pickaxe',
               'xp': 350,
               'reward': 'oritech:prometheum_ingot*2 minecraft:nether_star*1',
-              'desc': ['Smelt Atomic Forge Prometheum Ingots into the pinnacle Promethium Pickaxe and '
-                       'Promethium Axe. These unbreakable, high-speed endgame tools handle heavy area '
-                       'excavation and Tier 3 Perilous combat with ease.',
+              'desc': ['Craft a Promethium Pickaxe or Axe from three Prometheum Ingots and two Destroyer '
+                       'Blocks. Live gear stats give them 10,000 durability and 28 enchantability for '
+                       'heavy excavation.',
                        'Enchant them at an Apothic setup to unlock massive efficiency, fortune, and '
                        'looting bonuses for your final Enderscape and space expeditions.'],
               'legacy': 'guide_powah_oritech_power:ori_promethium_tools'}]},
@@ -931,9 +928,9 @@ TREES = [{'slug': 'powah',
               'reward': 'minecraft:glass_pane*16 minecraft:iron_ingot*8',
               'desc': ['Hold a Blank Data Model and right-click a target mob—such as a Blaze, Enderman, '
                        'Creeper, or Wither Skeleton—to imprint that species onto the model.',
-                       'Place the imprinted Data Model inside your Deep Learner and defeat at least six of '
-                       'that mob in combat to raise it from Faulty to Basic tier so it can run inside a '
-                       'Simulation Chamber.']},
+                       'Place the imprinted Data Model inside your Deep Learner and defeat that mob '
+                       'in combat while carrying the model to raise it from Faulty to Basic tier so '
+                       'it can run inside a Simulation Chamber.']},
              {'id': 'hnn_matrix',
               'title': 'Prediction Matrix',
               'subtitle': 'Realm Gate • Undergarden Cloggrum',
@@ -944,7 +941,7 @@ TREES = [{'slug': 'powah',
               'item': 'hostilenetworks:prediction_matrix*4',
               'icon': 'hostilenetworks:prediction_matrix',
               'xp': 120,
-              'reward': 'hostilenetworks:prediction_matrix*16',
+              'reward': 'hostilenetworks:prediction_matrix*4',
               'desc': ['In Vyx-Craft, HNN Prediction Matrices are gated behind Undergarden Cloggrum '
                        'Ingots, Tech Tier 2 components, a Tier 2 catalyst, and glass panes (crafting four '
                        'per batch).',
@@ -996,7 +993,8 @@ TREES = [{'slug': 'powah',
               'reward': 'hostilenetworks:data_center*1 minecraft:experience_bottle*24',
               'desc': ['Collect Generalized Overworld, Nether, and End Predictions produced alongside '
                        'every simulation run (Twilight models also produce Twilight Predictions). '
-                       'Right-click them for instant XP or craft them into rare realm materials in EMI.',
+                       'Craft them up the living matter chain in EMI (four Overworld Predictions plus '
+                       'Netherrack makes a Nether Prediction).',
                        'Pipe surplus generalized predictions into an AE2 storage cell or autocrafter so '
                        'your Simulation Chambers never back up and halt production.']},
              {'id': 'emf_capture',
@@ -1061,8 +1059,8 @@ TREES = [{'slug': 'powah',
               'desc': ['Craft Pipez Item, Fluid, and Energy Pipes—or combine them into Universal Pipes—to '
                        'wire up mob farms, HNN chambers, and reactor coolants cleanly. Shift-right-click a '
                        'pipe end with the Pipez Wrench to toggle extraction mode.',
-                       'Team shortcut: check EMI for the Warehouse Sorters project, which crafts eight '
-                       'Item Pipes from iron plates, brass plates, an AE2 Logic Processor, and glass.']},
+                       'Team shortcut: check EMI for the Warehouse Sorters project, which crafts sixteen '
+                       'Item Pipes from an iron plate, a brass plate, an AE2 Logic Processor, and glass.']},
              {'id': 'pipez_upgrades',
               'title': 'Pipez Upgrades & Smart Filters',
               'subtitle': 'Pipez • High-Speed Routing & Whitelists',
@@ -1111,7 +1109,7 @@ TREES = [{'slug': 'powah',
                        'any distance or dimension on private named channels. In Vyx-Craft, it is gated '
                        'behind Enderscape Nebulite, Powah! Ender Cores, Tech Tier 3, and a Tier 3 '
                        'catalyst.',
-                       'Synergy shortcut: adding an AE2 Engineering Processor into the center slot crafts '
+                       'Synergy shortcut: adding an AE2 Engineering Processor to the recipe crafts '
                        'two Tesseracts per batch so you immediately have a matched sending and receiving '
                        'pair!']},
              {'id': 'air_parts',
@@ -1124,12 +1122,12 @@ TREES = [{'slug': 'powah',
               'item': 'immersive_aircraft:hull immersive_aircraft:sail immersive_aircraft:propeller',
               'icon': 'immersive_aircraft:propeller',
               'xp': 35,
-              'reward': 'immersive_aircraft:hull*2 immersive_aircraft:sail*2',
+              'reward': 'immersive_aircraft:hull immersive_aircraft:sail',
               'desc': ['Shape logs and iron into Aircraft Hulls, stitch wool and string into Sails, and '
                        'forge Propellers to start your fleet. Every aircraft in Immersive Aircraft and Man '
                        'of Many Planes is built from these modular components.',
                        'Joint project tip: check EMI for the Airmail recipe, which turns a Create '
-                       "Propeller, Farmer's Delight Canvas, and brass plate into two Aircraft "
+                       "Propeller, Farmer's Delight Canvas, and brass plate into three Aircraft "
                        'Propellers.']},
              {'id': 'air_engine',
               'title': 'Boiler & Steam Engine',
@@ -1158,7 +1156,7 @@ TREES = [{'slug': 'powah',
               'item': 'immersive_aircraft:airship',
               'xp': 75,
               'reward': 'immersive_aircraft:gyroscope*1 minecraft:coal*24',
-              'desc': ['Combine Sails, Hulls, a Propeller, and an Engine to launch your first Airship. '
+              'desc': ['Combine Sails, Hulls, and an Engine to launch your first Airship. '
                        'Airships hover effortlessly, climb straight up, and let you scout structures or '
                        'cross oceans without risking a fatal stall.',
                        'Keep a Spyglass and Waystone warp supplies packed when charting new frontiers—you '
@@ -1436,7 +1434,7 @@ TREES = [{'slug': 'powah',
               'item': 'computercraft:wired_modem computercraft:cable*8',
               'icon': 'computercraft:wired_modem',
               'xp': 95,
-              'reward': 'computercraft:wired_modem_full*2 computercraft:cable*16',
+              'reward': 'computercraft:wired_modem_full*2 computercraft:cable*8',
               'desc': ['Attach Wired Modems to computers, chests, monitors, and power blocks, then link '
                        'them with Networking Cables. Right-click each Wired Modem until its ring glows red '
                        'to register that peripheral on the network.',
@@ -1516,7 +1514,7 @@ TREES = [{'slug': 'powah',
               'item': 'computercraft:disk_drive computercraft:disk',
               'icon': 'computercraft:disk_drive',
               'xp': 95,
-              'reward': 'computercraft:disk*3 computercraft:printer*1',
+              'reward': 'computercraft:disk computercraft:printer*1',
               'desc': ['Set a Disk Drive beside any Computer or Turtle and insert a Floppy Disk to mount '
                        '`/disk` for portable storage. Copy scripts with `cp startup.lua /disk/startup.lua` '
                        'so your best programs are never lost.',
@@ -1533,7 +1531,7 @@ TREES = [{'slug': 'powah',
               'item': 'computercraft:redstone_relay computercraft:speaker',
               'icon': 'computercraft:speaker',
               'xp': 130,
-              'reward': 'computercraft:redstone_relay*2 minecraft:redstone_block*2',
+              'reward': 'computercraft:redstone_relay minecraft:redstone_block*2',
               'desc': ['Wire Redstone Relays onto your Wired Modem network to toggle distant Oritech '
                        'Reactor cutoff ports, HNN chambers, or mob farms cleanly from one central Lua '
                        'script.',

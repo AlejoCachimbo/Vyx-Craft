@@ -2,12 +2,15 @@
 """Build the shared FTB Quests 2101 book, its English text, and the matching crafting projects."""
 import hashlib
 import json
+import os
 import re
 import runpy
 from pathlib import Path
 import sys
 
 sys.dont_write_bytecode = True
+# Sibling imports must work under `python3 -I`, which drops the script directory from sys.path.
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 from quest_paths import PATHS
 from hunt_notes import HUNTS as BOUNTIES, KILL_ICONS, OPTIONAL_TIERS, STORY_TIERS
 from paths.registry import (
@@ -15,6 +18,7 @@ from paths.registry import (
     HYBRIDS,
     KEYSTONES,
     MAIN_BUFFS,
+    SPEC_BUFFS,
     MAIN_PATHS,
     RETIRED_CREST_SLUGS,
     RETIRED_MAIN_SLUGS,
@@ -72,6 +76,13 @@ def merge_branches(tree):
     """
     main_slug = tree["slug"].removeprefix("main_")
     quests = list(tree["quests"])
+    if main_slug in MAIN_BUFFS:
+        bonus, trait, up_bonus, up_trait = MAIN_BUFFS[main_slug][:4]
+        quests[0] = dict(quests[0], desc=[
+            *quests[0]["desc"],
+            f"Slot 1 buff from the path Emblem: {bonus}. Trait: {trait}",
+            f"The Paragon raises it to {up_bonus}. Trait: {up_trait}",
+        ])
     links = list(tree.get("links", []))
     same_page = {"path_" + spec for spec, *_ in tree["branches"]} | {tree["slug"]}
     seen_mod_targets = {h["to"] for h in links}
@@ -87,6 +98,11 @@ def merge_branches(tree):
             deps = [slug + "/" + dep for dep in q["deps"]] or [anchor]
             is_gw = q["id"] == gw_id
             subtitle = q["subtitle"]
+            desc = q["desc"]
+            if i == 0:
+                # Say what the Specialization pays before the player commits to it.
+                bonus, trait, _ = SPEC_BUFFS[spec]
+                desc = [*desc, f"Slot 2 buff from this Emblem: {bonus}. Trait: {trait}"]
             if is_gw and "gateway" not in subtitle.lower():
                 subtitle = f"{subtitle} • Gateway"
             shape = "hexagon" if is_gw else q.get("shape", "circle")
@@ -94,6 +110,7 @@ def merge_branches(tree):
             quests.append(dict(
                 q,
                 id=slug + "/" + q["id"],
+                desc=desc,
                 deps=deps,
                 title=q["title"] if i else f"{branch['title']} • {q['title']}",
                 subtitle=subtitle,
@@ -151,6 +168,16 @@ def cross_links():
             if not hop["to"].startswith(("path_", "main_", "hybrid_")):
                 if hop["to"] in extra:
                     extra[hop["to"]].append(page["slug"])
+    # Pages the Living World page links to get a way back (its own links live in a tree file).
+    for target, source in {
+        "kitchen": "living_world",
+        "hexerei": "living_world",
+        "minecolonies_frontier": "living_world",
+        "realms_t2": "living_world",
+        "combat_mastery": "living_world",
+    }.items():
+        if target in extra and source in extra:
+            extra[target].append(source)
     out = {}
     for slug, targets in extra.items():
         page = pages[slug]
@@ -177,8 +204,8 @@ RETIRED_GUIDES = (
     "guide_thaumaturge_arcanus",
 )
 
-ROOT = Path(__file__).resolve().parents[1]
-BOOK = ROOT / "config/ftbquests/quests"
+ROOT = Path(os.environ.get("VYX_ROOT", Path(__file__).resolve().parents[1]))
+BOOK = Path(os.environ.get("VYX_QUEST_BOOK", ROOT / "config/ftbquests/quests"))
 CAMPAIGN = "00_main_campaign"
 HUNTS = "00_boss_bounties"
 HOME = "00_welcome"
@@ -186,10 +213,10 @@ HOME = "00_welcome"
 # Each of these shapeless recipes is always available. Only its bonus requires both paths.
 # Adjacent paths, milestone, title, output, count, ingredients, practical use.
 PROJECTS = [
-    (1, 12, 2, "Warehouse sorters", "pipez:item_pipe", 8,
+    (1, 12, 2, "Warehouse sorters", "pipez:item_pipe", 16,
      "#c:plates/iron #c:plates/brass ae2:logic_processor minecraft:glass",
      "Use the pipes to send factory output to a buffer chest by the warehouse."),
-    (12, 8, 1, "Airmail", "immersive_aircraft:propeller", 2,
+    (12, 8, 1, "Airmail", "immersive_aircraft:propeller", 3,
      "create:propeller farmersdelight:canvas #c:plates/brass",
      "Fit out two aircraft for the supply route between the colony and the airfield."),
     (2, 5, 1, "Crystal electronics", "create:electron_tube", 3,
@@ -282,7 +309,7 @@ def build():
         icon="minecraft:compass", shape="square")
     add("backpack", "Your Sovereign Pack", "Getting started • Starter backpack & loot",
         "Every player starts with an indestructible 120-slot Sovereign Pack (4x stacks, crafting grid, sleeping bag). Press B to open it.|"
-        "Inside are your questbook, an Eccentric Tome holding all 26 mod guidebooks, compasses, Waystones, a Create wrench, goggles, and starter tools. Lootr chests give each player their own separate loot.",
+        "Inside are your questbook, an Eccentric Tome holding all 27 mod guidebooks, compasses, Waystones, a Create wrench, goggles, and starter tools. Lootr chests give each player their own separate loot.",
         0, -5, "welcome", {"type": "checkmark"}, 20, "bread*4 torch*8", section=HOME,
         icon="sophisticatedbackpacks:netherite_backpack", shape="square")
     add("team_play", "Play as a team", "Getting started • Parties, claims & sleep",
@@ -323,7 +350,7 @@ def build():
     add("colony_warehouse", "Warehouse & Logistics", "Optional Baseline • Supply your Path",
         "Construct a Warehouse and Courier's Hut to automate town inventory, then tie it into Create trains, AE2 networks, or Crossroads Joint Projects.|"
         "Follow the link to the left for the full MineColonies guide.",
-        -7.5, 7.5, "colony_builder", "minecolonies:blockhutwarehouse", 110, "minecolonies:ancienttome*2 pipez:item_pipe*8", section=HOME,
+        -7.5, 7.5, "colony_builder", "minecolonies:blockhutwarehouse", 110, "minecraft:emerald*6 pipez:item_pipe*8", section=HOME,
         icon="minecolonies:blockhutwarehouse", shape="square")
 
     def visit(key, title, detail, dimension, icon, x, y, deps, xp, gift):
@@ -349,7 +376,7 @@ def build():
     add("routes", "Choose your next realm", "Campaign • Any one of the three first realms",
         "For the Undergarden or Eternal Starlight, combine four T2 realm materials, a T2 trophy and a T2 catalyst with the ingredients shown in EMI.|"
         "For the Otherside, take a Heart of the Deep to the Ancient City portal. A Warden can drop one. The backup recipe uses T3 materials.|"
-        "You can also go straight to the End. Collect 12 different End Remastered Eyes. Eight have extra crafting recipes, so look for the others in structures or on hunts.",
+        "You can also go straight to the End. Collect 12 different End Remastered Eyes. Ten eye types have crafting recipes here, so look for the others in structures or on hunts.",
         10, 0, "t1_tf_dim t2_nether t2_aether", {"type": "checkmark"}, 10, "torch*12",
         icon="endrem:magical_eye", minimum=1, shape="hexagon", size=1.4)
     add("t3_ug_cat", "Undergarden Catalyst", "Campaign • Deep mines",
@@ -370,7 +397,7 @@ def build():
     visit("t4_end", "The End", "Fill the portal with any 12 distinct End Remastered Eyes. Collect dragon breath and Enderscape Nebulite.",
           "minecraft:the_end", "enderscape:nebulite", 16, 1, "routes", 220, "ender_pearl*6")
     add("t5_rocket_station", "Rocket Station", "Campaign • End or Otherside",
-        "Needs a T4 trophy, two T4 realm materials, a T4 catalyst, steel, a crafting table, an Astral Sorcery Starmetal Ingot (there is a boss-route recipe if you skip Astral), and a Resonating Gem or Nether Star. Press R in EMI for the exact recipe.|"
+        "Needs a T4 trophy, two T4 realm materials, a T4 catalyst, steel, a crafting table, an Astral Sorcery Starmetal Ingot (skip Astral Sorcery? a second recipe makes four from a T4 catalyst, iron and an amethyst shard), and a Resonating Gem or Nether Star. Press R in EMI for the exact recipe.|"
         "This campaign counts the Stellaris Moon and Mars. Ad Astra has its own page as an optional second way to space. Prepare oxygen and a safe return before launching.",
         19, 0, "t4_end t4_otherside", "stellaris:rocket_station", 260, "iron_block*2", minimum=1, shape="hexagon")
     visit("t5_moon", "Moon landing", "Collect Desh. Your first space metals open Wyvern crafting. Continue to Mars or turn back to build a fusion workshop.",
@@ -378,7 +405,7 @@ def build():
     visit("t5_mars", "The red frontier", "Expand your mining network beyond the Moon. Keep Desh for Godforged Pearls.",
           "stellaris:mars", "stellaris:corronium_ingot", 25, -2, "t5_moon", 350, "gold_block*2")
     add("t5_draconic", "Awaken the forge", "Campaign • Fusion",
-        "Use space metals and a T4 trophy for the Wyvern Core. Add a second trophy and T4 realm materials to make the Fusion Crafting Core.",
+        "Make a Wyvern Core from four T5 realm materials, a T4 trophy, a T4 catalyst, two Draconium Cores and a Nether Star. Then craft the Fusion Crafting Core from four Draconium Ingots, two T4 realm materials, a T4 trophy, a T4 catalyst and the Wyvern Core.",
         25, 2, "t5_moon", "draconicevolution:crafting_core", 400, "experience_bottle*24", shape="hexagon")
     add("t5_chaos", "The Chaos Guardian", "Victory pillar • Hold a Chaos Shard after Mars or fusion",
         "After Mars or fusion, enter the End even if you took the Otherside route to space. Bring reliable flight, charged gear and a ranged weapon. Mark a safe return point well away from the Chaos Island.|"
@@ -517,6 +544,8 @@ def build():
         link(groups["guide_path_crossroads"][0], -7.5, -2.5, "main:"),
         link(groups["guide_ascendants"][0], -5.0, -7.5, "main:"),
         link(groups["guide_minecolonies_frontier"][0], -10.0, 7.5, "main:"),
+        link(groups["guide_living_world"][0], -10.0, 2.5, "main:"),
+        link(groups["guide_crossmod_bridges"][0], -10.0, -2.5, "main:"),
     ]
     board["quest_links"] = [link("welcome", -3, -11), link("victory", 3, 0)]
     chapters = [main, board]

@@ -82,7 +82,7 @@
 			size: 1.35d
 			tasks: [ { type: "checkmark", id: "6755C672D566D2F9" } ]
 			rewards: [
-				{ type: "xp", xp: 40, id: "5ECDD789967D096F" }
+				{ type: "xp", xp: 60, id: "5ECDD789967D096F" }
 				{
 					type: "item"
 					item: { id: "irons_spellbooks:arcane_ingot", count: 1 }
@@ -126,7 +126,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 150, id: "7E8827D904787953" }
+				{ type: "xp", xp: 170, id: "7E8827D904787953" }
 				{
 					type: "item"
 					item: { id: "irons_spellbooks:epic_ink", count: 1 }
@@ -232,7 +232,7 @@
 		}
 		{
 			id: "15C71B0B47C1D638"
-			icon: { id: "goety:void_shard" }
+			icon: { id: "goety:unholy_blood" }
 			x: 5.0d
 			y: 0.0d
 			shape: "diamond"
@@ -240,7 +240,7 @@
 			tasks: [
 				{
 					type: "kill"
-					entity: "goety:ender_keeper"
+					entity: "goety:apostle"
 					value: 1
 					id: "7DEF1FAE5F126187"
 				}
@@ -249,14 +249,14 @@
 				{ type: "xp", xp: 300, id: "4DA75D32F28BBBA4" }
 				{
 					type: "item"
-					item: { id: "goety:void_shard", count: 1 }
-					count: 4
+					item: { id: "goety:unholy_fabric", count: 1 }
+					count: 2
 					id: "611A809A7343C1EA"
 				}
 				{
 					type: "item"
 					item: { id: "minecraft:experience_bottle", count: 1 }
-					count: 20
+					count: 16
 					id: "60870AEEF2C461B6"
 				}
 			]

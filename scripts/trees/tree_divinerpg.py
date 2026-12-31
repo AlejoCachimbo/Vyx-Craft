@@ -246,7 +246,7 @@ TREES = [
                 "shape": "square",
                 "desc": [
                     "Hunt underground DivineRPG mobs for Corrupted Shards, craft Corrupted Stones, and build the Altar of Corruption with Dark Obsidian. It acts as an enhanced enchanting table.",
-                    "Crystallize a Block of Shadow in Smoldering Tar to get Shadow Stone, and mine or loot Bedrock Chunks to forge unbreakable Bedrock Armor and tools (zero durability loss).",
+                    "Crystallize a Block of Shadow in Smoldering Tar to get Shadow Stone. Smash Shadow Gems with a Maul on a Bedrock grinding base to make Bedrock Chunks, then forge unbreakable Bedrock Armor and tools (zero durability loss).",
                 ],
             },
             {
@@ -297,8 +297,8 @@ TREES = [
                 "xp": 170,
                 "shape": "octagon",
                 "desc": [
-                    "Craft a Horde Horn from one Hellstone Ingot, three Ender Stones, and one Eye of Ender. Use it in the End after the Ender Dragon is defeated to summon the five colored Ayeracos (Tier 4 boss encounter).",
-                    "Focus the Green and Blue Ayeracos first because they heal and buff the rest of the horde. The fight drops Ender Shards and unbreakable Ender equipment.",
+                    "Craft a Horde Horn from one Hellstone Ingot, three Ender Stones, and one Eye of Ender. Use it in the End to summon the six Ayeraco mini-bosses (Tier 4 boss encounter).",
+                    "The Red Ayeraco heals other Ayeracos when hurt, the Green one blocks arrows for them, and the Blue one speeds them up. The fight drops Divine Shards.",
                 ],
             },
             {
@@ -310,7 +310,7 @@ TREES = [
                 "deps": ["dr_ancient_entity"],
                 "item": "divinerpg:divine_chestplate divinerpg:divine_sword",
                 "icon": "divinerpg:divine_chestplate",
-                "reward": "divinerpg:divine_stone*2 minecraft:experience_bottle*12",
+                "reward": "divinerpg:divine_shards*4 minecraft:experience_bottle*12",
                 "xp": 175,
                 "shape": "square",
                 "desc": [
@@ -365,12 +365,12 @@ TREES = [
                 "deps": ["dr_iceika_portal"],
                 "item": "divinerpg:oxdrite_ingot*4 divinerpg:snowflake*4",
                 "icon": "divinerpg:oxdrite_ingot",
-                "reward": "divinerpg:snowflake*6 divinerpg:egg_nog*4",
+                "reward": "minecraft:snow_block*8 divinerpg:egg_nog*4",
                 "xp": 135,
                 "shape": "square",
                 "desc": [
                     "Mine and smelt Oxdrite Ingots in Iceika to craft Oxdrite components like Capacitors. Hunt Iceika mobs and loot Frosted Chests for Snowflakes, then trade with Workshop Merchants and Tinkerers.",
-                    "Hunting Seng in Iceika also yields Seng Fur for Seng Fur Armor, and Workshop Tinkerers sell strong winter blades like the Frostking Sword.",
+                    "Hunting Seng in Iceika also yields Seng Fur for Seng Fur Armor. Frostking Swords drop in Iceika dungeon chests.",
                 ],
             },
             {
@@ -387,7 +387,7 @@ TREES = [
                 "shape": "octagon",
                 "desc": [
                     "Explore Iceika's icy oceans until you discover a Whale Boneyard structure. The Kitra (Tier 2 boss) lurks in the freezing waters here.",
-                    "Bring Water Breathing or Aquastrive Armor so you can maneuver underwater safely. Defeating the Kitra drops the Calcified Brain.",
+                    "Bring Water Breathing or Aquastrive Armor so you can maneuver underwater safely. Defeating the Kitra drops a Kitra Statue, piles of Bone Blocks, and either a Sound of Whales or an Icicle Dagger.",
                 ],
             },
 
@@ -510,7 +510,7 @@ TREES = [
                 "shape": "octagon",
                 "size": 1.2,
                 "desc": [
-                    "All three are Tier 4 bosses summoned in Mortum: Karot (drops Halite Phaser), Vamacheron (drops Halite Blade), and the Twilight Demon (drops Halite Bow). Press R in EMI for each Spawn Crystal's exact soul recipe.",
+                    "All three are Tier 4 bosses summoned in Mortum: Karot (drops a Halite Phaser or a Halite Shickaxe), Vamacheron (drops a Halite Blade), and the Twilight Demon (drops Halite Boots or a Halite Helmet). Press R in EMI for each Spawn Crystal's exact soul recipe.",
                     "Defeat the Twilight Demon to complete the Mortum crystal gauntlet and gather the Halite gear needed for Awakened Halite Armor.",
                 ],
             },
@@ -671,7 +671,7 @@ TREES = [
                 "xp": 460,
                 "shape": "octagon",
                 "desc": [
-                    "In Layer 3 of Vethea, both Quadro (Quadrotic Altar, cycles between four combat stances) and Dr. Karos (Karos Altar inside the Karos Madhouse) are Tier 5 bosses.",
+                    "In Layer 3 of Vethea, activate the Quadrotic Altar and the Karos Altar (inside the Karos Madhouse) with Dream Flint. Quadro and Dr. Karos are Tier 5 bosses.",
                     "Quadro drops Quadrotic Lumps and Dr. Karos drops Karos Lumps for top-tier infused gear, including the Karos Rockmaul. Defeat Dr. Karos to clear this milestone.",
                 ],
             },
@@ -688,7 +688,7 @@ TREES = [
                 "xp": 520,
                 "shape": "octagon",
                 "desc": [
-                    "Climb to Layer 4 of Vethea and summon Raglok Gog'dure (Tier 5 boss) at a Raglok Altar for Heliosis Lumps, then summon Wreck (Tier 5 boss) at a Wreck Altar for Arksiane Lumps.",
+                    "Climb to Layer 4 of Vethea and activate the Raglok Altar and the Wreck Altar with Dream Flint to summon Raglok Gog'dure and Wreck (Tier 5 bosses) for Heliosis and Arksiane Lumps.",
                     "Wreck shifts through three combat phases (melee, ranged, and magic), so carry infused weapons of each style. Infuse Arksiane Lumps into top-tier Vethean weapons before facing Lady Luna.",
                 ],
             },
@@ -706,8 +706,8 @@ TREES = [
                 "shape": "octagon",
                 "size": 1.3,
                 "desc": [
-                    "Bring a Moon Clock to a Lunic Altar in Layer 4 of Vethea to summon Lady Luna (Tier 5 boss). She switches immunities between melee, ranged, and arcana forms during the battle.",
-                    "Carry one strong weapon of each damage type so you can keep dealing damage through every phase. Defeating Lady Luna drops the Ever-series weapons (Eversight, Everlight, Everfright, Evernight, Everarrow).",
+                    "Buy a Moon Clock from The Hunger for 40 Shiny Pearls, then bring it to a Lunic Altar in Layer 4 of Vethea to summon Lady Luna (Tier 5 boss). She switches immunities between melee, ranged, and arcana forms during the battle.",
+                    "Carry one strong weapon of each damage type so you can keep dealing damage through every phase. Defeating Lady Luna drops the Ever-series weapons (Eversight, Everlight, Everfright, Evernight, and Everbright).",
                 ],
             },
         ],

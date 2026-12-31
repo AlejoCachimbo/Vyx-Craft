@@ -223,7 +223,7 @@
 				}
 				{
 					type: "item"
-					item: { id: "oritech:fluid_pipe", count: 1 }
+					item: { id: "immersiveengineering:fluid_pipe", count: 1 }
 					count: 12
 					id: "2D09AAF60E4577DC"
 				}
@@ -239,14 +239,14 @@
 			size: 1.0d
 			tasks: [
 				{
-					type: "item"
-					item: { id: "graveyard:corruption", count: 1 }
-					count: 1
+					type: "kill"
+					entity: "graveyard:lich"
+					value: 1
 					id: "2B8DF835DD31D911"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 220, id: "1475858FBBDDC470" }
+				{ type: "xp", xp: 300, id: "1475858FBBDDC470" }
 				{
 					type: "item"
 					item: { id: "evilcraft:blood_waxed_coal", count: 1 }

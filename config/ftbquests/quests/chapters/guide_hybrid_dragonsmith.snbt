@@ -82,7 +82,7 @@
 			size: 1.35d
 			tasks: [ { type: "checkmark", id: "58485D87F3B7915F" } ]
 			rewards: [
-				{ type: "xp", xp: 40, id: "1C66632348BE5EC9" }
+				{ type: "xp", xp: 60, id: "1C66632348BE5EC9" }
 				{
 					type: "item"
 					item: { id: "immersiveengineering:ingot_steel", count: 1 }
@@ -208,8 +208,8 @@
 				}
 				{
 					type: "item"
-					item: { id: "createaddition:electrum_ingot", count: 1 }
-					count: 4
+					item: { id: "iceandfire:ice_dragon_blood", count: 1 }
+					count: 1
 					id: "3D6356E7BDEFA1EF"
 				}
 			]
@@ -249,21 +249,15 @@
 				{ type: "xp", xp: 290, id: "2BE6C0746AAEC145" }
 				{
 					type: "item"
-					item: { id: "iceandfire:dragonsteel_fire_ingot", count: 1 }
+					item: { id: "iceandfire:fire_dragon_blood", count: 1 }
 					count: 2
 					id: "23C25EB1A12D41F6"
 				}
 				{
 					type: "item"
-					item: { id: "draconicevolution:draconium_core", count: 1 }
-					count: 1
-					id: "72A063557224BCE4"
-				}
-				{
-					type: "item"
 					item: { id: "minecraft:experience_bottle", count: 1 }
 					count: 20
-					id: "3BFFC7993F5796DC"
+					id: "72A063557224BCE4"
 				}
 			]
 			dependencies: [ "32090F68ACEEC272", "26420E45212325AB", "15859572CD948F28" ]

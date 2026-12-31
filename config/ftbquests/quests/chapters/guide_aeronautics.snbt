@@ -126,7 +126,7 @@
 				{
 					type: "item"
 					item: { id: "simulated:honey_glue", count: 1 }
-					count: 2
+					count: 1
 					id: "5659501A17DA2A55"
 				}
 				{
@@ -202,7 +202,7 @@
 				{
 					type: "item"
 					item: { id: "aeronautics:white_envelope", count: 1 }
-					count: 16
+					count: 8
 					id: "664C48A67568CF99"
 				}
 				{
@@ -380,7 +380,7 @@
 				{
 					type: "item"
 					item: { id: "aeronautics:smart_propeller", count: 1 }
-					count: 2
+					count: 1
 					id: "4EBA477017F5A798"
 				}
 				{
@@ -418,7 +418,7 @@
 				{
 					type: "item"
 					item: { id: "aeronautics:end_stone_powder", count: 1 }
-					count: 8
+					count: 4
 					id: "437CEBD6D76DF721"
 				}
 				{
@@ -570,7 +570,7 @@
 				{
 					type: "item"
 					item: { id: "simulated:docking_connector", count: 1 }
-					count: 2
+					count: 1
 					id: "16DD59B5D36736E7"
 				}
 				{
@@ -722,7 +722,7 @@
 				{
 					type: "item"
 					item: { id: "createpropulsion:copycat_wing", count: 1 }
-					count: 8
+					count: 4
 					id: "7F59F4BD25C759C4"
 				}
 				{
@@ -1058,7 +1058,7 @@
 				{
 					type: "item"
 					item: { id: "tracks:small_suspension_track", count: 1 }
-					count: 4
+					count: 2
 					id: "465E06C81FCC4474"
 				}
 				{
@@ -1102,7 +1102,7 @@
 				{
 					type: "item"
 					item: { id: "create_high_seas:white_sail", count: 1 }
-					count: 8
+					count: 4
 					id: "6BB444F6097EE647"
 				}
 				{

@@ -82,11 +82,11 @@
 			size: 1.35d
 			tasks: [ { type: "checkmark", id: "4F715CE513CBE6D1" } ]
 			rewards: [
-				{ type: "xp", xp: 40, id: "213B8F988707B506" }
+				{ type: "xp", xp: 60, id: "213B8F988707B506" }
 				{
 					type: "item"
-					item: { id: "create:railway_casing", count: 1 }
-					count: 4
+					item: { id: "create:track", count: 1 }
+					count: 16
 					id: "53584B35AFC42A47"
 				}
 				{
@@ -176,8 +176,8 @@
 				{ type: "xp", xp: 185, id: "2BE5380E3F32A50B" }
 				{
 					type: "item"
-					item: { id: "spartan_weaponry_unofficial:explosive_arrow", count: 1 }
-					count: 12
+					item: { id: "spartan_weaponry_unofficial:diamond_arrow", count: 1 }
+					count: 16
 					id: "711438C255B1B9D5"
 				}
 				{
@@ -308,9 +308,15 @@
 				}
 				{
 					type: "item"
+					item: { id: "cataclysm:ancient_metal_ingot", count: 1 }
+					count: 2
+					id: "12975F5B55B152E9"
+				}
+				{
+					type: "item"
 					item: { id: "minecraft:experience_bottle", count: 1 }
 					count: 24
-					id: "12975F5B55B152E9"
+					id: "1E629A869AE0E242"
 				}
 			]
 			dependencies: [ "1BC17947B83527E3" ]

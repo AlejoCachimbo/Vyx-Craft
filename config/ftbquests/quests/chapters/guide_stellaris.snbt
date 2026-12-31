@@ -6,7 +6,7 @@
 	autofocus_id: "22E6E82E534CE37D"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 106
+	order_index: 107
 	quest_links: [
 		{
 			id: "57642A6FBCA5F369"
@@ -72,7 +72,7 @@
 				{
 					type: "item"
 					item: { id: "oritech:steel_ingot", count: 1 }
-					count: 16
+					count: 8
 					id: "4B0965EC7067CD16"
 				}
 				{
@@ -110,7 +110,7 @@
 				{
 					type: "item"
 					item: { id: "stellaris:cable", count: 1 }
-					count: 12
+					count: 6
 					id: "3EFD219E46DE693C"
 				}
 				{
@@ -768,7 +768,7 @@
 				{
 					type: "item"
 					item: { id: "stellaris:fluid_cell", count: 1 }
-					count: 2
+					count: 1
 					id: "7F0185F8E552E7E3"
 				}
 			]
@@ -913,8 +913,8 @@
 				{ type: "xp", xp: 220, id: "37E5EA0DDEBBE3E6" }
 				{
 					type: "item"
-					item: { id: "stellaris:t4_tank", count: 1 }
-					count: 1
+					item: { id: "stellaris:fluid_cell", count: 1 }
+					count: 2
 					id: "27FBFAC7923FB6C2"
 				}
 				{
@@ -1110,7 +1110,7 @@
 				{
 					type: "item"
 					item: { id: "stellaris:base_module_tier_1", count: 1 }
-					count: 2
+					count: 1
 					id: "25B49FAF0B047581"
 				}
 				{
@@ -1472,7 +1472,7 @@
 				{
 					type: "item"
 					item: { id: "minecraft:sea_lantern", count: 1 }
-					count: 8
+					count: 4
 					id: "45A8258C4F75E941"
 				}
 				{
@@ -1580,7 +1580,7 @@
 				{
 					type: "item"
 					item: { id: "waystones:waystone", count: 1 }
-					count: 2
+					count: 1
 					id: "3C8F80C4DE3935F9"
 				}
 				{
@@ -1770,7 +1770,7 @@
 				{
 					type: "item"
 					item: { id: "powah:ender_gate_nitro", count: 1 }
-					count: 2
+					count: 1
 					id: "4DCDC58A128DA250"
 				}
 				{

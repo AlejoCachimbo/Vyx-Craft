@@ -45,8 +45,8 @@ TREES = [
                 "xp": 55,
                 "shape": "hexagon",
                 "desc": [
-                    "Craft a Conductor Cap (dyeable in any color) and place it on an Andesite Casing to spawn a friendly Conductor spy. Seat Conductors in front of Train Controls to pilot automated schedules, or station them near redstone inputs they can toggle.",
-                    "Craft a Conductor Whistle and bind it to a train; blowing the whistle summons that train directly to your nearest track.",
+                    "Craft a Conductor Cap (dyeable in any color) through sequenced assembly with a Precision Mechanism, and place it on an Andesite Casing to construct a friendly Conductor. Seat Conductors in front of Train Controls to pilot automated schedules, or station them near redstone inputs they can toggle.",
+                    "Craft a Conductor Whistle and bind it to a Conductor and its train. Right-click a Train Track or Train Station with it to choose a destination, then blow the whistle and the bound Conductor drives the train there.",
                 ],
             },
             {
@@ -62,7 +62,7 @@ TREES = [
                 "xp": 80,
                 "shape": "rsquare",
                 "desc": [
-                    "Craft a Remote Lens and bind it to a stationary Conductor placed in your switchyard or factory floor.",
+                    "Craft a Remote Lens and bind it to a Conductor wearing goggles in your switchyard or factory floor.",
                     "Right-click the Remote Lens to see from that Conductor's vantage point and remotely click levers, buttons, and track switches without walking across your yard.",
                 ],
             },
@@ -75,7 +75,7 @@ TREES = [
                 "deps": ["snr_remote_lens"],
                 "item": "railways:track_switch_andesite railways:track_switch_brass",
                 "icon": "railways:track_switch_brass",
-                "reward": "railways:track_switch_andesite*2 create:brass_casing*2",
+                "reward": "railways:track_switch_andesite create:brass_casing*2",
                 "xp": 110,
                 "shape": "square",
                 "desc": [
@@ -92,7 +92,7 @@ TREES = [
                 "deps": ["snr_switches"],
                 "item": "railways:semaphore create:nixie_tube*4",
                 "icon": "railways:semaphore",
-                "reward": "railways:semaphore*2 create:track_signal*4",
+                "reward": "railways:semaphore create:track_signal*4",
                 "xp": 135,
                 "shape": "hexagon",
                 "desc": [
@@ -126,7 +126,7 @@ TREES = [
                 "deps": ["snr_coupler"],
                 "item": "railways:fuel_tank*2 railways:portable_fuel_interface*2",
                 "icon": "railways:fuel_tank",
-                "reward": "railways:fuel_tank*4 create:fluid_pipe*8",
+                "reward": "railways:fuel_tank*2 create:fluid_pipe*8",
                 "xp": 195,
                 "shape": "square",
                 "desc": [
@@ -181,7 +181,7 @@ TREES = [
                 "deps": ["snr_handcar"],
                 "item": "railways:track_oak*16",
                 "icon": "railways:track_oak",
-                "reward": "railways:track_oak*32 minecraft:iron_nugget*32",
+                "reward": "railways:track_oak*16 minecraft:iron_nugget*32",
                 "xp": 45,
                 "shape": "circle",
                 "desc": [
@@ -198,7 +198,7 @@ TREES = [
                 "deps": ["snr_wood_tracks"],
                 "item": "railways:track_create_andesite_narrow*16",
                 "icon": "railways:track_create_andesite_narrow",
-                "reward": "railways:track_create_andesite_narrow*32 create:andesite_alloy*16",
+                "reward": "railways:track_create_andesite_narrow*16 create:andesite_alloy*16",
                 "xp": 75,
                 "shape": "square",
                 "desc": [
@@ -215,7 +215,7 @@ TREES = [
                 "deps": ["snr_narrow_gauge"],
                 "item": "railways:track_create_andesite_wide*16",
                 "icon": "railways:track_create_andesite_wide",
-                "reward": "railways:track_create_andesite_wide*32 create:sturdy_sheet*4",
+                "reward": "railways:track_create_andesite_wide*16 create:sturdy_sheet*4",
                 "xp": 100,
                 "shape": "square",
                 "desc": [
@@ -232,7 +232,7 @@ TREES = [
                 "deps": ["snr_wide_gauge"],
                 "item": "railways:track_monorail*16",
                 "icon": "railways:track_monorail",
-                "reward": "railways:track_monorail*32 create:brass_ingot*8",
+                "reward": "railways:track_monorail*16 create:brass_ingot*8",
                 "xp": 130,
                 "shape": "hexagon",
                 "desc": [
@@ -249,7 +249,7 @@ TREES = [
                 "deps": ["snr_monorail"],
                 "item": "railways:track_phantom*16",
                 "icon": "railways:track_phantom",
-                "reward": "railways:track_phantom*32 minecraft:phantom_membrane*4",
+                "reward": "railways:track_phantom*16 minecraft:phantom_membrane*4",
                 "xp": 165,
                 "shape": "diamond",
                 "desc": [
@@ -274,7 +274,7 @@ TREES = [
                 "xp": 150,
                 "shape": "hexagon",
                 "desc": [
-                    "Assemble a Create Railways Navigator on Mechanical Crafters using Andesite Alloy, Iron Sheets, Glass Panes, and a Precision Mechanism.",
+                    "Assemble a Create Railways Navigator on Mechanical Crafters using Andesite Alloy, Iron Sheets, Glass Panes, Copper Sheets, and a Precision Mechanism.",
                     "Open the Navigator anywhere in the world to search real-time departures, arrival ETAs, platform numbers, and multi-train transfers across your entire rail network.",
                 ],
             },
@@ -304,7 +304,7 @@ TREES = [
                 "deps": ["snr_crn_displays"],
                 "item": "createrailwaysnavigator:train_station_clock createrailwaysnavigator:penalty_anchor",
                 "icon": "createrailwaysnavigator:train_station_clock",
-                "reward": "createrailwaysnavigator:train_station_clock*2 create:nixie_tube*4",
+                "reward": "createrailwaysnavigator:train_station_clock create:nixie_tube*4",
                 "xp": 205,
                 "shape": "square",
                 "desc": [
@@ -342,7 +342,7 @@ TREES = [
                 "deps": ["snr_handcar"],
                 "item": "create:train_door*2 create:train_trapdoor*2 create:red_seat*2",
                 "icon": "create:train_door",
-                "reward": "create:train_door*4 create:white_seat*4",
+                "reward": "create:train_door*2 create:white_seat*4",
                 "xp": 45,
                 "shape": "circle",
                 "desc": [
@@ -363,7 +363,7 @@ TREES = [
                 "xp": 70,
                 "shape": "square",
                 "desc": [
-                    "Craft Buffers, Link-and-Pin Couplers, and Headstocks (including Copycat Headstocks that adopt any block texture) to finish the front and rear frames of your locomotives and freight wagons.",
+                    "Craft Buffers and Link-and-Pin Couplers, then hold ALT on a placed Headstock to cycle its coupler variants. Copycat Headstocks adopt any block texture. Use them to finish the front and rear frames of your locomotives and freight wagons.",
                     "Pair them with Track Couplers at your railyard to couple and uncouple train cars cleanly on the track.",
                 ],
             },
@@ -469,7 +469,7 @@ TREES = [
                 "xp": 280,
                 "shape": "diamond",
                 "desc": [
-                    "Link a Portable Stock Ticker to your Stock Network to browse your warehouse inventory and summon Robo-Bee deliveries on the go, and craft a Mobile Packager (Brass Sheets, Packager, Cardboard) to pack items back to base.",
+                    "Link a Portable Stock Ticker to your Stock Network to browse your warehouse inventory and summon Robo-Bee deliveries on the go, and craft a Mobile Packager (Brass Sheets, Packager, Cardboard, and Sticks) to pack items back to base.",
                     "Combined with Train Postboxes, this lets you build remote outposts and rail extensions without ever running back to storage.",
                 ],
             },

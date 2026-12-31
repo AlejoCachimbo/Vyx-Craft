@@ -129,14 +129,14 @@
 				{ type: "xp", xp: 240, id: "775FFEA58C82340A" }
 				{
 					type: "item"
-					item: { id: "irons_spellbooks:eldritch_manuscript", count: 1 }
-					count: 1
+					item: { id: "ars_nouveau:source_gem_block", count: 1 }
+					count: 2
 					id: "7D7B415A6ABDBBA5"
 				}
 				{
 					type: "item"
-					item: { id: "ars_nouveau:source_gem_block", count: 1 }
-					count: 2
+					item: { id: "irons_spellbooks:arcane_essence", count: 1 }
+					count: 8
 					id: "3FD5ED3AC6630B34"
 				}
 			]
@@ -249,14 +249,14 @@
 				{ type: "xp", xp: 340, id: "49EF2EF90F794252" }
 				{
 					type: "item"
-					item: { id: "vyx:keystone_spellsteel", count: 1 }
-					count: 1
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 3
 					id: "6FED995D90252294"
 				}
 				{
 					type: "item"
-					item: { id: "apotheosis:godforged_pearl", count: 1 }
-					count: 1
+					item: { id: "apotheosis:gem_dust", count: 1 }
+					count: 8
 					id: "241F04ABC4B3F828"
 				}
 				{
@@ -287,14 +287,14 @@
 				{ type: "xp", xp: 450, id: "76F1E80509D6DF77" }
 				{
 					type: "item"
-					item: { id: "apotheosis:godforged_pearl", count: 1 }
-					count: 2
+					item: { id: "irons_spellbooks:arcane_ingot", count: 1 }
+					count: 4
 					id: "1026DCF19C5B1749"
 				}
 				{
 					type: "item"
-					item: { id: "irons_spellbooks:arcane_ingot", count: 1 }
-					count: 4
+					item: { id: "ars_nouveau:source_gem_block", count: 1 }
+					count: 2
 					id: "785829ED10887D1C"
 				}
 				{

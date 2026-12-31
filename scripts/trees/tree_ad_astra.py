@@ -93,14 +93,14 @@ TREES = [
                 "x": 10.0,
                 "y": 0.0,
                 "deps": ["aa_tier1_rocket"],
-                "item": "stellaris:desh_ingot*8 ad_astra:cheese*4",
+                "item": "ad_astra:desh_ingot*8 ad_astra:cheese*4",
                 "icon": "stellaris:desh_ingot",
                 "reward": "ad_astra:desh_plate*6 ad_astra:oxygen_bucket*2",
                 "xp": 165,
                 "shape": "hexagon",
                 "size": 1.2,
                 "desc": [
-                    "Land on Ad Astra's Moon and mine Desh Ore, Ice Shard Ore, and Moon Cheese Ore underground. Stellaris and Ad Astra share unified Desh Ingots, which unlock Solar Panels, Rovers, Oxygen Distributors, Gravity Normalizers, and the Tier 2 Rocket.",
+                    "Land on Ad Astra's Moon and mine Desh Ore, Ice Shard Ore, and Moon Cheese Ore underground. Smelt raw Desh into Ad Astra Desh Ingots. Stellaris and Ad Astra Desh are unified by tag, so either mod's Desh works in recipes that accept #c:ingots/desh and unlocks Solar Panels, Rovers, Oxygen Distributors, Gravity Normalizers, and the Tier 2 Rocket.",
                     "Important: Ad Astra's Moon is a separate dimension from Stellaris's Moon. Rockets from one mod only visit that mod's planets, so use the Stellaris link above if you need Stellaris Moon resources.",
                 ],
             },
@@ -190,7 +190,7 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.2,
                 "desc": [
-                    "Land on Ad Astra's Venus or Mercury in your Netherite Space Suit and mine Calorite Ore deep underground. Venus hosts Pygros, Pygro Brutes, and Sulfur Creepers under acid rain, while Mercury offers abundant iron and lava terrain.",
+                    "Land on Ad Astra's Venus in your Netherite Space Suit and mine Calorite Ore deep underground. Venus hosts Pygros, Pygro Brutes, and Sulfur Creepers under acid rain, while Mercury offers abundant iron and lava terrain.",
                     "Calorite crafts the Jet Suit and Tier 4 Rocket. Remember that Ad Astra's Venus and Mercury are separate from Stellaris's Venus and Mercury.",
                 ],
             },
@@ -242,7 +242,7 @@ TREES = [
                 "deps": ["aa_steel"],
                 "item": "ad_astra:oil_bucket ad_astra:fuel_refinery",
                 "icon": "ad_astra:fuel_refinery",
-                "reward": "ad_astra:fuel_bucket*2 ad_astra:oil_bucket*2",
+                "reward": "ad_astra:fuel_bucket*2 ad_astra:oil_bucket",
                 "xp": 80,
                 "shape": "square",
                 "desc": [
@@ -281,7 +281,7 @@ TREES = [
                 "shape": "square",
                 "desc": [
                     "Craft a Tier 1 Rover from Desh blocks, plates, and engines to cross planetary craters at high speed with built-in chest storage. Fuel it with regular Fuel or Cryo Fuel.",
-                    "Craft Solar Panels using Desh Plates and Photovoltaic Etrium Cells. Solar Panels output much more power in orbit and on inner planets like Mercury and Venus than on Earth.",
+                    "Craft Solar Panels using Desh Plates and Photovoltaic Etrium Cells. Solar Panels generate energy from the sun during the day, and the energy generated depends on the planet.",
                 ],
             },
             {
@@ -352,7 +352,7 @@ TREES = [
                 "xp": 265,
                 "shape": "square",
                 "desc": [
-                    "Combine Netherite Armor pieces with Ostrum Plates and Glass to forge a Netherite Space Suit. It holds a larger oxygen reserve and shields you from the lethal heat of Venus and Mercury.",
+                    "Combine Netherite Armor pieces with Ostrum Plates (the helmet also uses Glass) to forge a Netherite Space Suit. It holds a larger oxygen reserve and shields you from the lethal heat of Venus and Mercury.",
                     "Wear all four pieces (helmet, suit, pants, and boots) before launching your Tier 3 Rocket, and fill the suit in an Oxygen Loader before departure.",
                 ],
             },
@@ -387,7 +387,7 @@ TREES = [
                 "shape": "hexagon",
                 "desc": [
                     "Upgrade your Netherite Space Suit into a Calorite Jet Suit — the chestplate also requires a Starbound Alloy keystone (press R in EMI for the exact recipe). Charge it in an Energizer and fill its oxygen tank in an Oxygen Loader.",
-                    "Hold Space to hover and fly across planets, or sprint while flying for high-speed horizontal boost across Venus canyons and Glacio peaks.",
+                    "Hold Space to hover and fly across planets, crossing Venus canyons and Glacio peaks with your jets.",
                 ],
             },
 
@@ -425,7 +425,7 @@ TREES = [
                 "shape": "square",
                 "desc": [
                     "Craft an Oxygen Can (and later a Netherite Oxygen Can) from Giselle Addon. Fill it in an Oxygen Loader and keep it in your inventory to refill your Space Suit automatically while you explore.",
-                    "A Rocket Sensor outputs a redstone signal when a rocket is docked, fueled, or launching, letting you automate pad doors and fueling lights.",
+                    "A Rocket Sensor finds a rocket nearby and outputs that rocket's state as a redstone signal through a comparator (the signal type is set in its GUI), letting you automate pad doors and fueling lights.",
                 ],
             },
             {
@@ -463,7 +463,7 @@ TREES = [
                 "shape": "square",
                 "desc": [
                     "Mekanism Ad Astra Ores generates Mekanism veins across Ad Astra's planets: Osmium and Tin on the Moon, and Fluorite, Tin, and Uranium on Mars. Use Silk Touch to collect one ore block of each for this task.",
-                    "Set up Digital Miners or chunk-loaded quarries on the Moon and Mars to feed your Mekanism fission reactors and 5x ore processing lines back home.",
+                    "Set up chunk-loaded quarries on the Moon and Mars to feed your Mekanism processing lines back home. Digital Miners are gated in Vyx-Craft (press R in EMI for the recipe).",
                 ],
             },
             {
@@ -500,7 +500,7 @@ TREES = [
                 "xp": 230,
                 "shape": "octagon",
                 "desc": [
-                    "Ad Astra More Structures adds Abandoned Bases and Tier 1 Launch Sites on Earth, plus the Moon Tower Dungeon and Mars Tower Dungeon off-world. Each tower holds loot chests guarded by Tier 5 mini-bosses such as the Super Lunarian.",
+                    "Ad Astra More Structures adds Abandoned Bases and Tier 1 Launch Sites across Ad Astra's planets, plus the Moon Tower Dungeon and Mars Tower Dungeon off-world. Each tower holds loot chests guarded by mini-bosses such as the Super Lunarian.",
                     "Slay a Corrupted Lunarian while raiding the Moon Tower Dungeon, and bring spare oxygen and healing before climbing the Mars Tower.",
                 ],
             },
@@ -517,8 +517,8 @@ TREES = [
                 "xp": 320,
                 "shape": "octagon",
                 "desc": [
-                    "Explore Venus for the Venus Tree Dungeon and Mercury for the Mercury Arena Dungeon added by Ad Astra More Structures. Both dungeons feature Tier 5 mini-boss encounters and rare planetary loot chests.",
-                    "Defeat a Pygro Brute on Venus while clearing the Venus Tree Dungeon. Wear heat-proof armor or a Jet Suit so lava and acid rain do not cut your raid short.",
+                    "Explore Venus for the Venus Tree Dungeon and Mercury for the Mercury Arena Dungeon added by Ad Astra More Structures. Both dungeons feature mini-boss encounters and rare planetary loot chests.",
+                    "Defeat a Pygro Brute on Venus while you explore for the Venus Tree Dungeon. Wear heat-proof armor or a Jet Suit so lava and acid rain do not cut your raid short.",
                 ],
             },
             {
@@ -551,7 +551,7 @@ TREES = [
                 "xp": 440,
                 "shape": "square",
                 "desc": [
-                    "Stockpile Calorite Ingots from Venus for top-tier Ad Astra engines, plating, and jet suits. Take the Moon Globe from the boss room of the Moon dungeon, and this quest gives you three more to display. Show off your Moon, Mars, Venus, Mercury, and Glacio Globes at your mission control base.",
+                    "Stockpile Calorite Ingots from Venus for top-tier Ad Astra engines, plating, and jet suits. Mine the Moon Globe placed in the Moon dungeon boss room to complete this quest, and this quest gives you three more globes to display. Show off your Moon, Mars, Venus, Mercury, and Glacio Globes at your mission control base.",
                     "Right-clicking a placed Globe spins it, and pairing Globes with a Gravity Normalizer and Oxygen Distributor turns any orbital station into a complete headquarters.",
                 ],
             },

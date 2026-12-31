@@ -82,7 +82,7 @@
 			size: 1.35d
 			tasks: [ { type: "checkmark", id: "3F27C2D11C4137A1" } ]
 			rewards: [
-				{ type: "xp", xp: 40, id: "2C00FCBA64C6441F" }
+				{ type: "xp", xp: 60, id: "2C00FCBA64C6441F" }
 				{
 					type: "item"
 					item: { id: "create:brass_ingot", count: 1 }
@@ -126,7 +126,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 145, id: "51C6A279F14F8DA7" }
+				{ type: "xp", xp: 170, id: "51C6A279F14F8DA7" }
 				{
 					type: "item"
 					item: { id: "create:brass_ingot", count: 1 }
@@ -170,7 +170,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 155, id: "2200C40DE99645D4" }
+				{ type: "xp", xp: 180, id: "2200C40DE99645D4" }
 				{
 					type: "item"
 					item: { id: "occultism:chalk_gold", count: 1 }
@@ -214,7 +214,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 155, id: "477214E381B8357A" }
+				{ type: "xp", xp: 190, id: "477214E381B8357A" }
 				{
 					type: "item"
 					item: { id: "occultism:iesnium_ingot", count: 1 }
@@ -246,7 +246,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 265, id: "4A05AB762AEF9567" }
+				{ type: "xp", xp: 300, id: "4A05AB762AEF9567" }
 				{
 					type: "item"
 					item: { id: "create:precision_mechanism", count: 1 }

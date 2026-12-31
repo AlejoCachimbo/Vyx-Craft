@@ -82,7 +82,7 @@
 			size: 1.35d
 			tasks: [ { type: "checkmark", id: "160F3DD98A7FA6E1" } ]
 			rewards: [
-				{ type: "xp", xp: 40, id: "4DEE508485F4E516" }
+				{ type: "xp", xp: 60, id: "4DEE508485F4E516" }
 				{
 					type: "item"
 					item: { id: "tombstone:grave_dust", count: 1 }
@@ -126,7 +126,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 140, id: "7B6EC7A82525527C" }
+				{ type: "xp", xp: 170, id: "7B6EC7A82525527C" }
 				{
 					type: "item"
 					item: { id: "goety:brew_bag", count: 1 }
@@ -170,7 +170,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 150, id: "5920416AACBFF2A5" }
+				{ type: "xp", xp: 180, id: "5920416AACBFF2A5" }
 				{
 					type: "item"
 					item: { id: "undergarden:cloggrum_ingot", count: 1 }
@@ -214,7 +214,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 150, id: "6FB5D8C5BCDE6A43" }
+				{ type: "xp", xp: 190, id: "6FB5D8C5BCDE6A43" }
 				{
 					type: "item"
 					item: { id: "hexalia:foul_sac", count: 1 }
@@ -246,7 +246,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 260, id: "72842094E5556967" }
+				{ type: "xp", xp: 300, id: "72842094E5556967" }
 				{
 					type: "item"
 					item: { id: "tombstone:grave_dust", count: 1 }

@@ -45,7 +45,7 @@ TREES = [
                 "reward": "apotheosis:timeworn_fabric*4 minecraft:lapis_lazuli*8",
                 "desc": [
                     "Craft a Salvaging Table from a Smithing Table, Copper Ingots, Gem Dust, a Lava Bucket, an Iron Pickaxe, and an Iron Axe. Place it beside your loot dump chest so no affixed drop ever goes to waste.",
-                    "Insert any affixed weapon, tool, or armor piece to break it down into matching Rarity Materials — Timeworn Fabric (Common), Mysterious Scrap Metal (Uncommon), Luminous Crystal Shards (Rare), Arcane Sands (Epic), or Godforged Pearls (Mythic).",
+                    "Insert any affixed weapon, tool, or armor piece to break it down into matching Rarity Materials — Mysterious Scrap Metal (Common), Timeworn Fabric (Uncommon), Luminous Crystal Shards (Rare), Arcane Sands (Epic), or Godforged Pearls (Mythic).",
                     "You can also salvage unwanted vanilla or modded equipment here to recover raw ingots and leather while keeping your storage clean between dungeon runs.",
                 ],
             },
@@ -178,7 +178,7 @@ TREES = [
                 "deps": ["sigil_socketing"],
                 "item": "apotheosis:sigil_of_withdrawal apotheosis:sigil_of_unnaming",
                 "xp": 140,
-                "reward": "apotheosis:sigil_of_withdrawal*2 apotheosis:sigil_of_unnaming*2",
+                "reward": "apotheosis:sigil_of_withdrawal apotheosis:sigil_of_unnaming",
                 "desc": [
                     "Craft a Sigil of Withdrawal (Gem-Fused Slate, Gem Dust, Blaze Rods, Ender Pearls, Lava Bucket) to safely extract every socketed gem from an item in a Smithing Table without destroying either the item or the gems.",
                     "Craft a Sigil of Unnaming (Gem-Fused Slate + Flint) whenever reforging slaps an unwieldy prefix/suffix onto a prized weapon — applying it in a Smithing Table wipes the affixed name while keeping every single affix stat intact.",
@@ -230,7 +230,7 @@ TREES = [
                 "deps": ["sigil_enhancement", "tier_pinnacle"],
                 "item": "apotheosis:godforged_pearl",
                 "xp": 450,
-                "reward": "apotheosis:godforged_pearl*2 apotheosis:sigil_of_supremacy apotheosis:sigil_of_socketing*4",
+                "reward": "apotheosis:godforged_pearl apotheosis:sigil_of_supremacy apotheosis:sigil_of_socketing*4",
                 "desc": [
                     "Obtain and master the Godforged Pearl — the Mythic material required for top-tier Reforging, Augmenting Tables, Sigils of Enhancement, and Pinnacle Spawner Upgrades.",
                     "In Vyx-Craft, Godforged Pearls can be salvaged from Mythic drops, won from Pinnacle/endgame bosses, crafted via the intertwined endgame recipe (Desh, Tier 4 Boss Trophy, Bruiser Tier 3, Sigil of Socketing), or doubled via the Cataclysm Ignis Remembrance (Ignitium + Heavy Metal + Gem Dust + Ender Pearl).",
@@ -242,7 +242,7 @@ TREES = [
             # -----------------------------------------------------------------
             {
                 "id": "mat_common",
-                "title": "Common • Timeworn Fabric",
+                "title": "Uncommon • Timeworn Fabric",
                 "subtitle": "First Rung of the Affix Material Ladder",
                 "x": 2.5,
                 "y": -2.5,
@@ -250,15 +250,15 @@ TREES = [
                 "deps": ["salvaging_table"],
                 "item": "apotheosis:timeworn_fabric*4",
                 "xp": 30,
-                "reward": "apotheosis:timeworn_fabric*6 minecraft:leather*8",
+                "reward": "apotheosis:timeworn_fabric*4 minecraft:leather*8",
                 "desc": [
-                    "Salvage Common (gray) affixed gear dropped by early mobs and dungeon chests to gather Timeworn Fabric.",
-                    "Timeworn Fabric fuels your very first Simple Reforging rolls, upgrades Cracked gems in the Gem Cutting Table, and crafts the Frontiersman's Spawner Upgrade Rune.",
+                    "Salvage Uncommon (green) affixed gear dropped by early mobs and dungeon chests to gather Timeworn Fabric.",
+                    "Timeworn Fabric fuels Uncommon Simple Reforging rolls, upgrades Cracked gems in the Gem Cutting Table, and crafts the Frontiersman's Spawner Upgrade Rune.",
                 ],
             },
             {
                 "id": "mat_uncommon",
-                "title": "Uncommon • Mysterious Scrap",
+                "title": "Common • Mysterious Scrap",
                 "subtitle": "Frontier-Grade Salvage Material",
                 "x": 5.0,
                 "y": -2.5,
@@ -268,8 +268,8 @@ TREES = [
                 "xp": 45,
                 "reward": "apotheosis:mysterious_scrap_metal*4 minecraft:iron_ingot*8",
                 "desc": [
-                    "Salvage Uncommon (green) affixed weapons and armor to collect Mysterious Scrap Metal. Uncommon drops appear frequently once you enter Frontier World Tier.",
-                    "Use Mysterious Scrap Metal in the Simple Reforging Table to roll two-affix Uncommon gear or in the Gem Cutting Table to refine Chipped gems into Flawed gems.",
+                    "Salvage Common (gray) affixed weapons and armor to collect Mysterious Scrap Metal. Common drops appear from the start in Haven.",
+                    "Use Mysterious Scrap Metal in the Simple Reforging Table to roll Common gear or in the Gem Cutting Table to refine Chipped gems into Flawed gems.",
                 ],
             },
             {
@@ -349,8 +349,8 @@ TREES = [
                 "xp": 210,
                 "reward": "apotheosis:sigil_of_malice apotheosis:sigil_of_enhancement*2",
                 "desc": [
-                    "Once your Mythic gear has ideal affixes, push past standard limits with Overcharging Sigils. A Sigil of Malice overcharges one affix past its normal maximum while resetting a different affix line back down — ideal when you have Enhancement Sigils ready to rebuild the reset stat.",
-                    "The ultimate prize is the Sigil of Supremacy, which overcharges EVERY affix on an Affix Item simultaneously without resetting anything. Save Supremacy Sigils for your permanent endgame weapon and chestplate.",
+                    "Once your Mythic gear has ideal affixes, push past standard limits with Overcharging Sigils. Sigils of Malice drop from Apotheosis bosses and overcharge one affix past its normal maximum while resetting a different affix line back down. Ideal when you have Enhancement Sigils ready to rebuild the reset stat.",
+                    "The ultimate prize is the Sigil of Supremacy, which overcharges EVERY affix on an Affix Item simultaneously without resetting anything. It drops from Wave 100 of the Endless Gateway of Apothic Invaders. Save Supremacy Sigils for your permanent endgame weapon and chestplate.",
                 ],
             },
             {
@@ -385,7 +385,7 @@ TREES = [
                 "reward": "apotheosis:timeworn_fabric*4 minecraft:golden_carrot*8",
                 "desc": [
                     "Every new adventurer begins in Haven World Tier. Mobs keep near-vanilla stats while beginning to drop Common and occasional Uncommon affixed gear plus Cracked gems.",
-                    "Open the World Tier menu (Ctrl+T) and inspect the Frontier unlock requirements — typically suiting up in full armor and defeating early threats — so you know exactly when to step up.",
+                    "Open the World Tier menu (Ctrl+T) and inspect the Frontier unlock requirements. Frontier unlocks when you equip an Affix Item in every armor slot and hold an Affixed Weapon.",
                 ],
             },
             {
@@ -417,7 +417,7 @@ TREES = [
                 "reward": "apotheosis:luminous_crystal_shard*4 apotheosis:arcane_sands*2",
                 "desc": [
                     "Step up to Ascent World Tier as you conquer the Nether, Twilight Forest, and Undergarden. Ascent unlocks Epic (purple) affixed loot and dramatically boosts the Purity of dropped dimensional gems.",
-                    "Before switching to Ascent, make sure your weapons carry at least Rare affixes and one socketed combat gem — Ascent Invaders hit hard and frequently combine Apotheosis stats with L2Hostility traits.",
+                    "Ascent unlocks once you equip a full Uncommon Affix Item set including a weapon and slay an Apothic Invader. Ascent Invaders hit hard and frequently combine Apotheosis stats with L2Hostility traits.",
                 ],
             },
             {
@@ -449,7 +449,7 @@ TREES = [
                 "xp": 200,
                 "reward": "apotheosis:arcane_sands*6 apotheosis:sigil_of_socketing*2",
                 "desc": [
-                    "Unlock Summit World Tier after defeating the Ender Dragon and hardening your kit with Epic reforges and Apothic Enchanting. Summit opens the door to Mythic (orange) loot drops and Flawless gems in the wild.",
+                    "Unlock Summit World Tier with a full Rare Affix Item set and a Wither kill, then harden your kit with Epic reforges and Apothic Enchanting. Summit opens the door to Mythic (orange) loot drops and Flawless gems in the wild.",
                     "Because Summit amplifies both mob health and damage, pair your Apotheosis armor with maxed Protection/Resistance enchants and check L2Hostility trait indicators before diving into packs.",
                 ],
             },
@@ -499,7 +499,7 @@ TREES = [
                 "deps": ["spawner_harvest", "gem_fused_slate"],
                 "item": "apotheosis:spawner_rune",
                 "xp": 60,
-                "reward": "apotheosis:spawner_rune*2 minecraft:quartz*16",
+                "reward": "apotheosis:spawner_rune minecraft:quartz*16",
                 "desc": [
                     "Craft a blank Spawner Rune from Spawner Chains, Gem Dust, and Gem-Fused Slate. In NeoForge 1.21.1 Apotheosis, classic raw spawner modifiers are forged into dedicated Spawner Runes and Tier Upgrade Runes!",
                     "Right-click any placed Mob Spawner with a crafted Spawner Rune to apply its upgrade permanently. Made a mistake or want to remove a toggle? Hold Nether Quartz in your offhand while applying the same rune to invert and revert its effect!",
@@ -565,7 +565,7 @@ TREES = [
                 "deps": ["spawner_count_tier", "spawner_light_redstone"],
                 "item": "apotheosis:infused_spawner_rune",
                 "xp": 140,
-                "reward": "apotheosis:infused_spawner_rune*2 minecraft:experience_bottle*12",
+                "reward": "apotheosis:infused_spawner_rune minecraft:experience_bottle*12",
                 "desc": [
                     "Take a standard Spawner Rune to an Apothic Enchanting Table with at least Eterna 70, Quanta 30, and Arcana 50 (Deepshelf tier!) to infuse it into an Infused Spawner Rune.",
                     "Infused Spawner Runes are the gateway to every high-tier farm modifier: No-AI (Chorus Fruit), Ignore Players (Nether Star), Ignore Conditions (Conduit), Echoing Loot (Echo Shard), and the Summit and Pinnacle speed tiers.",
@@ -619,7 +619,7 @@ TREES = [
                 "xp": 65,
                 "reward": "l2hostility:detector_glasses minecraft:golden_apple*3",
                 "desc": [
-                    "Alongside Apotheosis World Tiers, Vyx-Craft runs L2Hostility: mobs scale with your kills, distance, and dimension up to Level 300 and can carry up to 4 combat traits such as Tank, Speedy, Regenerating, Adaptive, Reflecting, or Soul Burner.",
+                    "Alongside Apotheosis World Tiers, Vyx-Craft runs L2Hostility. Mob levels rise with each dimension: close to 0 in the Overworld, about 20 in the Nether, 75 in the End, and 130 on the outer planets. Mobs can carry up to 4 combat traits such as Tank, Speedy, Regenerating, Adaptive, Reflecting, or Soul Burner.",
                     "Carry a Hostility Detector and wear Detector Glasses to inspect chunk difficulty, see trait icons clearly, and reveal Invisible trait mobs before they ambush you.",
                     "Notice the synergy with Apothic Spawners: farmed spawner mobs drop Hostility loot at 50% rate by default, while No-AI spawner mobs stay completely trait-free for safe XP and material farms.",
                 ],
@@ -671,7 +671,7 @@ TREES = [
                 "desc": [
                     "L2Complements alloys — Totemic Gold (self-healing), Poseidite (ocean/storm power), Shulkerate (massive durability), Sculkium (deep-dark stats & high enchantability), and Eternium (indestructible) — are phenomenal bases for Apotheosis Mythic Reforging and Perfect Gems.",
                     "Because Vyx-Craft enables tool recrafting, you can use a Material Swap Smithing Template to migrate a weapon or armor piece to a stronger L2Complements metal while keeping your hard-earned enchantments and Apotheosis affixes!",
-                    "Pair a Mythic-reforged Sculkium or Eternium weapon with L2Complements' specialty Apparatus enchantments (see the Enchanting tree!) to multiply every socketed gem stat.",
+                    "Pair a Mythic-reforged Sculkium or Eternium weapon with L2Complements' specialty enchantments (see the Enchanting tree!) next to socketed Perfect gems.",
                 ],
             },
             {
@@ -733,7 +733,7 @@ TREES = [
                 "deps": ["ench_root"],
                 "item": "apothic_enchanting:hellshelf apothic_enchanting:seashelf",
                 "xp": 45,
-                "reward": "apothic_enchanting:hellshelf*2 apothic_enchanting:seashelf*2",
+                "reward": "apothic_enchanting:hellshelf apothic_enchanting:seashelf",
                 "desc": [
                     "Push past the vanilla 30 Eterna ceiling by crafting Hellshelves (Nether Bricks, Blaze Rod, Regeneration Potion, Bookshelf — +3 Eterna, +3 Quanta, cap 45) and Seashelves (Prismarine Bricks, Water Bottle, Pufferfish, Bookshelf — +3 Eterna, +3 Arcana, cap 45).",
                     "In Vyx-Craft, defeating Captain Cornelia in the Frozen Ocean Ship Graveyard also unlocks a remembrance recipe: 1 Bookshelf + 2 Abyssal Amethysts + 2 Ship Graveyard Echoes yields 2 Seashelves directly.",
@@ -750,7 +750,7 @@ TREES = [
                 "deps": ["early_shelves"],
                 "item": "apothic_enchanting:infused_hellshelf",
                 "xp": 65,
-                "reward": "apothic_enchanting:infused_hellshelf*2 minecraft:lapis_lazuli*16",
+                "reward": "apothic_enchanting:infused_hellshelf minecraft:lapis_lazuli*16",
                 "desc": [
                     "Infusion Enchanting transforms items straight inside the Enchanting Table once your setup meets the minimum (and optional maximum!) Eterna, Quanta, and Arcana stats listed in EMI. Insert the item + 3 Lapis and click the lit third slot.",
                     "Infuse a Hellshelf at Eterna 45 and Quanta 30+ to create an Infused Hellshelf (+5 Eterna, +5 Quanta, max Eterna 60). If your Quanta is short of 30, drop a couple of Skeleton or Wither Skeleton Skulls within shelf range.",
@@ -767,7 +767,7 @@ TREES = [
                 "deps": ["infusion_basics"],
                 "item": "apothic_enchanting:infused_seashelf",
                 "xp": 75,
-                "reward": "apothic_enchanting:infused_seashelf*2 minecraft:experience_bottle*8",
+                "reward": "apothic_enchanting:infused_seashelf minecraft:experience_bottle*8",
                 "desc": [
                     "Infuse a Seashelf at Eterna 45, Quanta 15+, and Arcana 10+ to forge an Infused Seashelf (+5 Eterna, +5 Arcana, max Eterna 60).",
                     "Combining six Infused Hellshelves and six Infused Seashelves cleanly hits Eterna 60, Quanta 30, and Arcana 30 — just a few candles or skulls away from infusing Deepshelves!",
@@ -815,7 +815,7 @@ TREES = [
                 "deps": ["tier2_hell_shelves", "tier2_sea_shelves"],
                 "item": "apothic_enchanting:dormant_deepshelf",
                 "xp": 115,
-                "reward": "apothic_enchanting:dormant_deepshelf*2 minecraft:cracked_deepslate_tiles*12",
+                "reward": "apothic_enchanting:dormant_deepshelf minecraft:cracked_deepslate_tiles*12",
                 "desc": [
                     "Craft Dormant Deepshelves from six Cracked Deepslate Tiles and three Books. On its own a Dormant Deepshelf only gives 2 Eterna like a regular bookshelf.",
                     "Craft several at once so you can batch-infuse them the moment your table hits Eterna 60, Quanta 40, and Arcana 40.",
@@ -832,7 +832,7 @@ TREES = [
                 "deps": ["dormant_deepshelf"],
                 "item": "apothic_enchanting:deepshelf",
                 "xp": 140,
-                "reward": "apothic_enchanting:deepshelf*2 minecraft:experience_bottle*12",
+                "reward": "apothic_enchanting:deepshelf minecraft:experience_bottle*12",
                 "desc": [
                     "Infuse a Dormant Deepshelf at Eterna 60, Quanta 40+, and Arcana 40+ to awaken a Deepshelf (+5 Eterna, +5 Quanta, +5 Arcana, max Eterna 70).",
                     "Reaching 70 Eterna unlocks Echo Shard infusion, Infused Spawner Runes (Eterna 70 / Quanta 30 / Arcana 50), and the Deep Dark upgrade shelves.",
@@ -882,7 +882,7 @@ TREES = [
                 "deps": ["sculkshelf"],
                 "item": "apothic_enchanting:infused_breath apothic_enchanting:endshelf",
                 "xp": 240,
-                "reward": "apothic_enchanting:endshelf*2 minecraft:ender_pearl*12",
+                "reward": "apothic_enchanting:endshelf minecraft:ender_pearl*12",
                 "desc": [
                     "Infuse vanilla Dragon's Breath at Eterna 80, Quanta 15 to 30 (use Melonshelves if your Quanta exceeds 30!), and Arcana 60+ to produce 3 Infused Dragon's Breath. Combine one with 6 End Stone Bricks, a Bookshelf, and an Ender Pearl to craft an Endshelf (cap 90 Eterna).",
                     "Wizardry players in Vyx-Craft also have a synergy shortcut: wrap a Bookshelf in 4 Ars Nouveau Source Gems, 2 Thaumium Ingots, and 2 End Stone Bricks to craft 2 Endshelves directly.",
@@ -955,7 +955,7 @@ TREES = [
                 "deps": ["ench_root"],
                 "item": "minecraft:amethyst_cluster",
                 "xp": 35,
-                "reward": "minecraft:candle*8 minecraft:amethyst_cluster*4",
+                "reward": "minecraft:candle*8 minecraft:amethyst_cluster",
                 "desc": [
                     "You do not need expensive shelves just to adjust Quanta or Arcana by a few points. Place Wax Candles around the table for cheap Arcana, Skeleton/Zombie Skulls for +5% Quanta each, or Wither Skeleton Skulls for +10% Quanta each.",
                     "Amethyst Clusters grant a thrifty +1 Eterna and -1% Quanta up to max Eterna 40 — perfect for nudging a table into early infusion windows.",
@@ -1118,7 +1118,7 @@ TREES = [
                 "deps": ["scrap_tome", "infusion_basics"],
                 "item": "apothic_enchanting:improved_scrap_tome",
                 "xp": 120,
-                "reward": "apothic_enchanting:improved_scrap_tome*2 minecraft:experience_bottle*10",
+                "reward": "apothic_enchanting:improved_scrap_tome minecraft:experience_bottle*10",
                 "desc": [
                     "Infuse a regular Tome of Scrapping at Eterna 45, Quanta 25 to 50, and Arcana 35+ to create a Tome of Superior Scrapping.",
                     "Combining it with sacrificial loot in an anvil still destroys the item, but rescues 100% of its enchantments onto one book — ideal for stripping loaded dungeon drops before banking them in your Library.",
@@ -1134,7 +1134,7 @@ TREES = [
                 "deps": ["improved_scrap_tome"],
                 "item": "apothic_enchanting:extraction_tome",
                 "xp": 180,
-                "reward": "apothic_enchanting:extraction_tome*2 minecraft:lapis_lazuli*24",
+                "reward": "apothic_enchanting:extraction_tome minecraft:lapis_lazuli*24",
                 "desc": [
                     "Infuse a Tome of Superior Scrapping at Eterna 60, Quanta 25 to 75, and Arcana 45+ to craft a Tome of Extraction.",
                     "Combining a Tome of Extraction with an enchanted weapon or armor piece in an anvil transfers ALL enchantments onto an Enchanted Book while leaving your original item completely intact — priceless when reorganizing enchantments on Mythic Apotheosis gear!",
@@ -1150,7 +1150,7 @@ TREES = [
                 "deps": ["extraction_tome", "treasure_shelf"],
                 "item": "apothic_enchanting:prismatic_web",
                 "xp": 210,
-                "reward": "apothic_enchanting:prismatic_web*2 minecraft:cobweb*8",
+                "reward": "apothic_enchanting:prismatic_web minecraft:cobweb*8",
                 "desc": [
                     "Craft a Prismatic Cobweb and combine it with any cursed gear or Enchanted Book in an anvil to remove Curse of Binding, Curse of Vanishing, and modded curses while keeping all positive enchantments untouched.",
                     "Keep a couple of Prismatic Cobwebs next to your Library of Alexandria and Deepshelf of Arcane Treasures so a stray curse never ruins a dream roll.",
@@ -1172,7 +1172,7 @@ TREES = [
                 "reward": "ars_nouveau:arcane_pedestal*4 ars_nouveau:source_gem*8",
                 "desc": [
                     "Build Ars Nouveau's deterministic enchanting station by placing an Enchanting Apparatus directly atop an Arcane Core, surrounded by Arcane Pedestals and a filled Source Jar within range.",
-                    "Place the EMI-listed reagents on the pedestals and right-click the Apparatus with your target gear to apply the exact enchantment you want with zero Enchanting Table randomness — supporting core vanilla enchants, Ars enchants, and L2Complements specialty enchants!",
+                    "Place the EMI-listed reagents on the pedestals and right-click the Apparatus with your target gear to apply the exact enchantment you want with zero Enchanting Table randomness. It supports core vanilla enchants and Ars enchants!",
                 ],
             },
             {
@@ -1185,7 +1185,7 @@ TREES = [
                 "deps": ["ench_root"],
                 "item": "evilcraft:blood_infuser evilcraft:blook",
                 "xp": 80,
-                "reward": "evilcraft:blook*4 evilcraft:dark_gem*6",
+                "reward": "evilcraft:blook evilcraft:dark_gem*6",
                 "desc": [
                     "Build an EvilCraft Blood Infuser and feed it Blood collected from mob combat or a Blood Extractor. Infusing a regular Book with 500 mB of Blood produces a Blook.",
                     "Blooks act as blood-bound receptacles for EvilCraft's Purifier, letting you peel enchantments off gear early in progression long before you craft Tomes of Extraction.",
@@ -1302,7 +1302,7 @@ TREES = [
                 "xp": 125,
                 "reward": "l2complements:captured_wind*2 ars_nouveau:source_gem*6",
                 "desc": [
-                    "In Vyx-Craft, L2Complements routes its craftable specialty enchantments through the Ars Nouveau Enchanting Apparatus! Check EMI for the exact pedestal ingredients and Source cost of each specialty book.",
+                    "L2Complements specialty enchantment books are crafted at a Crafting Table. Check EMI for the exact recipe of each specialty book.",
                     "Upgrade your excavation tools with deterministic mining enchants: Planar Mining and Smart Planar Mining (3x3+ face clearing), Vein Mining (ore chains), Drilling (tunnel depth), Cubic Mining, Smelt Touch (auto-smelt), Void Touch, and Ender Transport (teleports mined drops straight into your inventory).",
                 ],
             },
@@ -1318,7 +1318,7 @@ TREES = [
                 "xp": 185,
                 "reward": "l2complements:life_essence*2 l2complements:soul_flame*2",
                 "desc": [
-                    "Keep using the Enchanting Apparatus with L2Complements materials (Soul Flame, Hard Ice, Curated Eyes, Storm Cores, Warden Bone Shards) to craft potent utility and survival enchantments.",
+                    "Keep crafting L2Complements specialty books at a Crafting Table to gain potent utility and survival enchantments. Check EMI for each recipe.",
                     "Top picks for Pinnacle and boss arenas include Soul Bound (keep gear on death), Hardened (caps durability loss per hit), Dampened (silences sculk vibrations), Safeguard, Stable Body (anti-knockback), Ender Mask, Sharp Blade, Wind Sweep, Freezing Blade, Hellfire Blade, and Fire / Magic / Projectile / Explosion Immunity!",
                 ],
             },
@@ -1384,7 +1384,7 @@ TREES = [
                 "reward": "l2hostility:book_of_reprint minecraft:experience_bottle*32",
                 "desc": [
                     "Replace fragile vanilla anvils beside your Library of Alexandria with L2Complements' Eternal Anvil — an indestructible forging anvil that never chips or shatters no matter how many Extraction Tomes, Prismatic Cobwebs, and hyper-enchanted books you combine.",
-                    "Round out your endgame enchanting suite with L2Hostility's specialty combat books: Split Suppressor (stops Splitting mobs from multiplying on death) and Insulator (blunts Pulling and Repelling trait knockback), plus Book of Reprint to counter Reprint-trait bosses!",
+                    "Round out your endgame enchanting suite with L2Hostility's specialty combat books: Split Suppressor (stops Splitting mobs from multiplying on death) and Insulator (blunts Pulling and Repelling trait knockback)!",
                 ],
             },
         ],

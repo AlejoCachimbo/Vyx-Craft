@@ -44,6 +44,15 @@
 			size: 1.3d
 			hide_dependency_lines: true
 		}
+		{
+			id: "64319340897018B3"
+			linked_quest: "1994D2162821315A"
+			x: 7.5d
+			y: 9.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
 	]
 	quests: [
 		{

@@ -239,14 +239,14 @@
 			size: 1.0d
 			tasks: [
 				{
-					type: "item"
-					item: { id: "cataclysm:ancient_metal_ingot", count: 1 }
-					count: 1
+					type: "kill"
+					entity: "cataclysm:ancient_remnant"
+					value: 1
 					id: "7F5BE4744CEA742A"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 260, id: "17E4027EDDB0731C" }
+				{ type: "xp", xp: 300, id: "17E4027EDDB0731C" }
 				{
 					type: "item"
 					item: { id: "pneumaticcraft:volume_upgrade", count: 1 }

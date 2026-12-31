@@ -57,7 +57,7 @@ GUIDES = [
             (
                 "University",
                 "minecolonies:blockhutuniversity",
-                "Craft a University from six planks, one Build Tool, and two books. Build it as soon as wood and food stabilize, because advanced huts and stronger defenses depend on colony research.",
+                "Craft a University from six planks, one Build Tool, and two Ars Nouveau Source Gems. Build it as soon as wood and food stabilize, because advanced huts and stronger defenses depend on colony research.",
                 "Assign a Researcher and browse the technology trees to unlock guard upgrades, worker speed boosts, and crafting huts. Plan a Domum Ornamentum Architect's Cutter nearby when higher-tier styles request framed decorative blocks.",
             ),
             (
@@ -112,7 +112,7 @@ GUIDES = [
             (
                 "Salvager",
                 "silentgear:salvager",
-                "Craft a Salvager from a piston, four Crimson Iron ingots, one iron block, and two obsidian blocks. Place it next to your crafting bench for quick gear teardowns.",
+                "Craft a Salvager from a piston, four Crimson Iron ingots, one iron block, and one obsidian block. Place it next to your crafting bench for quick gear teardowns.",
                 "Drop worn tools, outdated armor, or spare looted pieces inside to recover base materials and compound parts instead of scrapping them. If a piece refuses to salvage, check that it is not locked or unsupported in the input slot.",
             ),
             (
@@ -130,7 +130,7 @@ GUIDES = [
             (
                 "Material Grader",
                 "silentgear:material_grader",
-                "Craft a Material Grader from two quartz, three iron ingots, three Blaze Gold ingots, and an Advanced Upgrade Base. Blaze Gold comes from combining gold with blaze powder, and the upgrade base builds on paper, planks, stone, blue dye, gold, and diamond nuggets.",
+                "Craft a Material Grader from two Apotheosis Gem Dust, three iron ingots, three Blaze Gold ingots, and an Advanced Upgrade Base. Blaze Gold comes from combining gold with blaze powder, and the upgrade base builds on paper, planks, stone, blue dye, gold, and diamond nuggets.",
                 "Supply raw materials plus a grading catalyst such as Glowing Dust, crafted from a stick, two glowstone dust, and quartz, to roll stronger material grades before assembling endgame parts. Keep pushing toward Azure Silver in the End so your Alloy Forge can smelt Tyrian Steel.",
             ),
         ],
@@ -155,13 +155,13 @@ GUIDES = [
             (
                 "Aircraft Engine",
                 "immersive_aircraft:engine",
-                "Craft an Engine from a Boiler, a blast furnace, two pistons, and cobblestone or any stone crafting material in this pack. Check JEI if you already run Tier 1 tech parts, because a synergy recipe turns iron, one Tier 1 tech item, and a Boiler into two engines.",
+                "Craft an Engine from a Boiler, a blast furnace, two pistons, and cobblestone or any stone crafting material in this pack. Check JEI if you already run Tier 1 tech parts, because a synergy recipe turns eight iron ingots, two Tier 1 tech items, and a Boiler into two engines.",
                 "Keep spare engines in storage for multi-engine builds like the Warship or faster planes. Engines are the core ingredient for both Eco Engine and Nether Engine upgrades.",
             ),
             (
                 "Propeller",
                 "immersive_aircraft:propeller",
-                "Craft a Propeller from five iron ingots arranged in an X pattern without the outer side slots. Create and Farmer's Delight players can also use the Airmail recipe with a Create propeller, canvas, and brass plate to yield two propellers.",
+                "Craft a Propeller from five iron ingots arranged in an X pattern without the outer side slots. Create and Farmer's Delight players can also use the Airmail recipe with a Create propeller, canvas, and brass plate to yield three propellers.",
                 "Upgrade spare propellers into Enhanced Propellers with copper ingots to boost engine speed and trim air friction when flying heavy cargo routes.",
             ),
             (

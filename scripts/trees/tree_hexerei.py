@@ -104,7 +104,7 @@ TREES = [
                 "shape": "square",
                 "desc": [
                     "Craft a Blood Sigil in a heated Mixing Cauldron with 500 mB of Lava, Redstone, and Polished Blackstone.",
-                    "Place the Blood Sigil inside an empty Mixing Cauldron and jump in three times to bleed into it, then bottle the Blood with Glass Bottles. Blood Bottles are required for every Hexerei broom.",
+                    "Place the Blood Sigil inside an empty Mixing Cauldron and jump in to bleed into it, then bottle the Blood with Glass Bottles. Blood Bottles are required for every Hexerei broom.",
                 ],
             },
             {
@@ -116,7 +116,7 @@ TREES = [
                 "deps": ["hx_blood_sigil"],
                 "item": "hexerei:moon_dust",
                 "icon": "hexerei:moon_dust",
-                "reward": "hexerei:dried_sage_bundle*2 hexerei:moon_dust*4",
+                "reward": "hexerei:dried_sage_bundle*2 hexerei:selenite_shard*2",
                 "xp": 145,
                 "shape": "hexagon",
                 "size": 1.2,
@@ -190,7 +190,7 @@ TREES = [
                 "deps": ["hx_cauldron", "hx_herbs"],
                 "item": "hexerei:herb_jar",
                 "icon": "hexerei:herb_jar",
-                "reward": "hexerei:herb_jar*2",
+                "reward": "hexerei:dried_sage*4 minecraft:glass*4",
                 "xp": 65,
                 "shape": "circle",
                 "desc": [
@@ -241,7 +241,7 @@ TREES = [
                 "deps": ["hx_dowsing"],
                 "item": "hexerei:selenite_shard",
                 "icon": "hexerei:selenite_shard",
-                "reward": "hexerei:selenite_shard*4 minecraft:amethyst_shard*4",
+                "reward": "hexerei:candle*4 minecraft:amethyst_shard*4",
                 "xp": 80,
                 "shape": "circle",
                 "desc": [
@@ -312,7 +312,7 @@ TREES = [
                 "deps": ["hx_cauldron"],
                 "item": "hexerei:infused_fabric",
                 "icon": "hexerei:infused_fabric",
-                "reward": "hexerei:infused_fabric*4",
+                "reward": "minecraft:leather*8 minecraft:string*8",
                 "xp": 75,
                 "shape": "circle",
                 "desc": [
@@ -355,7 +355,7 @@ TREES = [
                 "size": 1.15,
                 "desc": [
                     "Mix a Willow Log, Blood Bottles, Gold Blocks, Wheat, and Mandrake Root in 1000 mB of Water to create a Willow Broom. It flies slowly and precisely, making it great for building.",
-                    "Crouch and right-click a placed broom to open its attachment slots for a Brush, Satchel, and Misc upgrade. Step up to the Witch Hazel Broom with Diamonds when you want more speed.",
+                    "Sneak and right-click a placed broom to open its attachment slots for a Brush, Satchel, and Misc upgrade. Step up to the Witch Hazel Broom with Diamonds when you want more speed.",
                 ],
             },
             {
@@ -389,7 +389,7 @@ TREES = [
                 "shape": "square",
                 "desc": [
                     "Mix Wheat, Mandrake Root, Mugwort Leaves, and Yellow Dock Leaves in 500 mB of Water to create a Wet Broom Brush, then dry it on a Drying Rack.",
-                    "Place the dried Broom Brush in your broom's Brush slot. A broom needs an installed brush to fly and consumes brush durability over time.",
+                    "Fresh brooms come with a brush. Brushes take damage in flight and can break, so slot a dried replacement Broom Brush into the Brush slot when yours wears out.",
                 ],
             },
             {
@@ -506,11 +506,11 @@ TREES = [
                 "deps": ["hx_pestle"],
                 "item": "hexerei:seed_mixture",
                 "icon": "hexerei:seed_mixture",
-                "reward": "hexerei:seed_mixture*4 minecraft:wheat_seeds*8",
+                "reward": "hexerei:sage_seed*4 minecraft:wheat_seeds*8",
                 "xp": 75,
                 "shape": "circle",
                 "desc": [
-                    "Grind Wheat, Pumpkin, Melon, Beetroot, and Sage Seeds in a Pestle and Mortar to make Seed Mixture.",
+                    "Grind Wheat Seeds, Pumpkin Seeds, Melon Seeds, Beetroot Seeds, and Sage Seeds in a Pestle and Mortar to make Seed Mixture.",
                     "Feed Seed Mixture to wild Crows to tame them. Tamed Crows have equipment slots for a hat, hand item, and misc charm.",
                 ],
             },
@@ -557,7 +557,7 @@ TREES = [
                 "deps": ["hx_book"],
                 "item": "hexerei:courier_package hexerei:mahogany_courier_depot",
                 "icon": "hexerei:courier_package",
-                "reward": "hexerei:courier_letter*4 hexerei:courier_package*2",
+                "reward": "hexerei:courier_letter*4 minecraft:paper*8",
                 "xp": 95,
                 "shape": "square",
                 "desc": [

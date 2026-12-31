@@ -19,6 +19,7 @@ import os
 from pathlib import Path
 import shutil
 import sys
+import time
 import tomllib
 import urllib.parse
 import urllib.request
@@ -88,22 +89,28 @@ def download_meta(dest: Path, meta: dict, cache_dir: Path, dry_run: bool) -> tup
 
     dest.parent.mkdir(parents=True, exist_ok=True)
     tmp = dest.with_name(dest.name + ".part")
-    req = urllib.request.Request(url, headers={"User-Agent": "Vyx-Craft-Sync/1.0"})
-    with urllib.request.urlopen(req, timeout=120) as resp, tmp.open("wb") as out:
-        while True:
-            chunk = resp.read(256 * 1024)
-            if not chunk:
-                break
-            out.write(chunk)
-
-    if hfmt in ("sha1", "sha256", "sha512") and expected:
-        got = file_hash(tmp, hfmt)
-        if got != expected:
+    last_err = None
+    for attempt in range(3):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Vyx-Craft-Sync/1.0"})
+            with urllib.request.urlopen(req, timeout=120) as resp, tmp.open("wb") as out:
+                while True:
+                    chunk = resp.read(256 * 1024)
+                    if not chunk:
+                        break
+                    out.write(chunk)
+            if hfmt in ("sha1", "sha256", "sha512") and expected:
+                got = file_hash(tmp, hfmt)
+                if got != expected:
+                    raise RuntimeError(f"Hash mismatch for {fn}: expected {expected}, got {got}")
+            tmp.replace(dest)
+            return "download", fn
+        except Exception as e:
+            last_err = e
             tmp.unlink(missing_ok=True)
-            raise RuntimeError(f"Hash mismatch for {fn}: expected {expected}, got {got}")
-
-    tmp.replace(dest)
-    return "download", fn
+            if attempt < 2:
+                time.sleep(1 + attempt * 2)
+    raise RuntimeError(f"Download failed after 3 attempts for {fn}: {last_err}")
 
 
 def enable_pixlli_in_options(mc_dir: Path, dry_run: bool) -> bool:

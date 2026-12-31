@@ -1,6 +1,6 @@
 # Vyx-Craft Master Playbook & Player Guide
 
-**Minecraft `1.21.1` · NeoForge `21.1.269` · 418 Mods · One shared questbook · 5 Main Paths · 30 Specializations · 50 Triple-Combined Apex Specializations (6 folders) · 147 Scaled Bosses · 15 Ascendants**
+**Minecraft `1.21.1` · NeoForge `21.1.269` · 425 Mods · One shared questbook · 5 Main Paths · 30 Specializations · 50 Triple-Combined Apex Specializations (6 folders) · 147 Scaled Bosses · 15 Ascendants**
 
 **How to win** — Check **Welcome to Vyx-Craft** in FTB Quests. Complete the [15 Main Story Boss contracts across Tiers 1–5](PROGRESSION.md#main-story-bosses) and finish the space campaign by defeating **The Chaos Guardian** in the End and recovering a Chaos Shard. Claim **Champions of Vyx-Craft** just below Welcome. You can keep playing after winning.
 
@@ -9,10 +9,11 @@
 ## 1. Quick Start, RAM, Shaders & Multiplayer Setup
 
 ### Client Setup (Prism Launcher)
-1. Import **`Vyx-Craft-0.1.3.mrpack`** into Prism Launcher (`Add Instance → Import`).
-2. **Java:** Java 21 (Temurin or Zulu recommended).
-3. **Client RAM & GC:** `6144–10240 MiB` (`6–10 GB`) with Java 21 **tuned low-pause G1GC** (`-XX:+UseG1GC -XX:MaxGCPauseMillis=50`, preset in [`prism/client-ram.cfg`](../prism/client-ram.cfg)) for smooth frametimes without Generational ZGC crashes.
-4. **Default Shader, Distant Horizons & Pixlli PBR (Pre-Tuned):**
+1. Import **`Vyx-Craft-0.1.8.mrpack`** into Prism Launcher (`Add Instance → Import`).
+2. **Keep the instance updated:** In Prism, open **Edit Instance**, go to **Settings**, then **Custom Commands**, enable **Custom commands**, and set **Pre-launch command** to `powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$INST_MC_DIR/vyx-auto-update.ps1"` on Windows or `bash "$INST_MC_DIR/vyx-auto-update.sh"` on Linux/macOS. Prism runs it before each launch. It downloads changed mods and configs and leaves your saves, options, and added mods alone.
+3. **Java:** Java 21 (Temurin or Zulu recommended).
+4. **Client RAM & GC:** `6144–10240 MiB` (`6–10 GB`) with Java 21 **tuned low-pause G1GC** (`-XX:+UseG1GC -XX:MaxGCPauseMillis=50`, preset in [`prism/client-ram.cfg`](../prism/client-ram.cfg)) for smooth frametimes without Generational ZGC crashes.
+5. **Default Shader, Distant Horizons & Pixlli PBR (Pre-Tuned):**
    - **Default Shader:** **Eclipse Shader `Unstable`** pre-configured on **Balanced (Medium)** + **3D Shader Grass ON** (Medium density/quality, `32.5` range) + **Seasons ON** (leaves and grass change color, 8 in-game days per season) + **LabPBR 1.3 / POM** + **Distant Horizons** fading/AO/SSR (entity shadows disabled for FPS, player shadow kept). Alternate shaders (**Complementary Unbound `r5.10.1`**, **Photon `v1.4`**, **Solas `V3.10`**, **Rethinking Voxels `r0.1-beta9`**) are included — press **`Ctrl+O`** to toggle or **`Shift+O`** to switch.
    - **Moderate Distant Horizons (`config/DistantHorizons.toml`):** Active by default at **`128`-chunk radius**, `MEDIUM` horizontal/vertical quality, **`PRE_EXISTING_ONLY`** chunk generation capped at **2 low-priority threads (`threadPriority = 2`, `50%` duty cycle)**, with non-terrain pocket/orbit dimensions ignored and DH clouds/SSAO handed off to Eclipse so your CPU never pegs at 100%.
    - **PBR Resource Packs:** Includes **Pixlli `V58` [3D Foliage] (128x LabPBR/POM)** plus four **Vyx-Craft Pixlli** packs with matching textures for the mods' blocks, tools, weapons and armor. All are on by default; switch each on or off in *Options → Resource Packs*:
@@ -20,12 +21,22 @@
      - **3 Add-ons: Blocks** and **4 Add-ons: Tools & Items** cover the add-on mods and the extra weapon collections.
      - Food, ingredients and crafting parts keep their original textures, which keeps the packs small and quick to load.
      - Low on video memory? Turn off **3 Add-ons: Blocks** first, then **4**. Those mods then use their original textures.
-5. **Custom Start Screen:** FancyMenu v3 displays pack version, RAM/shader tips, and multiplayer features cleanly on the title screen with Realms clutter hidden.
+6. **Custom Start Screen:** FancyMenu v3 displays pack version, RAM/shader tips, and multiplayer features cleanly on the title screen with Realms clutter hidden.
 
 ### Dedicated Server Setup
 - Run [`server/setup-server.sh`](../server/setup-server.sh) (Linux/macOS) or [`server/setup-server.ps1`](../server/setup-server.ps1) (Windows).
-- Automatically downloads the exact **NeoForge `21.1.269`** installer and syncs server-only mods via `packwiz-installer-bootstrap.jar` (client-only mods like FancyMenu, Iris, Sodium, and Complementary Shaders are automatically skipped).
+- Automatically downloads the exact **NeoForge `21.1.269`** installer and syncs server-only mods, configs, and KubeJS scripts from `server-manifest.json` with hash checks (client-only mods like FancyMenu, Iris, Sodium, and Complementary Shaders are automatically skipped).
 - **Server RAM:** Pre-configured in [`server/user_jvm_args.txt`](../server/user_jvm_args.txt) at **`-Xms12G -Xmx12G`** with Java 21 G1GC tuning (recommended default for 4–10 players; `8G–10G` for 2–4 players, `14G–16G` for 10+).
+
+### Exploring the new terrain
+
+Tectonic and Terralith shape mountain ranges, island chains and deep ocean basins. Follow rivers through mountain tunnels, scout broad plains for a colony, or take a submarine to Hybrid Aquatic's reefs and trenches. Regions Unexplored adds landscapes such as chalk cliffs and autumnal maple forests. Geophilic and Terraphilic add detail to familiar biomes, and YUNG's Cave Biomes adds Frosted Caves and Lost Caves.
+
+Watch for ducks and dragonflies in bayous, moose among autumn maples and fireflies near willow forests at dusk. Flower fields carry pollen and fungal caves shed spores. With LabPBR enabled, Paxi automatically supplies extra surface detail for the new woods, cave blocks and underwater plants.
+
+For the Cursed Pyramid and Sandworm Nest, scout Joshua and Saguaro deserts as well as vanilla desert. Yeti Hideouts can also appear in tundra, wintry lowlands and cold shrubland. A suitable biome gives a structure a chance to generate there. Take a boat on longer trips, since several ocean biomes can run together.
+
+Before upgrading a shared world, stop the server and back up the save. Update everyone to the same pack version. New terrain appears in unexplored chunks and can meet existing terrain abruptly. For uninterrupted terrain, start a separate world with the updated pack before pregenerating chunks with Chunky.
 
 ### Co-op Party & Base Protection Rules
 - **Map & Waypoints:** **Xaero's Minimap**, **Xaero's World Map**, and **XaeroPlus** handle minimap, fullscreen world mapping, cave mode, and cross-dimension boss/Waystone waypoints (FTB Chunks' built-in minimap HUD is pre-disabled in [`config/ftbchunks-client.snbt`](../config/ftbchunks-client.snbt) so there is zero HUD overlap while keeping FTB Chunks base claiming & force-loading active).
@@ -206,6 +217,7 @@ Vyx-Craft balances **crunchy cross-mod recipes** ([`vyx_intertwined_recipes.js`]
 - **Infernal Wings.** At a smithing table, leave the template slot empty. Put the Infernal Feather from the Hovering Inferno in the middle and the elytra on the right. Equip the result to finish the upgrade.
 - **Scribing.** Pantomime takes seven glass blocks and one Arcane Essence. Phantom Block takes eight glass blocks. Linger replaces one of Wall’s two blaze rods with a clock.
 - **Travel.** A Twilight Lich Trophy, ender pearl and amethyst shard make one Warp Stone. Four amethyst shards around a Powah Ender Core also make one. Warp Stones do not stack.
+- **Rare finds.** Items an Apex path needs can always be crafted if chests let you down: the Rider Flute, Hunting Belt and Ring of the Seven Deadly Sins each take Relic Experience Bottles. A Karkinos claw, black pearl, echo shard and three nautilus shells make the Ominous Conch that calls the Shell Beast. The Dragon Egg stays in the grid when you use it for a Tier 5 Catalyst.
 
 Check EMI before spending a trophy. The batch Core 4 still takes a T2 trophy and a Forgotten Ingot. Both prediction matrix shortcuts take a T2 catalyst. A separate loot roll can still provide some crafted items.
 

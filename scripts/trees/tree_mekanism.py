@@ -42,7 +42,7 @@ TREES = [
                 "reward": "mekanism:enriched_redstone*4 mekanism:enriched_carbon*4",
                 "desc": [
                     "Craft the Metallurgic Infuser from Iron, Furnaces, Redstone, and an Osmium Ingot, then supply FE from a Heat Generator, Wind Generator, or any Powah! or Oritech power line.",
-                    "Insert Coal or Charcoal into the yellow infuse slot on the left to convert Iron Ingots into Enriched Iron, then infuse Enriched Iron with Carbon a second time to make Steel Dust (smelt into Steel Ingots). Swap to Redstone in the infuse slot to turn Iron into Infused Alloys and Osmium into Basic Control Circuits.",
+                    "Insert Coal or Charcoal into the yellow infuse slot on the left to convert Iron Ingots into Enriched Iron, then infuse Enriched Iron with Carbon a second time to make Steel Dust (smelt into Steel Ingots). Swap to Redstone in the infuse slot to turn Copper into Infused Alloys and Osmium into Basic Control Circuits.",
                     "Use the Dump button in the GUI to clear leftover infuse chemical before switching types, or dedicate separate Metallurgic Infusers to Carbon, Redstone, Diamond, and Refined Obsidian once your workshop expands.",
                 ],
             },
@@ -77,7 +77,7 @@ TREES = [
                 "xp": 90,
                 "reward": "mekanism:upgrade_speed*4 mekanism:upgrade_energy*4",
                 "desc": [
-                    "Build an Enrichment Chamber first! Running Coal, Redstone, Diamonds, and Refined Obsidian Dust through it creates Enriched items worth 80 mB inside a Metallurgic Infuser instead of 10 mB—an instant 8x savings on Carbon, Redstone, and Diamonds.",
+                    "Build an Enrichment Chamber first! Running Coal, Redstone, Diamonds, and Refined Obsidian Dust through it creates Enriched items that carry eight times as much infusing chemical as the raw form inside a Metallurgic Infuser.",
                     "The Enrichment Chamber also turns 3 Raw Ores into 4 Dusts (or 1 Silk-Touched Ore Block into 2 Dusts) and turns Dirty Dusts into Clean Dusts. Pair it with a Crusher to grind ingots back to dust, turn Bio crops into Bio Fuel, and crush Obsidian for Refined Obsidian Dust.",
                     "Install Speed Upgrades and Energy Upgrades (up to 8 of each per machine) in the top-right Upgrades tab—Energy Upgrades both enlarge the internal FE buffer and offset the extra power draw of Speed Upgrades.",
                 ],
@@ -96,8 +96,8 @@ TREES = [
                 "reward": "mekanism:ingot_refined_glowstone*4 mekanism:enriched_diamond*4",
                 "desc": [
                     "Craft the Osmium Compressor to infuse solid dusts with vaporized Osmium. First crush Obsidian into Obsidian Dust, infuse it with Enriched Diamond in a Metallurgic Infuser to make Refined Obsidian Dust, and feed that dust plus Osmium Ingots into the Osmium Compressor for Refined Obsidian Ingots.",
-                    "Feed Glowstone Dust with Osmium into the same machine to produce Refined Glowstone Ingots, which craft high-speed tools, glowing armor, and Teleportation Cores.",
-                    "Keep a small buffer of Refined Obsidian Dust aside—running it through an Enrichment Chamber produces Enriched Obsidian, cutting your Atomic Alloy obsidian cost by 8x.",
+                    "Feed Glowstone Dust with Osmium into the same machine to produce Refined Glowstone Ingots, which craft high-speed tools and glowing armor.",
+                    "Keep a small buffer of Refined Obsidian Dust aside—running it through an Enrichment Chamber produces Enriched Refined Obsidian, cutting your Atomic Alloy obsidian cost.",
                 ],
             },
             {
@@ -113,7 +113,7 @@ TREES = [
                 "xp": 145,
                 "reward": "mekanism:elite_control_circuit*2 mekanism:enriched_refined_obsidian*4",
                 "desc": [
-                    "Infuse Infused Alloys with Enriched Diamond to forge Reinforced Alloys, then infuse Reinforced Alloys with Enriched Obsidian to forge Atomic Alloys. Always enrich your Diamonds and Refined Obsidian Dust in an Enrichment Chamber first so every single piece makes 8 alloys instead of 1—or use Vyx-Craft's Oritech synergy recipe (Biosteel Ingot + Infused Alloy + Diamond -> 2x Reinforced Alloy)!",
+                    "Infuse Infused Alloys with Enriched Diamond to forge Reinforced Alloys, then infuse Reinforced Alloys with Enriched Refined Obsidian to forge Atomic Alloys. Always enrich your Diamonds and Refined Obsidian Dust in an Enrichment Chamber first, because each enriched piece carries 8 times as much infusing chemical as the raw form—or use Vyx-Craft's Oritech synergy recipe (Biosteel Ingot + Infused Alloy + Diamond -> 2x Reinforced Alloy)!",
                     "Upgrade Control Circuits along the same ladder: Basic + 2 Infused Alloys yields Advanced, Advanced + 2 Reinforced Alloys yields Elite, and Elite + 2 Atomic Alloys yields Ultimate Control Circuits.",
                     "With Atomic Alloys and Ultimate Circuits unlocked, you can bridge chemicals into AE2 via Applied Mekanistics above, automate 5x ore refining below, or press forward into polymers and nuclear tech.",
                 ],
@@ -168,8 +168,8 @@ TREES = [
                 "reward": "mekanismgenerators:control_rod_assembly*2 mekanismgenerators:fission_reactor_port*4",
                 "desc": [
                     "In Vyx-Craft, Industrial Fission Reactor Casings are gated behind Eternal Starlight Aethersent Ingots (4 Aethersent + 4 Lead + 1 Steel Casing yields 4x Casings)—marking your transition into true atomic engineering. Build a hollow cuboid from 3x4x3 up to 18x18x18 using Fission Reactor Casings on all edges and corners, with Reactor Glass or Casings on the faces.",
-                    "Inside, stack vertical pillars of Fission Fuel Assemblies capped with one Control Rod Assembly at the top of each column (leave 1 block of air between the Control Rods and the ceiling, and checkerboard columns for optimal burn efficiency). Place at least four Fission Reactor Ports configured with a Configurator for Coolant Input, Fissile Fuel Input, Heated Coolant Output, and Nuclear Waste Output.",
-                    "Never let coolant run dry or Nuclear Waste back up—either causes heating damage and a radioactive meltdown! Start with Water cooling straight into an Industrial Turbine, or upgrade to a closed Sodium loop through a Thermoelectric Boiler for massive burn rates.",
+                    "Inside, stack vertical pillars of Fission Fuel Assemblies capped with one Control Rod Assembly at the top of each column (leave 1 block of air between the Control Rods and the ceiling, and checkerboard columns for optimal burn efficiency). Place Fission Reactor Ports and switch each port with a Configurator between Input Only (for coolant and fissile fuel), Output Waste, and Output Coolant.",
+                    "Never let coolant run dry, or the reactor overheats and can explode. Keep nuclear waste draining as well. Start with Water cooling straight into an Industrial Turbine, or upgrade to a closed Sodium loop through a Thermoelectric Boiler for massive burn rates.",
                 ],
             },
             {
@@ -187,7 +187,7 @@ TREES = [
                 "desc": [
                     "Pipe Nuclear Waste out of your Fission Reactor into two parallel reprocessing paths: feed one line into a Solar Neutron Activator (must have clear sky access to sunlight!) to produce Polonium gas, and feed the other into an Isotopic Centrifuge to produce Plutonium gas.",
                     "Send Polonium or Plutonium gas into a Pressurized Reaction Chamber alongside Water and Fluorite Dust to solidify Polonium Pellets and Plutonium Pellets, while routing the leftover Spent Nuclear Waste into Radioactive Waste Barrels to decay safely over time.",
-                    "Always carry a Geiger Counter and wear a Hazmat Suit before breaking any pressurized tube holding radioactive chemicals—breaking a full waste pipe releases a radiation cloud lasting hours.",
+                    "Always carry a Geiger Counter and wear a Hazmat Suit before breaking any pressurized tube holding radioactive chemicals. Breaking one can release radiation into the area.",
                 ],
             },
             {
@@ -203,7 +203,7 @@ TREES = [
                 "xp": 440,
                 "reward": "mekanism:sps_port*2 mekanism:supercharged_coil",
                 "desc": [
-                    "In Vyx-Craft, Supercritical Phase Shifter (SPS) Casings are gated behind Enderscape Nebulite and a Tier 4 Boss trophy (yielding 2x SPS Casings per craft alongside Polonium, Plutonium, HDPE Sheets, and Ultimate Control Circuits). Assemble its 7x7x7 chamfered-edge sphere from SPS Casings, Structural Glass or Reactor Glass, at least three SPS Ports, and Supercharged Coils mounted on the interior face of power-receiving SPS Ports.",
+                    "In Vyx-Craft, Supercritical Phase Shifter (SPS) Casings are gated behind Enderscape Nebulite and a Tier 4 Boss trophy (yielding 2x SPS Casings per craft alongside Polonium, Plutonium, HDPE Sheets, and Ultimate Control Circuits). Assemble its 7x7x7 chamfered-edge sphere from SPS Casings, Structural Glass or Reactor Glass, and SPS Ports, with a Port in the center of one side and a Supercharged Coil on its inside.",
                     "Pump Polonium gas and colossal FE (from an Industrial Turbine, Powah! Nitro Reactors, or a Fusion Reactor) into the SPS: 1,000 mB of Polonium condenses into 1 mB of Antimatter gas, and 1,000 mB of Antimatter gas crystallizes inside a Chemical Crystallizer into a single Antimatter Pellet.",
                     "Antimatter Pellets unlock the D-T Fusion Reactor, Supermassive QIO Drive, Gravitational Modulating Unit flight, and the Antiprotonic Nucleosynthesizer for transmuting rare endgame items on demand.",
                 ],
@@ -223,7 +223,7 @@ TREES = [
                 "desc": [
                     "The D-T Fusion Reactor Controller sits at the pinnacle of Vyx-Craft's engineering endgame, gated behind Stellaris Space materials (#vyx:realm_t5), an Antimatter Pellet, and a Tier 4 Boss trophy alongside Ultimate Control Circuits and Fusion Reactor Frames. Assemble its 5x5x5 hollow star-cut frame from Fusion Reactor Frames and Reactor Glass, placing the Controller at the dead center of the top face.",
                     "Embed Fusion Reactor Ports for Deuterium (electrolyze Heavy Water pumped via an Electric Pump with a Filter Upgrade), Tritium (run Thermal Evaporation Liquid Lithium through a Rotary Condensentrator into a Solar Neutron Activator), and optionally Water for steam cooling, plus a Laser Focus Matrix on one side face.",
-                    "Zero radiation, zero meltdown risk, and tens of millions of FE/t—ignite it via the Laser Ignition branch above to power your entire SPS, Draconic Evolution core, and interplanetary empire effortlessly.",
+                    "Zero radiation, zero meltdown risk, and hundreds of millions of FE/t at high injection—ignite it via the Laser Ignition branch above to power your entire SPS, Draconic Evolution core, and interplanetary empire effortlessly.",
                 ],
             },
 
@@ -275,7 +275,7 @@ TREES = [
                 "item": "mekanismgenerators:bio_generator mekanism:bio_fuel*16",
                 "icon": "mekanismgenerators:bio_generator",
                 "xp": 65,
-                "reward": "mekanism:bio_fuel*32 mekanism:advanced_universal_cable*8",
+                "reward": "mekanism:bio_fuel*16 mekanism:advanced_universal_cable*8",
                 "desc": [
                     "Drop Melons, Pumpkins, Carrots, Baked Potatoes, or Saplings into a Crusher to produce Bio Fuel, then pipe it into a Bio-Generator for clean, renewable early-mid FE/t without altitude limits or weather downtime.",
                     "Any crop farm built with Create Harvesters or Botany Pots feeds a Bio-Generator bank automatically—and the exact same Bio Fuel pipeline transitions straight into Ethylene gas power just two steps ahead.",
@@ -330,7 +330,7 @@ TREES = [
                 "xp": 185,
                 "reward": "mekanism:induction_port*2 mekanism:advanced_induction_cell",
                 "desc": [
-                    "Energy Cubes cap out quickly once turbines and SPS coils come online. Build an Induction Matrix cuboid (from 3x3x3 up to 18x18x18) framed with Induction Casings on all edges and corners, Induction Casings or Structural Glass on faces, and at least two Induction Ports (Shift-right-click a port with a Configurator to toggle between Input green and Output red).",
+                    "Energy Cubes cap out quickly once turbines and SPS coils come online. Build an Induction Matrix cuboid (from 3x3x3 up to 18x18x18) framed with Induction Casings on all edges and corners, Induction Casings or Structural Glass on faces, and at least two Induction Ports (sneak-right-click a port to toggle between Input and Output).",
                     "Inside the hollow interior, place Induction Cells to increase total FE capacity and Induction Providers to raise maximum FE/t transfer throughput—you can freely mix Basic, Advanced, Elite, and Ultimate tiers inside the same structure.",
                     "Even a modest 5x5x5 Induction Matrix absorbs massive turbine bursts and cleanly powers Laser Amplifiers, AE2 networks, and MekaSuit chargepads without brownouts.",
                 ],
@@ -348,7 +348,7 @@ TREES = [
                 "xp": 80,
                 "reward": "mekanismgenerators:solar_panel*4 mekanism:energy_tablet*2",
                 "desc": [
-                    "Craft Solar Panels from Glass, Redstone, Infused Alloys, and Osmium to build compact Solar Generators, then combine four Solar Generators with Iron and Infused Alloys into a 3x3 Advanced Solar Generator.",
+                    "Craft Solar Panels from Glass Panes, Redstone, Infused Alloys, and Osmium to build compact Solar Generators, then combine four Solar Generators with Iron and Infused Alloys into a 3x3 Advanced Solar Generator.",
                     "Beyond supplying quiet outdoor FE for remote outposts and pumps, four Advanced Solar Generators mounted on the top corners of a Thermal Evaporation Plant passively heat the multiblock tower to high temperatures with zero fuel cost.",
                 ],
             },
@@ -402,7 +402,7 @@ TREES = [
                 "reward": "mekanism:boiler_valve*4 mekanism:pressure_disperser*4",
                 "desc": [
                     "The Thermoelectric Boiler is a heat-exchanger multiblock (3x4x3 up to 18x18x18) framed in Boiler Casings and Structural Glass. Fill the lower chamber with Superheating Elements, place a solid horizontal sheet of Pressure Dispersers one layer above them, and leave at least one empty steam-cavity layer above the dispersers.",
-                    "Install Boiler Valves configured via Configurator for Water Input, Steam Output, Heated Coolant Input (Superheated Sodium from a Fission Reactor), and Cooled Coolant Output (cooled Sodium returning straight back to the reactor).",
+                    "Install Boiler Valves and switch each with a Configurator between Input Only (for water and superheated sodium), Output Steam, and Output Coolant (for cooled sodium returning straight back to the reactor).",
                     "Sodium transfers dramatically more heat per millibucket than Water—running a closed Sodium-to-Boiler-to-Turbine loop lets your Fission Reactor sustain high burn rates safely with zero water depletion.",
                 ],
             },
@@ -419,7 +419,7 @@ TREES = [
                 "xp": 260,
                 "reward": "mekanismgenerators:rotational_complex mekanismgenerators:electromagnetic_coil*4",
                 "desc": [
-                    "Assemble an odd-sided Industrial Turbine multiblock (5x5x5 up to 17x17x18) framed with Turbine Casings on all edges and Structural Glass or Turbine Vents on the walls. Stack Turbine Rotors vertically down the exact center and right-click two Turbine Blades onto each rotor shaft.",
+                    "Assemble an odd-sided Industrial Turbine multiblock (5x5x5 up to 17x18x17) framed with Turbine Casings on all edges and Structural Glass or Turbine Vents on the walls. Stack Turbine Rotors vertically down the exact center and right-click Turbine Blades onto each rotor shaft.",
                     "Cap the top rotor with a Rotational Complex, fill the rest of that exact horizontal layer with Pressure Dispersers, and place Electromagnetic Coils directly on top of the Rotational Complex (connected coils scale maximum FE/t generation—about 1 coil per 4 blades). Fill the top cavity walls and roof with Turbine Vents for steam flow, and add Saturating Condensers inside the upper cavity to condense spent steam back into Water for closed-loop Fission cooling.",
                     "A well-sized Industrial Turbine easily outscales Powah! Nitro Reactors and Oritech Reactors, delivering millions of FE/t cleanly into your Induction Matrix.",
                 ],
@@ -439,7 +439,7 @@ TREES = [
                 "item": "appmek:chemical_cell_housing appmek:chemical_storage_cell_4k",
                 "icon": "appmek:chemical_storage_cell_4k",
                 "xp": 165,
-                "reward": "appmek:chemical_cell_housing*2 mekanism:ultimate_pressurized_tube*4",
+                "reward": "appmek:chemical_cell_housing mekanism:ultimate_pressurized_tube*4",
                 "desc": [
                     "Applied Mekanistics integrates Mekanism 1.21.1's unified Chemical system straight into Applied Energistics 2! Craft an ME Chemical Cell Housing normally—or use Vyx-Craft's AE2 synergy shortcut (1 AE2 Item Cell Housing + 1 Infused Alloy + 1 Osmium Ingot -> 2x ME Chemical Cell Housings)—then pair it with any AE2 Storage Component (1k through 256k) to craft an ME Chemical Storage Cell.",
                     "Slot Chemical Storage Cells into any regular ME Drive to store Oxygen, Hydrogen, Ethylene, Hydrogen Chloride, Sulfuric Acid, Brine, Slurries, and Fissile Fuel digitally—and pipe them in or out using standard AE2 ME Interfaces, Import Buses, Export Buses, and Pattern Providers!",
@@ -457,10 +457,10 @@ TREES = [
                 "item": "appmek:chemical_storage_cell_64k appmek:chemical_p2p_tunnel",
                 "icon": "appmek:chemical_p2p_tunnel",
                 "xp": 215,
-                "reward": "appmek:portable_chemical_cell_16k appmek:chemical_p2p_tunnel*2",
+                "reward": "appmek:portable_chemical_cell_16k appmek:chemical_p2p_tunnel",
                 "desc": [
                     "Scale up to 64k and 256k ME Chemical Storage Cells when automating 5x Ore Processing or Fissile Fuel refining so chemical backlogs never stall your Pattern Providers. Craft Portable Chemical Cells to carry large gas reserves on hand.",
-                    "Attune an AE2 ME P2P Tunnel into a Chemical P2P Tunnel (right-click a placed P2P Tunnel with a Mekanism Pressurized Tube or Chemical Tank) and link input to outputs with your AE2 Memory Card—moving massive chemical throughput across your entire ME cable trunk with zero pressurized tube spaghetti.",
+                    "Attune an AE2 ME P2P Tunnel into a Chemical P2P Tunnel (right-click a placed P2P Tunnel with a Mekanism Chemical Tank) and link input to outputs with your AE2 Memory Card—moving massive chemical throughput across your entire ME cable trunk with zero pressurized tube spaghetti.",
                 ],
             },
             {
@@ -513,7 +513,7 @@ TREES = [
                 "reward": "mekanism:qio_drive_time_dilating mekanism:pellet_antimatter",
                 "desc": [
                     "Combine Time-Dilating QIO Drives, Polonium Pellets, and an Antimatter Pellet to forge the Supermassive QIO Drive—storing an astonishing 16,000,000,000 items and 8,192 distinct item types in a single drive slot.",
-                    "Pro tip for AE2 users: stick an AE2 ME Storage Bus (set to high priority) directly onto a QIO Dashboard linked to your Drive Array! Your entire AE2 autocrafting network instantly inherits billions of QIO item capacity without filling a single ME Item Drive.",
+                    "Open the frequency from any linked QIO Dashboard to use the drive's storage.",
                 ],
             },
             {
@@ -529,9 +529,9 @@ TREES = [
                 "xp": 480,
                 "reward": "mekanism:laser*2 mekanismgenerators:fusion_reactor_port*4",
                 "desc": [
-                    "A D-T Fusion Reactor needs an immense heat spike to start fusion. Point two to four powered Lasers into a Laser Amplifier aimed straight at the Fusion Reactor's Laser Focus Matrix, set the Amplifier's Redstone Detection to High, and let it charge past 400 MFE (1 GFE guarantees instant ignition).",
-                    "Fill a Hohlraum with 10 mB of D-T Fuel inside a Chemical Infuser (combining Deuterium and Tritium), place the filled Hohlraum into the Fusion Reactor Controller's fuel slot, ensure continuous Deuterium and Tritium pipes are connected, and pulse the Laser Amplifier with Redstone!",
-                    "Once ignited, the reaction is completely self-sustaining as long as fuel keeps flowing—turn off your Lasers and adjust the Injection Rate in the Controller GUI (even numbers from 2 to 98) to tune power output.",
+                    "A D-T Fusion Reactor needs an immense heat spike to start fusion. Point powered Lasers into a Laser Amplifier aimed straight at the Fusion Reactor's Laser Focus Matrix, set the Amplifier's Redstone Detection to High, and let it charge past 400 MFE.",
+                    "Fill a Hohlraum with D-T Fuel inside a Chemical Infuser (combining Deuterium and Tritium), place the filled Hohlraum into the Fusion Reactor Controller's fuel slot, ensure continuous Deuterium and Tritium pipes are connected, and pulse the Laser Amplifier with Redstone!",
+                    "Once ignited, the reaction is completely self-sustaining as long as fuel keeps flowing—turn off your Lasers and adjust the Injection Rate in the Controller GUI (up to 98) to tune power output.",
                 ],
             },
             {
@@ -582,9 +582,9 @@ TREES = [
                 "xp": 290,
                 "reward": "mekanism:industrial_alarm mekanism:dosimeter",
                 "desc": [
-                    "Never run a Fission Reactor unattended without a hardware scram! Embed two Fission Reactor Logic Adapters in the reactor wall: set Adapter A to emit Redstone on High Temperature or Damage Critical (or Excess Waste), and wire it through a Redstone Torch inverter into Adapter B set to Activation.",
-                    "The moment coolant drops, waste backs up, or temperature spikes, the inverted signal cuts off and immediately scrams the reactor before hull damage can escalate. Hook an Industrial Alarm to Adapter A for an unmistakable warning siren.",
-                    "Line up a row of Radioactive Waste Barrels to buffer Spent Nuclear Waste—each barrel decays 1 mB per minute safely without leaking radiation.",
+                    "Never run a Fission Reactor unattended without a hardware scram! Embed two Fission Reactor Logic Adapters in the reactor wall: set Adapter A to Temperature mode so it emits redstone when temperature climbs too high, and wire it through a Redstone Torch inverter into Adapter B set to Activation.",
+                    "The moment temperature spikes, the inverted signal cuts off and immediately scrams the reactor before hull damage can escalate. Hook an Industrial Alarm to Adapter A for an unmistakable warning siren.",
+                    "Line up a row of Radioactive Waste Barrels to buffer Spent Nuclear Waste—each barrel decays 1 mB per second safely without leaking radiation.",
                 ],
             },
             {
@@ -615,7 +615,7 @@ TREES = [
                 "item": "mekanism:qio_importer mekanism:qio_exporter mekanism:qio_redstone_adapter",
                 "icon": "mekanism:qio_redstone_adapter",
                 "xp": 395,
-                "reward": "mekanism:qio_importer*2 mekanism:qio_exporter*2",
+                "reward": "mekanism:qio_importer mekanism:qio_exporter",
                 "desc": [
                     "Stick a QIO Importer onto any farm chest, Digital Miner output, or ore factory to pull items straight into your wireless QIO cloud, and attach QIO Exporters with Item or Tag filters to feed machines automatically without laying a single cable.",
                     "Use a QIO Redstone Adapter to emit a Redstone signal whenever any monitored item crosses a stock threshold—ideal for auto-toggling farms, Ore Processing lines, or Fissile Fuel refineries when buffers are full.",
@@ -693,7 +693,6 @@ TREES = [
                 "desc": [
                     "Upgrade to Tier 3 (4x Ore Block / 2.67x Raw Ore) processing by placing a Chemical Injection Chamber ahead of your Purification Chamber. Feed it Hydrogen Chloride (HCl) gas to break each Ore Block into 4 Shards (or 3 Raw Ores into 8 Shards).",
                     "Complete 4x flow: Chemical Injection Chamber (+ HCl -> Shards) -> Purification Chamber (+ Oxygen -> Clumps) -> Crusher (Dirty Dust) -> Enrichment Chamber (Clean Dust) -> Energized Smelter (Ingots).",
-                    "Tip: you can drop Salt blocks directly into the yellow extra slot of the Chemical Injection Chamber for quick testing before wiring your full automated HCl loop below.",
                 ],
             },
             {
@@ -764,7 +763,7 @@ TREES = [
                 "desc": [
                     "To run 4x and 5x Ore Processing completely hands-free, automate Hydrogen Chloride from pure Water: pump Water with an Electric Pump into a Thermal Evaporation Plant to make Brine, then split that Brine in an Electrolytic Separator into Chlorine and Sodium.",
                     "Combine Chlorine with Hydrogen (from a Water Electrolytic Separator) inside a Chemical Infuser to produce endless Hydrogen Chloride gas! Set Sodium to Dumping Excess—or store it in Chemical Tanks for future Fission Reactor cooling.",
-                    "Craft Muffling Upgrades if your industrial room gets loud—each machine accepts up to 4 Muffling Upgrades to quiet its humming.",
+                    "Craft a Muffling Upgrade if your industrial room gets loud—each machine accepts one to quiet its humming.",
                 ],
             },
             {
@@ -798,7 +797,7 @@ TREES = [
                 "xp": 160,
                 "reward": "mekanism:formulaic_assemblicator mekanism:oredictionificator",
                 "desc": [
-                    "The Precision Sawmill cuts every log into 6 Planks plus Sawdust (and recycles wooden tools, doors, and chests back into planks). Surround 4 Sawdust in a 2x2 grid to craft Cardboard Boxes—right-click a chest, barrel, or machine to pack it intact, pick it up, and Shift-right-click to unpack it at a new location!",
+                    "The Precision Sawmill cuts every log into 6 Planks, with a chance of Sawdust (and recycles wooden tools, doors, and chests back into planks). Surround 4 Sawdust in a 2x2 grid to craft Cardboard Boxes—right-click a chest, barrel, or machine to pack it intact, pick it up, place it, and right-click it to unpack it at a new location!",
                     "Pair your workshop with a Formulaic Assemblicator for fast standalone autocrafting via Crafting Formulas, and an Oredictionificator to convert matching ingots or dusts between Create, Oritech, and Mekanism cleanly.",
                 ],
             },
@@ -820,7 +819,7 @@ TREES = [
                 "reward": "mekanismtools:osmium_shield mekanismtools:refined_glowstone_paxel",
                 "desc": [
                     "Mekanism Tools adds Paxels—hybrid Pickaxe, Axe, and Shovel omni-tools crafted by combining all three tools with Sticks—plus reinforced Shields and full armor sets across Osmium, Bronze, Steel, Lapis, Refined Glowstone, and Refined Obsidian.",
-                    "Refined Obsidian gear rivals and surpasses Netherite in durability and mining speed while accepting Apothic Enchanting and Apotheosis affixes, making it an outstanding mid-game workhorse before powered tools take over.",
+                    "Refined Obsidian gear beats Netherite on durability and damage while accepting Apothic Enchanting and Apotheosis affixes, making it an outstanding mid-game workhorse before powered tools take over.",
                 ],
             },
             {
@@ -836,8 +835,8 @@ TREES = [
                 "xp": 165,
                 "reward": "mekanism:scuba_mask mekanism:scuba_tank",
                 "desc": [
-                    "Craft a standard Jetpack and upgrade it with Steel and Bronze into the Armored Jetpack so you never sacrifice chestplate protection while flying. Fill it with Hydrogen by placing it in the right-hand slot of an Electrolytic Separator or Hydrogen Chemical Tank.",
-                    "Bind Mekanism's Chest Mode Switch key to cycle between Regular, Hover, and Disabled flight modes—Hover lets you hang motionless while building multiblocks or fighting bosses! Pair it with Armored Free Runners (charged with FE) to eliminate fall damage completely and gain smooth step-assist.",
+                    "Craft a standard Jetpack and upgrade it with Bronze, a Steel Block, and Diamond Dust into the Armored Jetpack so you never sacrifice chestplate protection while flying. Fill it with Hydrogen by placing it in the right-hand slot of an Electrolytic Separator or Hydrogen Chemical Tank.",
+                    "Bind Mekanism's Chest Mode Switch key to cycle between Normal, Hover, Vector, and Disabled flight modes—Hover lets you hang motionless while building multiblocks or fighting bosses! Pair it with Armored Free Runners (charged with FE) to eliminate fall damage completely and gain smooth step-assist.",
                 ],
             },
             {
@@ -853,7 +852,7 @@ TREES = [
                 "xp": 205,
                 "reward": "mekanism:chargepad mekanism:energy_tablet*2",
                 "desc": [
-                    "Forge the Atomic Disassembler using Atomic Alloys, Infused Alloys, Refined Obsidian, an Energy Tablet, and a Pressure Lattice keystone — press R in EMI for the exact recipe. Running purely on FE with zero durability loss, it mines stone, wood, dirt, and obsidian cleanly in one hotbar slot.",
+                    "Forge the Atomic Disassembler using Infused Alloys, Refined Obsidian, an Energy Tablet, and a Pressure Lattice keystone — press R in EMI for the exact recipe. Running purely on FE with zero durability loss, it mines stone, wood, dirt, and obsidian cleanly in one hotbar slot.",
                     "Shift-scroll (or press your Mekanism Item Mode Switch key) to cycle between Normal, Slow, Fast, and Off modes. Step onto a powered Chargepad—or link a Powah! Dimensional Player Transmitter—to keep it topped off automatically.",
                 ],
             },
@@ -871,7 +870,7 @@ TREES = [
                 "reward": "mekanism:module_base*4 mekanism:module_energy_unit*2",
                 "desc": [
                     "Build a powered Modification Station to install and extract Module Units inside the Meka-Tool and MekaSuit without losing modules when reconfiguring. In Vyx-Craft, forging the Meka-Tool requires The Otherside's Reinforced Echo Shard and a Tier 4 Boss trophy alongside Polonium Pellets, Ultimate Circuits, a Configurator, an Atomic Disassembler, and a Basic Induction Cell.",
-                    "Press the Module Tweaker keybind (default Alt+I) anytime to toggle installed modules on the fly—switching between Fortune, Silk Touch, Vein Mining, Blasting, Farming, and high-damage Combat modes without carrying extra tools.",
+                    "Press the Module Tweaker keybind (default Backslash) anytime to toggle installed modules on the fly—switching between Fortune, Silk Touch, Vein Mining, Blasting, Farming, and high-damage Combat modes without carrying extra tools.",
                 ],
             },
             {
@@ -916,13 +915,13 @@ TREES = [
                 "x": 17.5,
                 "y": 5.0,
                 "shape": "circle",
-                "deps": ["mek_jetpack_runners"],
+                "deps": ["mek_jetpack_runners", "mek_prc_hdpe"],
                 "item": "mekanism:hdpe_elytra mekanism:nutritional_liquifier mekanism:canteen",
                 "icon": "mekanism:hdpe_elytra",
                 "xp": 180,
                 "reward": "mekanism:hdpe_sheet*8 mekanism:flamethrower",
                 "desc": [
-                    "Upgrade a standard Elytra with HDPE Sheets and PlaSticks into the HDPE Reinforced Elytra—featuring higher durability and easy anvil repairs using cheap HDPE Sheets instead of Phantom Membranes.",
+                    "Upgrade a standard Elytra with HDPE Sheets and Atomic Alloys into the HDPE Reinforced Elytra—featuring higher durability and easy anvil repairs using cheap HDPE Sheets instead of Phantom Membranes.",
                     "Drop surplus steaks, Farmer's Delight meals, or golden carrots into a Nutritional Liquifier to convert them into dense Nutritional Paste, then fill a Canteen for instant zero-chew meals—and later pipe that same paste into a MekaSuit Helmet equipped with a Nutritional Injection Unit.",
                 ],
             },

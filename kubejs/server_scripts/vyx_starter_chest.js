@@ -69,6 +69,7 @@ const VYX_TOME_BOOKS = [
   'astralsorcery:tome',
   'hexerei:book_of_shadows',
   'hexalia:verdant_grimoire',
+  'wildernature:field_guide',
 ]
 
 // Loose starter books auto-granted by mods on first join are already inside the Sovereign Pack.
@@ -89,7 +90,7 @@ const VYX_DUPLICATE_STARTER_IDS = {
   'silentgear:guide_book': true,
   'silentgear:material_book': true,
   'silentgear:blueprint_package': true,
-  'fieldguide:field_guide': true,
+  'wildernature:field_guide': true,
   'neovitae:guide_book': true,
   'immersiveengineering:manual': true,
   'astralsorcery:tome': true,
@@ -210,15 +211,45 @@ function vyxSweepDuplicateStarterBooks(player) {
   }
 }
 
+// The entity tag alone is not proof enough (tags can be lost on death/clone),
+// so the granted set also lives in server persistent data, keyed by player UUID.
+var VYX_STARTER_FLAG_KEY = 'vyx_starter_granted'
+
+function vyxStarterHasFlag(server, uuidStr) {
+  try {
+    if (!server || !server.persistentData || !server.persistentData.contains(VYX_STARTER_FLAG_KEY)) return false
+    var flagObj = JSON.parse(String(server.persistentData.getString(VYX_STARTER_FLAG_KEY) || '{}'))
+    return !!(flagObj && flagObj[uuidStr])
+  } catch (e) {
+    console.error('[Vyx-Craft Starter Pack] Failed to read granted flag: ' + e)
+    return false
+  }
+}
+
+function vyxStarterSetFlag(server, uuidStr) {
+  try {
+    if (!server || !server.persistentData) return
+    var flagObj2 = {}
+    if (server.persistentData.contains(VYX_STARTER_FLAG_KEY)) {
+      flagObj2 = JSON.parse(String(server.persistentData.getString(VYX_STARTER_FLAG_KEY) || '{}')) || {}
+    }
+    flagObj2[uuidStr] = true
+    server.persistentData.putString(VYX_STARTER_FLAG_KEY, JSON.stringify(flagObj2))
+  } catch (e) {
+    console.error('[Vyx-Craft Starter Pack] Failed to write granted flag: ' + e)
+  }
+}
+
 function vyxGrantSovereignPack(player, server) {
   try {
     if (!player || !player.isAlive()) return
-    if (player.tags.contains('vyx_sovereign_pack')) return
+    if (player.tags.contains('vyx_sovereign_pack') || vyxStarterHasFlag(server, String(player.uuid))) return
 
     vyxSweepDuplicateStarterBooks(player)
     var baseStack = Item.of('sophisticatedbackpacks:netherite_backpack')
     var starterPack = vyxBuildStarterBackpack(baseStack)
     player.addTag('vyx_sovereign_pack')
+    vyxStarterSetFlag(server, String(player.uuid))
     player.give(starterPack)
     player.sendInventoryUpdate()
     console.info('[Vyx-Craft Starter Pack] Granted Vyx-Craft Sovereign Pack to ' + player.username)
@@ -251,11 +282,24 @@ PlayerEvents.loggedIn(function (event) {
   var player = event.player
   var server = event.server
   if (!player) return
-  if (player.tags.contains('vyx_sovereign_pack')) return
+  if (player.tags.contains('vyx_sovereign_pack')) {
+    // Backfill the server-side flag for players granted before it existed.
+    vyxStarterSetFlag(server, String(player.uuid))
+    return
+  }
+  if (vyxStarterHasFlag(server, String(player.uuid))) return
 
   // Schedule 10 ticks (0.5s) after join so singleplayer/multiplayer Overworld BackpackStorage,
   // player inventory sync, and other mods' first-join hooks have all finished initializing.
+  // Look the player up again: after a disconnect in between, the old object would swallow the pack.
+  var joinUuid = String(player.uuid)
   server.scheduleInTicks(10, function () {
-    vyxGrantSovereignPack(player, server)
+    var online = server.players
+    for (var onlineIdx = 0; onlineIdx < online.size(); onlineIdx++) {
+      if (String(online.get(onlineIdx).uuid) === joinUuid) {
+        vyxGrantSovereignPack(online.get(onlineIdx), server)
+        return
+      }
+    }
   })
 })

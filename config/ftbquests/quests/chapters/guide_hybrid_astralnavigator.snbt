@@ -82,7 +82,7 @@
 			size: 1.35d
 			tasks: [ { type: "checkmark", id: "5333DE9732DB0BF2" } ]
 			rewards: [
-				{ type: "xp", xp: 55, id: "6A76E12CDBC3B19E" }
+				{ type: "xp", xp: 60, id: "6A76E12CDBC3B19E" }
 				{
 					type: "item"
 					item: { id: "astralsorcery:stardust", count: 1 }
@@ -126,17 +126,17 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 155, id: "4473850B24057EB5" }
-				{
-					type: "item"
-					item: { id: "create:propeller", count: 1 }
-					count: 2
-					id: "1B502CAB9C268C9C"
-				}
+				{ type: "xp", xp: 160, id: "4473850B24057EB5" }
 				{
 					type: "item"
 					item: { id: "astralsorcery:stardust", count: 1 }
 					count: 4
+					id: "1B502CAB9C268C9C"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_carrot", count: 1 }
+					count: 6
 					id: "13FAD3F5E36900E5"
 				}
 			]
@@ -246,7 +246,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 240, id: "4F05A35C6F781FB2" }
+				{ type: "xp", xp: 280, id: "4F05A35C6F781FB2" }
 				{
 					type: "item"
 					item: { id: "deep_aether:skyjade", count: 1 }

@@ -82,7 +82,7 @@
 			size: 1.35d
 			tasks: [ { type: "checkmark", id: "2084FBE3C8F03513" } ]
 			rewards: [
-				{ type: "xp", xp: 40, id: "2F8407C2E767FA18" }
+				{ type: "xp", xp: 60, id: "2F8407C2E767FA18" }
 				{
 					type: "item"
 					item: { id: "goety:cursed_ingot", count: 1 }
@@ -120,7 +120,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 145, id: "4CD344728E6FC02C" }
+				{ type: "xp", xp: 170, id: "4CD344728E6FC02C" }
 				{
 					type: "item"
 					item: { id: "hexerei:sage_burning_plate", count: 1 }
@@ -196,7 +196,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 150, id: "3E97ABA04C6D54A5" }
+				{ type: "xp", xp: 190, id: "3E97ABA04C6D54A5" }
 				{
 					type: "item"
 					item: { id: "iceandfire:dragon_meal", count: 1 }
@@ -269,8 +269,8 @@
 				}
 				{
 					type: "item"
-					item: { id: "legendary_monsters:corrupted_soul", count: 1 }
-					count: 1
+					item: { id: "iceandfire:dragonsteel_fire_ingot", count: 1 }
+					count: 2
 					id: "4025FFDF23626897"
 				}
 			]

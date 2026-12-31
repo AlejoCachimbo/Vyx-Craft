@@ -82,17 +82,17 @@
 			size: 1.35d
 			tasks: [ { type: "checkmark", id: "72C66F0F360B45F1" } ]
 			rewards: [
-				{ type: "xp", xp: 55, id: "70B2A5FDF1CB7540" }
+				{ type: "xp", xp: 60, id: "70B2A5FDF1CB7540" }
 				{
 					type: "item"
-					item: { id: "relics:relic_experience_bottle", count: 1 }
-					count: 2
+					item: { id: "minecraft:golden_carrot", count: 1 }
+					count: 8
 					id: "6A617C4C224231A5"
 				}
 				{
 					type: "item"
-					item: { id: "waystones:return_scroll", count: 1 }
-					count: 2
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 8
 					id: "5FBFB5B40E6EAD3E"
 				}
 			]
@@ -126,17 +126,17 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 150, id: "5BC7AFEDD0C504E7" }
-				{
-					type: "item"
-					item: { id: "relics:relic_experience_bottle", count: 1 }
-					count: 3
-					id: "27572EA3C51008E4"
-				}
+				{ type: "xp", xp: 160, id: "5BC7AFEDD0C504E7" }
 				{
 					type: "item"
 					item: { id: "minecraft:golden_carrot", count: 1 }
 					count: 6
+					id: "27572EA3C51008E4"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 8
 					id: "65BC053C6ED0EF2A"
 				}
 			]
@@ -246,17 +246,17 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 260, id: "4B5C632823AA5184" }
-				{
-					type: "item"
-					item: { id: "relics:relic_experience_bottle", count: 1 }
-					count: 6
-					id: "202887F348D56F3C"
-				}
+				{ type: "xp", xp: 300, id: "4B5C632823AA5184" }
 				{
 					type: "item"
 					item: { id: "minecraft:golden_apple", count: 1 }
 					count: 2
+					id: "202887F348D56F3C"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 8
 					id: "30AFE3462D52AC2C"
 				}
 			]
@@ -287,8 +287,8 @@
 				}
 				{
 					type: "item"
-					item: { id: "relics:relic_experience_bottle", count: 1 }
-					count: 4
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 8
 					id: "22E4B21F77F7C961"
 				}
 			]

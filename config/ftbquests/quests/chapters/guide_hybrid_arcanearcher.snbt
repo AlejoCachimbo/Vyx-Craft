@@ -82,7 +82,7 @@
 			size: 1.35d
 			tasks: [ { type: "checkmark", id: "23C132F3D9E93EA9" } ]
 			rewards: [
-				{ type: "xp", xp: 40, id: "2C7A38E055152153" }
+				{ type: "xp", xp: 60, id: "2C7A38E055152153" }
 				{
 					type: "item"
 					item: { id: "ars_nouveau:source_gem", count: 1 }
@@ -120,23 +120,32 @@
 				}
 				{
 					type: "item"
-					item: { id: "spartan_weaponry_unofficial:huge_arrow_quiver", count: 1 }
+					item: {
+						id: "spartan_weaponry_unofficial:longbow_iron_strengthened"
+						count: 1
+					}
 					count: 1
 					id: "34AB59736AC62235"
+				}
+				{
+					type: "item"
+					item: { id: "spartan_weaponry_unofficial:explosive_arrow", count: 1 }
+					count: 4
+					id: "24EBFB07683707F3"
 				}
 			]
 			rewards: [
 				{ type: "xp", xp: 180, id: "6CDD8C29FA46272F" }
 				{
 					type: "item"
-					item: { id: "ars_nouveau:amplify_arrow", count: 1 }
-					count: 12
+					item: { id: "spartan_weaponry_unofficial:huge_arrow_quiver", count: 1 }
+					count: 1
 					id: "49BB66E7F4949806"
 				}
 				{
 					type: "item"
-					item: { id: "spartan_weaponry_unofficial:explosive_arrow", count: 1 }
-					count: 8
+					item: { id: "ars_nouveau:source_gem", count: 1 }
+					count: 4
 					id: "58C4FF37CCD3D0D9"
 				}
 			]
@@ -208,8 +217,8 @@
 				}
 				{
 					type: "item"
-					item: { id: "forbidden_arcanus:aureal_bottle", count: 1 }
-					count: 2
+					item: { id: "ars_nouveau:source_gem", count: 1 }
+					count: 4
 					id: "667E36BD854FD98F"
 				}
 			]

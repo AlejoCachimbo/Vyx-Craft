@@ -6,6 +6,133 @@
   "spreadFactor": 1.65,
   "idBasedSalt": true,
   "customSpreadFactors": [
+    // Keep hunts with narrow biome requirements at their native spacing.
+    {
+      "structure": "cataclysm:cursed_pyramid",
+      "factor": 1.0
+    },
+    {
+      "structure": "block_factorys_bosses:sandworm_nest",
+      "factor": 1.0
+    },
+    {
+      "structure": "block_factorys_bosses:yeti_hideout",
+      "factor": 1.0
+    },
+    {
+      "structure": "aquamirae:pirate_ship",
+      "factor": 1.0
+    },
+    {
+      "structure": "cataclysm:sunken_city",
+      "factor": 1.0
+    },
+    {
+      "structure": "mowziesmobs:umvuthana_groves",
+      "factor": 1.0
+    },
+    {
+      "structure": "bosses_of_mass_destruction:lich_tower",
+      "factor": 1.0
+    },
+    {
+      "structure": "block_factorys_bosses:dragon_tower",
+      "factor": 1.0
+    },
+    {
+      "structure": "block_factorys_bosses:kraken_ship",
+      "factor": 1.0
+    },
+    {
+      "structure": "block_factorys_bosses:underworld_arena",
+      "factor": 1.0
+    },
+    {
+      "structure": "cataclysm:frosted_prison",
+      "factor": 1.0
+    },
+    {
+      "structure": "cataclysm:acropolis",
+      "factor": 1.0
+    },
+    {
+      "structure": "cataclysm:ancient_factory",
+      "factor": 1.0
+    },
+    {
+      "structure": "cataclysm:soul_black_smith",
+      "factor": 1.0
+    },
+    {
+      "structure": "legendary_monsters:warped_fungussus_nest",
+      "factor": 1.0
+    },
+    {
+      "structure": "legendary_monsters:frostbitten_temple",
+      "factor": 1.0
+    },
+    {
+      "structure": "legendary_monsters:ancient_stronghold",
+      "factor": 1.0
+    },
+    {
+      "structure": "legendary_monsters:ancient_tower_remains",
+      "factor": 1.0
+    },
+    {
+      "structure": "legendary_monsters:cloudy_temple",
+      "factor": 1.0
+    },
+    {
+      "structure": "legendary_monsters:collapsed_kingdom",
+      "factor": 1.0
+    },
+    {
+      "structure": "legendary_monsters:shulker_tower",
+      "factor": 1.0
+    },
+    {
+      "structure": "legendary_monsters:space_station",
+      "factor": 1.0
+    },
+
+    // Rare biomes (swamps, deep oceans) or very wide native spacing already keep these far apart.
+    {
+      "structure": "graveyard:lich_prison_structure",
+      "factor": 1.0
+    },
+    {
+      "structure": "graveyard:haunted_house_structure",
+      "factor": 1.0
+    },
+    {
+      "structure": "hexerei:baba_yaga_hut",
+      "factor": 1.0
+    },
+    {
+      "structure": "hexerei:witch_hut",
+      "factor": 1.0
+    },
+    {
+      "structure": "hexerei:dark_coven",
+      "factor": 1.0
+    },
+    {
+      "structure": "iceandfire:hydra_cave",
+      "factor": 1.0
+    },
+    {
+      "structure": "irons_spellbooks:ice_spider_den",
+      "factor": 1.0
+    },
+    {
+      "structure": "betterwitchhuts:witch_circle",
+      "factor": 1.0
+    },
+    {
+      "structure": "betterwitchhuts:witch_hut",
+      "factor": 1.0
+    },
     {
       "structure": "minecraft:strongholds",
       "factor": 1.0

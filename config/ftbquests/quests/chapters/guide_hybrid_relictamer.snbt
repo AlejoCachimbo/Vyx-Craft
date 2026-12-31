@@ -82,7 +82,7 @@
 			size: 1.35d
 			tasks: [ { type: "checkmark", id: "61906D7C55ACC0D7" } ]
 			rewards: [
-				{ type: "xp", xp: 40, id: "194985B783DD5E34" }
+				{ type: "xp", xp: 60, id: "194985B783DD5E34" }
 				{
 					type: "item"
 					item: { id: "relics:relic_experience_bottle", count: 1 }
@@ -100,7 +100,7 @@
 		}
 		{
 			id: "4AE0289699FE2FB6"
-			icon: { id: "relics:pet_bone" }
+			icon: { id: "relics:hunting_belt" }
 			x: 2.5d
 			y: -2.5d
 			shape: "square"
@@ -108,7 +108,7 @@
 			tasks: [
 				{
 					type: "item"
-					item: { id: "relics:pet_bone", count: 1 }
+					item: { id: "relics:hunting_belt", count: 1 }
 					count: 1
 					id: "1E884AB2FE7DE0E0"
 				}
@@ -120,7 +120,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 135, id: "40BD2A29A327CC8D" }
+				{ type: "xp", xp: 170, id: "40BD2A29A327CC8D" }
 				{
 					type: "item"
 					item: { id: "relics:relic_experience_bottle", count: 1 }
@@ -196,7 +196,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 155, id: "4F23EC7279620F31" }
+				{ type: "xp", xp: 190, id: "4F23EC7279620F31" }
 				{
 					type: "item"
 					item: { id: "artifacts:lucky_scarf", count: 1 }
@@ -228,7 +228,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 270, id: "111523EFF43A93BE" }
+				{ type: "xp", xp: 300, id: "111523EFF43A93BE" }
 				{
 					type: "item"
 					item: { id: "minecraft:experience_bottle", count: 1 }

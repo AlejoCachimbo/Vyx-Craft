@@ -17,7 +17,8 @@ ServerEvents.recipes(event => {
     'aeronautics:levitite',
   ]).id('vyx:apex/grandartificer_1')
 
-  event.shapeless('4x immersive_aircraft:propeller', [
+  // Enhanced Propellers for the aircraft fleet: the plain propeller costs 1 iron ingot, so it is no shortcut.
+  event.shapeless('2x immersive_aircraft:enhanced_propeller', [
     'create:precision_mechanism',
     'create:railway_casing',
     'aeronautics:levitite',
@@ -25,7 +26,8 @@ ServerEvents.recipes(event => {
   ]).id('vyx:apex/grandartificer_2')
 
   // 2. Singularity Architect (industrialist, atomic, network)
-  event.shapeless('4x mekanism:alloy_atomic', [
+  // 2 Reinforced Alloy make 2 Atomic Alloy here, same as the Metallurgic Infuser. The shortcut skips the infuser step.
+  event.shapeless('2x mekanism:alloy_atomic', [
     'immersiveengineering:ingot_hop_graphite',
     'mekanism:alloy_reinforced',
     'mekanism:alloy_reinforced',
@@ -48,7 +50,8 @@ ServerEvents.recipes(event => {
     'create_enchantment_industry:super_experience_nugget',
   ]).id('vyx:apex/grandmagister_1')
 
-  event.shapeless('2x apotheosis:sigil_of_socketing', [
+  // Upgrade Orbs are consumed on every spell upgrade. The plain Sigil recipe already gives 3 from cheap parts.
+  event.shapeless('irons_spellbooks:upgrade_orb', [
     'irons_spellbooks:arcane_ingot',
     'ars_nouveau:source_gem_block',
     'create_enchantment_industry:brass_bookshelf',
@@ -180,7 +183,8 @@ ServerEvents.recipes(event => {
     'create:brass_ingot',
   ]).id('vyx:apex/spellwright_1')
 
-  event.shapeless('2x apotheosis:sigil_of_socketing', [
+  // Blank Runes come from a 3-loop sequenced assembly with a mana filling step. This gives 4 at once.
+  event.shapeless('4x irons_spellbooks:blank_rune', [
     'create_enchantment_industry:super_experience_nugget',
     'thaumaturge:plate_thaumium',
     'apotheosis:gem_fused_slate',
@@ -226,10 +230,13 @@ ServerEvents.recipes(event => {
   ]).id('vyx:apex/rocketeer_1')
 
   // 17. Bio-Machinist (industrialist, sourceweaver, druid)
-  event.shapeless('8x mekanism:bio_fuel', [
-    'createdieselgenerators:ethanol_bucket',
+  // Biofuel crushes from kelp and moss in the Mekanism crusher, so it is no shortcut. Biosteel saves the Foundry step.
+  event.shapeless('2x oritech:biosteel_ingot', [
+    'mekanism:bio_fuel',
+    'mekanism:bio_fuel',
     'ars_nouveau:source_gem',
     'hexalia:mutavis',
+    '#c:ingots/iron',
   ]).id('vyx:apex/biomachinist_1')
 
   event.shapeless('4x farmersdelight:rich_soil', [
@@ -240,7 +247,8 @@ ServerEvents.recipes(event => {
   ]).id('vyx:apex/biomachinist_2')
 
   // 18. Rift Express (railbaron, riftarcanist, enchanter)
-  event.shapeless('waystones:warp_stone', [
+  // Warp Plates are spent on every station. The Warp Stone recipe needs only a pearl and an emerald.
+  event.shapeless('2x waystones:warp_plate', [
     'create:railway_casing',
     'waystones:warp_dust',
     'forbidden_arcanus:xpetrified_orb',
@@ -268,8 +276,9 @@ ServerEvents.recipes(event => {
   ]).id('vyx:apex/siegemaster_1')
 
   // 21. Dragonsmith (industrialist, dragonlord, bladeforged)
+  // Steel comes from the shared steel tag. The IE steel ingot itself has no live recipe.
   event.shapeless('3x iceandfire:dragonsteel_ice_ingot', [
-    'immersiveengineering:ingot_steel',
+    '#c:ingots/steel',
     'iceandfire:ice_dragon_blood',
     'silentgear:crimson_steel_ingot',
     'oritech:biosteel_ingot',
@@ -284,7 +293,8 @@ ServerEvents.recipes(event => {
   ]).id('vyx:apex/thaumicwarrior_1')
 
   // 23. Arcane Archer (sourceweaver, ranger, riftarcanist)
-  event.shapeless('4x ars_nouveau:magebloom_fiber', [
+  // Reinforced Bow Frames upgrade every bow. Magebloom Fiber makes 4 from 1 magebloom plant.
+  event.shapeless('2x simplybows:upgrades/reinforced_bow_frame', [
     'ars_nouveau:source_gem',
     'simplybows:upgrades/enchanted_bow_string',
     'aether:ambrosium_shard',
@@ -300,18 +310,20 @@ ServerEvents.recipes(event => {
   ]).id('vyx:apex/radiantpaladin_1')
 
   // 25. Armored Conductor (railbaron, industrialist, ranger)
-  event.shapeless('4x immersiveengineering:plate_steel', [
+  // 2 steel ingots from the shared tag make 3 plates. The casing and handle pay for the extra plate.
+  event.shapeless('3x immersiveengineering:plate_steel', [
     'create:railway_casing',
-    'immersiveengineering:ingot_steel',
-    'immersiveengineering:ingot_steel',
+    '#c:ingots/steel',
+    '#c:ingots/steel',
     'spartan_weaponry_unofficial:handle',
   ]).id('vyx:apex/ironcommando_1')
 
   // 26. Aegis Vanguard (network, divine, werewolf)
+  // Silver comes from the shared silver tag. The Werewolves silver ingot itself has no live recipe.
   event.shapeless('3x enderio:end_steel_ingot', [
     'enderio:dark_steel_ingot',
     'divinerpg:shadow_bar',
-    'werewolves:silver_ingot',
+    '#c:ingots/silver',
     'pneumaticcraft:ingot_iron_compressed',
   ]).id('vyx:apex/aegisvanguard_1')
 
@@ -396,7 +408,7 @@ ServerEvents.recipes(event => {
   // 35. Moonseer (stargazer, werewolf, druid)
   event.shapeless('4x astralsorcery:stardust', [
     'astralsorcery:illumination_powder',
-    'werewolves:silver_ingot',
+    '#c:ingots/silver',
     'hexalia:celestial_crystal',
     'minecraft:lapis_lazuli',
   ]).id('vyx:apex/moonseer_1')
@@ -462,7 +474,8 @@ ServerEvents.recipes(event => {
   // =========================================================================
 
   // 43. Treasure Hunter (relichunter, realmwalker, riftarcanist)
-  event.shapeless('4x jewelry:citrine', [
+  // Socket Mounts go into every ring and necklace. Citrine mines from common ore.
+  event.shapeless('2x jewelry:socket_mount', [
     'relics:relic_experience_bottle',
     'twilightforest:steeleaf_ingot',
     'undergarden:regalium_crystal',
@@ -478,10 +491,12 @@ ServerEvents.recipes(event => {
   ]).id('vyx:apex/astralnavigator_1')
 
   // 45. Void Pilgrim (thaumic, realmwalker, demonologist)
-  event.shapeless('4x forbidden_arcanus:mundabitur_dust', [
+  // Twice the Mundabitur Dust of the plain recipe, for outer-realm materials.
+  // Moon Dust replaces the purple chalk, which is a lasting tool and not a spent ingredient.
+  event.shapeless('8x forbidden_arcanus:mundabitur_dust', [
     'thaumaturge:alumentum',
     'undergarden:utherium_crystal',
-    'occultism:chalk_purple',
+    'hexerei:moon_dust',
     'minecraft:phantom_membrane',
   ]).id('vyx:apex/voidpilgrim_1')
 
@@ -494,7 +509,8 @@ ServerEvents.recipes(event => {
   ]).id('vyx:apex/starforged_1')
 
   // 47. Frontier Fleet (railbaron, artillerist, beasttamer)
-  event.shapeless('3x create_radar:radar_bearing', [
+  // Fire Controllers direct every cannon. This saves one Precision Mechanism over the plain recipe.
+  event.shapeless('2x create_radar:fire_controller', [
     'create:railway_casing',
     'createbigcannons:cast_iron_ingot',
     'wildernature:bison_horn',

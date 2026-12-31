@@ -312,3 +312,240 @@ ServerEvents.recipes(event => {
     N: '#c:nuggets/gold',
   }).id('jewelry:gold_ring')
 })
+
+// Duplication loops (confirmed in live recipes). One step of each loop is removed or rebalanced.
+ServerEvents.recipes(event => {
+  // Ladder (7 sticks -> 3) crushed to 8 wood chips, then chips pressed back to sticks at 1 chip per stick.
+  event.remove({ id: 'createdieselgenerators:crushing/wood_chip_ladders' })
+
+  // Horse armour: occultism ritual uses 4 ingots/diamonds, silentgear salvaging returned 6.
+  for (let pair of [
+    ['golden_horse_armor', 'minecraft:gold_ingot'],
+    ['iron_horse_armor', 'minecraft:iron_ingot'],
+    ['diamond_horse_armor', 'minecraft:diamond'],
+  ]) {
+    let salvageId = 'silentgear:salvaging/' + pair[0]
+    event.remove({ id: salvageId })
+    event.custom({
+      type: 'silentgear:salvaging',
+      ingredient: { item: 'minecraft:' + pair[0] },
+      results: [{ id: pair[1], count: 4 }, { id: 'minecraft:leather', count: 1 }],
+    }).id(salvageId)
+  }
+
+  // Obsidian: grinder/pulverizer/IE crusher turned 1 obsidian into 4 powdered obsidian,
+  // and crystallize turns 1 powder back into 1 obsidian. Create crushing also returned the
+  // obsidian itself at 75% next to the powder. All of them now give 1 powder and nothing back.
+  for (let obs of [
+    { id: 'oritech:grinder/compat/enderio/dust/obsidian', type: 'oritech:grinder', time: 170 },
+    { id: 'oritech:pulverizer/compat/enderio/dust/obsidian', type: 'oritech:pulverizer', time: 140 },
+  ]) {
+    event.remove({ id: obs.id })
+    event.custom({
+      type: obs.type, time: obs.time,
+      ingredients: [{ tag: 'c:obsidians' }],
+      results: [{ id: 'create:powdered_obsidian', count: 1 }],
+    }).id(obs.id)
+  }
+  event.remove({ id: 'engineeredcompatibility:crusher/create/obsidian' })
+  event.remove({ id: 'create:crushing/obsidian' })
+  event.custom({
+    type: 'create:crushing',
+    ingredients: [{ item: 'minecraft:obsidian' }],
+    results: [{ id: 'create:powdered_obsidian', count: 1 }],
+    processing_time: 500,
+  }).id('create:crushing/obsidian')
+  event.remove({ id: 'create_ultimate_factory:crushing_cryingobsidian' })
+  event.custom({
+    type: 'create:crushing',
+    ingredients: [{ item: 'minecraft:crying_obsidian' }],
+    results: [
+      { id: 'create:powdered_obsidian', count: 1 },
+      { id: 'minecraft:amethyst_shard', count: 1, chance: 0.375 },
+    ],
+    processing_time: 500,
+  }).id('create_ultimate_factory:crushing_cryingobsidian')
+
+  // Diffusion turns a storage block (9 gems/dust) into an ore in stone. Crushing that ore
+  // gave 10 to 15 lapis or 12 redstone, so block -> ore -> block gained every cycle.
+  for (let diffId of [
+    'l2complements:diffusion/diffusion/lapis_ore',
+    'l2complements:diffusion/diffusion/deepslate_lapis_ore',
+    'l2complements:diffusion/diffusion/redstone_ore',
+    'l2complements:diffusion/diffusion/deepslate_redstone_ore',
+  ]) event.remove({ id: diffId })
+})
+
+// Confusing identical grids with unrelated results. Polymorph would hide one result
+// behind a choice, so these get distinct grids instead. Same-theme duplicates
+// (silver/copper armour sets, hazard stripes swap) are left to Polymorph on purpose.
+ServerEvents.recipes(event => {
+  // Plus grid of 5 iron ingots made both a cannonball and 8 shurikens. The cannonball now has a powder core.
+  event.remove({ id: 'block_factorys_bosses:cannonball' })
+  event.shaped('block_factorys_bosses:cannonball', [' I ', 'IGI', ' I '], {
+    I: '#c:ingots/iron',
+    G: 'minecraft:gunpowder',
+  }).id('block_factorys_bosses:cannonball')
+
+  // Full grid of iron plates made both 1 radar plate block and 64 ad_astra iron platings.
+  event.remove({ id: 'create_radar:cutting/radar_plate' })
+  event.shaped('create_radar:radar_plate_block', ['PPP', 'PIP', 'PPP'], {
+    P: '#c:plates/iron',
+    I: '#c:ingots/iron',
+  }).id('create_radar:cutting/radar_plate')
+
+  // Barrel between 2 iron plates made both an oil barrel and an item silo.
+  // The item silo conversion from an item vault stays.
+  event.remove({ id: 'create_connected:crafting/kinetics/item_silo' })
+
+  // Two end stone bricks made both pillars, 1 from cataclysm and 2 from goety.
+  event.remove({ id: 'goety:end/end_stone_pillar' })
+  event.shaped('2x goety:end_stone_pillar', ['#', '#', '#'], {
+    '#': 'minecraft:end_stone_bricks',
+  }).id('goety:end/end_stone_pillar')
+})
+
+// Recipes that fail to parse at boot. Where the result and ingredients exist in the
+// live pack, the recipe is restored below with the correct format. The removals here
+// are for ids whose items do not exist at all, so nothing playable is lost.
+ServerEvents.recipes(event => {
+  for (let brokenId of [
+    // cataclysm_spellbooks mechanical items (gauntlet_of_*, mechanical_scrap, murasama_blade...) are not registered.
+    'cataclysm_spellbooks:the_subjugator_upgrade', 'cataclysm_spellbooks:the_ordeal_upgrade',
+    'cataclysm_spellbooks:the_nightstalker_upgrade', 'cataclysm_spellbooks:the_combuster_upgrade',
+    'cataclysm_spellbooks:the_berserker_upgrade', 'cataclysm_spellbooks:murasama',
+    'cataclysm_spellbooks:mechanical_brace', 'cataclysm_spellbooks:excel_upgrade_mana',
+    'cataclysm_spellbooks:excel_upgrade_resistence', 'cataclysm_spellbooks:excel_upgrade_cooldown',
+    'cataclysm_spellbooks:engineers_power_glove',
+    // mysticalagriculture essence items are not registered (no items in that namespace at all).
+    'mysticalagriculture:arlemite_ingots_from_essence', 'mysticalagriculture:eden_fragments_from_essence',
+    'mysticalagriculture:oxdrite_ingots_from_essence', 'mysticalagriculture:wildwood_fragments_from_essence',
+    'mysticalagriculture:realmite_ingots_from_essence', 'mysticalagriculture:apalachia_fragments_from_essence',
+    'mysticalagriculture:anthracite_from_essence', 'mysticalagriculture:torridite_ingots_from_essence',
+    'mysticalagriculture:skythern_fragments_from_essence', 'mysticalagriculture:rupee_ingots_from_essence',
+    'mysticalagriculture:bloodgems_from_essence', 'mysticalagriculture:mortum_fragments_from_essence',
+    // ad_astra_recycling tiers 5-11 pour into ad_extendra ingots, which are not registered.
+    'ad_astra_recycling:recyclingtier_5', 'ad_astra_recycling:recyclingtier_6',
+    'ad_astra_recycling:recyclingtier_7', 'ad_astra_recycling:recyclingtier_8',
+    'ad_astra_recycling:recyclingtier_9', 'ad_astra_recycling:recyclingtier_10',
+    'ad_astra_recycling:recyclingtier_11',
+    // moremekasuitmodules recipes reference tacz:attachment, which is not registered.
+    'moremekasuitmodules:module_quick_aiming_unit', 'moremekasuitmodules:module_quick_sprintshoot_unit',
+    'moremekasuitmodules:module_recoil_offset_unit', 'moremekasuitmodules:module_quick_reloading_unit',
+    'moremekasuitmodules:thirst/crafting/module_automatic_drinking_unit',
+    // engineeredcompatibility cloche recipes for hexalia plants that are not registered.
+    'engineeredcompatibility:cloche/hexalia/duckweed', 'engineeredcompatibility:cloche/hexalia/hexed_bullrush',
+    'engineeredcompatibility:cloche/hexalia/henbane',
+    // create_vampirism blood_feeder item is not registered.
+    'create_vampirism:vampire/blood_feeder',
+  ]) event.remove({ id: brokenId })
+})
+
+// Restored recipes. Formats copied from working entries in the live pack.
+ServerEvents.recipes(event => {
+  // farmers_spell Create filling used an unknown fluid ingredient type. Working
+  // filling recipes use neoforge:single with a fluid id and amount.
+  for (let drink of ['catacombs_wine', 'amethyst_tequila', 'original_nectar', 'ice_venom_wine']) {
+    let fillId = 'farmers_spell:create_compat/create_fill_' + drink
+    event.remove({ id: fillId })
+    event.custom({
+      type: 'create:filling',
+      ingredients: [
+        { item: 'minecraft:glass_bottle' },
+        { type: 'neoforge:single', fluid: 'farmers_spell:' + drink, amount: 250 },
+      ],
+      results: [{ id: 'farmers_spell:' + drink, count: 1 }],
+    }).id(fillId)
+  }
+
+  // malum spirit repair compat recipes have no validItems key (and un-namespaced spirit
+  // types for undergarden), so they never loaded. Restored with explicit item lists.
+  function spiritRepair(repairId, repairMaterial, spirits, validItems, pct) {
+    event.remove({ id: repairId })
+    event.custom({
+      type: 'malum:spirit_repair',
+      durabilityPercentage: pct,
+      repairMaterial: repairMaterial,
+      spirits: spirits,
+      validItems: validItems,
+    }).id(repairId)
+  }
+  spiritRepair('malum:malum/spirit_repair/occultism/white_chalk',
+    { item: 'occultism:burnt_otherstone', count: 1 },
+    [{ type: 'malum:arcane', count: 8 }], ['occultism:chalk_white'], 1)
+  spiritRepair('malum:malum/spirit_repair/occultism/red_chalk',
+    { item: 'occultism:afrit_essence', count: 1 },
+    [{ type: 'malum:arcane', count: 8 }], ['occultism:chalk_red'], 1)
+  spiritRepair('malum:malum/spirit_repair/occultism/purple_chalk',
+    { tag: 'c:dusts/obsidian', count: 2 },
+    [{ type: 'malum:arcane', count: 8 }], ['occultism:chalk_purple'], 1)
+  spiritRepair('malum:malum/spirit_repair/occultism/gold_chalk',
+    { tag: 'c:dusts/gold', count: 1 },
+    [{ type: 'malum:arcane', count: 8 }], ['occultism:chalk_gold'], 1)
+  spiritRepair('malum:malum/spirit_repair/hexerei/broom',
+    { item: 'hexerei:mandrake_root', count: 4 },
+    [{ type: 'malum:arcane', count: 16 }, { type: 'malum:aerial', count: 16 }, { type: 'malum:eldritch', count: 16 }],
+    ['hexerei:broom_brush', 'hexerei:herb_enhanced_broom_brush', 'hexerei:wet_broom_brush', 'hexerei:wet_herb_enhanced_broom_brush'], 1.0)
+  spiritRepair('malum:malum/spirit_repair/hexerei/witch_armor',
+    { item: 'hexerei:infused_fabric', count: 4 },
+    [{ type: 'malum:arcane', count: 8 }, { type: 'malum:wicked', count: 8 }, { type: 'malum:eldritch', count: 8 }],
+    ['hexerei:witch_boots', 'hexerei:witch_chestplate', 'hexerei:witch_helmet'], 0.5)
+  function undergardenGear(prefix, tools) {
+    return tools.map(suffix => 'undergarden:' + prefix + '_' + suffix)
+  }
+  let underTools = ['axe', 'boots', 'chestplate', 'helmet', 'hoe', 'leggings', 'pickaxe', 'shovel', 'sword']
+  spiritRepair('malum:malum/spirit_repair/undergarden/utherium',
+    { item: 'undergarden:utherium_crystal', count: 2 },
+    [{ type: 'malum:arcane', count: 12 }, { type: 'malum:infernal', count: 12 }],
+    undergardenGear('utherium', underTools), 0.5)
+  spiritRepair('malum:malum/spirit_repair/undergarden/cloggrum',
+    { item: 'undergarden:cloggrum_ingot', count: 2 },
+    [{ type: 'malum:earthen', count: 12 }],
+    undergardenGear('cloggrum', underTools.concat(['battleaxe'])), 0.5)
+  spiritRepair('malum:malum/spirit_repair/undergarden/froststeel',
+    { item: 'undergarden:froststeel_ingot', count: 2 },
+    [{ type: 'malum:aqueous', count: 8 }, { type: 'malum:arcane', count: 4 }],
+    undergardenGear('froststeel', underTools), 0.5)
+  spiritRepair('malum:malum/spirit_repair/undergarden/forgotten',
+    { item: 'undergarden:forgotten_ingot', count: 1 },
+    [{ type: 'malum:earthen', count: 20 }, { type: 'malum:arcane', count: 12 }, { type: 'malum:eldritch', count: 2 }],
+    undergardenGear('forgotten', ['axe', 'battleaxe', 'hoe', 'pickaxe', 'shovel', 'sword']), 0.75)
+  spiritRepair('malum:malum/spirit_repair/undergarden/slingshot',
+    { item: 'undergarden:twistytwig', count: 1 },
+    [{ type: 'malum:earthen', count: 2 }], ['undergarden:slingshot'], 0.5)
+
+  // malum grim talc milling used the old item/count result format. Live format uses id.
+  event.remove({ id: 'malum:create/milling/grim_talc' })
+  event.custom({
+    type: 'create:milling',
+    ingredients: [{ item: 'malum:grim_talc' }],
+    results: [
+      { id: 'minecraft:bone_meal', count: 6 },
+      { id: 'minecraft:yellow_dye', count: 1, chance: 0.25 },
+      { id: 'minecraft:bone_meal', count: 4, chance: 0.25 },
+    ],
+    processing_time: 100,
+  }).id('malum:create/milling/grim_talc')
+
+  // undergardendelight gloomgourd pattern referenced symbol G but the key defined 1.
+  event.remove({ id: 'undergardendelight:gloomgourd_from_slices' })
+  event.shaped('undergarden:gloomgourd', ['GG', 'GG'], {
+    G: 'undergardendelight:gloomgourd_slice',
+  }).id('undergardendelight:gloomgourd_from_slices')
+
+  // farmersdelight silentgear netherwood cutting used string tool actions that do not parse.
+  event.remove({ id: 'farmersdelight:integration/silentgear/cutting/netherwood' })
+  event.custom({
+    type: 'farmersdelight:cutting',
+    ingredients: [{ item: 'silentgear:netherwood_log' }],
+    tool: [
+      { action: 'axe_strip', type: 'farmersdelight:item_ability' },
+      { tag: 'minecraft:axes' },
+    ],
+    result: [
+      { item: { id: 'silentgear:stripped_netherwood_log', count: 1 } },
+      { item: { id: 'farmersdelight:tree_bark', count: 1 } },
+    ],
+    sound: { sound_id: 'minecraft:item.axe.strip' },
+  }).id('farmersdelight:integration/silentgear/cutting/netherwood')
+})

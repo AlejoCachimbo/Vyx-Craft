@@ -148,13 +148,16 @@ StartupEvents.registry('item', event => {
   })
 })
 
-// Emblems and Paragon Emblems are kept when crafting.
+// Emblems, Paragon Emblems and Crests are kept when crafting.
 // Automatic crafters only look at the item's own remainder.
 ItemEvents.modification(event => {
   event.modify(/^vyx:emblem_/, item => {
     item.setCraftingRemainder(item.item())
   })
   event.modify(/^vyx:paragon_/, item => {
+    item.setCraftingRemainder(item.item())
+  })
+  event.modify(/^vyx:crest_/, item => {
     item.setCraftingRemainder(item.item())
   })
 })

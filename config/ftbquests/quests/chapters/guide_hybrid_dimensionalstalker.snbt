@@ -82,7 +82,7 @@
 			size: 1.35d
 			tasks: [ { type: "checkmark", id: "29BD64990B03A74F" } ]
 			rewards: [
-				{ type: "xp", xp: 55, id: "29980DE6C9978304" }
+				{ type: "xp", xp: 60, id: "29980DE6C9978304" }
 				{
 					type: "item"
 					item: { id: "twilightforest:ironwood_ingot", count: 1 }
@@ -126,7 +126,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 155, id: "23C17D8B3FE592BD" }
+				{ type: "xp", xp: 160, id: "23C17D8B3FE592BD" }
 				{
 					type: "item"
 					item: { id: "vampirism:blood_bottle", count: 1 }
@@ -246,7 +246,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 245, id: "42F96047636EFCA5" }
+				{ type: "xp", xp: 290, id: "42F96047636EFCA5" }
 				{
 					type: "item"
 					item: { id: "minecraft:golden_apple", count: 1 }

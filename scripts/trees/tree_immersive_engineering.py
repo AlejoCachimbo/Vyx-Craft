@@ -70,7 +70,7 @@ TREES = [
                 "size": 1.2,
                 "desc": [
                     "Surround a Creosote Oil bucket with 8 wooden planks to make Treated Wood, then build an Engineer's Workbench (2 blocks wide).",
-                    "Place Engineer's Blueprints in the workbench slot to craft Mechanical Components, Vacuum Tubes, Graphite Electrodes, Metal Press Molds, and ammo. You also install upgrades onto your Drill, Revolver, Railgun, and Shield here.",
+                    "Place Engineer's Blueprints in the workbench slot to craft Mechanical Components, Vacuum Tubes, Metal Press Molds, and ammo. You also install upgrades onto your Drill, Revolver, Railgun, and Shield here.",
                 ],
             },
             {
@@ -86,7 +86,7 @@ TREES = [
                 "xp": 100,
                 "shape": "square",
                 "desc": [
-                    "Craft 27 Blast Bricks from nether bricks, bricks, and magma cream, stack them in a solid 3x3x3 cube, and strike the center with your Engineer's Hammer.",
+                    "Craft 27 Blast Bricks from nether bricks, bricks, and a magma block, stack them in a solid 3x3x3 cube, and strike the center with your Engineer's Hammer.",
                     "Load iron ingots and Coal Coke to smelt Steel Ingots and Slag. Steel is unified across the pack with Mekanism and Create, and unlocks Heavy Engineering Blocks, HV wiring, and advanced machines.",
                 ],
             },
@@ -140,7 +140,7 @@ TREES = [
                 "size": 1.2,
                 "desc": [
                     "Assemble the 5x3x3 Crusher using Steel Scaffolding, 10 Light Engineering Blocks, 1 Redstone Engineering Block, Steel Fences, and 9 Hoppers, following the manual's blueprint.",
-                    "Drop raw ores or ore blocks into the top hopper to crush them into metal grits with bonus secondary dust outputs. Supply steady MV or HV power to the top port and keep entities out of the blades.",
+                    "Drop raw ores or ore blocks into the top hopper to crush them into metal grits with bonus secondary dust outputs. Supply steady FE power to the top port and keep entities out of the blades.",
                 ],
             },
             {
@@ -158,7 +158,7 @@ TREES = [
                 "size": 1.3,
                 "desc": [
                     "Build the 5x5x5 Arc Furnace from Reinforced Blast Bricks, Steel Sheetmetal, 5 Heavy Engineering Blocks, 10 Light Engineering Blocks, 1 Redstone Engineering Block, Steel Scaffolding, and a Cauldron.",
-                    "Insert 3 Graphite Electrodes (pressed from HOP Graphite Ingots made in the Industrial Squeezer). The Arc Furnace smelts 12 stacks in parallel, alloys iron with coke dust into steel fast, and recycles metal tools and armor back into ingots.",
+                    "Insert 3 Graphite Electrodes. Shape them in the Bottling Machine from HOP Graphite Dust and Creosote Oil with a Rod Mold. The Arc Furnace smelts large batches at once through its graphite electrodes, alloys iron with coke dust into steel fast, and recycles metal tools and armor back into ingots.",
                 ],
             },
             # =================================================================
@@ -195,7 +195,7 @@ TREES = [
                 "shape": "square",
                 "desc": [
                     "Place a Kinetic Dynamo and attach up to three Water Wheels on the front face, then flow water over the top and under the bottom of the wheels for continuous passive FE.",
-                    "For open-air builds, mount a Windmill on the Kinetic Dynamo at high Y-levels and attach Tough Fabric sails to boost output during rain and storms.",
+                    "For open-air builds, mount a Windmill on the Kinetic Dynamo at high Y-levels and attach Tough Fabric sails to boost output. Rain and storms also increase windmill output on their own.",
                 ],
             },
             {
@@ -228,7 +228,7 @@ TREES = [
                 "xp": 115,
                 "shape": "square",
                 "desc": [
-                    "Alloy gold and silver into Electrum to craft MV Wire Coils, MV Connectors, and MV Relays. MV lines carry four times the throughput of LV lines over longer spans.",
+                    "Alloy gold and silver into Electrum to craft MV Wire Coils, MV Connectors, and MV Relays. MV lines carry four times the throughput of LV lines.",
                     "Use a Transformer block to step safely between LV and MV networks without replacing every low-voltage connector in your workshop.",
                 ],
             },
@@ -262,7 +262,7 @@ TREES = [
                 "xp": 110,
                 "shape": "circle",
                 "desc": [
-                    "Place an External Heater next to a vanilla furnace and feed it FE to smelt items without coal, and even boost smelting speed. Use the Engineer's Multimeter to check stored FE and wire loads.",
+                    "Place an External Heater next to a vanilla furnace and feed it FE to smelt items without coal, and even boost smelting speed. Use a Voltmeter to check stored FE and wire loads.",
                     "Place a Charging Station on a powered wire to recharge your Railgun, Accumulator Backpack, and other FE-powered tools from any mod in the pack.",
                 ],
             },
@@ -282,7 +282,7 @@ TREES = [
                 "xp": 130,
                 "shape": "square",
                 "desc": [
-                    "Break grass for Industrial Hemp Seeds and craft a Garden Cloche from glass, treated wood, iron, and a Vacuum Tube. Supply water to the bottom port and FE to the top port.",
+                    "Break grass for Industrial Hemp Seeds and craft a Garden Cloche from Glass, an Iron Component, a Light Bulb, and a Basic Engineering component. Supply water to the bottom port and FE to the top port.",
                     "Insert soil and seeds (hemp, wheat, melons, potatoes, or modded crops) to harvest automatically out the front port. Adding bone meal or Industrial Fertilizer speeds growth further.",
                 ],
             },
@@ -372,7 +372,7 @@ TREES = [
                 "shape": "square",
                 "desc": [
                     "Craft 8 Kiln Bricks from bricks and sandstone, stack them into a 2x2x2 cube, and strike any side with your Engineer's Hammer to form the Alloy Kiln.",
-                    "Use it to smelt Copper plus Nickel into Constantan (for Thermoelectric Generators), Gold plus Silver into Electrum (for MV wiring), and glass plus iron/green dye into Insulating Glass.",
+                    "Use it to smelt Copper plus Nickel into Constantan (for Thermoelectric Generators), Gold plus Silver into Electrum (for MV wiring), and glass plus iron dust into Insulating Glass.",
                 ],
             },
             {
@@ -447,17 +447,17 @@ TREES = [
             {
                 "id": "ie_duroplast_circuits",
                 "title": "Duroplast & Circuit Workbench",
-                "subtitle": "Press Duroplast sheets and solder Circuit Backplanes for high-tier tech",
+                "subtitle": "Press plastic sheets and solder Circuit Backplanes for high-tier tech",
                 "x": 17.5,
                 "y": 2.5,
                 "deps": ["ie_arc_furnace"],
-                "item": "immersiveengineering:circuit_table pneumaticcraft:plastic",
+                "item": "immersiveengineering:circuit_table oritech:plastic_sheet",
                 "icon": "immersiveengineering:circuit_table",
                 "reward": "immersiveengineering:circuit_board*2 immersiveengineering:component_electronic_adv*2",
                 "xp": 210,
                 "shape": "square",
                 "desc": [
-                    "Mix Ethanol with Silver in the Refinery to get Acetaldehyde, then react Acetaldehyde with Creosote Oil into Phenolic Resin and cast unified Plastic sheets in the Bottling Machine (Duroplast, Oritech Plastic, and PneumaticCraft Plastic unify to PneumaticCraft Plastic).",
+                    "Mix Ethanol with Silver in the Refinery to get Acetaldehyde, then react Acetaldehyde with Creosote Oil into Phenolic Resin. Bottle the resin with a Plate Mold in the Bottling Machine to cast plastic for high-tier chassis and circuit work. This pack merges every plastic, so the machine gives you Oritech Plastic Sheets instead of Duroplast Sheets.",
                     "Craft the Engineer's Circuit Workbench to assemble Circuit Backplanes and Advanced Electronic Components needed for Turrets, Automated Workbenches, and cross-mod electronics.",
                 ],
             },
@@ -545,7 +545,7 @@ TREES = [
                 "xp": 215,
                 "shape": "diamond",
                 "desc": [
-                    "Charge the Railgun in a Charging Station or from an Accumulator Backpack, then load iron, steel, aluminum, or graphite rods in your inventory to fire high-damage kinetic shots.",
+                    "Charge the Railgun in a Charging Station or from an Accumulator Backpack, then load iron, steel, aluminum, or graphite rods in your inventory to fire high-damage kinetic shots. In Vyx-Craft, crafting the Railgun also requires a Ballistic Core keystone.",
                     "For base defense, build Gun Turrets (fed with revolver cartridges) or Chemthrower Turrets (fed with fluids) and configure their targeting filters for hostile mobs.",
                 ],
             },
@@ -565,7 +565,7 @@ TREES = [
                 "xp": 180,
                 "shape": "hexagon",
                 "desc": [
-                    "Engineered Compatibility links Immersive Engineering and PneumaticCraft fuel chains directly. Your IE Diesel Generator can burn PneumaticCraft Diesel and Kerosene from an Oil Refinery.",
+                    "Engineered Compatibility links Immersive Engineering and PneumaticCraft fuel chains directly. Your IE Diesel Generator burns any biodiesel in the shared biodiesel fluid tag, including PneumaticCraft Biodiesel from its Fluid Mixer.",
                     "In reverse, brew High-Cetane Biodiesel in IE and burn it inside PneumaticCraft Liquid Compressors for high-density compressed air.",
                 ],
             },

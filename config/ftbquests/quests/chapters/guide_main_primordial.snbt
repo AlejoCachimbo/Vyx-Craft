@@ -519,7 +519,7 @@
 		}
 		{
 			id: "77F154834BADF259"
-			icon: { id: "wildernature:fur_cloak" }
+			icon: { id: "werewolves:wolf_berries" }
 			x: 3.0d
 			y: -3.5d
 			shape: "hexagon"
@@ -527,8 +527,8 @@
 			tasks: [
 				{
 					type: "item"
-					item: { id: "wildernature:fur_cloak", count: 1 }
-					count: 1
+					item: { id: "werewolves:wolf_berries", count: 1 }
+					count: 4
 					id: "5D26ED5FBB9E21F1"
 				}
 			]
@@ -579,7 +579,7 @@
 					id: "27DD436D583CFD7C"
 				}
 			]
-			dependencies: [ "77F154834BADF259" ]
+			dependencies: [ "20F718DB7B713526" ]
 		}
 		{
 			id: "6631B414F67043B8"
@@ -611,7 +611,7 @@
 					id: "70C87FF7A7D4094F"
 				}
 			]
-			dependencies: [ "5298543D4C8B6DC9" ]
+			dependencies: [ "20F718DB7B713526" ]
 		}
 		{
 			id: "32FC298DB2298286"
@@ -675,7 +675,7 @@
 					id: "3AD6C814E18B3FD4"
 				}
 			]
-			dependencies: [ "32FC298DB2298286" ]
+			dependencies: [ "20F718DB7B713526" ]
 		}
 		{
 			id: "62F4186D9E021A4C"
@@ -707,7 +707,7 @@
 					id: "7C99FA6E6114C838"
 				}
 			]
-			dependencies: [ "385ACC9048DA5FCD" ]
+			dependencies: [ "20F718DB7B713526" ]
 		}
 		{
 			id: "4990E41A7006D878"
@@ -882,7 +882,7 @@
 			size: 1.4d
 			tasks: [ { type: "checkmark", id: "272E35D146D5B376" } ]
 			rewards: [
-				{ type: "xp", xp: 1000, id: "6D1053529D890105" }
+				{ type: "xp", xp: 600, id: "6D1053529D890105" }
 				{
 					type: "item"
 					item: { id: "vyx:paragon_primordial", count: 1 }
@@ -1212,7 +1212,7 @@
 				}
 				{
 					type: "item"
-					item: { id: "werewolves:dark_pelt", count: 1 }
+					item: { id: "werewolves:cracked_bone", count: 1 }
 					count: 2
 					id: "272E40CECB3FE56E"
 				}
@@ -1259,14 +1259,14 @@
 				{ type: "xp", xp: 240, id: "276FEFA0004B10F1" }
 				{
 					type: "item"
-					item: { id: "werewolves:werewolf_minion_upgrade_enhanced", count: 1 }
-					count: 1
+					item: { id: "minecraft:emerald", count: 1 }
+					count: 6
 					id: "2B767EAB4E81837D"
 				}
 				{
 					type: "item"
-					item: { id: "minecraft:emerald", count: 1 }
-					count: 6
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 12
 					id: "2EADC8BB72307A9F"
 				}
 			]
@@ -1364,8 +1364,8 @@
 				}
 				{
 					type: "item"
-					item: { id: "werewolves:white_pelt", count: 1 }
-					count: 2
+					item: { id: "werewolves:dark_pelt", count: 1 }
+					count: 4
 					id: "6361B95806168AFD"
 				}
 				{
@@ -1379,14 +1379,14 @@
 				{ type: "xp", xp: 270, id: "2CD196B16F1B75EF" }
 				{
 					type: "item"
-					item: { id: "werewolves:white_pelt", count: 1 }
+					item: { id: "minecraft:diamond", count: 1 }
 					count: 4
 					id: "73BF875943EECD2D"
 				}
 				{
 					type: "item"
-					item: { id: "minecraft:diamond", count: 1 }
-					count: 4
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 16
 					id: "3316060D2E7A7A90"
 				}
 			]
@@ -1519,8 +1519,8 @@
 				{ type: "xp", xp: 80, id: "54C981E2186A4490" }
 				{
 					type: "item"
-					item: { id: "minecraft:heart_of_the_sea", count: 1 }
-					count: 1
+					item: { id: "minecraft:prismarine_crystals", count: 1 }
+					count: 8
 					id: "1AA4BF5DB66D8FB8"
 				}
 				{
@@ -1627,14 +1627,14 @@
 				{ type: "xp", xp: 115, id: "587FF8E5E7A17DEE" }
 				{
 					type: "item"
-					item: { id: "iceandfire:shiny_scales", count: 1 }
-					count: 4
+					item: { id: "minecraft:diamond", count: 1 }
+					count: 2
 					id: "6B86E1C74D3414A3"
 				}
 				{
 					type: "item"
-					item: { id: "minecraft:diamond", count: 1 }
-					count: 4
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 8
 					id: "322E56F9DA440859"
 				}
 			]
@@ -1659,6 +1659,12 @@
 					item: { id: "naturalist:clam_meat", count: 1 }
 					count: 2
 					id: "3CC516E004D8BB64"
+				}
+				{
+					type: "item"
+					item: { id: "hybrid_aquatic:raw_crab", count: 1 }
+					count: 2
+					id: "4D502E6FBAEEEF42"
 				}
 			]
 			rewards: [
@@ -1736,7 +1742,7 @@
 				{
 					type: "item"
 					item: { id: "aquamirae:abyssal_amethyst", count: 1 }
-					count: 4
+					count: 2
 					id: "7F3C1BC91CC21431"
 				}
 				{
@@ -1857,6 +1863,38 @@
 			dependencies: [ "251F62BAB064C3A6", "1F291334B2B93925" ]
 		}
 		{
+			id: "7811DD1CFD74DB20"
+			icon: { id: "hybrid_aquatic:raw_crab" }
+			x: 17.0d
+			y: -17.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "kill"
+					entity: "hybrid_aquatic:barracuda"
+					value: 1
+					id: "4DFE64C788573925"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 200, id: "7672C13B0C07FCB4" }
+				{
+					type: "item"
+					item: { id: "hybrid_aquatic:cooked_crab", count: 1 }
+					count: 4
+					id: "4BB64025426B4E20"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 12
+					id: "35D7C235FB856FF3"
+				}
+			]
+			dependencies: [ "14062B13B2B2A95D" ]
+		}
+		{
 			id: "35850EEF230C74E4"
 			icon: { id: "vyx:emblem_mariner" }
 			x: 23.0d
@@ -1887,9 +1925,15 @@
 				}
 				{
 					type: "item"
-					item: { id: "minecraft:nether_star", count: 1 }
-					count: 1
+					item: { id: "minecraft:diamond", count: 1 }
+					count: 4
 					id: "4A8F312C9657C4F6"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 24
+					id: "15D63CDA87D0BEB9"
 				}
 			]
 			dependencies: [ "2213EB8BF3F5CF82", "773588884E56BEFD" ]
@@ -1945,12 +1989,6 @@
 					item: { id: "iceandfire:dragon_flute", count: 1 }
 					count: 1
 					id: "2BDA99C0CAB63643"
-				}
-				{
-					type: "item"
-					item: { id: "iceandfire:silver_ingot", count: 1 }
-					count: 2
-					id: "2E43254D84BFF9E7"
 				}
 			]
 			rewards: [
@@ -2229,8 +2267,8 @@
 				{ type: "xp", xp: 230, id: "62EB827F95634D24" }
 				{
 					type: "item"
-					item: { id: "iceandfire:dragonsteel_fire_ingot", count: 1 }
-					count: 2
+					item: { id: "minecraft:iron_ingot", count: 1 }
+					count: 8
 					id: "20CF8E33BF1DAA14"
 				}
 				{
@@ -2290,15 +2328,9 @@
 			tasks: [
 				{
 					type: "item"
-					item: { id: "draconicevolution:crafting_core", count: 1 }
-					count: 1
-					id: "5394CF7B0255D0F8"
-				}
-				{
-					type: "item"
 					item: { id: "draconicevolution:basic_crafting_injector", count: 1 }
 					count: 4
-					id: "6D16C651498C53E1"
+					id: "5394CF7B0255D0F8"
 				}
 			]
 			rewards: [
@@ -2661,14 +2693,14 @@
 				{ type: "xp", xp: 65, id: "2DE0DD0E59C8A0CF" }
 				{
 					type: "item"
-					item: { id: "minecraft:copper_ingot", count: 1 }
-					count: 8
+					item: { id: "minecraft:gold_ingot", count: 1 }
+					count: 4
 					id: "6345C097BAB18DED"
 				}
 				{
 					type: "item"
-					item: { id: "minecraft:iron_ingot", count: 1 }
-					count: 4
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 8
 					id: "59800EA65D47397C"
 				}
 			]
@@ -2967,6 +2999,38 @@
 			dependencies: [ "1B802B2E894D9888", "2D76E3190177E14D" ]
 		}
 		{
+			id: "4BBD5EC20579608F"
+			icon: { id: "yungscavebiomes:ancient_sandstone" }
+			x: -2.0d
+			y: 24.5d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "kill"
+					entity: "yungscavebiomes:sand_snapper"
+					value: 1
+					id: "180C876D1ECB449E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 200, id: "157528EBE666D2D4" }
+				{
+					type: "item"
+					item: { id: "minecraft:torch", count: 1 }
+					count: 16
+					id: "6C170968490AA4ED"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:cooked_beef", count: 1 }
+					count: 8
+					id: "3CB6DF710545C210"
+				}
+			]
+			dependencies: [ "4B12B6F8F6A8AA9B" ]
+		}
+		{
 			id: "1DE2DA043316E985"
 			icon: { id: "vyx:emblem_beasttamer" }
 			x: 4.0d
@@ -2976,8 +3040,8 @@
 			tasks: [
 				{
 					type: "item"
-					item: { id: "mobs_of_mythology:basilisk_head", count: 1 }
-					count: 1
+					item: { id: "mobs_of_mythology:gear", count: 1 }
+					count: 2
 					id: "28E249CC32D5CF4E"
 				}
 				{
@@ -3003,9 +3067,15 @@
 				}
 				{
 					type: "item"
-					item: { id: "minecraft:nether_star", count: 1 }
-					count: 1
+					item: { id: "minecraft:diamond", count: 1 }
+					count: 4
 					id: "4B4DE81450EAC49E"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 24
+					id: "6E224AD8A176C472"
 				}
 			]
 			dependencies: [ "478D2D1FBF42DCFB", "6C0532B9F8C53666" ]
@@ -3029,6 +3099,12 @@
 					item: { id: "hexalia:spirit_bloom", count: 1 }
 					count: 2
 					id: "2BBF7E092F26770C"
+				}
+				{
+					type: "item"
+					item: { id: "yungscavebiomes:frost_lily", count: 1 }
+					count: 2
+					id: "5BF62D81C33491F1"
 				}
 			]
 			rewards: [
@@ -3105,6 +3181,12 @@
 					item: { id: "twilightforest:torchberries", count: 1 }
 					count: 4
 					id: "17070F0BC660542F"
+				}
+				{
+					type: "item"
+					item: { id: "regions_unexplored:alpha_sapling", count: 1 }
+					count: 2
+					id: "66B5B211A3AFE6A1"
 				}
 			]
 			rewards: [
@@ -3257,6 +3339,12 @@
 					item: { id: "undergarden:shimmerweed", count: 1 }
 					count: 4
 					id: "38E938B8A0AC378A"
+				}
+				{
+					type: "item"
+					item: { id: "yungscavebiomes:prickly_peach_cactus", count: 1 }
+					count: 2
+					id: "75FA3F9DEF8E64B7"
 				}
 			]
 			rewards: [
@@ -3503,9 +3591,15 @@
 				}
 				{
 					type: "item"
-					item: { id: "minecraft:nether_star", count: 1 }
-					count: 1
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 2
 					id: "36DB52258AA391B9"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 24
+					id: "3BF73419C65BEF1B"
 				}
 			]
 			dependencies: [ "17FD55897DEB78A9", "3132BAA894EA23C2" ]
@@ -3771,6 +3865,12 @@
 					count: 4
 					id: "4DE90838962A923D"
 				}
+				{
+					type: "item"
+					item: { id: "yungscavebiomes:ancient_sandstone", count: 1 }
+					count: 8
+					id: "36EE9B580189A2E1"
+				}
 			]
 			rewards: [
 				{ type: "xp", xp: 210, id: "6641C0DF3166872E" }
@@ -3858,14 +3958,14 @@
 				{ type: "xp", xp: 220, id: "7563EA08E824C10D" }
 				{
 					type: "item"
-					item: { id: "eternal_starlight:thermal_springstone", count: 1 }
-					count: 8
+					item: { id: "minecraft:diamond", count: 1 }
+					count: 3
 					id: "150201835A7500D0"
 				}
 				{
 					type: "item"
-					item: { id: "minecraft:diamond", count: 1 }
-					count: 3
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 12
 					id: "1E8FA77637ECBE42"
 				}
 			]

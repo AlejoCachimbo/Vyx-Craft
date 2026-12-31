@@ -1100,7 +1100,7 @@
 			size: 1.4d
 			tasks: [ { type: "checkmark", id: "6DDCCC70F5A789E9" } ]
 			rewards: [
-				{ type: "xp", xp: 1000, id: "53468FECED0A163F" }
+				{ type: "xp", xp: 600, id: "53468FECED0A163F" }
 				{
 					type: "item"
 					item: { id: "vyx:paragon_archmage", count: 1 }
@@ -1939,7 +1939,7 @@
 				{
 					type: "item"
 					item: { id: "astralsorcery:stardust", count: 1 }
-					count: 4
+					count: 2
 					id: "3FE26833DB1A5759"
 				}
 			]
@@ -2585,7 +2585,7 @@
 				{
 					type: "item"
 					item: { id: "enderio:conduit_binder", count: 1 }
-					count: 16
+					count: 8
 					id: "2DBE8D9DE960DEEA"
 				}
 				{
@@ -3993,7 +3993,7 @@
 				{
 					type: "item"
 					item: { id: "thaumaturge:salis_mundus", count: 1 }
-					count: 2
+					count: 1
 					id: "3913C44EE5786690"
 				}
 				{

@@ -1,12 +1,29 @@
 # Vyx-Craft
 
-**Minecraft `1.21.1` · NeoForge `21.1.269` · 418 Mods · One shared questbook · 5 Main Paths · 30 Specializations · 50 Triple-Combined Apex Specializations (6 folders) · 147 Scaled Bosses · 15 Ascendants**
+**Minecraft `1.21.1` · NeoForge `21.1.269` · 425 Mods · One shared questbook · 5 Main Paths · 30 Specializations · 50 Triple-Combined Apex Specializations (6 folders) · 147 Scaled Bosses · 15 Ascendants**
+
+## World generation in 0.1.8
+
+Tectonic shapes the continents, mountains and oceans around Terralith's biomes. Regions Unexplored adds new landscapes, while Geophilic and Terraphilic bring more detail to familiar forests and plains. Look underground for YUNG's Cave Biomes and offshore for Hybrid Aquatic's reefs and trenches.
+
+On test seeds `180018` and `48151623`, 95% of sampled land positions lay in east–west stretches of a single biome no wider than 512 blocks. Sampling used 32-block intervals at Y=80 within 6,144 blocks of spawn on each axis. Oceans can span several biomes, and rare destinations can still be thousands of blocks away.
+
+Paxi automatically loads the client-only Worldgen PBR pack alongside Pixlli. It adds normal and specular maps for 1,039 block and equipment textures. The [material generator](scripts/pixlli/worldgen_materials.py) documents how to rebuild the pack from the pinned mods.
+
+Update clients and servers together. Back up an existing world before upgrading. Explored chunks keep their terrain, so newly generated land can have visible seams at the boundary. Start a fresh world for continuous terrain from spawn.
 
 ## Recommended RAM, Java & Shaders
 - **Java:** **Java 21** (required for both client and server)
 - **Client (Prism Launcher):** **6–10 GB RAM** (`Min: 6144 MiB`, `Max: 10240 MiB`) with Java 21 **tuned low-pause G1GC** — ready-to-paste settings in [`prism/client-ram.cfg`](prism/client-ram.cfg)
 - **Shaders, Distant Horizons & PBR Textures:** Ships with **Eclipse Shader `Unstable`** (default, Balanced + Shader Grass + Seasons + LabPBR/POM) + **Moderate Distant Horizons (`128` chunks, CPU-safe 2-thread / low-priority `PRE_EXISTING_ONLY`)** + **Pixlli V58 [3D Foliage] (128x LabPBR)** + **four Vyx-Craft Pixlli packs (Essentials Blocks, Essentials Tools & Items, Add-ons Blocks, Add-ons Tools & Items; switch each on or off in *Options → Resource Packs*)** + 4 alternate shaders (**Complementary Unbound `r5.10.1`**, **Photon `v1.4`**, **Solas `V3.10`**, **Rethinking Voxels `r0.1-beta9`** — press **`Ctrl+O`** to toggle or **`Shift+O`** to switch shaders)
 - **Dedicated Server:** **12 GB RAM** (`-Xms12G -Xmx12G`, pre-configured in [`server/user_jvm_args.txt`](server/user_jvm_args.txt); `8G–10G` for 2–4 players, `14G–16G` for 10+)
+
+## Install
+Download `Vyx-Craft-0.1.8.mrpack` from the [GitHub Releases page](https://github.com/AlejoCachimbo/Vyx-Craft/releases). In Prism Launcher, choose **Add Instance**, then **Import**, and select the file. Use Java 21 and set client memory to 6144-10240 MiB (see Recommended RAM above).
+
+Set a pre-launch command so Prism updates the instance before each launch. In Prism, open **Edit Instance**, go to **Settings**, then **Custom Commands**, enable **Custom commands**, and set **Pre-launch command** to one of these:
+- Windows: `powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$INST_MC_DIR/vyx-auto-update.ps1"`
+- Linux/macOS: `bash "$INST_MC_DIR/vyx-auto-update.sh"`
 
 ## Quickstart
 - **Master Playbook & Player Guide:** [`docs/VYX_CRAFT_PLAYBOOK.md`](docs/VYX_CRAFT_PLAYBOOK.md)
@@ -36,7 +53,7 @@ Equip your **2-Slot Active Buffs** right in game: **Slot 1** holds a Main Path E
 
 Open [the shared map guide](docs/VYX_CRAFT_PLAYBOOK.md#7-one-questbook-five-paths) for path locations, milestone rewards and optional joint projects. The [materials guide](docs/VYX_CRAFT_PLAYBOOK.md#shared-materials-and-recipe-changes) covers interchangeable ingredients and changed crafting patterns.
 
-For an existing installation, back up the world and replace the old `config/ftbquests/quests` directory with this version while Minecraft is stopped. Keep the world's FTB team data. When upgrading from the 200-quest map, 197 quest IDs carry forward. The Yeti, Eye of the Storm and Ender Guardian have new objectives. Update the matching KubeJS scripts on the server and clients together.
+For an existing installation, back up the world and replace the old `config/ftbquests/quests` directory with this version while Minecraft is stopped. Keep the world's FTB team data. When upgrading from 0.1.7, all quest IDs carry forward. The Yeti, Eye of the Storm and Ender Guardian have new objectives. Update the matching KubeJS scripts on the server and clients together.
 
 ### Pack maintenance
 

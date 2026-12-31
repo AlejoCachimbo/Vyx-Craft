@@ -299,9 +299,9 @@
 			size: 1.0d
 			tasks: [
 				{
-					type: "item"
-					item: { id: "eternal_starlight:orb_of_prophecy", count: 1 }
-					count: 1
+					type: "advancement"
+					advancement: "eternal_starlight:challenge_gatekeeper"
+					criterion: ""
 					id: "678B20671A263D68"
 				}
 			]

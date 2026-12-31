@@ -2,6 +2,14 @@
 // Feeds the mod systems each participating player actually carries/wears when a boss or Ascendant dies.
 // Complements server_scripts/vyx_loot_tables.js without duplicating its item drops.
 
+var vyxEchoErrContexts = {}
+function vyxEchoErr(ctx, err) {
+  if (!vyxEchoErrContexts[ctx]) {
+    vyxEchoErrContexts[ctx] = true
+    console.error('[Vyx BossEchoes] ' + ctx + ': ' + err)
+  }
+}
+
 var VyxEchoRL = Java.loadClass('net.minecraft.resources.ResourceLocation')
 var VyxEchoBuiltInReg = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
 var VyxEchoFakePlayer = null
@@ -27,40 +35,40 @@ var VyxEchoPurity = null
 var VyxEchoColonyMgr = null
 var VyxEchoAccessories = null
 
-try { VyxEchoFakePlayer = Java.loadClass('net.neoforged.neoforge.common.util.FakePlayer') } catch (e) {}
-try { VyxEchoEnergyCap = Java.loadClass('net.neoforged.neoforge.capabilities.Capabilities$EnergyStorage').ITEM } catch (e) {}
+try { VyxEchoFakePlayer = Java.loadClass('net.neoforged.neoforge.common.util.FakePlayer') } catch (e) { vyxEchoErr('load_fakeplayer', e) }
+try { VyxEchoEnergyCap = Java.loadClass('net.neoforged.neoforge.capabilities.Capabilities$EnergyStorage').ITEM } catch (e) { vyxEchoErr('load_energy_cap', e) }
 try {
   VyxEchoFluidCap = Java.loadClass('net.neoforged.neoforge.capabilities.Capabilities$FluidHandler').ITEM
   VyxEchoFluidStack = Java.loadClass('net.neoforged.neoforge.fluids.FluidStack')
   VyxEchoFluidExec = Java.loadClass('net.neoforged.neoforge.fluids.capability.IFluidHandler$FluidAction').EXECUTE
-} catch (e) {}
+} catch (e) { vyxEchoErr('load_fluid_cap', e) }
 try {
   VyxEchoAnimaHelper = Java.loadClass('com.breakinblocks.neovitae.util.helper.AnimaHelper')
   VyxEchoAnimaTicket = Java.loadClass('com.breakinblocks.neovitae.api.soul.AnimaTicket')
-} catch (e) {}
-try { VyxEchoMalumPouch = Java.loadClass('com.sammy.malum.common.item.curiosities.pouch.SoulwovenPouchItem') } catch (e) {}
-try { VyxEchoArsCap = Java.loadClass('com.hollingsworth.arsnouveau.setup.registry.CapabilityRegistry') } catch (e) {}
+} catch (e) { vyxEchoErr('load_anima', e) }
+try { VyxEchoMalumPouch = Java.loadClass('com.sammy.malum.common.item.curiosities.pouch.SoulwovenPouchItem') } catch (e) { vyxEchoErr('load_malum_pouch', e) }
+try { VyxEchoArsCap = Java.loadClass('com.hollingsworth.arsnouveau.setup.registry.CapabilityRegistry') } catch (e) { vyxEchoErr('load_ars_cap', e) }
 try {
   VyxEchoIronsMagic = Java.loadClass('io.redspace.ironsspellbooks.api.magic.MagicData')
   VyxEchoSyncMana = Java.loadClass('io.redspace.ironsspellbooks.network.SyncManaPacket')
   VyxEchoPacketDist = Java.loadClass('net.neoforged.neoforge.network.PacketDistributor')
-} catch (e) {}
+} catch (e) { vyxEchoErr('load_irons', e) }
 try {
   VyxEchoThaumKnow = Java.loadClass('com.leclowndu93150.thaumaturge.api.capability.KnowledgeAccess')
   VyxEchoThaumKnowType = Java.loadClass('com.leclowndu93150.thaumaturge.api.capability.KnowledgeType')
   VyxEchoThaumCats = Java.loadClass('com.leclowndu93150.thaumaturge.api.research.TTResearchCategories')
-} catch (e) {}
-try { VyxEchoTombstone = Java.loadClass('ovh.corail.tombstone.capability.TBPlayerCapabilityHandler') } catch (e) {}
-try { VyxEchoIRelic = Java.loadClass('it.hurts.sskirillss.relics.api.relics.IRelicItem') } catch (e) {}
+} catch (e) { vyxEchoErr('load_thaum', e) }
+try { VyxEchoTombstone = Java.loadClass('ovh.corail.tombstone.capability.TBPlayerCapabilityHandler') } catch (e) { vyxEchoErr('load_tombstone', e) }
+try { VyxEchoIRelic = Java.loadClass('it.hurts.sskirillss.relics.api.relics.IRelicItem') } catch (e) { vyxEchoErr('load_relic', e) }
 try {
   VyxEchoGemReg = Java.loadClass('dev.shadowsoffire.apotheosis.socket.gem.GemRegistry')
   VyxEchoGenCtx = Java.loadClass('dev.shadowsoffire.apotheosis.tiers.GenContext')
   VyxEchoPurity = Java.loadClass('dev.shadowsoffire.apotheosis.socket.gem.Purity')
-} catch (e) {}
-try { VyxEchoColonyMgr = Java.loadClass('com.minecolonies.api.colony.IColonyManager') } catch (e) {}
-try { VyxEchoAccessories = Java.loadClass('io.wispforest.accessories.api.AccessoriesCapability') } catch (e) {}
+} catch (e) { vyxEchoErr('load_gem', e) }
+try { VyxEchoColonyMgr = Java.loadClass('com.minecolonies.api.colony.IColonyManager') } catch (e) { vyxEchoErr('load_colony_mgr', e) }
+try { VyxEchoAccessories = Java.loadClass('io.wispforest.accessories.api.AccessoriesCapability') } catch (e) { vyxEchoErr('load_accessories', e) }
 
-var VYX_ECHO_COOLDOWN_TICKS = 1200 // 60 s per boss type per player
+var VYX_ECHO_COOLDOWN_TICKS = 1200 // 60 s per boss type per player (stored as wall-clock ms so restarts keep it)
 var VyxEchoGoetySouls = null
 var VyxEchoGoetyTotem = null
 var VyxEchoAirCap = null
@@ -69,22 +77,46 @@ var VyxEchoDrinkCtx = null
 try {
   VyxEchoGoetySouls = Java.loadClass('com.Polarice3.Goety.utils.SEHelper')
   VyxEchoGoetyTotem = Java.loadClass('com.Polarice3.Goety.utils.TotemFinder')
-} catch (e) {}
-try { VyxEchoAirCap = Java.loadClass('me.desht.pneumaticcraft.api.PNCCapabilities').AIR_HANDLER_ITEM } catch (e) {}
+} catch (e) { vyxEchoErr('load_goety', e) }
+try { VyxEchoAirCap = Java.loadClass('me.desht.pneumaticcraft.api.PNCCapabilities').AIR_HANDLER_ITEM } catch (e) { vyxEchoErr('load_air_cap', e) }
 try {
   VyxEchoVampire = Java.loadClass('de.teamlapen.vampirism.entity.player.vampire.VampirePlayer')
   VyxEchoDrinkCtx = Java.loadClass('de.teamlapen.vampirism.entity.vampire.DrinkBloodContext')
-} catch (e) {}
+} catch (e) { vyxEchoErr('load_vampire', e) }
 
 var vyxEchoBossDamagers = new Map() // bossUuid -> { tick, players: Set<playerUuid> }
 var vyxEchoPaidBosses = new Map()   // bossUuid -> paidAtTick
-var vyxEchoPlayerTypeCd = new Map() // playerUuid + '|' + bossKey -> readyAtTick
-var vyxEchoErrContexts = {}
+var vyxEchoPlayerTypeCd = new Map() // playerUuid + '|' + bossKey -> readyAtEpochMs
+var vyxEchoCdLoaded = false
 
-function vyxEchoErr(ctx, err) {
-  if (!vyxEchoErrContexts[ctx]) {
-    vyxEchoErrContexts[ctx] = true
-    console.error('[Vyx BossEchoes] ' + ctx + ': ' + err)
+function vyxEchoCdLoad(server) {
+  if (vyxEchoCdLoaded || !server || !server.persistentData) return
+  vyxEchoCdLoaded = true
+  try {
+    var pd = server.persistentData
+    if (pd.contains('vyx_echo_cooldowns')) {
+      var saved = JSON.parse(String(pd.getString('vyx_echo_cooldowns')))
+      var nowMs = Date.now()
+      Object.keys(saved).forEach(function (k) {
+        if (Number(saved[k]) > nowMs) vyxEchoPlayerTypeCd.set(k, Number(saved[k]))
+      })
+    }
+  } catch (e) {
+    vyxEchoErr('cooldown_load', e)
+  }
+}
+
+function vyxEchoCdSave(server) {
+  if (!server || !server.persistentData) return
+  try {
+    var nowMs2 = Date.now()
+    var out = {}
+    vyxEchoPlayerTypeCd.forEach(function (readyAt, k) {
+      if (readyAt > nowMs2) out[k] = readyAt
+    })
+    server.persistentData.putString('vyx_echo_cooldowns', JSON.stringify(out))
+  } catch (e) {
+    vyxEchoErr('cooldown_save', e)
   }
 }
 
@@ -105,13 +137,20 @@ function vyxEchoGetBossMeta(entity) {
   return { key: typeId, name: name, tier: Math.max(1, Math.min(5, Number(boss.tier || 1))), mini: mini, scale: mini ? 0.5 : 1.0 }
 }
 
+// Creative and spectator players never earn echoes, whether they hit the boss, killed it, or just stood nearby. FakePlayers always count.
+function vyxEchoEligible(pl) {
+  if (!pl || pl.isSpectator()) return false
+  if (pl.isCreative() && !(VyxEchoFakePlayer && pl instanceof VyxEchoFakePlayer)) return false
+  return true
+}
+
 function vyxEchoIsExcluded(entity) {
   try {
     if (typeof entity.isTame === 'function' && entity.isTame()) return true
     if (typeof entity.getOwnerUUID === 'function' && entity.getOwnerUUID() != null) return true
     if (typeof entity.isModelDead === 'function' && entity.isModelDead()) return true
     if (typeof entity.getDeathStage === 'function' && Number(entity.getDeathStage()) > 0) return true
-  } catch (e) {}
+  } catch (e) { vyxEchoErr('excluded_check', e) }
   return false
 }
 
@@ -144,23 +183,23 @@ function vyxEchoScanPlayerGear(player) {
     if (modId === 'evilcraft' && VyxEchoFluidCap) {
       try {
         if (stack.getCapability(VyxEchoFluidCap)) gear.evilFluidStacks.push(stack)
-      } catch (e) {}
+      } catch (e) { vyxEchoErr('scan_evil_fluid_cap', e) }
     }
     if (VyxEchoEnergyCap) {
       try {
         var ecap = stack.getCapability(VyxEchoEnergyCap)
         if (ecap && ecap.canReceive()) gear.feStacks.push(stack)
-      } catch (e) {}
+      } catch (e) { vyxEchoErr('scan_fe_cap', e) }
     }
     if (modId === 'pneumaticcraft' && VyxEchoAirCap) {
       try {
         if (stack.getCapability(VyxEchoAirCap)) gear.airStacks.push(stack)
-      } catch (e) {}
+      } catch (e) { vyxEchoErr('scan_air_cap', e) }
     }
     if (isEquipped && VyxEchoIRelic && gear.relicStacks.length < 4) {
       try {
         if (stack.getItem() instanceof VyxEchoIRelic) gear.relicStacks.push(stack)
-      } catch (e) {}
+      } catch (e) { vyxEchoErr('scan_relic', e) }
     }
     if (!gear.hasApothGear) {
       if (modId === 'apotheosis') {
@@ -174,7 +213,7 @@ function vyxEchoScanPlayerGear(player) {
               gear.hasApothGear = true
             }
           }
-        } catch (e) {}
+        } catch (e) { vyxEchoErr('scan_apoth_components', e) }
       }
     }
   }
@@ -193,7 +232,7 @@ function vyxEchoScanPlayerGear(player) {
       var ait = armor.iterator()
       while (ait.hasNext()) inspect(ait.next(), true)
     }
-  } catch (e) {}
+  } catch (e) { vyxEchoErr('scan_armor', e) }
 
   if (VyxEchoAccessories) {
     try {
@@ -205,7 +244,7 @@ function vyxEchoScanPlayerGear(player) {
           if (ref) inspect(ref.stack(), true)
         }
       }
-    } catch (e) {}
+    } catch (e) { vyxEchoErr('scan_accessories', e) }
   }
 
   return gear
@@ -265,13 +304,17 @@ function vyxEchoGrantToPlayer(player, meta) {
         var bloodBudget = Math.max(250, Math.round(tier * 500 * scale))
         var bloodAdded = 0
         for (var bi = 0; bi < gear.evilFluidStacks.length && bloodBudget > 0; bi++) {
-          var fcap = gear.evilFluidStacks[bi].getCapability(VyxEchoFluidCap)
-          if (fcap) {
-            var filled = Number(fcap.fill(new VyxEchoFluidStack(bloodFluid, bloodBudget), VyxEchoFluidExec))
-            if (filled > 0) {
-              bloodAdded += filled
-              bloodBudget -= filled
+          try {
+            var fcap = gear.evilFluidStacks[bi].getCapability(VyxEchoFluidCap)
+            if (fcap) {
+              var filled = Number(fcap.fill(new VyxEchoFluidStack(bloodFluid, bloodBudget), VyxEchoFluidExec))
+              if (filled > 0) {
+                bloodAdded += filled
+                bloodBudget -= filled
+              }
             }
+          } catch (be) {
+            vyxEchoErr('evilcraft_stack', be)
           }
         }
         if (bloodAdded > 0) parts.push('+' + bloodAdded + ' mB Blood')
@@ -306,7 +349,7 @@ function vyxEchoGrantToPlayer(player, meta) {
         if (!sStack.isEmpty()) {
           totalSpirits += perType
           if (gear.malumPouch && VyxEchoMalumPouch) {
-            try { VyxEchoMalumPouch.trySwallowItem(player, gear.malumPouch, sStack) } catch (pe) {}
+            try { VyxEchoMalumPouch.trySwallowItem(player, gear.malumPouch, sStack) } catch (pe) { vyxEchoErr('malum_pouch_swallow', pe) }
           }
           if (!sStack.isEmpty()) {
             player.give(sStack)
@@ -350,7 +393,7 @@ function vyxEchoGrantToPlayer(player, meta) {
         if (iAdd > 0) {
           imd.setMana(icur + iAdd)
           if (!isFake && VyxEchoPacketDist && VyxEchoSyncMana) {
-            try { VyxEchoPacketDist.sendToPlayer(player, new VyxEchoSyncMana(imd)) } catch (se) {}
+            try { VyxEchoPacketDist.sendToPlayer(player, new VyxEchoSyncMana(imd)) } catch (se) { vyxEchoErr('irons_sync_packet', se) }
           }
           parts.push('+' + Math.round(iAdd) + " Iron's Mana")
         }
@@ -369,7 +412,7 @@ function vyxEchoGrantToPlayer(player, meta) {
         var tCat = (tier >= 4 || meta.key.indexOf('eldritch') >= 0) ? VyxEchoThaumCats.ELDRITCH : VyxEchoThaumCats.AUROMANCY
         if (tk.addKnowledge(VyxEchoThaumKnowType.OBSERVATION, tCat, tAmt)) {
           if (!isFake) {
-            try { tk.sync(player) } catch (se) {}
+            try { tk.sync(player) } catch (se) { vyxEchoErr('thaum_sync', se) }
           }
           parts.push('+' + tAmt + ' Thaumaturge Obs')
         }
@@ -440,13 +483,17 @@ function vyxEchoGrantToPlayer(player, meta) {
       var feBudget = Math.max(10000, Math.round(tier * 40000 * scale))
       var feAdded = 0
       for (var fi = 0; fi < gear.feStacks.length && feBudget > 0; fi++) {
-        var ecap2 = gear.feStacks[fi].getCapability(VyxEchoEnergyCap)
-        if (ecap2 && ecap2.canReceive()) {
-          var got = Number(ecap2.receiveEnergy(feBudget, false))
-          if (got > 0) {
-            feAdded += got
-            feBudget -= got
+        try {
+          var ecap2 = gear.feStacks[fi].getCapability(VyxEchoEnergyCap)
+          if (ecap2 && ecap2.canReceive()) {
+            var got = Number(ecap2.receiveEnergy(feBudget, false))
+            if (got > 0) {
+              feAdded += got
+              feBudget -= got
+            }
           }
+        } catch (fe2) {
+          vyxEchoErr('fe_charge_stack', fe2)
         }
       }
       if (feAdded > 0) parts.push('+' + vyxEchoFormatNum(feAdded) + ' FE')
@@ -474,13 +521,18 @@ function vyxEchoGrantToPlayer(player, meta) {
     try {
       var airTotal = 0
       for (var ai = 0; ai < gear.airStacks.length; ai++) {
-        if (Number(gear.airStacks[ai].getCount()) > 1) continue
-        var air = gear.airStacks[ai].getCapability(VyxEchoAirCap)
-        var airRoom = Math.floor((Number(air.maxPressure()) - Number(air.getPressure())) * Number(air.getVolume()))
-        var airAdd = Math.min(airRoom, Math.round(tier * 5000 * scale))
-        if (airAdd > 0) {
-          air.addAir(airAdd)
-          airTotal += airAdd
+        try {
+          if (Number(gear.airStacks[ai].getCount()) > 1) continue
+          var air = gear.airStacks[ai].getCapability(VyxEchoAirCap)
+          if (!air) continue
+          var airRoom = Math.floor((Number(air.maxPressure()) - Number(air.getPressure())) * Number(air.getVolume()))
+          var airAdd = Math.min(airRoom, Math.round(tier * 5000 * scale))
+          if (airAdd > 0) {
+            air.addAir(airAdd)
+            airTotal += airAdd
+          }
+        } catch (ae) {
+          vyxEchoErr('pneumatic_stack', ae)
         }
       }
       if (airTotal > 0) parts.push('+' + vyxEchoFormatNum(airTotal) + ' mL Air')
@@ -542,7 +594,7 @@ function vyxEchoGrantToPlayer(player, meta) {
     var msg = Component.literal('Echo of ' + meta.name + ': ').color(0xFFD166)
       .append(Component.literal(parts.join(', ')).color(0xE0E1DD))
     player.tell(msg)
-  } catch (e) {}
+  } catch (e) { vyxEchoErr('echo_message', e) }
 
   return parts
 }
@@ -570,7 +622,13 @@ EntityEvents.afterHurt(function (event) {
       }
     }
     set.tick = hitTick
-    set.players.add(String(source.player.uuid))
+    var hitterId = String(source.player.uuid)
+    if (set.players.has(hitterId) || !vyxEchoEligible(source.player)) return
+    set.players.add(hitterId)
+    // Also on the boss itself, so a restart or a chunk unload in the middle of the fight forgets nobody.
+    var hitterNbt = target.persistentData
+    var hitterList = String(hitterNbt.getString('vyx_echo_hitters') || '')
+    if (hitterList.indexOf(hitterId) < 0) hitterNbt.putString('vyx_echo_hitters', hitterList ? hitterList + ',' + hitterId : hitterId)
   } catch (e) {
     vyxEchoErr('trackDamager', e)
   }
@@ -628,18 +686,23 @@ EntityEvents.death(function (event) {
     }
 
     var damagerRec = vyxEchoBossDamagers.get(bUuid)
-    var damagers = damagerRec ? damagerRec.players : null
+    var damagers = damagerRec ? damagerRec.players : new Set()
     vyxEchoBossDamagers.delete(bUuid)
+    String(entity.persistentData.getString('vyx_echo_hitters') || '').split(',').forEach(function (savedId) {
+      if (savedId) damagers.add(savedId)
+    })
 
-    // Collect participants: survival/adventure players within 64 blocks, or anyone online who damaged it
+    // Collect participants: survival/adventure players within 64 blocks, or anyone online who damaged it.
     var participants = new Map()
+    var onlineIds = new Set()
     var players = server.players
     for (var i = 0; i < players.size(); i++) {
       var p = players.get(i)
-      if (!p || p.isSpectator()) continue
+      if (!vyxEchoEligible(p)) continue
       var pId = String(p.uuid)
-      var inRange = String(p.level.dimension) === String(level.dimension) && p.distanceToSqr(entity) <= 4096 && !p.isCreative()
-      var didHit = damagers && damagers.has(pId)
+      onlineIds.add(pId)
+      var inRange = String(p.level.dimension) === String(level.dimension) && p.distanceToSqr(entity) <= 4096
+      var didHit = damagers.has(pId)
       if (inRange || didHit) {
         participants.set(pId, p)
       }
@@ -648,17 +711,24 @@ EntityEvents.death(function (event) {
     // Also include killer if it's a player (e.g. FakePlayer in tests not in level.players)
     if (event.source && event.source.player) {
       var kp = event.source.player
-      if (!kp.isSpectator()) {
+      if (vyxEchoEligible(kp)) {
         participants.set(String(kp.uuid), kp)
       }
     }
 
+    vyxEchoCdLoad(server)
+    var nowMs = Date.now()
+    // Fought it, then lost the connection before the kill: the echo waits for the next login.
+    damagers.forEach(function (offId) {
+      if (!onlineIds.has(offId) && !participants.has(offId)) participants.set(offId, null)
+    })
     participants.forEach(function (player, pId) {
       var cdKey = pId + '|' + meta.key
       var readyAt = vyxEchoPlayerTypeCd.get(cdKey) || 0
-      if (nowTick < readyAt) return
-      vyxEchoPlayerTypeCd.set(cdKey, nowTick + VYX_ECHO_COOLDOWN_TICKS)
-      if (player.isAlive()) {
+      if (nowMs < readyAt) return
+      vyxEchoPlayerTypeCd.set(cdKey, nowMs + VYX_ECHO_COOLDOWN_TICKS * 50)
+      vyxEchoCdSave(server)
+      if (player && player.isAlive()) {
         vyxEchoGrantToPlayer(player, meta)
       } else {
         vyxEchoAddPending(server, pId, meta)
@@ -668,3 +738,13 @@ EntityEvents.death(function (event) {
     vyxEchoErr('death', e)
   }
 })
+
+// Test hooks on the startup-created hooks object (fields shared with vyx_surges.js).
+if (global.VYX_SURGE_HOOKS) {
+  global.VYX_SURGE_HOOKS.echoGrantToPlayer = vyxEchoGrantToPlayer
+  global.VYX_SURGE_HOOKS.echoGetBossMeta = vyxEchoGetBossMeta
+  global.VYX_SURGE_HOOKS.echoCooldownReadyAt = function (server, playerUuid, bossKey) {
+    vyxEchoCdLoad(server)
+    return vyxEchoPlayerTypeCd.get(String(playerUuid) + '|' + String(bossKey)) || 0
+  }
+}

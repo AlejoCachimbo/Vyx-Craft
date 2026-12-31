@@ -429,7 +429,7 @@
 				{
 					type: "item"
 					item: { id: "createaddition:modular_accumulator", count: 1 }
-					count: 2
+					count: 1
 					id: "2EAE0E76E53F6C92"
 				}
 				{
@@ -595,7 +595,7 @@
 				{
 					type: "item"
 					item: { id: "createaddition:straw", count: 1 }
-					count: 4
+					count: 1
 					id: "7A71649B5B168D06"
 				}
 				{
@@ -729,7 +729,7 @@
 				{
 					type: "item"
 					item: { id: "appmek:chemical_cell_housing", count: 1 }
-					count: 2
+					count: 1
 					id: "30F60380EDB9FF6A"
 				}
 				{
@@ -889,7 +889,7 @@
 				{
 					type: "item"
 					item: { id: "mekanism:radioactive_waste_barrel", count: 1 }
-					count: 4
+					count: 1
 					id: "47C9E762C7E12808"
 				}
 				{
@@ -1043,7 +1043,7 @@
 				{
 					type: "item"
 					item: { id: "arseng:source_cell_housing", count: 1 }
-					count: 2
+					count: 1
 					id: "53C70A2D5EFB712A"
 				}
 				{
@@ -1235,7 +1235,7 @@
 				{
 					type: "item"
 					item: { id: "irons_spellbooks:blood_vial", count: 1 }
-					count: 4
+					count: 1
 					id: "238B9DF12B4BD26F"
 				}
 				{
@@ -1369,7 +1369,7 @@
 				{
 					type: "item"
 					item: { id: "hostilenetworks:prediction_matrix", count: 1 }
-					count: 8
+					count: 1
 					id: "4D47A07FFE77BC91"
 				}
 				{
@@ -1721,7 +1721,7 @@
 				{
 					type: "item"
 					item: { id: "iceandfire:dragonbone", count: 1 }
-					count: 8
+					count: 1
 					id: "251716544C197DAC"
 				}
 				{

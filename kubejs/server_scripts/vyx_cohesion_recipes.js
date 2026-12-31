@@ -45,8 +45,9 @@ ServerEvents.recipes(function (event) {
   // =========================================================================
 
   // 1a. Emblem-catalyzed Crest recipes (kept next to vyx_crest_recipes.js).
-  // Holding both parent path Emblems (kept on craft) cuts the Crest cost to two
-  // representative parent materials plus a Tier 2 Catalyst.
+  // Holding the first two parent path Emblems (kept on craft) cuts the Crest cost to two
+  // representative parent materials plus a Tier 2 Catalyst. The retired legacy crests
+  // (lichregent, railmagnate, hearthwitch) have no crest def and are skipped by the guard below.
   var crestCatalystMaterials = {
     technomancer: ['ae2:interface', 'ars_nouveau:rotating_spell_turret'],
     spellwright: ['create:mechanical_arm', 'apotheosis:gem_fused_slate'],
@@ -63,15 +64,16 @@ ServerEvents.recipes(function (event) {
     bloodknight: ['vampirism:blood_infused_iron_ingot', 'silentgear:crimson_steel_ingot'],
     beastrider: ['werewolves:dark_pelt', 'iceandfire:fire_dragon_blood'],
     gravehunter: ['malum:hallowed_gold_ingot', 'cataclysm:black_steel_ingot'],
-    lichregent: ['goety:cursed_ingot', 'minecolonies:ancienttome'],
     voidpilgrim: ['occultism:spirit_attuned_gem', 'twilightforest:carminite'],
     dragonsmith: ['immersiveengineering:plate_steel', 'iceandfire:dragonsteel_fire_ingot'],
     rocketeer: ['mekanism:alloy_atomic', 'stellaris:heavy_metal_ingot'],
-    railmagnate: ['create:packager', 'minecolonies:blockstash'],
-    hearthwitch: ['hexerei:dried_sage_bundle', 'farmersdelight:rich_soil'],
     skyraider: ['create_radar:sky_radar', 'immersive_aircraft:bomb_bay'],
     godslayer: ['cataclysm:ancient_metal_ingot', 'divinerpg:shadow_bar'],
     treasurehunter: ['relics:relic_experience_bottle', 'twilightforest:steeleaf_ingot'],
+    // The normal recipes of these three need Tier 4 or space loot, so the Emblem route is their Tier 3 way in.
+    aegisvanguard: ['ae2:engineering_processor', 'draconicevolution:draconium_core'],
+    starforged: ['powah:crystal_blazing', 'iceandfire:dragonsteel_fire_ingot'],
+    chronoartificer: ['powah:ender_core', 'apothic_enchanting:ender_library'],
   }
 
   var crestSlugs = Object.keys(crestCatalystMaterials)
@@ -192,8 +194,8 @@ ServerEvents.recipes(function (event) {
     H: 'mutantmonsters:hulk_hammer',
   }).id('vyx:cohesion/mutant_hulk_crushing_wheels')
 
-  // Creeper Shard substitutes for Energizing Orb power to batch Powah Blazing Crystals.
-  event.shapeless('4x powah:crystal_blazing', [
+  // Creeper Shard substitutes for Energizing Orb power and cinder flour to batch Powah Blazing Crystals.
+  event.shapeless('2x powah:crystal_blazing', [
     'mutantmonsters:creeper_shard',
     'minecraft:blaze_powder',
     'minecraft:blaze_powder',
@@ -201,7 +203,7 @@ ServerEvents.recipes(function (event) {
   ]).id('vyx:cohesion/mutant_creeper_blazing_crystal')
 
   // Endersoul Hand bypasses the Enderman Soul Binder step for Ender IO Ender Crystals.
-  event.shapeless('2x enderio:ender_crystal', [
+  event.shapeless('enderio:ender_crystal', [
     'mutantmonsters:endersoul_hand',
     'enderio:vibrant_crystal',
     'minecraft:ender_pearl',
@@ -823,7 +825,7 @@ ServerEvents.recipes(function (event) {
     experience: 0.3,
     fluid: { item: 'vampirism:holy_water_bottle_normal' },
     ingredient: { item: 'silentgear:blaze_gold_ingot' },
-    result: { count: 2, id: 'vampirism:holy_water_bottle_enhanced' },
+    result: { count: 1, id: 'vampirism:holy_water_bottle_enhanced' },
   }).id('vyx:cohesion/silentgear_to_vampirism_enhanced_holy_water')
 
   // --- 5n. Astral Sorcery (Archmage / Voyager) <-> AE2 (Engineer) & Silent Gear (Warrior) ---
@@ -926,6 +928,38 @@ ServerEvents.recipes(function (event) {
     'cataclysm:black_steel_ingot',
     'minecraft:sculk',
   ]).id('vyx:cohesion/joint_shadowsteel_foundry')
+
+  // Tombstone ships every magic scroll with a recipe except this one, and no loot table has it either.
+  event.shapeless('tombstone:scroll_of_projectile_reflection', ['tombstone:strange_scroll', 'minecraft:shield'])
+    .id('vyx:cohesion/scroll_of_projectile_reflection')
+
+  // Apex paths need these exact relics, and Relics only puts them in random chests (Rider Flute: villages and caves,
+  // Hunting Belt: villages, Ring of the Seven Deadly Sins: Nether). These recipes end the search for unlucky players at a fair price.
+  event.shapeless('relics:rider_flute', [
+    'minecraft:goat_horn',
+    'minecraft:saddle',
+    'minecraft:gold_block',
+    'naturalist:antler',
+    '2x relics:relic_experience_bottle',
+  ]).id('vyx:cohesion/relic_rider_flute')
+  event.shapeless('relics:hunting_belt', [
+    'minecraft:leather',
+    'minecraft:lead',
+    'minecraft:gold_ingot',
+    'naturalist:antler',
+    '2x relics:relic_experience_bottle',
+  ]).id('vyx:cohesion/relic_hunting_belt')
+  // The mod adds this knife without any recipe. Same shape as its Zanite Knife.
+  event.shaped('aethersdelight:arkenium_knife', [' A', 'S '], {
+    A: 'aethersdelight:arkenium_ingot',
+    S: 'aether:skyroot_stick',
+  }).id('vyx:cohesion/arkenium_knife')
+  event.shapeless('relics:ring_of_the_seven_deadly_sins', [
+    'minecraft:netherite_ingot',
+    'minecraft:nether_star',
+    '#vyx:tier_4_catalyst',
+    '4x relics:relic_experience_bottle',
+  ]).id('vyx:cohesion/relic_seven_deadly_sins')
 
   // Dimensional simulation array (Voyager + Engineer + Occultist; preserves Undergarden gate)
   event.shapeless('6x hostilenetworks:prediction_matrix', [

@@ -67,7 +67,7 @@ TREES = [
                 "legacy": "01_industrial_artificer:f1",
                 "desc": [
                     "Heat a Basin with a Blaze Burner to mix Copper and Zinc into Brass, then run a Sequenced Assembly line to produce Precision Mechanisms.",
-                    "Precision Mechanisms unlock smart Create filters and Mechanical Arms. In Vyx-Craft, they also stamp 2x AE2 Logic, Calculation, and Engineering Processors, while Brass Casings feed Oritech Core 2 and Mekanism Steel Casings.",
+                    "Precision Mechanisms unlock smart Create filters and Mechanical Arms. In Vyx-Craft, you can also craft 2 AE2 processors at once shapelessly from a Precision Mechanism and Redstone, plus Gold for Logic, Certus Quartz for Calculation, or Diamond for Engineering. Brass Casings feed Oritech Core 2 and Mekanism Steel Casings.",
                 ],
             },
             {
@@ -83,7 +83,7 @@ TREES = [
                 "xp": 95,
                 "shape": "circle",
                 "desc": [
-                    "Build a Mechanical Arm for smart brass-tier routing, and spout Lava onto Powdered Obsidian to press Sturdy Sheets for Railway Casings and Train Tracks.",
+                    "Build a Mechanical Arm for smart brass-tier routing. For Sturdy Sheets, press Powdered Obsidian into a sheet, spout Lava onto it, then press it again. You need them for Railway Casings and Train Tracks.",
                     "Follow the Rail Baron branch above on this page for trains, Steam 'n' Rails networks, and packaged colony freight, or head up-left from Andesite Alloy for Contraption Engineer.",
                 ],
             },
@@ -101,7 +101,7 @@ TREES = [
                 "shape": "circle",
                 "legacy": "05_techno_arcanist:l2",
                 "desc": [
-                    "Craft Kiln Bricks to start Immersive Engineering smelting and smelt Osmium Ingots to enter Mekanism — both steelmaking routes open right here before you need a Steel Casing.",
+                    "Craft Kiln Bricks to start Immersive Engineering smelting and smelt Osmium Ingots to enter Mekanism. Both steelmaking routes open right here, before you need a Steel Casing.",
                     "Follow the branches below on this page: choose Heavy Industrialist for Coke Ovens, Blast Furnaces, diesel, and Oritech plants, or Atomic & Orbital Scientist for Metallurgic Infusers, ore chains, fission, Powah reactors, and space rockets.",
                 ],
             },
@@ -120,8 +120,8 @@ TREES = [
                 "shape": "hexagon",
                 "legacy": "06_soulforge_mechanist:l4",
                 "desc": [
-                    "Make Steel in an Immersive Engineering Blast Furnace or a Mekanism Metallurgic Infuser, then assemble Steel Casings.",
-                    "In Vyx-Craft, you can also craft 2x Steel Casings at once by joining Steel, Create Brass Casing, Powah Dielectric Casing, and Osmium.",
+                    "Make Steel in an Immersive Engineering Blast Furnace. With Mekanism, infuse Iron with Carbon twice in a Metallurgic Infuser (Iron Ingot to Enriched Iron, then Enriched Iron to Steel Dust), then smelt the dust. Assemble Steel Casings from the ingots.",
+                    "Steel Casings are the frame of nearly every Mekanism machine, so make a stack before you plan your first factory room.",
                 ],
             },
             {
@@ -137,6 +137,7 @@ TREES = [
                 "xp": 130,
                 "shape": "square",
                 "desc": [
+                    "In Vyx-Craft, Steel, a Create Brass Casing, a Powah Dielectric Casing and Osmium also craft two Mekanism Steel Casings at once.",
                     "Spin a Crafts & Additions Alternator with Create power to produce FE directly, and build Powah Dielectric Casings for generators and wireless power.",
                     "A unified FE grid keeps AE2 drives, Mekanism factories, Oritech machines, and PneumaticCraft Flux Compressors running from one power plant.",
                 ],
@@ -256,12 +257,12 @@ TREES = [
                 "item": {"type": "checkmark"},
                 "icon": "vyx:paragon_engineer",
                 "reward": "vyx:paragon_engineer minecraft:nether_star",
-                "xp": 1000,
+                "xp": 600,
                 "shape": "hexagon",
                 "size": 1.4,
                 "desc": [
-                    "Mastering both Pure Engineer Apex Specializations — Grand Artificer (Contraption Engineer + Rail Baron + Sky & Sea Architect) and Singularity Architect (Heavy Industrialist + Atomic & Orbital Scientist + Cybernetic Architect) — ascends your Slot 1 Engineer Emblem to Paragon tier.",
-                    "Claim the Engineer Paragon Emblem and right-click it to attune Slot 1 for +1.5 block reach, +25% mining speed, +3 armor, Haste II while holding tools, slower hunger drain, and +10% projectile & machine combat damage.",
+                    "Mastering both Pure Engineer Apex Specializations ascends your Slot 1 Engineer Emblem to Paragon tier. The pair is Grand Artificer (Contraption Engineer, Rail Baron, and Sky & Sea Architect) and Singularity Architect (Heavy Industrialist, Atomic & Orbital Scientist, and Cybernetic Architect).",
+                    "Claim the Engineer Paragon Emblem and right-click it to attune Slot 1 for +1.5 block reach, +25% mining speed, +3 armor, Haste II and slower hunger drain while holding a tool, and +10% projectile damage.",
                 ],
             },
         ],
@@ -275,6 +276,7 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_contraption",
+        "group": "p_engineer",
         "title": "Contraption Engineer",
         "icon": "vyx:emblem_contraption",
         "gateway": "ce_steam",
@@ -344,7 +346,7 @@ TREES = [
                 "deps": ["ce_copycats"],
                 "item": "create_connected:fan_blasting_catalyst create_connected:fan_splashing_catalyst create:encased_fan",
                 "icon": "create_connected:fan_blasting_catalyst",
-                "reward": "create_connected:empty_fan_catalyst*2 create:encased_fan*2",
+                "reward": "create_connected:empty_fan_catalyst*2 create:encased_fan",
                 "xp": 95,
                 "shape": "circle",
                 "desc": [
@@ -361,7 +363,7 @@ TREES = [
                 "deps": ["ce_fans"],
                 "item": "create_connected:item_silo create_connected:fluid_vessel sophisticatedstorage:iron_barrel*2",
                 "icon": "create_connected:item_silo",
-                "reward": "create_connected:item_silo*4 sophisticatedstorage:storage_link*2",
+                "reward": "create_connected:item_silo sophisticatedstorage:storage_link*2",
                 "xp": 115,
                 "shape": "circle",
                 "desc": [
@@ -378,7 +380,7 @@ TREES = [
                 "deps": ["ce_gearboxes"],
                 "item": "create:mechanical_crafter*3 create:crushing_wheel*2",
                 "icon": "create:crushing_wheel",
-                "reward": "create:mechanical_crafter*6 create:brass_funnel*2",
+                "reward": "create:mechanical_crafter*3 create:brass_funnel*2",
                 "xp": 120,
                 "shape": "hexagon",
                 "desc": [
@@ -434,7 +436,7 @@ TREES = [
                 "shape": "hexagon",
                 "desc": [
                     "Use a Create Ore Excavation Vein Finder to locate rich underground Iron, Copper, Zinc, or Redstone veins, then craft a Drilling Machine on Create Mechanical Crafters.",
-                    "Feed high-RPM steam rotation and drilling fluid into the Drilling Machine and pull continuous raw ore out through Brass Funnels straight into your washing and storage lines.",
+                    "Insert a drill head, feed the Drilling Machine high-RPM rotation, and add drilling fluid (Water or Lava) only when the vein asks for it. Pull continuous raw ore out through Brass Funnels into your washing and storage lines.",
                 ],
             },
             {
@@ -534,6 +536,7 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_railbaron",
+        "group": "p_engineer",
         "title": "Rail Baron",
         "icon": "vyx:emblem_railbaron",
         "gateway": "rb_packages",
@@ -588,7 +591,7 @@ TREES = [
                 "deps": ["rb_tracks"],
                 "item": "railways:big_buffer*2 create:railway_casing*2",
                 "icon": "railways:big_buffer",
-                "reward": "create:railway_casing*4 create:train_door*2",
+                "reward": "create:railway_casing*2 create:train_door*2",
                 "xp": 90,
                 "shape": "circle",
                 "desc": [
@@ -622,7 +625,7 @@ TREES = [
                 "deps": ["rb_conductors"],
                 "item": "railways:track_switch_brass railways:semaphore create:track_signal*2",
                 "icon": "railways:semaphore",
-                "reward": "railways:track_switch_andesite*2 create:track_signal*4",
+                "reward": "railways:track_switch_andesite*2 create:track_signal*2",
                 "xp": 140,
                 "shape": "circle",
                 "desc": [
@@ -656,7 +659,7 @@ TREES = [
                 "deps": ["rb_controls"],
                 "item": "create:packager create:stock_ticker create_factory_logistics:network_link",
                 "icon": "create:stock_ticker",
-                "reward": "create:cardboard*16 create:packager*2",
+                "reward": "create:cardboard*16 create:packager",
                 "xp": 120,
                 "shape": "hexagon",
                 "desc": [
@@ -725,7 +728,7 @@ TREES = [
                 "deps": ["rb_controls", "rb_switches"],
                 "item": "createrailwaysnavigator:navigator createrailwaysnavigator:advanced_display createadditionallogistics:package_accelerator",
                 "icon": "createrailwaysnavigator:navigator",
-                "reward": "createrailwaysnavigator:advanced_display*4 createrailwaysnavigator:penalty_anchor",
+                "reward": "createrailwaysnavigator:advanced_display createrailwaysnavigator:penalty_anchor",
                 "xp": 170,
                 "shape": "square",
                 "desc": [
@@ -777,6 +780,7 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_industrialist",
+        "group": "p_engineer",
         "title": "Heavy Industrialist",
         "icon": "vyx:emblem_industrialist",
         "gateway": "hi_oritech_core2",
@@ -797,7 +801,7 @@ TREES = [
                 "deps": [],
                 "item": "immersiveengineering:hammer immersiveengineering:cokebrick*9",
                 "icon": "immersiveengineering:hammer",
-                "reward": "immersiveengineering:cokebrick*18 minecraft:coal*16",
+                "reward": "immersiveengineering:cokebrick*9 minecraft:coal*16",
                 "xp": 55,
                 "shape": "hexagon",
                 "desc": [
@@ -814,7 +818,7 @@ TREES = [
                 "deps": ["hi_hammer"],
                 "item": "immersiveengineering:blastbrick*9 oritech:steel_ingot*4",
                 "icon": "oritech:steel_ingot",
-                "reward": "immersiveengineering:blastbrick*18 oritech:steel_ingot*4",
+                "reward": "immersiveengineering:blastbrick*9 oritech:steel_ingot*4",
                 "xp": 85,
                 "shape": "square",
                 "desc": [
@@ -853,7 +857,7 @@ TREES = [
                 "shape": "square",
                 "desc": [
                     "Spin a Crafts & Additions Rolling Mill for rods and wires, buffer grid FE inside a Modular Accumulator, and run an Ender IO SAG Mill to grind ores, coal, and quartz for industrial alloys.",
-                    "In Vyx-Craft, deploying Copper Wire onto Iron Rods makes 2x Oritech Magnetic Coils, and pairing an Electric Motor with coils makes 2x Oritech Motors.",
+                    "In Vyx-Craft, deploying Copper Wire onto Iron Rods makes 2 Oritech Magnetic Coils. An Electric Motor, Magnetic Coils, steel, a Brass Sheet, and a Copper Spool craft 2 Oritech Motors.",
                 ],
             },
             {
@@ -904,7 +908,7 @@ TREES = [
                 "shape": "hexagon",
                 "desc": [
                     "In this pack the Distillation Controller needs a PneumaticCraft Pressure Gauge. Apply it to a heated Create Fluid Tank tower to split Crude Oil into Diesel and Gasoline.",
-                    "Burn Diesel in Create Diesel Engines for high rotational stress, or feed Biodiesel into an Immersive Engineering Diesel Generator for heavy FE.",
+                    "Burn Diesel in Create Diesel Engines for high rotational stress. Send refined diesel to an Immersive Engineering Diesel Generator for heavy FE.",
                 ],
             },
             {
@@ -920,7 +924,7 @@ TREES = [
                 "xp": 205,
                 "shape": "square",
                 "desc": [
-                    "Route spare Crude Oil from your Pumpjack through a PneumaticCraft Thermopneumatic Processing Plant to cast unified Plastic Sheets that share recipes with Oritech Plastic Sheets across Vyx-Craft.",
+                    "Take Gasoline from your distillation tower and crack it into LPG in a Thermopneumatic Processing Plant (573K). Then run LPG with Coal in the same plant to make molten plastic. Cool the molten plastic in a Heat Frame Cooling Chamber to get Oritech Plastic Sheets.",
                     "Buffer excess diesel FE inside a Powah Hardened Energy Cell so Arc Furnaces and late industrial frames never brown out.",
                 ],
             },
@@ -1007,7 +1011,7 @@ TREES = [
                 "shape": "hexagon",
                 "legacy": "01_industrial_artificer:u4",
                 "desc": [
-                    "Craft Oritech Exo-Armor backed by Powah Blazing Capacitors for powered durability, and process uranium through Centrifuges and Atomic Forges to make Plutonium Pellets for Oritech Nuclear Reactors.",
+                    "Craft Oritech Exo-Armor backed by Powah Blazing Capacitors for powered durability. Turn Uranium Crystals into Plutonium Dust with a laser or particle collision (see EMI), then assemble Plutonium Pellets with plastic plates in an Assembler. Better metals give more pellets.",
                     "Pair with Atomic & Orbital Scientist on this page: Heavy Industrialist supplies Biosteel, diesel power, and drilled ores while Atomic & Orbital Scientist returns Mekanism ore multiplication, rockets, and Powah wireless grids.",
                 ],
             },
@@ -1040,6 +1044,7 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_atomic",
+        "group": "p_engineer",
         "title": "Atomic & Orbital Scientist",
         "icon": "vyx:emblem_atomic",
         "gateway": "at_fission",
@@ -1099,7 +1104,7 @@ TREES = [
                 "xp": 105,
                 "shape": "square",
                 "desc": [
-                    "Start with an Enrichment Chamber for 2x ingots, then prepend a Purification Chamber fed by Oxygen from an Electrolytic Separator for 3x ore yield.",
+                    "Start with an Enrichment Chamber for 2 ingots per ore. Then prepend a Purification Chamber fed by Oxygen from an Electrolytic Separator for 3x ore yield. Purify raw zinc with oxygen to get the Zinc Clumps this quest asks for.",
                     "More Mekanism Processing extends the entire 3x to 5x Mekanism chain to modded metals including Create Zinc, IE Aluminum and Nickel, and planetary Desh, Ostrum, and Calorite.",
                 ],
             },
@@ -1112,7 +1117,7 @@ TREES = [
                 "deps": ["at_ore_chain", "at_energizing"],
                 "item": "mekanism:digital_miner powah:ender_gate_basic",
                 "icon": "mekanism:digital_miner",
-                "reward": "mekanism:alloy_atomic*2 minecraft:ender_chest",
+                "reward": "mekanism:alloy_reinforced*2 minecraft:ender_chest",
                 "xp": 165,
                 "shape": "hexagon",
                 "legacy": "01_industrial_artificer:l4",
@@ -1235,12 +1240,12 @@ TREES = [
                 "deps": ["at_fission", "at_powah_nitro"],
                 "item": "mekanismgenerators:fusion_reactor_controller mekanismgenerators:fusion_reactor_frame*4",
                 "icon": "mekanismgenerators:fusion_reactor_controller",
-                "reward": "mekanismgenerators:fusion_reactor_frame*8 mekanism:induction_casing*4",
+                "reward": "mekanismgenerators:fusion_reactor_frame*4 mekanism:induction_casing*4",
                 "xp": 290,
                 "shape": "hexagon",
                 "desc": [
                     "Assemble a Mekanism Fusion Reactor, charge a Laser Amplifier from your Mekanism Lasers or Powah grid, and fire it through the Laser Focus Matrix with a filled Hohlraum inside.",
-                    "Feed steady Deuterium and Tritium to generate millions of FE per tick and store the surplus inside a Mekanism Induction Matrix.",
+                    "Feed steady Deuterium and Tritium for strong heat output. Run the steam through Industrial Turbines for FE and store the surplus inside a Mekanism Induction Matrix.",
                 ],
             },
             {
@@ -1252,7 +1257,7 @@ TREES = [
                 "deps": ["at_fission", "at_lasers"],
                 "item": "mekanism:sps_casing*2 mekanism:pellet_antimatter",
                 "icon": "mekanism:pellet_antimatter",
-                "reward": "mekanism:sps_casing*4 mekanism:alloy_atomic*4",
+                "reward": "mekanism:sps_casing*2 mekanism:alloy_atomic*4",
                 "xp": 310,
                 "shape": "hexagon",
                 "legacy": "01_industrial_artificer:l5",
@@ -1297,6 +1302,7 @@ TREES = [
                 ],
             },
             {
+                "legacy": "guide_path_starpath:sp_stellaris_prep",
                 "id": "sp_stellaris_prep",
                 "title": "Starlight-Gated Launch Control",
                 "subtitle": "Build the Stellaris Rocket Station with Astral Resonating Gems",
@@ -1308,9 +1314,8 @@ TREES = [
                 "reward": "stellaris:oxygen_tank*4 oritech:steel_ingot*12",
                 "xp": 230,
                 "shape": "hexagon",
-                "legacy": "guide_path_starpath:sp_stellaris_prep",
                 "desc": [
-                    "Craft the Stellaris Rocket Station using Steel, Astral Starmetal, an Astral Resonating Gem, and Tier 4 realm, boss, and catalyst materials, plus a Stellaris Space Suit with filled Oxygen Tanks.",
+                    "Craft the Stellaris Rocket Station using Steel, Astral Starmetal, an Astral Resonating Gem, and Tier 4 realm, boss, and catalyst materials. Carry a Stellaris Space Suit with filled Oxygen Tanks as well.",
                     "Stellaris and Ad Astra share this orbital wing alongside your Mekanism reactors. Open the Stellaris guide linked nearby for rocket layouts.",
                 ],
             },
@@ -1333,6 +1338,7 @@ TREES = [
                 ],
             },
             {
+                "legacy": "guide_path_starpath:sp_visit_moon",
                 "id": "sp_visit_moon",
                 "title": "Touch Down on the Moon",
                 "subtitle": "Land on Stellaris's Moon in your first rocket",
@@ -1344,13 +1350,13 @@ TREES = [
                 "reward": "stellaris:oxygen_tank*2 minecraft:experience_bottle*18",
                 "xp": 300,
                 "shape": "hexagon",
-                "legacy": "guide_path_starpath:sp_visit_moon",
                 "desc": [
                     "Fuel your Stellaris Rocket, pack spare oxygen and a return launch pad, and touch down on the Stellaris Moon (Tier 5).",
                     "Mine Desh here to unlock Wyvern Cores and deeper space rockets.",
                 ],
             },
             {
+                "legacy": "guide_path_starpath:sp_stellaris_moon_mars",
                 "id": "sp_stellaris_moon_mars",
                 "title": "Stellaris: Moon & Mars",
                 "subtitle": "Mine Desh and Tharsite for advanced rockets",
@@ -1362,13 +1368,13 @@ TREES = [
                 "reward": "stellaris:big_oxygen_tank stellaris:heavy_metal_ingot*4",
                 "xp": 315,
                 "shape": "square",
-                "legacy": "guide_path_starpath:sp_stellaris_moon_mars",
                 "desc": [
-                    "Land on the Stellaris Moon to mine Desh and Ice Shards, then upgrade your rocket to reach Mars for Tharsite. Run Create superheated mixing with Biomass Pellets and Fluxite for double rocket fuel.",
+                    "Land on the Stellaris Moon to mine Desh and Ice Shards, then upgrade your rocket to reach Mars for Tharsite. Run Create superheated mixing with Biomass Pellets and Fluxite for rocket fuel.",
                     "Stellaris Desh also satisfies #vyx:realm_t5 for Draconic Evolution Wyvern Cores, while Heavy Metal Ingots feed your Ad Astra Energizer later.",
                 ],
             },
             {
+                "legacy": "guide_path_starpath:sp_stellaris_inner_outer",
                 "id": "sp_stellaris_inner_outer",
                 "title": "Venus, Mercury & Jupiter",
                 "subtitle": "Mine Corronium and Uranium alongside Mekanism Refined Obsidian",
@@ -1380,13 +1386,13 @@ TREES = [
                 "reward": "stellaris:heavy_metal_ingot*8 stellaris:jet_suit_boots",
                 "xp": 375,
                 "shape": "diamond",
-                "legacy": "guide_path_starpath:sp_stellaris_inner_outer",
                 "desc": [
                     "Fly to Venus for Corronium and Mercury for Uranium, then push out to Stellaris's Jupiter frontier where the Jupiter Storm Ascendant waits. Pair your space alloys with Mekanism Refined Obsidian for late power and armor modules.",
                     "Keep Heavy Metal and Corronium stocked for Jet Suit upgrades and the Starbound Alloy keystone.",
                 ],
             },
             {
+                "legacy": "guide_path_starpath:sp_adastra_workbench",
                 "id": "sp_adastra_workbench",
                 "title": "Ad Astra Deep-Space Fleet",
                 "subtitle": "Build the NASA Workbench and Launch Pad to extend the journey",
@@ -1398,13 +1404,13 @@ TREES = [
                 "reward": "oritech:steel_ingot*12 ad_astra:oil_bucket*2",
                 "xp": 290,
                 "shape": "hexagon",
-                "legacy": "guide_path_starpath:sp_adastra_workbench",
                 "desc": [
-                    "Continue your orbital program into Ad Astra to reach Glacio at another sun. Build the NASA Workbench and Launch Pad using Astral Starmetal and Tier 4 materials, plus an Ad Astra Space Suit.",
+                    "Continue your orbital program into Ad Astra to reach Glacio at another sun. Build the NASA Workbench and Launch Pad using Astral Starmetal and Tier 4 materials. Carry an Ad Astra Space Suit as well.",
                     "Ad Astra Tier 2 Rockets also call for Astral Starmetal in this pack, keeping starlight magic woven through your spacecraft. Open the Ad Astra guide below for machine setups.",
                 ],
             },
             {
+                "legacy": "guide_path_starpath:sp_adastra_tier1_2",
                 "id": "sp_adastra_tier1_2",
                 "title": "Ad Astra: Moon & Mars",
                 "subtitle": "Build Tier 1 and Tier 2 Rockets alongside lunar Ice Shards",
@@ -1416,13 +1422,13 @@ TREES = [
                 "reward": "ad_astra:oxygen_distributor ad_astra:solar_panel*2",
                 "xp": 335,
                 "shape": "square",
-                "legacy": "guide_path_starpath:sp_adastra_tier1_2",
                 "desc": [
                     "Build an Ad Astra Tier 1 Rocket at the NASA Workbench, land on the Moon for Desh (Stellaris and Ad Astra share unified Desh ingots), and keep Stellaris Ice Shards stocked from your lunar base.",
                     "Combine Desh Blocks with Astral Starmetal at the NASA Workbench to construct a Tier 2 Rocket ready for Mars and Ostrum.",
                 ],
             },
             {
+                "legacy": "guide_path_starpath:sp_adastra_tier3_4",
                 "id": "sp_adastra_tier3_4",
                 "title": "Ostrum, Calorite & Energizer",
                 "subtitle": "Build an Energizer with Stellaris Heavy Metal and mine Calorite",
@@ -1434,13 +1440,13 @@ TREES = [
                 "reward": "ad_astra:cryo_fuel_bucket*2 ad_astra:netherite_space_helmet",
                 "xp": 415,
                 "shape": "square",
-                "legacy": "guide_path_starpath:sp_adastra_tier3_4",
                 "desc": [
                     "Mine Ostrum on Ad Astra's Mars to craft an Ad Astra Energizer and Tier 3 Rocket, then wear an Ad Astra Netherite Space Suit on Venus to mine Calorite. In this pack the Ad Astra Energizer needs a Stellaris Heavy Metal Ingot.",
                     "Cryo Fuel and Calorite prepare your Tier 4 Rocket for the interstellar jump to Proxima Centauri.",
                 ],
             },
             {
+                "legacy": "guide_path_starpath:sp_starbound_keystone",
                 "id": "sp_starbound_keystone",
                 "title": "Starbound Alloy",
                 "subtitle": "Unite Astral Sorcery, Stellaris, Ad Astra and AppliedAS",
@@ -1452,13 +1458,13 @@ TREES = [
                 "reward": "minecraft:nether_star astralsorcery:starmetal_ingot*8",
                 "xp": 485,
                 "shape": "hexagon",
-                "legacy": "guide_path_starpath:sp_starbound_keystone",
                 "desc": [
                     "Craft the Starbound Alloy keystone (made by joining Astral Sorcery, Stellaris, and Ad Astra, see EMI) alongside an AppliedAS Lumen Cell Housing and four Stellaris Heavy Metal Plates.",
                     "Ad Astra Tier 3 and Tier 4 Rockets require Starbound Alloy in Vyx-Craft, locking all three cosmic mods into one endgame milestone.",
                 ],
             },
             {
+                "legacy": "guide_path_starpath:sp_glacio_capstone",
                 "id": "sp_glacio_capstone",
                 "title": "Glacio at Another Sun",
                 "subtitle": "Optional orbital summit • Land on Glacio and survey Mekanism ores",
@@ -1470,7 +1476,6 @@ TREES = [
                 "reward": "ad_astra:glacio_globe ad_astra:ice_shard*16 minecraft:experience_bottle*24",
                 "xp": 500,
                 "shape": "octagon",
-                "legacy": "guide_path_starpath:sp_glacio_capstone",
                 "desc": [
                     "Load your Ad Astra Tier 4 Rocket with Cryo Fuel, jump to Proxima Centauri, and mine with Silk Touch two Glacio Osmium Ores.",
                     "Reaching Glacio completes the interstellar frontier of the Atomic & Orbital Scientist branch.",
@@ -1489,6 +1494,7 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_network",
+        "group": "p_engineer",
         "title": "Cybernetic Architect",
         "icon": "vyx:emblem_network",
         "gateway": "nw_autocraft",
@@ -1533,7 +1539,7 @@ TREES = [
                 "shape": "square",
                 "legacy": "01_industrial_artificer:projectl2",
                 "desc": [
-                    "Automate Inscribers for Logic, Calculation, and Engineering Processors. In Vyx-Craft, you can also deploy presses on Create belts or stamp 2x processors using Create Precision Mechanisms.",
+                    "Automate Inscribers for Logic, Calculation, and Engineering Processors. In Vyx-Craft, you can also craft 2 processors at once shapelessly from a Precision Mechanism and Redstone, plus Gold, Certus Quartz, or Diamond.",
                     "Attach one ME Storage Bus to a Sophisticated Storage Controller so every linked chest and stack-upgraded barrel joins your ME Terminal on a single channel.",
                 ],
             },
@@ -1546,7 +1552,7 @@ TREES = [
                 "deps": ["nw_controller"],
                 "item": "enderio:alloy_smelter enderio:conduit_binder*8 pipez:universal_pipe*4",
                 "icon": "enderio:alloy_smelter",
-                "reward": "enderio:conduit_binder*16 pipez:improved_upgrade*2",
+                "reward": "enderio:conduit_binder*8 pipez:improved_upgrade*2",
                 "xp": 105,
                 "shape": "square",
                 "desc": [
@@ -1764,6 +1770,7 @@ TREES = [
                 ],
             },
             {
+                "legacy": "guide_path_pressure:pt_compressed",
                 "id": "pt_compressed",
                 "title": "Compressed Iron & First Air",
                 "subtitle": "Blast your first Compressed Iron and pressurize an Air Compressor",
@@ -1775,13 +1782,13 @@ TREES = [
                 "reward": "pneumaticcraft:pressure_tube*12 pneumaticcraft:ingot_iron_compressed*4",
                 "xp": 60,
                 "shape": "hexagon",
-                "legacy": "guide_path_pressure:pt_compressed",
                 "desc": [
                     "Drop Iron Ingots on the ground next to TNT to blast your first Compressed Iron Ingots (around 80% return), then build an Air Compressor and Pressure Tubes.",
                     "Watch your pressure gauge so tubes do not burst at 5.0 bar. Open the PneumaticCraft guide linked left for full heat and pressure guides.",
                 ],
             },
             {
+                "legacy": "guide_path_pressure:pt_chamber",
                 "id": "pt_chamber",
                 "title": "Pressure Chamber & Air Seal",
                 "subtitle": "Build a sealed multiblock chamber for lossless compressed iron",
@@ -1793,7 +1800,6 @@ TREES = [
                 "reward": "pneumaticcraft:pressure_chamber_interface pneumaticcraft:pressure_chamber_glass*8",
                 "xp": 95,
                 "shape": "square",
-                "legacy": "guide_path_pressure:pt_chamber",
                 "desc": [
                     "Assemble a hollow 3x3x3 or larger Pressure Chamber with a Valve and two Pressure Chamber Interfaces so it turns Iron into Compressed Iron at 2.0 bar with zero loss.",
                     "From here you can branch into Hostile Neural Networks mob simulation to the right or distill oil into plastic sheets below.",
@@ -1836,6 +1842,7 @@ TREES = [
                 ],
             },
             {
+                "legacy": "guide_path_pressure:pt_oil_plastic",
                 "id": "pt_oil_plastic",
                 "title": "Refinery & Plastic Sheets",
                 "subtitle": "Distill oil and cast Plastic Sheets in a Thermopneumatic Plant",
@@ -1847,13 +1854,13 @@ TREES = [
                 "reward": "pneumaticcraft:refinery_output*2 pneumaticcraft:thermopneumatic_processing_plant",
                 "xp": 130,
                 "shape": "hexagon",
-                "legacy": "guide_path_pressure:pt_oil_plastic",
                 "desc": [
-                    "Stack Refinery Outputs on a heated Refinery Controller with Crude Oil or Biodiesel, then process LPG and Coal above 373K to cast Plastic Sheets.",
+                    "Stack Refinery Outputs on a heated Refinery Controller with Crude Oil or Biodiesel. Then process LPG with Coal above 373K in a Thermopneumatic Processing Plant to make molten plastic, and cool that plastic in a Heat Frame Cooling Chamber to solidify it into sheets. In Vyx-Craft, mixing Cardboard with Phenolic Resin also makes Plastic Sheets directly.",
                     "Pair with Heavy Industrialist on this page: Industrialist pumps Crude Oil and Biodiesel while you crack it into LPG, shared Plastic Sheets, and Pressure Gauges for distillation towers.",
                 ],
             },
             {
+                "legacy": "guide_path_pressure:pt_pcb",
                 "id": "pt_pcb",
                 "title": "UV Etching & Unassembled PCBs",
                 "subtitle": "Expose and etch circuit boards for advanced machines and drones",
@@ -1865,13 +1872,13 @@ TREES = [
                 "reward": "pneumaticcraft:etching_tank pneumaticcraft:empty_pcb*2",
                 "xp": 165,
                 "shape": "hexagon",
-                "legacy": "guide_path_pressure:pt_pcb",
                 "desc": [
                     "Craft Empty PCBs inside your Pressure Chamber, expose them in a pressurized UV Light Box to 100%, and etch them in Acid inside an Etching Tank into Unassembled PCBs.",
                     "Add two Transistors and two Capacitors to each Unassembled PCB to produce Finished PCBs for Drones, Flux Compressors, Assembly lines, and HNN Loot Fabricators.",
                 ],
             },
             {
+                "legacy": "guide_path_pressure:pt_drones",
                 "id": "pt_drones",
                 "title": "Programmed Drones & Sentry Defense",
                 "subtitle": "Automate base logistics and turret defense with Drones",
@@ -1883,13 +1890,13 @@ TREES = [
                 "reward": "pneumaticcraft:charging_station pneumaticcraft:gun_ammo*4",
                 "xp": 240,
                 "shape": "hexagon",
-                "legacy": "guide_path_pressure:pt_drones",
                 "desc": [
                     "Use a Programmer and Puzzle Pieces to script PneumaticCraft Drones that haul HNN Loot Fabricator output, harvest crops, or guard perimeters.",
-                    "Place Sentry Turrets loaded with Minigun Ammo around your compound and keep Drones charged on a pressurized Charging Station.",
+                    "Place Sentry Turrets loaded with Minigun Ammo around your compound and keep Drones charged on a pressurized Charging Station with a Dispenser Upgrade.",
                 ],
             },
             {
+                "legacy": "guide_path_pressure:pt_machinery",
                 "id": "pt_machinery",
                 "title": "Pressurized Tunnel Digger",
                 "subtitle": "Drive an Immersive Machinery bore rig reinforced with compressed iron",
@@ -1901,13 +1908,13 @@ TREES = [
                 "reward": "immersive_machinery:diamond_drill pneumaticcraft:ingot_iron_compressed*8",
                 "xp": 270,
                 "shape": "hexagon",
-                "legacy": "guide_path_pressure:pt_machinery",
                 "desc": [
                     "In this pack the Tunnel Digger needs a PneumaticCraft Compressed Iron Block. Craft an Immersive Machinery Tunnel Digger to bore wide underground galleries while laying track behind you.",
                     "Assign PneumaticCraft Drones to follow behind your excavation base and ferry raw ore straight into your ME network and sorting lines.",
                 ],
             },
             {
+                "legacy": "guide_path_pressure:pt_applied_pneumatics",
                 "id": "pt_applied_pneumatics",
                 "title": "Applied Pneumatics Air Grid",
                 "subtitle": "Store compressed air inside AE2 cells and pipe it through ME",
@@ -1919,13 +1926,13 @@ TREES = [
                 "reward": "appliedpneumatics:air_p2p_tunel*2 appliedpneumatics:volume_card",
                 "xp": 180,
                 "shape": "hexagon",
-                "legacy": "guide_path_pressure:pt_applied_pneumatics",
                 "desc": [
                     "Join PneumaticCraft with Applied Energistics 2 using Applied Pneumatics. Store pressurized air inside ME Air Storage Cells and deliver it anywhere on your ME cables via ME Pressure Interfaces.",
                     "Add Air P2P Tunnels and Volume Cards to replace long runs of Reinforced Pressure Tubes across your base.",
                 ],
             },
             {
+                "legacy": "guide_path_pressure:pt_assembly",
                 "id": "pt_assembly",
                 "title": "Assembly Line & Flux Power",
                 "subtitle": "Convert Mekanism FE into 20-bar air and automate parts",
@@ -1937,13 +1944,13 @@ TREES = [
                 "reward": "pneumaticcraft:assembly_drill pneumaticcraft:assembly_platform",
                 "xp": 225,
                 "shape": "hexagon",
-                "legacy": "guide_path_pressure:pt_assembly",
                 "desc": [
                     "Set up an Assembly Controller with a Platform, Drill, Laser, and IO Units to automate high-tier Pressure Chamber Valves and advanced PneumaticCraft components.",
-                    "In this pack the Flux Compressor needs a Mekanism Energy Tablet. Power it from your Mekanism or Powah FE grid to generate up to 20 bar of air cleanly without burning fuel.",
+                    "In this pack the Flux Compressor needs a Mekanism Energy Tablet. Power it from your Mekanism or Powah FE grid to generate up to 20 bar of air cleanly without burning fuel. Attach Heat Sinks, because the compressor makes heat and loses efficiency when it overheats.",
                 ],
             },
             {
+                "legacy": "guide_path_pressure:pt_keystone",
                 "id": "pt_keystone",
                 "title": "Pressure Lattice Keystone",
                 "subtitle": "Forge the cross-mod keystone of pressure, atomic, and conduit tech",
@@ -1955,13 +1962,13 @@ TREES = [
                 "reward": "pneumaticcraft:advanced_pressure_tube*12 mekanism:alloy_reinforced*4",
                 "xp": 300,
                 "shape": "hexagon",
-                "legacy": "guide_path_pressure:pt_keystone",
                 "desc": [
                     "Craft the Pressure Lattice keystone, made by joining PneumaticCraft, Mekanism, and Ender IO (see EMI for the exact recipe).",
                     "Pressure Lattice gates late cross-mod upgrades across all three mods. Check the Mekanism and Ender IO mod guides if you still need alloys or conduits.",
                 ],
             },
             {
+                "legacy": "guide_path_pressure:pt_capstone",
                 "id": "pt_exo_armor",
                 "title": "Pneumatic Exo-Armor & Aerial Link",
                 "subtitle": "Equip Pneumatic Armor and link your inventory via Aerial Interface",
@@ -1973,9 +1980,8 @@ TREES = [
                 "reward": "pneumaticcraft:ingot_iron_compressed*16 enderio:vibrant_alloy_ingot*2",
                 "xp": 320,
                 "shape": "hexagon",
-                "legacy": "guide_path_pressure:pt_capstone",
                 "desc": [
-                    "Craft Pneumatic Armor for modular jet boots, block tracking, and air shielding, and power an Aerial Interface with Ender IO Octadic Capacitors to feed items and food directly to your player inventory.",
+                    "Craft Pneumatic Armor for modular jet boots, block tracking, and air shielding. Link an Aerial Interface to your storage and FE network so drones can feed items directly to your player inventory. Food needs a Dispenser Upgrade in the Interface. Keep Octadic Capacitors stocked for your Ender IO capacitor banks.",
                     "Trade with Blade-Forged Knight (linked below): Cybernetic Architect equips fighters with pressurized armor and auto-fed supplies while Blade-Forged Knight clears boss arenas for HNN models and keystones.",
                 ],
             },
@@ -1990,6 +1996,7 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_skycaptain",
+        "group": "p_engineer",
         "title": "Sky & Sea Architect",
         "icon": "vyx:emblem_skycaptain",
         "gateway": "sc_aero_prop",
@@ -2051,7 +2058,7 @@ TREES = [
                 "shape": "square",
                 "legacy": "08_sky_captain_expeditionist_shared:f3",
                 "desc": [
-                    "Upgrade your hull with Hull Reinforcement (requiring Create Sturdy Sheets, Aether Zanite and Deep Aether Bio Crystal), mount a Nether Engine (which needs a Simulated Engine Assembly in this pack) and bolt in Industrial Gears.",
+                    "Upgrade your hull with Hull Reinforcement (requiring Create Sturdy Sheets, Aether Zanite, Deep Aether Bio Crystal and a Colony T1 item), mount a Nether Engine (which needs a Simulated Engine Assembly in this pack) and bolt in Industrial Gears.",
                     "Run the Field Workshop project on Crossroads whenever your hangar runs low on Industrial Gears.",
                 ],
             },
@@ -2087,7 +2094,7 @@ TREES = [
                 "shape": "square",
                 "desc": [
                     "Set up Create sequenced assembly lines to craft Simulated Engine Assemblies and Gyroscopic Mechanisms alongside Mechanical Pistons for control surfaces.",
-                    "These assemblies power Aeronautics bearings, Create Propulsion thrusters and Immersive Aircraft Nether Engines. Open the Create Production page below for kinetic tips.",
+                    "Gyroscopic Mechanisms go into Aeronautics gyroscopic bearings. Engine Assemblies go into Immersive Aircraft Nether Engines. Open the Create Production page below for kinetic tips.",
                 ],
             },
             {
@@ -2099,7 +2106,7 @@ TREES = [
                 "deps": ["sc_simulated_core"],
                 "item": "aeronautics:adjustable_burner aeronautics:white_envelope*8",
                 "icon": "aeronautics:adjustable_burner",
-                "reward": "aeronautics:white_envelope*16 aeronautics:aviators_goggles",
+                "reward": "aeronautics:white_envelope*8 aeronautics:aviators_goggles",
                 "xp": 160,
                 "shape": "hexagon",
                 "desc": [
@@ -2120,7 +2127,7 @@ TREES = [
                 "xp": 195,
                 "shape": "hexagon",
                 "desc": [
-                    "Craft a Propeller Bearing from Brass Casing and Iron Plates, attach an Andesite Propeller, and drive it with rotational force from onboard engines.",
+                    "Craft a Propeller Bearing from Brass Casing, Iron Plates and Wooden Slabs, attach an Andesite Propeller, and drive it with rotational force from onboard engines.",
                     "Gateway Milestone: Completing this unlocks Sky & Sea Architect's 5 Apex Specializations (Grand Artificer, Astral Navigator, Relic Tamer, Orbital Vanguard, and Dreadnought Raider). Balance thrust around your vessel's center of mass so it tracks cleanly without pitching.",
                 ],
             },
@@ -2188,7 +2195,7 @@ TREES = [
                 "xp": 265,
                 "shape": "square",
                 "desc": [
-                    "Cut Copycat Wings from Zinc in a Stonecutter for aerodynamic lift and an Ion Thruster from Brass Sheets, Sturdy Sheets and a Simulated Redstone Magnet.",
+                    "Cut Copycat Wings from Zinc in a Stonecutter for aerodynamic lift. Craft an Ion Thruster from Brass Plates, Obsidian Plates, a Chute, a Crafter Slot Cover, and a Simulated Redstone Magnet.",
                     "Combining Aeronautics buoyancy with Create Propulsion wings and thrusters turns heavy cargo barges into agile sky cruisers.",
                 ],
             },

@@ -238,8 +238,8 @@
 				{ type: "xp", xp: 260, id: "34CF8D9817B06830" }
 				{
 					type: "item"
-					item: { id: "iceandfire:dragonsteel_fire_ingot", count: 1 }
-					count: 2
+					item: { id: "iceandfire:dragonbone", count: 1 }
+					count: 12
 					id: "603A2043BD661023"
 				}
 				{
@@ -340,8 +340,8 @@
 				}
 				{
 					type: "item"
-					item: { id: "iceandfire:dragon_meal", count: 1 }
-					count: 8
+					item: { id: "minecraft:cooked_beef", count: 1 }
+					count: 16
 					id: "13A06737A6AFCB09"
 				}
 			]
@@ -558,8 +558,8 @@
 				{ type: "xp", xp: 150, id: "40E5311FB5B45586" }
 				{
 					type: "item"
-					item: { id: "iceandfire:fire_dragon_heart", count: 1 }
-					count: 1
+					item: { id: "iceandfire:dragonbone", count: 1 }
+					count: 8
 					id: "29100934B2B748CE"
 				}
 				{
@@ -622,8 +622,8 @@
 				{ type: "xp", xp: 165, id: "4E109B0A8CE5E7A2" }
 				{
 					type: "item"
-					item: { id: "iceandfire:ice_dragon_heart", count: 1 }
-					count: 1
+					item: { id: "iceandfire:dragonbone", count: 1 }
+					count: 8
 					id: "7D25A9EDB6A0B61D"
 				}
 				{
@@ -686,8 +686,8 @@
 				{ type: "xp", xp: 185, id: "531642F8FC4FA7FC" }
 				{
 					type: "item"
-					item: { id: "iceandfire:lightning_dragon_heart", count: 1 }
-					count: 1
+					item: { id: "iceandfire:dragonbone", count: 1 }
+					count: 8
 					id: "6868438E8369961A"
 				}
 				{
@@ -1501,14 +1501,14 @@
 				{ type: "xp", xp: 155, id: "27ED03AF8C8E2986" }
 				{
 					type: "item"
-					item: { id: "mowziesmobs:wrought_helmet", count: 1 }
-					count: 1
+					item: { id: "minecraft:iron_block", count: 1 }
+					count: 2
 					id: "374EC45248F51DE3"
 				}
 				{
 					type: "item"
-					item: { id: "minecraft:iron_block", count: 1 }
-					count: 2
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 8
 					id: "10430F4D62577D2E"
 				}
 			]
@@ -1635,8 +1635,8 @@
 				}
 				{
 					type: "item"
-					item: { id: "aquamirae:tidepiercer", count: 1 }
-					count: 1
+					item: { id: "aquamirae:sharp_bones", count: 1 }
+					count: 8
 					id: "61D4ED2CED1BC953"
 				}
 			]

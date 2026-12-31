@@ -52,7 +52,7 @@ TREES = [
                 "reward": "minecraft:experience_bottle*4 minecraft:lapis_lazuli*8",
                 "desc": [
                     "Elemental hits leave a 6-second elemental mark on a target. Hitting that marked target with a different elemental school from a different mod family—or from a different player—detonates the mark for bonus magic damage and a reaction effect (1.5-second cooldown per mob).",
-                    "Heavy physical hits (Steel: >=85% melee charge or projectiles) never leave a mark, but they detonate any existing mark into Shatter. Bosses and Ascendants cap Resonance debuffs at 50% strength.",
+                    "Heavy physical hits (Steel: >=85% melee charge or projectiles) never leave a mark, but they detonate any existing mark into Shatter. On bosses and Ascendants, Thermal Shock strips at most 2 armor and Overload stuns for half as long.",
                 ],
             },
             {
@@ -187,7 +187,7 @@ TREES = [
                 "xp": 35,
                 "reward": "minecraft:arrow*24 minecraft:experience_bottle*4",
                 "desc": [
-                    "Detonate any elemental mark with Steel—a charged melee strike (>=85% attack charge) or a projectile (arrow, trident, musket bullet, Spartan thrown weapon)—to trigger Shatter for a heavy physical-scaled burst.",
+                    "Detonate any elemental mark with Steel—a charged melee strike (>=85% attack charge) with a non-elemental weapon, or a projectile (arrow, trident, musket bullet, Spartan thrown weapon)—to trigger Shatter for a heavy physical-scaled burst.",
                     "Example cross-mod pairs: Iron's Spellbooks Fire magic + a charged Vanilla sword swing; Malum Scythe magic + a Bow or Crossbow; or Ars Nouveau Frost glyph + a Trident or Musket.",
                 ],
             },
@@ -279,7 +279,7 @@ TREES = [
                 "reward": "farmersdelight:ham*2 minecraft:campfire",
                 "desc": [
                     "Right-click a lit campfire, soul campfire or Farmer's Delight stove with a cooked meal, such as this stew. A bell rings and the feast stays open for 30 seconds.",
-                    "Alone you get +2 max health for 10 minutes, plus Haste I and Speed I for 3. When a friend sneaks within 10 blocks, everyone gets +4 max health and Absorption I instead.",
+                    "Alone you get +2 max health for 10 minutes, plus Haste I and Speed I for 3 minutes. When a friend sneaks within 10 blocks, everyone is upgraded to +4 max health for 10 minutes and gains Absorption I for 3 minutes.",
                     "Each player can join a feast every 15 minutes.",
                 ],
             },

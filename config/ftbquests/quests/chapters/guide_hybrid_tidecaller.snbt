@@ -82,7 +82,7 @@
 			size: 1.35d
 			tasks: [ { type: "checkmark", id: "633F6D2B562D989F" } ]
 			rewards: [
-				{ type: "xp", xp: 40, id: "5347770B6412EE90" }
+				{ type: "xp", xp: 60, id: "5347770B6412EE90" }
 				{
 					type: "item"
 					item: { id: "ars_nouveau:source_gem", count: 1 }
@@ -120,7 +120,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 145, id: "12E11BD56094CAF6" }
+				{ type: "xp", xp: 170, id: "12E11BD56094CAF6" }
 				{
 					type: "item"
 					item: { id: "ars_nouveau:source_gem_block", count: 1 }
@@ -158,7 +158,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 155, id: "22B5BF2CD6D091DF" }
+				{ type: "xp", xp: 180, id: "22B5BF2CD6D091DF" }
 				{
 					type: "item"
 					item: { id: "create:packager", count: 1 }
@@ -196,7 +196,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 145, id: "60B2D4A7CC634861" }
+				{ type: "xp", xp: 190, id: "60B2D4A7CC634861" }
 				{
 					type: "item"
 					item: { id: "railways:track_coupler", count: 1 }

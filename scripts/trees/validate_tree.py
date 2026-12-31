@@ -3,6 +3,7 @@
 import json
 import math
 import os
+import re
 import runpy
 import sys
 from itertools import combinations
@@ -11,20 +12,25 @@ from pathlib import Path
 ITEM_CATALOG_PATH = Path(os.environ.get("VYX_ITEM_CATALOG", "/home/alejo/.cache/vyx-testserver/item_catalog.json"))
 ENTITY_CATALOG_PATH = Path(os.environ.get("VYX_ENTITY_CATALOG", "/home/alejo/.cache/vyx-testserver/entity_catalog.json"))
 
-if ITEM_CATALOG_PATH.exists():
-    CATALOG = set(json.loads(ITEM_CATALOG_PATH.read_text(encoding="utf-8")))
-else:
-    CATALOG = None
-    print(f"WARNING: Item catalog not found at {ITEM_CATALOG_PATH} — item ID checks are SKIPPED!", file=sys.stderr)
+def _require_catalog(path: Path, label: str) -> set:
+    # A missing catalog must fail loudly: silently skipping id checks let bad ids ship.
+    if not path.exists():
+        sys.exit(f"ERROR: {label} catalog not found at {path}. "
+                 f"Set VYX_ITEM_CATALOG/VYX_ENTITY_CATALOG or restore the live dump; refusing to validate blind.")
+    return set(json.loads(path.read_text(encoding="utf-8")))
 
-if ENTITY_CATALOG_PATH.exists():
-    ENTITY_CATALOG = set(json.loads(ENTITY_CATALOG_PATH.read_text(encoding="utf-8")))
-else:
-    ENTITY_CATALOG = None
-    print(f"WARNING: Entity catalog not found at {ENTITY_CATALOG_PATH} — entity ID checks are SKIPPED!", file=sys.stderr)
+
+CATALOG = _require_catalog(ITEM_CATALOG_PATH, "Item")
+ENTITY_CATALOG = _require_catalog(ENTITY_CATALOG_PATH, "Entity")
+
+BIOME_CATALOG_PATH = Path(os.environ.get("VYX_BIOME_CATALOG", "/home/alejo/.cache/vyx-testserver/biome_catalog.json"))
+BIOME_CATALOG = set(json.loads(BIOME_CATALOG_PATH.read_text(encoding="utf-8"))) if BIOME_CATALOG_PATH.exists() else None
+if BIOME_CATALOG is None:
+    print(f"WARNING: Biome catalog not found at {BIOME_CATALOG_PATH} — biome task ids are format-checked only.", file=sys.stderr)
 
 VALID_GROUPS = {"core", "main", "p_engineer", "p_archmage", "p_occultist", "p_warrior", "p_voyager", "hybrids",
-                "engineering", "transport", "magic", "dark", "rpg", "realms", "endgame"}
+                "engineering", "transport", "magic", "dark", "rpg", "realms", "endgame",
+                "apex_pure", "apex_magitech", "apex_war", "apex_occult", "apex_primal", "apex_horizons"}
 LEGACY_PATH = ITEM_CATALOG_PATH.parent / "data/legacy_quests.tsv"
 LEGACY = {l.split("\t")[0] for l in LEGACY_PATH.read_text(encoding="utf-8").splitlines()} if LEGACY_PATH.exists() else None
 TREE_DIR = Path(__file__).resolve().parent
@@ -74,7 +80,8 @@ def validate_module(path: Path) -> tuple[int, int, list[str]]:
             for i in t.get("crest", []):
                 if not i.startswith("#"):
                     check_item_spec(i, f"{slug}.crest", errors)
-        low, high = (7, 20) if is_path else (15, 90)
+        # Apex pages are 6 quests by design; two Engineer pages absorbed a retired path each.
+        low, high = (6, 6) if slug.startswith("hybrid_") else (7, 30) if is_path else (15, 90)
         if not low <= len(qs) <= high:
             errors.append(f"{slug}: {len(qs)} quests (expected {low}..{high})")
         by_id = {}
@@ -83,7 +90,9 @@ def validate_module(path: Path) -> tuple[int, int, list[str]]:
             coords.append(("link_" + hop["to"], float(hop["x"]), float(hop["y"])))
         for q in qs:
             if q.get("legacy") and LEGACY is not None and q["legacy"] not in LEGACY:
-                errors.append(f"{slug}: unknown legacy seed '{q['legacy']}'")
+                # Quest ids are hashed from this seed. Removing it from a published quest wipes players' progress on it.
+                errors.append(f"{slug}: legacy seed '{q['legacy']}' is not in {LEGACY_PATH.name}; "
+                              f"if the quest was published with it, add it there, do not delete it")
             qid = q.get("id", "")
             if not qid or qid in by_id:
                 errors.append(f"{slug}: invalid/duplicate quest id '{qid}'")
@@ -106,8 +115,18 @@ def validate_module(path: Path) -> tuple[int, int, list[str]]:
             if isinstance(task, dict):
                 if task.get("type") == "kill":
                     ent = task.get("entity", "")
-                    if ENTITY_CATALOG is not None and ent not in ENTITY_CATALOG:
+                    if ent not in ENTITY_CATALOG:
                         errors.append(f"{slug}/{qid}.entity: '{ent}' not in {ENTITY_CATALOG_PATH.name}")
+                elif task.get("type") == "biome":
+                    biome = task.get("biome", "")
+                    if not re.fullmatch(r"#?[a-z0-9_.-]+:[a-z0-9_./-]+", biome or ""):
+                        errors.append(f"{slug}/{qid}.biome: invalid biome id '{biome}'")
+                    elif BIOME_CATALOG is not None and not biome.startswith("#") and biome not in BIOME_CATALOG:
+                        errors.append(f"{slug}/{qid}.biome: '{biome}' not in {BIOME_CATALOG_PATH.name}")
+                elif task.get("type") == "dimension":
+                    dim = task.get("dimension", "")
+                    if not re.fullmatch(r"[a-z0-9_.-]+:[a-z0-9_./-]+", dim or ""):
+                        errors.append(f"{slug}/{qid}.dimension: invalid dimension id '{dim}'")
                 elif task.get("type") != "checkmark":
                     errors.append(f"{slug}/{qid}.item: unsupported dict task {task}")
                 if not q.get("icon"):

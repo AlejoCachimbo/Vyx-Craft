@@ -50,7 +50,7 @@ TREES = [
                 "xp": 40,
                 "reward": "minecraft:paper*16 minecraft:glowstone*4",
                 "desc": [
-                    "Step into the endless twilight canopy and watch for tall Obsidian Pillars where black Ravens perch. Defeat a Raven to claim a Raven Feather, then gather Torchberries from cave ceilings.",
+                    "Defeat a Raven in the Twilight Forest to claim a Raven Feather, then gather Torchberries in Hollow Hills and similar caves.",
                     "Combine a Raven Feather, a Torchberry, and Glowstone Dust in any crafting grid to create a Magic Map Focus before wandering deep into locked progression biomes.",
                 ],
             },
@@ -169,7 +169,7 @@ TREES = [
                 "xp": 240,
                 "reward": "minecraft:ghast_tear*4 minecraft:ender_pearl*8",
                 "desc": [
-                    "Scale the towering Dark Tower at the center of the Dark Forest, looting Carminite from Towerwood chests and activating vanishing-block bridges as you climb.",
+                    "Scale the towering Dark Tower at the center of the Dark Forest, activating vanishing-block bridges as you climb. Carminite drops from the Ur-Ghast and Dark Tower boss loot.",
                     "At the summit, charge the rooftop Ghast Traps by slaying Carminite Ghastlings nearby, then trigger them with redstone when the Ur-Ghast hovers overhead to yank it down within sword reach.",
                     "Carminite is a prized #vyx:realm_t2 ingredient required in Vyx-Craft for both the Powah Ender Core and the End Remastered Cursed Eye.",
                 ],
@@ -239,7 +239,7 @@ TREES = [
                 "reward": "minecraft:iron_ingot*8 minecraft:gold_ingot*4",
                 "desc": [
                     "Dig into the earthy mounds called Hollow Hills marked on your Magic Map and harvest tangled Liveroots hanging from the cavern walls.",
-                    "Combine Liveroot, an Iron Ingot, and a Gold Nugget into Raw Ironwood, then smelt it into two Ironwood Ingots. Ironwood counts as #vyx:realm_t1 and crafts tools and armor that arrive pre-enchanted.",
+                    "Combine Liveroot, an Iron Ingot, and a Gold Nugget into Raw Ironwood, then smelt it into one Ironwood Ingot. Ironwood counts as #vyx:realm_t1 and crafts tools and armor that arrive pre-enchanted.",
                 ],
             },
             {
@@ -255,7 +255,7 @@ TREES = [
                 "reward": "minecraft:lapis_lazuli*12 minecraft:experience_bottle*8",
                 "desc": [
                     "Raid Hollow Hills, Lich Towers, and Labyrinth chests to gather emerald-green Steeleaf Ingots — an early high-enchantability material that also satisfies #vyx:realm_t1.",
-                    "Tools and armor crafted from Steeleaf start with built-in Fortune, Looting, Efficiency, or Protection enchantments right off the crafting table.",
+                    "Tools and armor crafted from Steeleaf come enchanted when crafted, like Ironwood gear.",
                 ],
             },
             {
@@ -318,7 +318,7 @@ TREES = [
                 "xp": 130,
                 "reward": "minecraft:iron_block*2 minecraft:anvil",
                 "desc": [
-                    "Craft a Knightmetal Shield, Sword, or Axe from your Goblin Stronghold ingots. Knightmetal weapons deal bonus armor-piercing damage against heavily armored enemies.",
+                    "Craft a Knightmetal Shield, Sword, or Axe from your Goblin Stronghold ingots. Knightmetal gear is a strong mid-tier Twilight Forest set for melee fighters.",
                     "Pair the Knightmetal Shield with a Block and Chain from the Stronghold to bash through tight Dark Tower corridors safely.",
                 ],
             },
@@ -334,7 +334,7 @@ TREES = [
                 "xp": 160,
                 "reward": "minecraft:packed_ice*16 minecraft:experience_bottle*12",
                 "desc": [
-                    "Sew Alpha Yeti Fur into heavy Yeti Armor (or dyeable Arctic Fur from lesser Yetis for lighter gear). Yeti Armor arrives pre-enchanted with Protection II and Feather Falling IV on boots.",
+                    "Sew Alpha Yeti Fur into heavy Yeti Armor (or dyeable Arctic Fur from lesser Yetis for lighter gear). Enchant Yeti Armor at an enchanting table when you craft it.",
                     "Whenever a melee foe strikes you while wearing Yeti Armor, the fur chills and slows them on contact, giving you breathing room in crowded arenas.",
                 ],
             },
@@ -438,7 +438,7 @@ TREES = [
             {
                 "id": "tf_glass_sword",
                 "title": "One-Strike Glass Sword",
-                "subtitle": "Relic • 40-damage shatter blade",
+                "subtitle": "Relic • One-strike shatter blade",
                 "x": 25.0,
                 "y": -5.0,
                 "shape": "diamond",
@@ -448,7 +448,7 @@ TREES = [
                 "reward": "apotheosis:gem_dust*8 relics:relic_experience_bottle*4",
                 "desc": [
                     "Scour the icy vaults of the Aurora Palace for the ultra-fragile Glass Sword, a crystalline blade that shatters after a single strike.",
-                    "That lone swing deals a staggering 40 base damage — save it in your backpack as a dramatic boss finisher when a fight comes down to the wire!",
+                    "That lone swing deals about 12 damage. Save it in your backpack as a dramatic boss finisher when a fight comes down to the wire!",
                 ],
             },
             # --- LOWER BRANCH A (y = 2.5): THE AETHER PROGRESSION ---
@@ -565,7 +565,7 @@ TREES = [
                 "xp": 170,
                 "reward": "aether:golden_gummy_swet*4 apotheosis:gem_dust*6",
                 "desc": [
-                    "Unlock the Silver Dungeon treasure chest using the Silver Key dropped by the Valkyrie Queen. Its vault holds legendary Valkyrie tools, the long-reach Valkyrie Lance, and Valkyrie Armor.",
+                    "Unlock the Silver Dungeon treasure chest using the Silver Key dropped by the Valkyrie Queen. Its vault holds Valkyrie Armor and tools. The long-reach Valkyrie Lance instead comes from Bronze Dungeon treasure and reward chests.",
                     "Wearing a full set of Valkyrie Armor grants short bursts of true aerial flight — invaluable when crossing gaps toward Gold and Brass Dungeons.",
                 ],
             },
@@ -665,7 +665,7 @@ TREES = [
                 "xp": 170,
                 "reward": "minecraft:diamond*3 minecraft:experience_bottle*16",
                 "desc": [
-                    "Mine rare Stratus Debris tucked into the lowest rock layers of Deep Aether islands and smelt it alongside Gravitite materials into Stratus Ingots.",
+                    "Craft Stratus Ingots from five Chromatic Aerclouds with processed Gravitite, a Zanite Gemstone, an Ambrosium Shard, and Skyjade.",
                     "Upgrade Gravitite gear with a Stratus Smithing Template to forge Stratus tools and armor — granting extra mid-air jumps and wind-dash mobility across sky chasms.",
                 ],
             },
@@ -683,7 +683,7 @@ TREES = [
                 "reward": "deep_aether:skyjade*6 minecraft:golden_apple*3",
                 "desc": [
                     "Locate a towering Brass Dungeon floating high in Deep Aether cloud biomes and prepare knockback resistance plus reliable ranged weapons before confronting the Eye of the Storm.",
-                    "Weather its howling wind blasts and dodge gusts near ledges to claim the Brass Dungeon Key, Cold Aerclouds, and bonus Skyjade dropped by this boss in Vyx-Craft.",
+                    "Weather its howling wind blasts and dodge gusts near ledges to claim the Brass Dungeon Key, Cold Aerclouds and three to six Skyjade from this boss. More Skyjade comes from Skyjade Ore and Brass Dungeon chests.",
                 ],
             },
             {
@@ -795,7 +795,7 @@ TREES = [
                 "xp": 160,
                 "reward": "minecraft:diamond*4 minecraft:experience_bottle*12",
                 "desc": [
-                    "Mine glowing scarlet Utherium Ore deep in Depthrock and Dreadrock, or harvest Utheric Shards dropped by aggressive Rotspawn and craft four shards into a full crystal.",
+                    "Mine glowing scarlet Utherium Ore deep in Depthrock and Dreadrock, or harvest Utheric Shards. Smelted ore and blocks of nine shards make Utheric Clusters, and the Undergarden Infuser converts a cluster into an Utherium Crystal.",
                     "Utherium weapons deal bonus damage against all Rotspawn creatures. In Vyx-Craft, Utherium Crystals count as #vyx:realm_t3 and are mandatory for Oritech Machine Core 4 and the End Remastered Cursed Eye.",
                 ],
             },
@@ -878,7 +878,7 @@ TREES = [
                 "xp": 200,
                 "reward": "undergarden:goo_ball*16 undergarden:blisterbomb*8",
                 "desc": [
-                    "Craft the Undergarden Slingshot from Depthrock, sticks, and string, then load it with cavern ammunition: Depthrock Pebbles, slowing Goo Balls, explosive Blisterbombs, or illuminating Gronglets.",
+                    "Craft the Undergarden Slingshot from six wooden rods and a Twistytwig, then load it with Depthrock Pebbles, Scintling Goo Balls, Rotten Blisterberries, or Gronglets.",
                     "Enchant your Slingshot with Ricochet, Self Sling, or Gronglet launch tricks to traverse massive cavern ceilings and clear Rotspawn nests from safety.",
                 ],
             },
@@ -896,7 +896,7 @@ TREES = [
                 "reward": "undergarden:shiverstone*32 undergarden:shard_torch*16",
                 "desc": [
                     "Quarry tough Depthrock and icy Shiverstone across the Undergarden to build fortified waystone outposts and furnace hubs underground.",
-                    "Craft Polished Depthrock, Depthrock Beds, and glowing Shard Torches (made with Utheric Shards) that actively repel nearby Rotspawn from your camp.",
+                    "Craft Polished Depthrock, Depthrock Beds, and glowing Shard Torches (made with Utheric Shards) that damage nearby Rotspawn.",
                 ],
             },
             {
@@ -959,7 +959,7 @@ TREES = [
                 "xp": 190,
                 "reward": "apotheosis:gem_dust*6 minecraft:diamond*3",
                 "desc": [
-                    "Search the hidden treasure chambers of Undergarden Catacombs for Ancient Armor — battered relic mail left behind by the civilization that built the Guardians.",
+                    "Hunt the Forgotten in the Undergarden. Some of them wear Ancient Armor, battered relic mail left behind by the civilization that built the Guardians. A worn piece drops about 3% of the time, and Looting raises the chance.",
                     "Repair and reforge Ancient Armor pieces with Apotheosis affixes to create an unforgettable subterranean bruiser set.",
                 ],
             },
@@ -976,7 +976,7 @@ TREES = [
                 "reward": "undergarden:dweller_steak*12 relics:relic_experience_bottle*4",
                 "desc": [
                     "Track down hulking Brutes and prowling beasts across the Smog Spires and Dense Forests to collect Brute Tusks and Denizen accessories.",
-                    "Brute Tusks craft thrown Undergarden Spears and bolster your subterranean hunting arsenal alongside your Forgotten weapons.",
+                    "Brute Tusks craft a knife with a stick, and bolster your subterranean hunting arsenal alongside your Forgotten weapons.",
                 ],
             },
             {
@@ -1025,7 +1025,7 @@ TREES = [
                 "reward": "minecraft:golden_carrot*8 undergarden:roasted_underbeans*8",
                 "desc": [
                     "Harvest Blood, Indigo, Ink, and Veil Mushrooms across the Undergarden's damp groves and simmer them into specialized cavern stews.",
-                    "Each mushroom stew grants distinct combat buffs like Strength, Night Vision, or Regeneration — keep bowls ready before cracking open a Catacomb.",
+                    "Each mushroom stew gives a different effect when eaten. Keep bowls ready before cracking open a Catacomb.",
                 ],
             },
             {
@@ -1040,8 +1040,8 @@ TREES = [
                 "xp": 110,
                 "reward": "minecraft:gunpowder*16 undergarden:goo_ball*8",
                 "desc": [
-                    "Combine Blisterberries with volatile Undergarden components to craft throwable Blisterbombs and explosive Boomgourds.",
-                    "Fire Blisterbombs from your Undergarden Slingshot to blast apart Rotspawn hordes or breach sealed stone corridors from a safe distance.",
+                    "Combine six Rotten Blisterberries with a Twistytwig to craft throwable Blisterbombs, and eight Blisterbombs with a Gloomgourd to craft a Boomgourd.",
+                    "Throw Blisterbombs by hand to blast Rotspawn hordes, or fire Rotten Blisterberries from your Undergarden Slingshot.",
                 ],
             },
             {
@@ -1092,7 +1092,7 @@ TREES = [
                 "reward": "eternal_starlight:lunar_berries*16 minecraft:golden_apple*2",
                 "desc": [
                     "Speak with The Gatekeeper inside the Portal Ruins and prove your worth in their fast-paced sword duel (or complete their challenge) to earn the Orb of Prophecy.",
-                    "Use the Orb of Prophecy on the unlit portal frame at the ruins to awaken the Eternal Starlight gateway, and keep the Orb with you — it tracks major Starlight boss structures inside the realm!",
+                    "Use the Orb of Prophecy on the unlit portal frame at the ruins to awaken the Eternal Starlight gateway.",
                 ],
             },
             {
@@ -1107,8 +1107,8 @@ TREES = [
                 "xp": 90,
                 "reward": "minecraft:torch*32 eternal_starlight:cooked_aurora_deer_steak*6",
                 "desc": [
-                    "Step beneath the endless starry canopy of Eternal Starlight and explore Starlight Forests and Scarlet Forests to mine warm Amaramber Ore.",
-                    "Smelt Raw Amaramber into Amaramber Ingots to forge your first set of Starlight tools, lanterns, and durable early expedition armor.",
+                    "Strip Torreya logs with an axe in Torreya Forest. Stripping sometimes yields Raw Amaramber, and breaking a Torreya Campfire can also yield it.",
+                    "Combine Raw Amaramber with Deepslate in a crafting table to forge two Amaramber Ingots for your first Starlight tools and armor.",
                 ],
             },
             {
@@ -1141,7 +1141,7 @@ TREES = [
                 "xp": 180,
                 "reward": "minecraft:ender_pearl*6 minecraft:diamond*3",
                 "desc": [
-                    "Watch the Starlight skies for meteor showers crashing down across the landscape, then race to the smoking craters to mine Raw Aethersent before monsters swarm the site.",
+                    "During meteor showers, large meteorites land in the landscape and Creteors spawn there. Slay Creteors and Aethersent Golems for Raw Aethersent.",
                     "Smelt Raw Aethersent into Aethersent Ingots — one of the most versatile #vyx:realm_t3 materials in Vyx-Craft, unlocking Powah Niotic Crystals, Thaumaturge Void Metal, the End Remastered Lost Eye, and the Technomancy Upgrade Orb!",
                 ],
             },
@@ -1158,7 +1158,7 @@ TREES = [
                 "reward": "eternal_starlight:malarite*6 minecraft:blue_ice*8",
                 "desc": [
                     "Delve into Permafrost Peaks for jagged Glacite crystals and mine dark green Malarite underground across Grimstone layers.",
-                    "Glacite crafts freezing scythes and insulated frost armor, while Malarite builds piercing spears and venomous blades ideal for Starlight dungeon bosses.",
+                    "Glacite armor freezes enemies when they damage you, while Malarite builds piercing spears for Starlight dungeon bosses.",
                 ],
             },
             {
@@ -1175,7 +1175,7 @@ TREES = [
                 "reward": "eternal_starlight:starcore*4 minecraft:golden_apple*3",
                 "desc": [
                     "Follow your Orb of Prophecy to a buried Golem Forge and prepare mobility and fire protection before awakening the Starlight Golem inside its chamber.",
-                    "Dodge its sweeping plasma lasers, shockwaves, and flame bursts to shatter its core and harvest Golem Steel Ingots and oxidized forge alloys.",
+                    "Its shield is unbreakable while it holds. When it overheats and pauses to recharge, deactivate nearby energy blocks to fail the shield, then harvest Oxidized Golem Steel and smelt it into Golem Steel Ingots.",
                 ],
             },
             {
@@ -1208,7 +1208,7 @@ TREES = [
                 "xp": 270,
                 "reward": "eternal_starlight:frozen_tube*2 minecraft:diamond*4",
                 "desc": [
-                    "Push into Eternal Starlight's deepest frozen peaks to locate Permafrost's icy lair. Pack heat-dealing gear, mobility boots, and high-saturation food for relentless frost waves.",
+                    "Find Permafrost in a Golem Forge in Eternal Starlight. Pack heat-dealing gear, mobility boots, and high-saturation food for relentless frost waves.",
                     "Shatter Permafrost's glacial barriers and claim Coldsnap and Frozen Tubes to unlock the realm's highest-tier Flowglaze and Unrealium metallurgy.",
                 ],
             },
@@ -1225,7 +1225,7 @@ TREES = [
                 "xp": 280,
                 "reward": "eternal_starlight:flowglaze*6 apotheosis:gem_dust*8",
                 "desc": [
-                    "Refine shimmering Flowglaze and smelt elusive Unrealium Ingots — Eternal Starlight's apex metal crafted for warriors ready to step into Tier 4 realms.",
+                    "Smelt Raw Flowglaze into Flowglaze, and alloy Deepsilver and Golem Steel with Magic Stone and Soul Dew into Unrealium Ingots for Tier 4 expeditions.",
                     "Use Unrealium Ingots to forge elite armor and high-velocity crossbows capable of piercing endgame boss hides.",
                 ],
             },
@@ -1307,7 +1307,7 @@ TREES = [
                 "xp": 140,
                 "reward": "eternal_starlight:glacite*6 minecraft:spectral_arrow*24",
                 "desc": [
-                    "Craft the throwable Malarite Spear and sweeping Glacite Scythe to weave poison and chill effects into your Starlight dungeon rotations.",
+                    "Craft the throwable Malarite Spear and sweeping Glacite Scythe for your Starlight dungeon rotations.",
                     "Keeping both ranged and sweeping melee options handy makes navigating crowded Golem Forges and Cursed Gardens far smoother.",
                 ],
             },
@@ -1483,7 +1483,7 @@ TREES = [
                 "xp": 300,
                 "reward": "deeperdarker:soul_crystal*4 minecraft:enchanted_golden_apple",
                 "desc": [
-                    "Slay the Warden in an open Ancient City corridor to claim its Heart of the Deep — or craft Vyx-Craft's deterministic backup using four Echo Shards, two #vyx:realm_t3 materials, a #vyx:boss_t3 trophy, a #vyx:tier_3_catalyst, and a Sculk Catalyst.",
+                    "Slay the Warden in an open Ancient City corridor to claim its Heart of the Deep. You can also craft the deterministic backup using five Echo Shards, two #vyx:realm_t3 materials, a #vyx:boss_t3 trophy, a #vyx:tier_3_catalyst, and a Sculk Catalyst (press R in EMI for the exact recipe).",
                     "Clear every sculk vein from the inside of the Ancient City portal frame, then right-click the frame with the Heart of the Deep to ignite The Otherside! The Heart also fills #vyx:realm_t4 and #vyx:boss_t4 slots and crafts the Eternal Stella.",
                 ],
             },
@@ -1500,7 +1500,7 @@ TREES = [
                 "xp": 230,
                 "reward": "minecraft:echo_shard*4 minecraft:experience_bottle*20",
                 "desc": [
-                    "Explore the haunting Echoing Forests, Deeplands, and Blooming Caverns of The Otherside, harvesting Warden Carapace and Sculk Bones to forge Reinforced Echo Shards.",
+                    "Explore the haunting Echoing Forests, Deeplands, and Blooming Caverns of The Otherside, harvesting Warden Carapace. Forge Reinforced Echo Shards from four Warden Carapace, an Echo Shard, and four Phantom Membranes.",
                     "Reinforced Echo Shards are a critical #vyx:realm_t4 cornerstone in Vyx-Craft — required for Iron's Eldritch Manuscripts, Malum Malignant Pewter, Eternal Stella, Lost Eyes, and Echoing Sculkshelves!",
                 ],
             },
@@ -1517,7 +1517,7 @@ TREES = [
                 "xp": 260,
                 "reward": "deeperdarker:warden_upgrade_smithing_template minecraft:diamond*6",
                 "desc": [
-                    "Collect Warden Carapace from Stalkers, Shattered, and Ancient Temples across The Otherside, then combine it with a Warden Upgrade Smithing Template to ascend Netherite into Warden Armor and Warden Sword.",
+                    "Collect Warden Carapace from Stalkers, Shattered, and Ancient Temples across The Otherside. Smith Netherite gear with a Warden Upgrade Template and a Reinforced Echo Shard addition to ascend it into Warden Armor and the Warden Sword.",
                     "A full Warden Armor set grants immunity to Darkness and boosted speed in deep caverns, while spare Carapace unlocks Occultism Marid Essence and Echoing Sculkshelves.",
                 ],
             },
@@ -1616,7 +1616,7 @@ TREES = [
                 "xp": 260,
                 "reward": "enderscape:nebulite*4 minecraft:lodestone",
                 "desc": [
-                    "Craft the Enderscape Mirror and charge it with Nebulite, then bind it to a Lodestone at your home base or End staging camp.",
+                    "Find the Enderscape Mirror in End City vaults, fuel it with Nebulite, and bind it to a Lodestone at your home base or End staging camp.",
                     "Activate the Mirror from deep inside outer islands or dangerous void biomes to snap back safely with your full haul intact!",
                 ],
             },
@@ -1633,7 +1633,7 @@ TREES = [
                 "xp": 80,
                 "reward": "iceandfire:manuscript*12 minecraft:book*6",
                 "desc": [
-                    "Craft three Manuscripts from Paper and Ink Sacs to bind an Ice & Fire Bestiary, then place it on a Lectern with extra Manuscripts to unlock chapters on Fire, Ice, and Lightning Dragons.",
+                    "Find three Manuscripts in dungeon and structure chests to bind an Ice & Fire Bestiary, then place it on a Lectern with extra Manuscripts to unlock chapters on Fire, Ice, and Lightning Dragons.",
                     "Reading the Bestiary reveals Dragonforge multiblock diagrams, dragon taming mechanics, and weaknesses of Overworld mythical threats.",
                 ],
             },
@@ -1649,7 +1649,7 @@ TREES = [
                 "xp": 140,
                 "reward": "iceandfire:dragonbone_arrow*32 occultism:silver_ingot*8",
                 "desc": [
-                    "Smelt Silver Ingots for bonus damage against undead horrors, then search deserts, snowy plains, and badlands for giant Dragon Skeletons to harvest Dragon Bones (#vyx:bruiser_t2).",
+                    "Mine Silver Ore and smelt Raw Silver for Silver Ingots, then search deserts, snowy plains, and badlands for giant Dragon Skeletons to harvest Dragon Bones (#vyx:bruiser_t2).",
                     "Forge Dragon Bone Swords and Dragon Bone Bows — far stronger than diamond and ready to be infused with dragon blood once you fell a living beast.",
                 ],
             },
@@ -1716,7 +1716,7 @@ TREES = [
                 "xp": 260,
                 "reward": "iceandfire:dragonforge_fire_brick*16 iceandfire:dragon_horn",
                 "desc": [
-                    "Craft Dragonforge Bricks, a Dragonforge Aperture, and a Fire, Ice, or Lightning Dragonforge Core using a matching Dragon Heart, then assemble the 3x3x3 multiblock shown in your Bestiary.",
+                    "Craft Dragonforge Bricks and a Dragonforge Aperture, then mechanical craft a Fire, Ice, or Lightning Dragonforge Core from a matching Dragon Heart, matching Dragon Blood, a Sturdy Sheet, and the Beast keystone (press R in EMI for the exact recipe). Assemble the 3x3x3 multiblock shown in your Bestiary.",
                     "Hatch a Dragon Egg looted from a female underground Stage 4 or 5 dragon lair, raise your dragon to Stage 3+, and chain it facing the Aperture so its breath fuels the Dragonforge!",
                 ],
             },
@@ -2072,7 +2072,7 @@ TREES = [
                 "xp": 260,
                 "reward": "apotheosis:gem_dust*8 minecraft:diamond*4",
                 "desc": [
-                    "Claim Maledictus's Soul Render halberd to cleave through armored lines with phantom strikes, and upgrade Netherite armor with Cursium Ingots for spectral dash mobility and second-wind survival.",
+                    "Craft the Soul Render from Black Steel and Cursium Ingots dropped by Maledictus, and upgrade Netherite armor with Cursium Ingots and a Cursium Upgrade Template.",
                     "Cursium Plate is one of the strongest defensive armor sets in Vyx-Craft before Draconic Evolution.",
                 ],
             },

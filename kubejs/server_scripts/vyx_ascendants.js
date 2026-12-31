@@ -252,7 +252,9 @@ function vyxAssignTarget(boss, target) {
           brain.eraseMemory(VyxMemoryModuleType.ATTACK_TARGET)
         }
       }
-    } catch (be) {}
+    } catch (be) {
+      vyxAscLogOnce('brain_target', be)
+    }
   }
 }
 
@@ -268,7 +270,9 @@ function vyxFindLocalGroundY(level, x, y, z, fallbackY) {
         return cy + 1.0
       }
     }
-  } catch (e) {}
+  } catch (e) {
+    vyxAscLogOnce('local_ground_y', e)
+  }
   return fallbackY
 }
 
@@ -508,7 +512,12 @@ function vyxTrackShieldAdd(entity, pd) {
   if (!pd.getBoolean('vyx_asc_shield')) return
   var owner = String(pd.getString('vyx_asc_owner'))
   if (!VYX_SHIELD_ADDS[owner]) VYX_SHIELD_ADDS[owner] = []
-  VYX_SHIELD_ADDS[owner].push(entity)
+  var list = VYX_SHIELD_ADDS[owner]
+  var uuidStr = String(entity.uuid)
+  for (var i = 0; i < list.length; i++) {
+    if (String(list[i].uuid) === uuidStr) return // spawned fires again on every chunk load
+  }
+  list.push(entity)
 }
 
 // Ascendants that departed while their chunk was unloaded are still saved on disk.
@@ -517,7 +526,7 @@ function vyxMarkDeparted(server, uuidStr) {
   var sp = server.persistentData
   var list = String(sp.getString('vyx_asc_departed') || '').split(',').filter(function (s) { return s.length > 0 })
   list.push(uuidStr)
-  sp.putString('vyx_asc_departed', list.slice(-100).join(','))
+  sp.putString('vyx_asc_departed', list.slice(-500).join(','))
 }
 
 function vyxIsDeparted(server, uuidStr) {
@@ -546,7 +555,7 @@ function vyxSpawnAdd(boss, entityId, x, y, z, hp, isShield, isDecoy, customLabel
         add.setHealth(hp)
       }
       if (isShield) {
-        try { add.setNoAi(true) } catch (ae) {}
+        try { add.setNoAi(true) } catch (ae) { vyxAscLogOnce('shield_no_ai', ae) }
         add.potionEffects.add('minecraft:glowing', 6000, 0, false, false)
       }
       if (isDecoy) {
@@ -644,7 +653,9 @@ function vyxFindPlayerByUuid(server, uuidStr) {
     for (var i = 0; i < allP.size(); i++) {
       if (String(allP.get(i).uuid) === uuidStr) return allP.get(i)
     }
-  } catch (e) {}
+  } catch (e) {
+    vyxAscLogOnce('find_player_by_uuid', e)
+  }
   return null
 }
 
@@ -844,11 +855,15 @@ function vyxDepartBoss(ctrl) {
     level.server.tell(
       Text.gray('[Ascendant] ').append(Text.yellow(cfg.name + ' has departed. The sigil was returned to the altar.'))
     )
-  } catch (e) {}
+  } catch (e) {
+    vyxAscLogOnce('depart_tell', e)
+  }
 
   try {
     if (boss && boss.isAlive()) boss.discard()
-  } catch (e) {}
+  } catch (e) {
+    vyxAscLogOnce('depart_discard', e)
+  }
 }
 
 // =========================================================================
@@ -2233,7 +2248,9 @@ function vyxTryStartRitual(event, item, itemId, cfg) {
     level.server.runCommandSilent(
       'title @a[x=' + sx.toFixed(1) + ',y=' + sy.toFixed(1) + ',z=' + sz.toFixed(1) + ',distance=..48] actionbar {"text":"Summoning ' + cfg.name + '...","color":"gold"}'
     )
-  } catch (te) {}
+  } catch (te) {
+    vyxAscLogOnce('ritual_actionbar', te)
+  }
 
   VYX_ACTIVE_RITUALS.push({
     cfg: cfg,
@@ -2264,7 +2281,8 @@ EntityEvents.spawned(event => {
   var isBoss = pd.getBoolean('vyx_ascendant')
   if (!isBoss && !pd.getBoolean('vyx_asc_add')) return
   if (vyxIsDeparted(entity.server, isBoss ? String(entity.uuid) : String(pd.getString('vyx_asc_owner')))) {
-    event.cancel() // must stay last: cancel() ends this handler
+    event.cancel()
+    return // cancel() does not stop this handler; a departed boss must never register a controller
   }
   if (!isBoss) {
     vyxTrackShieldAdd(entity, pd)
@@ -2328,24 +2346,25 @@ EntityEvents.death(event => {
   vyxCleanupAdds(uuidStr, level)
 
   var participants = ctrl ? ctrl.participants : vyxLoadParticipantsFromPdata(entity)
-  var nearby = vyxGetNearbyPlayers(level, entity.x, entity.y, entity.z, 64, true)
+  var nearby = vyxGetNearbyPlayers(level, entity.x, entity.y, entity.z, 64, false)
   for (var i = 0; i < nearby.length; i++) {
     var p = nearby[i]
-    if (!p.isSpectator()) {
-      participants[String(p.uuid)] = String(p.username || p.name.string || p.uuid)
-    }
+    participants[String(p.uuid)] = String(p.username || p.name.string || p.uuid)
   }
   if (event.source && event.source.player) {
     var kp = event.source.player
-    participants[String(kp.uuid)] = String(kp.username || kp.name.string || kp.uuid)
+    if (!kp.isCreative() && !kp.isSpectator()) {
+      participants[String(kp.uuid)] = String(kp.username || kp.name.string || kp.uuid)
+    }
   }
 
   var server = level.server
   var namesList = []
   for (var pUuid in participants) {
     if (!Object.prototype.hasOwnProperty.call(participants, pUuid)) continue
-    namesList.push(participants[pUuid])
     var onlinePlayer = vyxFindPlayerByUuid(server, pUuid)
+    if (onlinePlayer && (onlinePlayer.isCreative() || onlinePlayer.isSpectator())) continue
+    namesList.push(participants[pUuid])
     if (onlinePlayer && onlinePlayer.isAlive()) {
       vyxDeliverRewardToPlayer(onlinePlayer, cfg)
     } else {

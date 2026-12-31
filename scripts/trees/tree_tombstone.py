@@ -22,13 +22,13 @@ TREES = [
                 "deps": [],
                 "item": "tombstone:grave_dust",
                 "icon": "tombstone:grave_dust",
-                "reward": "tombstone:grave_dust*4 minecraft:bone*6",
+                "reward": "minecraft:soul_sand*4 minecraft:bone*6",
                 "xp": 30,
                 "shape": "hexagon",
                 "size": 1.2,
                 "desc": [
                     "Slay undead mobs to gather Grave's Dust — or craft four deterministically in Vyx-Craft by combining Malum Wicked Spirit, EvilCraft Crushed Dark Gem, Bone Meal, and Soul Sand. Grave's Dust also counts as a Tier 1 Dark Magic reagent (#vyx:dark_t1).",
-                    "If you fall in combat and bleed out past PlayerRevive, Corail Tombstone preserves every item safely inside a permanent owner-locked grave (even above the End or Aether void!) and hands you a Grave's Key that points straight back to it.",
+                    "If you die, Corail Tombstone places your items in a grave and gives you a Grave Key. Use the key to find your grave in the same dimension, or enchant it to teleport to your grave.",
                 ],
             },
             {
@@ -62,8 +62,8 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.2,
                 "desc": [
-                    "Craft an Ankh of Prayer from Grave's Dust, Sticks, and a Gold Ingot. Right-click a Soul-charged Decorative Grave while holding the Ankh to pray — earning Knowledge of Death XP, Alignment shift, and blessing buffs.",
-                    "Press your Knowledge of Death key (or run /tbknowledge) to invest perk points into Soul Receptacle mastery, longer scroll buffs, stronger rune magic, and reduced teleport cooldowns. Hold a Grave's Key and Ender Pearl near a Soul-charged grave to enchant it for instant grave teleportation.",
+                    "Craft an Ankh of Prayer from Grave's Dust, Sticks, and a Gold Ingot. Hold right-click with the Ankh near a Decorative Grave to pray after its cooldown, earning Knowledge of Death.",
+                    "Open the Knowledge of Death screen from your Controls to invest perk points in perks such as Treasure Seeker, Glyphographer (longer scrolls), Rune Inscriber (better scrolls and tablets), and Jailer (better Grave Keys). Enchant a Grave Key with a Grave Soul, or combine it with an Ender Pearl, to teleport to your grave.",
                 ],
             },
             {
@@ -115,8 +115,8 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.2,
                 "desc": [
-                    "Craft a Soul Receptacle from an Impregnated Diamond and dark reagents, then right-click a Soul-charged Decorative Grave to bind the wandering Grave Soul inside. It also serves as a Tier 3 Dark Magic milestone (#vyx:dark_t3) in Vyx-Craft.",
-                    "Carrying a filled Soul Receptacle prevents a fatal blow automatically — reviving you on the spot with brief protection — and acts as a portable Grave Soul to enchant Corail scrolls, tablets, and tomes away from home!",
+                    "A Receptacle of Soul has no crafting recipe. Find one on undead bosses, or trade ten Wither Skeleton Skulls to a Tier 3 Grave Guardian for one. Bring it back to a Decorative Grave to free its soul for 10 Knowledge of Death points. It also serves as a Tier 3 Dark Magic reagent (#vyx:dark_t3) in Vyx-Craft.",
+                    "Carrying a Receptacle of Soul prevents you from dying when it is in your inventory. Bring it to a Decorative Grave to free the trapped soul instead of spending it on death protection.",
                 ],
             },
             {
@@ -133,7 +133,7 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.2,
                 "desc": [
-                    "Craft a Book of Soulbound using a Necrotic Core keystone alongside Tombstone reagents (press R in EMI for the exact recipe), then hold your target item in your offhand and use the book at a Soul-charged Decorative Grave to apply Tombstone Soulbound (disabled on vanilla enchanting tables).",
+                    "Craft a Book of Soulbound using a Necrotic Core keystone alongside Tombstone reagents (press R in EMI for the exact recipe), then hold the book in your offhand and a non-stackable target item in your main hand, and right-click a Grave Soul at a Soul-charged Decorative Grave to apply Tombstone Soulbound.",
                     "Corail Tombstone also adds 11 combat enchantments balanced for Vyx-Craft's 5-tier boss curve: Decrepitude (max III), Ruthless Strike / Sanctified / Incurable Wounds (max IV), and Blessing / Frostbite / Plague Bringer / Magic Siphon / Curse of Bones / Spectral Bite & Conjurer (max V) — all compatible with Apothic Enchanting and modded weapons.",
                 ],
             },
@@ -168,12 +168,12 @@ TREES = [
                 "deps": ["tb_dust"],
                 "item": "tombstone:strange_scroll",
                 "icon": "tombstone:strange_scroll",
-                "reward": "tombstone:strange_scroll*2 minecraft:paper*8",
+                "reward": "tombstone:grave_dust*4 minecraft:paper*8",
                 "xp": 45,
                 "shape": "square",
                 "desc": [
                     "Weave Paper, Sticks, and Grave's Dust into Strange Scrolls — the blank parchment canvas for Corail Tombstone's entire spell-scroll repertoire.",
-                    "Crafted scrolls can be used immediately or enhanced at a Soul-charged Decorative Grave into longer, stronger versions that stack cleanly alongside Farmer's Delight meals and Apothic Potion Charms.",
+                    "Enchant a finished scroll with a Grave Soul at a Decorative Grave, then hold right-click to use its effect. Using the scroll destroys it.",
                 ],
             },
             {
@@ -190,7 +190,7 @@ TREES = [
                 "shape": "circle",
                 "desc": [
                     "Combine a Strange Scroll with a Rabbit's Foot to inscribe a Scroll of Preservation. Activating it before pulling a boss preserves your beneficial potion effects and experience safely if the encounter goes sideways.",
-                    "Invest Knowledge of Death perk points into Scribe / Scroll Duration to stretch Preservation through prolonged multi-phase Cataclysm and End boss battles.",
+                    "Invest Knowledge of Death perk points in Glyphographer to lengthen scroll durations through prolonged multi-phase Cataclysm and End boss battles.",
                 ],
             },
             {
@@ -206,8 +206,8 @@ TREES = [
                 "xp": 90,
                 "shape": "circle",
                 "desc": [
-                    "Inscribe a Scroll of Feather Fall (Strange Scroll + Feather) to negate catastrophic fall damage across the Aether, Outer End, and Twilight Highlands, and a Scroll of Mercy to soothe nearby hostile mobs.",
-                    "Activating Mercy also grants Good Alignment points and buys precious breathing room when rescuing a downed teammate or reorganizing your backpack mid-dungeon.",
+                    "Inscribe a Scroll of Feather Fall (Strange Scroll + Feather) to slow your falls across the Aether, Outer End, and Twilight Highlands, and a Scroll of Mercy (Strange Scroll + Honeycomb) to share your beneficial effects with nearby allies.",
+                    "Share your active beneficial effects with nearby allies when rescuing a downed teammate or reorganizing your backpack mid-dungeon.",
                 ],
             },
             {
@@ -241,7 +241,7 @@ TREES = [
                 "shape": "circle",
                 "desc": [
                     "Inscribe a Scroll of Purification to strip away negative status effects — Wither, Poison, Blindness, Darkness, Mining Fatigue, and L2Hostility debuffs — without wiping your positive raid buffs like a vanilla Milk Bucket does!",
-                    "Enhancing Purification at a Soul-charged grave provides lingering protection against re-applied debuffs during chaotic boss phases.",
+                    "Enchant it with a Grave Soul at a Decorative Grave before use. While the effect lasts, it removes negative effects throughout its duration without removing your positive effects.",
                 ],
             },
             {
@@ -257,7 +257,7 @@ TREES = [
                 "xp": 75,
                 "shape": "circle",
                 "desc": [
-                    "Craft a Scroll of Reach to significantly extend your block placement, mining, and container reach distance for minutes at a time.",
+                    "Craft a Scroll of Reach to increase your range to hit creatures and harvest blocks for minutes at a time.",
                     "Pair Scroll of Reach with Create scaffolding or Silent Gear Paxels when wiring high ceilings, harvesting Nether ceiling glowstone, or safely dismantling trapped dungeon spawners.",
                 ],
             },
@@ -292,7 +292,7 @@ TREES = [
                 "shape": "circle",
                 "desc": [
                     "Craft a Scroll of Lightning Resistance to absorb devastating electrical attacks from storm casters, Charged Creepers, Mjolnir clashes, and lightning-themed Cataclysm or Twilight bosses.",
-                    "Enchant it at a Soul-charged Decorative Grave before storm raids to maximize its active window.",
+                    "Enchant it with a Grave Soul at a Decorative Grave before storm raids. It reduces lightning damage taken by 75%.",
                 ],
             },
             {
@@ -309,7 +309,7 @@ TREES = [
                 "shape": "circle",
                 "desc": [
                     "Inscribe a Scroll of Frost Resistance to ward off freezing damage, slowness-inducing ice magic, Aquamirae cold winds, and Maledictus's Frosted Prison chills.",
-                    "The rewarded Dust of Frost lets you briefly freeze nearby water or chill pursuing enemies when retreating from a tight skirmish.",
+                    "The rewarded Dust of Frost lets you retreat by creating a wall of powder snow and teleporting a few steps behind your old position.",
                 ],
             },
             {
@@ -325,7 +325,7 @@ TREES = [
                 "xp": 165,
                 "shape": "diamond",
                 "desc": [
-                    "Craft a Scroll of Unstable Intangibility to enter a flickering spectral state where attacks pass straight through you for short invulnerability windows.",
+                    "Craft a Scroll of Unstable Intangibility to become invulnerable for one second every five seconds while the effect lasts.",
                     "Pop Unstable Intangibility right before heavy multi-hit arena slams (like Ignis's leaps or Leviathan's abyssal beams) to laugh off damage that would one-shot standard armor!",
                 ],
             },
@@ -342,8 +342,8 @@ TREES = [
                 "xp": 195,
                 "shape": "diamond",
                 "desc": [
-                    "Inscribe a Scroll of Projectile Reflection to turn Skeleton volleys, Ghast fireballs, Blaze bolts, and Shulker projectiles right back at their senders!",
-                    "Pair your scroll collection with the Book of Scribe to transcribe and replicate favored magic scroll setups at Soul-charged graves as your Knowledge of Death rank climbs.",
+                    "Combine a Strange Scroll with a shield to write this one. It returns projectiles to their owner, including Skeleton volleys, Ghast fireballs, Blaze bolts, and Shulker projectiles.",
+                    "Pair your scroll collection with the Book of Scribe. Hold the book in your offhand and a magic scroll in your main hand, then right-click a Grave Soul to copy the scroll.",
                 ],
             },
 
@@ -363,8 +363,8 @@ TREES = [
                 "xp": 150,
                 "shape": "square",
                 "desc": [
-                    "Corail Tombstone tracks your Alignment along a spectrum from Evil to Good. Praying with an Ankh, curing Zombie Villagers, healing allies, and using Scroll of Mercy shift you toward Good (boosting Ankh blessings, discounts, and protective perks); slaying villagers, raiding graves, or dark rituals push toward Evil (enhancing aggressive dark-magic perks).",
-                    "Craft a Scroll of Knowledge to store and transfer Knowledge of Death experience safely, and check /tbknowledge regularly to spend earned perk points!",
+                    "Corail Tombstone tracks your Alignment from Evil to Good. Alignment rises when you free a soul with a Receptacle of Soul, kill pillagers and zombies during a village siege, exorcise or protect a villager with the Ankh of Prayer, or use a Potion of Earthly Garden. It falls when you kill villagers, use a Tablet of Cupidity, plunder an abandoned player grave without its key, or kill one of your tamed creatures.",
+                    "Craft a Scroll of Knowledge to store your player experience (some is lost in the transfer), then use it again to restore that experience. Alignment can unlock perks and magical items, and each level reduces damage from undead or living creatures depending on your side.",
                 ],
             },
             {
@@ -376,7 +376,7 @@ TREES = [
                 "deps": ["tb_alignment"],
                 "item": "tombstone:bone_needle",
                 "icon": "tombstone:bone_needle",
-                "reward": "tombstone:bone_needle*2 minecraft:bone*8",
+                "reward": "tombstone:grave_dust*4 minecraft:bone*8",
                 "xp": 165,
                 "shape": "circle",
                 "desc": [
@@ -399,7 +399,7 @@ TREES = [
                 "size": 1.2,
                 "desc": [
                     "Craft a Familiar Receptacle using an Impregnated Diamond, Iron Ingots, Ghast Tears, and a Necrotic Core keystone — press R in EMI for the exact recipe. Keep one in your inventory whenever adventuring alongside prized mounts or battle pets.",
-                    "If a tamed companion falls in battle, its soul is caught inside the Familiar Receptacle — bring it to a Soul-charged Decorative Grave to resurrect your friend back to full health, keeping its name, gear, and loyalty intact!",
+                    "If a tamed companion falls in battle, its soul and possessions are caught inside the Familiar Receptacle. The soul recovers by absorbing your vital essence. Then right-click a Grave Soul to bring your familiar back to life.",
                 ],
             },
             {
@@ -415,7 +415,7 @@ TREES = [
                 "xp": 240,
                 "shape": "diamond",
                 "desc": [
-                    "Craft a Bone Scepter from Bones, Grave's Dust, and necromantic catalysts to channel Tombstone's skeletal utility magic and bolster undead-alignment combat playstyles.",
+                    "Craft a Bone Scepter from three Bones and two Grave's Dust to channel Tombstone's skeletal utility magic and bolster undead-alignment combat playstyles.",
                     "Combine the Bone Scepter with Corail's Conjurer and Spectral Bite enchantments for a thematic necromancer loadout that pairs naturally with Iron's Spellbooks Eldritch/Blood spells.",
                 ],
             },
@@ -449,8 +449,8 @@ TREES = [
                 "xp": 185,
                 "shape": "circle",
                 "desc": [
-                    "Craft Dust of Vanishing (grants instant stealth + brief escape speed in a puff of smoke) and throwable Smoke Balls to break line-of-sight against dungeon archers and elite mobs.",
-                    "Watch for seasonal and merchant Corail gifts (like the rewarded Bag of Seeds and Villager Gift) — gifting villagers boosts your Good Alignment and improves local trading reputation!",
+                    "Craft Dust of Vanishing to disappear in a cloud of smoke and reappear a few steps behind your old position, and Smoke Balls that only produce smoke when thrown.",
+                    "Watch for seasonal and merchant Corail gifts. The rewarded Villager Gift is delivered by hiding it under a villager's bed while following its particles, for a reward.",
                 ],
             },
             {
@@ -466,8 +466,8 @@ TREES = [
                 "xp": 260,
                 "shape": "diamond",
                 "desc": [
-                    "Craft a Ritual Flute to commune with your Decorative Graves and companions, and collect Corail Tombstone's rare alignment Gemstones (Prayer, Guardian, Familiar, and Merchant) through grave blessings and milestones.",
-                    "Each Gemstone grants specialized passive or utility interactions — from shielding loyal companions to smoothing villager trades and prayer rituals.",
+                    "A Ritual Flute has no crafting recipe. Find one in Corail grave loot, such as abandoned graves, then right-click a suitable block to play the melody for a learned ritual. Collect Corail Tombstone's rare Gemstones (Prayer, Guardian, Familiar, and Merchant) through grave blessings and milestones.",
+                    "Each Gemstone has a specific use when you hold right-click. Prayer resets your Ankh ability. Guardian summons a Grave Guardian. Familiar revives your last dead familiar. Merchant improves exchanges with a merchant.",
                 ],
             },
 
@@ -487,7 +487,7 @@ TREES = [
                 "xp": 95,
                 "shape": "square",
                 "desc": [
-                    "Craft a Book of Disenchantment from Grave's Dust, Lapis, and a Book. Hold an enchanted loot weapon or armor piece in your offhand and use the Book of Disenchantment at a Soul-charged Decorative Grave to strip enchantments cleanly onto Enchanted Books.",
+                    "Craft a Book of Disenchantment from Grave's Dust, Lapis, and a Book. Hold the book in your offhand and an enchanted item in your main hand, then right-click a Grave Soul to strip enchantments into Enchanted Books. The Scribe perk can remove one more enchantment per level.",
                     "Feed those extracted books straight into your Apothic Enchanting Library of Alexandria so not a single high-level dungeon enchant goes to waste.",
                 ],
             },
@@ -504,7 +504,7 @@ TREES = [
                 "xp": 125,
                 "shape": "circle",
                 "desc": [
-                    "Craft a Book of Repairing from Grave's Dust, Quartz, Prismarine, and a Book. Hold any damaged weapon, tool, or armor piece in your offhand and activate it at a Soul-charged Decorative Grave to restore durability without spending anvil XP levels.",
+                    "Craft a Book of Repairing from Grave's Dust, Quartz, Prismarine, and a Book. Hold the book in your offhand and a damaged item in your main hand, then right-click a Grave Soul to magically repair the item.",
                     "Especially valuable for unique Simply Swords, Cataclysm relics, and modded armor sets that lack cheap anvil repair materials.",
                 ],
             },
@@ -521,7 +521,7 @@ TREES = [
                 "xp": 145,
                 "shape": "circle",
                 "desc": [
-                    "Craft a Book of Scribe from Grave's Dust, paper, ink, and a Book, then activate it at a Soul-charged Decorative Grave to transcribe enchanted books and manage your inscribed magic.",
+                    "Craft a Book of Scribe from four Grave's Dust, two Amethyst Shards, two Gold Ingots, and a Book. Hold the book in your offhand and a magic scroll in your main hand, then right-click a Grave Soul to magically create multiple copies of that scroll.",
                     "Keep a Book of Scribe beside your Disenchantment and Repairing books so every useful enchantment you strip from dungeon loot stays organized.",
                 ],
             },
@@ -539,7 +539,7 @@ TREES = [
                 "shape": "circle",
                 "desc": [
                     "Combine Grave's Dust, Emeralds, Amethyst Shards, and a Book to craft a Book of Oblivion. Use it at a Soul-charged Decorative Grave whenever you want to refund all of your Knowledge of Death perk points and respec into a fresh build.",
-                    "Early game, favor Tombstone perks like Treasure Seeker, Scroll Duration, and Bone Collector; late game, use Oblivion to pivot into Soul Receptacle, Disenchantment, and Rune Mastery!",
+                    "Early game, favor perks like Treasure Seeker and Glyphographer. Late game, use Oblivion to pivot into Rune Inscriber, Witch Doctor, and Priest.",
                 ],
             },
             {
@@ -556,7 +556,7 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.2,
                 "desc": [
-                    "Craft the forbidden Book of Magic Impregnation and channel it at a Soul-charged Decorative Grave (with an item held in your offhand) to directly imbue compatible gear with Corail Tombstone's arcane enchantments.",
+                    "Craft the Book of Magic Impregnation. Hold the book in your offhand and an enchantable item in your main hand, then right-click a Grave Soul to enchant or strengthen the magic in that item.",
                     "Use Magic Impregnation to hunt rare Tombstone enchants like Magic Siphon, Plague Bringer, Ruthless Strike, Sanctified, or Blessing without burning hundreds of enchanting table rolls!",
                 ],
             },
@@ -573,25 +573,25 @@ TREES = [
                 "xp": 210,
                 "shape": "square",
                 "desc": [
-                    "Craft a Voodoo Poppet from Grave's Dust, Clay, Leather, String, and a Dead Bush, then combine it with hazard catalysts in a crafting grid and enchant the poppet at a Soul-charged Decorative Grave.",
-                    "Carrying an imbued Voodoo Poppet intercepts matching fatal hazards automatically — an extraordinary defensive backup layer alongside Soul Receptacles, Totems of Void Undying, and PlayerRevive.",
+                    "Craft a Voodoo Poppet from Grave's Dust, Clay, Leather, String, and a Dead Bush, then right-click a Grave Soul to activate its protection.",
+                    "An active Voodoo Poppet protects you from your next death. The Witch Doctor perk gives a chance for the poppet not to be consumed when it saves you.",
                 ],
             },
             {
                 "id": "tb_voodoo_wards",
-                "title": "Elemental Poppet Wards & Thornveil",
-                "subtitle": "Stock Magma, Feather, Pufferfish, and Rabbit Foot wards for boss runs",
+                "title": "Voodoo Poppet Activation & Thornveil",
+                "subtitle": "Activate the poppet with a Grave Soul before boss runs",
                 "x": 20.0,
                 "y": 2.5,
                 "deps": ["tb_voodoo"],
-                "item": "tombstone:voodoo_poppet minecraft:magma_cream*4 minecraft:rabbit_foot*2",
+                "item": "tombstone:voodoo_poppet tombstone:grave_dust*4",
                 "icon": "tombstone:thornveil",
                 "reward": "tombstone:thornveil minecraft:pufferfish*4 minecraft:feather*8",
                 "xp": 250,
                 "shape": "diamond",
                 "desc": [
-                    "Customize multiple Voodoo Poppets for each realm's deadliest threat: Magma Cream (Burn/Lava protection in the Nether and Burning Arena), Feather (Fall protection in the Aether and End), Pufferfish (Suffocation/Drowning in the Sunken City), and Rabbit's Foot / Wither catalysts (Degeneration & Frost).",
-                    "Remember to ALWAYS enchant a freshly crafted Voodoo Poppet at a Soul-charged Decorative Grave — uncharged poppets cannot trigger their death-saving wards!",
+                    "A Voodoo Poppet takes no hazard catalysts. One active poppet simply prevents your next death, whatever causes it.",
+                    "Right-click a Grave Soul to activate a freshly crafted Voodoo Poppet. An inactive poppet cannot protect you. Keep Grave Dust in stock so you can make the next one after a close call.",
                 ],
             },
 
@@ -607,12 +607,12 @@ TREES = [
                 "deps": ["tb_marble"],
                 "item": "tombstone:strange_tablet",
                 "icon": "tombstone:strange_tablet",
-                "reward": "tombstone:strange_tablet*2 tombstone:grave_dust*4",
+                "reward": "tombstone:dark_marble*4 tombstone:grave_dust*4",
                 "xp": 65,
                 "shape": "square",
                 "desc": [
-                    "Combine any Corail Grave Marble with Grave's Dust to carve Strange Tablets. Before a finished tablet can teleport you, charge it at a Soul-charged Decorative Grave (each enchanted tablet holds multiple uses!).",
-                    "Tablets complement Vyx-Craft's Waystones by giving you pocket emergency recalls and direct party-member teleports without placing a Waystone block first.",
+                    "Combine any Corail Grave Marble with Grave's Dust to carve Strange Tablets. Before a finished tablet can teleport you, enchant it with a Grave Soul at a Decorative Grave.",
+                    "Tablets complement Vyx-Craft's Waystones with pocket recalls (Recall and Home) and one party teleport (Assistance), without placing a Waystone block first.",
                 ],
             },
             {
@@ -628,7 +628,7 @@ TREES = [
                 "xp": 95,
                 "shape": "circle",
                 "desc": [
-                    "Combine a Strange Tablet with Bone Meal for a Tablet of Recall, bind it to any Decorative Grave by right-clicking that grave while sneaking, and charge it with a Grave Soul.",
+                    "Combine a Strange Tablet with Bone Meal for a Tablet of Recall. Right-click a Grave Soul to link it. Sneak near a Decorative Grave to change its memorized location.",
                     "Hold right-click on the charged Tablet of Recall to warp cleanly back to your anchored grave sanctuary — ideal for establishing fast return points right outside boss arenas or distant mines.",
                 ],
             },
@@ -662,7 +662,7 @@ TREES = [
                 "xp": 150,
                 "shape": "diamond",
                 "desc": [
-                    "Combine a Strange Tablet with Gunpowder to craft a Tablet of Assistance, engrave a teammate's exact username at an Anvil, and charge it at a Soul-charged Decorative Grave.",
+                    "Combine a Strange Tablet with Gunpowder to craft a Tablet of Assistance, engrave a teammate's exact username at an Anvil with Grave Dust, and enchant it with a Grave Soul.",
                     "When a friend discovers a Cataclysm Citadel, Ancient City, or Dragon Roost — or gets downed and needs an emergency PlayerRevive rescue — trigger the Tablet of Assistance to teleport straight to their side!",
                 ],
             },
@@ -679,8 +679,8 @@ TREES = [
                 "xp": 185,
                 "shape": "circle",
                 "desc": [
-                    "Craft the Tablet of Cupidity (whisks you toward hidden treasure structures — beware the high-risk drop-in and bring Feather Fall or an Elytra!) alongside the Tablet of Guard for defensive emergency teleports.",
-                    "Upgrading your Rune Mastery perks in Knowledge of Death reduces tablet cast time and extends charges per soul infusion.",
+                    "Craft the Tablet of Cupidity (it teleports you to places where fortune could smile at you, but may also bring your loss) alongside the Tablet of Guard, which summons a Spectral Wolf to protect the place for a moment.",
+                    "The Rune Inscriber perk improves tablets and scrolls, with a chance not to consume a tablet use.",
                 ],
             },
             {
@@ -697,8 +697,8 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.2,
                 "desc": [
-                    "Obtain a Lost Tablet by fishing (especially with a Fishing Rod of Misadventure) or raiding rare chests. As it awakens in your inventory, a Lost Tablet attunes to a hidden Village, Exploration structure, or Treasure vault — even across realms!",
-                    "Charge an awakened Lost Tablet at a Soul-charged Decorative Grave to teleport directly to that discovered structure without crossing thousands of blocks on foot!",
+                    "Lost Tablets tend to be found by unlucky fishermen, especially with a Fishing Rod of Misadventure. Give a tablet time to recover its energy. It can then lead to a remote village, a rarer structure, or another world if the config allows it.",
+                    "Right-click a Grave Soul to enchant an awakened Lost Tablet, then hold right-click to teleport to its discovered place.",
                 ],
             },
             {
@@ -714,8 +714,8 @@ TREES = [
                 "xp": 240,
                 "shape": "diamond",
                 "desc": [
-                    "Cast a Fishing Rod of Misadventure in open water to reel in Corail Tombstone's special loot table: Lost Tablets, Ancient Magic Scrolls, Lollipops, Grave's Dust, and bonus Knowledge of Death XP.",
-                    "Carry the Seeker Rod alongside it to sense hidden structures, graves, and treasure signatures during exploration runs.",
+                    "Enchant a Fishing Rod of Misadventure by right-clicking a Grave Soul. The grave magic makes the rod faster and unbreakable, and its disastrous fishing can still up Lost Tablets and magic scrolls.",
+                    "Trade a Rabbit's Foot to a Grave Guardian at Tier 2 for a Seeker Rod. Use the Seeker Rod at the hidden place it reveals to claim its reward of knowledge and a present.",
                 ],
             },
 
@@ -731,7 +731,7 @@ TREES = [
                 "deps": ["tb_dust"],
                 "item": "malum:wicked_spirit evilcraft:dark_gem_crushed",
                 "icon": "malum:wicked_spirit",
-                "reward": "tombstone:grave_dust*8 malum:wicked_spirit*4",
+                "reward": "tombstone:grave_dust*8 evilcraft:condensed_blood*4",
                 "xp": 65,
                 "shape": "square",
                 "desc": [
@@ -748,7 +748,7 @@ TREES = [
                 "deps": ["tb_syn_dark_dust"],
                 "item": "neovitae:tabula_robur evilcraft:condensed_blood",
                 "icon": "neovitae:tabula_robur",
-                "reward": "neovitae:tabula_robur*2 evilcraft:condensed_blood*4",
+                "reward": "neovitae:tabula_rasa*2 malum:wicked_spirit*2",
                 "xp": 115,
                 "shape": "circle",
                 "desc": [
@@ -770,7 +770,7 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.2,
                 "desc": [
-                    "Build a unified Dark Sanctum combining a Malum Spirit Altar, an EvilCraft Blood Infuser, and a ring of Soul-charged Corail Decorative Graves. Slaying mobs with a Malum Scythe fills your Spirit Pouches, Blood Extractors, and Knowledge of Death simultaneously!",
+                    "Build a unified Dark Sanctum combining a Malum Spirit Altar, an EvilCraft Blood Infuser, and a ring of Corail Decorative Graves. Slaying mobs with a Malum Scythe reaps spirits. Keep a Blood Extractor nearby to collect blood, and pray at graves for Knowledge of Death.",
                     "Use your #vyx:dark_t1 surplus plus four Grave's Dust, Bone, Rotten Flesh, and a #vyx:tier_1_catalyst to craft guaranteed Essences of Undeath whenever you need Tier 2 dark reagents.",
                 ],
             },

@@ -89,3 +89,6 @@
 	includeWaystones = true
 	#If enabled, sharestones will be tracked as markers on BlueMap.
 	includeSharestones = true
+	#Undiscovered waystones stay hidden on BlueMap (added in Waystones 21.1.48;
+	#missing it made NeoForge log "not correct. Correcting" on every boot).
+	includeUndiscoveredWaystones = false

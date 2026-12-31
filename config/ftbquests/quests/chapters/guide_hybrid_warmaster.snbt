@@ -91,8 +91,8 @@
 				}
 				{
 					type: "item"
-					item: { id: "cbc_at:apdsfs_item", count: 1 }
-					count: 4
+					item: { id: "minecraft:arrow", count: 1 }
+					count: 32
 					id: "2D7C54AA514BE88B"
 				}
 			]
@@ -176,17 +176,14 @@
 				{ type: "xp", xp: 240, id: "4D878FD651472337" }
 				{
 					type: "item"
-					item: { id: "cbc_at:apdsfs_item", count: 1 }
-					count: 8
+					item: { id: "immersiveengineering:ingot_hop_graphite", count: 1 }
+					count: 4
 					id: "4274DDCA469CF4E0"
 				}
 				{
 					type: "item"
-					item: {
-						id: "immersiveengineering:toolupgrade_railgun_capacitors"
-						count: 1
-					}
-					count: 1
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 12
 					id: "1CED42EFAA2A6EA5"
 				}
 			]
@@ -223,8 +220,8 @@
 				{ type: "xp", xp: 230, id: "3CC76044AFD01CD0" }
 				{
 					type: "item"
-					item: { id: "vyx:keystone_ballistic", count: 1 }
-					count: 1
+					item: { id: "createbigcannons:cast_iron_ingot", count: 1 }
+					count: 8
 					id: "3F8BEC15E4C48B33"
 				}
 				{
@@ -255,21 +252,15 @@
 				{ type: "xp", xp: 350, id: "599CF07B623CE5A1" }
 				{
 					type: "item"
-					item: { id: "vyx:keystone_ballistic", count: 1 }
-					count: 1
-					id: "26A27A9E542BB760"
-				}
-				{
-					type: "item"
 					item: { id: "minecraft:golden_apple", count: 1 }
 					count: 3
-					id: "723CE7C87F8A4F77"
+					id: "26A27A9E542BB760"
 				}
 				{
 					type: "item"
 					item: { id: "minecraft:experience_bottle", count: 1 }
 					count: 16
-					id: "2F803202F0C19423"
+					id: "723CE7C87F8A4F77"
 				}
 			]
 			dependencies: [ "4BEFA801F3219868", "2CBE6A5E288497DC", "4D367967B1A97817" ]
@@ -294,13 +285,13 @@
 				{
 					type: "item"
 					item: { id: "silentgear:tyrian_steel_ingot", count: 1 }
-					count: 6
+					count: 4
 					id: "2990CE4D021B8D65"
 				}
 				{
 					type: "item"
-					item: { id: "cbc_at:apdsfs_item", count: 1 }
-					count: 8
+					item: { id: "minecraft:arrow", count: 1 }
+					count: 32
 					id: "2DA653AA78F4D09B"
 				}
 				{

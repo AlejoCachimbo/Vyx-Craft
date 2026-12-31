@@ -107,6 +107,16 @@ function vyxIsPureSpellDamage(source) {
     id.indexOf('goety:') === 0 ||
     id.indexOf('astralsorcery:') === 0 ||
     id.indexOf('hexerei:') === 0 ||
+    id.indexOf('spell_power:') === 0 ||
+    id === 'cataclysm:flame_strike' || id === 'cataclysm:lightning' || id === 'cataclysm:storm_bringer' ||
+    id === 'cataclysm:abyssal_burn' || id.indexOf('cataclysm:maledictio') === 0 ||
+    id.indexOf('iceandfire:dragon_') === 0 ||
+    id === 'minecraft:fireball' || id === 'minecraft:unattributed_fireball' || id === 'minecraft:wither_skull' ||
+    id.indexOf('aces_spell_utils:') === 0 ||
+    id.indexOf('farmers_spell:') === 0 ||
+    id.indexOf('apothic_attributes:') === 0 ||
+    id === 'apotheosis:psychic' ||
+    id === 'apothic_enchanting:corrupted' ||
     id === 'vampirism:holy_water' ||
     id === 'divinerpg:arcana' ||
     id === 'minecraft:magic' ||
@@ -166,26 +176,47 @@ global.vyxCombatHooks.rangedBonus = function (target, source, attacker, dmg) {
     let direct = source.immediate
     if (!direct || direct === attacker) return dmg
 
-    let mult = vyxRangedMult(attacker.mainHandItem)
-    if (mult <= 1.0) mult = vyxRangedMult(attacker.offHandItem)
-    if (mult <= 1.0) {
+    let pureSpell = vyxIsPureSpellDamage(source)
+    let isArrow = !!(VyxAbstractArrow && direct instanceof VyxAbstractArrow)
+
+    // Arrows, bolts and thrown tridents remember the weapon that fired them. Use it, so swapping the hotbar
+    // while the shot is in the air changes nothing. Other projectiles only leave us the hands.
+    let firedFrom = isArrow ? direct.getWeaponItem() : null
+    let hasFiredFrom = !!firedFrom && !firedFrom.isEmpty()
+    let matchedStack = hasFiredFrom ? firedFrom : attacker.mainHandItem
+    let mult = vyxRangedMult(matchedStack)
+    if (mult <= 1.0 && !hasFiredFrom) {
+      matchedStack = attacker.offHandItem
+      mult = vyxRangedMult(matchedStack)
+    }
+
+    // A bow in hand must not multiply a spell cast from the off hand. Spell-launcher items
+    // (staffs, wands, scepters) in the tier table keep their scaling on their own projectiles.
+    if (pureSpell && !isArrow && mult > 1.0) {
+      let matchedId = matchedStack && !matchedStack.isEmpty() ? String(matchedStack.id) : ''
+      if (!/staff|scepter|wand|rod/.test(matchedId)) mult = 1.0
+    }
+
+    if (mult <= 1.0 && !(pureSpell && !isArrow)) {
       let projId = String(direct.type)
       mult = vyxProjFallbackMult(projId)
     }
 
     let arrowBridgeMult = 1.0
-    if (VyxAbstractArrow && !(direct instanceof VyxAbstractArrow) && !vyxIsPureSpellDamage(source)) {
+    if (VyxAbstractArrow && !isArrow && !pureSpell) {
       let arrowAttr = attacker.getAttribute('apothic_attributes:arrow_damage')
       if (arrowAttr) {
         let arrowVal = Number(arrowAttr.getValue())
-        if (arrowVal > 1.0) {
+        if (isFinite(arrowVal) && arrowVal > 1.0) {
           arrowBridgeMult = 1.0 + Math.min(arrowVal - 1.0, 1.0)
         }
       }
     }
 
     let totalMult = mult * arrowBridgeMult
-    return totalMult > 1.0 ? dmg * totalMult : dmg
+    if (!isFinite(totalMult) || totalMult <= 1.0) return dmg
+    let scaled = dmg * totalMult
+    return isFinite(scaled) ? scaled : dmg
   } catch (e) {
     vyxRangedErr('rangedBonus', e)
     return dmg

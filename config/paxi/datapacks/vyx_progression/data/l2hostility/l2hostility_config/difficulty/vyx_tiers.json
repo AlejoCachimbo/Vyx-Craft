@@ -109,6 +109,168 @@
       "suppression": 0.0,
       "trait_chance": 1.0,
       "variation": 16.0
+    },
+    "neovitae:dungeon": {
+      "apply_chance": 1.0,
+      "base": 20,
+      "min": 15,
+      "scale": 1.0,
+      "suppression": 0.05,
+      "trait_chance": 1.0,
+      "variation": 10.0
+    },
+    "thaumaturge:outer_lands": {
+      "apply_chance": 1.0,
+      "base": 75,
+      "min": 60,
+      "scale": 1.25,
+      "suppression": 0.0,
+      "trait_chance": 1.0,
+      "variation": 12.0
+    },
+    "stellaris:jupiter": {
+      "apply_chance": 1.0,
+      "base": 130,
+      "min": 110,
+      "scale": 1.4,
+      "suppression": 0.0,
+      "trait_chance": 1.0,
+      "variation": 16.0
+    },
+    "stellaris:earth_orbit": {
+      "apply_chance": 1.0,
+      "base": 105,
+      "min": 85,
+      "scale": 1.35,
+      "suppression": 0.0,
+      "trait_chance": 1.0,
+      "variation": 14.0
+    },
+    "stellaris:mars_orbit": {
+      "apply_chance": 1.0,
+      "base": 115,
+      "min": 95,
+      "scale": 1.35,
+      "suppression": 0.0,
+      "trait_chance": 1.0,
+      "variation": 14.0
+    },
+    "stellaris:venus_orbit": {
+      "apply_chance": 1.0,
+      "base": 125,
+      "min": 105,
+      "scale": 1.4,
+      "suppression": 0.0,
+      "trait_chance": 1.0,
+      "variation": 16.0
+    },
+    "stellaris:mercury_orbit": {
+      "apply_chance": 1.0,
+      "base": 130,
+      "min": 110,
+      "scale": 1.4,
+      "suppression": 0.0,
+      "trait_chance": 1.0,
+      "variation": 16.0
+    },
+    "ad_astra:moon": {
+      "apply_chance": 1.0,
+      "base": 105,
+      "min": 85,
+      "scale": 1.35,
+      "suppression": 0.0,
+      "trait_chance": 1.0,
+      "variation": 14.0
+    },
+    "ad_astra:moon_orbit": {
+      "apply_chance": 1.0,
+      "base": 105,
+      "min": 85,
+      "scale": 1.35,
+      "suppression": 0.0,
+      "trait_chance": 1.0,
+      "variation": 14.0
+    },
+    "ad_astra:earth_orbit": {
+      "apply_chance": 1.0,
+      "base": 105,
+      "min": 85,
+      "scale": 1.35,
+      "suppression": 0.0,
+      "trait_chance": 1.0,
+      "variation": 14.0
+    },
+    "ad_astra:mars": {
+      "apply_chance": 1.0,
+      "base": 115,
+      "min": 95,
+      "scale": 1.35,
+      "suppression": 0.0,
+      "trait_chance": 1.0,
+      "variation": 14.0
+    },
+    "ad_astra:mars_orbit": {
+      "apply_chance": 1.0,
+      "base": 115,
+      "min": 95,
+      "scale": 1.35,
+      "suppression": 0.0,
+      "trait_chance": 1.0,
+      "variation": 14.0
+    },
+    "ad_astra:venus": {
+      "apply_chance": 1.0,
+      "base": 125,
+      "min": 105,
+      "scale": 1.4,
+      "suppression": 0.0,
+      "trait_chance": 1.0,
+      "variation": 16.0
+    },
+    "ad_astra:venus_orbit": {
+      "apply_chance": 1.0,
+      "base": 125,
+      "min": 105,
+      "scale": 1.4,
+      "suppression": 0.0,
+      "trait_chance": 1.0,
+      "variation": 16.0
+    },
+    "ad_astra:mercury": {
+      "apply_chance": 1.0,
+      "base": 130,
+      "min": 110,
+      "scale": 1.4,
+      "suppression": 0.0,
+      "trait_chance": 1.0,
+      "variation": 16.0
+    },
+    "ad_astra:mercury_orbit": {
+      "apply_chance": 1.0,
+      "base": 130,
+      "min": 110,
+      "scale": 1.4,
+      "suppression": 0.0,
+      "trait_chance": 1.0,
+      "variation": 16.0
+    },
+    "ad_astra:glacio": {
+      "apply_chance": 1.0,
+      "base": 130,
+      "min": 110,
+      "scale": 1.4,
+      "suppression": 0.0,
+      "trait_chance": 1.0,
+      "variation": 16.0
+    },
+    "ad_astra:glacio_orbit": {
+      "apply_chance": 1.0,
+      "base": 130,
+      "min": 110,
+      "scale": 1.4,
+      "suppression": 0.0,
+      "trait_chance": 1.0,
+      "variation": 16.0
     }
   },
   "structureDefaultTraits": {}

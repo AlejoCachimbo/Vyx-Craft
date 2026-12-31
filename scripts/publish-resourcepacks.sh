@@ -10,12 +10,16 @@ set -euo pipefail
 # Usage: ./scripts/publish-resourcepacks.sh <tag, e.g. assets-v0.1.3> <dir with the four zips>
 
 REPO="AlejoCachimbo/Vyx-Craft"
+[[ $# -eq 2 ]] || { echo "Usage: $0 <tag, e.g. assets-v0.1.3> <dir with the four zips>"; exit 1; }
 TAG="$1"
 DIR="$2"
 cd "$(dirname "${BASH_SOURCE[0]}")/.."
 
 ZIPS=("$DIR"/Vyx-Craft-Pixlli-[1-4]-*.zip)
 [[ ${#ZIPS[@]} -eq 4 ]] || { echo "Expected 4 packs in $DIR, found ${#ZIPS[@]}"; exit 1; }
+for zip in "${ZIPS[@]}"; do
+  [[ -s "$zip" ]] || { echo "Pack zip is missing or empty: $zip"; exit 1; }
+done
 if gh release view "$TAG" -R "$REPO" >/dev/null 2>&1; then
   echo "Release $TAG already exists. Pick a new tag."
   exit 1

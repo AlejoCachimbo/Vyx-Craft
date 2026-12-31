@@ -87,8 +87,8 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.2,
                 "desc": [
-                    "Build a hollow 3x3x3, 4x4x4, or 5x5x5 cube of Pressure Chamber Walls (or Glass on non-edge faces), replacing one wall block with a Pressure Chamber Valve and two with Pressure Chamber Interfaces.",
-                    "Point one interface inward (blue I) to accept items and one outward (orange O) to export results. Pressurize to 2.0 bar or higher to craft Compressed Iron at 100 percent yield, plus Turbine Blades, Capacitors, and Transistors.",
+                    "Build a hollow 3x3x3, 4x4x4, or 5x5x5 cube of Pressure Chamber Walls or Glass, replacing one wall block with a Pressure Chamber Valve and two with Pressure Chamber Interfaces.",
+                    "Use one input interface with its I face pointing out to accept items, and one output interface with its O face pointing out to export results. Pressurize to 2.0 bar or higher to craft Compressed Iron at 100 percent yield, plus Turbine Blades, Capacitors, and Transistors.",
                 ],
             },
             {
@@ -123,7 +123,7 @@ TREES = [
                 "size": 1.2,
                 "desc": [
                     "Craft a Thermopneumatic Processing Plant (TPP), connect heat and compressed air, and feed in LPG plus Coal to produce Molten Plastic.",
-                    "Pour Molten Plastic into the world from a bucket or pipe it into a cold Fluid Tank or Heat Frame setup to solidify it into Plastic Sheets. Plastic is required for PCBs, Upgrades, Logistics Frames, and Drones.",
+                    "Pour Molten Plastic into the world from a bucket to solidify it into Plastic Sheets, or chill a bucket or tank of it in an inventory with a Heat Frame attached. Plastic is required for PCBs, Upgrades, Logistics Frames, and Drones.",
                 ],
             },
             {
@@ -158,8 +158,8 @@ TREES = [
                 "shape": "octagon",
                 "size": 1.3,
                 "desc": [
-                    "Arrange an Assembly Controller, Assembly Platform, Import and Export IO Units, Assembly Drill, and Assembly Laser in a connected cluster with chests next to both IO Units.",
-                    "Insert an Assembly Program (Drill, Laser, or Drill & Laser from Amadron) and supply air above 4.0 bar. The line crafts Pressure Chamber Valves, Netherite Drill Bits, and skips UV etching by machining Unassembled PCBs directly.",
+                    "Arrange an Assembly Controller, Assembly Platform, Import and Export IO Units, Assembly Drill, and Assembly Laser in a connected cluster with chests next to both IO Units. The Drill and Laser must sit directly next to the Platform, not diagonally.",
+                    "Insert an Assembly Program (Drill, Laser, or Drill & Laser from Amadron) and supply air to the Assembly Controller. The line crafts Pressure Chamber Valves, Netherite Drill Bits, and skips UV etching by machining Unassembled PCBs directly.",
                 ],
             },
             # =================================================================
@@ -195,7 +195,7 @@ TREES = [
                 "xp": 110,
                 "shape": "square",
                 "desc": [
-                    "Feed compressed air into a Vortex Tube to make one end red-hot and the opposite end freezing cold. Put a Heat Sink on the unused side so heat difference stays high, or the tube stalls.",
+                    "Feed compressed air into a Vortex Tube to make one end red-hot and the opposite end freezing cold. Put a Heat Sink on the unused side so heat difference stays high, or efficiency drops.",
                     "Wrap hot Refineries and TPPs with Thermal Lagging to stop heat loss, and attach Heat Sinks to Advanced Compressors to keep them cool and efficient.",
                 ],
             },
@@ -230,7 +230,7 @@ TREES = [
                 "shape": "circle",
                 "desc": [
                     "React Diesel and Redstone in a heated TPP to produce Lubricant, the key fluid for crafting Speed Upgrades across your entire pneumatic factory.",
-                    "To run without crude oil, culture Yeast in a TPP, ferment sugar into Ethanol, press seeds into Vegetable Oil, and combine them in a Fluid Mixer for renewable Biodiesel and Glycerol.",
+                    "To run without crude oil, culture Yeast in a TPP, ferment sugar into Ethanol, process seeds in a TPP into Vegetable Oil, and combine them in a Fluid Mixer for renewable Biodiesel and Glycerol.",
                 ],
             },
             {
@@ -281,7 +281,7 @@ TREES = [
                 "shape": "square",
                 "desc": [
                     "The Flux Compressor converts FE from Mekanism, Immersive Engineering, or Ender IO directly into 20-bar compressed air. Keep it cooled with Heat Sinks for maximum efficiency.",
-                    "You can also run Solar Compressors in bright sunlight (repairing Solar Cells when overheated) or an Electrostatic Compressor with an iron bar grid to capture lightning strikes.",
+                    "You can also run Solar Compressors in bright sunlight (an overheating shutdown requires manual repair with a new Solar Cell) or an Electrostatic Compressor with an iron bar grid to capture lightning strikes.",
                 ],
             },
             {
@@ -298,7 +298,7 @@ TREES = [
                 "shape": "circle",
                 "desc": [
                     "Feed compressed air into a Pneumatic Dynamo to generate FE for other tech mods, while keeping it cooled with Heat Sinks.",
-                    "Install Speed Upgrades to accelerate machines, Volume Upgrades to enlarge internal air buffers, Security Upgrades for automatic pressure relief, and Muffler Upgrades to silence noisy compressors.",
+                    "Install Speed Upgrades to accelerate machines, Volume Upgrades to enlarge internal air buffers, Security Upgrades for automatic pressure relief, and Muffler Upgrades to quiet Miniguns and Jackhammers.",
                 ],
             },
             {
@@ -331,8 +331,8 @@ TREES = [
                 "xp": 230,
                 "shape": "square",
                 "desc": [
-                    "Place a Spawner Extractor with a Spawner Core Shell atop a vanilla dungeon spawner and pump negative pressure from a Vacuum Pump to extract its Spawner Core.",
-                    "Or capture mobs in a pressurized Vacuum Trap to fill a Spawner Core. Insert the core into a Pressurized Spawner and supply air to spawn mobs on demand with redstone control.",
+                    "Place a Spawner Extractor on top of a vanilla dungeon spawner and supply vacuum pressure from a Vacuum Pump to extract its Spawner Core.",
+                    "Or insert a non-full Spawner Core into a Vacuum Trap under vacuum pressure and capture mobs to fill it. Insert the core into a Pressurized Spawner and supply at least 10 bar of air to spawn mobs on demand with redstone control.",
                 ],
             },
             # =================================================================
@@ -368,7 +368,7 @@ TREES = [
                 "xp": 170,
                 "shape": "square",
                 "desc": [
-                    "Before writing custom drone code, deploy specialized single-purpose drones: Logistics Drones haul between Logistics Frames, Harvesting Drones tend farms, Collector Drones scoop dropped items, and Guard Drones shoot nearby hostiles.",
+                    "Before writing custom drone code, deploy specialized single-purpose drones: Logistics Drones haul between Logistics Frames, Harvesting Drones tend farms, Collector Drones scoop dropped items, and Guard Drones attack nearby hostiles.",
                     "Place a Charging Station with a Dispenser Upgrade nearby so every drone automatically flies back to top off its air pressure.",
                 ],
             },
@@ -381,12 +381,12 @@ TREES = [
                 "deps": ["pnc_pcb_chain"],
                 "item": "pneumaticcraft:programmer pneumaticcraft:programming_puzzle*16",
                 "icon": "pneumaticcraft:programmer",
-                "reward": "pneumaticcraft:programming_puzzle*32 pneumaticcraft:gps_area_tool",
+                "reward": "pneumaticcraft:programming_puzzle*16 pneumaticcraft:gps_area_tool",
                 "xp": 185,
                 "shape": "hexagon",
                 "desc": [
                     "Place a Programmer and snap Programming Puzzle Pieces together starting from a Start widget to define loops, inventory transfers, block digging, fluid pumping, crafting, and combat logic.",
-                    "Insert your Drone (or a Network API) into the Programmer slot and click Export to flash the program onto the drone.",
+                    "Insert your Drone (or a Network API) into the Programmer slot and press the arrow button to write the program onto the drone.",
                 ],
             },
             {
@@ -475,7 +475,7 @@ TREES = [
                 "size": 1.2,
                 "desc": [
                     "Craft Compressed Iron Armor and upgrade each piece with Finished PCBs and Air Canisters into full Pneumatic Armor — the Pneumatic Chestplate also requires a Pressure Lattice keystone (press R in EMI for the exact recipe). Keep it charged in a Charging Station or with a Charging Upgrade.",
-                    "Press F6 to toggle installed modules: Helmet supports Night Vision, SCUBA, Entity/Block Trackers, and Ender Visor; Chestplate supports Magnet and Charging; Leggings support Speed and Jump Boost.",
+                    "Press U (default) to open the armor options and toggle installed modules: Helmet supports Night Vision, SCUBA, Entity/Block Trackers, and Ender Visor; Chestplate supports Magnet and Charging; Leggings support Speed and Jump Boost.",
                 ],
             },
             {
@@ -491,8 +491,8 @@ TREES = [
                 "xp": 230,
                 "shape": "diamond",
                 "desc": [
-                    "Install Jet Boots Upgrades (stackable up to Tier 5) in your Pneumatic Boots for controllable pressurized flight and hover mode. Pair with Volume Upgrades so your boots hold plenty of air.",
-                    "Add Armor Upgrades for extra protection, Jumping Upgrades for high leaps, Flippers for fast swimming, or an Elytra Upgrade on the chestplate for long-range gliding.",
+                    "Install Jet Boots Upgrades in tiers 1 to 5 in your Pneumatic Boots for controllable pressurized flight. Tier 5 can also hover in place. Pair with Volume Upgrades so your boots hold plenty of air.",
+                    "Add Armor Upgrades for extra protection, Jumping Upgrades for high leaps, Flippers for improved swim speed, or an Elytra Upgrade on the chestplate for long-range gliding.",
                 ],
             },
             {
@@ -543,7 +543,7 @@ TREES = [
                 "shape": "circle",
                 "desc": [
                     "Install a Security Upgrade in your Pneumatic Helmet to unlock block and entity hacking. You can disarm Creepers, disable mob spawners, or breach rival Security Stations.",
-                    "Carry STOP! Worms to freeze a Security Station's trace timer during a hack and Nuke Viruses to capture nodes instantly.",
+                    "Find Nuke Viruses and STOP! Worms in rare dungeon loot. Slot either one into a Security Station to improve your chances of a successful hack.",
                 ],
             },
             # =================================================================
@@ -596,7 +596,7 @@ TREES = [
                 "xp": 185,
                 "shape": "hexagon",
                 "desc": [
-                    "Engineered Compatibility lets Immersive Engineering Diesel Generators burn PneumaticCraft Diesel and Kerosene, lets IE's Metal Press stamp Compressed Iron Gears, and lets IE's Circuit Workbench craft PneumaticCraft Capacitors and PCBs.",
+                    "Engineered Compatibility lets IE Diesel Generators burn PneumaticCraft Biodiesel, lets IE's Metal Press stamp Compressed Iron Gears, and lets IE's Circuit Workbench craft PneumaticCraft Capacitors and PCBs.",
                     "Install the Radiation Shielding Upgrade into all four pieces of your Pneumatic Armor to protect yourself when handling Mekanism radioactive nuclear waste.",
                 ],
             },

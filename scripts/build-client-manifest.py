@@ -14,6 +14,7 @@ import json
 import os
 from pathlib import Path
 import socket
+import time
 import tomllib
 import urllib.parse
 import urllib.request
@@ -38,6 +39,48 @@ socket.getaddrinfo = _ipv4_first_getaddrinfo
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 RAW_BASE = "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main"
+
+
+def hashes_of(path: Path) -> dict:
+    """All digests a packwiz metafile may declare, plus size, in one pass."""
+    hs = {"sha1": hashlib.sha1(), "sha256": hashlib.sha256(), "sha512": hashlib.sha512(), "md5": hashlib.md5()}
+    size = 0
+    with path.open("rb") as f:
+        for chunk in iter(lambda: f.read(1024 * 1024), b""):
+            size += len(chunk)
+            for h in hs.values():
+                h.update(chunk)
+    return {**{k: h.hexdigest() for k, h in hs.items()}, "size": size}
+
+
+def verify_declared(path: Path, expected: str, hfmt: str) -> bool:
+    """True when path matches the metafile's declared hash. No declared hash counts as unverified-ok."""
+    if not expected or not hfmt:
+        return True
+    if hfmt not in ("sha1", "sha256", "sha512", "md5"):
+        raise RuntimeError(f"Unknown hash-format {hfmt!r} for {path}")
+    return hashes_of(path)[hfmt] == expected.lower()
+
+
+def download_to(url: str, tmp: Path, timeout: int = 180) -> None:
+    """Download with retries so one rate-limit or dropped connection cannot abort the build."""
+    last_err = None
+    for attempt in range(3):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Vyx-Craft-ClientManifest/1.0"})
+            with urllib.request.urlopen(req, timeout=timeout) as resp, tmp.open("wb") as out:
+                while True:
+                    chunk = resp.read(256 * 1024)
+                    if not chunk:
+                        break
+                    out.write(chunk)
+            return
+        except Exception as e:
+            last_err = e
+            tmp.unlink(missing_ok=True)
+            if attempt < 2:
+                time.sleep(1 + attempt * 2)
+    raise RuntimeError(f"Download failed after 3 attempts: {url} ({last_err})")
 
 
 def sha_file(path: Path) -> tuple[str, str, int]:
@@ -66,9 +109,19 @@ def fetch_modrinth_versions(version_ids: list[str]) -> dict:
             f"https://api.modrinth.com/v2/versions?{qs}",
             headers={"User-Agent": "Vyx-Craft-ClientManifest/1.0"},
         )
-        with urllib.request.urlopen(req, timeout=30) as resp:
-            for v in json.loads(resp.read()):
-                out[v["id"]] = v
+        last_err = None
+        for attempt in range(3):
+            try:
+                with urllib.request.urlopen(req, timeout=30) as resp:
+                    for v in json.loads(resp.read()):
+                        out[v["id"]] = v
+                break
+            except Exception as e:
+                last_err = e
+                if attempt < 2:
+                    time.sleep(1 + attempt * 2)
+        else:
+            raise RuntimeError(f"Modrinth versions lookup failed after 3 attempts: {last_err}")
     return out
 
 
@@ -82,25 +135,19 @@ def resolve_cf(rel: str, meta: dict, cache_dir: Path) -> dict:
     url = cf_cdn_url(fid, fn)
 
     cached = cache_dir / f"{fid}-{fn}"
-    if cached.exists():
-        s1, _, size = sha_file(cached)
-        if hfmt != "sha1" or s1 == expected:
-            return {"path": dest_rel, "url": url, "sha1": s1, "size": size}
+    if cached.exists() and verify_declared(cached, expected, hfmt):
+        hs = hashes_of(cached)
+        return {"path": dest_rel, "url": url, "sha1": hs["sha1"], "size": hs["size"]}
 
     tmp = cached.with_name(cached.name + ".part")
-    req = urllib.request.Request(url, headers={"User-Agent": "Vyx-Craft-ClientManifest/1.0"})
-    with urllib.request.urlopen(req, timeout=120) as resp, tmp.open("wb") as out:
-        while True:
-            chunk = resp.read(256 * 1024)
-            if not chunk:
-                break
-            out.write(chunk)
-    s1, _, size = sha_file(tmp)
-    if hfmt == "sha1" and s1 != expected:
+    download_to(url, tmp)
+    if not verify_declared(tmp, expected, hfmt):
+        got = hashes_of(tmp)[hfmt]
         tmp.unlink(missing_ok=True)
-        raise RuntimeError(f"SHA1 mismatch for {fn}: expected {expected}, got {s1}")
+        raise RuntimeError(f"{hfmt.upper()} mismatch for {fn}: expected {expected}, got {got}")
     tmp.replace(cached)
-    return {"path": dest_rel, "url": url, "sha1": s1, "size": size}
+    hs = hashes_of(cached)
+    return {"path": dest_rel, "url": url, "sha1": hs["sha1"], "size": hs["size"]}
 
 
 def main() -> None:
@@ -128,6 +175,8 @@ def main() -> None:
                 cf_items.append((rel, meta))
             elif meta.get("download", {}).get("url"):
                 url_items.append((rel, meta))
+            else:
+                raise RuntimeError(f"Unsupported metafile source: {rel}")
         else:
             _, s256, size = sha_file(REPO_ROOT / rel)
             overrides.append(
@@ -150,7 +199,8 @@ def main() -> None:
         dest_rel = f"{folder}/{fn}" if folder else fn
         fobj = next((f for f in vdata["files"] if f["filename"] == fn), None)
         if fobj is None:
-            fobj = next((f for f in vdata["files"] if f.get("primary")), vdata["files"][0])
+            # Shipping a different file under this name would install the wrong jar on every client.
+            raise RuntimeError(f"Modrinth version {meta['update']['modrinth']['version']} has no file named {fn}")
         files_out.append(
             {
                 "path": dest_rel,
@@ -171,22 +221,24 @@ def main() -> None:
         folder = os.path.dirname(rel)
         dest_rel = f"{folder}/{fn}" if folder else fn
         url = meta["download"]["url"]
+        expected = meta["download"].get("hash", "").lower()
+        hfmt = meta["download"].get("hash-format", "").lower()
+        # A candidate is only trusted when it matches the metafile's declared hash:
+        # a stale cache entry under the same filename must never mint a wrong manifest hash.
         local_candidates = [REPO_ROOT / dest_rel, REPO_ROOT / "archive" / fn, cache_dir / fn]
-        src = next((p for p in local_candidates if p.exists()), None)
+        src = next((p for p in local_candidates if p.exists() and verify_declared(p, expected, hfmt)), None)
         if src is None:
             cached = cache_dir / fn
             tmp = cached.with_name(cached.name + ".part")
-            req = urllib.request.Request(url, headers={"User-Agent": "Vyx-Craft-ClientManifest/1.0"})
-            with urllib.request.urlopen(req, timeout=300) as r, tmp.open("wb") as out:
-                while True:
-                    c = r.read(256 * 1024)
-                    if not c:
-                        break
-                    out.write(c)
+            download_to(url, tmp, timeout=300)
+            if not verify_declared(tmp, expected, hfmt):
+                got = hashes_of(tmp)[hfmt]
+                tmp.unlink(missing_ok=True)
+                raise RuntimeError(f"{hfmt.upper()} mismatch for {fn}: expected {expected}, got {got}")
             tmp.replace(cached)
             src = cached
-        s1, _, size = sha_file(src)
-        files_out.append({"path": dest_rel, "url": url, "sha1": s1, "size": size})
+        hs = hashes_of(src)
+        files_out.append({"path": dest_rel, "url": url, "sha1": hs["sha1"], "size": hs["size"]})
 
     files_out.sort(key=lambda x: x["path"])
     overrides.sort(key=lambda x: x["path"])

@@ -91,8 +91,8 @@
 				}
 				{
 					type: "item"
-					item: { id: "hexalia:censer", count: 1 }
-					count: 1
+					item: { id: "ars_nouveau:magebloom_fiber", count: 1 }
+					count: 8
 					id: "36C77314819EEE87"
 				}
 			]
@@ -135,8 +135,8 @@
 				}
 				{
 					type: "item"
-					item: { id: "createdieselgenerators:oil_barrel", count: 1 }
-					count: 1
+					item: { id: "mekanism:bio_fuel", count: 1 }
+					count: 8
 					id: "5088B8FFE8010868"
 				}
 			]
@@ -152,7 +152,7 @@
 			tasks: [
 				{
 					type: "item"
-					item: { id: "ars_nouveau:vitalic_sourcelink", count: 1 }
+					item: { id: "ars_nouveau:agronomic_sourcelink", count: 1 }
 					count: 1
 					id: "259CE4B49C503C0D"
 				}
@@ -164,7 +164,7 @@
 				}
 				{
 					type: "item"
-					item: { id: "hexerei:dried_sage_bundle", count: 1 }
+					item: { id: "ars_nouveau:magebloom", count: 1 }
 					count: 1
 					id: "2E2EC9269F459DCE"
 				}
@@ -173,13 +173,13 @@
 				{ type: "xp", xp: 165, id: "10D5DD41823C1DAA" }
 				{
 					type: "item"
-					item: { id: "ars_nouveau:source_gem_block", count: 1 }
-					count: 1
+					item: { id: "ars_nouveau:magebloom_fiber", count: 1 }
+					count: 8
 					id: "6B1AD7531D5E6DFF"
 				}
 				{
 					type: "item"
-					item: { id: "hexerei:belladonna_flowers", count: 1 }
+					item: { id: "ars_nouveau:source_gem", count: 1 }
 					count: 4
 					id: "5D7972BAED5C3298"
 				}
@@ -202,13 +202,13 @@
 				}
 				{
 					type: "item"
-					item: { id: "twilightforest:ironwood_ingot", count: 1 }
-					count: 4
+					item: { id: "create:mechanical_saw", count: 1 }
+					count: 1
 					id: "28885501533407BF"
 				}
 				{
 					type: "item"
-					item: { id: "undergarden:cloggrum_ingot", count: 1 }
+					item: { id: "twilightforest:ironwood_ingot", count: 1 }
 					count: 4
 					id: "67FEA7C36BB3F9A5"
 				}
@@ -246,7 +246,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 240, id: "5C1CB5B8BA11ABAE" }
+				{ type: "xp", xp: 300, id: "5C1CB5B8BA11ABAE" }
 				{
 					type: "item"
 					item: { id: "twilightforest:fiery_ingot", count: 1 }
@@ -255,7 +255,7 @@
 				}
 				{
 					type: "item"
-					item: { id: "oritech:biosteel_ingot", count: 1 }
+					item: { id: "twilightforest:steeleaf_ingot", count: 1 }
 					count: 4
 					id: "5331F17F683D6133"
 				}

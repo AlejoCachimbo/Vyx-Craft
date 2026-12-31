@@ -170,7 +170,7 @@
 				{
 					type: "item"
 					item: { id: "vampirism:blood_bottle", count: 1 }
-					count: 3
+					count: 1
 					id: "29BF6F5FEBF78BB6"
 				}
 				{
@@ -570,7 +570,7 @@
 				{
 					type: "item"
 					item: { id: "vampirism:blood_infused_iron_ingot", count: 1 }
-					count: 4
+					count: 2
 					id: "4D7CC705F134C223"
 				}
 				{
@@ -774,7 +774,7 @@
 				{
 					type: "item"
 					item: { id: "vampirism:stake", count: 1 }
-					count: 2
+					count: 1
 					id: "37F8C84ECDB52385"
 				}
 				{
@@ -914,7 +914,7 @@
 				{
 					type: "item"
 					item: { id: "vampirism:tech_crossbow_ammo_package", count: 1 }
-					count: 2
+					count: 1
 					id: "2D06EF8767D589AC"
 				}
 				{

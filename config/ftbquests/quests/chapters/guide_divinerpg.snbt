@@ -660,8 +660,8 @@
 				{ type: "xp", xp: 175, id: "51EF2DB339605456" }
 				{
 					type: "item"
-					item: { id: "divinerpg:divine_stone", count: 1 }
-					count: 2
+					item: { id: "divinerpg:divine_shards", count: 1 }
+					count: 4
 					id: "1C4738F10702A137"
 				}
 				{
@@ -768,8 +768,8 @@
 				{ type: "xp", xp: 135, id: "6288008C5E7ADC62" }
 				{
 					type: "item"
-					item: { id: "divinerpg:snowflake", count: 1 }
-					count: 6
+					item: { id: "minecraft:snow_block", count: 1 }
+					count: 8
 					id: "1EB442571B7E57EE"
 				}
 				{

@@ -1049,7 +1049,7 @@
 			size: 1.4d
 			tasks: [ { type: "checkmark", id: "2E6AF74D9F5D35C8" } ]
 			rewards: [
-				{ type: "xp", xp: 1000, id: "3F4065B90B946F6D" }
+				{ type: "xp", xp: 600, id: "3F4065B90B946F6D" }
 				{
 					type: "item"
 					item: { id: "vyx:paragon_warrior", count: 1 }
@@ -2114,7 +2114,7 @@
 					id: "12994589D2D9BC03"
 				}
 			]
-			dependencies: [ "19DE74088F707059", "54B752A51634597F", "1C8C10F414160C5A" ]
+			dependencies: [ "19DE74088F707059", "1C8C10F414160C5A" ]
 		}
 		{
 			id: "2AAEB8CC884DF9B6"
@@ -2950,8 +2950,9 @@
 			size: 1.2d
 			tasks: [
 				{
-					type: "dimension"
-					dimension: "divinerpg:eden"
+					type: "item"
+					item: { id: "divinerpg:eden_gem", count: 1 }
+					count: 4
 					id: "1EE59E0771A2BF89"
 				}
 			]
@@ -4563,7 +4564,7 @@
 				}
 			]
 			hide_dependency_lines: true
-			dependencies: [ "41393645A215037D", "37A2B9382E46E971" ]
+			dependencies: [ "41393645A215037D" ]
 		}
 		{
 			id: "2D7D0A34F88B8494"
@@ -4595,7 +4596,7 @@
 					id: "5806CEC066D923B7"
 				}
 			]
-			dependencies: [ "568EB550C644460F", "6C7F96949146D415" ]
+			dependencies: [ "6C7F96949146D415" ]
 		}
 		{
 			id: "2542B257BA95A97E"

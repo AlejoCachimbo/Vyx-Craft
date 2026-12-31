@@ -82,7 +82,7 @@
 			size: 1.35d
 			tasks: [ { type: "checkmark", id: "39DFCDF762DB101F" } ]
 			rewards: [
-				{ type: "xp", xp: 40, id: "4E6C2406D14BB7F9" }
+				{ type: "xp", xp: 60, id: "4E6C2406D14BB7F9" }
 				{
 					type: "item"
 					item: { id: "vampirism:blood_bottle", count: 1 }
@@ -114,7 +114,7 @@
 				}
 				{
 					type: "item"
-					item: { id: "create_vampirism:bloody_mass", count: 1 }
+					item: { id: "hexerei:blood_bottle", count: 1 }
 					count: 2
 					id: "1FAE7057BA64F973"
 				}
@@ -126,7 +126,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 140, id: "26E30A0186DA961E" }
+				{ type: "xp", xp: 170, id: "26E30A0186DA961E" }
 				{
 					type: "item"
 					item: { id: "silentgear:crimson_repair_kit", count: 1 }
@@ -170,7 +170,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 150, id: "4E591754426C365A" }
+				{ type: "xp", xp: 180, id: "4E591754426C365A" }
 				{
 					type: "item"
 					item: { id: "simplyswords:runic_tablet", count: 1 }
@@ -214,7 +214,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 150, id: "192553CFEA1E016B" }
+				{ type: "xp", xp: 190, id: "192553CFEA1E016B" }
 				{
 					type: "item"
 					item: { id: "vampiresdelight:blood_syrup", count: 1 }
@@ -246,7 +246,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 260, id: "39D1DB5A9C3D3802" }
+				{ type: "xp", xp: 300, id: "39D1DB5A9C3D3802" }
 				{
 					type: "item"
 					item: { id: "silentgear:crimson_steel_ingot", count: 1 }

@@ -85,14 +85,14 @@
 				{ type: "xp", xp: 75, id: "7CED19C6D34319B3" }
 				{
 					type: "item"
-					item: { id: "aquamirae:abyssal_amethyst", count: 1 }
-					count: 2
+					item: { id: "aquamirae:fin", count: 1 }
+					count: 4
 					id: "476393F91E627987"
 				}
 				{
 					type: "item"
 					item: { id: "hexalia:ancient_seed", count: 1 }
-					count: 4
+					count: 2
 					id: "1F844D2DE24474D7"
 				}
 			]
@@ -249,21 +249,15 @@
 				{ type: "xp", xp: 360, id: "5143B722DF6C2713" }
 				{
 					type: "item"
-					item: { id: "cataclysm:tidal_claws", count: 1 }
-					count: 1
-					id: "70150F5B4AA8CB6D"
-				}
-				{
-					type: "item"
 					item: { id: "minecraft:golden_apple", count: 1 }
 					count: 3
-					id: "1222E2D5C7B6AE53"
+					id: "70150F5B4AA8CB6D"
 				}
 				{
 					type: "item"
 					item: { id: "minecraft:experience_bottle", count: 1 }
 					count: 16
-					id: "448712BA303B13F2"
+					id: "1222E2D5C7B6AE53"
 				}
 			]
 			dependencies: [ "433F71B0A13E303E", "4646448A42A29095", "305349A774F8C1CE" ]
@@ -287,21 +281,15 @@
 				{ type: "xp", xp: 450, id: "1FFF37896429023B" }
 				{
 					type: "item"
-					item: { id: "undergarden:forgotten_ingot", count: 1 }
-					count: 2
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 24
 					id: "1205532D140AE2DE"
 				}
 				{
 					type: "item"
-					item: { id: "hexalia:celestial_crystal", count: 1 }
+					item: { id: "aquamirae:abyssal_amethyst", count: 1 }
 					count: 2
 					id: "675808169F44C15A"
-				}
-				{
-					type: "item"
-					item: { id: "minecraft:experience_bottle", count: 1 }
-					count: 24
-					id: "3961E98D1C1919AA"
 				}
 			]
 			dependencies: [ "58474C561A12999D" ]

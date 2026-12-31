@@ -82,7 +82,7 @@
 			size: 1.35d
 			tasks: [ { type: "checkmark", id: "5F848E0AA9B25027" } ]
 			rewards: [
-				{ type: "xp", xp: 55, id: "3B42B91EDDAF444F" }
+				{ type: "xp", xp: 60, id: "3B42B91EDDAF444F" }
 				{
 					type: "item"
 					item: { id: "thaumaturge:salis_mundus", count: 1 }
@@ -126,7 +126,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 155, id: "3982D893EF0C41C0" }
+				{ type: "xp", xp: 160, id: "3982D893EF0C41C0" }
 				{
 					type: "item"
 					item: { id: "thaumaturge:salis_mundus", count: 1 }

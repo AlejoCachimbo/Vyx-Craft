@@ -108,7 +108,7 @@
 			tasks: [
 				{
 					type: "item"
-					item: { id: "ae2:interface", count: 1 }
+					item: { id: "arseng:me_source_jar", count: 1 }
 					count: 1
 					id: "28F095D8350411DD"
 				}
@@ -129,7 +129,7 @@
 				{ type: "xp", xp: 160, id: "1D0DDF8A1B3F6891" }
 				{
 					type: "item"
-					item: { id: "arseng:me_source_jar", count: 1 }
+					item: { id: "arseng:source_storage_cell_4k", count: 1 }
 					count: 1
 					id: "4B3523467EB8573B"
 				}
@@ -158,13 +158,13 @@
 				}
 				{
 					type: "item"
-					item: { id: "astralsorcery:resonating_gem", count: 1 }
+					item: { id: "ars_nouveau:spell_prism", count: 1 }
 					count: 1
 					id: "13516826E009938D"
 				}
 				{
 					type: "item"
-					item: { id: "eternal_starlight:aethersent_ingot", count: 1 }
+					item: { id: "astralsorcery:resonating_gem", count: 1 }
 					count: 1
 					id: "1432FA269C3BCA7B"
 				}
@@ -173,14 +173,14 @@
 				{ type: "xp", xp: 175, id: "792D8BBDADD2F22A" }
 				{
 					type: "item"
-					item: { id: "ars_nouveau:spell_prism", count: 1 }
-					count: 2
+					item: { id: "astralsorcery:aquamarine", count: 1 }
+					count: 8
 					id: "48BA3EC5893E87E4"
 				}
 				{
 					type: "item"
-					item: { id: "astralsorcery:aquamarine", count: 1 }
-					count: 8
+					item: { id: "ars_nouveau:source_gem", count: 1 }
+					count: 4
 					id: "681BBDE010C6FDD0"
 				}
 			]
@@ -208,7 +208,7 @@
 				}
 				{
 					type: "item"
-					item: { id: "computercraft:redstone_relay", count: 1 }
+					item: { id: "extendedae:wireless_hub", count: 1 }
 					count: 1
 					id: "1D92B3C0E853EE24"
 				}
@@ -223,8 +223,8 @@
 				}
 				{
 					type: "item"
-					item: { id: "computercraft:cable", count: 1 }
-					count: 16
+					item: { id: "ae2:fluix_smart_cable", count: 1 }
+					count: 8
 					id: "1F39CD6EFEA6CE2E"
 				}
 			]
@@ -246,7 +246,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 260, id: "3ECC52E0681CD98F" }
+				{ type: "xp", xp: 300, id: "3ECC52E0681CD98F" }
 				{
 					type: "item"
 					item: { id: "astralsorcery:starmetal_ingot", count: 1 }

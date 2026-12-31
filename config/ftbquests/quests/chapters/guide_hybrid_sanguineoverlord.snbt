@@ -82,7 +82,7 @@
 			size: 1.35d
 			tasks: [ { type: "checkmark", id: "3205252609260C89" } ]
 			rewards: [
-				{ type: "xp", xp: 40, id: "7CA1E6309904FF3D" }
+				{ type: "xp", xp: 60, id: "7CA1E6309904FF3D" }
 				{
 					type: "item"
 					item: { id: "vampirism:blood_bottle", count: 1 }
@@ -126,7 +126,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 140, id: "14CD9BD8C30A1D44" }
+				{ type: "xp", xp: 170, id: "14CD9BD8C30A1D44" }
 				{
 					type: "item"
 					item: { id: "evilcraft:condensed_blood", count: 1 }
@@ -170,7 +170,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 150, id: "216CF268097D6F58" }
+				{ type: "xp", xp: 180, id: "216CF268097D6F58" }
 				{
 					type: "item"
 					item: { id: "cataclysm:black_steel_ingot", count: 1 }
@@ -246,7 +246,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 260, id: "55C0D3E9AD25BAC8" }
+				{ type: "xp", xp: 300, id: "55C0D3E9AD25BAC8" }
 				{
 					type: "item"
 					item: { id: "neovitae:tabula_robur", count: 1 }

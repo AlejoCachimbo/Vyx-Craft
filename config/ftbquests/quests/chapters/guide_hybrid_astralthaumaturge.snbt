@@ -85,8 +85,8 @@
 				{ type: "xp", xp: 75, id: "6B7E2AEE1F771BD0" }
 				{
 					type: "item"
-					item: { id: "astralsorcery:starmetal_ingot", count: 1 }
-					count: 4
+					item: { id: "astralsorcery:stardust", count: 1 }
+					count: 8
 					id: "50BC65656FFFCF7E"
 				}
 				{
@@ -130,7 +130,7 @@
 				{
 					type: "item"
 					item: { id: "astralsorcery:resonating_gem", count: 1 }
-					count: 4
+					count: 2
 					id: "7924296429F1C578"
 				}
 				{
@@ -173,14 +173,14 @@
 				{ type: "xp", xp: 220, id: "193C7A66EDC986F7" }
 				{
 					type: "item"
-					item: { id: "waystones:warp_plate", count: 1 }
-					count: 2
+					item: { id: "waystones:warp_dust", count: 1 }
+					count: 8
 					id: "2953644A05010D38"
 				}
 				{
 					type: "item"
 					item: { id: "enderscape:nebulite", count: 1 }
-					count: 4
+					count: 2
 					id: "5FB1FBE7375CB668"
 				}
 			]
@@ -218,13 +218,13 @@
 				{
 					type: "item"
 					item: { id: "forbidden_arcanus:deorum_ingot", count: 1 }
-					count: 4
+					count: 2
 					id: "1BAABA421DEAE574"
 				}
 				{
 					type: "item"
-					item: { id: "deeperdarker:reinforced_echo_shard", count: 1 }
-					count: 2
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 12
 					id: "195E71428FA32D54"
 				}
 			]
@@ -239,9 +239,9 @@
 			size: 1.0d
 			tasks: [
 				{
-					type: "item"
-					item: { id: "darkdoppelganger:shadow_orb", count: 1 }
-					count: 1
+					type: "kill"
+					entity: "darkdoppelganger:dark_doppelganger"
+					value: 1
 					id: "1575258A14A1AA52"
 				}
 			]
@@ -249,21 +249,15 @@
 				{ type: "xp", xp: 330, id: "7F3A7139CF84EABF" }
 				{
 					type: "item"
-					item: { id: "vyx:keystone_celestial", count: 1 }
-					count: 1
-					id: "62372175CF2BC7FD"
-				}
-				{
-					type: "item"
 					item: { id: "minecraft:golden_apple", count: 1 }
 					count: 3
-					id: "5FF951EE7C619AA3"
+					id: "62372175CF2BC7FD"
 				}
 				{
 					type: "item"
 					item: { id: "minecraft:experience_bottle", count: 1 }
 					count: 16
-					id: "6B4E1D677B7ADC4D"
+					id: "5FF951EE7C619AA3"
 				}
 			]
 			dependencies: [ "2AFFE348F72E9314", "21129ED38E6FD658", "2728872EEDC45AE6" ]
@@ -287,21 +281,15 @@
 				{ type: "xp", xp: 450, id: "4F05EE05542A7ADD" }
 				{
 					type: "item"
-					item: { id: "vyx:keystone_thaumic", count: 1 }
-					count: 1
-					id: "65107A8B993A5240"
-				}
-				{
-					type: "item"
 					item: { id: "astralsorcery:resonating_gem", count: 1 }
 					count: 4
-					id: "13CBCEBCA739B321"
+					id: "65107A8B993A5240"
 				}
 				{
 					type: "item"
 					item: { id: "minecraft:experience_bottle", count: 1 }
 					count: 24
-					id: "436A1973355FEBBF"
+					id: "13CBCEBCA739B321"
 				}
 			]
 			dependencies: [ "33CFEA03FCE750BA" ]

@@ -11,6 +11,12 @@ ServerEvents.tags('item', event => {
     'eternal_starlight:haze_ice_redstone_ore', 'eternal_starlight:voidstone_redstone_ore',
   ])
   event.remove('c:ingots/steel', 'oritech:biosteel_ingot')
+  // Chip wood block counted as planks, so 8 blocks made a chest that crushed back to
+  // 63 wood chips (32 chips invested). It keeps its own block recipes, just not plank status.
+  event.remove('minecraft:planks', 'createdieselgenerators:chip_wood_block')
+  // Raw redstone block (4 redstone) sat in redstone_ores, so the oritech grinder turned
+  // it into 12 redstone. It is a storage block decor piece, not an ore.
+  event.remove('minecraft:redstone_ores', 'regions_unexplored:raw_redstone_block')
   event.add('vyx:baking_milk', ['#c:drinks/milk', '#c:buckets/milk'])
 
   // === Material unification tags for newly added mods (plastics, aluminum/aluminium, coal coke, space metals) ===

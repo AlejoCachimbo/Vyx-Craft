@@ -728,7 +728,7 @@
 				{
 					type: "item"
 					item: { id: "create:belt_connector", count: 1 }
-					count: 6
+					count: 4
 					id: "1CAC3E8D242DF711"
 				}
 				{
@@ -1142,13 +1142,13 @@
 				{
 					type: "item"
 					item: { id: "create:display_board", count: 1 }
-					count: 8
+					count: 4
 					id: "6FB71B71CAF2F2AA"
 				}
 				{
 					type: "item"
 					item: { id: "create:display_link", count: 1 }
-					count: 2
+					count: 1
 					id: "6671FA5231F5AAFA"
 				}
 			]
@@ -1326,7 +1326,7 @@
 				{
 					type: "item"
 					item: { id: "create:fluid_tank", count: 1 }
-					count: 6
+					count: 4
 					id: "2559B45680FCB63F"
 				}
 				{
@@ -1396,7 +1396,7 @@
 				{
 					type: "item"
 					item: { id: "create:track", count: 1 }
-					count: 32
+					count: 16
 					id: "5A84723302034AFA"
 				}
 				{
@@ -1472,7 +1472,7 @@
 				{
 					type: "item"
 					item: { id: "create:track_signal", count: 1 }
-					count: 4
+					count: 2
 					id: "6AA0307FFCAFF956"
 				}
 				{
@@ -1592,7 +1592,7 @@
 				{
 					type: "item"
 					item: { id: "create:white_sail", count: 1 }
-					count: 16
+					count: 8
 					id: "1D299F4023602785"
 				}
 				{

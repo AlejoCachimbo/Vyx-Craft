@@ -87,7 +87,6 @@ ServerEvents.tags('item', event => {
   ])
   event.add('vyx:tech_t2', [
     'create:sturdy_sheet',
-    'create:brass_casing',
     'powah:crystal_blazing',
     'powah:dielectric_casing',
     'ae2:calculation_processor',
@@ -104,8 +103,8 @@ ServerEvents.tags('item', event => {
     'aeronautics:levitite',
   ])
   event.add('vyx:tech_t3', [
+    // Not fluxite: one charged amethyst makes it, and this tag feeds the Tier 4 gates.
     'oritech:enderic_compound',
-    'oritech:fluxite',
     'oritech:adamant_ingot',
     'oritech:duratium_ingot',
     'oritech:machine_core_4',
@@ -301,8 +300,8 @@ ServerEvents.tags('item', event => {
     'domum_ornamentum:architectscutter',
   ])
   event.add('vyx:colony_t2', [
+    // Not warp_stone: the starter pack holds one, and this tag opens the Tier 3 dimension gates.
     'minecolonies:ancienttome',
-    'waystones:warp_stone',
     'immersive_aircraft:hull_reinforcement',
     'immersive_aircraft:enhanced_propeller',
     'immersive_machinery:copperfin',

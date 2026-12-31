@@ -7,13 +7,16 @@ from math import dist
 from pathlib import Path
 import json
 import os
+import pickle
 import re
 import runpy
 import sys
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 ROOT = Path(__file__).resolve().parents[1]
 ITEM_CATALOG_PATH = Path(os.environ.get("VYX_ITEM_CATALOG", "/home/alejo/.cache/vyx-testserver/item_catalog.json"))
 ENTITY_CATALOG_PATH = Path(os.environ.get("VYX_ENTITY_CATALOG", "/home/alejo/.cache/vyx-testserver/entity_catalog.json"))
+LIVE_DUMP_PATH = Path(os.environ.get("VYX_LIVE_DUMP", "/home/alejo/.cache/vyx-testserver/review/data/live.pkl"))
 
 
 def load_registered_vyx_items():
@@ -45,17 +48,157 @@ def load_registered_vyx_items():
     return items
 
 
-if ITEM_CATALOG_PATH.exists():
-    ITEM_CATALOG = set(json.loads(ITEM_CATALOG_PATH.read_text(encoding="utf-8"))) | load_registered_vyx_items()
-else:
-    ITEM_CATALOG = None
-    print(f"WARNING: Item catalog not found at {ITEM_CATALOG_PATH} — item ID checks are SKIPPED!", file=sys.stderr)
+def _require_catalog(path, label):
+    # Missing catalogs must fail loudly. Skipping id checks here is how impossible quests shipped.
+    if not path.exists():
+        sys.exit(f"ERROR: {label} catalog not found at {path}. "
+                 f"Point VYX_ITEM_CATALOG/VYX_ENTITY_CATALOG at the live dump or restore it; refusing to check blind.")
+    return set(json.loads(path.read_text(encoding="utf-8")))
 
-if ENTITY_CATALOG_PATH.exists():
-    ENTITY_CATALOG = set(json.loads(ENTITY_CATALOG_PATH.read_text(encoding="utf-8")))
-else:
-    ENTITY_CATALOG = None
-    print(f"WARNING: Entity catalog not found at {ENTITY_CATALOG_PATH} — entity ID checks are SKIPPED!", file=sys.stderr)
+
+ITEM_CATALOG = _require_catalog(ITEM_CATALOG_PATH, "Item") | load_registered_vyx_items()
+ENTITY_CATALOG = _require_catalog(ENTITY_CATALOG_PATH, "Entity")
+
+if not LIVE_DUMP_PATH.exists():
+    sys.exit(f"ERROR: Live pack dump not found at {LIVE_DUMP_PATH}. "
+             f"Point VYX_LIVE_DUMP at live.pkl; source, biome and dimension checks cannot run without it.")
+with LIVE_DUMP_PATH.open("rb") as _f:
+    _live = pickle.load(_f)
+
+
+def _result_id(value):
+    if isinstance(value, str):
+        return value
+    if isinstance(value, dict):
+        return value.get("id") or value.get("item")
+    return None
+
+
+MADE_ITEMS = set()
+
+
+def _collect_outputs(value):
+    # Custom recipe types name their outputs result, output, results, outputs or output_item.
+    if isinstance(value, dict):
+        for _k, _v in value.items():
+            if _k in ("result", "output", "output_item", "result_item", "product", "item_output"):
+                _oid = _result_id(_v)
+                if isinstance(_oid, str):
+                    MADE_ITEMS.add(_oid)
+            elif _k in ("results", "outputs") and isinstance(_v, list):
+                for _entry in _v:
+                    _oid = _result_id(_entry)
+                    if isinstance(_oid, str):
+                        MADE_ITEMS.add(_oid)
+                    _deep_item_ids(_entry)
+            _collect_outputs(_v)
+    elif isinstance(value, list):
+        for _entry in value:
+            _collect_outputs(_entry)
+
+
+def _deep_item_ids(value):
+    # Some outputs nest the item one level deeper (for example basePredicate in crusher results).
+    if isinstance(value, dict):
+        for _k, _v in value.items():
+            if _k == "item" and isinstance(_v, str):
+                MADE_ITEMS.add(_v)
+            _deep_item_ids(_v)
+    elif isinstance(value, list):
+        for _entry in value:
+            _deep_item_ids(_entry)
+
+
+for _rid, _raw in _live["rec"]:
+    _collect_outputs(_raw if isinstance(_raw, dict) else json.loads(_raw))
+LOOT_ITEMS = set(_live["loot"])
+# KubeJS loot modifiers add drops that jar loot tables do not show.
+for _js in (ROOT / "kubejs/server_scripts").glob("*.js"):
+    for _m in re.finditer(r"LootEntry\.of\('([a-z0-9_.-]+:[a-z0-9_./-]+)'\)", _js.read_text(encoding="utf-8")):
+        LOOT_ITEMS.add(_m.group(1))
+# Items whose only source is mod code, verified in the jars. Keep this list small and reasoned.
+CODE_DROP_SOURCES = {
+    "simplybows:echo_bow/echo_bow": "SimplyBowsChestLootRules adds the unique bows to chests in code",
+    "species:ichor_bottle": "IchorBlock and Mammutilation fill a glass bottle in code",
+    "werewolves:injection_un_werewolf": "ModPlayerEventHandler swaps an empty syringe used on a werewolf",
+    "bettertridents:trident_fragment": "BetterTridents adds it to Elder Guardian loot in code",
+    "waystones:bound_scroll": "BlankScrollItem turns into it when used on a waystone",
+    "iceandfire:lich_staff": "held by the Dread Lich, dropped at the equipment drop chance",
+    "undergarden:ancient_chestplate": "worn by the Forgotten, which sets its own drop chance",
+    "iceandfire:fire_dragon_heart": "dragon corpse harvest runs in mod code (loot table comment, FireDragonEntity)",
+    "yungscavebiomes:prickly_peach": "PricklyPeachCactusBlock drops peaches in code",
+    "hybrid_aquatic:black_pearl": "OysterBlock and GiantClamBlock yield pearls in code",
+    "hybrid_aquatic:pearl": "OysterBlock and GiantClamBlock yield pearls in code",
+    "farmersdelight:roast_chicken": "servings are taken from the feast block in code",
+    "evilcraft:broom": "assembled by the special combine_broom_part recipe in the EvilCraft jar",
+    "ars_nouveau:wilden_tribute": "Wilden Chimera tribute drop runs in mod code",
+    "silentgear:blueprint_package": "every player starts with one in the Sovereign Pack (vyx_starter_chest.js)",
+    "waystones:attuned_shard": "created by Waystones attunement code (AbstractAttunedShardItem)",
+    "iceandfire:hippogryph_egg": "tamed hippogryphs lay eggs in mod code",
+    "tombstone:ritual_flute": "created at soul-charged graves in mod code",
+    "tombstone:seeker_rod": "created at soul-charged graves in mod code",
+    "tombstone:lost_tablet": "fished up with the Rod of Misadventure loot code",
+    "tombstone:scroll_of_projectile_reflection": "inscribed at soul-charged graves in mod code",
+    "apotheosis:timeworn_fabric": "affix loot material granted by Apotheosis code loot",
+    "apotheosis:mysterious_scrap_metal": "affix loot material granted by Apotheosis code loot",
+    "apotheosis:luminous_crystal_shard": "affix loot material granted by Apotheosis code loot",
+    "apotheosis:arcane_sands": "affix loot material granted by Apotheosis code loot",
+    "apotheosis:gem": "cut from mined Apotheosis gems in code",
+    "l2hostility:hostility_orb": "dropped by hostility mobs in mod code",
+    "bountiful:bounty": "issued by the Bountiful bounty board in mod code",
+    "goety:brew": "brewed in the witch cauldron system in mod code",
+    "draconicevolution:dragon_heart": "dropped by dragons through the DE loot event handler in code",
+    "apotheosis:potion_charm": "result is implied by the apotheosis:potion_charm_crafting recipe type",
+    "aethersdelight:aechor_ice_cream": "scooped from the ice cream bucket block in code",
+    "deep_aether:medal_of_honor": "awarded by the Valkyrie Queen flawless-kill reward in code",
+    "thaumaturge:golem": "bound and recalled by the golem bell system in code",
+    "neovitae:base_spiritus_soul_raw": "produced by the Crystallarium in mod code",
+    "neovitae:prismatic_spiritus_gem": "produced by the Crystallarium in mod code",
+    "neovitae:raw_crystal_shard": "produced by the Crystallarium in mod code",
+}
+# Whole classes whose sources run in code by design, each verified in the mod jars or pack scripts.
+CODE_DROP_PATTERNS = [
+    (r"^(ae2|arseng|appmek):.+_p2p_tunnel$", "an ME P2P Tunnel changes type when you click it with a matching item"),
+    (r"^vyx:remembrance_", "dropped to Ascendant participants by vyx_ascendants.js"),
+    (r"^relics:", "Relics loot templates roll in mod code (LootTemplate classes)"),
+    (r"^reliquified_", "reliquified relic loot rolls in mod code"),
+    (r"^jewelry:unique_", "unique jewelry rolls from structure code loot"),
+    (r"^wildernature:", "guild commissions and bounties grant items in code (fur_cloak verified)"),
+    (r"_minion_(upgrade|charm|binding|equipment)", "faction minion items are created by Vampirism/Werewolves code"),
+    (r"^forbidden_arcanus:", "Hephaestus Forge rituals load from the mod datapack folder, outside the recipe manager (boss_catcher.json verified)"),
+    (r"^createbigcannons:.*(cannon_barrel|screw_breech|breech)$", "cannon parts come from Create Big Cannons block casting recipes"),
+    (r"^malum:(arcane|infernal|earthen|wicked)_spirit$", "spirits are harvested from mobs with a scythe in code"),
+    (r"^cbc_at:", "cannon parts come from Create Big Cannons block recipes (casting, drilling, layering)"),
+    (r"^moremekanismprocessing:(clump|dirty|shard)_", "ore processing products are registered by the mod in code"),
+    (r"^hostilenetworks:.*_prediction$", "predictions are produced by simulation chambers in code"),
+    (r"^ae2wtlib:wireless_universal_terminal$", "combined from two terminals by the ae2wtlib combine recipe in code"),
+    (r"^iceandfire:(fire|ice|lightning)_dragon_heart$", "dragon hearts drop through corpse harvest code (loot table comment)"),
+    (r"^simplyswords:(emberblade|frostfall|mjolnir|tempest|soulkeeper|soulrender|watcher_claymore|watching_warglaive|awakened_lichblade)$",
+     "unique weapons roll from the simplyswords lootable_uniques tag in code"),
+]
+LIVE_FLUIDS = set(_live["reg"].get("minecraft:fluid", []))
+
+
+def has_live_source(item_id):
+    if item_id in MADE_ITEMS or item_id in LOOT_ITEMS or item_id in CODE_DROP_SOURCES:
+        return True
+    if any(re.search(pat, item_id) for pat, _why in CODE_DROP_PATTERNS):
+        return True
+    # Filled buckets come from registered fluids in tanks, with no crafting recipe.
+    if item_id.endswith("_bucket"):
+        _ns, _path = item_id.split(":", 1)
+        _fluid = _path[: -len("_bucket")]
+        return any(f"{_ns}:{_cand}" in LIVE_FLUIDS for _cand in (_fluid, f"flowing_{_fluid}", f"{_fluid}_source"))
+    return False
+LIVE_BIOMES = set(_live["reg"].get("minecraft:worldgen/biome", []))
+BIOME_TAGS = _live["rtags"].get("minecraft:worldgen/biome", {})
+# Advancements used as quest tasks. Each was confirmed in its mod jar; add new ones here after checking.
+ADVANCEMENTS = {"eternal_starlight:challenge_gatekeeper"}
+LIVE_DIMENSIONS = set(_live["reg"].get("minecraft:dimension", []))
+BOSS_TROPHY_ITEMS = set()
+for _t in range(1, 6):
+    BOSS_TROPHY_ITEMS |= set(_live["tags"].get(f"vyx:boss_t{_t}", []))
+del _live
 
 g = runpy.run_path(str(Path(__file__).with_name("generate-quests.py")))
 from paths.registry import APEX_GROUPS, HYBRIDS, KEYSTONES, MAIN_BUFFS, MAIN_PATHS, SPECIAL
@@ -68,6 +211,7 @@ by_id = {q["id"]: q for q in quests}
 home = chapter["autofocus_id"]
 assert [q["id"] for q in quests if not q.get("dependencies")] == [home]
 group_id_set = {cg["id"] for cg in chapter_groups}
+source_failures = []
 
 for q in quests:
     key = "quest." + q["id"]
@@ -77,10 +221,23 @@ for q in quests:
     if ITEM_CATALOG is not None:
         assert q["icon"]["id"] in ITEM_CATALOG, f"Unknown quest icon {q['icon']['id']} in {lang[key + '.title']}"
     for t in q["tasks"]:
-        if t["type"] == "item" and ITEM_CATALOG is not None:
+        if t["type"] == "item":
             assert t["item"]["id"] in ITEM_CATALOG, f"Unknown task item {t['item']['id']} in {lang[key + '.title']}"
-        elif t["type"] == "kill" and ENTITY_CATALOG is not None:
+            assert not t["item"]["id"].endswith("_spawn_egg"), f"Spawn egg task item {t['item']['id']} in {lang[key + '.title']}"
+            if not has_live_source(t["item"]["id"]):
+                source_failures.append(f"{t['item']['id']} in {lang[key + '.title']}")
+        elif t["type"] == "kill":
             assert t["entity"] in ENTITY_CATALOG, f"Unknown kill entity {t['entity']} in {lang[key + '.title']}"
+        elif t["type"] == "biome":
+            biome_id = t["biome"]
+            if biome_id.startswith("#"):
+                assert BIOME_TAGS.get(biome_id[1:]), f"Biome task tag {biome_id} is empty or unknown in {lang[key + '.title']}"
+            else:
+                assert biome_id in LIVE_BIOMES, f"Unknown biome task {biome_id} in {lang[key + '.title']}"
+        elif t["type"] == "dimension":
+            assert t["dimension"] in LIVE_DIMENSIONS, f"Unknown dimension task {t['dimension']} in {lang[key + '.title']}"
+        elif t["type"] == "advancement":
+            assert t["advancement"] in ADVANCEMENTS, f"Unchecked advancement task {t['advancement']} in {lang[key + '.title']}"
     for r in q["rewards"]:
         if r["type"] == "item":
             assert 1 <= r["count"] <= 64
@@ -92,6 +249,11 @@ for q in quests:
     assert set(deps) <= by_id.keys()
     if "min_required_dependencies" in q:
         assert 0 < q["min_required_dependencies"] <= len(deps)
+
+assert not source_failures, (
+    f"{len(source_failures)} item tasks have no live source (no recipe, loot drop or verified code drop):\n"
+    + "\n".join(source_failures)
+)
 
 for i, c in enumerate(chapters):
     assert c["order_index"] == i and lang[f"chapter.{c['id']}.title"]
@@ -150,7 +312,7 @@ for c in guides:
             f"Invalid guide deps in {c['filename']} quest {q['id']}: {set(deps) - chap_ids}"
         )
         assert len(lang[f"quest.{q['id']}.quest_desc"]) >= 2
-        assert q["tasks"][0]["type"] in ("item", "checkmark", "kill", "dimension")
+        assert q["tasks"][0]["type"] in ("item", "checkmark", "kill", "dimension", "biome", "advancement")
 
 
 def reachable(skip=(), strict=False):
@@ -413,6 +575,119 @@ if ITEM_CATALOG is not None:
     for _, _, _, title, output, _, inputs, _ in g["PROJECTS"]:
         items = {i for i in inputs.split() if not i.startswith("#")} | {output}
         assert items <= ITEM_CATALOG, (title, items - ITEM_CATALOG)
+
+# =========================================================================
+# Reward tiers, duplicate text, tier order, and link targets
+# =========================================================================
+
+def reward_tier(item_id):
+    m = re.fullmatch(r"vyx:tier_([1-5])_catalyst", item_id)
+    if m:
+        return int(m.group(1))
+    if item_id.startswith("vyx:keystone_"):
+        return 4
+    if item_id.startswith(("vyx:crest_", "vyx:paragon_")):
+        return 5
+    if item_id.startswith("vyx:emblem_"):
+        return 3
+    if item_id in {"apotheosis:godforged_pearl", "draconicevolution:wyvern_core"}:
+        return 4
+    if item_id in {"draconicevolution:chaos_shard", "draconicevolution:awakened_core",
+                   "draconicevolution:chaotic_core", "draconicevolution:crafting_core",
+                   "draconicevolution:awakened_draconium_ingot", "draconicevolution:awakened_draconium_block",
+                   "mekanism:pellet_antimatter"}:
+        return 5
+    if item_id.startswith("draconicevolution:item_chaotic_") or "mekasuit" in item_id:
+        return 5
+    if item_id in BOSS_TROPHY_ITEMS:
+        return 3
+    return None
+
+
+quest_tiers = {}
+for _qk in ("t1_key", "t1_tf_dim", "t2_tf_climax", "t2_nether", "t2_aether", "t3_ug_cat", "t3_es_eye",
+            "t3_ug_dim", "t3_es_dim", "t4_heart", "t4_otherside", "t4_end", "t5_rocket_station",
+            "t5_moon", "t5_mars", "t5_draconic", "t5_chaos"):
+    quest_tiers[campaign(_qk)] = int(_qk[1])
+for _q in quests:
+    _m = re.search(r"• T([1-5]) •", lang[f"quest.{_q['id']}.quest_subtitle"])
+    if _m:
+        quest_tiers[_q["id"]] = int(_m.group(1))
+
+reward_violations = []
+for _c in chapters:
+    _slug = _c["filename"].removeprefix("guide_")
+    _is_main = _c["filename"].startswith("guide_main_")
+    _is_hybrid = _slug.startswith("hybrid_")
+    for _idx, _q in enumerate(_c["quests"]):
+        _title = lang[f"quest.{_q['id']}.title"]
+        _last = _idx == len(_c["quests"]) - 1
+        for _r in _q["rewards"]:
+            if _r["type"] != "item":
+                continue
+            _iid = _r["item"]["id"]
+            _rt = reward_tier(_iid)
+            if _rt is None:
+                continue
+            _qt = quest_tiers.get(_q["id"])
+            if _qt is not None and _rt > _qt:
+                reward_violations.append(f"{_iid} (tier {_rt}) rewards a tier {_qt} quest: {_title}")
+            elif _qt is None and _c in guides:
+                _xp = sum(r["xp"] for r in _q["rewards"] if r["type"] == "xp")
+                if _iid.startswith("vyx:tier_") or _iid.startswith("vyx:keystone_") or (_iid in BOSS_TROPHY_ITEMS and _iid.endswith("_trophy")):
+                    reward_violations.append(f"{_iid} must never be a plain guide reward: {_title}")
+                elif _iid.startswith(("vyx:emblem_", "vyx:paragon_")) and not _is_main:
+                    reward_violations.append(f"{_iid} belongs only on its own path page: {_title}")
+                elif _iid.startswith("vyx:crest_") and not (_is_hybrid and _last):
+                    reward_violations.append(f"{_iid} belongs only on its own Apex capstone: {_title}")
+                elif _rt >= 4 and not _last and not (_is_main and _iid.startswith(("vyx:emblem_", "vyx:paragon_"))):
+                    # Guide quests carry no tier field, so quest XP is the tier proxy:
+                    # endgame rewards belong only on high XP quests.
+                    if _xp < (250 if _rt == 5 else 150):
+                        reward_violations.append(f"{_iid} (tier {_rt}) rewards a low XP guide quest ({_xp} xp): {_title}")
+assert not reward_violations, (
+    f"{len(reward_violations)} rewards are worth more than their quest tier:\n"
+    + "\n".join(reward_violations[:60])
+    + (f"\n... +{len(reward_violations) - 60} more" if len(reward_violations) > 60 else "")
+)
+
+# Same titles across pages are intentional (a boss appears on the Hunt Board and its mod
+# page). Duplicates inside one page are copy-paste errors and fail here.
+_dup_text = []
+for _c in chapters:
+    _seen_titles = {}
+    _seen_paras = {}
+    for _q in _c["quests"]:
+        _t = lang[f"quest.{_q['id']}.title"].strip().lower()
+        if _t in _seen_titles:
+            _dup_text.append(f"duplicate title '{_t}' in {_c['filename']}")
+        _seen_titles[_t] = _q["id"]
+        for _para in lang[f"quest.{_q['id']}.quest_desc"]:
+            _seen_paras.setdefault(_para, []).append(_q["id"])
+    # A paragraph used three or more times on one page is a deliberate template footer.
+    # Exactly twice is a copy-paste error.
+    for _para, _owners in _seen_paras.items():
+        if len(set(_owners)) == 2:
+            _dup_text.append(f"duplicate desc paragraph in {_c['filename']}: {_para[:60]}...")
+assert not _dup_text, "Duplicate quest text:\n" + "\n".join(_dup_text[:60])
+
+for _tiers, _story_flag in ((g["STORY_TIERS"], True), (g["OPTIONAL_TIERS"], False)):
+    _prev_xp = 0
+    for _tier, _row in enumerate(_tiers, 1):
+        for _key in _row:
+            _qid = hunt_id(_key)
+            _sub = lang[f"quest.{_qid}.quest_subtitle"]
+            assert f"• T{_tier} •" in _sub, f"Hunt {_key} subtitle tier mismatch: {_sub}"
+            _xp = [r["xp"] for r in by_id[_qid]["rewards"] if r["type"] == "xp"][0]
+            assert _xp >= _prev_xp, f"Hunt {_key} xp {_xp} is below previous tier xp {_prev_xp}"
+        _prev_xp = max([r["xp"] for _key in _row for r in by_id[hunt_id(_key)]["rewards"] if r["type"] == "xp"])
+assert reachable() == set(by_id), "Quest unreachable even with minimum-dependency rules!"
+
+for _tree in g["ALL_TREES"]:
+    for _hop in _tree.get("links", []):
+        assert _hop["to"] in tree_by_slug or _hop["to"] in g["BRANCHES"], (
+            f"Broken link target '{_hop['to']}' on page {_tree['slug']}"
+        )
 
 for snbt_file in (g["BOOK"] / "lang/en_us.snbt", g["BOOK"] / "chapter_groups.snbt"):
     raw = snbt_file.read_text(encoding="utf-8")

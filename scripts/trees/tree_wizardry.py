@@ -57,10 +57,10 @@ TREES = [
                 "icon": "ars_nouveau:imbuement_chamber",
                 "shape": "square",
                 "xp": 45,
-                "reward": "ars_nouveau:source_gem*6 minecraft:gold_ingot*4",
+                "reward": "ars_nouveau:source_gem*1 minecraft:gold_ingot*4",
                 "desc": [
                     "Craft an Imbuement Chamber from six Archwood Planks and two gold ingots, then place it on open floor space. Right-click a lapis lazuli or amethyst shard into the chamber to press it into a Source Gem.",
-                    "Without nearby Source the chamber draws ambient magic slowly; placing a filled Source Jar within five blocks accelerates imbuement dramatically. Later you can ring the chamber with Arcane Pedestals to press elemental essences such as Fire, Water, Air, Earth, Manipulation, Conjuration, and Abjuration.",
+                    "Without nearby Source the chamber passively accumulates Source slowly; it draws from Source Jars placed 2 blocks away. Later you can ring the chamber with Arcane Pedestals to press elemental essences such as Fire, Water, Air, Earth, Manipulation, Conjuration, and Abjuration.",
                     "In Vyx-Craft, Source Gems also cross into sibling wizardry mods: combine one Source Gem with a Thaumaturge Essentia Crystal for four Iron's Arcane Essence, or pair a Void Blossom Void Thorn with a Source Gem and amethyst for four Source Gem Blocks.",
                 ],
             },
@@ -95,7 +95,7 @@ TREES = [
                 "reward": "ars_nouveau:source_gem*8 minecraft:bone_meal*16",
                 "desc": [
                     "Craft an Agronomic Sourcelink from two Source Gems, two gold ingots, and wheat, and place it beside farmland, Sourceberry Bushes, or Magebloom crops with a Source Jar nearby. Every crop growth tick sends free Source straight into the jar.",
-                    "For fast burst generation, build a Volcanic Sourcelink and feed it Blazing Archwood Logs or coal via hoppers or Starbuncles. Blazing Archwood burns for bonus Source and slowly converts surrounding stone into magma and Lava Lilies.",
+                    "For fast burst generation, build a Volcanic Sourcelink and feed it Blazing Archwood Logs or coal via hoppers or Starbuncles. Blazing Archwood burns for bonus Source and slowly converts surrounding stone into magma and then lava.",
                     "Place both links near a central bank of Source Jars so your workshop never runs dry during heavy apparatus crafts or turret firing.",
                 ],
             },
@@ -131,7 +131,7 @@ TREES = [
                 "xp": 95,
                 "reward": "ars_nouveau:arcane_pedestal*4 ars_nouveau:source_gem_block*2",
                 "desc": [
-                    "Craft Sourcestone around Source Gems, then forge an Arcane Core, an Enchanting Apparatus, and at least eight Arcane Pedestals. Place the Arcane Core on the floor, set the Enchanting Apparatus directly on top of it, and ring the core with pedestals within three blocks.",
+                    "Craft Sourcestone around a Source Gem, then forge an Arcane Core, an Enchanting Apparatus, and at least four Arcane Pedestals. Place the Arcane Core on the floor, set the Enchanting Apparatus directly on top of it, and ring the core with pedestals within three blocks.",
                     "Place a filled Source Jar nearby whenever a recipe consumes Source, load the side ingredients onto the pedestals, and right-click the central reagent into the apparatus to begin infusion.",
                     "This multiblock unlocks Magebloom seeds, enchanted books, familiar charms, Enchanter's gear, Spell Turrets, and upgraded spell rings—branch downward now for Familiars and Robes or upward for Turrets.",
                 ],
@@ -147,7 +147,7 @@ TREES = [
                 "icon": "ars_nouveau:magebloom_fiber",
                 "shape": "circle",
                 "xp": 100,
-                "reward": "ars_nouveau:magebloom_fiber*8 ars_nouveau:manipulation_essence*2",
+                "reward": "ars_nouveau:magebloom_fiber*4 ars_nouveau:manipulation_essence*2",
                 "desc": [
                     "Infuse wheat seeds surrounded by four Source Gems on your Enchanting Apparatus to create Magebloom Seeds. Plant them beside an Agronomic Sourcelink because Magebloom grows fast and generates extra Source per stage.",
                     "Craft harvested Magebloom blossoms into Magebloom Fiber, the base cloth for Sorcerer, Arcanist, and Battlemage robes as well as Blank Threads. Keep an Imbuement Chamber with pedestals nearby to press elemental essences whenever recipes call for them.",
@@ -186,7 +186,7 @@ TREES = [
                 "reward": "ars_nouveau:source_jar*2 ars_nouveau:source_gem_block*2",
                 "desc": [
                     "Craft a Dominion Wand and your first Source Relay to move Source cleanly from remote farms into your crafting hall. Right-click a Source Jar with the wand, then right-click the Relay to pull; reverse the order to push into a destination jar.",
-                    "Upgrade a standard Relay with ender pearls on the Enchanting Apparatus to create a Source Relay: Warper. Warpers beam Source instantaneously across arbitrarily long distances within the same dimension (with a tiny distance loss beyond 30 blocks).",
+                    "Upgrade a standard Relay with four ender pearls and four popped chorus fruit on the Enchanting Apparatus to create a Source Relay: Warper. Warpers beam Source instantaneously across arbitrarily long distances within the same dimension (with a tiny distance loss beyond 30 blocks).",
                     "Branch upward from here to build Splitters, Depositors, Collectors, Create rotational bridges, and AE2 digital Source storage.",
                 ],
             },
@@ -244,7 +244,7 @@ TREES = [
                 "reward": "minecraft:blaze_powder*6 minecraft:nether_wart*8",
                 "desc": [
                     "Craft an Alchemical Sourcelink from Source Gems, gold, and a brewing stand, then set it next to a Potion Jar and a Source Jar. It drains stored potion charges automatically and converts complex, multi-effect brews into massive Source yields.",
-                    "Multi-effect potions blended inside a Potion Melder pay out exponentially more Source per charge than plain single-effect potions.",
+                    "Multi-effect potions blended inside a Potion Melder pay out more Source per charge than plain single-effect potions, with multipliers for each effect a potion contains.",
                     "Climb one row higher to build Potion Jars, Melders, Flasks, and Diffusers for both Source fuel and combat buffs.",
                 ],
             },
@@ -294,9 +294,9 @@ TREES = [
                 "xp": 100,
                 "reward": "ars_nouveau:spell_parchment*4 minecraft:redstone*16",
                 "desc": [
-                    "Infuse a dispenser with gold blocks, Create Electron Tubes (instead of redstone blocks), and Source Gems on the Enchanting Apparatus to create a Basic Spell Turret — press R in EMI for the exact recipe. Inscribe any spell onto a Spell Parchment at your Scribe's Table and right-click it onto the turret.",
+                    "Craft a Basic Spell Turret in a crafting grid from four Source Gems, four gold ingots, and one Create Electron Tube. Inscribe any spell onto a Spell Parchment at your Scribe's Table and right-click it onto the turret.",
                     "Whenever the turret receives a redstone pulse and has a filled Source Jar nearby, it fires the inscribed spell from its front face—perfect for automated tree felling, cobble breaking, crop harvesting, or perimeter defense.",
-                    "Note that Basic Spell Turrets require Projectile or Touch spells; place an Enhanced or Rotating turret next when you need aimed angles or built-in timers.",
+                    "Note that Basic Spell Turrets accept Touch and Projectile spells. Add a Rotating turret to aim them or a Timer turret to fire on a schedule.",
                 ],
             },
             {
@@ -312,7 +312,7 @@ TREES = [
                 "xp": 130,
                 "reward": "ars_nouveau:spell_parchment*4 ars_nouveau:source_gem_block*2",
                 "desc": [
-                    "Upgrade a Basic Spell Turret into a Rotating Spell Turret to aim its barrel at any precise horizontal or vertical angle using a Dominion Wand (sneak-click to rotate toward your position).",
+                    "Convert a Basic Spell Turret into a Rotating Spell Turret in a crafting grid to aim it at any angle with a Dominion Wand.",
                     "Craft a Timer Spell Turret when you want periodic casting—such as firing Touch + Grow or Projectile + Harvest every few seconds—without building bulky redstone clocks around your farm.",
                     "Combine a Timer Spell Turret with a Vacuum Hopper or Starbuncle collector to automate wood, crop, or crystal harvesting cleanly.",
                 ],
@@ -328,9 +328,9 @@ TREES = [
                 "icon": "ars_nouveau:spell_prism",
                 "shape": "diamond",
                 "xp": 145,
-                "reward": "ars_nouveau:spell_prism*4 ars_nouveau:void_prism*2",
+                "reward": "ars_nouveau:spell_prism*1 ars_nouveau:void_prism*2",
                 "desc": [
-                    "Craft Spell Prisms from Sourcestone and quartz to bounce any incoming Projectile spell out along the prism's facing direction. Rotate prisms with a Dominion Wand or wrench to steer a single turret beam across multiple rows of crops or quarry shafts.",
+                    "Craft Spell Prisms from four gold ingots, a quartz block, and four Archwood Planks to bounce any incoming Projectile spell out along the prism's facing direction. Rotate prisms with a Dominion Wand or wrench to steer a single turret beam across multiple rows of crops or quarry shafts.",
                     "Pair prisms with a Spell Sensor to emit a redstone signal whenever a spell resolves nearby, letting you chain multiple turrets, doors, or Create clutches in exact sequence.",
                     "Attach a Spell Turret aiming through a line of Spell Prisms to sweep an entire greenhouse with one Grow or Harvest cast.",
                 ],
@@ -346,7 +346,7 @@ TREES = [
                 "icon": "ars_nouveau:relay_splitter",
                 "shape": "gear",
                 "xp": 175,
-                "reward": "ars_nouveau:relay_splitter*2 ars_nouveau:source_jar*2",
+                "reward": "ars_nouveau:relay_splitter*1 ars_nouveau:source_jar*2",
                 "desc": [
                     "Upgrade standard Source Relays on the Enchanting Apparatus into three specialized routing blocks: the Splitter divides incoming Source evenly across multiple destinations, the Depositor automatically refills every nearby jar without individual links, and the Collector automatically drains nearby jars into your main trunk.",
                     "Place a Collector in your sourcelink farm, link it through a Warper to a Depositor in your crafting wing, and every apparatus, turret, and brazier stays permanently topped off.",
@@ -365,8 +365,8 @@ TREES = [
                 "xp": 185,
                 "reward": "create:shaft*8 create:cogwheel*6",
                 "desc": [
-                    "Craft the Ars Creo Starbuncle Wheel to bridge Ars Nouveau with Create kinetics! Place a Starbuncle inside the wheel and it sprints endlessly to generate clean, compact rotational Stress Units (SU) for early presses, mixers, and fans.",
-                    "Feed the running Starbuncle a golden carrot or place a Sourceberry Bush nearby to boost its output speed and torque even further.",
+                    "Craft the Ars Creo Starbuncle Wheel from a Starbuncle Charm and a Create Water Wheel to bridge Ars Nouveau with Create kinetics! Place a Starbuncle inside the wheel and it sprints endlessly to generate clean, compact rotational Stress Units (SU) for early presses, mixers, and fans.",
+                    "Place a Gold Block in front of the wheel to increase its RPM.",
                     "Because Starbuncle Wheels take up barely a single block and never need water streams or boilers, they are ideal for powering remote workshop contraptions alongside Source Relays.",
                 ],
             },
@@ -385,7 +385,7 @@ TREES = [
                 "desc": [
                     "Craft an Ars Energistique Source Acceptor to inject Ars Nouveau Source straight into your Applied Energistics 2 ME Network as storable digital fluid.",
                     "In Vyx-Craft, the Source Acceptor is realm-gated to Eternal Starlight: surround a Source Gem Block with four Thermal Springstones, two Tier 2 Tech components, and two Tier 2 Wizardry items—or use the Techno-Arcanist synergy with a Fluix Pearl to stamp two Acceptors at once.",
-                    "Attach the Source Acceptor (or its compact Cable Source Acceptor variant) to your ME network and step up one row to craft ME Source Jars and digital Source Storage Cells.",
+                    "Attach the Source Acceptor (or the ME Source Converter) to your ME network and step up one row to craft ME Source Jars and digital Source Storage Cells.",
                 ],
             },
 
@@ -404,7 +404,7 @@ TREES = [
                 "xp": 75,
                 "reward": "minecraft:glass_bottle*16 minecraft:redstone*8",
                 "desc": [
-                    "Craft a Potion Jar by placing a glass bottle inside an Imbuement Chamber or combining a Source Jar with brewing materials (check EMI). Right-click any vanilla or modded potion bottle onto the jar to pour it in—each jar holds up to 100 charges.",
+                    "Craft a Potion Jar shapelessly from a Source Jar and an Abjuration Essence. Right-click any vanilla or modded potion bottle onto the jar to pour it in—each jar holds up to 100 charges.",
                     "Use a Dominion Wand to lock a jar to its current potion type so accidental clicks never contaminate your reserve. Wixie cauldrons automatically pull ingredients and output brewed charges straight into nearby Potion Jars.",
                     "Set a filled Potion Jar next to an Alchemical Sourcelink for passive Source, or link two jars into a Potion Melder to fuse buffs together.",
                 ],
@@ -457,7 +457,7 @@ TREES = [
                 "xp": 165,
                 "reward": "ars_nouveau:lingering_flask_cannon minecraft:gunpowder*12",
                 "desc": [
-                    "Place a Potion Diffuser on top of a filled Potion Jar to broadcast that potion's effect to every player or mob inside a wide radius around your arena or crafting room—ideal for permanent Haste, Speed, or Regeneration at home.",
+                    "Bind a filled Potion Jar to a Potion Diffuser with a Dominion Wand to broadcast that potion's effect to nearby entities. The diffuser consumes one dose about every 10 minutes and reapplies the effect every few seconds, ideal for long-lasting Haste, Speed, or Regeneration at home.",
                     "For offensive alchemy, craft a Splash Flask Cannon (or the rewarded Lingering Flask Cannon) and load it with a filled Potion Flask. Firing the cannon launches splash or lingering clouds using flask charges without consuming glass bottles.",
                     "Pair a Lingering Flask Cannon loaded with Harming + Wither or Slowness with your Spell Book to control crowded dungeon rooms.",
                 ],
@@ -473,10 +473,10 @@ TREES = [
                 "icon": "ars_nouveau:stable_warp_scroll",
                 "shape": "diamond",
                 "xp": 180,
-                "reward": "ars_nouveau:sourcestone*24 ars_nouveau:warp_scroll*4",
+                "reward": "ars_nouveau:sourcestone*24 ars_nouveau:warp_scroll*1",
                 "desc": [
-                    "Craft Blank Parchment into a Warp Scroll and shift-right-click anywhere to bind your exact coordinates and dimension. Hold right-click to teleport back, or upgrade it into a Stabilized Warp Scroll for reusable personal recall.",
-                    "To open a permanent walkthrough Warp Portal, build a Nether-portal-sized frame out of Sourcestone with a filled Source Jar beside it, then toss a bound Warp Scroll into the frame.",
+                    "Craft a Warp Scroll from Blank Parchment, four Lapis Lazuli, and four Source Gems, then shift-right-click anywhere to bind your exact coordinates and dimension. Hold right-click to teleport back, or craft a Stabilized Warp Scroll on the Enchanting Apparatus for reusable personal recall.",
+                    "To open a permanent walkthrough Warp Portal, build a rectangular Sourcestone frame (from 1x1 up to 21x21) with a filled Source Jar nearby, then toss a bound Warp Scroll into the frame.",
                     "Warp Portals teleport players, Starbuncles, mobs, and even Spell Projectiles cleanly between your main sanctuary, farms, and boss staging areas.",
                 ],
             },
@@ -534,7 +534,7 @@ TREES = [
                 "reward": "ars_nouveau:amulet_of_mana_regen ars_nouveau:dull_trinket*2",
                 "desc": [
                     "Forge a Ring of Potential and Dull Trinkets, then upgrade them into a Ring of Lesser Discount and an Amulet of Mana Boost. Equip them in your Accessories ring and necklace slots to stack extra maximum mana, faster regeneration, and lower spell costs.",
-                    "Two Rings of Discount stack together—upgrade them into Rings of Greater Discount on the Enchanting Apparatus once you have diamonds and blaze rods to spam high-cost Tier 2 and Tier 3 combos comfortably.",
+                    "Two Rings of Discount stack together. Upgrade one into a Ring of Greater Discount on the Enchanting Apparatus with a Spellsteel Keystone, diamonds, blaze rods, and Source Gems to spam high-cost Tier 2 and Tier 3 combos comfortably.",
                     "Swap between the Amulet of Mana Boost (larger bursts) and the rewarded Amulet of Mana Regen (sustained combat casting) to fit your build.",
                 ],
             },
@@ -550,7 +550,7 @@ TREES = [
                 "xp": 95,
                 "reward": "ars_nouveau:glyph_accelerate ars_nouveau:source_gem*6",
                 "desc": [
-                    "Craft a Casting Wand on the Enchanting Apparatus and inscribe any spell starting directly with an Effect at your Scribe's Table. The wand automatically prepends Projectile + Accelerate for free, giving you faster shots at lower mana cost.",
+                    "Craft a Casting Wand on the Enchanting Apparatus and inscribe any spell starting directly with an Effect at your Scribe's Table. The wand always starts with Projectile + Accelerate, so inscribe just Break and it casts Projectile + Accelerate + Break.",
                     "Because a Casting Wand casts with a single right-click without switching your spell book's active slot, it is perfect for a dedicated ranged attack, Blink teleport, or Torch/Light launcher.",
                     "You can enchant Ars casting tools in Vyx-Craft alongside normal gear—check EMI and the enchanting table for Mana Boost and Mana Regen books.",
                 ],
@@ -568,7 +568,7 @@ TREES = [
                 "xp": 135,
                 "reward": "ars_nouveau:glyph_harm ars_nouveau:glyph_heal",
                 "desc": [
-                    "Infuse a diamond sword on the Enchanting Apparatus to create the Enchanter's Sword, then inscribe a Touch-less spell onto it at the Scribe's Table. Every melee hit automatically appends Touch and adds a free Amplify to the last effect!",
+                    "Infuse a diamond sword on the Enchanting Apparatus to create the Enchanter's Sword, then inscribe a Touch-less spell onto it at the Scribe's Table. Every melee hit applies a Touch spell before damaging the target, and spells cast this way gain Spell Damage.",
                     "Pair it with an Enchanter's Shield in your offhand: blocking damage restores mana, grants brief spell damage and regen buffs, and automatically repairs the shield using your mana instead of durability.",
                     "This sword-and-shield pairing is a cornerstone of the Arcane Spellblade playstyle, letting you trigger Harm, Ignite, Snare, or Wither on every swing.",
                 ],
@@ -604,8 +604,8 @@ TREES = [
                 "xp": 210,
                 "reward": "ars_nouveau:split_arrow*16 ars_nouveau:source_gem_block*2",
                 "desc": [
-                    "Forge an Enchanter's Gauntlet to cast Touch or Projectile spells with built-in bonus spell power and swift offhand ergonomics, leaving your main hand free for a melee weapon or staff.",
-                    "Craft a Spell Crossbow for heavy pre-loaded burst shots that fire spell-infused bolts instantly the moment a boss teleports into view, pairing cleanly with the rewarded Split Arrows.",
+                    "Forge an Enchanter's Gauntlet to cast a single inscribed Touch spell at a discount. It can also break blocks up to diamond hardness, leaving your main hand free for a melee weapon or staff.",
+                    "Craft a Spell Crossbow to fire spell-infused bolts. Its mana cost is deducted when you load it, and the rewarded Split Arrows can empower the inscribed spell.",
                     "Pair your Enchanter's arsenal with a Ring of Discount or Mana Regen gear to keep mana costs low during prolonged skirmishes.",
                 ],
             },
@@ -626,15 +626,15 @@ TREES = [
                 "xp": 110,
                 "reward": "ars_nouveau:magebloom_fiber*8 ars_nouveau:blank_thread*2",
                 "desc": [
-                    "Craft the full Sorcerer armor set (Hood, Robes, Leggings, and Boots) from Magebloom Fiber and gold. Wearing all four pieces dramatically boosts your max mana, mana regeneration, and opens your first tier of Thread slots.",
-                    "Every Ars Nouveau armor piece automatically repairs itself over time by sipping tiny amounts of your personal mana, so your robes practically never break in combat.",
+                    "Craft the full Sorcerer armor set (Hood, Robes, Leggings, and Boots) on the Enchanting Apparatus from four Magebloom Fiber plus the matching golden armor piece. Wearing all four pieces boosts your max mana and mana regeneration, and opens Thread slots.",
+                    "Slot a Thread of Repairing to repair magical armor and Enchanter items with mana over time.",
                     "Sorcerer gear prioritizes pure casting economy; upgrade it into Arcanist and Battlemage tiers as you climb toward Nether and End boss arenas.",
                 ],
             },
             {
                 "id": "arcanist_robes",
                 "title": "Arcanist Robes (Apprentice Tier)",
-                "subtitle": "Reinforce your vestments with Blaze Fiber for balanced defense",
+                "subtitle": "Reinforce your vestments with iron-backed Magebloom cloth",
                 "x": 15.0,
                 "y": 5.0,
                 "deps": ["sorcerer_robes"],
@@ -644,9 +644,9 @@ TREES = [
                 "xp": 155,
                 "reward": "ars_nouveau:magebloom_fiber*8 ars_nouveau:blank_thread*2",
                 "desc": [
-                    "Combine Magebloom Fiber with Blaze Powder to craft Blaze Fiber, then weave the Arcanist set (Hood, Robes, Leggings, and Boots) for stronger armor rating alongside higher mana reserves.",
+                    "Craft each Arcanist piece (Hood, Robes, Leggings, and Boots) on the Enchanting Apparatus from four Magebloom Fiber plus the matching iron armor piece. The set gives a stronger armor rating and more mana regen than Sorcerer gear.",
                     "Arcanist robes strike the ideal mid-game balance between spellcasting throughput and physical survivability in the Twilight Forest, Undergarden, and Aether.",
-                    "Set up an Alteration Table next to upgrade any robe set from Tier 1 up to Tier 3 and socket custom Threads.",
+                    "Set up an Alteration Table next to socket custom Threads into your armor.",
                 ],
             },
             {
@@ -661,11 +661,11 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.2,
                 "xp": 175,
-                "reward": "ars_nouveau:blank_thread*4 ars_nouveau:magebloom_fiber*4",
+                "reward": "ars_nouveau:blank_thread*1 ars_nouveau:magebloom_fiber*4",
                 "desc": [
-                    "Craft an Alteration Table to customize and upgrade every piece of Ars Nouveau armor. Right-click a robe piece onto the table, then add Blaze Fiber (Tier 2) and End Fiber (Tier 3) to expand its Thread slots and raise their maximum socket level.",
-                    "Craft Blank Threads on the Enchanting Apparatus from Magebloom Fiber and gold nuggets, then infuse them with specific reagents to create specialized passive perks.",
-                    "Higher-tier sockets amplify the strength of slotted Threads—a Thread of Magic Capacity or Spell Power in a Tier 3 slot provides triple the bonus of a Tier 1 slot!",
+                    "Craft an Alteration Table to customize every piece of Ars Nouveau armor. Place a robe piece on the table stand, then use Threads on the table tablet to add or remove them. Removing the armor applies the slotted Threads.",
+                    "Craft Blank Threads in a crafting grid from six Magebloom Fiber and three gold nuggets, then infuse them with specific reagents to create specialized passive perks.",
+                    "Larger Thread slots increase the power of slotted Threads, and some Threads require a slot of a minimum level.",
                 ],
             },
             {
@@ -682,15 +682,15 @@ TREES = [
                 "xp": 230,
                 "reward": "ars_nouveau:magebloom_fiber*8 minecraft:netherite_scrap*2",
                 "desc": [
-                    "Craft the Battlemage set (Hood, Robes, Leggings, and Boots) using End Fiber and heavy armor components for diamond-and-netherite-class defense that still scales your mana pool and mana regen.",
-                    "Upgrade every piece to Tier 3 on your Alteration Table so all four pieces hold Level 3 Thread slots while retaining mana-powered self-repair.",
+                    "Craft the Battlemage set (Hood, Robes, Leggings, and Boots) on the Enchanting Apparatus from four Magebloom Fiber plus the matching diamond armor piece, for diamond-class defense that still scales your mana pool and mana regen.",
+                    "Battlemage armor gives the most defense of the three robe tiers, but its Thread slots are weaker than Sorcerer slots. Slot a Thread of Repairing if you want mana-powered repairs.",
                     "You can also apply Apotheosis reforging and gem sockets directly onto Battlemage armor for true endgame wizard durability.",
                 ],
             },
             {
                 "id": "mana_power_threads",
                 "title": "Threads of Capacity & Spell Power",
-                "subtitle": "Socket raw casting firepower into your Tier 3 robe slots",
+                "subtitle": "Socket raw casting firepower into your robe slots",
                 "x": 22.5,
                 "y": 5.0,
                 "deps": ["battlemage_robes"],
@@ -702,7 +702,7 @@ TREES = [
                 "desc": [
                     "Infuse Blank Threads on the Enchanting Apparatus into a Thread of Magic Capacity (raises maximum mana by a percentage per slot tier) and a Thread of Spell Power (directly increases spell damage and healing).",
                     "Insert these threads into the highest-level slots of your Alteration Table armor pieces to maximize their tier scaling.",
-                    "Slot the rewarded Thread of Warding alongside them for free automatic Mana Shield absorption hearts that regenerate out of combat.",
+                    "Slot the rewarded Thread of Warding alongside them to reduce magic damage taken by a flat amount per level.",
                 ],
             },
             {
@@ -719,9 +719,9 @@ TREES = [
                 "xp": 310,
                 "reward": "ars_nouveau:thread_gliding ars_nouveau:thread_high_step",
                 "desc": [
-                    "Craft a Thread of Repairing to mend ALL tools and weapons in your inventory using spare mana, a Thread of the Undying for a built-in regenerating Totem effect, and a Thread of Feather for safe fall landings.",
+                    "Craft a Thread of Repairing to repair any magical armor or Enchanter item with mana over time, a Thread of the Undying that nullifies death once per sleep in a tier 3 slot, and a Thread of Feather that reduces fall damage by a percentage.",
                     "Because Threads can be swapped freely at an Alteration Table without destroying them, you can keep a combat kit (Spell Power, Undying, Warding) and an exploration kit (Gliding, High Step, Depths) ready at all times.",
-                    "Test the rewarded Threads of Gliding and High Step on your boots and chestplate to glide effortlessly across Aether islands and cavernous depths.",
+                    "Test the rewarded Thread of Gliding (it needs a slot of level 3 or higher) and Thread of High Step on your boots and chestplate to glide and step up easily across Aether islands and cavernous depths.",
                 ],
             },
 
@@ -773,7 +773,7 @@ TREES = [
                 "icon": "ars_nouveau:drygmy_charm",
                 "shape": "rsquare",
                 "xp": 155,
-                "reward": "ars_nouveau:mob_jar*4 ars_nouveau:drygmy_shard*2",
+                "reward": "ars_nouveau:mob_jar*1 ars_nouveau:drygmy_shard*2",
                 "desc": [
                     "Drop Wilden Horns near wild Drygmys to earn Drygmy Shards and craft a Drygmy Charm. Right-click Mossy Cobblestone with the charm to raise a Drygmy Henge, then place a chest and a Source Jar nearby.",
                     "Use a Ritual of Containment beside empty Containment Jars (Mob Jars) to safely bottle hostile mobs, rare wildlife, or dungeon creatures and set those jars around the henge. Just like Whirlisprigs, unique mob varieties multiply Drygmy happiness and loot volume.",
@@ -794,7 +794,7 @@ TREES = [
                 "desc": [
                     "Cast Dispel on a vanilla Witch below half health to transform her into Wixie Shards, then infuse a Wixie Charm on the Enchanting Apparatus. Right-click a vanilla Cauldron with the charm to summon a Wixie Workshop.",
                     "Right-click any crafted item onto the Wixie Cauldron to bind its recipe—whenever ingredients sit in nearby chests and Source is available, the Wixie crafts the output automatically! You can also bind potion recipes to fill nearby Potion Jars.",
-                    "Wear the rewarded Wixie Hat for bonus potion duration and extra alchemy synergy whenever you brew elixirs.",
+                    "Give the Wixie Hat to a Starbuncle so it can transport potions between Potion Jars for you.",
                 ],
             },
             {
@@ -828,7 +828,7 @@ TREES = [
                 "xp": 240,
                 "reward": "ars_nouveau:repository*4 ars_nouveau:enchanters_eye",
                 "desc": [
-                    "Craft a Bookwyrm Charm and a Storage Lectern, then link nearby chests, barrels, or Ars Repositories to the lectern using your Dominion Wand. Each bound Bookwyrm expands how many inventories the lectern manages.",
+                    "Obtain a Bookwyrm Charm from a Ritual of Awakening augmented with a Book and Quills, craft a Storage Lectern, then link nearby chests, barrels, or Ars Repositories to the lectern using your Dominion Wand. Each Bookwyrm Charm used on the lectern increases how many inventories it manages.",
                     "Open the Storage Lectern for a searchable, sortable crafting terminal across every linked container—complete with EMI recipe autofill—before you even build a full AE2 system, or attach an AE2 Storage Bus to bridge both worlds.",
                     "Use the rewarded Repositories for sleek high-capacity chests that display stored contents cleanly around your wizard tower.",
                 ],
@@ -856,11 +856,11 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.4,
                 "xp": 20,
-                "reward": "irons_spellbooks:arcane_essence*6 minecraft:paper*12",
+                "reward": "irons_spellbooks:arcane_essence*4 minecraft:paper*12",
                 "desc": [
                     "Collect Arcane Essence by defeating wandering spellcasters (Necromancers, Pyromancers, Cryomancers, Evokers), looting wizard towers and catacombs, or salvaging spare scrolls at an Alchemist Cauldron.",
                     "Vyx-Craft synergy: you never have to rely purely on structure RNG—combine one Ars Nouveau Source Gem with one Thaumaturge Essentia Crystal in any crafting grid to press four Arcane Essence deterministically.",
-                    "Remember that early Overworld loot chests in Vyx-Craft never spawn Legendary Ink, Upgrade Orbs, or Eldritch Manuscripts; follow this spine to brew and forge every higher tier deliberately.",
+                    "Early Overworld chests never hold Legendary Ink, Upgrade Orbs or Eldritch Manuscripts in this pack, so follow this spine to brew and forge each higher tier.",
                 ],
             },
             {
@@ -895,7 +895,7 @@ TREES = [
                 "desc": [
                     "Craft an Inscription Table from a book, three wooden slabs, and two wooden fences. Place your Spell Book into the left slot and drop any scrolls you found or forged into the right-hand binding slots.",
                     "Spells can be freely rearranged or swapped back out as scrolls whenever you switch between exploration, dungeon clearing, and boss duels—nothing is lost when re-inscribing.",
-                    "Use the rewarded Scroll Pouch to store loose dungeon scrolls without overflowing your inventory, and branch upward from here for your first Wandering Magician robes.",
+                    "Branch upward from here for your first Wandering Magician robes.",
                 ],
             },
             {
@@ -929,7 +929,7 @@ TREES = [
                 "xp": 95,
                 "reward": "irons_spellbooks:cinder_essence*4 minecraft:glass_bottle*12",
                 "desc": [
-                    "Craft an Alchemist Cauldron using a vanilla cauldron, three iron ingots, two Arcane Essence, and one Cinder Essence (dropped by Ancient Knights in the Nether). Place a campfire or fire directly underneath so the basin stays boiling.",
+                    "Craft an Alchemist Cauldron using a vanilla cauldron, four iron ingots, two Arcane Essence, and one Cinder Essence (dropped by Ancient Knights in the Nether). Place a campfire or fire directly underneath so the basin stays boiling.",
                     "Fill the cauldron with water and drop unwanted dungeon scrolls inside to melt them down into bottled Ink matching their rarity. You can also brew specialized caster potions like Oakskin, Evasion, and Mana Elixirs inside.",
                     "Tip: if a hostile mob takes damage inside a heated Alchemist Cauldron, it fills the basin with blood that you can bottle into Blood Vials for Blood spells and endgame books.",
                 ],
@@ -945,7 +945,7 @@ TREES = [
                 "icon": "irons_spellbooks:rare_ink",
                 "shape": "circle",
                 "xp": 115,
-                "reward": "irons_spellbooks:rare_ink*3 minecraft:copper_ingot*8",
+                "reward": "irons_spellbooks:rare_ink*1 minecraft:copper_ingot*8",
                 "desc": [
                     "Brew upward through the Ink Ladder in your heated Alchemist Cauldron: pour four bottles of Common Ink in and add copper ingots for Uncommon Ink; pour four Uncommon Ink and add iron ingots for Rare Ink.",
                     "Higher-tier ink unlocks both stronger spell levels and rarer spells that simply cannot be inscribed with Common Ink at the Scroll Forge.",
@@ -964,7 +964,7 @@ TREES = [
                 "shape": "diamond",
                 "size": 1.2,
                 "xp": 175,
-                "reward": "irons_spellbooks:epic_ink*2 minecraft:amethyst_shard*12",
+                "reward": "irons_spellbooks:epic_ink*1 minecraft:amethyst_shard*12",
                 "desc": [
                     "Continue boiling Rare Ink with gold ingots for Epic Ink, and Epic Ink with amethyst shards for Legendary Ink—the pinnacle reagent required for max-level scrolls and Eldritch Manuscripts.",
                     "Vyx-Craft offers multiple deterministic shortcuts once you cross-train: combine Magebloom Fiber, Thaumium, an ink sac, and Arcane Essence for two Epic Ink, or combine an Ars Wilden Tribute, Void Metal, and Epic Ink for two Legendary Ink!",
@@ -983,7 +983,7 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.2,
                 "xp": 190,
-                "reward": "irons_spellbooks:shriving_stone*2 minecraft:experience_bottle*16",
+                "reward": "irons_spellbooks:shriving_stone*1 minecraft:experience_bottle*16",
                 "desc": [
                     "Build an Arcane Anvil using Ars Nouveau Source Gem Blocks (instead of amethyst blocks), a diamond, polished deepslate, and an anvil — press R in EMI for the exact recipe. Use it to combine identical scrolls, imbue a spell onto a weapon, or apply Upgrade Orbs.",
                     "Craft a Shriving Stone from raw iron and amethyst shards to wipe unwanted Upgrade Orbs or imbued spells off a piece of equipment without losing the item itself.",
@@ -1002,7 +1002,7 @@ TREES = [
                 "shape": "pentagon",
                 "size": 1.2,
                 "xp": 250,
-                "reward": "irons_spellbooks:blank_rune*4 irons_spellbooks:upgrade_orb",
+                "reward": "irons_spellbooks:blank_rune*1 irons_spellbooks:upgrade_orb",
                 "desc": [
                     "Gather Blank Runestones from Tier 2 chests or craft three deterministically via the Vyx-Craft Academy Rune Press (MineColonies Ancient Tome, Source Gem, Certus Quartz Crystal, and obsidian).",
                     "In Vyx-Craft, Empty Upgrade Orbs are realm-gated to the Aether & Deep Aether: craft one using Deep Aether Skyjade, three Tier 2 Wizardry items, an Aether Victory Medal, and a Blank Rune—or use the Wizardry T2 synergy recipe for 2x Upgrade Orbs per craft!",
@@ -1023,8 +1023,8 @@ TREES = [
                 "xp": 290,
                 "reward": "irons_spellbooks:blood_vial*4 irons_spellbooks:lightning_bottle*2",
                 "desc": [
-                    "Upgrade to a Diamond Spell Book (10 slots) using Arcane Ingots and diamonds, then forge the 12-slot Netherite Spell Book using Arcane Cloth, Netherite, and a Spellsteel Sigil keystone — press R in EMI for the exact recipe.",
-                    "To capture a Bottle o' Lightning safely, channel lightning onto a creeper (or cast Lightning Bolt) and right-click the charged creeper with an empty glass bottle.",
+                    "Upgrade to a Diamond Spell Book (10 slots) using two Diamonds, four Hogskin, two Magic Cloth, and an Enchanted Book, then forge the 12-slot Netherite Spell Book using Magic Cloth, Netherite, a Ruined Book, a Bottle o' Lightning, and Spellsteel Sigil keystones — press R in EMI for the exact recipe.",
+                    "Make a Bottle o' Lightning by filling a glass bottle with 250 mB of lightning fluid.",
                     "Twelve spell slots let you run a complete elemental rotation alongside movement, healing, shielding, and crowd-control utility without ever swapping books mid-fight.",
                 ],
             },
@@ -1060,7 +1060,7 @@ TREES = [
                 "reward": "irons_spellbooks:legendary_ink*3 irons_spellbooks:cooldown_upgrade_orb minecraft:experience_bottle*32",
                 "desc": [
                     "Right-clicking an Eldritch Manuscript permanently unlocks one forbidden Eldritch spell (such as Abyssal Shroud, Sonic Boom, Eldritch Blast, Telekinesis, or Sculk Tentacles) so you can scribe it at the Scroll Forge.",
-                    "In Vyx-Craft, Eldritch Manuscripts are gated to The Otherside: surround a Tier 3 Boss Trophy with four Deeper and Darker Reinforced Echo Shards, two Legendary Ink, and two paper. Defeating the Dark Doppelganger also unlocks a Shadow Orb remembrance recipe yielding two manuscripts at once!",
+                    "In Vyx-Craft, Eldritch Manuscripts are gated to The Otherside: surround a Tier 3 Boss Trophy with four Deeper and Darker Reinforced Echo Shards, two Legendary Ink, and two paper. You can also craft a Shadow Orb (echo shard, Nether Star, dragon breath, ghast tear, and blackstone) for a remembrance recipe yielding two manuscripts at once!",
                     "Master all Eldritch invocations alongside fully orbed Netherite/Cataclysm armor to stand toe-to-toe with Cataclysm and Draconic Evolution endgame bosses.",
                 ],
             },
@@ -1081,7 +1081,7 @@ TREES = [
                 "xp": 65,
                 "reward": "irons_spellbooks:wandering_magician_leggings irons_spellbooks:wandering_magician_boots",
                 "desc": [
-                    "Craft the Wandering Magician hat and robes from leather, wool, and Arcane Essence to gain your first armor-based Max Mana bonuses. Claim the matching leggings and boots as your reward to finish the starter set.",
+                    "Craft the Wandering Magician hat and robes from a leather armor piece plus Arcane Essence to gain your first armor-based Max Mana bonuses. Claim the matching leggings and boots as your reward to finish the starter set.",
                     "As soon as you obtain Magic Cloth, upgrade into Wizard armor for stronger protection and room to accept Upgrade Orbs later at the Arcane Anvil.",
                     "Climb one row higher from here to forge Mana, Silver, Cooldown, and Cast Time accessory rings.",
                 ],
@@ -1097,7 +1097,7 @@ TREES = [
                 "icon": "irons_spellbooks:arcane_ingot",
                 "shape": "circle",
                 "xp": 90,
-                "reward": "irons_spellbooks:arcane_ingot*4 irons_spellbooks:magic_cloth*4",
+                "reward": "irons_spellbooks:arcane_ingot*2 irons_spellbooks:magic_cloth*2",
                 "desc": [
                     "Surround wool with eight Arcane Essence to weave Magic Cloth, and surround an ingot base with Arcane Essence to cast Arcane Ingots—the backbone of every school armor set, spellblade, and advanced tome.",
                     "Vyx-Craft shortcut: save piles of Essence by using the Arcane Alloy joint recipe—combine one Create Golden Sheet, one Ars Source Gem, one Arcane Essence, and two iron ingots for two Arcane Ingots!",
@@ -1135,8 +1135,8 @@ TREES = [
                 "xp": 150,
                 "reward": "irons_spellbooks:frozen_bone*6 irons_spellbooks:blood_vial*4",
                 "desc": [
-                    "Craft school-dedicated casting implements—the Ice Staff (massive Ice Spell Power), Blood Staff (boosted Blood Spell Power and life-leech combos), and Lightning Rod (supercharged Lightning Spell Power).",
-                    "Unlike generic staves, elemental staves grant focused school multipliers that stack multiplicatively with school armor sets and Upgrade Orbs.",
+                    "Craft the Ice Staff and the Lightning Rod, and take the Blood Staff from the Dead King in the Catacombs. The Ice Staff focuses Ice spells, the Blood Staff focuses Blood spells, and the Lightning Rod focuses Lightning spells.",
+                    "Unlike generic staves, these foci grant school-specific Spell Power bonuses that pair with matching school armor sets. Upgrade Orbs cannot be socketed into staves.",
                     "Step upward from here to craft elemental Runes and specialize your Upgrade Orbs.",
                 ],
             },
@@ -1154,8 +1154,8 @@ TREES = [
                 "reward": "irons_spellbooks:pyrium_ingot*2 irons_spellbooks:cinder_essence*6",
                 "desc": [
                     "Craft or loot the Hither-Thither Wand for instant Ender mobility and built-in Portal/Teleport utility, making dungeon kiting and vertical traversal effortless.",
-                    "Forge the Pyrium Staff using Nether Pyrium Ingots and a Pyrium Staff Haft to unleash blistering Fire Spell Power and heavy melee bonk damage when enemies close the gap.",
-                    "Check the Blood Staff upgrade path too—an Improved Blood Staff scales Sanguine casters well into endgame boss arenas.",
+                    "Forge the Pyrium Staff from a Magic Cloth, a Netherite Ingot, and two Pyrium Ingots to unleash blistering Fire Spell Power.",
+                    "Build the Hither-Thither Wand on a Create Sequenced Assembly with an amethyst shard, an ender pearl, gold nuggets, and mana filling.",
                 ],
             },
             {
@@ -1171,8 +1171,8 @@ TREES = [
                 "xp": 170,
                 "reward": "irons_spellbooks:pyromancer_helmet irons_spellbooks:cryomancer_helmet",
                 "desc": [
-                    "Craft Pyromancer robes using Magic Cloth and Blaze Rods for boosted Fire Spell Power and Max Mana, or Cryomancer robes using Frozen Bones and Ice materials for boosted Ice Spell Power.",
-                    "Every Iron's school armor piece holds up to three Upgrade Orb sockets at the Arcane Anvil, letting you stack school power, cooldown reduction, or raw mana on top of base stats.",
+                    "Craft Pyromancer robes by applying a Fire Rune to a Wizard chestplate with Arcane Essence, and Cryomancer robes by applying an Ice Rune to a Wizard chestplate with Arcane Essence, for boosted Fire or Ice Spell Power and Max Mana.",
+                    "Every Iron's school armor piece can hold Upgrade Orbs at the Arcane Anvil, letting you stack school power, cooldown reduction, or raw mana on top of base stats.",
                     "Match your armor school to your favorite staff and Affinity Ring to melt bosses weak to fire or freeze fast-moving swarms in place.",
                 ],
             },
@@ -1189,8 +1189,8 @@ TREES = [
                 "xp": 195,
                 "reward": "irons_spellbooks:electromancer_helmet irons_spellbooks:priest_helmet",
                 "desc": [
-                    "Tailor Electromancer armor with Bottles o' Lightning and Magic Cloth to amplify Chain Lightning, Ball Lightning, and Charge speed bursts.",
-                    "Craft Priest vestments with Divine Pearls and gold to power up Holy spells like Sunbeam, Healing Circle, Angel Wings, and Fortify—invaluable in multiplayer boss raids and undead-heavy Graveyard or Catacombs runs.",
+                    "Tailor Electromancer armor by applying a Lightning Rune to a Wizard chestplate with Arcane Essence to amplify Chain Lightning, Ball Lightning, and Charge speed bursts.",
+                    "Craft Priest vestments by applying a Holy Rune to a Wizard chestplate with Arcane Essence to power up Holy spells like Sunbeam, Healing Circle, Angel Wings, and Fortify, helpful in undead-heavy Graveyard or Catacombs runs.",
                     "Socket Cooldown Upgrade Orbs onto Priest gear if you want near-constant Healing Circle and Fortify uptime.",
                 ],
             },
@@ -1207,8 +1207,8 @@ TREES = [
                 "xp": 225,
                 "reward": "irons_spellbooks:cultist_helmet irons_spellbooks:shadowwalker_helmet",
                 "desc": [
-                    "Craft Cultist robes with Blood Vials and Magic Cloth for relentless Blood Spell Power—pairing Devour, Blood Slash, and Heartstop for aggressive sustain combat.",
-                    "Forge Shadowwalker armor with Ender Pearls and dark cloth for massive Ender Spell Power (Magic Arrow, Starfall, Black Hole, Teleport) and nimble hit-and-run survivability.",
+                    "Craft Cultist robes by applying a Blood Rune to a Wizard chestplate with Arcane Essence for relentless Blood Spell Power, pairing Devour, Blood Slash, and Heartstop for aggressive sustain combat.",
+                    "Forge Shadowwalker armor by applying an Ender Rune to a Wizard chestplate with Arcane Essence for massive Ender Spell Power (Magic Arrow, Starfall, Black Hole, Teleport) and nimble hit-and-run survivability.",
                     "Combine Shadowwalker pieces with an Archevoker or Plagued (Nature) set whenever you want Evocation or Poison/Nature specialization.",
                 ],
             },
@@ -1226,7 +1226,7 @@ TREES = [
                 "xp": 310,
                 "reward": "irons_spellbooks:mithril_weave*2 irons_spellbooks:mana_upgrade_orb",
                 "desc": [
-                    "Forge the complete Netherite Battlemage set (Helmet, Chestplate, Leggings, and Boots) using Arcane Debris, Netherite, and Mithril/Magic Cloth. It provides full Netherite armor toughness alongside high Max Mana and universal Spell Power.",
+                    "Forge the complete Netherite Battlemage set (Helmet, Chestplate, Leggings, and Boots) by smithing a Netherite Upgrade Smithing Template with a Wizard armor piece and a Netherite Ingot, or by deploying Netherite onto the Wizard piece. It provides full Netherite armor toughness alongside high Max Mana and universal Spell Power.",
                     "Because Netherite Battlemage armor boosts ALL spell schools rather than locking you into one element, it shines once you socket a mix of Cooldown, Mana, and school Upgrade Orbs at the Arcane Anvil.",
                     "Layer Apotheosis Mythic affixes and Perfect Gems onto this set to rival heavy tank armor while firing spells every second.",
                 ],
@@ -1248,7 +1248,7 @@ TREES = [
                 "xp": 80,
                 "reward": "irons_spellbooks:fireward_ring irons_spellbooks:frostward_ring",
                 "desc": [
-                    "Craft a Mana Ring (+Max Mana), Silver Ring (+Cooldown Reduction), and Emerald/Cooldown Ring to dramatically smooth out your early casting rhythm. Equip them in your Accessories ring slots so their stats stay active passively.",
+                    "Craft a Mana Ring (+100 Max Mana), a Silver Ring (+25 Max Mana), and a Cooldown Ring (+15% Cooldown Reduction) to smooth out your early casting rhythm. Equip them in your Accessories ring slots so their stats stay active passively.",
                     "Combine Cooldown Reduction rings with low-cost opener spells like Firebolt, Icicle, or Blood Needles so your spell rotation never stalls.",
                     "Keep the rewarded Fireward and Frostward Rings stashed in your backpack for Nether fortress runs and Ice Dragon hunts.",
                 ],
@@ -1268,7 +1268,7 @@ TREES = [
                 "desc": [
                     "Equip a Cast Time Ring to shave critical fractions of a second off slow high-damage spells like Sunbeam, Ray of Frost, Black Hole, and Fireball.",
                     "Wear a Concentration Amulet in your necklace slot so stray arrows or knockback no longer cancel your cast bar mid-channel—essential against aggressive dungeon swarms and fast bosses.",
-                    "Summon-focused builds can swap to the rewarded Conjurer's Talisman to extend minion power and duration.",
+                    "Summon-focused builds can swap to the rewarded Conjurer's Talisman for +15% summon damage.",
                 ],
             },
             {
@@ -1286,7 +1286,7 @@ TREES = [
                 "desc": [
                     "Loot or craft School Affinity Rings (Fire, Ice, Lightning, Holy, Blood, Nature, Evocation, Ender, or Eldritch) to grant +1 effective spell level to a specific spell or school—even pushing max-level Legendary spells beyond their standard cap!",
                     "Pair an Affinity Ring with a matching elemental staff and armor set to unlock peak burst damage on your signature spell.",
-                    "Watch for Cataclysm Abyssal Affinity Rings on the lower branch once you challenge The Leviathan.",
+                    "On the lower branch, Abyssal spells use Abyssal Upgrade Orbs instead of an affinity ring once you challenge The Leviathan.",
                 ],
             },
             {
@@ -1302,7 +1302,7 @@ TREES = [
                 "xp": 140,
                 "reward": "irons_spellbooks:blank_rune*4 irons_spellbooks:arcane_essence*12",
                 "desc": [
-                    "Surround a Blank Runestone with Cinder Essence (Fire Rune), Frozen Bones (Ice Rune), or Bottles o' Lightning (Lightning Rune) to carve elemental school runes.",
+                    "Surround a Blank Runestone with Blaze Rods (Fire Rune), Frozen Bones (Ice Rune), or Bottles o' Lightning (Lightning Rune) to carve elemental school runes.",
                     "You need eight matching runes surrounding one Empty Upgrade Orb to craft each school's Upgrade Orb—so start stockpiling Blank Runes early using the Academy Rune Press recipe.",
                     "Elemental runes are also consumed in smithing templates and specialized Cataclysm spellbook gear.",
                 ],
@@ -1321,14 +1321,14 @@ TREES = [
                 "reward": "irons_spellbooks:cooldown_rune*2 irons_spellbooks:protection_rune*2",
                 "desc": [
                     "Carve the remaining five school runes from Blank Runestones: Divine Pearls for Holy, Blood Vials for Blood, Poisonous Potatoes/Nature reagents for Nature, Emeralds for Evocation, and Ender Pearls for Ender.",
-                    "Check EMI for the utility runes too—Arcane Runes (Mana), Cooldown Runes (Phantom Membranes), and Protection Runes (Netherite/Obsidian) feed the strongest universal Upgrade Orbs in the mod.",
+                    "Check EMI for the utility runes too—Arcane Runes (Mana), Cooldown Runes (Phantom Membranes), and Protection Runes (Pufferfish) feed the strongest universal Upgrade Orbs in the mod.",
                     "With every rune pattern unlocked, you are ready to forge full school Upgrade Orbs once your Deep Aether Skyjade pipeline is running.",
                 ],
             },
             {
                 "id": "elemental_upgrade_orbs",
                 "title": "Fire, Ice & Lightning Upgrade Orbs",
-                "subtitle": "Imbue armor and staves with permanent elemental spell power",
+                "subtitle": "Imbue armor and spell books with permanent elemental spell power",
                 "x": 17.5,
                 "y": -5.0,
                 "deps": ["mystic_runes"],
@@ -1339,7 +1339,7 @@ TREES = [
                 "reward": "irons_spellbooks:upgrade_orb irons_spellbooks:shriving_stone*2",
                 "desc": [
                     "Surround an Empty Upgrade Orb (crafted with Deep Aether Skyjade + Aether Victory Medal in Vyx-Craft) with eight Fire, Ice, or Lightning Runes to synthesize an elemental Upgrade Orb.",
-                    "Apply up to three Upgrade Orbs per armor piece or staff at the Arcane Anvil—each orb permanently grants +5% School Spell Power, stacking across an entire 4-piece armor set for massive elemental scaling.",
+                    "Apply Upgrade Orbs to armor pieces and spell books at the Arcane Anvil. Each orb permanently grants +5% School Spell Power, stacking across an entire 4-piece armor set for massive elemental scaling.",
                     "If you ever switch mains, a Shriving Stone clears old orbs cleanly so your Mythic Netherite armor is never locked into one element.",
                 ],
             },
@@ -1358,7 +1358,7 @@ TREES = [
                 "desc": [
                     "Craft Holy, Blood, Nature, Evocation, and Ender Upgrade Orbs by ringing Empty Upgrade Orbs with eight matching school runes.",
                     "Blood and Ender Upgrade Orbs pair explosively with Cultist and Shadowwalker armor, while Holy Upgrade Orbs turn Priest healing circles and Sunbeams into boss-melting pillars of light.",
-                    "Mix two school orbs with one Cooldown Orb on each armor piece for a versatile hybrid caster setup.",
+                    "Mix school and Cooldown Orbs on each armor piece for a versatile hybrid caster setup.",
                 ],
             },
             {
@@ -1405,7 +1405,7 @@ TREES = [
             {
                 "id": "spellblade_basics",
                 "title": "Arcane Spellblade Weaving",
-                "subtitle": "Imbue melee swords and exploit Vyx-Craft's 0.85x sword cooldown bonus",
+                "subtitle": "Imbue melee swords with spells for frontline weaving",
                 "x": 7.5,
                 "y": 2.5,
                 "deps": ["copper_iron_books"],
@@ -1415,9 +1415,8 @@ TREES = [
                 "xp": 115,
                 "reward": "irons_spellbooks:arcane_ingot*3 irons_spellbooks:rare_ink*2",
                 "desc": [
-                    "Craft an Amethyst Rapier or Magehunter to step into the Arcane Spellblade archetype—blending crisp Better Combat melee combos with instant spell casts from your Accessories Spell Book.",
-                    "Vyx-Craft Spellblade bonus: Iron's melee spellblades enjoy a 0.85x spell cooldown multiplier on imbues and sword casting, rewarding aggressive frontline weaving over hanging back with a passive wand!",
-                    "Imbue a fast utility or burst scroll (like Teleport, Shockwave, or Blood Slash) directly onto your blade at the Arcane Anvil so right-click triggers it seamlessly mid-combo.",
+                    "Craft an Amethyst Rapier, or build a Magehunter on a Create Sequenced Assembly from a Netherite Sword with a diamond, mana filling, and pressing, to step into the Arcane Spellblade archetype.",
+                    "Imbue a fast utility or burst scroll (like Teleport, Shockwave, or Blood Slash) directly onto your blade at the Arcane Anvil so right-click triggers it seamlessly mid-combo. Spells cast from a blade recharge 15% faster than from a spell book.",
                 ],
             },
             {
@@ -1433,15 +1432,15 @@ TREES = [
                 "xp": 150,
                 "reward": "irons_spellbooks:permafrost_shard*4 irons_spellbooks:arcane_ingot*4",
                 "desc": [
-                    "Forge Spellbreaker—one of Iron's signature Spellblade swords featuring built-in Cooldown Reduction and high attack speed—alongside the frost-forged Boreal Blade for Cryo-melee builds.",
-                    "Because Spellbreaker stacks its native cooldown reduction alongside Vyx-Craft's 0.85x sword cooldown bonus and Cooldown Upgrade Orbs, you can chain melee strikes and imbued spells almost continuously.",
+                    "Forge Spellbreaker, with 15% built-in Cooldown Reduction, alongside the frost-forged Boreal Blade for Cryo-melee builds.",
+                    "Spellbreaker's cooldown reduction stacks with Cooldown Upgrade Orbs, so you can chain melee strikes and imbued spells almost continuously.",
                     "Socket both blades with Apotheosis Spell Power or Crit gems once you build a Reforging Table.",
                 ],
             },
             {
                 "id": "flamberge_hellrazor",
                 "title": "Keeper Flamberge & Hellrazor",
-                "subtitle": "Claim blazing greatswords from Nether Ancient Knights and boss arenas",
+                "subtitle": "Claim blazing greatswords from Citadel chests and boss arenas",
                 "x": 12.5,
                 "y": 2.5,
                 "deps": ["spellbreaker_boreal"],
@@ -1451,8 +1450,8 @@ TREES = [
                 "xp": 195,
                 "reward": "irons_spellbooks:cinder_essence*8 irons_spellbooks:fire_rune*2",
                 "desc": [
-                    "Hunt Ancient Knights in Nether Citadels for Keeper Flamberge (a sweeping Fire greatsword with heavy melee reach) and forge the Hellrazor for ferocious pyromancer spellblade combos.",
-                    "Imbue Flaming Strike or Firebreath onto a Keeper Flamberge to turn every melee engagement into an inferno while benefiting from your 0.85x sword cooldown advantage.",
+                    "Loot the Keeper Flamberge (a sweeping Fire greatsword with heavy melee reach) from Citadel rampart chests, guarded by Ancient Knights, and forge the Hellrazor for ferocious pyromancer spellblade combos.",
+                    "Imbue Flaming Strike or Firebreath onto a Keeper Flamberge to turn every melee engagement into an inferno.",
                     "Step straight down from here to enter the Cataclysm: Spellbooks heavy weapon and battlemage armor wing!",
                 ],
             },
@@ -1469,9 +1468,9 @@ TREES = [
                 "xp": 225,
                 "reward": "irons_spellbooks:blood_rune*2 irons_spellbooks:epic_ink*2",
                 "desc": [
-                    "Defeat the Dead King in underground Catacombs (or forge Blood-infused steel) to wield the Decrepit Scythe, a sweeping Blood Spellblade weapon with built-in vampiric synergy.",
-                    "Forge the Spellbreaker for swift Better Combat slashes paired with high innate Spell Power—Vyx-Craft ensures both weapons accept full vanilla and Apothic weapon enchantments cleanly.",
-                    "Pair either weapon with Blood Upgrade Orbs and an Eternal Stella later to keep your favorite spellblade indestructible forever.",
+                    "Defeat Echo of Tyros, the First Flamebearer, to win the Decrepit Scythe. It has no crafting recipe, so hunting the boss is the only way to get it. The scythe is a sweeping Blood Spellblade weapon.",
+                    "Forge the Spellbreaker for fast slashes with 15% built-in Cooldown Reduction and 13 attack damage. Both weapons take normal weapon enchantments.",
+                    "Socket Blood Upgrade Orbs into your Blood armor, and apply an Eternal Stella later to keep your favorite spellblade indestructible forever.",
                 ],
             },
             {
@@ -1486,7 +1485,7 @@ TREES = [
                 "shape": "pentagon",
                 "size": 1.2,
                 "xp": 215,
-                "reward": "apotheosis:gem_dust*8 apotheosis:sigil_of_socketing*2",
+                "reward": "apotheosis:gem_dust*4 apotheosis:sigil_of_socketing*1",
                 "desc": [
                     "Watch for Iron's Apothic Invaders spawning across the Overworld, Nether, and End—elite spellcasting bosses empowered with Apotheosis rarity tiers, custom spell AI, and guaranteed affix gear drops!",
                     "Defeating caster invaders rewards rare Apotheosis Gems and affixed staves, spellbooks, and robes carrying bonuses like +Spell Power, +Max Mana, +Mana Regen, and +Cooldown Reduction.",
@@ -1506,8 +1505,8 @@ TREES = [
                 "xp": 265,
                 "reward": "cataclysm_spellbooks:amber_staff irons_spellbooks:epic_ink*2",
                 "desc": [
-                    "Bridge Iron's Spellbooks directly into L_Ender's Cataclysm! Craft the Bloom Stone Staff (Nature/Earth power from Amethyst Crab crystals), Coral Staff (Abyssal tides from Deeplings and the Sunken City), and Void Staff (Ender devastation from the Ender Guardian).",
-                    "Each Cataclysm staff packs significantly higher base Spell Power and unique passive effects than standard Overworld staves, and all of them accept full enchantments and Upgrade Orbs in Vyx-Craft.",
+                    "Bridge Iron's Spellbooks directly into L_Ender's Cataclysm! Craft the Bloom Stone Staff (from Amethyst Crab shells), the Coral Staff (from crystallized coral and coral chunks), and the Void Staff by fusing an Artificer Cane with a Void Core from the Ender Guardian.",
+                    "Each Cataclysm staff packs significantly higher base Spell Power and unique passive effects than standard Overworld staves, and all of them accept full enchantments. Upgrade Orbs fit armor and spell books, not staves.",
                     "Keep the rewarded Amber Staff ready when you enter the Cursed Pyramid and face the Ancient Remnant.",
                 ],
             },
@@ -1525,9 +1524,9 @@ TREES = [
                 "xp": 330,
                 "reward": "cataclysm_spellbooks:leviathans_blessing irons_spellbooks:legendary_ink*2",
                 "desc": [
-                    "Craft the three elemental Cataclysm Spellbooks using trophies and ingots from The Leviathan (Abyssal Spell Book), The Ancient Remnant (Desert Spell Book), and Ignis (Ignis Spell Book).",
-                    "These Tier 4 Wizardry tomes pack massive slot counts alongside school-specific Spell Power and passive defensive perks that outclass standard Diamond and Netherite books in their domains.",
-                    "All three count toward Vyx-Craft's `#vyx:wizardry_t4` endgame catalyst tags for late-game convergence crafting.",
+                    "Bless a Ruined Book with Amethyst Bless for the Abyssal Spell Book (14 slots), take the Desert Spell Book from The Ancient Remnant, and smith the Ignis Spell Book from a Blaze Spell Book with an Ignitium Upgrade Template and Ignitium Ingot.",
+                    "These tomes pack massive slot counts alongside school-specific Spell Power and passive defensive perks that outclass standard Diamond and Netherite books in their domains.",
+                    "The Desert and Ignis Spell Books count toward Vyx-Craft's `#vyx:wizardry_t4` endgame catalyst tag for late-game convergence crafting.",
                 ],
             },
             {
@@ -1566,8 +1565,8 @@ TREES = [
                 "xp": 240,
                 "reward": "cataclysm_spellbooks:monstrous_wizard_hat irons_spellbooks:epic_ink*2",
                 "desc": [
-                    "Forge the Monstrous Flamberge from the Netherite Monstrosity's spoils and the high-frequency Murasama Blade from Harbinger Technomancy parts—two pinnacle Spellblade weapons from Cataclysm: Spellbooks.",
-                    "Both blades combine devastating Better Combat melee arcs with native spell scaling and Vyx-Craft's 0.85x sword cooldown bonus, making them terrifying in close quarters.",
+                    "Smith the Monstrous Flamberge from a Keeper Flamberge with a Monstrous Horn and a Netherite Upgrade Smithing Template. The Murasama Blade is a separate Simply Swords weapon—check EMI for its source.",
+                    "The Monstrous Flamberge deals 16.5 attack damage with +5% Fire Spell Power, making it terrifying in close quarters.",
                     "Wear the rewarded Monstrous Wizard Hat for bonus Fire and tanky battlemage flair while assembling your full Cataclysm armor sets.",
                 ],
             },
@@ -1584,7 +1583,7 @@ TREES = [
                 "xp": 250,
                 "reward": "cataclysm_spellbooks:bloom_stone_skirt cataclysm_spellbooks:bloom_stone_greaves",
                 "desc": [
-                    "Craft the Bloom Stone Hat and Chestplate using Amethyst Crab drops and Arcane Cloth (claiming the matching Skirt and Greaves as your reward). This set bridges mid-game school armor into heavy Cataclysm battlemage plate.",
+                    "Smith the Bloom Stone Hat and Chestplate from Plagued armor with a Nature Rune template and an Amethyst Crab Shell (claiming the matching Skirt and Greaves as your reward). This set bridges mid-game school armor into heavy Cataclysm battlemage plate.",
                     "Bloom Stone armor offers high armor toughness alongside strong Nature and general casting stats, letting you survive deep caves and early Cataclysm structures without giving up mana capacity.",
                     "Socket Nature, Protection, or Cooldown Upgrade Orbs onto each piece at the Arcane Anvil.",
                 ],
@@ -1604,7 +1603,7 @@ TREES = [
                 "desc": [
                     "Smith the Pharaoh Mage set from Ancient Remnant spoils to empower Sand and desert invocations, and forge Abyssal Warlock armor using Abyssal Runes and Leviathan materials for devastating Abyssal Spell Power.",
                     "Note for Vyx-Craft: the Abyssal Warlock Leggings smithing recipe is cleanly resolved to use an Abyssal Rune template, any Wizard base leggings, and Arcane Essence—check EMI if upgrading from Netherite or Wizard pants.",
-                    "Equip the Abyssal Warlock Mask alongside an Abyssal Affinity Ring when fighting submerged bosses in the Sunken City.",
+                    "Equip the Abyssal Warlock Mask with Abyssal Upgrade Orbs socketed into your armor when fighting submerged bosses in the Sunken City.",
                 ],
             },
             {
@@ -1623,7 +1622,7 @@ TREES = [
                 "desc": [
                     "Combine Ignitium Ingots from Ignis with mage armor to forge Ignis Battlemage plate—capable of combining with an Elytra into the Ignis Chestplate Elytra for aerial firebombing!",
                     "Craft Cursium Mage armor from Maledictus's Cursium Ingots for relentless Ice and Necromancy scaling, high defense, and Cursium's signature spectral survivability.",
-                    "Both armor sets are prime candidates for full Mythic Apotheosis reforging and triple Upgrade Orb socketing.",
+                    "Both armor sets are prime candidates for full Mythic Apotheosis reforging and Upgrade Orb socketing.",
                 ],
             },
             {
@@ -1637,10 +1636,10 @@ TREES = [
                 "icon": "cataclysm_spellbooks:abyssal_upgrade_orb",
                 "shape": "pentagon",
                 "xp": 370,
-                "reward": "cataclysm_spellbooks:abyssal_rune*2 irons_spellbooks:legendary_ink*2",
+                "reward": "cataclysm_spellbooks:abyssal_rune*1 irons_spellbooks:legendary_ink*2",
                 "desc": [
-                    "Obtain Abyssal Runes and an Abyssal Manuscript from Sunken City encounters, then surround an Empty Upgrade Orb with Abyssal Runes to create an Abyssal Upgrade Orb.",
-                    "Socket Abyssal Upgrade Orbs into your Abyssal Warlock or Netherite Battlemage armor alongside the rewarded Abyssal Affinity Ring to supercharge Leviathan-tier Abyssal spells.",
+                    "Craft Abyssal Runes around a Blank Rune, take the Abyssal Manuscript from Leviathan loot in the Sunken City, then surround an Empty Upgrade Orb with eight Abyssal Runes to create an Abyssal Upgrade Orb.",
+                    "Socket Abyssal Upgrade Orbs into your Abyssal Warlock or Netherite Battlemage armor to supercharge Leviathan-tier Abyssal spells.",
                     "Next, bridge Eternal Starlight tech and Harbinger Witherite to unlock the Technomancy school!",
                 ],
             },
@@ -1660,7 +1659,7 @@ TREES = [
                 "desc": [
                     "Craft the Disc Driver spellbook and enter the high-tech Technomancy school—fusing laser barrages, tactical missiles, and cybernetic shields directly into Iron's casting system.",
                     "In Vyx-Craft, the Technomancy Upgrade Orb is deeply intertwined across magic and engineering: surround an Empty Upgrade Orb with four Eternal Starlight Aethersent Ingots, two Harbinger Witherite Ingots, and two Tier 3 Tech components!",
-                    "Equip the rewarded Engineer's Power Glove and prepare to forge the Excelsius cyber-mage exosuit.",
+                    "Stockpile the rewarded Technomancy Runes and Arcane Cogs, then prepare to forge the Excelsius cyber-mage exosuit.",
                 ],
             },
             {
@@ -1677,8 +1676,8 @@ TREES = [
                 "xp": 480,
                 "reward": "cataclysm_spellbooks:technomancy_upgrade_orb cataclysm_spellbooks:arcane_cog*4",
                 "desc": [
-                    "Assemble the Excelsius Power Exosuit (Power Visors, Power Chestplate, Leggings, and Greaves) from Harbinger mechanical parts, Witherite, and Technomancy components—or swap its modular visor and chest core to Speed or Resist variants to match any encounter.",
-                    "Socket Technomancy Upgrade Orbs, Cooldown Orbs, and the rewarded Excelsius Cooldown module alongside the Gauntlet of Power to turn yourself into a flying, spell-slinging magitech juggernaut.",
+                    "Smith the Excelsius Power Exosuit (Power Visors, Power Chestplate, Leggings, and Greaves) by applying Witherite Ingots to Engineer armor pieces, plus a Mana Upgrade Orb for the visors and chestplate. Swap the visor and chestplate to the Speed or Resist variants to match any encounter.",
+                    "Socket Technomancy Upgrade Orbs and Cooldown Orbs into the suit to turn yourself into a flying, spell-slinging magitech juggernaut.",
                     "With both the Eldritch Manuscript and the Excelsius Exosuit mastered, you have conquered the absolute pinnacle of Iron's Spellbooks and Cataclysm Magic in Vyx-Craft!",
                 ],
             },

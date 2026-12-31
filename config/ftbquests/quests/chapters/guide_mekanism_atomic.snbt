@@ -619,7 +619,7 @@
 				{
 					type: "item"
 					item: { id: "mekanism:bio_fuel", count: 1 }
-					count: 32
+					count: 16
 					id: "6B1D57268F224951"
 				}
 				{
@@ -967,7 +967,7 @@
 				{
 					type: "item"
 					item: { id: "appmek:chemical_cell_housing", count: 1 }
-					count: 2
+					count: 1
 					id: "46E94C0C67734B73"
 				}
 				{
@@ -1011,7 +1011,7 @@
 				{
 					type: "item"
 					item: { id: "appmek:chemical_p2p_tunnel", count: 1 }
-					count: 2
+					count: 1
 					id: "3D4651CDB7816469"
 				}
 			]
@@ -1359,13 +1359,13 @@
 				{
 					type: "item"
 					item: { id: "mekanism:qio_importer", count: 1 }
-					count: 2
+					count: 1
 					id: "765012C7D3AFEF43"
 				}
 				{
 					type: "item"
 					item: { id: "mekanism:qio_exporter", count: 1 }
-					count: 2
+					count: 1
 					id: "17705E93DAFF1134"
 				}
 			]
@@ -2003,7 +2003,7 @@
 					id: "6A138F8335FDEEBB"
 				}
 			]
-			dependencies: [ "2D1CB95D17D97039" ]
+			dependencies: [ "2D1CB95D17D97039", "1B7FF6135E4277E1" ]
 		}
 		{
 			id: "43283B572DC1C1F1"

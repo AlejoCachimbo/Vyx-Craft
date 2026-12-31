@@ -1,0 +1,15 @@
+{
+  "requires": [
+    "hybrid_aquatic"
+  ],
+  "objectives": [
+    "treasures",
+    "resources",
+    "hybrid_aquatic_any"
+  ],
+  "rewards": [
+    "decree",
+    "rarities",
+    "hybrid_aquatic_any"
+  ]
+}

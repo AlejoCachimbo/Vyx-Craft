@@ -7,6 +7,26 @@ ServerEvents.recipes(event => {
   // 1. ABYSSAL MARINER (Aquamirae, Ice & Fire, Better Tridents, Cataclysm)
   // =========================================================================
 
+  // Aquamirae ships the Tempest Trident with no recipe and no drop, so it was creative-only.
+  event.shaped('aquamirae:tempest_trident', [
+    ' AA',
+    'EVA',
+    'TE '
+  ], {
+    A: 'aquamirae:abyssal_amethyst',
+    E: 'aquamirae:ship_graveyard_echo',
+    V: 'aquamirae:maelstrom_vestige',
+    T: 'minecraft:trident'
+  }).id('vyx:tempest_trident')
+
+  // The Ominous Conch calls the Shell Beast, but Hybrid Aquatic gives it no recipe and no drop.
+  event.shapeless('hybrid_aquatic:ominous_conch', [
+    'hybrid_aquatic:karkinos_claw',
+    'hybrid_aquatic:black_pearl',
+    'minecraft:echo_shard',
+    '3x minecraft:nautilus_shell'
+  ]).id('vyx:ominous_conch')
+
   // Aquamirae Shatterblade links Ice & Fire Sea Serpent hunting directly into deep-sea blades.
   event.replaceInput({ id: 'aquamirae:shatterblade' }, 'minecraft:diamond', 'iceandfire:sea_serpent_fang')
 

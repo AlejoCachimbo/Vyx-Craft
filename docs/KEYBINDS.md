@@ -20,7 +20,7 @@ Clean default layout for 60% and full keyboards. **Left Alt** is a pure modifier
      Armr Ars+ Zoom Cast Bag  New  Map  Cat Goet Cmd
      Abil Next      Iron Back Wpt  Wrld Boot Focs Srvt
 
-  [F6: Pneumatic Armor]  [F8: Create Logistics]  [F9: Vehicles/Aero]
+  [F6: Pneumatic Armor]  [F7: Dragon View]  [F8: Create Logistics]  [F9: Vehicles/Aero]
   [Ctrl+F10: IE Chem]     [F12: Steam 'n' Rails]  [Left Alt: Modifier]
 ```
 
@@ -299,3 +299,4 @@ Also left unbound at mod default (40 optional keys): Vampirism Quick Actions 4â€
 | Aero Cam Sync Blacklist Item (`key.aero_cam_sync.add_mainhand_item_client`) | Aero Cam Sync | Rare item blacklist settings key; mod default unbound. |
 | Physics Staff Scroll Up (`simulated.keyinfo.scroll_up`) | Create Aeronautics / Simulated | Keyboard fallback for mouse wheel; mod default unbound. |
 | Physics Staff Scroll Down (`simulated.keyinfo.scroll_down`) | Create Aeronautics / Simulated | Keyboard fallback for mouse wheel; mod default unbound. |
+| Walkie Talkie Voice (Hold) (`key.mekanismadditions.voice`) | Mekanism Additions | Conflicted with Relics abilities on U; niche walkie-talkie push-to-talk, bind manually if you carry one. |

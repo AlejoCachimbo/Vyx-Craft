@@ -82,7 +82,7 @@
 			size: 1.35d
 			tasks: [ { type: "checkmark", id: "61C8A16D7E826882" } ]
 			rewards: [
-				{ type: "xp", xp: 40, id: "5559E6D8E646F162" }
+				{ type: "xp", xp: 60, id: "5559E6D8E646F162" }
 				{
 					type: "item"
 					item: { id: "irons_spellbooks:blank_rune", count: 1 }
@@ -120,7 +120,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 150, id: "15C2A3E6EC5208F2" }
+				{ type: "xp", xp: 170, id: "15C2A3E6EC5208F2" }
 				{
 					type: "item"
 					item: { id: "irons_spellbooks:cinder_essence", count: 1 }
@@ -214,16 +214,16 @@
 		}
 		{
 			id: "4E60D0DD92CAC829"
-			icon: { id: "cataclysm:abyssal_egg" }
+			icon: { id: "iceandfire:ice_dragon_heart" }
 			x: 5.0d
 			y: 0.0d
 			shape: "diamond"
 			size: 1.0d
 			tasks: [
 				{
-					type: "item"
-					item: { id: "cataclysm:abyssal_egg", count: 1 }
-					count: 1
+					type: "kill"
+					entity: "iceandfire:ice_dragon"
+					value: 1
 					id: "16F042C53BEBE8E7"
 				}
 			]

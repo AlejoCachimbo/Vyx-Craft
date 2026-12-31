@@ -49,7 +49,7 @@ TREES = [
                 "xp": 50,
                 "shape": "square",
                 "desc": [
-                    "Imbue Lapis Lazuli or Amethyst Shards into Source Gems in an Imbuement Chamber and collect Arcane Essence from spellcasters or loot. In Vyx-Craft, combining one Source Gem with one Thaumaturge Essentia Crystal yields four Arcane Essence, and one Source Gem plus Arcane Essence plus Quartz yields four Essentia Crystals.",
+                    "Imbue Lapis Lazuli or Amethyst Shards into Source Gems in an Imbuement Chamber and collect Arcane Essence from spellcasters or loot. In Vyx-Craft, combining one Source Gem with one Thaumaturge Essentia Crystal yields four Arcane Essence, and one Source Gem plus Arcane Essence plus Quartz yields two Essentia Crystals.",
                     "Stocking these Tier 1 reagents opens every Archmage branch without forcing you to grind each mod from zero.",
                 ],
             },
@@ -87,7 +87,7 @@ TREES = [
                 "size": 1.15,
                 "desc": [
                     "Smelt Thaumium in a Thaumaturge Crucible and forge Blank Runes for Iron's Spellbooks. In Vyx-Craft, combining Source Gems, Arcane Essence, Deepslate, and Thaumium crafts three Blank Runes at once.",
-                    "Thaumium and Source Gems also craft two Apothic Endshelves per batch, giving your enchanting room an immediate jump in Eterna.",
+                    "Thaumium, Source Gems, two End Stone Bricks and a Bookshelf also craft two Apothic Endshelves per batch, giving your enchanting room an immediate jump in Eterna.",
                 ],
             },
             {
@@ -105,7 +105,7 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.15,
                 "desc": [
-                    "Claim a Wilden Tribute from the Wilden Chimera (the key reagent for both the Archmage Spell Book and Legendary Ink) and brew Epic Ink for high-rank Iron's scrolls. Vyx-Craft lets you craft two Epic Ink shapelessly from Magebloom Fiber, Thaumium, Ink Sac, and Arcane Essence.",
+                    "Summon the Wilden Chimera at a Ritual Brazier (see the Source Weaver page) by burning the Summon Wilden ritual item augmented with a Wilden Horn, Spike, and Wing, then kill it for a Wilden Tribute. The tribute is required for the Archmage Spell Book and Legendary Ink. Brew Epic Ink for high-rank Iron's scrolls. Vyx-Craft lets you craft two Epic Ink shapelessly from Magebloom Fiber, Thaumium, Ink Sac, and Arcane Essence.",
                     "This removes dungeon loot RNG when upgrading your primary combat spells for Tier 3 bosses.",
                 ],
             },
@@ -209,7 +209,7 @@ TREES = [
                 "xp": 185,
                 "shape": "diamond",
                 "desc": [
-                    "Press Thaumium Plates for Thaumic machines, infuse an Astral Resonating Gem, and prepare Waystones Attuned Shards to tie the three schools together. Thaumic Scholar supplies Thaumium and Salis Mundus to Occultism Cyan Chalk, Goety Arca Compasses, and EvilCraft Sanguinary Environmental Accumulators, while Rift Arcanist anchors Warp Plates, End Stone Waystones, and Forbidden & Arcanus planar relics across dimensions.",
+                    "Press Thaumium Plates for Thaumic machines and infuse an Astral Resonating Gem. For Attuned Shards, attune a Warp Plate in its screen, take out its Attuned Shard, and insert that shard into a second Warp Plate to link both plates to the same Waystone. Thaumic Scholar supplies Thaumium and Salis Mundus to Occultism Cyan Chalk, Goety Arca Compasses, and EvilCraft Sanguinary Environmental Accumulators, while Rift Arcanist anchors Warp Plates, End Stone Waystones, and Forbidden & Arcanus planar relics across dimensions.",
                     "Stargazer supplies Aethersent and Thermal Springstone from Eternal Starlight to fuel Void Metal, Applied Astral Lumen Cells, and Ars Energistique, while pairing Starmetal with Stellaris Solar Panels and Ice Runes with Ad Astra Oxygen Sensors.",
                 ],
             },
@@ -260,11 +260,11 @@ TREES = [
                 "item": {"type": "checkmark"},
                 "icon": "vyx:paragon_archmage",
                 "reward": "vyx:paragon_archmage minecraft:nether_star",
-                "xp": 1000,
+                "xp": 600,
                 "shape": "hexagon",
                 "size": 1.4,
                 "desc": [
-                    "Complete Legend of the Archmage alongside both Pure Archmage Apex capstones — Grand Magister (Battlemage + Source Weaver + Grand Enchanter) and Astral Thaumaturge (Thaumic Scholar + Stargazer + Rift Arcanist).",
+                    "Complete Legend of the Archmage alongside both Pure Archmage Apex capstones. The pair is Grand Magister (Battlemage, Source Weaver, and Grand Enchanter) and Astral Thaumaturge (Thaumic Scholar, Stargazer, and Rift Arcanist).",
                     "Claiming this Paragon milestone awards the Paragon Emblem of the Archmage, ascending your Slot 1 Archmage Emblem to Paragon tier (+120 max mana, +12% spell power, and stronger mana recovery with Speed I on spell kills).",
                 ],
             },
@@ -276,6 +276,7 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_battlemage",
+        "group": "p_archmage",
         "title": "Battlemage",
         "icon": "vyx:emblem_battlemage",
         "gateway": "bm_upgrade_orbs",
@@ -393,7 +394,7 @@ TREES = [
                 "shape": "diamond",
                 "desc": [
                     "Forge Iron's Spellbreaker for anti-caster Counterspell strikes and craft an Ars Nouveau Enchanter's Sword at your Enchanting Apparatus. In this pack Spellbreaker needs Silent Gear Crimson Steel Ingots instead of Diamonds.",
-                    "Combining Ars Nouveau Touch glyphs on your Enchanter's Sword with Iron's imbued spells lets you stack two magic schools in one combo.",
+                    "Use the Enchanter's Sword to cast Ars Nouveau touch spells in melee. Keep your spellbook in reach for Iron's spells, so you can switch between the two schools mid-fight.",
                 ],
             },
             {
@@ -410,7 +411,7 @@ TREES = [
                 "xp": 200,
                 "shape": "square",
                 "desc": [
-                    "Craft a Simply Swords Runic Tablet using Undergarden Froststeel, an Apotheosis Sigil of Socketing, a Tier 2 Bruiser reagent, and a Tier 2 Catalyst, then smith it onto a diamond weapon for runic power.",
+                    "Craft a Simply Swords Runic Tablet using Undergarden Froststeel, an Apotheosis Sigil of Socketing, a Tier 2 Bruiser reagent, and a Tier 2 Catalyst. Use it as the template in a smithing table on a Netherite weapon, with a Diamond added, to make the runic version.",
                     "Upgrade your spellbook to the Ancient Codex (Netherite Spell Book) so you can carry twelve high-tier spells into Tier 3 arenas.",
                 ],
             },
@@ -464,9 +465,9 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.15,
                 "desc": [
-                    "Craft an Empty Upgrade Orb using Deep Aether Skyjade, an Aether Victory Medal, a Tier 2 Wizardry reagent, and a Blank Rune, then infuse it into a school or Cooldown orb on your crafting table.",
+                    "Craft an Empty Upgrade Orb using Deep Aether Skyjade, an Aether Victory Medal, Enchanted Gravitite, and a Blank Rune, then craft it into a school or Cooldown orb on your crafting table.",
                     "Apply Upgrade Orbs on the Arcane Anvil and open extra gem sockets with Apotheosis Sigils of Socketing so one armor set scales both melee defense and spell power.",
-                    "Gateway Milestone: Completing this unlocks Battlemage's 5 Apex Specializations — Grand Magister (Pure Path Master), Soul Reaver, Thaumic Warrior, Warlock, and Wyrmbinder.",
+                    "Gateway Milestone: Completing this unlocks Battlemage's 5 Apex Specializations. They are Grand Magister (Pure Path Master), Soul Reaver, Thaumic Warrior, Warlock, and Wyrmbinder.",
                 ],
             },
             {
@@ -502,7 +503,7 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.2,
                 "desc": [
-                    "Obtain the Ignis Spellbook from Cataclysm: Spellbooks and forge a Technomancy Upgrade Orb using Eternal Starlight Aethersent, a Tier 3 Tech reagent, Harbinger Witherite, and an Upgrade Orb.",
+                    "Upgrade a Blaze Spell Book at a smithing table with an Ignitium Upgrade Template and an Ignitium Ingot to get the Ignis Spell Book. Forge a Technomancy Upgrade Orb using Eternal Starlight Aethersent, a Tier 3 Tech reagent, Harbinger Witherite, and an Upgrade Orb.",
                     "Cataclysm Spellbooks adds dedicated boss schools and mage-armor sets built to survive Tier 4 encounters.",
                 ],
             },
@@ -539,7 +540,7 @@ TREES = [
                 "size": 1.35,
                 "legacy": "07_arcane_spellblade:f4",
                 "desc": [
-                    "Pair the Codex of Malice with an Eldritch Manuscript to unlock the highest tier of combat spellcasting in Vyx-Craft.",
+                    "Upgrade an Ice Spell Book at a smithing table with a Cursium Upgrade Template and a Cursium Ingot to get the Codex of Malice. Craft an Eldritch Manuscript from Legendary Ink, a Reinforced Echo Shard, a Tier 3 boss trophy, and paper. Holding both unlocks the highest tier of combat spellcasting in Vyx-Craft.",
                     "Your reward includes the Emblem of the Battlemage, marking mastery over melee weapons, spellbooks, Farmer's Spell buffs, and Create Wizardry automation.",
                 ],
             },
@@ -585,6 +586,7 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_sourceweaver",
+        "group": "p_archmage",
         "title": "Source Weaver",
         "icon": "vyx:emblem_sourceweaver",
         "gateway": "sw_arseng_acceptor",
@@ -614,7 +616,7 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.2,
                 "desc": [
-                    "Craft a Novice Spell Book and place an Imbuement Chamber to convert Lapis Lazuli or Amethyst Shards into Source Gems. Placing a Source Jar nearby speeds up imbuement and unlocks pedestal essence recipes.",
+                    "Craft a Novice Spell Book and place an Imbuement Chamber to convert Lapis Lazuli or Amethyst Shards into Source Gems. A Source Jar nearby supplies Source to the chamber, and an Enchanting Apparatus over an Arcane Core unlocks pedestal essence recipes.",
                     "Open the linked Ars Nouveau page above for the full glyph and familiar catalog.",
                 ],
             },
@@ -716,7 +718,7 @@ TREES = [
                 "deps": ["sw_source_gen"],
                 "item": "enderio:conduit_binder*8 ars_nouveau:relay",
                 "icon": "enderio:conduit_binder",
-                "reward": "enderio:conduit_binder*16 ars_nouveau:source_gem*6",
+                "reward": "enderio:conduit_binder*8 ars_nouveau:source_gem*6",
                 "xp": 130,
                 "shape": "square",
                 "desc": [
@@ -759,7 +761,7 @@ TREES = [
                 "desc": [
                     "Craft an ME Source Converter (uses Eternal Starlight Thermal Springstone, Tier 2 Tech and Wizardry reagents, and a Source Gem Block in Vyx-Craft), an ME Source Jar, and an AE2 ME Interface.",
                     "Trade with the linked Network Architect path below: they provide AE2 controllers, processors, and Ender IO conduits, while you feed pressurized Source and automated Drygmy drops straight onto the network.",
-                    "Gateway Milestone: Completing this unlocks Source Weaver's 5 Apex Specializations — Grand Magister (Pure Path Master), Arcane Archer, Bio-Machinist, Technomancer, and Tidecaller.",
+                    "Gateway Milestone: Completing this unlocks Source Weaver's 5 Apex Specializations. They are Grand Magister (Pure Path Master), Arcane Archer, Bio-Machinist, Technomancer, and Tidecaller.",
                 ],
             },
             {
@@ -795,7 +797,7 @@ TREES = [
                 "size": 1.15,
                 "desc": [
                     "Infuse Gold Ingots with spirits on a Malum Spirit Altar into Hallowed Gold Ingots and craft a Ritual Brazier. In this pack the Ritual Brazier needs Malum Hallowed Gold Ingots instead of Gold Ingots.",
-                    "Burn a Tablet of Summon Wilden augmented with a Wilden Horn, Spike, and Wing to summon the Wilden Chimera for the Wilden Tribute needed by the Archmage Spell Book.",
+                    "Burn the Summon Wilden ritual item augmented with a Wilden Horn, Spike, and Wing to summon the Wilden Chimera for the Wilden Tribute needed by the Archmage Spell Book.",
                 ],
             },
             {
@@ -830,7 +832,7 @@ TREES = [
                 "shape": "octagon",
                 "size": 1.35,
                 "desc": [
-                    "Craft the Archmage Spell Book for full Tier 3 glyph access and build an ME Source P2P Tunnel to beam Source across your AE2 backbone.",
+                    "Upgrade an Apprentice Spell Book with a book upgrade, a Wilden Tribute, a Nether Star, and a Totem of Undying (see EMI for the full list) to get the Archmage Spell Book for full Tier 3 glyph access. Attune an AE2 ME P2P Tunnel into an ME Source P2P Tunnel to beam Source across your AE2 backbone.",
                     "Your reward includes the Emblem of the Source Weaver, marking mastery over Ars Nouveau, Create clockwork, Malum rituals, and Ars Energistique.",
                 ],
             },
@@ -847,7 +849,7 @@ TREES = [
                 "xp": 225,
                 "shape": "octagon",
                 "desc": [
-                    "Burn a Tablet of Summon Wilden with a Wilden Horn, Spike, and Wing in an open arena to call the Wilden Chimera (Tier 2). Watch for its dive attacks and spike volleys.",
+                    "Burn the Summon Wilden ritual item augmented with a Wilden Horn, Spike, and Wing in an open arena to call the Wilden Chimera (Tier 2). Watch for its dive attacks and spike volleys.",
                     "Defeating the Chimera drops the Wilden Tribute needed for Archmage books and Legendary Ink shortcuts.",
                 ],
             },
@@ -859,6 +861,7 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_thaumic",
+        "group": "p_archmage",
         "title": "Thaumic Scholar",
         "icon": "vyx:emblem_thaumic",
         "gateway": "th_infusion_djinni",
@@ -883,7 +886,7 @@ TREES = [
                 "deps": [],
                 "item": "thaumaturge:salis_mundus thaumaturge:thaumonomicon",
                 "icon": "thaumaturge:thaumonomicon",
-                "reward": "thaumaturge:salis_mundus*2 thaumaturge:essentia_crystal*6",
+                "reward": "thaumaturge:salis_mundus thaumaturge:essentia_crystal*6",
                 "xp": 45,
                 "shape": "hexagon",
                 "size": 1.2,
@@ -1044,9 +1047,9 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.15,
                 "desc": [
-                    "Craft the Runic Matrix at an Arcane Workbench using all six primal crystals and Nitor, then awaken the Infusion Altar multiblock with Salis Mundus. Purify Golden Chalk in Spiritfire for Djinni rituals and Dimensional Storage.",
-                    "Keeping an Occultism Storage Actuator beside your Infusion Altar lets you pull symmetric pedestal items and essentia phials from one indexed vault. In this pack Occultism's Storage Remote also needs a Thaumium Ingot.",
-                    "Gateway Milestone: Completing this unlocks Thaumic Scholar's 5 Apex Specializations — Astral Thaumaturge (Pure Path Master), Runic Mainframe, Spellwright, Thaumic Warrior, and Void Pilgrim.",
+                    "Craft the Runic Matrix at an Arcane Workbench from one Nitor and four Arcane Stone Bricks, then awaken the Infusion Altar multiblock with Salis Mundus. Purify Golden Chalk in Spiritfire for Djinni rituals and Dimensional Storage.",
+                    "Occultism Dimensional Storage (a Storage Controller with Actuators) keeps your ritual ingredients indexed in one vault. In this pack the inert remote behind the Storage Remote needs a Thaumium Ingot instead of silver.",
+                    "Gateway Milestone: Completing this unlocks Thaumic Scholar's 5 Apex Specializations. They are Astral Thaumaturge (Pure Path Master), Runic Mainframe, Spellwright, Thaumic Warrior, and Void Pilgrim.",
                 ],
             },
             {
@@ -1064,7 +1067,7 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.2,
                 "desc": [
-                    "Use your Divination Rod and an Infused Pickaxe in the Nether to mine Iesnium Ore and smelt Iesnium Ingots, then craft a Void Jar from your Void Metal (forged with Eternal Starlight Aethersent, Thaumium, a Tier 2 Wizardry reagent, and a Tier 2 Boss trophy) to vent overflow essentia without generating flux.",
+                    "Use your Divination Rod and an Infused Pickaxe in the Nether to mine Iesnium Ore and smelt Iesnium Ingots, then craft a Void Jar at the Arcane Workbench from a Normal Jar and a Perditio crystal to vent overflow essentia without generating flux.",
                     "Both Iesnium and Void Metal unlock Tier 3 ritual bowls, clean essentia plumbing, and high-end armor across the two mods.",
                 ],
             },
@@ -1180,6 +1183,7 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_stargazer",
+        "group": "p_archmage",
         "title": "Stargazer",
         "icon": "vyx:emblem_stargazer",
         "gateway": "sg_resonance_attune",
@@ -1207,7 +1211,7 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.2,
                 "desc": [
-                    "Craft your Astral Tome and Resonating Wand to start Astral Sorcery. Hold the Resonating Wand at night to spot white particle columns rising from deep Rock Crystal Ore veins.",
+                    "Craft your Astral Tome and Resonating Wand to start Astral Sorcery. Hold the Resonating Wand deep underground to see buried Rock Crystal Ore sparkle through solid stone.",
                     "Open the linked Astral Sorcery page above for full multiblock layouts and constellation details.",
                 ],
             },
@@ -1225,7 +1229,7 @@ TREES = [
                 "shape": "square",
                 "desc": [
                     "Combine four Marble with a Crafting Table at a starlight focal point (find one using an Astrolabe) to form an Illuminated Crafting Table, and mine Rock Crystals deep underground.",
-                    "Place your crafting table under open sky at high altitude for stronger starlight collection.",
+                    "Place your crafting table under open sky and wait for night to craft.",
                 ],
             },
             {
@@ -1259,7 +1263,7 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.15,
                 "desc": [
-                    "Craft a Seeking Eye to track down the Gatekeeper's cabin and pass the trial for an Orb of Prophecy. Use the Orb at a Starlight portal frame to step into the Eternal Starlight dimension.",
+                    "In Vyx-Craft, craft a Seeking Eye with Tier 2 realm materials, a Tier 2 boss trophy, a Tier 2 catalyst, Amethyst Shards, and an Eye of Ender (see EMI). Right-click it to follow its trail to the Portal Ruins, pass the Gatekeeper's trial for an Orb of Prophecy, then use the Orb on the portal frame to step into the Eternal Starlight dimension.",
                     "Open the linked Tier 3 Realms page nearby for boss tactics against the Starlight Golem, Lunar Monstrosity, and Permafrost.",
                 ],
             },
@@ -1283,17 +1287,17 @@ TREES = [
             {
                 "id": "sg_aethersent",
                 "title": "Aethersent & Astral Stardust",
-                "subtitle": "Combine Eternal Starlight meteors with ground Starmetal dust",
+                "subtitle": "Mine Aethersent in Starlight and mill Aquamarine Shale for Stardust",
                 "x": 7.5,
                 "y": -2.5,
                 "deps": ["sg_starlight_realm"],
                 "item": "eternal_starlight:aethersent_ingot*2 astralsorcery:stardust*2",
                 "icon": "eternal_starlight:aethersent_ingot",
-                "reward": "eternal_starlight:aethersent_ingot*2 astralsorcery:stardust*4",
+                "reward": "eternal_starlight:aethersent_ingot*2 astralsorcery:stardust*2",
                 "xp": 195,
                 "shape": "diamond",
                 "desc": [
-                    "Watch for meteor showers in Eternal Starlight to gather Aethersent and cut Starmetal Ore for Astral Stardust. In Vyx-Craft, Aethersent feeds Void Metal, Technomancy Upgrade Orbs, and Applied Astral Lumen Cell Housings.",
+                    "Mine raw Aethersent in Eternal Starlight and smelt it into ingots. Gain Stardust by milling Aquamarine Shale in an Ender IO SAG Mill, which also gives Aquamarine. In Vyx-Craft, Aethersent feeds Void Metal, Technomancy Upgrade Orbs, and Applied Astral Lumen Cell Housings.",
                     "Stock both materials before expanding your starlight ME network and planetary domes.",
                 ],
             },
@@ -1313,7 +1317,7 @@ TREES = [
                 "desc": [
                     "Craft a Resonating Crafting Table using Liquid Starlight and a crystal, then build the Attunement Altar multiblock. Place Focus Relays matching a discovered Constellation Paper to attune yourself and unlock the Astral perk tree.",
                     "Attuned crystals also power rituals and late Applied Astral machines.",
-                    "Gateway Milestone: Completing this unlocks Stargazer's 5 Apex Specializations — Astral Thaumaturge (Pure Path Master), Astral Navigator, Moonseer, Starforged, and Technomancer.",
+                    "Gateway Milestone: Completing this unlocks Stargazer's 5 Apex Specializations. They are Astral Thaumaturge (Pure Path Master), Astral Navigator, Moonseer, Starforged, and Technomancer.",
                 ],
             },
             {
@@ -1381,7 +1385,7 @@ TREES = [
                 "xp": 270,
                 "shape": "square",
                 "desc": [
-                    "Explore Enderscape's outer End islands to mine Nebulite and Shadoline, craft a Magnia Attractor to pull drops across void gaps, and grind an Astral Lens to route collector starlight around your observatory.",
+                    "Explore Enderscape's outer End islands to mine Nebulite and Shadoline. Craft a Magnia Attractor from both Magnia sprouts and a Shadoline Ingot to pull drops across void gaps. Craft an Astral Lens at an altar from a Glass Lens and a crystal (see EMI) to route collector starlight around your observatory.",
                     "Nebulite fuels Enderscape Mirrors for instant return trips from distant crystal shrines.",
                 ],
             },
@@ -1435,7 +1439,7 @@ TREES = [
                 "shape": "octagon",
                 "size": 1.35,
                 "desc": [
-                    "Construct the Iridescent Crafting Altar using Celestial Crystals and Starmetal, and smelt Unrealium Ingots from deep Eternal Starlight conquest.",
+                    "Construct the Iridescent Crafting Altar with a Starbound Alloy keystone, all five basic lumen types, and focused Armara starlight, and smelt Unrealium Ingots from deep Eternal Starlight conquest.",
                     "Your reward includes the Emblem of the Stargazer and a Celestial Gateway for cross-dimensional travel.",
                 ],
             },
@@ -1481,6 +1485,7 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_riftarcanist",
+        "group": "p_archmage",
         "title": "Rift Arcanist",
         "icon": "vyx:emblem_riftarcanist",
         "gateway": "ra_warp_anchor",
@@ -1510,7 +1515,7 @@ TREES = [
                 "size": 1.2,
                 "desc": [
                     "Place a Waystone to anchor your base and keep Warp Dust on hand for linking scrolls and starting Waystone Contracts with your party.",
-                    "Sneak and right-click a Waystone with Warp Dust to launch a 12-minute team contract, or build out a network linking every dimension.",
+                    "Sneak and right-click a Waystone with Warp Dust to launch a 12-minute team contract. Warp Dust also crafts Warp Stones and scrolls, so build a network that links every dimension.",
                 ],
             },
             {
@@ -1527,13 +1532,13 @@ TREES = [
                 "shape": "square",
                 "desc": [
                     "Craft a reusable Warp Stone so you can jump back to any discovered Waystone from dangerous realms without burning stacks of scrolls.",
-                    "Bind spare Bound Scrolls to your raid Waystones and hand them to teammates before stepping into new dimensions.",
+                    "Right-click a Waystone with a Blank Scroll to turn it into a Bound Scroll locked to that Waystone. Make spares and hand them to teammates before stepping into new dimensions.",
                 ],
             },
             {
                 "id": "ra_arcane_crystals",
                 "title": "Arcane Crystals & Deorum",
-                "subtitle": "Gather Forbidden & Arcanus crystals and smelt Deorum Ingots",
+                "subtitle": "Gather Forbidden & Arcanus crystals and craft Deorum Ingots",
                 "x": 2.5,
                 "y": -2.5,
                 "deps": ["ra_first_waystone"],
@@ -1543,7 +1548,7 @@ TREES = [
                 "xp": 95,
                 "shape": "square",
                 "desc": [
-                    "Mine Arcane Crystal Ore deep underground and smelt Arcane Crystal Dust with Gold and Charcoal to forge Deorum Ingots.",
+                    "Mine Arcane Crystal Ore deep underground. Craft Deorum Ingots from Arcane Crystal Dust, Mundabitur Dust, Gold, and Charcoal. In Vyx-Craft, heated Create mixing also makes Deorum, using more gold but no Charcoal.",
                     "Open the linked Forbidden & Arcanus page above for Arcane Crystal Obelisks and Hephaestus Forge layouts.",
                 ],
             },
@@ -1630,7 +1635,7 @@ TREES = [
                 "size": 1.25,
                 "desc": [
                     "Combine Iron's Spellbooks Ender Runes, an Ars Nouveau Warp Relay, and a Waystones Purple Sharestone to link spell magic, Source transfer, and shared team transit across realms.",
-                    "Gateway Milestone: Completing this unlocks Rift Arcanist's 5 Apex Specializations — Astral Thaumaturge (Pure Path Master), Arcane Archer, Rift Express, Soul Skinner, and Treasure Hunter.",
+                    "Gateway Milestone: Completing this unlocks Rift Arcanist's 5 Apex Specializations. They are Astral Thaumaturge (Pure Path Master), Arcane Archer, Rift Express, Soul Skinner, and Treasure Hunter.",
                 ],
             },
             {
@@ -1646,7 +1651,7 @@ TREES = [
                 "xp": 240,
                 "shape": "diamond",
                 "desc": [
-                    "Explore Enderscape's outer End islands to craft a Nebulite Mirror for instant return jumps and bottle Drift Jelly for void-gap bounces.",
+                    "Find the Mirror in End City vault loot in the outer End. It links to a set location for instant return jumps. Craft Drift Jelly Bottles from Drift Jelly Blocks and Glass Bottles for void-gap bounces.",
                     "Pair Mirrors with Nebulite mined by Stargazer teammates to build safe raid recovery points across the outer End.",
                 ],
             },
@@ -1680,7 +1685,7 @@ TREES = [
                 "xp": 285,
                 "shape": "square",
                 "desc": [
-                    "Craft a Forbidden & Arcanus Quantum Catcher to capture and carry villagers or rare mobs through Waystone jumps, and smelt Enderscape Shadoline Ingots from Mirestone veins.",
+                    "Forge a Quantum Catcher at a Hephaestus Forge (see the Thaumic Scholar page for the forge): a Quantum Core as the main ingredient, 4 Spawner Scrap, plus 200 aureal, 1200 blood, 5 souls, and 155 experience essence. Use it to capture and carry villagers or rare mobs through Waystone jumps. Smelt Enderscape Shadoline Ingots from Mirestone veins.",
                     "Use the rewarded End City Key to unlock End Vaults stocked with late-tier loot.",
                 ],
             },
@@ -1744,6 +1749,7 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_enchanter",
+        "group": "p_archmage",
         "title": "Grand Enchanter",
         "icon": "vyx:emblem_enchanter",
         "gateway": "en_reforging",
@@ -1842,7 +1848,7 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.15,
                 "desc": [
-                    "Craft an Enchantment Library to store unlimited enchanted books as points and withdraw combined books at will. Surround your table with Endshelves to raise your Eterna cap.",
+                    "Craft an Enchantment Library to store enchanted books as points and withdraw combined books at will. Surround your table with Endshelves to raise your Eterna cap.",
                     "Vyx-Craft adds a shortcut recipe: Ars Nouveau Source Gems, Thaumium, End Stone Bricks, and Bookshelves craft two Endshelves at once.",
                 ],
             },
@@ -1931,7 +1937,7 @@ TREES = [
                 "desc": [
                     "Upgrade your Simple Reforging Table into the Mythic Reforging Table to roll high-rarity affixes onto any weapon, spellbook, or armor piece. In this pack the Reforging Table needs Silent Gear Blaze Gold Ingots instead of Nether Bricks.",
                     "Open the linked Apotheosis page above for World Tier unlocks and Mythic salvage farming.",
-                    "Gateway Milestone: Completing this unlocks Grand Enchanter's 5 Apex Specializations — Grand Magister (Pure Path Master), Chrono-Artificer, Radiant Paladin, Rift Express, and Spellwright.",
+                    "Gateway Milestone: Completing this unlocks Grand Enchanter's 5 Apex Specializations. They are Grand Magister (Pure Path Master), Chrono-Artificer, Radiant Paladin, Rift Express, and Spellwright.",
                 ],
             },
             {

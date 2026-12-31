@@ -55,7 +55,10 @@ ServerEvents.recipes(event => {
     R: '#vyx:realm_t4',
     C: '#vyx:boss_t4',
     E: 'minecraft:dragon_egg',
-  }).id('vyx:tier_5_catalyst_fallback')
+  })
+    // There is only one egg in the world until Tier 5 antimatter, and other recipes need it too.
+    .keepIngredient('minecraft:dragon_egg')
+    .id('vyx:tier_5_catalyst_fallback')
 
   // =========================================================================
   // 2. TIER 1 -> TIER 2 BRANCH A: THE TWILIGHT FOREST (vyx:twilight_key)
@@ -178,6 +181,7 @@ ServerEvents.recipes(event => {
     E: 'minecraft:ender_eye',
   }).id('vyx:endrem_cursed_eye_realm')
 
+  event.remove({ output: 'endrem:exotic_eye', not: { id: /^vyx:/ } })
   event.shaped('endrem:exotic_eye', [
     ' G ',
     'AEA',

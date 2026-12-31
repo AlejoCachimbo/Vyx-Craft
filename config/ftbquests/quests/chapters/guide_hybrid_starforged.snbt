@@ -82,7 +82,7 @@
 			size: 1.35d
 			tasks: [ { type: "checkmark", id: "1DABC07E98974436" } ]
 			rewards: [
-				{ type: "xp", xp: 55, id: "7581F5FEBADD9278" }
+				{ type: "xp", xp: 60, id: "7581F5FEBADD9278" }
 				{
 					type: "item"
 					item: { id: "mekanism:ingot_osmium", count: 1 }
@@ -246,7 +246,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 270, id: "13D367BD5B6511C4" }
+				{ type: "xp", xp: 310, id: "13D367BD5B6511C4" }
 				{
 					type: "item"
 					item: { id: "draconicevolution:draconium_ingot", count: 1 }
@@ -287,8 +287,8 @@
 				}
 				{
 					type: "item"
-					item: { id: "draconicevolution:draconium_ingot", count: 1 }
-					count: 4
+					item: { id: "iceandfire:dragonsteel_fire_ingot", count: 1 }
+					count: 2
 					id: "4B501DCB33492075"
 				}
 			]

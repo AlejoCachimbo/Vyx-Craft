@@ -92,7 +92,7 @@
 				{
 					type: "item"
 					item: { id: "railways:track_monorail", count: 1 }
-					count: 16
+					count: 8
 					id: "1A6EE025C5EB7E71"
 				}
 			]
@@ -173,14 +173,14 @@
 				{ type: "xp", xp: 220, id: "3177AD7D028A9A90" }
 				{
 					type: "item"
-					item: { id: "createpropulsion:liquid_vector_thruster", count: 1 }
-					count: 1
+					item: { id: "railways:fuel_tank", count: 1 }
+					count: 2
 					id: "115909AACE7BCDD0"
 				}
 				{
 					type: "item"
-					item: { id: "railways:fuel_tank", count: 1 }
-					count: 2
+					item: { id: "minecraft:gold_ingot", count: 1 }
+					count: 4
 					id: "27145678B4ECCCC0"
 				}
 			]
@@ -218,7 +218,7 @@
 				{
 					type: "item"
 					item: { id: "create:precision_mechanism", count: 1 }
-					count: 4
+					count: 2
 					id: "3A61DB36F8D88FF3"
 				}
 				{
@@ -249,21 +249,15 @@
 				{ type: "xp", xp: 320, id: "5318A94EA314A727" }
 				{
 					type: "item"
-					item: { id: "vyx:keystone_skyforged", count: 1 }
-					count: 1
-					id: "3E1EF78A84B92331"
-				}
-				{
-					type: "item"
 					item: { id: "minecraft:golden_apple", count: 1 }
 					count: 3
-					id: "216C2753015EA3E5"
+					id: "3E1EF78A84B92331"
 				}
 				{
 					type: "item"
 					item: { id: "minecraft:experience_bottle", count: 1 }
 					count: 16
-					id: "3EAE06A812430572"
+					id: "216C2753015EA3E5"
 				}
 			]
 			dependencies: [ "557CCB573030007A", "28FE5A383BDEF874", "5ACA564F95AECA04" ]
@@ -287,21 +281,15 @@
 				{ type: "xp", xp: 450, id: "7A0C24D118893CC8" }
 				{
 					type: "item"
-					item: { id: "create_connected:control_chip", count: 1 }
-					count: 2
+					item: { id: "create:brass_sheet", count: 1 }
+					count: 16
 					id: "7F5F28D68A80273B"
-				}
-				{
-					type: "item"
-					item: { id: "aeronautics:gyroscopic_propeller_bearing", count: 1 }
-					count: 1
-					id: "2FD4E014E916CC91"
 				}
 				{
 					type: "item"
 					item: { id: "minecraft:experience_bottle", count: 1 }
 					count: 24
-					id: "6AD483B8328FC2CE"
+					id: "2FD4E014E916CC91"
 				}
 			]
 			dependencies: [ "1E53CD691E95AEC2" ]

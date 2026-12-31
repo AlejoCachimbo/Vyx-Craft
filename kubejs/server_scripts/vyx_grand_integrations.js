@@ -51,7 +51,7 @@ ServerEvents.recipes(function (event) {
       { item: 'minecraft:clay_ball' },
     ],
     results: [
-      { id: 'powah:dielectric_paste', count: 12 },
+      { id: 'powah:dielectric_paste', count: 16 },
     ],
   }).id('vyx:gi_cca_powah_dielectric_paste')
 
@@ -267,7 +267,7 @@ ServerEvents.recipes(function (event) {
     ],
   }).id('vyx:gi_create_ars_source_gem')
 
-  // 19. Create Pressing -> 4x Ars Nouveau Magebloom Fiber (double yield)
+  // 19. Create Pressing -> 4x Ars Nouveau Magebloom Fiber (automated, same yield as the shapeless craft)
   event.custom({
     type: 'create:pressing',
     ingredients: [
@@ -292,13 +292,13 @@ ServerEvents.recipes(function (event) {
     ],
   }).id('vyx:gi_create_thaum_thaumium')
 
-  // 21. Create Mixing -> 4x Iron's Spellbooks Arcane Essence
+  // 21. Create Mixing -> 4x Iron's Spellbooks Arcane Essence (unheated alternative to the vanilla superheated mixing recipe)
   event.custom({
     type: 'create:mixing',
     ingredients: [
       { item: 'minecraft:amethyst_shard' },
       { item: 'minecraft:lapis_lazuli' },
-      { item: 'ars_nouveau:source_gem' },
+      { item: 'create:experience_nugget' },
       { type: 'neoforge:single', fluid: 'minecraft:water', amount: 250 },
     ],
     results: [
@@ -321,14 +321,14 @@ ServerEvents.recipes(function (event) {
     ],
   }).id('vyx:gi_create_irons_rare_ink')
 
-  // 23. Create Haunting -> 2x Malum Hex Ash from Cinder Flour
+  // 23. Create Haunting -> Malum Hex Ash from Cinder Flour
   event.custom({
     type: 'create:haunting',
     ingredients: [
       { item: 'create:cinder_flour' },
     ],
     results: [
-      { id: 'malum:hex_ash', count: 2 },
+      { id: 'malum:hex_ash', count: 1 },
     ],
   }).id('vyx:gi_create_malum_hex_ash')
 
@@ -435,7 +435,7 @@ ServerEvents.recipes(function (event) {
     ],
   }).id('vyx:gi_create_fa_mundabitur_dust')
 
-  // 32. Create Heated Mixing -> 3x Forbidden & Arcanus Deorum Ingot
+  // 32. Create Heated Mixing -> Forbidden & Arcanus Deorum Ingot (gold-heavy trade for the vanilla charcoal-heavy recipe)
   event.custom({
     type: 'create:mixing',
     heat_requirement: 'heated',
@@ -446,7 +446,7 @@ ServerEvents.recipes(function (event) {
       { item: 'forbidden_arcanus:mundabitur_dust' },
     ],
     results: [
-      { id: 'forbidden_arcanus:deorum_ingot', count: 3 },
+      { id: 'forbidden_arcanus:deorum_ingot', count: 1 },
     ],
   }).id('vyx:gi_create_fa_deorum_ingot')
 
@@ -456,15 +456,17 @@ ServerEvents.recipes(function (event) {
   // Dark Arts Cycle (EvilCraft <-> Neo Vitae <-> Malum <-> Occultism <-> Tombstone <-> F&A)
   // =========================================================================
 
-  // 33. Ars Nouveau + Iron's Spellbooks -> 4x Thaumaturge Essentia Crystal
-  event.shapeless('4x thaumaturge:essentia_crystal', [
+  // 33. Ars Nouveau + Iron's Spellbooks -> 2x Thaumaturge Essentia Crystal
+  // Yields here and in recipe 34 are deliberately lossy in both directions: converting
+  // Source Gem -> Essentia Crystal -> Source Gem must never return more than it cost.
+  event.shapeless('2x thaumaturge:essentia_crystal', [
     'ars_nouveau:source_gem',
     'irons_spellbooks:arcane_essence',
     'minecraft:quartz',
   ]).id('vyx:gi_magic_ars_to_thaum_essentia')
 
-  // 34. Thaumaturge -> 4x Ars Nouveau Source Gem
-  event.shapeless('4x ars_nouveau:source_gem', [
+  // 34. Thaumaturge -> Ars Nouveau Source Gem
+  event.shapeless('ars_nouveau:source_gem', [
     'thaumaturge:essentia_crystal',
     'thaumaturge:essentia_crystal',
     'thaumaturge:salis_mundus',
@@ -689,6 +691,8 @@ ServerEvents.recipes(function (event) {
   }).id('vyx:gi_rpg_simplybows_rune_chaos')
 
   // 53. Relics XP Bottle Brewing from Boss + Magic/Tech Catalysts (Create Mixing)
+  // A relic bottle grants far more XP than a vanilla bottle, so this converts 2 to 2
+  // and consumes a real Tier 1 Catalyst plus a boss item instead of multiplying bottles.
   event.custom({
     type: 'create:mixing',
     ingredients: [
@@ -696,11 +700,11 @@ ServerEvents.recipes(function (event) {
       { item: 'minecraft:experience_bottle' },
       { item: 'create:experience_nugget' },
       { item: 'create:experience_nugget' },
-      { tag: 'vyx:tier_1_catalyst' },
+      { item: 'vyx:tier_1_catalyst' },
       { tag: 'vyx:boss_t1' },
     ],
     results: [
-      { id: 'relics:relic_experience_bottle', count: 6 },
+      { id: 'relics:relic_experience_bottle', count: 2 },
     ],
   }).id('vyx:gi_rpg_relic_xp_bottle')
 
@@ -795,7 +799,7 @@ ServerEvents.recipes(function (event) {
       { item: 'oritech:fluxite' },
     ],
     results: [
-      { id: 'stellaris:fuel', amount: 1000 },
+      { id: 'stellaris:fuel', amount: 500 },
     ],
   }).id('vyx:gi_space_rocket_fuel_mix')
 
@@ -829,8 +833,8 @@ ServerEvents.recipes(function (event) {
     ],
   }).id('vyx:gi_space_draconium_refinement')
 
-  // 64. Antimatter-Assisted 2x Wyvern Core (honors Space #vyx:realm_t5 + #vyx:boss_t4 + #vyx:tier_4_catalyst gate)
-  event.shaped('2x draconicevolution:wyvern_core', [
+  // 64. Antimatter-Assisted Wyvern Core (honors Space #vyx:realm_t5 + #vyx:boss_t4 + #vyx:tier_4_catalyst gate)
+  event.shaped('draconicevolution:wyvern_core', [
     'RCR',
     'DAD',
     'NBN',
@@ -843,15 +847,15 @@ ServerEvents.recipes(function (event) {
     B: '#vyx:boss_t4',
   }).id('vyx:gi_space_wyvern_core_antimatter')
 
-  // 65. Multi-Path Tier 1 Catalyst Synthesis (Tech + Wizardry + Dark -> 2x T1 Catalyst)
-  event.shapeless('2x vyx:tier_1_catalyst', [
+  // 65. Multi-Path Tier 1 Catalyst Synthesis (Tech + Wizardry + Dark -> T1 Catalyst)
+  event.shapeless('vyx:tier_1_catalyst', [
     '#vyx:tech_t1',
     '#vyx:wizardry_t1',
     '#vyx:dark_t1',
   ]).id('vyx:gi_catalyst_t1_convergence')
 
   // 66. Multi-Path Tier 2 Catalyst Synthesis (honors #vyx:realm_t1 + #vyx:boss_t1 gate)
-  event.shaped('2x vyx:tier_2_catalyst', [
+  event.shaped('vyx:tier_2_catalyst', [
     'RTR',
     'WDB',
     'KMK',
@@ -859,14 +863,14 @@ ServerEvents.recipes(function (event) {
     R: '#vyx:realm_t1',
     T: '#vyx:tech_t1',
     W: '#vyx:wizardry_t1',
-    D: 'minecraft:diamond',
+    D: 'minecraft:diamond_block',
     B: '#vyx:dark_t1',
     K: '#vyx:boss_t1',
     M: '#vyx:bruiser_t1',
   }).id('vyx:gi_catalyst_t2_convergence')
 
   // 67. Multi-Path Tier 3 Catalyst Synthesis (honors #vyx:realm_t2 + #vyx:boss_t2 gate)
-  event.shaped('2x vyx:tier_3_catalyst', [
+  event.shaped('vyx:tier_3_catalyst', [
     'RTR',
     'WNB',
     'KMK',
@@ -881,7 +885,9 @@ ServerEvents.recipes(function (event) {
   }).id('vyx:gi_catalyst_t3_convergence')
 
   // 68. Multi-Path Tier 4 Catalyst Synthesis (honors #vyx:realm_t3 + #vyx:boss_t3 + T3 Catalyst gate)
-  event.shaped('2x vyx:tier_4_catalyst', [
+  // Center slot is the Tier 3 Catalyst item itself, not the tier_3_catalyst tag:
+  // the tag also holds cheap ore items such as fluxite, which must not satisfy this gate.
+  event.shaped('vyx:tier_4_catalyst', [
     'RTR',
     'WCB',
     'KMK',
@@ -889,14 +895,14 @@ ServerEvents.recipes(function (event) {
     R: '#vyx:realm_t3',
     T: '#vyx:tech_t3',
     W: '#vyx:wizardry_t3',
-    C: '#vyx:tier_3_catalyst',
+    C: 'vyx:tier_3_catalyst',
     B: '#vyx:dark_t3',
     K: '#vyx:boss_t3',
     M: '#vyx:bruiser_t3',
   }).id('vyx:gi_catalyst_t4_convergence')
 
   // 69. Antimatter-Assisted Multi-Path Tier 5 Cosmic Catalyst (honors #vyx:realm_t4 + #vyx:boss_t4 gate)
-  event.shaped('2x vyx:tier_5_catalyst', [
+  event.shaped('vyx:tier_5_catalyst', [
     'RTR',
     'WAB',
     'KMK',

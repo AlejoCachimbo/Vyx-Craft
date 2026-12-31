@@ -63,7 +63,7 @@ global.VYX_MAIN_BUFFS = {
     school: 'tech',
     purePair: ['grandartificer', 'singularityarch'],
     bonusText: '+0.75 block reach, +15% mining speed',
-    traitText: 'Haste I while holding tools and slower hunger drain near active work.',
+    traitText: 'Haste I and slower hunger drain while holding a tool.',
     modifiers: [
       { attr: 'minecraft:player.block_interaction_range', amount: 0.75, op: 'ADD_VALUE' },
       { attr: 'minecraft:player.block_break_speed', amount: 0.15, op: 'ADD_MULTIPLIED_BASE' },
@@ -77,7 +77,7 @@ global.VYX_MAIN_BUFFS = {
     school: 'tech',
     purePair: ['grandartificer', 'singularityarch'],
     bonusText: '+1.5 block reach, +25% mining speed, +3 armor',
-    traitText: 'Haste II while holding tools, slower hunger drain, and +10% projectile & machine combat damage.',
+    traitText: 'Haste II and slower hunger drain while holding a tool, and +10% projectile damage.',
     modifiers: [
       { attr: 'minecraft:player.block_interaction_range', amount: 1.5, op: 'ADD_VALUE' },
       { attr: 'minecraft:player.block_break_speed', amount: 0.25, op: 'ADD_MULTIPLIED_BASE' },
@@ -210,7 +210,7 @@ global.VYX_SPEC_BUFFS = {
   contraption: {
     slug: 'contraption', mainPath: 'engineer', title: 'Contraption Engineer', school: 'tech',
     bonusText: '+0.5 block reach, +10% mining speed',
-    traitText: 'Mining blocks has a 4% chance to drop bonus experience.',
+    traitText: 'Mining blocks has a 4% chance to grant 4 bonus experience.',
     modifiers: [
       { attr: 'minecraft:player.block_interaction_range', amount: 0.5, op: 'ADD_VALUE' },
       { attr: 'minecraft:player.block_break_speed', amount: 0.10, op: 'ADD_MULTIPLIED_BASE' },
@@ -247,7 +247,7 @@ global.VYX_SPEC_BUFFS = {
   atomic: {
     slug: 'atomic', mainPath: 'engineer', title: 'Atomic & Orbital Scientist', school: 'tech',
     bonusText: '+3 armor, +2 armor toughness',
-    traitText: 'Resistance I on other planets, in orbit, or while above 80% health.',
+    traitText: 'Resistance I on other planets, in orbit, or above Y=160.',
     modifiers: [
       { attr: 'minecraft:generic.armor', amount: 3, op: 'ADD_VALUE' },
       { attr: 'minecraft:generic.armor_toughness', amount: 2, op: 'ADD_VALUE' },
@@ -286,7 +286,7 @@ global.VYX_SPEC_BUFFS = {
   thaumic: {
     slug: 'thaumic', mainPath: 'archmage', title: 'Thaumic Scholar', school: 'void',
     bonusText: '+40 max mana, +6% spell power',
-    traitText: 'Killing hostile mobs restores small Vis/mana bursts.',
+    traitText: 'Killing a hostile mob restores 10 mana.',
     modifiers: [
       { attr: 'irons_spellbooks:max_mana', amount: 40, op: 'ADD_VALUE' },
       { attr: 'ars_nouveau:ars_nouveau.perk.max_mana', amount: 40, op: 'ADD_VALUE' },
@@ -305,7 +305,7 @@ global.VYX_SPEC_BUFFS = {
   enchanter: {
     slug: 'enchanter', mainPath: 'archmage', title: 'Grand Enchanter', school: 'arcane',
     bonusText: '+1.5 luck, +0.5 block reach',
-    traitText: '5% chance on kill to drop extra XP orbs.',
+    traitText: '5% chance on kill to gain 12 bonus experience.',
     modifiers: [
       { attr: 'minecraft:generic.luck', amount: 1.5, op: 'ADD_VALUE' },
       { attr: 'minecraft:player.block_interaction_range', amount: 0.5, op: 'ADD_VALUE' },
@@ -401,7 +401,7 @@ global.VYX_SPEC_BUFFS = {
   artillerist: {
     slug: 'artillerist', mainPath: 'warrior', title: 'Artillerist', school: 'steel',
     bonusText: '+8% projectile damage, +15% knockback resistance',
-    traitText: 'Explosion and cannon recoil resistance; +10% projectile damage off-ground.',
+    traitText: 'Take 10% less explosion damage. Projectiles fired while airborne deal 10% more damage.',
     modifiers: [
       { attr: 'apothic_attributes:projectile_damage', amount: 0.08, op: 'ADD_VALUE' },
       { attr: 'minecraft:generic.knockback_resistance', amount: 0.15, op: 'ADD_VALUE' },
@@ -503,7 +503,7 @@ global.VYX_CRESTS = {
     parents: ['contraption', 'railbaron', 'skycaptain'],
     playStyle: 'Pure Engineer mastery: kinetic factories, railways, airships and submarines united',
     bonusText: '+1.25 block reach, +10% movement speed, +8 safe fall distance',
-    traitText: 'Haste II while mining or building; Regeneration I while airborne, riding trains, or piloting craft.',
+    traitText: 'Haste II while holding a tool. Regeneration I while airborne or riding.',
     modifiers: [
       { attr: 'minecraft:player.block_interaction_range', amount: 1.25, op: 'ADD_VALUE' },
       { attr: 'minecraft:generic.movement_speed', amount: 0.10, op: 'ADD_MULTIPLIED_BASE' },
@@ -608,7 +608,7 @@ global.VYX_CRESTS = {
     parents: ['werewolf', 'dragonlord', 'beasttamer'],
     playStyle: 'Pure Primordial mastery: lunar alpha riding dragons and commanding mythical wild packs',
     bonusText: '+9% attack damage, +4 max health, +3 armor toughness',
-    traitText: 'You, your mount and nearby tamed companions gain Resistance I and Strength I while fighting together.',
+    traitText: 'Your mount gains Resistance I and Strength I while you ride it. Nearby tamed companions gain both.',
     modifiers: [
       { attr: 'minecraft:generic.attack_damage', amount: 0.09, op: 'ADD_MULTIPLIED_BASE' },
       { attr: 'minecraft:generic.max_health', amount: 4, op: 'ADD_VALUE' },
@@ -876,13 +876,13 @@ global.VYX_CRESTS = {
     title: 'Warlock',
     parents: ['battlemage', 'demonologist', 'divine'],
     playStyle: 'Forbidden pacts, destructive Iron\'s spells and Divine/Draconic dark ascension',
-    bonusText: '+15% spell power, +50 max mana, -2 max health',
+    bonusText: '+15% spell power, +50 max mana, -4 max health',
     traitText: 'Spell kills restore 35 mana, grant 15 Goety soul energy, and deal +8% bonus damage to bosses.',
     modifiers: [
       { attr: 'irons_spellbooks:spell_power', amount: 0.15, op: 'ADD_MULTIPLIED_BASE' },
       { attr: 'irons_spellbooks:max_mana', amount: 50, op: 'ADD_VALUE' },
       { attr: 'ars_nouveau:ars_nouveau.perk.max_mana', amount: 50, op: 'ADD_VALUE' },
-      { attr: 'minecraft:generic.max_health', amount: -2, op: 'ADD_VALUE' },
+      { attr: 'minecraft:generic.max_health', amount: -4, op: 'ADD_VALUE' },
     ],
   },
   plaguewitch: {
@@ -1176,6 +1176,7 @@ global.VYX_LEGACY_CRESTS = {
 
 global.VYX_CREST_HOOKS = {
   onDimChange: null,
+  onRoll: null,
   tickPlayer: null,
   handleUse: null,
   syncModifiers: null,
@@ -1234,5 +1235,17 @@ try {
     }
   })
 } catch (e) {
-  console.error('[Vyx Crests] PlayerChangedDimensionEvent hook unavailable: ' + e)
+  console.warn('[Vyx Crests] PlayerChangedDimensionEvent hook unavailable: ' + e)
+}
+
+// Combat Roll's register() takes a generic type, so a bare function would be stored as-is and crash on the first roll.
+// Java.cast wraps it in the real interface. A warning only: an error here would stop the game from loading.
+try {
+  var VyxCrestRollListener = Java.loadClass('net.combat_roll.api.event.ServerSideRollEvents$PlayerStartRolling')
+  Java.loadClass('net.combat_roll.api.event.ServerSideRollEvents').PLAYER_START_ROLLING.register(
+    Java.cast(VyxCrestRollListener, function (rollPlayer, velocity) {
+      if (global.VYX_CREST_HOOKS && global.VYX_CREST_HOOKS.onRoll) global.VYX_CREST_HOOKS.onRoll(rollPlayer)
+    }))
+} catch (e) {
+  console.warn('[Vyx Crests] Combat Roll hook unavailable: ' + e)
 }

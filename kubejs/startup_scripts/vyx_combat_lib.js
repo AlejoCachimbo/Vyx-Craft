@@ -10,6 +10,15 @@ global.vyxCombatHooks = {
   magicTypes: {},
 }
 
+// Warn, never error: KubeJS refuses to start the game when a startup script logs an error.
+// First occurrence per context only: several of these catches run on every damage event.
+var vyxLibErrContexts = {}
+function vyxLibErr(ctx, e) {
+  if (vyxLibErrContexts[ctx]) return
+  vyxLibErrContexts[ctx] = true
+  console.warn('[Vyx CombatLib] ' + ctx + ': ' + e)
+}
+
 // Party scaling multiplier for N living survival players within 64 blocks:
 // +30% per extra player beyond the first, capped at +120% (2.20x at 5+ players).
 global.vyxPartyFactor = function (count) {
@@ -29,9 +38,13 @@ function vyxBuildBossTarget(boss) {
   var hp = boss.hp != null
     ? Number(boss.hp)
     : (mini ? 1.0 + (Number(t.hp) - 1.0) * 0.5 : Number(t.hp))
+  if (!isFinite(hp) || hp <= 0) hp = mini ? 1.0 + (Number(t.hp) - 1.0) * 0.5 : Number(t.hp)
+  if (!isFinite(hp) || hp <= 0) hp = 1.0
   var dmg = boss.dmg != null
     ? Number(boss.dmg)
     : (mini ? 1.0 + (Number(t.dmg) - 1.0) * 0.5 : Number(t.dmg))
+  if (!isFinite(dmg) || dmg <= 0) dmg = mini ? 1.0 + (Number(t.dmg) - 1.0) * 0.5 : Number(t.dmg)
+  if (!isFinite(dmg) || dmg <= 0) dmg = 1.0
   var armorAdd = mini
     ? Math.max(1, Math.floor(Number(t.armorAdd) * 0.5))
     : Number(t.armorAdd)
@@ -59,6 +72,7 @@ global.vyxGetBossTarget = function (entityId) {
   return vyxBuildBossTarget(bosses[entityId])
 }
 
+var vyxNamedBossTypes = null
 // Matches either a standard entity-type boss (VYX_BOSSES) or a named structure boss (VYX_NAMED_BOSSES).
 global.vyxGetBossDef = function (entity) {
   if (!entity) return null
@@ -68,6 +82,12 @@ global.vyxGetBossDef = function (entity) {
 
   var named = global.VYX_NAMED_BOSSES
   if (!named) return null
+  // Runs on every hit in the world: only a handful of mob types can be a named boss, so skip the rest early.
+  if (!vyxNamedBossTypes) {
+    vyxNamedBossTypes = {}
+    Object.keys(named).forEach(function (k) { vyxNamedBossTypes[named[k].entityType] = true })
+  }
+  if (!vyxNamedBossTypes[typeId]) return null
   try {
     if (typeof entity.getLootTable === 'function') {
       var ltKey = entity.getLootTable()
@@ -76,7 +96,7 @@ global.vyxGetBossDef = function (entity) {
         if (named[ltId]) return named[ltId]
       }
     }
-  } catch (e) {}
+  } catch (e) { vyxLibErr('bossLootTable', e) }
 
   try {
     if (entity.hasCustomName && entity.hasCustomName()) {
@@ -92,7 +112,7 @@ global.vyxGetBossDef = function (entity) {
         }
       }
     }
-  } catch (e) {}
+  } catch (e) { vyxLibErr('bossCustomName', e) }
   return null
 }
 
@@ -103,9 +123,9 @@ global.vyxGetBossTargetForEntity = function (entity) {
 let VyxGoetyIOwned = null
 let VyxVampMinion = null
 let VyxMcEnemy = null
-try { VyxGoetyIOwned = Java.loadClass('com.Polarice3.Goety.api.entities.IOwned') } catch (e) {}
-try { VyxVampMinion = Java.loadClass('de.teamlapen.vampirism.api.entity.minion.IMinionEntity') } catch (e) {}
-try { VyxMcEnemy = Java.loadClass('net.minecraft.world.entity.monster.Enemy') } catch (e) {}
+try { VyxGoetyIOwned = Java.loadClass('com.Polarice3.Goety.api.entities.IOwned') } catch (e) { vyxLibErr('loadGoetyIOwned', e) }
+try { VyxVampMinion = Java.loadClass('de.teamlapen.vampirism.api.entity.minion.IMinionEntity') } catch (e) { vyxLibErr('loadVampMinion', e) }
+try { VyxMcEnemy = Java.loadClass('net.minecraft.world.entity.monster.Enemy') } catch (e) { vyxLibErr('loadMcEnemy', e) }
 
 // True for tamed pets, Goety servants (player-owned or ally types), and Vampirism/Werewolves minions.
 // Never scales player-owned servants or minions.
@@ -114,23 +134,23 @@ global.vyxIsPlayerServantOrPet = function (entity) {
   try {
     if (typeof entity.isTame === 'function' && entity.isTame()) return true
     if (typeof entity.getOwnerUUID === 'function' && entity.getOwnerUUID() != null) return true
-  } catch (e) {}
+  } catch (e) { vyxLibErr('servantTameOwner', e) }
   try {
     if (VyxVampMinion && entity instanceof VyxVampMinion) return true
-  } catch (e) {}
+  } catch (e) { vyxLibErr('servantVampMinion', e) }
   try {
     if (VyxGoetyIOwned && entity instanceof VyxGoetyIOwned) {
       if (entity.getOwnerId() != null || entity.getTrueOwner() != null) return true
       if (!entity.isHostile() && !(VyxMcEnemy && entity instanceof VyxMcEnemy)) return true
     }
-  } catch (e) {}
+  } catch (e) { vyxLibErr('servantGoetyOwned', e) }
   try {
     var tid = String(entity.type)
     if (tid.indexOf('goetyiron:') === 0) return true
     if (tid.indexOf('goety_cataclysm:') === 0 && tid !== 'goety_cataclysm:draugr_necromancer') return true
     if (tid.indexOf('goety:') === 0 && tid.indexOf('_servant') > 0) return true
     if (tid === 'vampirism:vampire_minion' || tid === 'vampirism:hunter_minion' || tid === 'werewolves:werewolf_minion') return true
-  } catch (e) {}
+  } catch (e) { vyxLibErr('servantTypeId', e) }
   return false
 }
 
@@ -144,13 +164,13 @@ global.vyxGetDamageTypeId = function (source) {
         return String(keyOpt.get().location()).toLowerCase()
       }
     }
-  } catch (e) {}
+  } catch (e) { vyxLibErr('dmgTypeHolder', e) }
   try {
     if (source.type != null) return String(source.type).toLowerCase()
-  } catch (e) {}
+  } catch (e) { vyxLibErr('dmgTypeRaw', e) }
   try {
     if (typeof source.getType === 'function') return String(source.getType()).toLowerCase()
-  } catch (e) {}
+  } catch (e) { vyxLibErr('dmgTypeGetType', e) }
   return ''
 }
 
@@ -169,7 +189,7 @@ global.vyxIsBypassDamage = function (source) {
   try {
     var raw = String(source.type || '').toLowerCase()
     if (raw === 'outofworld' || raw === 'generickill') return true
-  } catch (e) {}
+  } catch (e) { vyxLibErr('bypassRaw', e) }
   return false
 }
 
@@ -177,7 +197,7 @@ global.vyxGetEffectiveOverflow = function (entity) {
   if (!entity) return 1.0
   try {
     var ov = Number(entity.persistentData.getDouble('vyx_overflow'))
-    return ov > 1.0 ? ov : 1.0
+    return isFinite(ov) && ov > 1.0 ? ov : 1.0
   } catch (e) {
     return 1.0
   }
@@ -186,7 +206,8 @@ global.vyxGetEffectiveOverflow = function (entity) {
 // Single-hit boss damage cap as a fraction of effective max HP (real maxHealth; legacy vyx_overflow supported).
 global.vyxCapBossHit = function (target, damage, attacker, source) {
   if (!target || !target.isLiving()) return damage
-  if (attacker && attacker.isCreative()) return damage
+  if (!isFinite(damage)) return damage
+  if (attacker && typeof attacker.isCreative === 'function' && attacker.isCreative()) return damage
   if (global.vyxIsBypassDamage(source)) return damage
   var hitCap = 0
   if (target.persistentData.getBoolean('vyx_ascendant')) {
@@ -213,11 +234,14 @@ const vyxDamageStack = [] // damage events nest (thorns, chained procs), so this
 // Cached per damage type; the server script clears the cache on every /reload.
 function vyxIsRebuiltByLodestone(source) {
   let id = global.vyxGetDamageTypeId(source)
+  if (!id) return false
   let cache = global.vyxCombatHooks.magicTypes
   if (cache[id] === undefined) {
     let tagged = false
     source.typeHolder().tags().forEach(tag => {
-      if (String(tag).indexOf('c:is_magic]') >= 0) tagged = true
+      var tagId = String(tag)
+      try { if (tag.location) tagId = String(tag.location()) } catch (te) { vyxLibErr('lodestoneTagLoc', te) }
+      if (tagId === 'c:is_magic' || tagId.indexOf('c:is_magic]') >= 0) tagged = true
     })
     cache[id] = tagged
   }
@@ -228,7 +252,7 @@ let vyxPipelineLogged = false
 function vyxPipelineErr(e) {
   if (vyxPipelineLogged) return
   vyxPipelineLogged = true
-  console.error('[Vyx CombatLib] damage pipeline: ' + e)
+  console.warn('[Vyx CombatLib] damage pipeline: ' + e)
 }
 
 NativeEvents.onEvent('highest', VyxDamagePre, event => {
@@ -248,7 +272,7 @@ NativeEvents.onEvent('lowest', VyxDamagePre, event => {
       }
     }
     let original = Number(event.getOriginalDamage())
-    if (before !== null && original > 0 && Math.abs(before - original) > 0.001 && vyxIsRebuiltByLodestone(event.getSource())) {
+    if (before !== null && isFinite(before) && original > 0 && Math.abs(before - original) > 0.001 && vyxIsRebuiltByLodestone(event.getSource())) {
       event.setNewDamage(Number(event.getNewDamage()) * (before / original))
     }
   } catch (e) {

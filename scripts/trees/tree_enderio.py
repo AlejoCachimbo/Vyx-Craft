@@ -35,7 +35,7 @@ TREES = [
                 "size": 1.2,
                 "desc": [
                     "Dig down to bedrock, light the top of bedrock blocks with Flint and Steel, and let the fire burn out naturally. Each extinguished fire has a chance to drop Grains of Infinity.",
-                    "Grains of Infinity are needed for Void Chassis, Basic Capacitors, and Infinity Bimetal Gears. Gather a small stack on your first trip down.",
+                    "Grains of Infinity are needed for Void Chassis, Basic Capacitors, and Iron Gears. Gather a small stack on your first trip down.",
                 ],
             },
             {
@@ -51,8 +51,8 @@ TREES = [
                 "xp": 55,
                 "shape": "square",
                 "desc": [
-                    "Craft a Void Chassis from Iron Ingots, Iron Bars, and Grains of Infinity, then build a Stirling Generator to burn coal, charcoal, or Coal Coke into FE.",
-                    "Every Ender IO machine requires a Capacitor in its bottom-left upgrade slot before it can hold power or run. Start with a Basic Capacitor (Grains of Infinity, Copper, and Gold Nuggets).",
+                    "Craft a Void Chassis from Iron Ingots and Grains of Infinity, then build a Stirling Generator to burn coal, charcoal, or Coal Coke into FE.",
+                    "Every Ender IO machine requires a Capacitor in its capacitor slot before it can hold power or run. Start with a Basic Capacitor (Grains of Infinity, Copper, and Gold Nuggets).",
                 ],
             },
             {
@@ -104,7 +104,7 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.2,
                 "desc": [
-                    "Upgrade Basic Capacitors into Double-Layer Capacitors, then into Octadic Capacitors using Vibrant Alloy, Glowstone, and a Pressure Lattice keystone — press R in EMI for the exact recipe.",
+                    "Upgrade Basic Capacitors into Double-Layer Capacitors, then into Octadic Capacitors using Vibrant Alloy, Double-Layer Capacitors, and a Pressure Lattice keystone — press R in EMI for the exact recipe.",
                     "Higher capacitors drastically boost machine speed and energy capacity. You can also place Basic, Advanced, or Vibrant Capacitor Banks side by side to form a shared multiblock power buffer.",
                 ],
             },
@@ -229,7 +229,7 @@ TREES = [
                 "shape": "circle",
                 "desc": [
                     "Surround a Diamond with Pulsating Alloy Nuggets for a Pulsating Crystal, or an Emerald with Vibrant Alloy Nuggets for a Vibrant Crystal. Bind an Enderman soul to a Vibrant Crystal in the Soul Binder for an Ender Crystal.",
-                    "These crystals unlock Travel Anchors, the Staff of Travelling, Powered Spawners, and high-tier Photovoltaic Modules.",
+                    "These crystals unlock Travel Anchors, the Staff of Travelling, and Powered Spawners.",
                 ],
             },
             {
@@ -266,7 +266,7 @@ TREES = [
                 "shape": "square",
                 "desc": [
                     "Combine Gravel, Sand, and Clay into Conduit Binder Composite, then smelt it into Conduit Binder. Every Ender IO conduit recipe uses binder as its outer casing.",
-                    "Hold a Yeta Wrench and shift-scroll to toggle conduit visibility by type, making it easy to configure or break a single conduit inside a crowded bundle.",
+                    "Hold a Yeta Wrench to hide facades and see the conduits behind them, making it easy to configure or break a single conduit inside a crowded bundle.",
                 ],
             },
             {
@@ -318,7 +318,7 @@ TREES = [
                 "shape": "circle",
                 "desc": [
                     "Craft Conduit Facades from Conduit Binder and paint them in the Painting Machine to mimic any solid block texture. Right-click a conduit bundle with a painted facade to conceal it.",
-                    "Hold your Yeta Wrench to see straight through facades when editing wiring. You can also paint Travel Anchors and Fused Quartz in the Painting Machine.",
+                    "Hold your Yeta Wrench to see straight through facades when editing wiring. You can also paint Travel Anchors in the Painting Machine.",
                 ],
             },
             {
@@ -372,7 +372,7 @@ TREES = [
                 "shape": "square",
                 "desc": [
                     "Craft the VAT from a Void Chassis, Barrel, Iron Gear, Conductive Alloy, Redstone Alloy, and Dark Steel. Feed an input fluid plus two reagent items to brew specialized Ender IO liquids.",
-                    "Brew Nutrient Distillation (for Soul Engines and Zombie Generators), Hootch, Fire Water, Rocket Fuel, Liquid Sunshine, Cloud Seed, and Dew of the Void.",
+                    "Brew Nutrient Distillation (for Soul Engines), Hootch, Fire Water, Rocket Fuel, Liquid Sunshine, Cloud Seed, and Dew of the Void.",
                 ],
             },
             {
@@ -389,7 +389,7 @@ TREES = [
                 "shape": "square",
                 "desc": [
                     "Craft an Enchanter using Iron's Spellbooks Arcane Ingots (instead of Diamonds) with Dark Steel, a Book, and a Lectern — press R in EMI for the exact recipe. It needs no FE, only a Book and Quill, Lapis Lazuli, a reagent item, and player XP.",
-                    "Check EMI for every enchantment reagent: for example, Dark Steel makes Unbreaking, Emeralds make Mending or Silk Touch depending on recipe, and Blaze Powder or Quartz craft combat enchants reliably.",
+                    "Check EMI for every enchantment reagent: for example, Obsidian makes Unbreaking, a Void Vial makes Mending, a Slimeball makes Silk Touch, an Emerald makes Fortune, and Quartz makes Sharpness.",
                 ],
             },
             {
@@ -423,7 +423,7 @@ TREES = [
                 "shape": "square",
                 "desc": [
                     "Craft a Farming Station from an Ensouled Chassis, Dark Steel, Soularium, Energized Bimetal Gears, Pulsating Crystal, and a Z-Logic Controller.",
-                    "Insert a Capacitor, seeds or saplings in the four quadrant slots, and a Hoe, Axe, or Shears. Supply FE to automate crops, trees, and flowers across a radius scaled by your capacitor.",
+                    "Insert a Capacitor, seeds or saplings in the four quadrant slots, and a Hoe, Axe, or Shears. Supply FE to automate crops, trees, and flowers in its working range.",
                 ],
             },
             # =================================================================
@@ -438,12 +438,12 @@ TREES = [
                 "deps": ["eio_ensouled_chassis"],
                 "item": "enderio:soul_vial enderio:dark_steel_sword",
                 "icon": "enderio:dark_steel_sword",
-                "reward": "enderio:soul_vial*4 minecraft:ender_pearl*4",
+                "reward": "enderio:soul_vial minecraft:ender_pearl*4",
                 "xp": 160,
                 "shape": "square",
                 "desc": [
-                    "Right-click any non-boss mob with an empty Soul Vial (Soularium plus Fused Quartz) to trap it inside, then feed the filled vial into the Soul Binder or release the mob elsewhere.",
-                    "Forge The Ender (enderio:dark_steel_sword) from Dark Steel and Obsidian. It boosts mob head and Ender Pearl drops, making Slice'N'Splice ingredients easy to gather.",
+                    "Right-click a mob with an empty Soul Vial (Soularium plus Fused Quartz) to trap it inside (bosses and blacklisted mobs cannot be captured), then feed the filled vial into the Soul Binder or release the mob elsewhere.",
+                    "Forge The Ender (enderio:dark_steel_sword) from Dark Steel. It has a 7 percent chance to drop a mob head on a killing blow, making Slice'N'Splice ingredients easier to gather.",
                 ],
             },
             {
@@ -459,7 +459,7 @@ TREES = [
                 "xp": 190,
                 "shape": "square",
                 "desc": [
-                    "Bind a supported mob soul into a Soul Engine in the Soul Binder, insert a Capacitor, and pipe in its required fluid (such as Nutrient Distillation or Hootch from the VAT) to generate steady FE.",
+                    "Bind a supported mob soul into a Soul Engine in the Soul Binder, insert a Capacitor, and pipe in its required fluid (Zombie souls use Nutrient Distillation, Blaze souls use lava, and Enderman souls use Dew of the Void) to generate steady FE.",
                     "Different bound mobs accept different fuels and output different power rates; check EMI for each mob's fuel pairing.",
                 ],
             },

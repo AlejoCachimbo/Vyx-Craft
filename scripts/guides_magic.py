@@ -100,7 +100,7 @@ GUIDES = [
             (
                 "Arcane Anvil",
                 "irons_spellbooks:arcane_anvil",
-                "Build an Arcane Anvil with three amethyst blocks, one diamond, two polished deepslate, and an anvil. Use it to merge two matching scrolls into a stronger level, imbue scrolls onto gear, or socket Upgrade Orbs.",
+                "Build an Arcane Anvil with three Ars Nouveau Source Gem Blocks, one diamond, two polished deepslate, and an anvil. Use it to merge two matching scrolls into a stronger level, imbue scrolls onto gear, or socket Upgrade Orbs.",
                 "Keep a Shriving Stone crafted from raw iron and amethyst nearby to clear unwanted upgrades off armor or staves. Combine higher scrolls carefully because every level jump raises mana cost.",
             ),
             (
@@ -118,7 +118,7 @@ GUIDES = [
             (
                 "Ancient Codex",
                 "irons_spellbooks:netherite_spell_book",
-                "Craft the twelve-slot Ancient Codex with three Arcane Cloth, one netherite ingot, two Blood Vials, one Ruined Book from sculk cities, and one Bottle o' Lightning from a charged creeper. Bottle lightning by right-clicking a charged creeper with an empty glass bottle.",
+                "Craft the twelve-slot Ancient Codex with four Magic Cloth, one netherite ingot, two Spellsteel Sigil keystones, one Ruined Book from sculk cities, and one Bottle o' Lightning from a charged creeper. Bottle lightning by right-clicking a charged creeper with an empty glass bottle.",
                 "For Eldritch spells, craft an Eldritch Manuscript from four Reinforced Echo Shards, two paper, two Legendary Ink, and a Tier 3 boss trophy. Remember a Wilden Tribute with Void Metal and Epic Ink crafts two Legendary Ink.",
             ),
         ],

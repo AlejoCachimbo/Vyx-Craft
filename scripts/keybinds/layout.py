@@ -741,6 +741,8 @@ LAYOUT: list[Bind] = [
          "Physics Staff Scroll Up", "Unbound (Rare / Duplicate)", "Create Aeronautics / Simulated", "Keyboard fallback for mouse wheel; mod default unbound."),
     Bind("simulated.keyinfo.scroll_down", UNBOUND, "NONE", UNBOUND, "NONE",
          "Physics Staff Scroll Down", "Unbound (Rare / Duplicate)", "Create Aeronautics / Simulated", "Keyboard fallback for mouse wheel; mod default unbound."),
+    Bind("key.mekanismadditions.voice", UNBOUND, "NONE", "key.keyboard.u", "NONE",
+         "Walkie Talkie Voice (Hold)", "Unbound (Rare / Duplicate)", "Mekanism Additions", "Conflicted with Relics abilities on U; niche walkie-talkie push-to-talk, bind manually if you carry one."),
 
     # --- Optional Extra Slots & Per-Upgrade Toggles (Mod Default Unbound) ---
     *(
@@ -914,7 +916,7 @@ def write_docs_md() -> None:
         "     Armr Ars+ Zoom Cast Bag  New  Map  Cat Goet Cmd",
         "     Abil Next      Iron Back Wpt  Wrld Boot Focs Srvt",
         "",
-        "  [F6: Pneumatic Armor]  [F8: Create Logistics]  [F9: Vehicles/Aero]",
+        "  [F6: Pneumatic Armor]  [F7: Dragon View]  [F8: Create Logistics]  [F9: Vehicles/Aero]",
         "  [Ctrl+F10: IE Chem]     [F12: Steam 'n' Rails]  [Left Alt: Modifier]",
         "```",
         "",

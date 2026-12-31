@@ -31,7 +31,7 @@ TREES = [
                 "size": 1.2,
                 "desc": [
                     "Choose from six dark arts: Vampire Lord (blood and minions), Necromancer (undead army), Blood Mage (altars and blood spells), Soul Reaper (scythes and spirits), Demonologist (bound spirit pacts), and Dark Covenist (cauldrons, brooms, and coven hexes).",
-                    "Warning: Vampire transforms you and cannot be mixed with Werewolf (now under The Primordial path). Vampires burn in sun and fear garlic. Drink milk before turning, or cure later with an Altar of Cleansing.",
+                    "Warning: turning into a vampire is a lasting transformation, and Werewolf now sits under The Primordial path, so pick one night form to focus first. Vampires burn in sun and fear garlic. Drink milk before turning, or cure later with an Altar of Cleansing.",
                     "Follow any of the six branches on this page. Each Specialization's hexagonal Tier 2->3 Gateway Milestone unlocks 5 Apex Specializations listed along the outer edge of its branch. Master both Pure Occultist Apexes (Blood Binder and Undying Sovereign) to ascend your Emblem to Paragon tier.",
                 ],
             },
@@ -66,7 +66,7 @@ TREES = [
                 "xp": 65,
                 "shape": "square",
                 "desc": [
-                    "Forage Mandrake Root and wild Sage in swamp groves and dark woodlands to stock your apothecary and open the Dark Covenist branch on this page.",
+                    "Forage Mandrake Root and wild Sage in swamps to stock your apothecary and open the Dark Covenist branch on this page.",
                     "These staple coven herbs fuel Hexerei Mixing Cauldrons, flying brooms, and Hexalia rituals alongside Goety's dark brews. (Alpha Werewolf now resides under The Primordial path.)",
                 ],
             },
@@ -102,7 +102,7 @@ TREES = [
                 "shape": "square",
                 "legacy": "09_sanguine_cult_sovereign:u1",
                 "desc": [
-                    "Collect Condensed Blood from EvilCraft blood stains, Dark Gems, or Blood Extractors. In Vyx-Craft, blood fluids are unified across mods and anchor the Blood Mage branch on this page.",
+                    "Make Condensed Blood in this pack by compacting sugar with 1,000 mB of Essentia Vitae in a Create Basin, or find it in chest loot. In Vyx-Craft, blood fluids convert across mods and anchor the Blood Mage branch on this page.",
                     "Two Condensed Blood plus a bucket craft a NeoVitae Bucket of Essentia Vitae, and one Condensed Blood plus two glass bottles crafts two Iron's Spellbooks Blood Vials.",
                 ],
             },
@@ -119,7 +119,7 @@ TREES = [
                 "xp": 95,
                 "shape": "hexagon",
                 "desc": [
-                    "Convert blood freely between EvilCraft Blood Buckets, NeoVitae Essentia Vitae Buckets, and Iron's Spellbooks Blood Vials in your crafting grid or a Create Mechanical Mixer.",
+                    "Convert blood between EvilCraft Blood Buckets, NeoVitae Essentia Vitae Buckets, and Iron's Spellbooks Blood Vials in your crafting grid. A Create Mechanical Mixer also converts 250 mB of Essentia Vitae into 250 mB of EvilCraft Blood.",
                     "This bridge lets one mob farm or Ara Vitae power EvilCraft infusion, NeoVitae rituals, and Iron's blood spells at the same time. Follow the Blood Mage branch on this page for full progression.",
                 ],
             },
@@ -172,7 +172,7 @@ TREES = [
                 "xp": 45,
                 "shape": "square",
                 "desc": [
-                    "Craft a Crude Scythe to cleave elemental spirits out of slain mobs. Different mobs yield Sacred, Wicked, Arcane, Eldritch, Aerial, Aqueous, Earthen, and Infernal spirits.",
+                    "Craft a Crude Scythe to cleave elemental spirits out of slain mobs. Different mobs yield Sacred, Wicked, Arcane, Eldritch, Umbral, Aerial, Aqueous, Earthen, and Infernal spirits.",
                     "Malum spirits fuel Spirit Altars, EvilCraft crossovers, and deterministic Grave's Dust recipes in Vyx-Craft. Follow the Soul Reaper branch on this page to master Malum, EvilCraft, Forbidden and Arcanus, and Corail Tombstone.",
                 ],
             },
@@ -189,7 +189,7 @@ TREES = [
                 "xp": 65,
                 "shape": "square",
                 "desc": [
-                    "Craft the Dictionary of Spirits and White Chalk. Eat Demon's Dream fruit to gain Third Eye, break Otherworld Trees, and burn materials in Spiritfire for Otherstone and Otherworld Ashes.",
+                    "Craft the Dictionary of Spirits and White Chalk. Eat Demon's Dream fruit for a chance to gain Third Eye, break Otherworld Trees, and burn materials in Spiritfire for Otherstone and Otherworld Ashes.",
                     "Occultism pentacles summon Foliots, Djinni, Afrits, and Marids for ore crushing and dimensional storage. Follow the Demonologist branch on this page to connect Occultism, Goety, Thaumaturge, and digital spirit vaults.",
                 ],
             },
@@ -206,7 +206,7 @@ TREES = [
                 "xp": 110,
                 "shape": "hexagon",
                 "desc": [
-                    "Craft Spirit Attuned Gems and Salis Mundus to connect Occultism binding with Thaumaturge alchemy and Infusion Altars.",
+                    "Craft Spirit Attuned Gems and gather Salis Mundus (it has no crafting recipe in this pack. Loot it from Thaumaturge loot crates, urns, chests and loot bags) to connect Occultism binding with Thaumaturge alchemy and Infusion Altars.",
                     "In Vyx-Craft, Spirit Attuned Gems also craft Raw Demonite when paired with EvilCraft Dark Gems, NeoVitae Tabula Robur, and Malum Infernal Spirits.",
                 ],
             },
@@ -214,7 +214,7 @@ TREES = [
             {
                 "id": "oc_capstone",
                 "title": "Master of the Occult",
-                "subtitle": "Walk at least two Occultist branches and forge Tier 3 dark metals",
+                "subtitle": "Join two Occultist crafts and forge Tier 3 dark metals",
                 "x": 14.5,
                 "y": 0.0,
                 "deps": ["oc_night_mastery", "oc_blood_bridge", "oc_necro_bridge", "oc_pact_mastery"],
@@ -226,7 +226,7 @@ TREES = [
                 "shape": "octagon",
                 "size": 1.4,
                 "desc": [
-                    "Finish at least two Occultist branches, then gather Iesnium, Goety Dark Ingots, and NeoVitae Hellforged Ingots to prove your Tier 3 dark magic reach.",
+                    "Finish at least two of the four trunk quests before this one. Then gather two ingots of each of three dark metals: Iesnium Ingots (Demonologist), Goety Dark Ingots (Necromancer), and NeoVitae Hellforged Ingots (Blood Mage). A co-op partner can supply a metal you have not smelted yet.",
                     "Claiming this capstone awards the Emblem of the Occultist. Pairing any two different main path Emblems unlocks shared mid-game recipes in EMI, and you can tackle the optional Tier 5 legend trial to the right.",
                 ],
             },
@@ -243,7 +243,7 @@ TREES = [
                 "xp": 500,
                 "shape": "octagon",
                 "desc": [
-                    "Optional endgame challenge. Complete the Hephaestus Forge ritual for an Eternal Stella and empower a Divinus Activation Crystal for NeoVitae's highest Deus rituals.",
+                    "Optional endgame challenge. Craft an Eternal Stella with the shaped recipe in EMI (Heart of the Deep, Stellarite Pieces, Dark Tier 3 reagents, and Reinforced Echo Shards) and empower a Divinus Activation Crystal for NeoVitae's highest Deus rituals.",
                     "Holding both proves you pushed dark alchemy and blood rituals to the pack's final tier.",
                 ],
             },
@@ -258,7 +258,7 @@ TREES = [
                 "item": {"type": "checkmark"},
                 "icon": "vyx:paragon_occultist",
                 "reward": "vyx:paragon_occultist minecraft:nether_star",
-                "xp": 1000,
+                "xp": 600,
                 "shape": "hexagon",
                 "size": 1.4,
                 "desc": [
@@ -276,6 +276,7 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_vampire",
+        "group": "p_occultist",
         "title": "Vampire Lord",
         "icon": "vyx:emblem_vampire",
         "gateway": "vp_baron",
@@ -356,7 +357,7 @@ TREES = [
                 "shape": "square",
                 "desc": [
                     "In this pack the Vampirism Blood Grinder needs a Create Chute instead of a vanilla hopper. Feed mob drops through the chute to grind blood automatically while placing an EvilCraft Powered Sanguinary Pedestal to drain nearby blood stains.",
-                    "Pairing EvilCraft pedestals with Vampirism grinding doubles your harvest from every raid and feeds liquid blood directly into your NeoVitae and spellcasting reserves.",
+                    "Pairing EvilCraft pedestals with Vampirism grinding grows your harvest from every raid and feeds liquid blood directly into your NeoVitae and spellcasting reserves.",
                 ],
             },
             {
@@ -385,11 +386,11 @@ TREES = [
                 "deps": ["vp_create_blood"],
                 "item": "create_vampirism:blood_generator vampirism:blood_infused_iron_ingot*2",
                 "icon": "create_vampirism:blood_generator",
-                "reward": "create:brass_ingot*6 vampirism:blood_infused_iron_ingot*4",
+                "reward": "create:brass_ingot*6 vampirism:blood_bottle*4",
                 "xp": 215,
                 "shape": "hexagon",
                 "desc": [
-                    "Complete the six-loop sequenced assembly deploying Curse of Vampires onto a Sturdy Sheet to build a Blood Generator, and smelt Blood-Infused Iron for upgraded vampire gear.",
+                    "Complete the six-loop sequenced assembly deploying Curse of Vampires onto an obsidian plate to build a Blood Generator, and craft Blood-Infused Iron Ingots by mixing an iron ingot with 250 mB of Vampirism blood in a Create Mechanical Mixer.",
                     "The Blood Generator turns your blood infrastructure into Create rotational power, letting your castle run mechanical workshops directly off your blood supply.",
                 ],
             },
@@ -442,8 +443,8 @@ TREES = [
                 "xp": 200,
                 "shape": "square",
                 "desc": [
-                    "Blast Piles of Dark Metal dropped by Born in Chaos night mobs into Dark Metal Ingots, craft a Graveyard Bone Dagger to harvest blood from creatures during graveyard raids, and forge a Vampirism Heart Seeker sword.",
-                    "Dark Metal armor gives wither resistance and low-health rampage, rounding out your vampire melee kit while your Heart Seeker cuts down hunters and rival bosses.",
+                    "Blast Piles of Dark Metal dropped by Born in Chaos night mobs into Dark Metal Ingots, craft a Graveyard Bone Dagger, and forge a Vampirism Heart Seeker sword.",
+                    "A full Dark Metal armor set gives wither resistance and low-health rampage, rounding out your vampire melee kit while your Heart Seeker cuts down hunters and rival bosses.",
                 ],
             },
             {
@@ -460,7 +461,7 @@ TREES = [
                 "shape": "hexagon",
                 "desc": [
                     "Once you reach max Vampire level, speak to a Vampire Task Master to earn Vampire Lord status. Lord levels increase how many Vampire Minions you can command and grant aura buffs to nearby allies.",
-                    "Assign minions to collect blood bottles, gather hunter loot, guard your territory, or follow you into combat, and boost their stats with Minion Upgrades.",
+                    "The Simple Minion Upgrade in this task is a Task Master reward at Lord level 2: kill 8 Advanced Hunters and hand over 16 Gold Blocks, then apply the upgrade to a minion. Assign minions to collect blood bottles, gather hunter loot, guard your territory, or follow you into combat.",
                 ],
             },
             # --- Bottom branch: NeoVitae + Vampiric Spellbook + Keystone ---
@@ -477,7 +478,7 @@ TREES = [
                 "xp": 125,
                 "shape": "square",
                 "desc": [
-                    "Build a NeoVitae Blood Tank alongside your Vampirism and EvilCraft Blood Buckets. Blood fluids convert cleanly between EvilCraft, NeoVitae, and Iron's Blood Vials in Vyx-Craft.",
+                    "Build a NeoVitae Blood Tank alongside your Vampirism and EvilCraft Blood Buckets. Convert Essentia Vitae to Vampirism blood in a Create Mechanical Mixer, then fill a bucket from a tank holding that blood to get a Vampirism Blood Bucket. Blood fluids convert cleanly between EvilCraft, NeoVitae, and Iron's Blood Vials in Vyx-Craft.",
                     "Trade with an allied Blood Mage: you supply Blood-Infused Iron and minion-gathered blood reserves, while they supply high-tier NeoVitae slates, runes, and ritual automation.",
                 ],
             },
@@ -494,7 +495,7 @@ TREES = [
                 "xp": 180,
                 "shape": "square",
                 "desc": [
-                    "In this pack the Iron's Spellbooks Vampiric Spell Book needs Vampirism Blood-Infused Iron Ingots instead of Arcane Ingots. Pair it with Blood Runes and a Vampire Cloak to boost Blood Slash and Blood Step spells.",
+                    "In this pack the shaped Iron's Spellbooks Vampiric Spell Book recipe uses Vampirism Blood-Infused Iron Ingots. Pair it with Blood Runes and a Vampire Cloak to boost Blood Slash and Blood Step spells.",
                     "Craft Blood Vials directly from EvilCraft Condensed Blood or NeoVitae buckets so your melee vampire build can weave crimson spells without stopping.",
                 ],
             },
@@ -562,6 +563,7 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_necromancer",
+        "group": "p_occultist",
         "title": "Necromancer",
         "icon": "vyx:emblem_necromancer",
         "gateway": "nc_crown",
@@ -607,7 +609,7 @@ TREES = [
                 "xp": 85,
                 "shape": "square",
                 "desc": [
-                    "Place a Cursed Infuser directly on top of a mob spawner to infuse Ectoplasm, Cursed Metal, and Animation Cores. Then build a Dark Altar surrounded by Pedestals.",
+                    "Place a Cursed Infuser directly on top of a mob spawner to infuse Ectoplasm and Cursed Metal. Animation Cores come from Dark Altar rituals. Then build a Dark Altar surrounded by Pedestals.",
                     "Necroturgy rituals on a Dark Altar require nighttime and nearby undead structure blocks like mossy cobblestone or stone bricks. Check your Goety guide for each ritual's layout.",
                 ],
             },
@@ -661,7 +663,7 @@ TREES = [
                 "shape": "hexagon",
                 "legacy": "09_sanguine_cult_sovereign:u2",
                 "desc": [
-                    "Craft Impregnated Diamonds from Grave's Dust and diamonds (or use Vyx-Craft's deterministic recipe with Malum Wicked Spirit and NeoVitae Tabula Rasa), bind a Grave Soul inside a Soul Receptacle, and smelt Refined Soulstone.",
+                    "Craft Impregnated Diamonds from Grave's Dust and diamonds (or use Vyx-Craft's deterministic recipe with Malum Wicked Spirit and NeoVitae Tabula Rasa), find a Receptacle of Soul on undead bosses or by trading ten Wither Skeleton Skulls to a Tier 3 Grave Guardian, and smelt Refined Soulstone from Soulstone Ore.",
                     "Keep a spare Impregnated Diamond ready: in this pack the Goety Totem of Souls requires one at its core.",
                 ],
             },
@@ -749,8 +751,8 @@ TREES = [
                 "xp": 255,
                 "shape": "hexagon",
                 "desc": [
-                    "In this pack the Goety Totem of Souls needs a Corail Tombstone Impregnated Diamond instead of a soul lantern. Pair it with an Arca for dimension-wide Soul Energy storage and a Soul Menderer forged from a Cursed Infuser, Anvil, Soul Campfire, and Shadow Essence.",
-                    "The Arca and Totem of Souls expand your Soul Energy pool while the Soul Menderer spends stored Soul Energy to repair your enchanted weapons and necromancer robes automatically.",
+                    "In this pack the Goety Totem of Souls needs a Corail Tombstone Impregnated Diamond instead of a soul lantern. Pair it with an Arca for global Soul Energy storage and a Soul Menderer forged from a Cursed Infuser, Anvil, Soul Campfire, Chiseled Shade Stone, and Shadow Essence.",
+                    "The Arca and Totem of Souls expand your Soul Energy pool. Place a Soul Menderer on a Cursed Cage holding a Totem, then put a damaged weapon or tool inside it to repair slowly with Soul Energy.",
                 ],
             },
             # --- Bottom branch: GoetyIron + Goety Cataclysm + Occultism Spirit Chambers ---
@@ -763,7 +765,7 @@ TREES = [
                 "deps": ["nc_altar"],
                 "item": "goetyiron:empty_common_arcane_focus goetyiron:hemolytic_ring irons_spellbooks:arcane_essence*4",
                 "icon": "goetyiron:hemolytic_ring",
-                "reward": "irons_spellbooks:arcane_essence*8 irons_spellbooks:blood_vial*4",
+                "reward": "irons_spellbooks:common_ink*2 irons_spellbooks:blood_vial*4",
                 "xp": 140,
                 "shape": "square",
                 "desc": [
@@ -801,7 +803,7 @@ TREES = [
                 "xp": 235,
                 "shape": "hexagon",
                 "desc": [
-                    "Born in Chaos Ethereal Spirits convert directly into Goety Ectoplasm in your crafting grid, while Occultism Soul Gems transport mobs into your ritual yard alongside Goety Soul Emeralds.",
+                    "Born in Chaos Ethereal Spirits craft into Goety Ectoplasm when combined with Fire Dust, while Occultism Soul Gems capture and release mobs (not bosses) alongside Goety Soul Emeralds.",
                     "Trade with an allied Demonologist: your undead legion guards their open-air chalk pentacles and feeds Ectoplasm to their ritual yard, while their Foliot and Marid crushers multiply ores for your Cursed Metal.",
                 ],
             },
@@ -820,8 +822,8 @@ TREES = [
                 "shape": "octagon",
                 "size": 1.4,
                 "desc": [
-                    "Read a Forbidden Scroll to unlock Forbidden research, then run the final Necroturgy ritual with Unholy Blood, a Totem of Undying, Echo Shard, End Crystal, Wither Rose, Enchanted Golden Apple, and a villager sacrifice to brew the Potion of Transformation.",
-                    "Drinking it during a full moon turns you into a Goety Lich with Soul Energy regeneration instead of hunger. Claiming this capstone awards the Emblem of the Necromancer.",
+                    "Read a Forbidden Scroll to unlock Forbidden research, then run the final Necroturgy ritual with Unholy Blood, Wither Rose, Honey Bottle, Echo Shard, Totem of Undying, End Crystal, Nether Wart, Ectoplasm, Enchanted Golden Apple, Nightshade Blossom, Fermented Spider Eye, Glowstone, and a villager sacrifice to brew the Potion of Transformation.",
+                    "Drink it on a full moon to become a Goety Lich: hunger stops, Soul Energy heals you, undead ignore you, and Harming heals while Healing harms you. Keep your Arca placed. Removing it can strip your Lichdom. Claiming this capstone awards the Emblem of the Necromancer.",
                 ],
             },
             {
@@ -868,6 +870,7 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_bloodmage",
+        "group": "p_occultist",
         "title": "Blood Mage",
         "icon": "vyx:emblem_bloodmage",
         "gateway": "bm_forge",
@@ -900,7 +903,7 @@ TREES = [
                 "legacy": "06_soulforge_mechanist:u1",
                 "desc": [
                     "Build and place an Ara Vitae, fill it with Essentia Vitae, and infuse stone into Tabula Rasa slates. Bind a Novicius Orb of Vitae to start filling your personal Soul Network.",
-                    "Surround the altar with Blank Runes, Speed Runes, and Sacrifice Runes to upgrade it through Tiers 2 through 5.",
+                    "Surround the altar with Blank Runes, Speed Runes, and Sacrifice Runes to advance its tiers.",
                 ],
             },
             {
@@ -966,7 +969,7 @@ TREES = [
                 "deps": ["bm_thaum_malum"],
                 "item": "evilcraft:purifier apotheosis:gem_fused_slate*2 apotheosis:gem_dust*4",
                 "icon": "evilcraft:purifier",
-                "reward": "apotheosis:gem_dust*6 minecraft:book*8",
+                "reward": "evilcraft:hardened_blood_shard*4 minecraft:book*8",
                 "xp": 200,
                 "shape": "square",
                 "desc": [
@@ -1024,7 +1027,7 @@ TREES = [
                 "shape": "square",
                 "desc": [
                     "Build a Hellfire Forge to shape Demon Will harvested from mobs into Tartaric Gems and Sentient gear.",
-                    "Your Sentient Sword scales its damage and effects with the Demon Will you carry, and its kills can simultaneously fill an EvilCraft Blood Extractor.",
+                    "Your Sentient Sword scales its damage with the Demon Will you carry, and a charged Spiritus Gem increases the Spiritus you harvest from kills.",
                     "Gateway Milestone: Completing this unlocks Blood Mage's 5 Apex Specializations — Blood Binder (Pure Occultist Master), Abyssal Sovereign, Blood Engineer, Sanguine Overlord, and Soul Reaver.",
                 ],
             },
@@ -1042,7 +1045,7 @@ TREES = [
                 "shape": "hexagon",
                 "legacy": "03_dread_occultist:l5",
                 "desc": [
-                    "Upgrade your Ara Vitae to Tier 4 and infuse a Dominus Orb of Vitae (Archmage Blood Orb) alongside Vampirism Enhanced Blood-Infused Iron to expand your Soul Network capacity.",
+                    "Upgrade your Ara Vitae to Tier 4, infuse a Dominus Orb of Vitae (Archmage Blood Orb) to expand your Soul Network capacity, and also bring two Enhanced Blood-Infused Iron Ingots.",
                     "Tier 4 unlocks reinforced runes, advanced sigils, and the AE2 Blood Assembler from Blood Magic Addon.",
                 ],
             },
@@ -1060,7 +1063,7 @@ TREES = [
                 "xp": 145,
                 "shape": "square",
                 "desc": [
-                    "In Vyx-Craft, one Essentia Vitae Bucket or EvilCraft Blood Bucket plus four glass bottles crafts four Iron's Spellbooks Blood Vials directly. Upgrade to an Apprentice Blood Orb alongside Blank Runes and a Blood Staff.",
+                    "In Vyx-Craft, one Essentia Vitae Bucket or EvilCraft Blood Bucket plus four glass bottles crafts four Iron's Spellbooks Blood Vials directly. Upgrade to an Apprentice Blood Orb alongside Blank Runes and a Blood Staff. The Blood Staff drops from the Dead King.",
                     "Channel your altar blood economy into high-tier crimson spells and Blood Runes without running dry between fights.",
                 ],
             },
@@ -1111,7 +1114,7 @@ TREES = [
                 "xp": 260,
                 "shape": "hexagon",
                 "desc": [
-                    "Craft the Blood Generator from Reinforced Sacrifice and Self-Sacrifice Runes, Tabula Ampoules, and an AE2 Dense Energy Cell.",
+                    "Craft the Blood Generator from Reinforced Sacrifice and Self-Sacrifice Runes, 4 Tabula Ampoules, and an AE2 Dense Energy Cell. Ampoules have no crafting recipe: a Syringe Throwing Dagger kill drops them, and tougher mobs drop more.",
                     "Trade with an allied Network Architect: they supply AE2 fluid cells, interfaces, and energy cells, while your Blood Generator converts mob-farm Life Essence straight into AE2 network power.",
                 ],
             },
@@ -1164,7 +1167,7 @@ TREES = [
                 "xp": 280,
                 "shape": "octagon",
                 "desc": [
-                    "After Breaching the Edge of Demon Realm, perform the Highway to Hell ritual to enter the Endless Demon Realm dungeon. Carry a Mine Entrance Key (forged from a Tabula Animata, Echo Shard, diamond, and Simple Dungeon Key, or looted in standard dungeon chests and spawners).",
+                    "After Breaching the Edge of Demon Realm, perform the Highway to Hell ritual to enter the Endless Demon Realm dungeon. Carry a Mine Entrance Key (forged from a Tabula Animata, Echo Shard, diamond, and Simple Dungeon Key, or looted in standard dungeon chests).",
                     "Once a roar echoes through the halls, unlock the Foreman's chamber with your Mine Entrance Key and defeat Daemonium Doloris (Tier 3) to claim Mine Dungeon Keys for deeper Demonite veins.",
                 ],
             },
@@ -1178,6 +1181,7 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_reaper",
+        "group": "p_occultist",
         "title": "Soul Reaper",
         "icon": "vyx:emblem_reaper",
         "gateway": "rp_void",
@@ -1256,7 +1260,7 @@ TREES = [
                 "deps": ["rp_box"],
                 "item": "evilcraft:spirit_furnace evilcraft:dark_blood_brick*8",
                 "icon": "evilcraft:spirit_furnace",
-                "reward": "evilcraft:dark_blood_brick*16 evilcraft:condensed_blood*6",
+                "reward": "evilcraft:dark_gem*4 evilcraft:condensed_blood*6",
                 "xp": 185,
                 "shape": "hexagon",
                 "legacy": "09_sanguine_cult_sovereign:f2",
@@ -1274,7 +1278,7 @@ TREES = [
                 "deps": ["rp_furnace"],
                 "item": "l2hostility:bottle_of_curse l2complements:cursed_droplet*2 goety:ectoplasm*4",
                 "icon": "l2hostility:bottle_of_curse",
-                "reward": "l2complements:soul_fire_charge*4 goety:ectoplasm*6",
+                "reward": "l2complements:soul_fire_charge*4 malum:hex_ash*4",
                 "xp": 215,
                 "shape": "square",
                 "desc": [
@@ -1296,7 +1300,7 @@ TREES = [
                 "shape": "hexagon",
                 "legacy": "03_dread_occultist:u2",
                 "desc": [
-                    "In this pack the EvilCraft Vengeance Pickaxe needs Malum Soulstained Steel Ingots instead of diamonds. Pair that Fortune V pickaxe with an EvilCraft Broom fueled by a Dark Tank and infuse Hallowed Gold for spirit trinkets.",
+                    "In this pack the EvilCraft Vengeance Pickaxe needs Malum Soulstained Steel Ingots instead of diamonds, and it comes with Fortune V and Vengeance III. Build an EvilCraft Broom by combining a Rod part, a Brush part, and a Cap part in your crafting grid, then infuse Hallowed Gold for spirit trinkets.",
                     "Trade with an allied Boss Slayer: you feed Spirit Furnace drops and soul-bound flight gear into their preparations, while they help you clear high-hostility arenas and bosses.",
                 ],
             },
@@ -1334,7 +1338,7 @@ TREES = [
                 "legacy": "03_dread_occultist:u4",
                 "desc": [
                     "Locate a Weeping Well deep underground and drop materials into its dark rift to pull out Void Salts, then craft a Spirit Crucible for focused spirit transmutation.",
-                    "Void Salts open Malum's deepest esoterica and are required to alloy Malignant Pewter.",
+                    "Void Salts open Malum's deepest esoterica. Malignant Lead comes separately, from Cthonic Gold offered at a Weeping Well.",
                     "Gateway Milestone: Completing this unlocks Soul Reaper's 5 Apex Specializations — Undying Sovereign (Pure Occultist Master), Grave Hunter, Soul Machinist, Soul Reaver, and Soul Skinner.",
                 ],
             },
@@ -1352,7 +1356,7 @@ TREES = [
                 "shape": "hexagon",
                 "legacy": "03_dread_occultist_shared:f3",
                 "desc": [
-                    "Transmute Void Salts into Malignant Lead and forge Malignant Pewter Ingots (or use Vyx-Craft's cross-mod occult alloy recipe) to unlock Malum's deepest combat metals.",
+                    "Turn Cthonic Gold into Malignant Lead at a Weeping Well (Void Favor), then forge Malignant Pewter Ingots with the recipes in EMI to unlock Malum's deepest combat metals.",
                     "Malignant Pewter crafts Malignant Stronghold armor and top-tier Malum weapons that scale with magic proficiency.",
                 ],
             },
@@ -1389,7 +1393,7 @@ TREES = [
                 "shape": "square",
                 "desc": [
                     "In this pack the Forbidden and Arcanus Soul Extractor needs Malum Refined Soulstone instead of a quartz block, and Corrupti Dust needs Graveyard Corruption instead of nether wart.",
-                    "Extract Souls from Soul Sand to feed a Hephaestus Forge and craft Aureal Bottles needed for Soulbound books and late-game relics.",
+                    "Extract Souls from Soul Sand to feed a Hephaestus Forge and craft Aureal Bottles for late-game relics.",
                 ],
             },
             {
@@ -1405,8 +1409,8 @@ TREES = [
                 "xp": 230,
                 "shape": "hexagon",
                 "desc": [
-                    "Craft Essence of Undeath and a Book of Soulbound (which has a deterministic Vyx-Craft recipe using Impregnated Diamond, Essence of Undeath, and an Aureal Bottle).",
-                    "Apply Soulbound to your Soulstained Scythe, EvilCraft Broom, and Malignant armor so they stay in your hands even after a lethal boss fight.",
+                    "Craft an Essence of Undeath with the shaped recipe (Bone, Rotten Flesh, a Tier 1 catalyst, two Tier 1 dark reagents, and four Grave's Dust), then craft the Book of Soulbound from a Book, a Necrotic Core keystone, two Diamonds, Lapis Lazuli, and Grave's Dust. The keystone is the Necromancer branch item, so finish that branch first if you do not have one.",
+                    "Hold the item you want protected in your offhand and use the book at a Soul-charged Decorative Grave to apply Soulbound. Apply it to your Soulstained Scythe, EvilCraft Broom, and Malignant armor so they stay with you after death.",
                 ],
             },
             {
@@ -1422,7 +1426,7 @@ TREES = [
                 "xp": 245,
                 "shape": "square",
                 "desc": [
-                    "Build a Silent Gear Alloy Forge, smelt Crimson Iron from the Nether, and forge an Occultism Spirit-Attuned Pickaxe Head so you can craft custom backup blades, mining tools, and repairable armor alongside your Malum scythes.",
+                    "Build a Silent Gear Alloy Forge, smelt Crimson Iron from the Nether, and forge an Occultism Spirit-Attuned Pickaxe Head for the Infused Pickaxe ritual, alongside your Malum scythes.",
                     "Trade with an allied Blade-Forged Knight: you provide Book of Soulbound protection, Spirit Furnace mob drops, and Void Salts, while they forge graded Silent Gear alloys and coatings for your kit.",
                 ],
             },
@@ -1489,6 +1493,7 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_demonologist",
+        "group": "p_occultist",
         "title": "Demonologist",
         "icon": "vyx:emblem_demonologist",
         "gateway": "dm_iesnium",
@@ -1519,7 +1524,7 @@ TREES = [
                 "size": 1.2,
                 "legacy": "03_dread_occultist:l1",
                 "desc": [
-                    "Purify Impure Gold Chalk in a furnace and craft a Chalk Brush to expand beyond starter White Chalk circles into binding pentacles.",
+                    "Burn Impure Yellow Chalk in Spiritfire to purify it into Gold Chalk (the main glyph chalk for possession rituals), and craft a Chalk Brush to erase pentacles cleanly.",
                     "Keep your Chalk Brush handy to clear and redraw pentacles cleanly as you unlock Foliot, Djinni, Afrit, and Marid tiers.",
                 ],
             },
@@ -1554,7 +1559,7 @@ TREES = [
                 "xp": 120,
                 "shape": "square",
                 "desc": [
-                    "Sprinkle Salis Mundus onto a bookshelf to open the Thaumonomicon and onto a vanilla cauldron to create a Thaumaturge Crucible, then dissolve items into Essentia for alchemical transmutation.",
+                    "Sprinkle Salis Mundus onto a bookshelf to open the Thaumonomicon and onto a vanilla cauldron to create a Thaumaturge Crucible, then dissolve items into Essentia for alchemical transmutation. Salis Mundus has no crafting recipe in this pack. Loot it from Thaumaturge loot crates, urns, chests and loot bags.",
                     "In Vyx-Craft, Essentia Crystals and Salis Mundus bridge directly with Ars Nouveau Source Gems and Iron's Spellbooks Arcane Essence for faster research and crafting.",
                 ],
             },
@@ -1588,8 +1593,8 @@ TREES = [
                 "xp": 210,
                 "shape": "square",
                 "desc": [
-                    "Smelt Arcane Crystal Ore for Arcane Crystal Dust, reap Malum Infernal Spirits from Nether mobs, and purify Purple Chalk for Djinni summoning circles.",
-                    "Infernal Spirits are required in this pack to mix Occultism Impure Red Chalk, linking Malum spirit reaping directly to your Afrit and Marid pentacles.",
+                    "Smelt Arcane Crystals for Arcane Crystal Dust, reap Malum Infernal Spirits from Nether mobs, and purify Purple Chalk, the main glyph chalk for Occultism infusions.",
+                    "Infernal Spirits are required in this pack to mix Occultism Impure Red Chalk, linking Malum spirit reaping directly to your Afrit pentacles.",
                 ],
             },
             {
@@ -1605,7 +1610,7 @@ TREES = [
                 "xp": 255,
                 "shape": "hexagon",
                 "desc": [
-                    "Craft the Runic Matrix with six primal Essentia Crystals, Nitor, and Arcane Stone Bricks, then balance symmetrical Arcane Pedestals and candles around it.",
+                    "Craft the Runic Matrix at an Arcane Workbench from a Nitor and four Arcane Stone Bricks, or build the Infusion Altar multiblock and use the dust trigger on it, then set Arcane Pedestals and candles around it.",
                     "Advance Eldritch research to forge Void Metal Ingots, which self-repair over time and serve as high-tier catalysts across Vyx-Craft's dark magic.",
                 ],
             },
@@ -1624,8 +1629,8 @@ TREES = [
                 "shape": "hexagon",
                 "legacy": "06_soulforge_mechanist:f2",
                 "desc": [
-                    "Bind a Djinni into a Dimensional Crystal Matrix and mount it on a Dimensional Storage Actuator. Add Storage Stabilizers around it to expand capacity.",
-                    "Store chalks, Thaumaturge crystals, and Goety ritual reagents in one magical hub that also connects cleanly to AE2 and Sophisticated Storage.",
+                    "Bind a Djinni, then run the craft_djinni ritual with a Bound Djinni book, 3 Quartz Blocks, and an Ender Pearl to craft a Dimensional Matrix. Craft the Storage Controller from the Matrix and a Storage Controller Base, then add Storage Stabilizers to expand capacity.",
+                    "Store chalks, Thaumaturge crystals, and Goety ritual reagents in one magical hub. The next quest wires it to AE2 and Sophisticated Storage.",
                 ],
             },
             {
@@ -1642,8 +1647,8 @@ TREES = [
                 "shape": "square",
                 "legacy": "03_dread_occultist:l3",
                 "desc": [
-                    "In this pack Occultism Impure Red Chalk needs a Malum Infernal Spirit instead of redstone dust. Summon an Unbound Afrit for Afrit Essence, burn Impure Red Chalk in Spiritfire, and mine Raw Iesnium Ore in the Nether with an Infused Pickaxe.",
-                    "Red Chalk unlocks Afrit 4x ore crushers and the higher summoning pentacles required for Marids.",
+                    "Mix Impure Red Chalk from Impure White Chalk, Afrit Essence, a Torchflower, and a Malum Infernal Spirit (the Infernal Spirit replaces redstone dust in this pack). Summon an Unbound Afrit for Afrit Essence, burn Impure Red Chalk in Spiritfire, and mine Raw Iesnium Ore in the Nether with an Infused Pickaxe. Wear Otherworld Goggles or use a Divination Rod to spot the ore, which looks like Netherrack.",
+                    "Red Chalk is the Afrit chalk. It unlocks Afrit pentacles, including the 4x Afrit Crusher.",
                     "Gateway Milestone: Completing this unlocks Demonologist's 5 Apex Specializations — Blood Binder (Pure Occultist Master), Dread Mechanist, Soul Machinist, Void Pilgrim, and Warlock.",
                 ],
             },
@@ -1678,8 +1683,8 @@ TREES = [
                 "xp": 245,
                 "shape": "hexagon",
                 "desc": [
-                    "In this pack the Occultism Inert Storage Accessor needs a Thaumaturge Thaumium Ingot instead of silver. Bind it to your Dimensional Storage Actuator, then attach an AE2 Storage Bus to both your Actuator and a Sophisticated Storage Controller.",
-                    "Trade with an allied Network Architect: you provide massive zero-power spirit storage and 6x Marid ore dusts, while they wire AE2 Storage Buses and autocrafting terminals into your ritual vault.",
+                    "Craft an Inert Storage Accessor (in this pack it needs a Thaumaturge Thaumium Ingot instead of silver), then run the craft_djinni ritual with a Bound Djinni book, the Inert Accessor, 2 Ender Pearls, and Quartz to make a Storage Accessor. Place an AE2 Storage Bus on your Dimensional Storage Actuator to expose it to your ME network.",
+                    "Trade with an allied Network Architect: you provide massive spirit storage and 6x Marid ore dusts, while they wire AE2 Storage Buses and autocrafting terminals into your ritual vault.",
                 ],
             },
             # --- Bottom branch: Goety Cursed Cage + Born in Chaos / Iron's Pacts + Unholy Vestments ---
@@ -1714,7 +1719,7 @@ TREES = [
                 "shape": "square",
                 "desc": [
                     "Compress Born in Chaos Dark Metal into a Dark Metal Block and pair it with Iron's Spellbooks Fire Runes and Arcane Ingots to prepare for summoning Goety's Apostle in the Nether.",
-                    "Born in Chaos Ethereal Spirits also craft directly into Goety Ectoplasm, keeping your Soul Energy supply topped up during demonic boss fights.",
+                    "Born in Chaos Ethereal Spirits also craft into Goety Ectoplasm when combined with Fire Dust, keeping your Soul Energy supply topped up during demonic boss fights.",
                 ],
             },
             {
@@ -1730,8 +1735,8 @@ TREES = [
                 "xp": 270,
                 "shape": "hexagon",
                 "desc": [
-                    "Summon and defeat Goety's Apostle (Tier 3) in the Nether to claim Unholy Blood, weave Unholy Fabric into the Unholy Hat and Unholy Robe, and stockpile Iron's Cinder Essence for fire-school casting.",
-                    "These vestments grant strong fire resistance and cut Soul Energy costs for Nether and demonic casting.",
+                    "Summon and defeat Goety's Apostle (Tier 3) in the Nether to claim Pure Unholy Blood (kills outside the Nether drop impure blood, which Unholy Fabric cannot use). Ritual-weave Unholy Fabric, then upgrade a Nether Crown and Nether Robe into the Unholy Hat and Unholy Robe, and stockpile Iron's Cinder Essence for fire-school casting.",
+                    "These vestments give immunity to fire and Burn Hexes, empower some spells with hellfire, and the hat reduces damage taken in the Nether while the robe resists hellfire damage.",
                 ],
             },
             # --- Capstone ---
@@ -1797,6 +1802,7 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_witch",
+        "group": "p_occultist",
         "title": "Dark Covenist",
         "gateway": "wi_hexalia_rituals",
         "icon": "vyx:emblem_witch",
@@ -1805,7 +1811,7 @@ TREES = [
             {"to": "vampirism", "x": 0.0, "y": -5.0},
             {"to": "path_vampire", "x": -2.5, "y": -5.0},
             {"to": "hexalia", "x": 5.0, "y": -5.0},
-            {"to": "path_necromancer", "x": 10.0, "y": -5.0},
+            {"to": "path_necromancer", "x": 7.5, "y": -7.5},
             {"to": "tombstone_necromancy", "x": 12.5, "y": -5.0},
             {"to": "goety", "x": 12.5, "y": -2.5},
             {"to": "kitchen", "x": 2.5, "y": 5.0},
@@ -1859,7 +1865,7 @@ TREES = [
                 "xp": 95,
                 "shape": "square",
                 "desc": [
-                    "Forage Vampirism Garlic near villages and Werewolves Wolfsbane in wild woods, then plant both beside your swamp herbs. Garlic is required to weave Hexalia's Purity Idol in this pack.",
+                    "Gather Vampirism Garlic from wild garlic patches and hunter loot, and Werewolves Wolfsbane in wild woods, then plant both beside your swamp herbs. One Purity Idol recipe uses Vampirism Garlic. Another uses a Holy Pearl and Hexalia Salt in this pack. See EMI for both.",
                     "Trade with the linked Vampire Lord path above: they trade excess blood bottles and night-foraged loot while you brew safe herbal counter-tonics and protective wards.",
                 ],
             },
@@ -1906,11 +1912,11 @@ TREES = [
                 "deps": ["wi_kitchen_prep", "wi_hexalia_brews"],
                 "item": "hexalia:mandrake_stew farmersdelight:beef_stew",
                 "icon": "hexalia:mandrake_stew",
-                "reward": "hexalia:rustic_oven hexalia:spicy_sandwich*4",
+                "reward": "hexalia:rustic_bottle*4 hexalia:spicy_sandwich*4",
                 "xp": 145,
                 "shape": "diamond",
                 "desc": [
-                    "Cook Mandrake Stew and Beef Stew in your Farmer's Delight Cooking Pot. The Rustic Oven you get as a reward has no recipe and decorates your hearth. Stacking Nourishment and Comfort food effects with herbal brews keeps your health full in deep dungeons.",
+                    "Cook Mandrake Stew and Beef Stew in your Farmer's Delight Cooking Pot. Stacking Nourishment and Comfort food effects with herbal brews keeps your health full in deep dungeons.",
                     "Open the linked Kitchen page below to expand your Rich Soil garden and multi-course feasts that pair with your brews and Goety crop-growth rituals.",
                 ],
             },
@@ -1921,7 +1927,7 @@ TREES = [
                 "subtitle": "Cure wild herbs and burn sage to protect your sanctuary",
                 "x": 5.0,
                 "y": -2.5,
-                "deps": ["wi_mixing_cauldron", "wi_ward_garden"],
+                "deps": ["wi_ward_garden"],
                 "item": "hexerei:herb_drying_rack hexerei:sage_burning_plate",
                 "icon": "hexerei:sage_burning_plate",
                 "reward": "hexerei:dried_sage_bundle*2 hexerei:candle*4",
@@ -1964,8 +1970,8 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.25,
                 "desc": [
-                    "Build Hexalia's Ritual Table and weave a Purity Idol to strip negative effects and curses alongside a Corail Tombstone Scroll of Purification. In this pack the Purity Idol needs Vampirism Garlic instead of Salt.",
-                    "Carry the rewarded Sage Pendant to bank spare experience safely while foraging.",
+                    "Build Hexalia's Ritual Table and weave a Purity Idol to strip negative effects and curses alongside a Corail Tombstone Scroll of Purification. The Purity Idol has two recipes in this pack. One uses Vampirism Garlic. The other uses a Holy Pearl and Hexalia Salt.",
+                    "Carry the rewarded Sage Pendant. It stores 25% of extra experience you gain. Shift right-click to absorb the stored experience.",
                     "Gateway Milestone: Completing this unlocks Dark Covenist's 5 Apex Specializations — Blood Binder (Pure Occultist Master), Blood Knight, Cursebreaker, Hex Stalker, and Plague Witch.",
                 ],
             },
@@ -1991,15 +1997,15 @@ TREES = [
                 "title": "Preservation Scrolls & Goety Brew Bags",
                 "subtitle": "Carry death wards alongside multi-effect Goety flasks",
                 "x": 10.0,
-                "y": -2.5,
-                "deps": ["wi_hexalia_rituals", "wi_broom_flight"],
+                "y": -7.5,
+                "deps": ["wi_broom_flight"],
                 "item": "tombstone:scroll_of_preservation goety:brew_bag",
                 "icon": "tombstone:scroll_of_preservation",
                 "reward": "tombstone:tablet_of_recall goety:cauldron_ladle",
                 "xp": 235,
                 "shape": "diamond",
                 "desc": [
-                    "Enchant a Corail Tombstone Scroll of Preservation at a Soul-charged grave to keep your gear and effects safe on death, and stitch a Goety Brew Bag to hold your custom flasks. In this pack Goety's Brew Bag needs a Hexalia Rustic Bottle instead of a Glass Bottle.",
+                    "Enchant a Corail Tombstone Scroll of Preservation with a Grave Soul to keep your beneficial effects and experience after death, and stitch a Goety Brew Bag to hold your custom flasks. In this pack Goety's Brew Bag needs a Hexalia Rustic Bottle instead of a Glass Bottle.",
                     "Share Grave's Dust, soul energy, and undead bodyguards with the Necromancer branch while you stock coven raids with custom Witch's Brews.",
                 ],
             },
@@ -2009,7 +2015,7 @@ TREES = [
                 "title": "Goety Witch's Cauldron & Rustic Bottles",
                 "subtitle": "Channel soul energy into Goety's custom multi-effect Witch's Brews",
                 "x": 10.0,
-                "y": 4.5,
+                "y": -5.0,
                 "deps": ["wi_hexalia_rituals", "wi_broom_flight"],
                 "item": "goety:witch_cauldron hexalia:rustic_bottle*2",
                 "icon": "goety:witch_cauldron",
@@ -2036,7 +2042,7 @@ TREES = [
                 "shape": "diamond",
                 "desc": [
                     "Run a Goety Forge Ritual on a Farmer's Delight Cooking Pot with Cursed Metal Ingots and a Cursed Metal Block to create Goety Delight's Cursed Ingot Pot, and expand your Rich Soil beds for dark culinary harvests.",
-                    "Use the rewarded Crop Growth Focus in a Goety wand to burst-grow every Mandrake, Garlic, and Sourceberry plot in seconds.",
+                    "Use the rewarded Crop Growth Focus in a Goety wand to grow crops faster.",
                 ],
             },
             {
@@ -2081,7 +2087,7 @@ TREES = [
                 "subtitle": "Track down and defeat a Goety Crone in the wilds",
                 "x": 12.5,
                 "y": 2.5,
-                "deps": ["wi_goety_coven"],
+                "deps": ["wi_goety_feast"],
                 "item": {"type": "kill", "entity": "goety:crone", "value": 1},
                 "icon": "goety:brew_bag",
                 "reward": "hexalia:salt*8 minecraft:experience_bottle*12",

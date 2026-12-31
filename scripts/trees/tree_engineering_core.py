@@ -114,8 +114,8 @@ TREES = [
                 "reward": "create:whisk create:copper_sheet*8",
                 "desc": [
                     "Craft a Whisk from Iron Sheets and Andesite Alloy, then combine a Cogwheel, Andesite Casing, and Whisk into a Mechanical Mixer. Forge a Basin from five Andesite Alloy in a U-shape and place the Mixer two blocks above it (leaving one block of air between them).",
-                    "Unlike the Press, the Mechanical Mixer takes power via an adjacent Cogwheel meshing with its built-in gear and requires at least 30 RPM to start spinning.",
-                    "Use the Mixer for half-price Andesite Alloy, brewing potions, mixing Cardboard Pulp from water and pulpifiable materials, and—once heated—smelting Brass Ingots. Always set the Basin's side filter slot if multiple recipes share ingredients."
+                    "Unlike the Press, the Mechanical Mixer takes power via an adjacent Cogwheel meshing with its built-in gear.",
+                    "Use the Mixer for half-price Andesite Alloy, brewing potions, mixing Cardboard Pulp from water and pulpifiable materials, and—once heated—smelting Brass Ingots. Finished items stay in the Basin until you extract them, so clear them out before starting a different recipe."
                 ],
             },
             {
@@ -151,7 +151,7 @@ TREES = [
                 "desc": [
                     "Fuel the Blaze Burner beneath your Basin so its flame glows bright orange, then drop equal amounts of Copper Ingots and Zinc Ingots into the Basin under a spinning Mechanical Mixer. Heated mixing produces two Brass Ingots per pair.",
                     "Right-click stripped logs with Brass Ingots to produce Brass Casings. Brass is the gateway to filtered logistics, Rotation Speed Controllers, Deployers, Mechanical Crafters, and even Vyx-Craft's Oritech Machine Core 2.",
-                    "If the Mixer refuses to start, check three things with Engineer's Goggles: at least 30 RPM on the Mixer, active orange heat on the Blaze Burner, and no conflicting filter on the Basin."
+                    "If the Mixer refuses to start, check three things with Engineer's Goggles: the Mixer is spinning, active heat on the Blaze Burner, and the ingredients are actually in the Basin."
                 ],
             },
             {
@@ -168,7 +168,7 @@ TREES = [
                 "reward": "create:rose_quartz*8 create:sand_paper",
                 "desc": [
                     "Combine Nether Quartz with eight Redstone Dust for Rose Quartz, polish it with Sand Paper in your offhand, and craft it over an Iron Sheet to make an Electron Tube. In Vyx-Craft, you can also craft three Electron Tubes at once by combining Charged Certus Quartz, a Source Gem, an Iron Sheet, and Redstone.",
-                    "Combine an Electron Tube, Brass Casing, and Brass Hand to craft a Deployer. Power its rear shaft and hand it any tool or item—it repeatedly right-clicks blocks or items passing on a belt or Depot two blocks in front of its face.",
+                    "Combine an Electron Tube, Andesite Casing, and Brass Hand to craft a Deployer. Power its rear shaft and hand it any tool or item—it repeatedly right-clicks blocks or items passing on a belt or Depot two blocks in front of its face.",
                     "Right-click the Deployer's front brass hand with a Wrench to switch between Use mode (right-click) and Attack mode (left-click), and place an item in its side filter slot so automated funnels feed only the right ingredient."
                 ],
             },
@@ -186,7 +186,7 @@ TREES = [
                 "reward": "create:precision_mechanism create:golden_sheet*8",
                 "desc": [
                     "Set up three Deployers in a row over a Mechanical Belt (or cycle a Depot manually) holding a Cogwheel, a Large Cogwheel, and Iron Nuggets in exact order. Feed a Golden Sheet through that three-step sequence five full loops to complete a Precision Mechanism.",
-                    "Roughly 80% of assemblies succeed while 20% return random brass or iron scrap, so always run a small batch of Golden Sheets at once using a Brass Funnel filtered to Incomplete Precision Mechanisms to loop unfinished pieces back to the start.",
+                    "Assemblies can end with scrap instead of a Precision Mechanism, so always run a small batch of Golden Sheets at once using a Brass Funnel filtered to Incomplete Precision Mechanisms to loop unfinished pieces back to the start.",
                     "Beyond Create's Speed Controllers and Mechanical Arms, Vyx-Craft adds a cross-mod synergy recipe letting one Precision Mechanism plus Redstone and Gold, Certus, or Diamond stamp two AE2 Processors instantly!"
                 ],
             },
@@ -241,7 +241,7 @@ TREES = [
                 "desc": [
                     "Craft a Steam Engine from a Golden Sheet, Andesite Alloy, and a Copper Block. Build a Fluid Tank multiblock at least four tanks tall (or 2x2x4 / 3x3x4 for huge boilers), mount Steam Engines on its sides, and right-click each engine with a Shaft to create its kinetic output.",
                     "Pump steady water into the boiler with Mechanical Pumps and place fueled Blaze Burners beneath every floor tile of the tank. Wearing Engineer's Goggles while looking at the boiler shows its three bars: Tank Size, Water Supply, and Heat Level.",
-                    "Each full boiler power level supports one Steam Engine running at 16,384 SU! A single 3x3x4 boiler heated by nine regular Blaze Burners produces nine power levels—over 147,000 SU to run your entire factory."
+                    "Each added power level lets one more Steam Engine run at full capacity. Heat, water supply, and tank size all feed the boiler level, so grow the tank and keep every floor tile heated as your factory expands."
                 ],
             },
 
@@ -313,7 +313,7 @@ TREES = [
                 "item": "create:belt_connector*4",
                 "icon": "create:belt_connector",
                 "xp": 55,
-                "reward": "create:belt_connector*6 create:shaft*8",
+                "reward": "create:belt_connector*4 create:shaft*8",
                 "desc": [
                     "Smelt Kelp into Dried Kelp and arrange six in a 3x2 grid to craft a Mechanical Belt. Place two parallel Shafts up to 20 blocks apart—horizontally, vertically, or at a 45-degree slope—then right-click both shafts with the Belt to stretch it between them.",
                     "Mechanical Belts carry items smoothly under Presses, Spouts, Deployers, and Encased Fan streams while simultaneously transferring rotational force between both shafts.",
@@ -445,7 +445,7 @@ TREES = [
                 "xp": 95,
                 "reward": "create:pulp*16 create:repackager",
                 "desc": [
-                    "Mix water with pulpifiable items like bamboo, paper, or wood pulp in a Basin to create Pulp, then press Pulp under a Mechanical Press into Cardboard sheets. Combine Cardboard, Iron, and Redstone into a Packager.",
+                    "Mix water with pulpifiable items like bamboo, paper, or wood pulp in a Basin to create Pulp, then press Pulp under a Mechanical Press into Cardboard sheets. Combine a Cardboard Block, Iron Ingots, and Redstone into a Packager.",
                     "Attach a Packager directly to an Item Vault or Chest and power it with a Redstone pulse (or link it to a Stock Network) to wrap up to nine stacks into a single addressed Cardboard Package, or feed incoming Packages into it to unpack automatically.",
                     "Attach a Sign next to a Packager to stamp a destination address onto every outgoing Package, and use a Repackager to merge split shipments back into tidy combined orders."
                 ],
@@ -533,7 +533,7 @@ TREES = [
                 "item": "create:display_link create:display_board*4",
                 "icon": "create:display_board",
                 "xp": 220,
-                "reward": "create:display_board*8 create:display_link*2",
+                "reward": "create:display_board*4 create:display_link",
                 "desc": [
                     "Build a wide wall of Display Boards and power one end with gentle rotational force so its split-flap tiles can update cleanly. Hold a Display Link, right-click the target Display Board first, then place the Display Link onto any data source.",
                     "Attach Display Links to Stressometers, Fluid Tanks, Item Vaults, Train Stations, Stock Links, or even Ars Nouveau Source Jars (via Ars Creo) to broadcast live readouts across your control room.",
@@ -575,7 +575,7 @@ TREES = [
                 "xp": 55,
                 "reward": "create:chute*4 create:cogwheel*8",
                 "desc": [
-                    "Craft a Millstone from Planks, Cogwheel, Andesite Casing, and Stone, then drive it via a side Cogwheel or bottom Shaft. Drop items in through the top or via a Chute and pull finished outputs out with a Funnel or right-click.",
+                    "Craft a Millstone from a Cogwheel, Andesite Casing, and Stone, then drive it via a side Cogwheel or bottom Shaft. Drop items in through the top or via a Chute and pull finished outputs out with a Funnel or right-click.",
                     "The Millstone is your early-game grinder before Crushing Wheels: mill Cobblestone into Gravel for infinite Bulk Washing Iron farms, mill Wheat into Flour, or crush Flowers into generous Dye yields.",
                     "Pair a Cobblestone Generator feeding a Millstone into an Encased Fan washing line for your very first fully passive Iron and Flint factory."
                 ],
@@ -594,7 +594,7 @@ TREES = [
                 "reward": "create:fluid_tank*4 create:fluid_valve*2",
                 "desc": [
                     "Apply Copper Ingots to stripped logs for Copper Casings, craft Fluid Pipes from Copper Sheets and Copper Ingots, and combine a Fluid Pipe with a Cogwheel for a Mechanical Pump.",
-                    "Fluid Pipes require a powered Mechanical Pump to pull and push liquids; each Pump moves fluid up to 15 blocks along a pipe network, with flow rate scaling directly with RPM. Right-click a Pump with a Wrench to reverse its directional arrow.",
+                    "Fluid Pipes require a powered Mechanical Pump to pull and push liquids; each Pump moves fluid up to 16 blocks along a pipe network, with flow rate scaling directly with RPM. Right-click a Pump with a Wrench to reverse its directional arrow.",
                     "Right-click a Fluid Pipe with a Wrench to turn it into a windowed Glass Fluid Pipe so you can watch liquids flowing, or place a Copper Casing on a pipe to lock its connections."
                 ],
             },
@@ -627,10 +627,10 @@ TREES = [
                 "item": "create:fluid_tank*4 create:hose_pulley",
                 "icon": "create:hose_pulley",
                 "xp": 125,
-                "reward": "create:fluid_tank*6 create:portable_fluid_interface*2",
+                "reward": "create:fluid_tank*4 create:portable_fluid_interface*2",
                 "desc": [
-                    "Combine Copper Sheets and Glass into Fluid Tanks, which merge automatically up to 3x3 wide and 32 blocks tall—each tank holds 8 buckets and also acts as the body of a Steam Boiler.",
-                    "Craft a Hose Pulley from a Copper Casing, Dried Kelp, and Copper Sheet. Lower its hose with rotational force into a lake or Nether lava sea and attach a Mechanical Pump to drain or fill huge basins.",
+                    "Craft Fluid Tanks from Copper Sheets and a wooden Barrel. Tanks merge automatically up to 3x3 wide and 32 blocks tall—each tank holds 8 buckets and also acts as the body of a Steam Boiler.",
+                    "Craft a Hose Pulley from a Copper Casing, a Dried Kelp Block, and a Copper Sheet. Lower its hose with rotational force into a lake or Nether lava sea and attach a Mechanical Pump to drain or fill huge basins.",
                     "Any continuous body of 10,000 or more fluid source blocks (like an Ocean or a Nether Lava Lake) counts as infinite to a Hose Pulley, giving you bottomless Lava for fueling Blaze Burners or spouting Sturdy Sheets!"
                 ],
             },
@@ -663,7 +663,7 @@ TREES = [
                 "item": "create:track*16",
                 "icon": "create:track",
                 "xp": 180,
-                "reward": "create:track*32 create:super_glue",
+                "reward": "create:track*16 create:super_glue",
                 "desc": [
                     "Run stone slabs through a sequenced line of two Deployers (Iron or Zinc Nuggets) and a Mechanical Press to mass-produce Train Tracks. Right-click one end of a placed Track with more Tracks in hand, walk up to 32 blocks away—even diagonally or uphill—and click again to lay smooth sweeping curves and ramps.",
                     "Hold paving blocks in your offhand while placing tracks to automatically lay roadbed bridges beneath elevated lines.",
@@ -699,7 +699,7 @@ TREES = [
                 "item": "create:track_signal*2 create:schedule",
                 "icon": "create:schedule",
                 "xp": 270,
-                "reward": "create:track_signal*4 create:track_observer*2",
+                "reward": "create:track_signal*2 create:track_observer*2",
                 "desc": [
                     "Craft a Train Schedule from Sturdy Sheets and Paper, right-click it in hand to program station stops and departure rules (such as waiting until cargo is full, fluids are empty, or 30 seconds pass), then hand the Schedule to a Blaze Burner or mob seated at Train Controls.",
                     "Create Trains travel reliably even through completely unloaded chunks—chunks only need to load at the loading and unloading stations—making Trains the cleanest lag-free long-distance logistics in the pack.",
@@ -757,7 +757,7 @@ TREES = [
                 "item": "create:mechanical_bearing create:windmill_bearing create:white_sail*8",
                 "icon": "create:windmill_bearing",
                 "xp": 115,
-                "reward": "create:white_sail*16 create:super_glue",
+                "reward": "create:white_sail*8 create:super_glue",
                 "desc": [
                     "Craft a Mechanical Bearing for rotating circular farms and a Windmill Bearing for high-capacity renewable power. Attach at least eight Windmill Sails (or Wool blocks) to a Windmill Bearing and right-click it with an empty hand to start spinning.",
                     "Every eight Sails increase both RPM and stress capacity—up to 128 Sails delivering a massive 8,192 SU at 16 RPM with zero water or fuel required. Sails automatically stick together without needing Super Glue.",
@@ -795,7 +795,7 @@ TREES = [
                 "xp": 145,
                 "reward": "ars_nouveau:source_gem*8 minecraft:gold_block",
                 "desc": [
-                    "Craft a Starbuncle Wheel from Ars Creo to put an enthusiastic Starbuncle to work running inside a compact kinetic hamster wheel! Connect a Shaft to its side for silent, water-free rotational power anywhere in your wizard tower.",
+                    "Craft a Starbuncle Wheel from a Starbuncle Charm and a Water Wheel to put an enthusiastic Starbuncle to work running inside a compact kinetic hamster wheel. Craft the charm in an Enchanting Apparatus from a Starbuncle Token and gold ingots, then connect a Shaft to its side for silent, water-free rotational power anywhere in your wizard tower.",
                     "Place a Block of Gold directly in front of the Starbuncle Wheel to motivate the runner—boosting its RPM significantly so it drives mixers, presses, or small arcane labs effortlessly.",
                     "Ars Creo also bridges Create Fluid Tanks with Ars Nouveau Potion Jars and lets Create Display Links read live Source levels from Source Jars and Spell Turrets."
                 ],
@@ -833,7 +833,7 @@ TREES = [
                 "desc": [
                     "Run a Precision Mechanism down a two-loop sequenced assembly line with Warded Spouts pouring Potentia and Machina Essentia, a Deployer applying Thaumium Nuggets, and a Mechanical Press to forge a Thaumic Mechanism.",
                     "Build an Arcane Assembler, right-click it with a written Arcane Formula, and feed its ingredients via Funnels or Hoppers while spinning its shaft. It automatically draws chunk vis and crystals (or vis relays) to mass-craft researched Arcane Workbench recipes.",
-                    "Use your reward Thaumic Turbine to burn Potentia Essentia for 2,048 SU at 32 RPM—or right-click its casing with a Wrench to switch to aura mode, drawing chunk vis directly with no fuel needed!"
+                    "Use your reward Thaumic Turbine to burn Potentia piped in through essentia tubes for rotational power. Wrench any side except the shaft to switch it to aura mode, where it draws vis from the chunk instead of fuel. Aura mode releases flux, and the turbine stops on its own when chunk vis falls low."
                 ],
             },
         ],
@@ -858,7 +858,7 @@ TREES = [
                 "item": "ae2:meteorite_compass ae2:certus_quartz_crystal*8",
                 "icon": "ae2:meteorite_compass",
                 "xp": 25,
-                "reward": "ae2:certus_quartz_crystal*16 ae2:crank",
+                "reward": "ae2:certus_quartz_crystal*8 ae2:crank",
                 "desc": [
                     "Craft a Charger early and place a vanilla Compass inside—spinning it with a Wooden Crank or FE power converts it into a Meteorite Compass. Follow the spinning needle until you uncover a darkened Sky Stone crater.",
                     "Mine through the Sky Stone shell with a Diamond Pickaxe or better to reach the hollow chamber inside. Inside you will find Certus Quartz Buds growing on Budding Certus blocks plus a glowing Mysterious Cube at the exact center.",
@@ -894,7 +894,7 @@ TREES = [
                 "item": "ae2:charger ae2:charged_certus_quartz_crystal*4",
                 "icon": "ae2:charger",
                 "xp": 45,
-                "reward": "ae2:charged_certus_quartz_crystal*8 minecraft:quartz*8",
+                "reward": "ae2:charged_certus_quartz_crystal*4 minecraft:quartz*8",
                 "desc": [
                     "Craft a Charger from Iron Ingots and Copper Ingots, then connect FE power from Powah, Oritech, or an early Wooden Crank mounted on top. Right-click Certus Quartz Crystals into the Charger to energize them into Charged Certus Quartz.",
                     "Charged Certus Quartz powers both Fluix synthesis and Vyx-Craft's cross-mod Crystal Electronics shortcut for Create Electron Tubes.",
@@ -912,10 +912,10 @@ TREES = [
                 "item": "ae2:fluix_crystal*8 ae2:quartz_glass*4",
                 "icon": "ae2:fluix_crystal",
                 "xp": 55,
-                "reward": "ae2:fluix_crystal*12 ae2:fluix_glass_cable*8",
+                "reward": "ae2:fluix_crystal*8 ae2:fluix_glass_cable*8",
                 "desc": [
                     "Drop one Charged Certus Quartz Crystal, one Nether Quartz, and one Redstone Dust together into a single block of Water. After a flash of sparks, they fuse into two vibrant purple Fluix Crystals.",
-                    "Grind Certus or Nether Quartz into dust (using an Inscriber, Create Millstone, or Oritech Pulverizer) and combine five Glass with four Quartz Dust to craft Quartz Glass—required for cables, Energy Acceptors, and every Storage Component.",
+                    "Grind Certus or Nether Quartz into dust (using an Inscriber, Create Millstone, or Oritech Pulverizer) and combine five Quartz Dust with four Glass to craft Quartz Glass—required for cables, Energy Acceptors, and every Storage Component.",
                     "Keep a tiny water trough right beside your Charger so converting stacks of Charged Certus into Fluix takes only seconds."
                 ],
             },
@@ -932,7 +932,7 @@ TREES = [
                 "xp": 85,
                 "reward": "ae2:silicon*16 ae2:printed_silicon*8",
                 "desc": [
-                    "Craft an Inscriber from Iron Ingots, Sticky Pistons, and a Copper Ingot, and smelt Certus Quartz Dust in any furnace to produce Silicon. Place a Press in the top slot to stamp Gold (Logic), Certus Quartz (Calculation), Diamond (Engineering), or Silicon.",
+                    "Craft an Inscriber from Iron Ingots, Pistons, and a Copper Ingot, and smelt Certus Quartz Dust in any furnace to produce Silicon. Place a Press in the top slot to stamp Gold (Logic), Certus Quartz (Calculation), Diamond (Engineering), or Silicon.",
                     "Remove the Press and sandwich one Printed Circuit on top, one Redstone Dust in the middle, and one Printed Silicon on the bottom to assemble finished Processors. Click the Inscriber's side-config button to enable auto-export and 64-stack mode!",
                     "Vyx-Craft Synergy Tip: Once you build Create Precision Mechanisms, a shapeless recipe turns 1 Precision Mechanism + 1 Redstone + Gold/Certus/Diamond into 2 finished Processors with zero Inscriber waiting."
                 ],
@@ -1004,7 +1004,7 @@ TREES = [
                 "xp": 155,
                 "reward": "ae2:fluix_smart_dense_cable*8 ae2:quartz_fiber*8",
                 "desc": [
-                    "Wrap Fluix Glass Cable in Wool for Covered Cable, add Redstone and Glowstone for Smart Cable (8 channels), then combine four Smart Cables with Redstone and Glowstone for Fluix Smart Dense Cable carrying all 32 channels from a Controller face.",
+                    "Wrap Fluix Glass Cable in Wool for Covered Cable, add Redstone and Glowstone for Smart Cable (8 channels), then combine four Smart Cables for Fluix Smart Dense Cable carrying all 32 channels from a Controller face.",
                     "Run Dense Smart Cable as your central spine and branch standard 8-channel Smart Cables off it to individual rooms. Dye adjacent cables different colors so neighboring trunks never accidentally merge and choke channels.",
                     "The glowing stripes along Smart and Dense Smart Cables let you count active channel usage visually without opening a single menu."
                 ],
@@ -1280,7 +1280,7 @@ TREES = [
                 "item": "ae2:fluix_pearl ae2:wireless_access_point ae2:wireless_booster*4",
                 "icon": "ae2:wireless_access_point",
                 "xp": 185,
-                "reward": "ae2:wireless_booster*8 ae2:fluix_pearl*2",
+                "reward": "ae2:wireless_booster*4 ae2:fluix_pearl",
                 "desc": [
                     "In Vyx-Craft, the Fluix Pearl is your first cross-realm tech gate: craft two Fluix Pearls by combining Fluix Crystals, an Ender Pearl, Aether Enchanted Gravitite, a Tech T1 part, and a Tier 1 Catalyst.",
                     "Turn a Fluix Pearl into a Wireless Receiver and combine it with a Calculation Processor and Fluix Glass Cable for a Wireless Access Point. Mount it onto any ME cable face and load Wireless Boosters inside to expand its signal radius up to hundreds of blocks.",
@@ -1300,7 +1300,7 @@ TREES = [
                 "xp": 215,
                 "reward": "ae2:energy_card*2 ae2:wireless_booster*8",
                 "desc": [
-                    "Craft a Wireless Terminal from a Wireless Receiver, Terminal, and Dense Energy Cell, then upgrade it with a Crafting Table into a Wireless Crafting Terminal.",
+                    "Craft a Wireless Terminal from a Wireless Receiver, Terminal, and Dense Energy Cell, then upgrade it with a Crafting Table and a Calculation Processor into a Wireless Crafting Terminal.",
                     "Place the Wireless Crafting Terminal into the top-right linking slot of your Wireless Access Point to bind it permanently to your network, then charge it in a Charger or Powah Player Transmitter.",
                     "Equip it in an Accessories slot and bind a convenient hotkey so one keypress opens your entire warehouse and crafting table from anywhere in your base."
                 ],
@@ -1318,7 +1318,7 @@ TREES = [
                 "xp": 250,
                 "reward": "ae2:energy_card*2 ae2:wireless_booster*8",
                 "desc": [
-                    "Craft AE2WTLib's Wireless Universal Terminal by combining your Wireless Crafting Terminal with any other wireless terminal (or upgrading it in a Smithing/Crafting table). It merges all your wireless interfaces into a single slot with instant tab switching.",
+                    "Upgrade a Wireless Crafting Terminal into a Wireless Universal Terminal, then merge other wireless terminals into it over time. It combines all your installed wireless interfaces into a single slot with instant tab switching.",
                     "Craft a Magnet Card and slot it into the Universal Terminal's upgrade panel. Toggle its Magnet and Pickup-to-ME modes to pull dropped blocks and boss loot straight from the ground into your digital ME Drives—complete with customizable allow/deny filters!",
                     "Enable the built-in Restock option too so building blocks or torches automatically refill in your hotbar from your ME network as you place them."
                 ],
@@ -1376,7 +1376,7 @@ TREES = [
                 "xp": 50,
                 "reward": "ae2:fluix_glass_cable*8 ae2:certus_quartz_crystal*8",
                 "desc": [
-                    "Craft a Crystal Resonance Generator from Copper, Iron, and a Fluix Block. Once placed directly against a Charger, Growth Accelerator, or tiny subnet, it supplies a steady trickle of free passive AE power forever.",
+                    "Craft a Crystal Resonance Generator from Copper, Iron, a Fluix Block, and Charged Certus Quartz. Once placed directly against a Charger, Growth Accelerator, or tiny subnet, it supplies a steady trickle of free passive AE power forever.",
                     "A single network can only draw from one Crystal Resonance Generator at a time—adding a second on the same cable will not stack power—so use it to run standalone Chargers, crystal farms, or tiny isolated sub-networks.",
                     "For your main ME storage and autocrafting base, always graduate to an Energy Acceptor fed by Powah or Oritech generators."
                 ],
@@ -1394,7 +1394,7 @@ TREES = [
                 "xp": 75,
                 "reward": "ae2:growth_accelerator*2 ae2:quartz_fiber*4",
                 "desc": [
-                    "Craft Crystal Growth Accelerators from Iron, Quartz Glass, and Fluix Blocks. Place them directly touching the sides, top, or bottom of a Budding Certus Quartz block and supply AE power from a Crystal Resonance Generator or main network.",
+                    "Craft Crystal Growth Accelerators from Iron, Quartz Glass, Fluix Glass Cable, and a Fluix Block. Place them directly touching the sides, top, or bottom of a Budding Certus Quartz block and supply AE power from a Crystal Resonance Generator or main network.",
                     "Each adjacent Growth Accelerator dramatically accelerates bud growth on all faces of the Budding Quartz block—up to four or five Accelerators around one Flawless Budding block produce thousands of Certus Crystals effortlessly.",
                     "Wait until buds mature into full Certus Quartz Clusters before breaking them so you collect full Crystals instead of dust."
                 ],
@@ -1428,7 +1428,7 @@ TREES = [
                 "item": "ae2:energy_cell ae2:dense_energy_cell",
                 "icon": "ae2:dense_energy_cell",
                 "xp": 130,
-                "reward": "ae2:energy_cell*2 ae2:fluix_smart_cable*8",
+                "reward": "ae2:energy_cell ae2:fluix_smart_cable*8",
                 "desc": [
                     "Craft an Energy Cell from Certus Quartz, Fluix Dust, and Quartz Glass, then combine eight Energy Cells around a Calculation Processor to forge a Dense Energy Cell holding 1.6 million AE.",
                     "Even with a strong FE generator connected to your Energy Acceptor, huge autocrafting bursts, Spatial IO transfers, and Quantum Bridges draw sudden spikes of AE power that can flicker an unbuffered network offline.",
@@ -1464,7 +1464,7 @@ TREES = [
                 "item": "ae2:me_p2p_tunnel*2 ae2:memory_card",
                 "icon": "ae2:me_p2p_tunnel",
                 "xp": 185,
-                "reward": "ae2:me_p2p_tunnel*4 ae2:fluix_smart_dense_cable*8",
+                "reward": "ae2:me_p2p_tunnel*2 ae2:fluix_smart_dense_cable*8",
                 "desc": [
                     "Craft ME P2P Tunnels from Iron, Fluix Crystals, and Engineering Processors, plus a Memory Card. Place one P2P Tunnel directly onto a free ME Controller face (Input) and another at a distant machine room (Output), linking both on a dedicated separate carrier subnet.",
                     "Shift-right-click the Input Tunnel with your Memory Card to save its unique frequency, then regular right-click the Output Tunnel to bind them. All 32 channels from that Controller face now teleport cleanly out of the Output Tunnel while costing only 2 channels on the carrier line!",
@@ -1486,7 +1486,7 @@ TREES = [
                 "desc": [
                     "ME P2P Tunnels can be attuned to carry almost anything! Right-click a placed ME P2P Tunnel with a Forge Energy item (like a Powah Energy Cable) for an FE P2P Tunnel, a Bucket for a Fluid P2P Tunnel, a Hopper for an Item P2P Tunnel, or Redstone Dust for a Redstone P2P Tunnel.",
                     "Link one Input Tunnel to as many Output Tunnels as you want using your Memory Card—every FE generator, Create pump, or redstone switch can distribute instantly over your existing ME network wiring.",
-                    "Keep in mind that FE P2P Tunnels take a tiny 5% AE energy tax on the host network, making them effortless for wiring remote rooms without running separate power lines."
+                    "Keep in mind that FE P2P Tunnels take a tiny 2.5% AE energy tax on the host network, making them effortless for wiring remote rooms without running separate power lines."
                 ],
             },
             {
@@ -1500,7 +1500,7 @@ TREES = [
                 "item": "ae2:spatial_io_port ae2:spatial_pylon*4 ae2:spatial_storage_cell_16",
                 "icon": "ae2:spatial_io_port",
                 "xp": 260,
-                "reward": "ae2:spatial_pylon*8 ae2:spatial_storage_cell_2",
+                "reward": "ae2:spatial_pylon*4 ae2:spatial_storage_cell_2",
                 "desc": [
                     "Craft a Spatial IO Port, Spatial Pylons, and a Spatial Storage Cell (2³, 16³, or 128³). Frame three perpendicular edges of a cuboidal region with connected Spatial Pylons linked to your ME network and a Spatial IO Port.",
                     "Insert a blank Spatial Storage Cell into the Spatial IO Port, verify the energy cost is covered by Dense Energy Cells, and pulse the Port with Redstone—everything inside the framed cube teleports into a pocket storage dimension stored on that cell!",
@@ -1594,7 +1594,7 @@ TREES = [
                 "item": "arseng:source_p2p_tunnel arseng:spell_p2p_tunnel",
                 "icon": "arseng:spell_p2p_tunnel",
                 "xp": 285,
-                "reward": "arseng:source_p2p_tunnel*2 arseng:spell_p2p_tunnel*2",
+                "reward": "arseng:source_p2p_tunnel arseng:spell_p2p_tunnel",
                 "desc": [
                     "Attune ME P2P Tunnels into ME Source P2P Tunnels and ME Spell P2P Tunnels from Ars Énergistique, linking input and output endpoints with your Memory Card just like standard P2P Tunnels.",
                     "Source P2P Tunnels beam raw Ars Source across your ME wiring between relays and jars without long relay chains, while Spell P2P Tunnels let you fire a Spell Turret or caster projectile into an Input Tunnel and emerge it instantly from linked Output Tunnels anywhere on the network!",
@@ -1614,7 +1614,7 @@ TREES = [
                 "xp": 310,
                 "reward": "ae2:dense_energy_cell ae2:fluix_smart_dense_cable*8",
                 "desc": [
-                    "Craft an ME Spatial Anchor using Spatial Pylons, Spatial Cell Components, Engineering Processors, and a Celestial Circuit keystone — press R in EMI for the exact recipe. Attach it to your main ME Controller trunk to force-load every chunk touched by your connected ME cables!",
+                    "Craft an ME Spatial Anchor using Spatial Pylons, Fluix Glass Cable, Iron Ingots, a Spatial Cell Component 128, and a Celestial Circuit keystone. Press R in EMI for the exact recipe. Attach it to your main ME Controller trunk to force-load every chunk touched by your connected ME cables!",
                     "This guarantees that your Wireless Access Points, Quantum Network Bridges, and background autocrafting CPUs never stall or disconnect while you explore distant realms.",
                     "Keep an eye on its AE energy consumption with your Network Tool—power draw scales with the number of chunks your cables span, so keep your network footprint tidy and well-buffered with Dense Energy Cells."
                 ],

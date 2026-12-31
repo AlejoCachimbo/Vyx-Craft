@@ -48,7 +48,7 @@ TREES = [
                 "xp": 40,
                 "shape": "square",
                 "desc": [
-                    "Open a Blueprint Package to get reusable Silent Gear blueprints for swords, tools, and armor. Better Combat adds multi-hit swing combos and weapon reach across Silent Gear, Spartan Weaponry, L2 Weaponry, and Simply Swords.",
+                    "Your starter Sovereign Pack already holds a Silent Gear Blueprint Package. Open it to get reusable blueprints for swords, tools, and armor. Better Combat adds multi-hit swing combos and weapon reach across Silent Gear, Spartan Weaponry, L2 Weaponry, and Simply Swords.",
                     "Early modular weapons repair cheaply with repair kits and accept alloy upgrades as you unlock Nether metals, dragon blood, and End ores. Follow the Blade-Forged Knight branch below to master custom forging and heavy plate.",
                 ],
             },
@@ -133,7 +133,6 @@ TREES = [
                 "reward": "minecraft:golden_apple*2 minecraft:experience_bottle*12",
                 "xp": 160,
                 "shape": "hexagon",
-                "legacy": "guide_main_warrior:war_dragonbone",
                 "desc": [
                     "Mine Realmite Ore in the Overworld and smelt Realmite Ingots to open the DivineRPG half of your martial arsenal. Durable Realmite tools and early realm armor bridge vanilla iron into Rupee, Arlemite, and Twilight gate metals.",
                     "Follow the Divine Champion branch above to climb DivineRPG's twin gates alongside Draconic Evolution fusion cores, Wyvern shields, and the Divine Relic keystone.",
@@ -204,7 +203,7 @@ TREES = [
                 "xp": 220,
                 "shape": "square",
                 "desc": [
-                    "Craft Cataclysm locator eyes like the Eye of Flame to track down major boss arenas, and keep Tier Catalysts stocked for summoning Ascendant Sigils.",
+                    "Craft Cataclysm locator eyes like the Eye of Flame to track down major boss arenas. Craft Tier 3 Catalysts from Tier 2 realm materials, a Tier 2 boss trophy, and Netherite (press R in EMI for the exact tags), and keep them stocked for Ascendant sigils and endgame recipes.",
                     "Follow the Boss Slayer branch on this page to climb all five boss tiers and challenge VYX, the Convergence.",
                 ],
             },
@@ -255,7 +254,7 @@ TREES = [
                 "item": {"type": "checkmark"},
                 "icon": "vyx:paragon_warrior",
                 "reward": "vyx:paragon_warrior minecraft:nether_star",
-                "xp": 1000,
+                "xp": 600,
                 "shape": "hexagon",
                 "size": 1.4,
                 "desc": [
@@ -273,6 +272,7 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_bladeforged",
+        "group": "p_warrior",
         "gateway": "bf_crimson",
         "title": "Blade-Forged Knight",
         "icon": "vyx:emblem_bladeforged",
@@ -369,7 +369,7 @@ TREES = [
                 "xp": 140,
                 "shape": "square",
                 "desc": [
-                    "Smelt Thaumium Ingots from Thaumaturge and Soulstained Steel from Malum. Both metals bridge magic metallurgy into Warrior shields and armor plates, and Thaumium is required to brace L2 Weaponry Diamond Plate Shields.",
+                    "Smelt Thaumium Ingots from Thaumaturge and Soulstained Steel from Malum. Both metals bridge magic metallurgy into Warrior shields and armor plates, and Thaumium is used in the crafting-grid recipe for L2 Weaponry Diamond Plate Shields.",
                     "Follow the Thaumic Scholar link to the left: Thaumic Scholars supply Thaumium and Void Metal plates, while Blade-Forged Knights supply graded Silent Gear steel and front-line protection.",
                 ],
             },
@@ -480,7 +480,7 @@ TREES = [
             {
                 "id": "bf_tyrian",
                 "title": "Tyrian Steel & Citrine Bands",
-                "subtitle": "Forge Tyrian Steel and upgrade a Citrine Ring to Netherite",
+                "subtitle": "Forge Tyrian Steel and a Netherite Citrine Ring",
                 "x": 12.0,
                 "y": 0.0,
                 "deps": ["bf_grader", "bf_starlight"],
@@ -491,8 +491,8 @@ TREES = [
                 "shape": "hexagon",
                 "legacy": "04_warlord_colony_sovereign:u4",
                 "desc": [
-                    "Alloy Crimson Steel, Azure Electrum, and End-tier reagents into Tyrian Steel, then grade and Starlight-charge every ingot before smithing. Pair your blade with a Netherite Citrine Ring for top ring-slot critical power.",
-                    "Compress nine graded ingots into a Tyrian Steel Block to complete your Knight of the Anvil capstone.",
+                    "Alloy Crimson Steel, Azure Electrum, and End-tier reagents into Tyrian Steel, then grade and Starlight-charge every ingot before smithing. Forge a Netherite Citrine Ring from a Citrine, Gold Ingots, and a Netherite Ingot for top ring-slot critical power.",
+                    "Compress nine ingots into a Tyrian Steel Block to complete your Knight of the Anvil capstone.",
                 ],
             },
             {
@@ -591,6 +591,7 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_ranger",
+        "group": "p_warrior",
         "gateway": "rng_string",
         "title": "Ranger",
         "icon": "vyx:emblem_ranger",
@@ -720,7 +721,7 @@ TREES = [
                 "xp": 135,
                 "shape": "square",
                 "desc": [
-                    "Venture into the Deep Frozen Ocean Ice Maze to gather Ship Graveyard Echoes and craft an Aquamirae Salvager Suit and Helmet. In this pack the Salvager Suit needs Naturalist Fur instead of leather.",
+                    "Venture into the Deep Frozen Ocean Ice Maze to gather Ship Graveyard Echoes and craft an Aquamirae Salvager Suit (it needs Naturalist Fur instead of leather); the Salvager Helmet drops from Captain Cornelia.",
                     "The Salvager Suit lets you hunt Ice Maze Spinefish, Anglerfish, and frozen ships safely for Fins and abyssal loot.",
                 ],
             },
@@ -772,7 +773,7 @@ TREES = [
                 "shape": "diamond",
                 "desc": [
                     "Hunt Ice Maze creatures for Aquamirae Fins and forge an Immersive Armors Prismarine Chestplate. In this pack the Prismarine Chestplate needs Aquamirae Fins instead of prismarine shards.",
-                    "Prismarine Armor boosts swim speed and thorn-style retaliation, making ocean monument and Ice Maze skirmishes far smoother for mobile Rangers.",
+                    "Prismarine Armor boosts swim speed, making ocean monument and Ice Maze skirmishes far smoother for mobile Rangers.",
                 ],
             },
             {
@@ -822,8 +823,8 @@ TREES = [
                 "xp": 265,
                 "shape": "diamond",
                 "desc": [
-                    "Acquire the Simply Bows Echo Bow to bring resonant ranged pressure into Tier 4 and Tier 5 encounters. Pair it with your cross-forged bow upgrades and Chaos Rune Etching.",
-                    "Reforge it to Mythic rarity and keep your Large Arrow Quiver stocked with Netherite Arrows.",
+                    "Loot dungeon and boss chests for the Simply Bows Echo Bow. Unique Simply Bows weapons are injected into chest loot and have no crafting recipe, so keep opening vaults and stronghold chests until one drops.",
+                    "The Echo Bow summons two magical bows that mimic your shots. Reforge it to Mythic rarity and keep your Large Arrow Quiver stocked with Netherite Arrows.",
                 ],
             },
             {
@@ -858,7 +859,7 @@ TREES = [
                 "shape": "octagon",
                 "desc": [
                     "Blow the Shell Horn in a frozen Ice Maze ocean to summon the Ghost of Captain Cornelia (Tier 2). Keep your distance on the ice sheets and interrupt her pressure with steady bow fire.",
-                    "Her spoils supply Abyssal Amethyst and cold-water gear for your coastal ranger kit.",
+                    "Her spoils supply the Salvager Helmet and cold-water gear for your coastal ranger kit.",
                 ],
             },
             {
@@ -889,6 +890,7 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_artillerist",
+        "group": "p_warrior",
         "gateway": "art_shells",
         "title": "Artillerist",
         "icon": "vyx:emblem_artillerist",
@@ -1097,7 +1099,7 @@ TREES = [
                 "subtitle": "Craft the Ballistic Core uniting Create Big Cannons and Immersive Engineering",
                 "x": 12.0,
                 "y": 0.0,
-                "deps": ["art_shells", "art_radar", "art_ie_revolver"],
+                "deps": ["art_shells", "art_ie_revolver"],
                 "item": "vyx:keystone_ballistic",
                 "icon": "vyx:keystone_ballistic",
                 "reward": "createbigcannons:big_cartridge*4 minecraft:experience_bottle*18",
@@ -1207,6 +1209,7 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_relichunter",
+        "group": "p_warrior",
         "gateway": "rh_socket",
         "title": "Relic Hunter",
         "icon": "vyx:emblem_relichunter",
@@ -1252,7 +1255,7 @@ TREES = [
                 "shape": "square",
                 "desc": [
                     "Raid Graveyard crypts and ruins for Corruption to smelt Dark Iron Ingots while looting chests for Relics and Relic Experience Bottles. Spend XP in the Relic Research menu to unlock and rank up every ability.",
-                    "You can also brew six Relic Experience Bottles in a Create Mixer using Experience Bottles, Experience Nuggets, a Tier 1 Catalyst, and a Tier 1 boss trophy.",
+                    "You can also brew two Relic Experience Bottles per craft in a Create Mixer using Experience Bottles, Experience Nuggets, a Tier 1 Catalyst, and a Tier 1 boss trophy.",
                 ],
             },
             {
@@ -1285,7 +1288,7 @@ TREES = [
                 "xp": 120,
                 "shape": "circle",
                 "desc": [
-                    "Loot Roller Skates (or Springy Boots and Kinetic Belts) from structure chests and level their speed and momentum traits. Fast horizontal movement lets you dodge shockwave rings and marked eruptions without burning Ender Pearls.",
+                    "Hunt Relics such as Roller Skates from Mimics and dungeon chests, then level their speed and momentum traits with Relic Experience. Fast horizontal movement lets you dodge shockwave rings and marked eruptions without burning Ender Pearls.",
                     "Open the Relics link to the left for the full catalog of mobility, defense, and utility relics.",
                 ],
             },
@@ -1397,17 +1400,17 @@ TREES = [
                 "id": "rh_netherite_jewel",
                 "hide": True,
                 "title": "Netherite-Forged Jewelry",
-                "subtitle": "Upgrade Ruby and Citrine jewelry to Netherite tiers",
+                "subtitle": "Forge Ruby and Citrine jewelry at Netherite tier",
                 "x": 12.0,
                 "y": 0.0,
-                "deps": ["rh_ars_relic", "rh_relic_mobility"],
+                "deps": ["rh_ars_relic"],
                 "item": "jewelry:netherite_ruby_ring jewelry:netherite_citrine_necklace",
                 "icon": "jewelry:netherite_ruby_ring",
                 "reward": "minecraft:netherite_scrap*2 minecraft:experience_bottle*18",
                 "xp": 270,
                 "shape": "hexagon",
                 "desc": [
-                    "Upgrade your gem rings and necklaces into Netherite Ruby and Netherite Citrine pieces for maximum passive combat bonuses across both ring and necklace slots.",
+                    "Forge Netherite Ruby and Netherite Citrine pieces from gems, gold, string, and Netherite Ingots for maximum passive combat bonuses across both ring and necklace slots.",
                     "Stacking Netherite jewelry with leveled Relics and Artifacts closes the stat gap against Tier 4 and Tier 5 bosses.",
                 ],
             },
@@ -1417,7 +1420,7 @@ TREES = [
                 "subtitle": "Claim the Ring of Fury from high-tier loot to cap your ring slots",
                 "x": 12.0,
                 "y": 3.0,
-                "deps": ["rh_socket", "rh_artifacts_sustain"],
+                "deps": ["rh_artifacts_sustain"],
                 "item": "jewelry:unique_attack_ring",
                 "icon": "jewelry:unique_attack_ring",
                 "reward": "relics:relic_experience_bottle*8 minecraft:experience_bottle*18",
@@ -1459,7 +1462,7 @@ TREES = [
                 "shape": "octagon",
                 "size": 1.3,
                 "desc": [
-                    "Hold the Ring of the Seven Deadly Sins alongside a Netherite Ruby Necklace. Every Accessories slot is now working together across Relics, Artifacts, Reliquified Ars and Iron's, Aquamirae, Friends&Foes, and Jewelry.",
+                    "Hold the Ring of the Seven Deadly Sins alongside a Netherite Ruby Necklace. The Ring drops from Mimics, so keep springing underground Mimic chests until it appears. Every Accessories slot is now working together across Relics, Artifacts, Reliquified Ars and Iron's, Aquamirae, Friends&Foes, and Jewelry.",
                     "Completing this milestone awards the Emblem of the Relic Hunter.",
                 ],
             },
@@ -1509,6 +1512,7 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_slayer",
+        "group": "p_warrior",
         "gateway": "sl_t3_remnant",
         "title": "Boss Slayer",
         "icon": "vyx:emblem_slayer",
@@ -1536,7 +1540,7 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.2,
                 "desc": [
-                    "Track down an underground Wrought Chamber and defeat the Ferrous Wroughtnaut by baiting its vertical axe slam and striking its exposed back. Vyx-Craft scales bosses across five tiers: Tier 1 (1.2x HP) up to Tier 5 (5.0x HP), with single-hit damage caps starting at Tier 3.",
+                    "Track down an underground Wrought Chamber and defeat the Ferrous Wroughtnaut by baiting its vertical axe slam and striking its exposed back. Boss tiers scale by default from Tier 1 (1.20x HP) to Tier 5 (5.00x HP), with single-hit damage caps starting at Tier 3. This Wroughtnaut uses a 2.0x HP override.",
                     "Open the Wild Hunts link above for all 44 optional non-mini bosses grouped by tier.",
                 ],
             },
@@ -1623,7 +1627,7 @@ TREES = [
                 "xp": 165,
                 "shape": "circle",
                 "desc": [
-                    "Hunt Mowzie's Tier 2 Frostmaw in snowy biomes for an Ice Crystal, and blow a Shell Horn in the Aquamirae Ice Maze to defeat Captain Cornelia and claim Abyssal Amethyst.",
+                    "Hunt Mowzie's Tier 2 Frostmaw in snowy biomes for an Ice Crystal, blow a Shell Horn in the Aquamirae Ice Maze to defeat Captain Cornelia, and hunt the Maze Mother for Abyssal Amethyst.",
                     "Both drops serve as Tier 2 cold-hunt trophies and pair cleanly with Fire or Lightning weapons to trigger Elemental Resonance.",
                 ],
             },
@@ -1640,7 +1644,7 @@ TREES = [
                 "xp": 235,
                 "shape": "hexagon",
                 "desc": [
-                    "Craft an Eye of Desert to find the Ancient Remnant, defeat the Dark Doppelganger for its Shadow Orb, and collect a Corrupted Soul from Legendary Monsters. Starting at Tier 3 (2.75x HP), bosses enforce a 20% single-hit damage cap, so Relic Hunter mobility and Boss Echoes Relic XP matter.",
+                    "Craft an Eye of Desert to find the Ancient Remnant, craft a Shadow Orb and place it on a Shadow Altar in the End to summon your Dark Doppelganger, and collect a Corrupted Soul from Legendary Monsters. Starting at Tier 3 (2.75x HP), bosses enforce a 20% single-hit damage cap, so Relic Hunter mobility and Boss Echoes Relic XP matter.",
                     "Gateway Milestone: Completing this unlocks Boss Slayer's 5 Apex Specializations — Godslayer (Pure Warrior) plus Grave Hunter, Hex Stalker, Sanguine Overlord, and Siege Master.",
                 ],
             },
@@ -1674,7 +1678,7 @@ TREES = [
                 "xp": 260,
                 "shape": "diamond",
                 "desc": [
-                    "Hunt high-tier Goety bosses (such as the Vizier or Apostle) for a Forbidden Fragment and topple Ashlord, the Infernal Dragon from Block Factory's Bosses for the Ashlord Skull.",
+                    "Hunt the Goety Apostle and crypt chests for a Forbidden Fragment and topple Ashlord, the Infernal Dragon from Block Factory's Bosses for the Ashlord Skull.",
                     "Open the Necromancer link to the right: Necromancers supply Goety Cursed Metal for Witherite polearms and summonable undead front-liners, while Boss Slayers return boss souls and Forbidden Fragments.",
                 ],
             },
@@ -1793,6 +1797,7 @@ TREES = [
     # =========================================================================
     {
         "slug": "path_divine",
+        "group": "p_warrior",
         "gateway": "dv_dragon_arcane",
         "title": "Divine Champion",
         "icon": "vyx:emblem_divine",
@@ -1820,7 +1825,7 @@ TREES = [
                 "xp": 60,
                 "shape": "hexagon",
                 "desc": [
-                    "Mine Rupee and Arlemite deep underground in the Overworld and turn your starter Realmite and Arlemite into durable pickaxes. These three metals craft DivineRPG's early weapons, ranged shurikens and durable armor sets.",
+                    "Mine Rupee and Arlemite deep underground in the Overworld, then craft Realmite and Arlemite pickaxes. These three metals craft DivineRPG's early weapons, ranged shurikens and durable armor sets.",
                     "Open the DivineRPG page above for a full breakdown of every DivineRPG realm, boss and armor bonus.",
                 ],
             },
@@ -1854,8 +1859,8 @@ TREES = [
                 "xp": 115,
                 "shape": "square",
                 "desc": [
-                    "Mine Torridite and forge Hellstone Ingots in the Nether while alloying Silent Gear Blaze Gold for repair kits and custom weapon parts. Open the Silent Gear page above for grading and starlight charging.",
-                    "Keep Corrupted gems and Shadow Bars ready to build your Eden and Iceika portals.",
+                    "Mine and smelt Torridite Ingots in the Nether. Light Soul Fire on Soul Sand or Soul Soil, drop a Torridite Chunk into it to make Hellfire, then drop Shadow Dust into the Hellfire to forge Hellstone Ingots. Alloy Silent Gear Blaze Gold on the side for repair kits and custom weapon parts.",
+                    "Open the Silent Gear page above for grading and starlight charging. Keep Corrupted gems and Shadow Bars ready to build your Eden and Iceika portals.",
                 ],
             },
             {
@@ -2008,7 +2013,7 @@ TREES = [
                 "xp": 365,
                 "shape": "hexagon",
                 "desc": [
-                    "Craft the Nightmare Bed from Mortum Hearts, Mortum blocks and Tier 4 gate materials, and blast spare Totems of Undying into four L2Complements Totemic Gold Ingots for life-saving gear before entering Vethea.",
+                    "Craft the Nightmare Bed from Mortum Hearts, Mortum blocks and Tier 4 gate materials. Blast Totems of Undying in a blast furnace for L2Complements Totemic Gold Ingots: each totem gives 1 ingot, so bring 4 totems for this task.",
                     "Sleeping in the Nightmare Bed sends you into Vethea's multi-layer dream gauntlet with a separate dream inventory.",
                 ],
             },
@@ -2070,7 +2075,7 @@ TREES = [
                 "x": 5.0,
                 "y": -5.0,
                 "deps": ["dv_nether_shadow"],
-                "item": {"type": "dimension", "dimension": "divinerpg:eden"},
+                "item": "divinerpg:eden_gem*4",
                 "icon": "divinerpg:divine_rock",
                 "reward": "divinerpg:shadow_bar*4 minecraft:experience_bottle*14",
                 "xp": 190,

@@ -198,14 +198,14 @@
 				{ type: "xp", xp: 50, id: "603384F1A5DDE0E6" }
 				{
 					type: "item"
-					item: { id: "spartan_weaponry_unofficial:weapon_oil", count: 1 }
-					count: 2
+					item: { id: "minecraft:iron_ingot", count: 1 }
+					count: 6
 					id: "7D3EF9DFCA04BE5C"
 				}
 				{
 					type: "item"
-					item: { id: "minecraft:iron_ingot", count: 1 }
-					count: 6
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 4
 					id: "2F9DC966C862595E"
 				}
 			]

@@ -45,7 +45,7 @@ TREES = [
                 "xp": 45,
                 "reward": "minecraft:golden_carrot*8 minecraft:stone*16",
                 "desc": [
-                    "Craft the Ara Vitae from four stone blocks, a central furnace, and three gold ingots across the base. Unlike older blood magic traditions, Neo Vitae needs no sacrificial dagger to begin: place a diamond directly onto a bare Ara Vitae and stand nearby while it draws your own blood to accumulate 2,000 EV.",
+                    "Craft the Ara Vitae from four Deepslate blocks, a central furnace, and three gold ingots across the base. Unlike older blood magic traditions, Neo Vitae needs no sacrificial dagger to begin: place a diamond directly onto a bare Ara Vitae and stand nearby while it draws your own blood to accumulate 2,000 EV.",
                     "Make sure you are well fed and not wearing damage-negating effects, because the first blood pact fails if you cannot take self-sacrifice damage. Once your first Orb of Vitae finishes, right-click it once to bind it to your Anima Network — thereafter, right-click the orb in your main hand near an Ara Vitae to bleed straight into the basin, or hold it in your off-hand during combat to siphon EV from slain monsters.",
                 ],
             },
@@ -62,13 +62,13 @@ TREES = [
                 "xp": 60,
                 "reward": "neovitae:tabula_rasa*4 minecraft:redstone*16",
                 "desc": [
-                    "Infuse a diamond with 2,000 EV on your Tier 1 Ara Vitae to obtain the Novicius Orb of Vitae, then infuse smooth stone blocks with 1,000 EV apiece to craft Tabula Rasa slates. Keep a stack of Tabula Rasa on hand — they build your first altar runes, Hellfire Forge, Tabula Vitae, and early sigils.",
+                    "Infuse a diamond with 2,000 EV on your bare Tier 0 Ara Vitae to obtain the Novicius Orb of Vitae, then infuse Deepslate blocks with 1,000 EV apiece to craft Tabula Rasa slates. Keep a stack of Tabula Rasa on hand — they build your first altar runes, Hellfire Forge, Tabula Vitae, and early sigils.",
                     "Right-click your Novicius Orb once to bind it to your soul, then leave it inside a filled Ara Vitae whenever you are not actively crafting slates so it charges your personal Anima Network. From here, this tree splits downward left into Spiritus and the Hellfire Forge, downward right into the Tabula Vitae and Sigils, and upward into Incense and Runes.",
                 ],
             },
             {
                 "id": "nv_tier2_altar",
-                "title": "Tier 2 Altar and Discipulus Orb",
+                "title": "Tier 1 Altar and Discipulus Orb",
                 "subtitle": "Ring the altar with eight runes to forge Tabula Robur",
                 "x": 7.5,
                 "y": 0.0,
@@ -80,13 +80,13 @@ TREES = [
                 "xp": 95,
                 "reward": "neovitae:rune_blank*4 minecraft:redstone_block*2",
                 "desc": [
-                    "Craft eight Blank Runes from stone, Tabula Rasa, and your Novicius Orb, and arrange them in a 3x3 ring one block beneath the Ara Vitae to unlock Tier 2. Place a Redstone Block on the altar with 5,000 EV to forge the Discipulus Orb of Vitae, and upgrade Tabula Rasa slates with 2,000 EV each into Tabula Robur.",
+                    "Craft eight Blank Runes from stone, Tabula Rasa, and your Novicius Orb, and arrange them in a 3x3 ring one block beneath the Ara Vitae to unlock Tier 1. Place a Redstone Block on the altar with 5,000 EV to forge the Discipulus Orb of Vitae, and upgrade Tabula Rasa slates with 2,000 EV each into Tabula Robur.",
                     "Vyx-Craft Synergy: Combining one Tabula Rasa with EvilCraft Condensed Blood and a Malum Wicked Spirit crafts 2x Tabula Robur deterministically, letting occult polymaths accelerate early-altar slate and rune construction.",
                 ],
             },
             {
                 "id": "nv_tier3_altar",
-                "title": "Tier 3 Altar and Veneficus Orb",
+                "title": "Tier 2 Altar and Veneficus Orb",
                 "subtitle": "Raise Blood Stained Glass pillars and infuse Tabula Animata",
                 "x": 10.0,
                 "y": 0.0,
@@ -98,13 +98,13 @@ TREES = [
                 "xp": 140,
                 "reward": "neovitae:rune_blank*8 minecraft:gold_block*2",
                 "desc": [
-                    "Expand your Ara Vitae to Tier 3 by placing a 7x7 outer ring of twenty more runes one block below the Tier 2 ring (24 runes total), leaving a one-block gap around the inner ring, and erecting four two-block corner pillars capped with Blood Stained Glass.",
-                    "At Tier 3 you can infuse Tabula Robur with 5,000 EV into Tabula Animata and infuse a Gold Block with 25,000 EV to forge the Veneficus Orb of Vitae. This tier also opens full ritual circles, the Athanor, Sentient Armor, and the Virtual Sacrificer bridge from Sanguine Neural Networks.",
+                    "Expand your Ara Vitae to Tier 2 by placing a 7x7 outer ring of sixteen more runes one block below the Tier 1 ring (24 runes total), leaving a one-block gap around the inner ring, and erecting four pillars to the north, south, east, and west capped with Blood Stained Glass.",
+                    "At Tier 2 you can infuse Tabula Robur with 5,000 EV into Tabula Animata and infuse a Gold Block with 25,000 EV to forge the Veneficus Orb of Vitae. This tier also opens full ritual circles, the Athanor, Sentient Armor, and the Virtual Sacrificer bridge from Sanguine Neural Networks.",
                 ],
             },
             {
                 "id": "nv_tier4_altar",
-                "title": "Tier 4 Altar and Magus Orb",
+                "title": "Tier 3 Altar and Magus Orb",
                 "subtitle": "Crown the outer sanctuary with Bloodstone and forge Tabula Spiritus",
                 "x": 12.5,
                 "y": 0.0,
@@ -116,13 +116,13 @@ TREES = [
                 "xp": 210,
                 "reward": "neovitae:rune_blank*12 neovitae:weak_blood_shard*2",
                 "desc": [
-                    "Perform the Breaching the Edge of Demon Realm ritual to visit the Demon Antechamber, bring home Weak Tau, grow it into Strong Tau, and process it with Essentia Vitae in an Athanor to produce Weak Blood Shards. Combine Weak Blood Shards with stone to craft Polished Bloodstone and Bloodstone Bricks.",
-                    "Build the Tier 4 ring (52 runes total) and cap its four three-block outer corner pillars with Bloodstone Bricks. Infuse Tabula Animata with 15,000 EV into Tabula Spiritus, and infuse a Weak Blood Shard with 40,000 EV to forge the Magus Orb of Vitae — unlocking Sanguine Crafters, Awakened Activation Crystals, and Suffering Inc. multiblocks.",
+                    "Perform the Breaching the Edge of Demon Realm ritual to visit the Demon Antechamber, bring home Weak Tau, grow it into Strong Tau, and put Strong Tau with a Hydration Cell in an Athanor supplied with 3,200 mB of Essentia Vitae to produce Weak Blood Shards. Combine one Weak Blood Shard with three Deepslate (Vitae Stone) to make four Bloodstone Bricks.",
+                    "Build the Tier 3 ring (52 runes total) and cap its four diagonal corner pillars with Bloodstone Bricks, six blocks out on each axis and two blocks above basin level. Infuse Tabula Animata with 15,000 EV into Tabula Spiritus, and infuse a Weak Blood Shard with 40,000 EV to forge the Magus Orb of Vitae — unlocking Sanguine Crafters and the Suffering Inc. multiblock.",
                 ],
             },
             {
                 "id": "nv_tier5_altar",
-                "title": "Tier 5 Altar and Dominus Orb",
+                "title": "Tier 4 Altar and Dominus Orb",
                 "subtitle": "Anchor the fifth ring with Hellforged Blocks and Tabula Aetherea",
                 "x": 15.0,
                 "y": 0.0,
@@ -134,13 +134,13 @@ TREES = [
                 "xp": 300,
                 "reward": "neovitae:hellforged_parts*4 neovitae:tabula_spiritus*4",
                 "desc": [
-                    "Open the Endless Demon Realm through the Highway to Hell ritual, defeat the Foreman for Mine Dungeon Keys, and excavate Demonite Ore in the deepest tunnels. Smelt Raw Demonite into Hellforged Ingots and compact them into four Hellforged Blocks to crown the four corner beacons of your 100-rune Tier 5 Ara Vitae.",
-                    "With Tier 5 online, infuse Tabula Spiritus with 30,000 EV into radiant Tabula Aetherea, and infuse a Sanguine Silver keystone with 80,000 EV (press R in EMI for the exact recipe) to claim the Dominus Orb of Vitae. You can now reinforce altar runes into Tier 2 Reinforced Runes using Hellforged Parts looted from Demon Realm mine chests.",
+                    "Forge the Awakened Activation Crystal on this Tier 4 altar first, then open the Endless Demon Realm through the Highway to Hell ritual, defeat the Foreman for Mine Dungeon Keys, and excavate Demonite Ore in the deepest tunnels. Smelt Raw Demonite into Hellforged Ingots and compact them into four Hellforged Blocks to place just outside the ring at each cardinal point of your 100-rune Tier 4 Ara Vitae.",
+                    "With Tier 4 online, infuse Tabula Spiritus with 30,000 EV into radiant Tabula Aetherea, and infuse a Sanguine Silver keystone with 80,000 EV (press R in EMI for the exact recipe) to claim the Dominus Orb of Vitae. You can now reinforce altar runes into Tier 2 Reinforced Runes using Hellforged Parts looted from Demon Realm mine chests.",
                 ],
             },
             {
                 "id": "nv_tier6_altar",
-                "title": "Tier 6 Altar and Divinus Orb",
+                "title": "Tier 5 Altar and Divinus Orb",
                 "subtitle": "Raise Crystal Cluster capstones for the transcendent altar",
                 "x": 17.5,
                 "y": 0.0,
@@ -152,8 +152,8 @@ TREES = [
                 "xp": 420,
                 "reward": "neovitae:tabula_aetherea*4 minecraft:nether_star",
                 "desc": [
-                    "Forge four Crystal Clusters in the Hellfire Forge from Sculk, Tabula Aetherea, Weak Blood Shards, and Nether Stars (or craft them into Crystal Cluster Bricks) to crown the towering outer pillars of the 172-rune Tier 6 Ara Vitae. Verify every pillar and rune ring against the Scriptura Vitae altar diagram.",
-                    "Infuse a Crystal Cluster with a staggering 200,000 EV to forge the Divinus Orb of Vitae — the ultimate vessel of Neo Vitae. You will want Augmented Capacity, Speed, Charging, and Sanguine Neural Networks supplying your basin to sustain Tier 6 infusion rates effortlessly.",
+                    "Forge four Crystal Clusters in the Hellfire Forge from Sculk, Tabula Aetherea, Weak Blood Shards, and Nether Stars (or craft them into Crystal Cluster Bricks) to crown the outer pillars of the 172-rune Tier 5 Ara Vitae. Verify every pillar and rune ring against the Scriptura Vitae altar diagram.",
+                    "Infuse a Crystal Cluster with a staggering 200,000 EV to forge the Divinus Orb of Vitae — the ultimate vessel of Neo Vitae. You will want Augmented Capacity, Speed, Charging, and Sanguine Neural Networks supplying your basin to sustain Tier 5 infusion rates effortlessly.",
                 ],
             },
             {
@@ -171,7 +171,7 @@ TREES = [
                 "reward": "neovitae:prismatic_spiritus_gem neovitae:hellforged_block*2",
                 "desc": [
                     "The Athanor is Neo Vitae's industrial alchemical vessel, accepting Resonators, Cutting Fluids, Hydration Cells, Sanguine Reverters, and bound Orbs of Vitae alongside liquid Essentia Vitae and ambient Spiritus.",
-                    "Place a Hellforged Block and a bound orb into an Athanor supplied with 10,000 mB of Essentia Vitae and 40 units of every Spiritus Aspect to synthesize the Sanguine Deus Block. Seated beneath a Master Ritual Stone, this supreme foundation expands the Endless Quarry and Deus Endless Quarry to an astonishing 511x511 scan footprint down to bedrock.",
+                    "Place a Hellforged Block and a bound orb into an Athanor supplied with 10,000 mB of Essentia Vitae and 40 units of every Spiritus Aspect to synthesize the Sanguine Deus Block. Seated beneath a Master Ritual Stone, this supreme foundation expands the Endless Quarry and Deus Endless Quarry to a 511x511 scan footprint.",
                 ],
             },
 
@@ -191,8 +191,8 @@ TREES = [
                 "xp": 55,
                 "reward": "minecraft:golden_apple*2 minecraft:oak_sapling*4",
                 "desc": [
-                    "Craft an Incense Altar from stone, logs, coal, and your bound Orb of Vitae, and set it beside your Ara Vitae surrounded by tranquil scenery — varied trees, crops, flowers, water, lava, and path blocks. Right-click the Incense Altar with a Divination Sigil to inspect your garden's Tranquility score.",
-                    "Standing near a serene Incense Altar charges you with Blessed Sacrifice. Your next self-sacrifice into the Ara Vitae converts a single pulse of health into far more Essentia Vitae than usual, making early Tier 1 through Tier 3 crafting dramatically faster.",
+                    "Craft an Incense Altar from Deepslate, logs, coal, and an Orb of Vitae, and set it beside your Ara Vitae surrounded by tranquil scenery — varied trees, crops, flowers, water, lava, and path blocks. Hover over the Incense Altar with a Divination Sigil or Seer's Sigil to inspect your garden's Tranquility score.",
+                    "Standing near a serene Incense Altar charges you with Blessed Sacrifice. Your next self-sacrifice into the Ara Vitae converts a single pulse of health into far more Essentia Vitae than usual, making early altar crafting dramatically faster.",
                 ],
             },
             {
@@ -226,7 +226,7 @@ TREES = [
                 "reward": "neovitae:rune_capacity*2 minecraft:bucket*4",
                 "desc": [
                     "A default Ara Vitae holds only 10,000 EV — not even enough for a single Tabula Spiritus or high-tier orb without frantic mid-craft refilling. Capacity Runes add +2,000 EV each to the basin's internal buffer so you can run expensive infusions in one uninterrupted stroke.",
-                    "Displacement Runes dramatically increase how fast liquid Essentia Vitae pumps into and out of the altar's I/O tank, making them essential once you connect Blood Tanks, Athanors, or multi-altar fluid pipelines.",
+                    "Displacement Runes multiply the amount of Essentia Vitae moved per pulse by 1.2 each, for both the input and output buffers.",
                 ],
             },
             {
@@ -259,8 +259,8 @@ TREES = [
                 "xp": 225,
                 "reward": "neovitae:rune_charging*2 neovitae:rune_acceleration*2",
                 "desc": [
-                    "Tier 4 unlocks Neo Vitae's four most potent specialized runes. Augmented Capacity Runes multiply basin storage exponentially (+7.5% compounding per rune, outscaling standard Capacity Runes once stacked), while Runes of the Orb boost the maximum EV cap of any orb charging on the altar.",
-                    "Charging Runes silently siphon idle basin EV into a pre-charged reserve that dumps instantly into the next item placed on the altar, turning slow multi-minute infusions into instantaneous snaps. Add Acceleration Runes to shrink the tick interval of both Charging and Displacement operations.",
+                    "A Tier 3 orb unlocks Neo Vitae's four most potent specialized runes. Augmented Capacity Runes multiply basin storage exponentially (+7.5% compounding per rune, outscaling standard Capacity Runes once stacked), while Runes of the Orb boost the maximum EV cap of any orb charging on the altar.",
+                    "Charging Runes silently siphon idle basin EV into a pre-charged reserve that the altar spends toward the next recipe's cost when it starts. Add Acceleration Runes to shrink the tick interval of both Charging and Displacement operations.",
                 ],
             },
             {
@@ -365,8 +365,8 @@ TREES = [
                 "xp": 310,
                 "reward": "neovitae:rune_sacrifice*6 neovitae:tabula_spiritus*2",
                 "desc": [
-                    "Unite two Virtual Sacrificers, a Tabula Spiritus, an HNN Prediction Matrix, Blood Stained Glass, and Tier 2 Dark and Tech reagents (#vyx:dark_t2, #vyx:tech_t2) into the Suffering Inc. multiblock controller. Surround it with I/O Ports linked to your Ara Vitae to run massive parallel simulated blood harvests.",
-                    "Paired with a Tier 5 or Tier 6 altar outfitted with Reinforced Sacrifice and Augmented Capacity Runes, Suffering Inc. turns Powah, Mekanism, or Oritech power plus HNN Data Models into millions of Essentia Vitae per minute with zero entity lag — the ultimate reward for mastering Tech and Dark Magic together.",
+                    "Unite two Virtual Sacrificers, a Tabula Spiritus, an HNN Prediction Matrix, two Blood Stained Glass, two Tier 2 Dark reagents (#vyx:dark_t2), and one Tier 2 Tech reagent (#vyx:tech_t2) into the Suffering Inc. multiblock controller. Surround it with I/O Ports linked to your Ara Vitae to run massive parallel simulated blood harvests.",
+                    "Paired with a Tier 4 or Tier 5 altar outfitted with Reinforced Sacrifice and Augmented Capacity Runes, Suffering Inc. turns FE power plus HNN Data Models into Essentia Vitae with zero entity lag.",
                 ],
             },
             {
@@ -383,8 +383,8 @@ TREES = [
                 "xp": 410,
                 "reward": "neovitae:rune_2_acceleration*2 neovitae:rune_2_dislocation*2",
                 "desc": [
-                    "Upgrade your Augmented Capacity, Charging, and Orb Runes into their Reinforced Tier 2 counterparts to push your Tier 6 Ara Vitae beyond all normal limits. Reinforced Augmented Capacity Runes skyrocket basin storage into millions of EV.",
-                    "With Reinforced Charging and Reinforced Acceleration Runes underneath, even a 200,000 EV Divinus Orb or a full stack of Tabula Aetherea finishes in a heartbeat while Reinforced Orb Runes stretch your personal Anima Network ceiling to fuel continuous Deus rituals.",
+                    "Upgrade your Augmented Capacity, Charging, and Orb Runes into their Reinforced Tier 2 counterparts to push your Tier 5 Ara Vitae beyond all normal limits. Each Reinforced Augmented Capacity Rune multiplies the enlarged basin capacity by 1.155625, far beyond the base 10,000 EV.",
+                    "With Reinforced Charging and Reinforced Acceleration Runes underneath, even a 200,000 EV Divinus Orb or a full stack of Tabula Aetherea finishes far faster. Each Reinforced Rune of the Orb adds 40% of the orb's base Anima limit while charging at this altar.",
                 ],
             },
 
@@ -405,7 +405,7 @@ TREES = [
                 "xp": 65,
                 "reward": "neovitae:throwing_dagger*16 minecraft:iron_ingot*6",
                 "desc": [
-                    "Craft the Hellfire Forge from stone, a central Tabula Rasa, two iron ingots, and an iron block. This four-pedestal anvil consumes Spiritus (Demon Will) held in the right-hand gem slot to transmute mundane metals and gems into Sentient tools, Blood Tanks, Spiritus Crucibles, and Crystal Clusters.",
+                    "Craft the Hellfire Forge from Deepslate, a central Tabula Rasa, two iron ingots, and an iron block. This four-pedestal anvil consumes Spiritus (Demon Will) held in its fuel gem slot to transmute mundane metals and gems into Sentient tools, Blood Tanks, Spiritus Crucibles, and Crystal Clusters.",
                     "Every Hellfire Forge recipe lists both a minimum Spiritus requirement and the amount actually drained on completion — upgrade your Spiritus Gem whenever a recipe demands a higher minimum threshold than your current gem can hold.",
                 ],
             },
@@ -420,7 +420,7 @@ TREES = [
                 "icon": "neovitae:base_spiritus_soul_raw",
                 "shape": "square",
                 "xp": 75,
-                "reward": "neovitae:throwing_dagger*16 minecraft:lapis_lazuli*8",
+                "reward": "neovitae:raw_spiritus*4 minecraft:lapis_lazuli*8",
                 "desc": [
                     "Craft Throwing Daggers at the Tabula Vitae (two Iron Ingots and String with a Tier 1 orb for 16 daggers). Striking a hostile mob with a Throwing Dagger deals 10 damage and applies the Soul Snare mark for sixty seconds.",
                     "Slay a marked enemy before Soul Snare expires to harvest Raw Spiritus Essence — higher-health enemies yield richer drops. Once you forge a Petty Spiritus Gem and a Sentient Sword, the blade itself harvests Spiritus automatically on every kill without needing daggers.",
@@ -456,7 +456,7 @@ TREES = [
                 "xp": 195,
                 "reward": "neovitae:tabula_animata*2 neovitae:raw_crystal_shard*4",
                 "desc": [
-                    "Upgrade your Lesser Spiritus Gem with a Diamond, Gold Block, and Tabula Animata (minimum 240 Spiritus) into a Common Spiritus Gem. Then, once you harvest Spiritus Crystals and Weak Blood Shards at Tier 4, forge the Greater Spiritus Gem with Tabula Spiritus at 1,000 minimum Spiritus.",
+                    "Upgrade your Lesser Spiritus Gem with a Diamond, Gold Block, and Tabula Animata (minimum 240 Spiritus) into a Common Spiritus Gem. Then, once you harvest Spiritus Crystals and Weak Blood Shards at Tier 3, forge the Greater Spiritus Gem with Tabula Spiritus at 1,000 minimum Spiritus.",
                     "Higher Spiritus reserves stored in your carried gem directly boost the base damage, swing speed, and bonus effects of every Sentient weapon and tool in your hotbar.",
                 ],
             },
@@ -475,7 +475,7 @@ TREES = [
                 "reward": "neovitae:tabula_aetherea*2 minecraft:nether_star",
                 "desc": [
                     "Combine a Greater Spiritus Gem with an Animus Mote, Tabula Aetherea, and Permafrost Core at 4,000 minimum Spiritus in the Hellfire Forge to create the Grand Spiritus Gem.",
-                    "At the pinnacle of Spiritus mastery, infuse a Nether Star and four Diamonds in the Athanor with all five Spiritus Aspects to synthesize the Prismatic Spiritus Gem — holding every aspect simultaneously and unlocking the Divinus Activation Crystal and Ritual Diviner [Deus].",
+                    "At the pinnacle of Spiritus mastery, use an orb tool with a Nether Star and four Diamonds in the Athanor. The Athanor consumes 30 of each of the five Aspects to synthesize the Prismatic Spiritus Gem, holding every aspect simultaneously and unlocking the Divinus Activation Crystal and Ritual Diviner [Deus].",
                 ],
             },
             {
@@ -492,7 +492,7 @@ TREES = [
                 "reward": "minecraft:iron_ingot*8 neovitae:base_spiritus_soul_raw*4",
                 "desc": [
                     "Transform an Iron Sword or Iron Hoe inside the Hellfire Forge using a Petty Spiritus Gem as catalyst to awaken the Sentient Sword and Sentient Scythe. Killing hostile mobs with either weapon automatically drops Spiritus Essence straight into your carried gem.",
-                    "Both blades scale dynamically with the amount and Aspect of Spiritus you carry — Raw boosts balanced damage, Invictus grants absorption and defense, Ruina boosts raw attack power, Vindicta accelerates swing speed, and Nihilum poisons and weakens foes.",
+                    "Both blades scale dynamically with the amount and Aspect of Spiritus you carry. Raw increases damage. Ruina can inflict Wither. Vindicta favors faster attacks and movement. Invictus can give Absorption after a kill. Nihilum gives a larger damage bonus at the cost of attack speed.",
                 ],
             },
             {
@@ -509,7 +509,7 @@ TREES = [
                 "reward": "neovitae:raw_spiritus_catalyst*2 minecraft:lapis_lazuli*8",
                 "desc": [
                     "Forge the Vas Maleficum (Spiritus Crucible) in the Hellfire Forge from a Cauldron, stone, Lapis, and a Diamond at 400 minimum Spiritus, and craft a Spiritus Aura Gauge to read the ambient Spiritus levels of every chunk.",
-                    "Drop Spiritus Gems or crystals into the Vas Maleficum to burn their essence directly into the chunk's Spiritus Aura. Ambient Spiritus modifies nearby rituals (such as adding Fortune or stone-packing to Endless Quarry) and feeds crystal growth in the Crystallarium Maleficum.",
+                    "Drop Spiritus Gems or crystals into the Vas Maleficum to burn their essence directly into the chunk's Spiritus Aura. Ambient Spiritus modifies nearby rituals (such as backfilling mined holes with Invictus or scouring filler rock with Ruina in the Endless Quarry) and feeds crystal growth in the Crystallarium Maleficum.",
                 ],
             },
             {
@@ -523,9 +523,9 @@ TREES = [
                 "icon": "neovitae:crystallarium_maleficum",
                 "shape": "square",
                 "xp": 215,
-                "reward": "neovitae:raw_crystal_shard*6 neovitae:spiritus_invictus_catalyst",
+                "reward": "neovitae:raw_spiritus*4 neovitae:spiritus_invictus_catalyst",
                 "desc": [
-                    "Place a Crystallarium Maleficum inside a chunk charged with ambient Spiritus from your Vas Maleficum, leaving the air block above it clear. As the aura condenses, Raw Crystal Clusters sprout spire by spire — right-click a mature cluster with a Crystal Resonator to harvest Spiritus Crystals without breaking the seed spire.",
+                    "Place a Crystallarium Maleficum inside a chunk charged with ambient Spiritus from your Vas Maleficum, leaving the air block above it clear. As the aura condenses, Raw Crystal Clusters sprout spire by spire. Carry more than 512 Spiritus of a single Aspect, then right-click a mature cluster with an empty hand to harvest one crystal, leaving at least one spire to regrow.",
                     "To split Raw Spiritus into the four specialized Aspects (Invictus, Nihilum, Ruina, and Vindicta), apply the matching Spiritus Catalyst to a mature cluster while carrying an Animus Mote, or automate multi-aspect harvesting with the Crystallum Fractura ritual.",
                 ],
             },
@@ -561,7 +561,7 @@ TREES = [
                 "reward": "minecraft:experience_bottle*16 minecraft:diamond*2",
                 "desc": [
                     "Inscribe an Alchemy Array with Reagent Binding and a Diamond to craft the Sentient Training Bracelet. Carrying a configured bracelet filters which living upgrades your Sentient Armor is allowed to earn, preventing unwanted low-value traits from eating your Upgrade Point budget.",
-                    "Pair the Training Bracelet with the Sentient Extraction and Tabula Rasa rituals to strip trained upgrades into Upgrade Tomes, reset a chestplate cleanly, and compose bespoke end-game suits with Brilliance V, Tough X, Healthy X, and Strong Legs X.",
+                    "Use the Sentient Extraction ritual to strip trained upgrades into Upgrade Tomes with their training intact. Use the Tabula Rasa ritual on worn armor to clear its upgrades and refund their points. Then compose bespoke end-game suits with Brilliance V, Tough X, Healthy X, and Strong Legs X.",
                 ],
             },
             {
@@ -578,7 +578,7 @@ TREES = [
                 "reward": "neovitae:sentient_shovel minecraft:iron_ingot*8",
                 "desc": [
                     "Infuse an Iron Axe and Iron Pickaxe in the Hellfire Forge with a Petty Spiritus Gem to create the Sentient Axe and Sentient Pickaxe. Both tools scale their mining tier, dig speed, and attack power with your held Spiritus reserve and shift properties to match your active Aspect.",
-                    "Carry a high-capacity Spiritus Gem while excavating Demon Realm mines or chopping timber — repair Sentient gear cheaply in an anvil with Raw Spiritus or Hellforged Ingots as you progress.",
+                    "Carry a high-capacity Spiritus Gem while excavating Demon Realm mines or chopping timber. Repair Sentient tools in an anvil with Reagent Binding.",
                 ],
             },
             {
@@ -596,7 +596,7 @@ TREES = [
                 "reward": "neovitae:ingot_hellforged*4 neovitae:hellforged_parts*2",
                 "desc": [
                     "Perform the Highway to Hell ritual to enter the Endless Demon Realm, unlock the Foreman's chamber with a Mine Entrance Key, and delve into the Mines with Mine Dungeon Keys to harvest Demonite Ore. Smelt Raw Demonite into Hellforged Ingots — or Silk Touch the ore and process it through an Athanor with Cutting Fluids and Resonators to multiply your yield!",
-                    "Forge the Hellforged Resonator in the Hellfire Forge from Amethyst, Gold, a Spiritus Crystal, and a Hellforged Ingot (1,200 minimum Spiritus). Inside an Athanor, it unlocks high-tier ore fragmentation and advanced crystal processing, and you can pair your Hellforged stockpile with a Tier 5 Ara Vitae.",
+                    "Forge the Hellforged Resonator in the Hellfire Forge from Amethyst, Gold, a Raw Crystal Shard, and a Hellforged Ingot (1,200 minimum Spiritus). Inside an Athanor, it unlocks high-tier ore fragmentation and advanced crystal processing, and you can pair your Hellforged stockpile with a Tier 4 Ara Vitae.",
                 ],
             },
 
@@ -652,7 +652,7 @@ TREES = [
                 "reward": "neovitae:tabula_robur*2 minecraft:glass*16",
                 "desc": [
                     "Inscribe an Alchemy Array with Redstone Dust and a Tabula Rasa to forge the Divination Sigil. Right-click in the air to read your Anima Network's stored EV, or click an Ara Vitae or Incense Altar to see its current tier, basin fill, and Tranquility.",
-                    "Once you reach Tier 2 and brew Reagent Sight in the Tabula Vitae, combine it with Tabula Robur on an array to craft the Seer's Sigil — displaying detailed real-time craft progress, exact charge levels, and consumption rates directly on screen.",
+                    "Once you have a Tier 1 orb and brew Reagent Sight in the Tabula Vitae, combine it with Tabula Robur on an array to craft the Seer's Sigil — displaying detailed real-time craft progress, exact charge levels, and consumption rates directly on screen.",
                 ],
             },
             {
@@ -686,7 +686,7 @@ TREES = [
                 "reward": "neovitae:tabula_animata*2 minecraft:bone_meal*16",
                 "desc": [
                     "Forge the Sigil of the Fast Miner, Sigil of the Green Grove, and Sigil of Magnetism to turn your Anima Network into an always-on utility suite. Shift-right-click toggleable sigils to activate or deactivate their periodic EV drain.",
-                    "Green Grove rapidly matures crops (including Weak Tau and Strong Tau!), Fast Miner grants sustained Haste while tunneling, and Magnetism pulls loose ore drops and Spiritus straight to your feet.",
+                    "Green Grove attempts bone-meal growth on plants around you, Fast Miner grants sustained Haste while tunneling, and Magnetism pulls dropped items and experience orbs in a five-block box around you.",
                 ],
             },
             {
@@ -702,7 +702,7 @@ TREES = [
                 "xp": 210,
                 "reward": "neovitae:sigil_phantom_bridge minecraft:ender_pearl*8",
                 "desc": [
-                    "Craft the Sigil of Holding to socket up to five other sigils into a single inventory item, switching between them smoothly with scroll keys while keeping passive toggle sigils active inside.",
+                    "Craft the Sigil of Holding to socket up to five other sigils into a single inventory item. Use the holding-inventory key to store them, cycle with the selection keys or by sneaking and scrolling, and use the selected sigil without taking it out.",
                     "Bind a Sigil of Teleposition to a placed Teleposer to teleport straight back to your base sanctuary from across dimensions at the cost of Anima EV — an invaluable emergency recall during Demon Realm or Cataclysm boss fights.",
                 ],
             },
@@ -719,8 +719,8 @@ TREES = [
                 "xp": 80,
                 "reward": "minecraft:obsidian*8 minecraft:lapis_lazuli*8",
                 "desc": [
-                    "Craft an Imperfect Ritual Stone from four Obsidian, four stone, and your Novicius Orb. Place a catalyst block directly on top and right-click the stone to spend EV from your Anima Network for immediate utility effects.",
-                    "A Water source block calls rain, a Coal Block summons an empowered zombie to harvest or sacrifice, a Lapis Block shifts time straight to night, and Bedrock grants brief Resistance — handy utilities before you graduate to full Master Ritual circles.",
+                    "Craft an Imperfect Ritual Stone from four Obsidian, four Deepslate, and your Novicius Orb. Place a catalyst block directly on top and right-click the stone. Each ritual costs 5,000 EV from your Anima Network.",
+                    "A Water block summons a thunderstorm, a Coal Block spawns a reinforced zombie, and Bedrock grants Fire Resistance II — handy utilities before you graduate to full Master Ritual circles.",
                 ],
             },
             {
@@ -737,7 +737,7 @@ TREES = [
                 "xp": 155,
                 "reward": "neovitae:ritual_stone*16 neovitae:tabula_robur*4",
                 "desc": [
-                    "Craft Ritual Stones from Obsidian, Tabula Robur, and a Tier 2 orb. In Vyx-Craft, forging the Master Ritual Stone binds four Obsidian, two Ritual Stones, a Tabula Robur, a Tier 1 Boss trophy (#vyx:boss_t1), and a Tier 1 Dark Magic reagent (#vyx:dark_t1) — conquer your first hunt boss and weave Malum, EvilCraft, or Occultism alongside Neo Vitae to unleash grand rituals like Well of Suffering, Endless Quarry, and Breaching the Edge of Demon Realm.",
+                    "Craft Ritual Stones from Obsidian, Tabula Robur, and a Tier 1 orb. In Vyx-Craft, forging the Master Ritual Stone binds four Obsidian, two Ritual Stones, a Tabula Robur, a Tier 1 Boss trophy (#vyx:boss_t1), and a Tier 1 Dark Magic reagent (#vyx:dark_t1) — conquer your first hunt boss and weave Malum, EvilCraft, or Occultism alongside Neo Vitae to unleash grand rituals like Well of Suffering, Endless Quarry, and Breaching the Edge of Demon Realm.",
                     "Place the Master Ritual Stone at the center of an open sanctuary and surround it with elemental Ritual Stones matching your chosen rite. Consult Scriptura Vitae or craft a Ritual Diviner to lay down patterns effortlessly without manual stone-painting.",
                 ],
             },
@@ -754,7 +754,7 @@ TREES = [
                 "xp": 175,
                 "reward": "neovitae:ritual_stone*16 minecraft:obsidian*8",
                 "desc": [
-                    "Craft a Lava Crystal from glass, lava buckets, obsidian, a diamond, and an orb (it also doubles as a reusable furnace fuel powered by your Anima Network!). Infuse that Lava Crystal with 10,000 EV on a Tier 3 Ara Vitae to create the Weak Activation Crystal.",
+                    "Craft a Lava Crystal from glass, lava buckets, obsidian, a diamond, and an orb (it also doubles as a reusable furnace fuel powered by your Anima Network!). Infuse that Lava Crystal with 10,000 EV on a Tier 2 Ara Vitae to create the Weak Activation Crystal.",
                     "Right-click the crystal once to bind it to your soul, then right-click any completed Master Ritual Stone circle to ignite the ritual. Your first priorities should be Breaching the Edge of Demon Realm (for Weak Tau) and Well of Suffering or Endless Quarry.",
                 ],
             },
@@ -771,7 +771,7 @@ TREES = [
                 "xp": 200,
                 "reward": "neovitae:ritual_stone*24 neovitae:ritual_ledger",
                 "desc": [
-                    "Craft the four elemental Inscription Tools (Air, Fire, Water, Earth) and combine them with diamonds and a Thaumaturge Thaumium Ingot (instead of a stick — press R in EMI for the exact recipe) into the Ritual Diviner. Shift-right-click in the air to cycle rituals, then hold right-click on a Master Ritual Stone with blank Ritual Stones in your inventory to build and paint the entire circle automatically!",
+                    "Craft the four elemental Inscription Tools (Air, Fire, Water, Earth) and combine them with diamonds and a Thaumaturge Thaumium Ingot into the Ritual Diviner. Right-click in the air to choose a ritual pattern. Sneak and right-click in the air to turn the pattern. Then use the Diviner on a Master Ritual Stone with blank Ritual Stones in your inventory to construct the circle automatically.",
                     "Pair it with the Ritual Configurator (Ritual Reader) to inspect active ritual info, shift working bounding boxes, toggle Silk Touch or Fortune III on quarry rituals, and bind output chests cleanly.",
                 ],
             },
@@ -788,7 +788,7 @@ TREES = [
                 "xp": 220,
                 "reward": "neovitae:teleposer neovitae:reinforced_teleposer_focus",
                 "desc": [
-                    "Infuse an Ender Eye on a Tier 3 Ara Vitae into a Teleposer Focus, and combine it with Gold Ingots and Blood Pearls to craft the Teleposer. Shift-right-click a Teleposer with a Focus to bind its coordinates, drop that Focus into a second Teleposer, and pulse redstone to swap everything sitting above both blocks.",
+                    "Infuse an Ender Eye on a Tier 2 Ara Vitae into a Teleposer Focus, and combine it with Gold Ingots and Blood Pearls to craft the Teleposer. Shift-right-click a Teleposer with a Focus to bind its coordinates, drop that Focus into a second Teleposer, and pulse redstone to swap everything sitting above both blocks.",
                     "Upgrade foci from Teleposer Focus (1x1x1) to Enhanced Teleposer Focus (3x3x3) and Reinforced Teleposer Focus (5x5x5) to relocate spawners, filled Blood Tanks, or even entire altar subsections cleanly across your base or between dimensions.",
                 ],
             },
@@ -806,7 +806,7 @@ TREES = [
                 "xp": 290,
                 "reward": "neovitae:tenebrae_scribe_tool neovitae:tabula_spiritus*2",
                 "desc": [
-                    "Place your bound Weak Activation Crystal onto a Tier 5 Ara Vitae and channel 40,000 EV into it to forge the Awakened Activation Crystal, preserving your soul binding intact.",
+                    "Place your bound Weak Activation Crystal onto a Tier 4 Ara Vitae and channel 40,000 EV into it to forge the Awakened Activation Crystal, preserving your soul binding intact.",
                     "This crystal ignites Neo Vitae's grandest Tenebrae rituals: Mark of the Falling Tower (summoning ore-laden meteors from the sky), Highway to Hell (opening the Endless Demon Realm), and Convocation of the Damned.",
                 ],
             },

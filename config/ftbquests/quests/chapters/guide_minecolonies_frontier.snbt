@@ -6,7 +6,7 @@
 	autofocus_id: "2C7EEF973786FCB9"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 99
+	order_index: 100
 	quest_links: [
 		{
 			id: "255BEC3C518FEC8C"
@@ -21,6 +21,15 @@
 			id: "6B5CC8189BCB224E"
 			linked_quest: "428C682B7D915D5F"
 			x: 0.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "774EEA00381B6828"
+			linked_quest: "1994D2162821315A"
+			x: 2.5d
 			y: 8.0d
 			shape: "hexagon"
 			size: 1.3d
@@ -567,15 +576,9 @@
 				{ type: "xp", xp: 240, id: "70D7EFD8F380DACF" }
 				{
 					type: "item"
-					item: { id: "minecolonies:ancienttome", count: 1 }
-					count: 2
-					id: "3C7F9D7B41491AED"
-				}
-				{
-					type: "item"
 					item: { id: "minecraft:experience_bottle", count: 1 }
 					count: 16
-					id: "6B62C3637066BA27"
+					id: "3C7F9D7B41491AED"
 				}
 			]
 			dependencies: [ "1A9BD765FC766816" ]
@@ -765,15 +768,9 @@
 				{ type: "xp", xp: 65, id: "449C333DDFEB3343" }
 				{
 					type: "item"
-					item: { id: "farmersdelight:rich_soil", count: 1 }
-					count: 8
-					id: "4B95BCC55CAE7B96"
-				}
-				{
-					type: "item"
 					item: { id: "minecraft:bone_meal", count: 1 }
 					count: 16
-					id: "5A510DE83A938BAF"
+					id: "4B95BCC55CAE7B96"
 				}
 			]
 			dependencies: [ "2A11B89AA1A97919" ]
@@ -885,9 +882,15 @@
 				{ type: "xp", xp: 65, id: "5CEDE2DB4F301EE0" }
 				{
 					type: "item"
-					item: { id: "farmersdelight:steak_and_potatoes", count: 1 }
-					count: 4
+					item: { id: "minecraft:cooked_beef", count: 1 }
+					count: 8
 					id: "4E461BA31C9F96A7"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:baked_potato", count: 1 }
+					count: 8
+					id: "1DFB69C94BCE4726"
 				}
 			]
 			dependencies: [ "7228830F7C07987D" ]
@@ -1084,7 +1087,7 @@
 				{
 					type: "item"
 					item: { id: "sophisticatedstorage:basic_tier_upgrade", count: 1 }
-					count: 4
+					count: 1
 					id: "66B44A57495EC2D1"
 				}
 				{
@@ -1122,7 +1125,7 @@
 				{
 					type: "item"
 					item: { id: "sophisticatedstorage:limited_barrel_1", count: 1 }
-					count: 4
+					count: 1
 					id: "1295EB5332F24CFC"
 				}
 				{
@@ -1268,7 +1271,7 @@
 				{
 					type: "item"
 					item: { id: "sophisticatedstorage:storage_link", count: 1 }
-					count: 4
+					count: 1
 					id: "3E98F1E245177131"
 				}
 				{
@@ -1338,7 +1341,7 @@
 				{
 					type: "item"
 					item: { id: "sophisticatedstorage:upgrade_base", count: 1 }
-					count: 4
+					count: 1
 					id: "6552FB91565A61EE"
 				}
 				{
@@ -1411,7 +1414,7 @@
 				{
 					type: "item"
 					item: { id: "sophisticatedstorage:stack_upgrade_tier_1", count: 1 }
-					count: 2
+					count: 1
 					id: "3E1E1600CBA7D3A5"
 				}
 				{

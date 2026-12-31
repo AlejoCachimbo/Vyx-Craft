@@ -403,6 +403,10 @@
     "orig": "key.keyboard.backslash",
     "target": "key.keyboard.i:ALT"
   },
+  "key.mekanismadditions.voice": {
+    "orig": "key.keyboard.u",
+    "target": "key.keyboard.unknown"
+  },
   "key.mekanismcurios.portableteleporter": {
     "orig": "key.keyboard.u",
     "target": "key.keyboard.equal:SHIFT"

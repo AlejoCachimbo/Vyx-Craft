@@ -19,16 +19,16 @@ var VyxResArsCap = null
 var VyxResThaumAura = null
 var VyxResAccessories = null
 
-try { VyxResFakePlayer = Java.loadClass('net.neoforged.neoforge.common.util.FakePlayer') } catch (e) {}
-try { VyxResEnergyCap = Java.loadClass('net.neoforged.neoforge.capabilities.Capabilities$EnergyStorage').ITEM } catch (e) {}
+try { VyxResFakePlayer = Java.loadClass('net.neoforged.neoforge.common.util.FakePlayer') } catch (e) { console.error('[Vyx Resonance] load FakePlayer: ' + e) }
+try { VyxResEnergyCap = Java.loadClass('net.neoforged.neoforge.capabilities.Capabilities$EnergyStorage').ITEM } catch (e) { console.error('[Vyx Resonance] load EnergyStorage: ' + e) }
 try {
   VyxResIronsMagic = Java.loadClass('io.redspace.ironsspellbooks.api.magic.MagicData')
   VyxResSyncMana = Java.loadClass('io.redspace.ironsspellbooks.network.SyncManaPacket')
   VyxResPacketDist = Java.loadClass('net.neoforged.neoforge.network.PacketDistributor')
-} catch (e) {}
-try { VyxResArsCap = Java.loadClass('com.hollingsworth.arsnouveau.setup.registry.CapabilityRegistry') } catch (e) {}
-try { VyxResThaumAura = Java.loadClass('com.leclowndu93150.thaumaturge.api.aura.AuraHelper') } catch (e) {}
-try { VyxResAccessories = Java.loadClass('io.wispforest.accessories.api.AccessoriesCapability') } catch (e) {}
+} catch (e) { console.error('[Vyx Resonance] load IronsMagic classes: ' + e) }
+try { VyxResArsCap = Java.loadClass('com.hollingsworth.arsnouveau.setup.registry.CapabilityRegistry') } catch (e) { console.error('[Vyx Resonance] load ArsCap: ' + e) }
+try { VyxResThaumAura = Java.loadClass('com.leclowndu93150.thaumaturge.api.aura.AuraHelper') } catch (e) { console.error('[Vyx Resonance] load ThaumAura: ' + e) }
+try { VyxResAccessories = Java.loadClass('io.wispforest.accessories.api.AccessoriesCapability') } catch (e) { console.error('[Vyx Resonance] load Accessories: ' + e) }
 
 var VYX_RES_ARMOR_MOD_ID = VyxResRL.fromNamespaceAndPath('vyx', 'thermal_shock')
 var vyxResMarks = new Map()      // entityUuid -> { school, family, playerUuid, expiresAt }
@@ -103,7 +103,7 @@ function vyxResClassifyHit(source, attacker) {
         if (typeof attacker.getAttackStrengthScale === 'function') {
           charge = Number(attacker.getAttackStrengthScale(0.5))
         }
-      } catch (e) {}
+      } catch (e) { vyxResErr('chargeScale', e) }
       var isFake = vyxResIsFake(attacker)
       if (isFake || charge >= 0.85) {
         var colon = itemId.indexOf(':')
@@ -173,7 +173,7 @@ function vyxResRefundMana(player, mult, rx) {
           if (add > 0) {
             md.setMana(cur + add)
             if (!isFake && VyxResPacketDist && VyxResSyncMana) {
-              try { VyxResPacketDist.sendToPlayer(player, new VyxResSyncMana(md)) } catch (se) {}
+              try { VyxResPacketDist.sendToPlayer(player, new VyxResSyncMana(md)) } catch (se) { vyxResErr('syncMana', se) }
             }
           }
         }
@@ -232,7 +232,7 @@ function vyxResChargeFE(player, budget) {
           totalAdded += added
         }
       }
-    } catch (e) {}
+    } catch (e) { vyxResErr('chargeStack', e) }
   }
 
   chargeStack(player.mainHandItem)
@@ -243,7 +243,7 @@ function vyxResChargeFE(player, budget) {
       var it = armor.iterator()
       while (it.hasNext() && remaining > 0) chargeStack(it.next())
     }
-  } catch (e) {}
+  } catch (e) { vyxResErr('chargeArmorSlots', e) }
 
   if (remaining > 0 && VyxResAccessories) {
     try {
@@ -255,21 +255,22 @@ function vyxResChargeFE(player, budget) {
           if (ref) chargeStack(ref.stack())
         }
       }
-    } catch (e) {}
+    } catch (e) { vyxResErr('chargeAccessories', e) }
   }
 
   return totalAdded
 }
 
 function vyxResDealMagicDamage(target, attacker, amount) {
-  if (!target || !target.isAlive() || amount <= 0) return false
+  if (!target || !target.isAlive() || !(amount > 0) || !isFinite(amount)) return false
   var magicSrc = target.damageSources().indirectMagic(attacker, attacker)
   target.invulnerableTime = 0
-  global.vyxCombatHooks.inResonance = true
+  // Counter, not a flag: nested reaction damage (thorns chains) must not clear the outer guard early.
+  global.vyxCombatHooks.inResonance = (Number(global.vyxCombatHooks.inResonance) || 0) + 1
   try {
     return target.attack(magicSrc, amount)
   } finally {
-    global.vyxCombatHooks.inResonance = false
+    global.vyxCombatHooks.inResonance = Math.max(0, (Number(global.vyxCombatHooks.inResonance) || 1) - 1)
   }
 }
 
@@ -328,7 +329,7 @@ function vyxResTriggerReaction(reactionId, target, attacker, partner, triggerDmg
     try {
       isUndead = (typeof target.isInvertedHealAndHarm === 'function' && target.isInvertedHealAndHarm()) ||
         target.hasTag('minecraft:undead')
-    } catch (e) {}
+    } catch (e) { vyxResErr('isUndead', e) }
     if (isUndead) baseDmg = baseDmg * rx.undeadMult
   }
 
@@ -435,10 +436,20 @@ EntityEvents.afterHurt(function (event) {
   try {
     var target = event.entity
     if (!target || !target.isLiving() || target.isPlayer()) return
+    // Reactions are for hostile targets. Pets and owned servants never carry marks.
+    if (global.vyxIsPlayerServantOrPet && global.vyxIsPlayerServantOrPet(target)) return
     var source = event.source
     if (!source) return
     var attacker = source.player
     if (!attacker) return
+    // A servant's projectile naming the owner as causing player must not mark mobs for the owner.
+    var directEnt = source.immediate
+    if (directEnt && directEnt !== attacker) {
+      try {
+        var ownerEnt = typeof directEnt.getOwner === 'function' ? directEnt.getOwner() : null
+        if (ownerEnt && ownerEnt !== attacker) return
+      } catch (oe) { vyxResErr('ownerCheck', oe) }
+    }
     var dmg = Number(event.damage)
     if (!dmg || dmg <= 0) return
 
@@ -452,13 +463,16 @@ EntityEvents.afterHurt(function (event) {
     var mobUuid = String(target.uuid)
     var attackerUuid = String(attacker.uuid)
 
-    // Lazy sweep if map grows large
+    // Lazy sweep if maps grow large. Mobs removed without a death event (chunk unload) only leave here.
     if (vyxResMarks.size > 256) {
       vyxResMarks.forEach(function (val, key) {
         if (nowTick > val.expiresAt) vyxResMarks.delete(key)
       })
       vyxResCooldowns.forEach(function (val, key) {
         if (nowTick > val) vyxResCooldowns.delete(key)
+      })
+      vyxResArmorExpiry.forEach(function (val, key) {
+        if (nowTick > val) vyxResArmorExpiry.delete(key)
       })
     }
 
@@ -471,7 +485,8 @@ EntityEvents.afterHurt(function (event) {
     if (existing && existing.school !== hit.school) {
       var diffPlayer = existing.playerUuid !== attackerUuid
       var diffFamily = existing.family !== hit.family
-      if (diffPlayer || diffFamily) {
+      // Steel is plain physical force: a charged melee hit shatters a mark even from the mark's own mod line.
+      if (diffPlayer || diffFamily || hit.school === 'steel') {
         var reactionId = vyxResMatchReaction(existing.school, hit.school)
         if (reactionId) {
           var cdUntil = vyxResCooldowns.get(mobUuid) || 0
@@ -483,12 +498,10 @@ EntityEvents.afterHurt(function (event) {
               : cfg.COOLDOWN_TICKS
             vyxResCooldowns.set(mobUuid, nowTick + rxCooldown)
             var partner = null
-            if (diffPlayer) {
-              if (existing.player && existing.player.isAlive()) {
-                partner = existing.player
-              } else if (target.level.server) {
-                partner = vyxFindPlayerByUuid(target.level.server, existing.playerUuid)
-              }
+            if (diffPlayer && target.level.server && typeof vyxFindPlayerByUuid === 'function') {
+              partner = vyxFindPlayerByUuid(target.level.server, existing.playerUuid)
+              // The partner's share (heal, mana, energy) needs them in the fight, not across the world.
+              if (partner && (String(partner.level.dimension) !== String(target.level.dimension) || partner.distanceToSqr(target) > 4096)) partner = null
             }
             var crestMult = vyxResCrestMult(attacker, existing.school, hit.school)
             if (partner && crestMult === 1.0) crestMult = vyxResCrestMult(partner, existing.school, hit.school)
@@ -501,12 +514,12 @@ EntityEvents.afterHurt(function (event) {
     }
 
     // Steel never leaves a mark; elemental schools set/refresh the mark.
+    // No player object is stored: it pinned logged-out players in memory until the mob died.
     if (hit.school !== 'steel' && target.isAlive()) {
       vyxResMarks.set(mobUuid, {
         school: hit.school,
         family: hit.family,
         playerUuid: attackerUuid,
-        player: attacker,
         expiresAt: nowTick + cfg.MARK_TTL_TICKS,
       })
     }

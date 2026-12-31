@@ -15,7 +15,7 @@ TREES = [{'slug': 'relics',
               'reward': 'minecraft:book*4 minecraft:leather*4',
               'xp': 30,
               'shape': 'hexagon',
-              'desc': ['Craft an Eccentric Tome from a Book and Sticks, then combine it in any crafting '
+              'desc': ['Craft an Eccentric Tome from a Book and a Bookshelf, then combine it in any crafting '
                        'grid with mod manuals (such as the Bestiary, Field Guide, or Mythical Guide Book) '
                        'to fold an entire library into one inventory slot. Right-click to pick a manual, '
                        'or punch the air to revert back to the Tome.',
@@ -32,7 +32,7 @@ TREES = [{'slug': 'relics',
               'deps': ['ra_tome'],
               'item': 'relics:relic_experience_bottle',
               'icon': 'relics:relic_experience_bottle',
-              'reward': 'relics:relic_experience_bottle*4 minecraft:experience_bottle*8',
+              'reward': 'minecraft:lapis_lazuli*8 minecraft:experience_bottle*8',
               'xp': 55,
               'shape': 'hexagon',
               'desc': ['Relics discovered in dungeon, village, nether, and end chests begin at Level 0 '
@@ -58,7 +58,8 @@ TREES = [{'slug': 'relics',
                        'treasures. Wearing it awakens seven deadly aspects — rewarding aggressive combat, '
                        'greed, and survival discipline while imposing dramatic drawbacks on careless '
                        'adventurers.',
-                       'Before committing it to a permanent ring slot, prepare defensive Artifacts like '
+                       'Craft it from a Netherite Ingot, a Nether Star, a Tier 4 Catalyst and four Relic Experience '
+                       'Bottles. Before you wear it for good, prepare defensive Artifacts like '
                        'Crystal Heart and Obsidian Skull and stock Relic Experience Bottles so you can '
                        'rapidly level its beneficial abilities to outweigh its curses.'],
               'legacy': 'guide_relics_artifacts:ra_ring_sins'},
@@ -94,9 +95,8 @@ TREES = [{'slug': 'relics',
               'desc': ["Craft and place a Jeweler's Kit — it also serves as a villager workstation for the "
                        'Jeweler profession, letting you trade Emeralds for cut gems, starter bands, and '
                        'unique accessory upgrades.',
-                       'Use your crafting bench and Smithing Table alongside cut gems to mount Rubies, '
-                       'Sapphires, Topaz, Tanzanite, Jade, and Citrine into Gold and Netherite Rings and '
-                       'Necklaces tailored to your exact class build.'],
+                       'Use the Kit to cut gems to fit equipment sockets. Craft Ruby, Sapphire, Topaz, '
+                       'Tanzanite, Jade, and Citrine rings and necklaces from gems and gold (check EMI).'],
               'legacy': 'guide_relics_artifacts:ra_jewelers_kit'},
              {'id': 'ra_curio_apex',
               'title': 'Full Endgame Accessories Loadout',
@@ -163,11 +163,10 @@ TREES = [{'slug': 'relics',
               'reward': 'relics:relic_experience_bottle*3 minecraft:amethyst_shard*8',
               'xp': 100,
               'shape': 'circle',
-              'desc': ['The Cut Glass Boot blends fragile beauty with lethal footwork, letting agile '
-                       'fighters weave through crowded monster waves while leaving crystalline hazards '
-                       'behind.',
-                       'Research its abilities early and pair it with high-mobility weapons or melee '
-                       'gauntlets so you stay constantly on the offensive without taking direct hits.'],
+              'desc': ['The Cut Glass Boot stores liquids like a bucket. Fill it, equip it, and walk '
+                       'across the surface of liquids stored in its buffer.',
+                       'Movement on stored liquid is slower than normal movement. Research its abilities '
+                       'early to unlock stronger liquid walking.'],
               'legacy': 'guide_relics_artifacts:ra_cut_glass_boot'},
              {'id': 'ra_kinetic_belt',
               'title': 'Kinetic Belt Propulsion',
@@ -180,12 +179,10 @@ TREES = [{'slug': 'relics',
               'reward': 'relics:relic_experience_bottle*3 minecraft:redstone*16',
               'xp': 120,
               'shape': 'circle',
-              'desc': ['Strap on the Kinetic Belt to store and unleash bursts of forward momentum in the '
-                       'heat of battle. A crisp dash lets you sidestep boss telegraphs, cross lava gaps, '
-                       'or close the distance on ranged spellcasters.',
-                       'As you upgrade its capacity and cooldown through the Relics research screen, the '
-                       "Kinetic Belt becomes a staple combat-evasion tool alongside Iron's Spells or "
-                       'Spartan melee weapons.'],
+              'desc': ['Strap on the Kinetic Belt and hold jump while falling to glide: gravity and air '
+                       'resistance drop, momentum is preserved better, and the landing is softer.',
+                       'As you level it through the Relics research screen, the Kinetic Belt becomes a '
+                       'staple mobility tool alongside Iron\'s Spells or Spartan melee weapons.'],
               'legacy': 'guide_relics_artifacts:ra_kinetic_belt'},
              {'id': 'ra_rider_flute',
               'title': 'Rider Flute & Mounted Calling',
@@ -230,15 +227,14 @@ TREES = [{'slug': 'relics',
               'deps': ['ra_roller_skate'],
               'item': 'relics:hunting_belt',
               'icon': 'relics:hunting_belt',
-              'reward': 'relics:pet_bone*2 relics:relic_experience_bottle*2',
+              'reward': 'minecraft:bone*16 relics:relic_experience_bottle*2',
               'xp': 80,
               'shape': 'square',
-              'desc': ["The Hunting Belt is a frontier ranger's dream: it bolsters your prowess against "
-                       'beasts and synergizes with tamed wolves, pets, and hunting companions while '
-                       'keeping gear ready at your waist.',
+              'desc': ['The Hunting Belt does not empower you directly. Instead, tamed beasts beside you '
+                       'strike harder, and the more companions join the fight, the heavier their strikes '
+                       'become.',
                        'Bring your pack into wooded biomes and twilight thickets to level the belt '
-                       'naturally through combat, and toss the rewarded Pet Bones to keep your loyal '
-                       'allies energized.'],
+                       'naturally through combat, and use the rewarded bones to tame wolves for the pack.'],
               'legacy': 'guide_relics_artifacts:ra_hunting_belt'},
              {'id': 'ra_jellyfish_necklace',
               'title': 'Jellyfish Necklace',
@@ -251,9 +247,8 @@ TREES = [{'slug': 'relics',
               'reward': 'relics:relic_experience_bottle*3 minecraft:prismarine_crystals*8',
               'xp': 95,
               'shape': 'circle',
-              'desc': ['Plucked from ocean monuments and sunken shipwrecks, the Jellyfish Necklace turns '
-                       'water from an obstacle into your home turf — surging your aquatic mobility while '
-                       'shocking attackers who get too close.',
+              'desc': ['The Jellyfish Necklace comes alive in water or rain. It steadies you and closes '
+                       'your wounds there, and electric arcs sting attackers who brush against it.',
                        'Pair it with Artifacts Flippers or Tide Guardian Armor when diving into '
                        "Aquamirae's Ice Maze or hunting Ice & Fire Sea Serpents."],
               'legacy': 'guide_relics_artifacts:ra_jellyfish_necklace'},
@@ -285,9 +280,9 @@ TREES = [{'slug': 'relics',
               'reward': 'relics:relic_experience_bottle*4 minecraft:iron_block*2',
               'xp': 140,
               'shape': 'circle',
-              'desc': ['The Shield of Retaliation rewards disciplined blocking: weather enemy strikes '
-                       'behind its bulwark to prime powerful counterattacks that punish bosses and elite '
-                       'L2Hostility champions.',
+              'desc': ['The Shield of Retaliation rewards timing: hold right-click to open a short parry '
+                       'window, block a frontal hit inside it, and punish bosses and elite L2Hostility '
+                       'champions.',
                        'Level its defensive scaling alongside tank-oriented Jewelry or Vampiric Glove to '
                        'anchor your co-op squad in tight dungeon hallways.'],
               'legacy': 'guide_relics_artifacts:ra_shield_retaliation'},
@@ -319,11 +314,10 @@ TREES = [{'slug': 'relics',
               'reward': 'relics:relic_experience_bottle*6 minecraft:ghast_tear*4',
               'xp': 210,
               'shape': 'diamond',
-              'desc': ['The Sphere of Self-Sacrifice embodies ultimate risk-reward mastery: channel your '
-                       'own life force into escalating charge stages to unleash extraordinary power when a '
-                       'raid hangs by a thread.',
+              'desc': ['Use the Sphere of Self-Sacrifice to consume 33% of your maximum health. It '
+                       'restores twice that amount over the next 10 seconds.',
                        'Combine it with healing Jewelry, Vampiric Glove, or regeneration foods so you can '
-                       'safely fuel its stages and recover immediately after unleashing its peak effect.'],
+                       'safely fuel its stages and recover after unleashing its peak effect.'],
               'legacy': 'guide_relics_artifacts:ra_sphere_sacrifice'},
              {'id': 'ra_leafy_mantle',
               'title': 'Leafy Mantle & Camouflage',
@@ -337,10 +331,10 @@ TREES = [{'slug': 'relics',
               'xp': 85,
               'shape': 'square',
               'desc': ['Drape the Leafy Mantle over your shoulders when venturing into jungles, taigas, '
-                       'and the Twilight Forest. Blending into living leaves lets you slip past patrolling '
-                       'monsters and recover safely in natural cover.',
-                       'Level its woodland abilities to sharpen your stealth radius and turn dense forest '
-                       'biomes into forgiving ambush arenas for bow and spell builds.'],
+                       'and the Twilight Forest. Foliage parts before you so you move through branches '
+                       'without obstacles, and you slowly recover health there.',
+                       'Level its woodland abilities and turn dense forest biomes into forgiving ambush '
+                       'arenas for bow and spell builds.'],
               'legacy': 'guide_relics_artifacts:ra_leafy_mantle'},
              {'id': 'ra_chef_piglin',
               'title': 'Chef Hat & Piglin Mask',
@@ -353,9 +347,8 @@ TREES = [{'slug': 'relics',
               'reward': 'relics:piglin_mask relics:cooked_meatball*4',
               'xp': 95,
               'shape': 'circle',
-              'desc': ['Not every Relic is forged for bloodshed: the Chef Hat elevates culinary crafting '
-                       "and turns hearty camp meals (like Relics' own Meatballs and Farmer's Delight "
-                       'feasts) into superior exploration rations.',
+              'desc': ['Not every Relic is forged for bloodshed: after a kill, the Chef Hat may drop a '
+                       'meatball nearby. Eat it raw, or cook it for more benefit.',
                        'Pair it with the rewarded Piglin Mask when entering Nether Bastions so Piglins '
                        'treat you with deference and reward your gold bartering with richer, luckier '
                        'hauls.'],
@@ -371,11 +364,10 @@ TREES = [{'slug': 'relics',
               'reward': 'relics:relic_experience_bottle*3 minecraft:soul_lantern*2',
               'xp': 115,
               'shape': 'circle',
-              'desc': ['The Ghostly Mantle shrouds its wearer in spectral mist, letting you bypass '
-                       'dangerous encounters, shake pursuers, and reposition cleanly when ambushed by '
-                       'dungeon spawners.',
-                       'Upgrade its spectral duration and recovery rate to turn fatal corner traps in '
-                       'Ancient Cities and Dread Mausoleums into effortless escapes.'],
+              'desc': ['A grave mist trails behind the Ghostly Mantle. Anyone who enters it begins to '
+                       'suffocate, and enemies who meet your gaze lose strength.',
+                       'When death is close, the mantle briefly makes your body spectral. Upgrade its '
+                       'spectral duration to escape fatal traps in Ancient Cities and Dread Mausoleums.'],
               'legacy': 'guide_relics_artifacts:ra_ghostly_mantle'},
              {'id': 'ra_astral_satchel',
               'title': 'Astral Satchel',
@@ -405,11 +397,10 @@ TREES = [{'slug': 'relics',
               'reward': 'relics:relic_experience_bottle*4 minecraft:experience_bottle*16',
               'xp': 170,
               'shape': 'circle',
-              'desc': ['Every Relics researcher dreams of finding an Experience Disperser. It supercharges '
-                       'how you capture and channel experience orbs — feeding both Apothic Enchanting '
-                       'setups and Mending gear with dramatically less waste.',
-                       'Equip it during mob farms, dungeon clears, and boss kills to keep your entire '
-                       "squad's Relic XP and enchanting reserves overflowing."],
+              'desc': ['Equip an Experience Disperser and, when any equipped relic gains experience, all '
+                       'your other equipped relics also receive a share of it.',
+                       'Equip it during mob farms, dungeon clears, and boss kills to level your whole '
+                       'loadout together instead of only one relic.'],
               'legacy': 'guide_relics_artifacts:ra_exp_disperser'},
              {'id': 'ra_clot_time',
               'title': 'Clot of Time & Glitchy Mantle',
@@ -422,9 +413,8 @@ TREES = [{'slug': 'relics',
               'reward': 'relics:glitchy_mantle relics:relic_experience_bottle*6',
               'xp': 225,
               'shape': 'diamond',
-              'desc': ['The Clot of Time crystallizes raw chronology in your palm, letting you toggle '
-                       'temporal manipulation to alter the pace of combat, survival, and world '
-                       'interactions at critical moments.',
+              'desc': ['Hold right-click with the Clot of Time to rewind smoothly along the path you '
+                       'recently took, for up to a few seconds, then wait out a cooldown.',
                        'Alongside the rewarded Glitchy Mantle — an unpredictable reality-bending cloak — '
                        'these pinnacle utility Relics reward creative players who master ability timing '
                        'and Flawless stat rolls.'],
@@ -441,15 +431,14 @@ TREES = [{'slug': 'relics',
               'xp': 95,
               'shape': 'square',
               'desc': ['Begin your metalsmithing career with plain Copper, Iron, Gold, and Diamond Rings '
-                       'and Necklaces. Even un-socketed bands provide reliable starter stats like extra '
-                       'Armor, Attack Damage, or Haste right out of the early game.',
-                       'Once you hold a steady supply of Gem Vein stones, upgrade these plain mounts into '
-                       'specialized gemstone rings that supercharge specific combat disciplines and magic '
-                       'schools.'],
+                       'and Necklaces. Copper and Iron bands add a little Armor, a Diamond band adds '
+                       'attack speed, and a plain Gold band adds no stats.',
+                       'Once you hold a steady supply of Gem Vein stones, craft specialized gemstone '
+                       'rings and necklaces for specific combat disciplines and magic schools.'],
               'legacy': 'guide_relics_artifacts:ra_jewel_base'},
              {'id': 'ra_jewel_ruby_sapphire',
               'title': 'Ruby & Sapphire Elemental Jewelry',
-              'subtitle': 'Amplify Fire and Frost Spell Power with crimson and azure stones',
+              'subtitle': 'Ruby attack damage and Sapphire health with crimson and azure stones',
               'x': 12.5,
               'y': 2.5,
               'deps': ['ra_jewel_base'],
@@ -458,16 +447,13 @@ TREES = [{'slug': 'relics',
               'reward': 'jewelry:sapphire_necklace jewelry:ruby*2',
               'xp': 125,
               'shape': 'circle',
-              'desc': ['Set Rubies into Rings and Necklaces to surge Fire Spell Power, or mount Sapphires '
-                       'to magnify Frost Spell Power — boosting every fireball, meteor, blizzard, and '
-                       'frost bolt you cast.',
-                       'Because Jewelry slots stack cleanly with wizard robes and Spellbooks, doubling up '
-                       'on matching Rings and Necklaces produces huge damage multipliers for elemental '
-                       'mages.'],
+              'desc': ['Craft Ruby rings and necklaces for bonus attack damage, or Sapphire pieces for '
+                       'bonus maximum health.',
+                       'Wearing a matching Ruby ring and necklace stacks the attack damage bonus.'],
               'legacy': 'guide_relics_artifacts:ra_jewel_ruby_sapphire'},
              {'id': 'ra_jewel_topaz_tanzanite',
               'title': 'Topaz & Tanzanite Arcane Jewelry',
-              'subtitle': 'Channel Arcane, Healing, and Soul Spell Power through rare gems',
+              'subtitle': 'Channel Arcane, Fire, Frost, and Soul Spell Power through rare gems',
               'x': 15.0,
               'y': 2.5,
               'deps': ['ra_jewel_ruby_sapphire'],
@@ -476,15 +462,14 @@ TREES = [{'slug': 'relics',
               'reward': 'jewelry:tanzanite_necklace jewelry:tanzanite*2',
               'xp': 140,
               'shape': 'circle',
-              'desc': ['Topaz and Tanzanite Jewelry power Arcane, Healing, and Soul magic builds — letting '
-                       'support clerics, necromancers, and arcane artillery mages scale their spells to '
-                       'raid-winning potency.',
+              'desc': ['Topaz Jewelry boosts Arcane and Fire spell power, while Tanzanite Jewelry boosts '
+                       'Frost and Soul spell power for your builds.',
                        'Keep multiple gemstone sets in your backpack so you can swap elemental resonances '
                        'depending on which dungeon boss or resistance profile your party faces next.'],
               'legacy': 'guide_relics_artifacts:ra_jewel_topaz_tanzanite'},
              {'id': 'ra_jewel_jade_citrine',
               'title': 'Jade & Citrine Martial Jewelry',
-              'subtitle': 'Boost Critical Chance, Haste, and ranged precision with green & amber gems',
+              'subtitle': 'Boost ranged damage and Healing and Lightning spell power with green & amber gems',
               'x': 10.0,
               'y': 5.0,
               'deps': ['ra_jewel_base'],
@@ -493,15 +478,14 @@ TREES = [{'slug': 'relics',
               'reward': 'jewelry:citrine_necklace jewelry:citrine*2',
               'xp': 125,
               'shape': 'circle',
-              'desc': ['Martial warriors, archers, and rogues shine with Jade and Citrine Jewelry — '
-                       'raising Critical Chance, Ranged Damage, and Haste so bows, crossbows, and '
-                       'greatswords strike faster and harder.',
-                       'Pair Citrine and Jade pieces with Artifacts like Power Glove and Feral Claws to '
-                       'turn standard weapons into relentless critical-strike engines.'],
+              'desc': ['Jade Jewelry raises ranged damage for archers. Citrine Jewelry boosts Healing and '
+                       'Lightning spell power.',
+                       'Pair Jade pieces with ranged weapons, and Citrine pieces with healing or lightning '
+                       'spells you already cast.'],
               'legacy': 'guide_relics_artifacts:ra_jewel_jade_citrine'},
              {'id': 'ra_jewel_netherite',
               'title': 'Netherite-Forged Gem Jewelry',
-              'subtitle': 'Smith Netherite onto gem Rings and Necklaces for Tier 4 stats',
+              'subtitle': 'Craft Netherite gem Rings and Necklaces for Tier 4 stats',
               'x': 12.5,
               'y': 5.0,
               'deps': ['ra_jewel_jade_citrine'],
@@ -510,9 +494,8 @@ TREES = [{'slug': 'relics',
               'reward': 'jewelry:netherite_citrine_necklace minecraft:netherite_upgrade_smithing_template',
               'xp': 195,
               'shape': 'hexagon',
-              'desc': ['Take any gemstone Ring or Necklace to a Smithing Table with a Netherite Upgrade '
-                       'template and Netherite Ingot to forge its Netherite edition — markedly elevating '
-                       'its attribute bonuses and fireproof durability.',
+              'desc': ['Craft Netherite gem rings and necklaces from a gem, two Gold Ingots, and a '
+                       'Netherite Ingot. The bonus is double the plain gem version.',
                        'Netherite Gem Jewelry bridges the gap between mid-game exploration and the '
                        'ultra-rare Unique artifacts dropped by world bosses and apex vaults.'],
               'legacy': 'guide_relics_artifacts:ra_jewel_netherite'},
@@ -529,7 +512,7 @@ TREES = [{'slug': 'relics',
               'shape': 'diamond',
               'desc': ["Unique Jewelry represents the pinnacle of the Jeweler's art: specialized legendary "
                        'bands and amulets tuned for Attack, Crit, Dexterity, Archer, Tank, Fire, Frost, '
-                       'Lightning, Arcane, Healing, and Soul builds.',
+                       'Arcane, and Healing builds.',
                        'Hunt deep dungeon vaults, raid bosses, and master Jeweler trades to assemble '
                        'matched Unique Ring + Necklace pairs that crown your endgame Vyx-Craft character.'],
               'legacy': 'guide_relics_artifacts:ra_jewel_unique'},
@@ -559,7 +542,7 @@ TREES = [{'slug': 'relics',
               'deps': ['ra_bountiful_board'],
               'item': 'bountiful:decree',
               'icon': 'bountiful:decree',
-              'reward': 'bountiful:decree*2 minecraft:paper*12',
+              'reward': 'minecraft:emerald*4 minecraft:paper*12',
               'xp': 115,
               'shape': 'circle',
               'desc': ['Decrees control which professions post jobs on your Bounty Board — from '
@@ -732,7 +715,7 @@ TREES = [{'slug': 'relics',
               'legacy': 'guide_relics_artifacts:ra_art_running'},
              {'id': 'ra_art_bunny',
               'title': 'Bunny Hoppers',
-              'subtitle': 'Leap higher with zero fall damage on every landing',
+              'subtitle': 'Leap higher and land safer from falls',
               'x': 2.5,
               'y': 2.5,
               'deps': ['ra_art_running'],
@@ -741,9 +724,8 @@ TREES = [{'slug': 'relics',
               'reward': 'minecraft:rabbit_foot*2 minecraft:carrot*12',
               'xp': 90,
               'shape': 'circle',
-              'desc': ['Bunny Hoppers grant boosted jump height and complete fall-damage immunity — '
-                       'letting you plunge straight off mountain peaks, fortress battlements, or Ender '
-                       'towers without a scratch.',
+              'desc': ['Bunny Hoppers grant boosted jump height and 10 extra blocks of safe fall '
+                       'distance. Falls beyond that still hurt.',
                        'They are especially valuable when scaling vertical dungeons or fighting airborne '
                        'bosses like Dragons, Stymphalian Birds, and Twilight phantoms.'],
               'legacy': 'guide_relics_artifacts:ra_art_bunny'},
@@ -760,8 +742,8 @@ TREES = [{'slug': 'relics',
               'shape': 'circle',
               'desc': ['Flippers dramatically increase your swimming agility and underwater acceleration, '
                        'turning sluggish ocean monuments and deep reef trenches into effortless highways.',
-                       'Equip the rewarded Snorkel alongside your Flippers to breathe indefinitely '
-                       'underwater while hunting Sea Serpents, Sirens, or salvaging Aquamirae wrecks.'],
+                       'Equip the rewarded Snorkel alongside your Flippers for limited-time underwater '
+                       'breathing while hunting Sea Serpents, Sirens, or salvaging Aquamirae wrecks.'],
               'legacy': 'guide_relics_artifacts:ra_art_flippers'},
              {'id': 'ra_art_cloud',
               'title': 'Cloud in a Bottle',
@@ -808,11 +790,11 @@ TREES = [{'slug': 'relics',
               'reward': 'minecraft:golden_carrot*6 minecraft:glow_berries*8',
               'xp': 80,
               'shape': 'square',
-              'desc': ['Strap on Night Vision Goggles in your Head Accessories slot for effortless low-light '
-                       'clarity in deep Deepslate caverns, sunken Aquamirae ships, and shadowy boss arenas '
+              'desc': ['Strap on Night Vision Goggles in your Head Accessories slot for partial night '
+                       'vision in deep Deepslate caverns, sunken Aquamirae ships, and shadowy boss arenas '
                        '— without brewing endless Night Vision potions.',
                        "You can toggle the goggles' visibility in your Accessories menu whenever you want to "
-                       'enjoy moody torchlight at home while keeping full cave visibility one click away.'],
+                       'enjoy moody torchlight at home while keeping cave visibility one click away.'],
               'legacy': 'guide_relics_artifacts:ra_art_nightvision'},
              {'id': 'ra_art_beef',
               'title': 'Everlasting Beef & Eternal Steak',
@@ -951,7 +933,7 @@ TREES = [{'slug': 'relics',
                        'arena fights.']},
              {'id': 'art_snorkel',
               'title': 'Snorkel',
-              'subtitle': 'Breathe underwater indefinitely without potions',
+              'subtitle': 'Breathe underwater for a limited time without potions',
               'x': 7.5,
               'y': 2.5,
               'deps': ['ra_art_flippers'],
@@ -961,8 +943,8 @@ TREES = [{'slug': 'relics',
               'xp': 50,
               'shape': 'circle',
               'desc': ['Discover the Snorkel in underground campsites or Mimic loot. Wearing it grants '
-                       'permanent water breathing so you can explore ocean monuments and Aquamirae ice '
-                       'mazes at your own pace.',
+                       'limited-time water breathing so you can explore ocean monuments and Aquamirae '
+                       'ice mazes at your own pace.',
                        'Combine it with Flippers for fast, stress-free underwater travel and shipwreck '
                        'looting.']},
              {'id': 'art_charm_sinking',
@@ -1006,9 +988,8 @@ TREES = [{'slug': 'relics',
               'reward': 'minecraft:chorus_fruit*8 minecraft:ender_pearl*4',
               'xp': 80,
               'shape': 'hexagon',
-              'desc': ['Loot the Chorus Totem from campsites or Mimics. When a hit would kill you, it has '
-                       'a chance to consume itself or trigger an emergency Chorus teleport to pull you out '
-                       'of danger.',
+              'desc': ['Loot the Chorus Totem from campsites or Mimics. When a hit would kill you, it '
+                       'consumes itself and teleports you to safety instead.',
                        'Carry it as a backup safety net alongside Totems of Undying during high-tier realm '
                        'expeditions and Ascendant hunts.']}]},
  {'slug': 'iceandfire',
@@ -1026,8 +1007,8 @@ TREES = [{'slug': 'relics',
               'reward': 'iceandfire:manuscript*6 iceandfire:lectern',
               'xp': 35,
               'shape': 'hexagon',
-              'desc': ['Collect Manuscripts from village scribes, dungeon chests, or paper-and-ink '
-                       'crafting, then bind three Manuscripts into an Ice & Fire Bestiary. Place the '
+              'desc': ['Collect Manuscripts from village scribes and dungeon chests, then bind three '
+                       'Manuscripts into an Ice & Fire Bestiary. Place the '
                        'rewarded Ice & Fire Lectern to spend Manuscripts and XP unlocking new creature '
                        'chapters.',
                        'Every unlocked page reveals spawn biomes, taming items, boss weaknesses, and '
@@ -1046,8 +1027,8 @@ TREES = [{'slug': 'relics',
               'xp': 75,
               'shape': 'square',
               'desc': ['Before tangling with a live dragon, scout deserts and frozen plains for weathered '
-                       'Dragon Skeletons — right-clicking the carcass harvests Witherbones and Dragon '
-                       'Bones without firing a single arrow. Combine them with Witherbone handles to craft '
+                       'Dragon Skeletons for Dragon Bones. Witherbones instead drop from Cockatrices and '
+                       'Mausoleum chests. Combine Dragon Bones with a Witherbone handle to craft '
                        'Dragonbone Swords and Dragonbone Bows.',
                        'Pack Fire Resistance potions (or an Obsidian Skull), a high-power Dragonbone Bow, '
                        'and plenty of Dragonbone Arrows before challenging your first surface Stage 3 '
@@ -1083,13 +1064,16 @@ TREES = [{'slug': 'relics',
               'reward': 'iceandfire:dragonforge_fire_brick*8 iceandfire:dragonforge_fire_input',
               'xp': 190,
               'shape': 'hexagon',
-              'desc': ["Build a 3x3x3 Dragonforge matching your dragon's element: lay a 3x3 base of "
-                       'Dragonforge Bricks (17 Bricks total across the structure), place the Dragonforge '
-                       'Core dead center on the middle layer with the Dragonforge Aperture facing outward '
-                       'and Bricks on the corners, then cap it with a 3x3 Brick roof.',
+              'desc': ["Build a 3x3x3 Dragonforge matching your dragon's element from 17 Dragonforge "
+                       'Bricks and 8 Dragon Bone Blocks: bone blocks at the four corners of the bottom '
+                       'and top layers, bricks elsewhere, the Core dead center on the middle layer, and '
+                       'the Aperture facing outward.',
                        'Position a chained or sitting Stage 3+ tamed dragon facing the Aperture. Once you '
                        'load an Iron Ingot and matching Dragon Blood into the Core, your dragon will '
-                       'breathe fire, frost, or lightning straight into the forge to smelt Dragonsteel!'],
+                       'breathe fire, frost, or lightning straight into the forge to smelt Dragonsteel!',
+                       'In Vyx-Craft the Core itself is mechanical crafted from Dragon Bricks, a matching '
+                       'Dragon Heart and Dragon Blood, a Sturdy Sheet, and the Beast keystone. Press R in EMI '
+                       'for the exact recipe.'],
               'legacy': 'guide_dragons_mythos:dm_dragonforge'},
              {'id': 'dm_dragonsteel',
               'title': 'Dragonsteel Mastery',
@@ -1099,7 +1083,7 @@ TREES = [{'slug': 'relics',
               'deps': ['dm_dragonforge'],
               'item': 'iceandfire:dragonsteel_fire_ingot',
               'icon': 'iceandfire:dragonsteel_fire_ingot',
-              'reward': 'iceandfire:dragonsteel_fire_ingot*2 minecraft:netherite_ingot',
+              'reward': 'iceandfire:dragonbone*12 minecraft:netherite_ingot',
               'xp': 260,
               'shape': 'hexagon',
               'desc': ['With your Dragonforge roaring under elemental breath, smelt Iron Ingots and Dragon '
@@ -1153,7 +1137,7 @@ TREES = [{'slug': 'relics',
               'deps': ['dm_dragonegg'],
               'item': 'iceandfire:dragon_meal',
               'icon': 'iceandfire:dragon_meal',
-              'reward': 'iceandfire:sickly_dragon_meal*2 iceandfire:dragon_meal*8',
+              'reward': 'iceandfire:sickly_dragon_meal*2 minecraft:cooked_beef*16',
               'xp': 100,
               'shape': 'square',
               'desc': ['Feed your newly hatched dragon stacks of Dragon Meal (crafted from Bones and raw '
@@ -1276,7 +1260,7 @@ TREES = [{'slug': 'relics',
               'deps': ['dm_fire_scales'],
               'item': 'iceandfire:fire_dragon_blood',
               'icon': 'iceandfire:fire_dragon_blood',
-              'reward': 'iceandfire:fire_dragon_heart iceandfire:dragonbone_sword_fire',
+              'reward': 'iceandfire:dragonbone*8 iceandfire:dragonbone_sword_fire',
               'xp': 150,
               'shape': 'circle',
               'desc': ['Bring Glass Bottles to every dragon fight! Right-clicking a fallen Fire Dragon '
@@ -1311,7 +1295,7 @@ TREES = [{'slug': 'relics',
               'deps': ['dm_ice_scales'],
               'item': 'iceandfire:ice_dragon_blood',
               'icon': 'iceandfire:ice_dragon_blood',
-              'reward': 'iceandfire:ice_dragon_heart iceandfire:dragonbone_sword_ice',
+              'reward': 'iceandfire:dragonbone*8 iceandfire:dragonbone_sword_ice',
               'xp': 165,
               'shape': 'circle',
               'desc': ['Bottle Ice Dragon Blood from a defeated Ice Dragon before harvesting its bones, '
@@ -1345,7 +1329,7 @@ TREES = [{'slug': 'relics',
               'deps': ['dm_lightning_scales'],
               'item': 'iceandfire:lightning_dragon_blood',
               'icon': 'iceandfire:lightning_dragon_blood',
-              'reward': 'iceandfire:lightning_dragon_heart iceandfire:dragonbone_sword_lightning',
+              'reward': 'iceandfire:dragonbone*8 iceandfire:dragonbone_sword_lightning',
               'xp': 185,
               'shape': 'circle',
               'desc': ['Siphon Lightning Dragon Blood into Glass Bottles and secure a Lightning Dragon '
@@ -1454,8 +1438,9 @@ TREES = [{'slug': 'relics',
               'desc': ['Venture into jungles to ride wild Amphitheres until they accept you (healing them '
                        'with Cocoa Beans) and craft the sweeping Amphithere Macuahuitl from their vibrant '
                        'feathers.',
-                       'In dark oak glades, befriend mischievous Pixies with Cake for Pixie Dust and '
-                       'Ambrosia, or toss Kelp to graceful ocean Hippocampi for a fast underwater steed.'],
+                       'In dark oak glades, befriend Pixies with Cake so they follow you. Harvest Pixie '
+                       'Dust from pixies, craft Ambrosia from dust and a bowl, or feed Kelp to ocean '
+                       'Hippocampi for a fast underwater steed.'],
               'legacy': 'guide_dragons_mythos:dm_amphithere'},
              {'id': 'dm_siren',
               'title': 'Siren Shores, Earplugs & Shiny Scales',
@@ -1488,9 +1473,9 @@ TREES = [{'slug': 'relics',
               'desc': ['Colossal Sea Serpents breach out of deep oceans in seven vivid scale colors, '
                        'leaping high into the air to crush boats. Lure them toward shallow beaches or '
                        'snipe them with a Dragonbone Bow to harvest Sea Serpent Scales and Fangs.',
-                       'Forge Tide Guardian Armor from Sea Serpent Scales and Shiny Scales: wearing it '
-                       'grants Water Breathing and stacking Strength (up to Strength IV with a full set!) '
-                       'whenever you fight in water or rain, paired brilliantly with the Tide Trident.'],
+                       'Forge Tide Guardian Armor from Sea Serpent Scales and Shiny Scales: each piece '
+                       'grants Water Breathing, and each additional piece adds Strength in water or rain '
+                       '(up to Strength III with a full set), paired with the Tide Trident.'],
               'legacy': 'guide_dragons_mythos:dm_sea_serpent'},
              {'id': 'dm_stymphalian',
               'title': 'Stymphalian Birds & Bronze Feathers',
@@ -1524,7 +1509,7 @@ TREES = [{'slug': 'relics',
               'desc': ['Savanna Cockatrices lock eyes with attackers to inflict rapid Wither — wear a '
                        'Blindfold or break line of sight while striking, and watch for Rotten Eggs laid by '
                        'ordinary chickens if you want to hatch your own tamed Cockatrice sentry!',
-                       'Combine a Cockatrice Eye with Witherbones to forge the Cockatrice Scepter, '
+                       'Combine a Cockatrice Eye, a Wither Shard, and a Witherbone to forge the Cockatrice Scepter, '
                        'channeling an eerie beam that withers monsters from afar.'],
               'legacy': 'guide_dragons_mythos:dm_cockatrice'},
              {'id': 'dm_cyclops',
@@ -1539,11 +1524,10 @@ TREES = [{'slug': 'relics',
               'xp': 120,
               'shape': 'square',
               'desc': ['Giant Cyclopes herd sheep inside coastal caves and pastures, snatching careless '
-                       'adventurers off the ground. Wear Disguise Sheep Armor to slip past them '
-                       'peacefully, or fire an arrow straight into their single eye to blind them!',
-                       "Holding a slain Cyclops' Eye in your offhand continuously inflicts Weakness on "
-                       'nearby hostile mobs — an underrated defensive talisman during tough dungeon '
-                       'brawls.'],
+                       'adventurers off the ground. Wear the full Disguise Sheep Armor set and sneak to '
+                       'slip past them, or fire an arrow straight into their single eye to blind them!',
+                       "Holding a slain Cyclops' Eye inflicts Weakness on nearby hostile mobs — an "
+                       'underrated defensive talisman during tough dungeon brawls.'],
               'legacy': 'guide_dragons_mythos:dm_cyclops'},
              {'id': 'dm_troll',
               'title': 'Subterranean Trolls & Leather',
@@ -1593,11 +1577,10 @@ TREES = [{'slug': 'relics',
               'xp': 160,
               'shape': 'circle',
               'desc': ['Listen for rumbling sand in wide deserts: Yellow, Red, and White Death Worms burst '
-                       'upward to swallow prey whole — though dropping TNT lures them into an explosive '
-                       'surprise! Harvest their Chitin plates to craft lightweight Death Worm Armor.',
-                       'Forge a Death Worm Gauntlet to snap forward with a lunging sandworm bite at '
-                       'extended melee reach, or plant a Death Worm Egg on desert sand to raise a loyal '
-                       'tunneling pet.'],
+                       'upward and grab prey with their tongues. Harvest their Chitin plates to craft '
+                       'Death Worm Armor with extra toughness.',
+                       'Forge a Death Worm Gauntlet to lash targets with its tongue and pull them to you, '
+                       'or toss a Death Worm Egg to hatch a small worm that grows fast and attacks hostiles.'],
               'legacy': 'guide_dragons_mythos:dm_deathworm'},
              {'id': 'dm_hydra',
               'title': 'Swamp Hydras & the Hydra Heart',
@@ -1631,9 +1614,10 @@ TREES = [{'slug': 'relics',
               'desc': ['Disturbing ancient Graveyard Soil or opening eerie Ghost Chests awakens screaming '
                        'Ghosts that phase through walls and lock onto intruders. Silver weapons cut '
                        'cleanly through their spectral essence to yield Ectoplasm.',
-                       'Smelt Ectoplasm into Ghost Ingots and craft the Phantasmal Blade (`ghost_sword`): '
-                       'every swing fires a haunting spectral blade projection that passes straight '
-                       'through blocks and enemies.'],
+                       'Ghosts can drop Ghost Ingots directly. Apply one to a Dragonbone Sword to craft '
+                       'the Phantasmal Blade (`ghost_sword`): every swing fires a haunting spectral blade '
+                       'projection that passes straight through blocks and enemies. See EMI for the exact '
+                       'recipe.'],
               'legacy': 'guide_dragons_mythos:dm_ghost'},
              {'id': 'dm_dread_lich',
               'title': 'Dread Liches & the Lich Staff',
@@ -1648,7 +1632,7 @@ TREES = [{'slug': 'relics',
               'shape': 'circle',
               'desc': ['Across snowy wastes at night, Dread Liches raise armies of Dread Thralls, Ghouls, '
                        'and Scuttlers from frozen graves. Break through their undead retinue to claim '
-                       "Dread Shards and the Dread Lich's Staff.",
+                       'Dread Shards. The Lich carries its staff and sometimes drops it, and Looting helps.',
                        'Right-clicking the Lich Staff launches piercing icy bolts that chill foes from '
                        'afar, while Dread Shards and the rewarded Dread Key prepare you to unlock frozen '
                        'Dread Mausoleums.'],
@@ -1683,7 +1667,8 @@ TREES = [{'slug': 'relics',
               'shape': 'square',
               'desc': ['Born in Chaos transforms nighttime survival with relentless undead raiders, Fallen '
                        'Chaos Knights, Bonescallers, and Nightmare horrors. Gather Pieces of Dark Metal '
-                       'and Seeds of Chaos from their fallen ranks to smelt Dark Metal Ingots.',
+                       'from their fallen ranks, blast them into nuggets and ingots, and keep Seeds of '
+                       'Chaos for Dark Metal recipes.',
                        "Dark Metal is the backbone of Born in Chaos's sinister arsenal — unlocking heavy "
                        "armor plates, cursed blades, and summoning rituals for the mod's signature world "
                        'bosses.'],
@@ -1735,9 +1720,9 @@ TREES = [{'slug': 'relics',
               'reward': 'born_in_chaos_v1:darkwarblade born_in_chaos_v1:great_reaper_axe',
               'xp': 175,
               'shape': 'circle',
-              'desc': ['Hammer Dark Metal Ingots into Dark Metal Armor Plates and forge full Dark Metal '
-                       'Armor — a dread-forged suit that grants stalwart resilience and sinister synergy '
-                       "against Born in Chaos's nocturnal elites.",
+              'desc': ['Craft Dark Metal Armor Plates from Monster Skin and Dark Metal Ingots, then smith '
+                       'them onto Netherite armor with a Dark Upgrade template for Dark Metal Armor '
+                       'against Born in Chaos nocturnal elites.',
                        'Test the rewarded Dark Warblade and Great Reaper Axe in crowded dungeon waves to '
                        'feel their brutal cleaving reach and bonus undead lethality.'],
               'legacy': 'guide_dragons_mythos:dm_bic_dark_armor'},
@@ -1771,7 +1756,8 @@ TREES = [{'slug': 'relics',
               'shape': 'hexagon',
               'desc': ['Defeat Born in Chaos Missioners (Tier 1 mini-bosses) to loot passive Chaos '
                        'Charms: Fury, Power, Resistance, Endurance, and Stealth. Craft a Death Totem '
-                       'from Dark Metal and Ethereal Spirits for extra survival insurance.',
+                       'from a Shattered Skull, dark oak wood or logs, an Ethereal Spirit, and a Seed of '
+                       'Chaos for extra survival insurance.',
                        'Pair your Charm of Power with the rewarded Charm of Fury and Elixirs of '
                        'Vampirism before diving into Blood Moons and dark towers.'],
               'legacy': 'guide_dragons_mythos:dm_bic_charms'},
@@ -1783,7 +1769,7 @@ TREES = [{'slug': 'relics',
               'deps': ['dm_apex_trophy'],
               'item': 'mowziesmobs:wrought_axe',
               'icon': 'mowziesmobs:wrought_axe',
-              'reward': 'mowziesmobs:wrought_helmet minecraft:iron_block*2',
+              'reward': 'minecraft:iron_block*2 minecraft:experience_bottle*8',
               'xp': 155,
               'shape': 'square',
               'desc': ['Beneath Overworld hills lies the circular stone chamber of the Ferrous Wroughtnaut '
@@ -1846,9 +1832,9 @@ TREES = [{'slug': 'relics',
                        'wrecked galleons, pillager outposts, and deep-sea predators like Anglerfish, Maws, '
                        'and Tortured Souls. Pack warm gear and the rewarded Oxygen Tank before diving '
                        'beneath the ice shelves.',
-                       'Loot frozen cabins for the Shell Horn and Echo Compass — when your squad is braced '
-                       'for a fierce aquatic boss fight, blow the Shell Horn near Ice Maze waters to '
-                       'summon the ghostly Ghost of Captain Cornelia!'],
+                       'Defeat a Maze Captain in frozen pirate ships for the Shell Horn, and craft an '
+                       'Echo Compass. When your squad is braced, blow the Shell Horn near Ice Maze waters '
+                       'to summon the Ghost of Captain Cornelia!'],
               'legacy': 'guide_dragons_mythos:dm_aqua_graveyard'},
              {'id': 'dm_aqua_terrible',
               'title': 'Terrible Armor & Abyssal Blades',
@@ -1858,15 +1844,14 @@ TREES = [{'slug': 'relics',
               'deps': ['dm_aqua_graveyard'],
               'item': 'aquamirae:terrible_chestplate',
               'icon': 'aquamirae:terrible_chestplate',
-              'reward': 'aquamirae:terrible_blade aquamirae:tidepiercer',
+              'reward': 'aquamirae:terrible_blade aquamirae:sharp_bones*8',
               'xp': 195,
               'shape': 'circle',
-              'desc': ['Harvest Sharp Bones, Fins, and Terrible Fangs from Ice Maze monsters and '
-                       'deep-ocean Anglerfish to forge Terrible Armor — a ferocious underwater combat suit '
-                       'that poisons attackers and thrives in frigid surf.',
-                       'Take the rewarded Terrible Blade and Tidepiercer (alongside weapons like the '
-                       'Terrible Cleaver and Remnant Saber) into sunken ship vaults to carve cleanly '
-                       'through armored maritime foes.'],
+              'desc': ['Harvest Fins and Angler Fangs from Ice Maze monsters and deep-ocean Anglerfish to '
+                       'smith Terrible Armor onto iron armor with a Terrible Upgrade Template and a Fin.',
+                       'The Terrible Blade poisons targets on hit. Take it (alongside weapons like the '
+                       'Terrible Cleaver and Remnant Saber) into sunken ship vaults to carve through '
+                       'armored maritime foes.'],
               'legacy': 'guide_dragons_mythos:dm_aqua_terrible'},
              {'id': 'dm_aqua_abyssal',
               'title': 'Captain Cornelia & Abyssal Brigandine',
@@ -1900,9 +1885,9 @@ TREES = [{'slug': 'relics',
               'desc': ['The Species mod populates Overworld, Nether, and ancient biomes with imaginative '
                        'creatures — from feather-plucked Wraptors and underground Limpets to armored '
                        'Quakes, Cruncher hatchlings, Bewereagers, and eerie Spectres.',
-                       'Gather Kinetic Cores and creature materials to build the rapid-cranking Crankbow, '
-                       'the projectile-bouncing Ricoshield, and even seek out the spectral greatsword '
-                       'Spectralibur buried on its haunted pedestal!'],
+                       'Craft the Crankbow from bronze, a crossbow, and werefangs. Craft the '
+                       'projectile-bouncing Ricoshield from a shield, a Kinetic Core, and broken links in '
+                       'EMI, and find a Spectralibur Chamber to pull the spectral greatsword from its pedestal.'],
               'legacy': 'guide_dragons_mythos:dm_species_bestiary'},
              {'id': 'dm_critters_companions',
               'title': 'Critters & Companions: Silk & Pearls',
@@ -1956,7 +1941,6 @@ TREES = [{'slug': 'relics',
               'desc': ['Open the Mythical Guide Book from Mobs of Mythology to chronicle classic folklore '
                        'creatures roaming Vyx-Craft: cave-dwelling Kobolds, prowling Chupacabras, '
                        'frost-stalking Wendigos, venomous Basilisks, winged Pegasi, and bronze Automatons.',
-                       'Raise the rewarded Drake Egg to hatch a fierce reptilian ally, trade or clash with '
-                       'Kobold warriors for Bronze Ingots and Kobold Spears, and mount Basilisk and '
-                       'Automaton Heads alongside your Dragon Skulls!'],
+                       'Automatons drop bronze ingots. Alloy copper and tin for Mekanism bronze in EMI, '
+                       'and take the rewarded Kobold gear and spear into your next fights.'],
               'legacy': 'guide_dragons_mythos:dm_mobs_mythology'}]}]

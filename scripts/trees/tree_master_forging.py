@@ -27,7 +27,7 @@ TREES = [
                 "shape": "gear",
                 "size": 1.3,
                 "desc": [
-                    "Craft or unpack a Silent Gear Blueprint Package to receive starter reusable blueprints for essential tools and weapons. Unlike vanilla tools that shatter permanently, Silent Gear tools drop to a broken state at 0 durability so your enchantments, Apothic affixes, and gems are never lost.",
+                    "Unpack the Silent Gear Blueprint Package from your starter Sovereign Pack to receive reusable blueprints for essential tools and weapons. Unlike vanilla tools that shatter permanently, Silent Gear tools drop to a broken state at 0 durability so your enchantments, Apothic affixes, and gems are never lost.",
                     "Follow this central spine rightward from Nether metals and compound alloys through MAX Material Grading, Tier 3 Starlight Supercharging, and Recrystallization. Branch upward into Deep Silent Gear Crafting and Apothic Combat Optimization, or downward into Simply Swords, Simply Cataclysm, Spartan Weaponry, Firearms, Simply Bows, and L2Weaponry!",
                 ],
             },
@@ -53,9 +53,9 @@ TREES = [
                 "id": "mf_alloy_forge",
                 "title": "Alloy Forge & Super Alloys",
                 "subtitle": "Fuse multiple metals into custom high-synergy alloy ingots",
-                "x": 5.0,
+                "x": 7.5,
                 "y": 0.0,
-                "deps": ["mf_crimson_iron"],
+                "deps": ["mf_crimson_steel"],
                 "item": "silentgear:alloy_forge silentgear:blaze_gold_ingot*2",
                 "icon": "silentgear:alloy_forge",
                 "reward": "silentgear:crimson_iron_ingot*4 minecraft:gold_ingot*8",
@@ -63,7 +63,7 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.2,
                 "desc": [
-                    "Build the Silent Gear Alloy Forge (the 1.21 successor to the Metal Alloyer) to fuse 2 to 4 metals into compound Alloy Ingots — or build a Super Mixer later for exotic multi-material blends. Mixing complementary metals combines their best traits and boosts the Synergy multiplier when rarity tiers align.",
+                    "Build the Silent Gear Alloy Forge (the 1.21 successor to the Metal Alloyer) to fuse 2 to 4 metals into compound Alloy Ingots — or build a Super Mixer later for exotic multi-material blends. Its crafting recipe needs four Crimson Steel Ingots, two Iron Blocks and Blackstone. Mixing complementary metals combines their best traits and boosts the Synergy multiplier when rarity tiers align.",
                     "Experiment by blending high-damage metals (like Crimson Steel or Diamond) with high-enchantability or high-speed metals (like Blaze Gold or Azure Electrum) while keeping material tiers close so Synergy stays above 100%.",
                 ],
             },
@@ -71,16 +71,16 @@ TREES = [
                 "id": "mf_crimson_steel",
                 "title": "Crimson Steel & Netherwood Charcoal",
                 "subtitle": "Forge Tier 2 Crimson Steel for heavy blades and sigil acceleration",
-                "x": 7.5,
+                "x": 5.0,
                 "y": 0.0,
-                "deps": ["mf_alloy_forge"],
+                "deps": ["mf_crimson_iron"],
                 "item": "silentgear:crimson_steel_ingot*4",
                 "icon": "silentgear:crimson_steel_ingot",
                 "reward": "silentgear:netherwood_charcoal*8 minecraft:magma_cream*6",
                 "xp": 130,
                 "shape": "square",
                 "desc": [
-                    "Combine Crimson Iron, Blaze Rods, and Magma Cream inside your Alloy Forge (or crafting grid) to forge Crimson Steel — a powerhouse Tier 2 Bruiser metal (#vyx:bruiser_t2) boasting high harvest level, durability, and melee attack scaling.",
+                    "Combine Crimson Iron, Blaze Rods, and Magma Cream in a crafting grid, or later in an Alloy Forge for a better yield, to forge Crimson Steel — a powerhouse Tier 2 Bruiser metal (#vyx:bruiser_t2) boasting high harvest level, durability, and melee attack scaling.",
                     "Vyx-Craft Bruiser Synergy: Combine one Crimson Steel Ingot, one Apotheosis Gem Dust, and one Amethyst Shard to craft 2x Sigil of Socketing deterministically, bypassing dungeon RNG while building toward your Simply Swords Runic Tablet!",
                 ],
             },
@@ -90,14 +90,14 @@ TREES = [
                 "subtitle": "Harvest End-island Azure Silver and smelt lightning-fast Electrum",
                 "x": 10.0,
                 "y": 0.0,
-                "deps": ["mf_crimson_steel"],
+                "deps": ["mf_alloy_forge"],
                 "item": "silentgear:azure_silver_ingot*4 silentgear:azure_electrum_ingot*2",
                 "icon": "silentgear:azure_electrum_ingot",
                 "reward": "silentgear:raw_azure_silver*6 minecraft:ender_pearl*8",
                 "xp": 175,
                 "shape": "square",
                 "desc": [
-                    "Search the undersides and cliffs of Outer End islands for Azure Silver Ore, then smelt Azure Silver Ingots together with Gold and Ender Pearls to forge Azure Electrum (#vyx:bruiser_t3).",
+                    "Search the undersides and cliffs of Outer End islands for Azure Silver Ore, then combine Azure Silver Ingots with Gold and Ender Pearls (crafting table or Alloy Forge) to forge Azure Electrum (#vyx:bruiser_t3).",
                     "Azure Silver and Azure Electrum bring extraordinary enchantability, featherlight attack speed, and the Accelerate / Moonwalker traits — making them prized alloy partners for fast weapons, high-efficiency tools, and Tier 2 Starlight Charger pillars.",
                 ],
             },
@@ -134,7 +134,7 @@ TREES = [
                 "size": 1.2,
                 "desc": [
                     "Place a Material Grader and feed it raw ingots, gems, rods, or fabrics alongside Grading Catalysts. Catalyst tiers progress from Tier 1 Glowing Dust -> Tier 2 Blazing Dust -> Tier 3 Glittery Dust -> Tier 4 Starmetal Dust, raising your average grade dramatically.",
-                    "Grades scale every stat on the material from E up to S, SS, SSS, and MAX (+60% bonus stats!). You can safely re-grade any material repeatedly — the Material Grader never downgrades a material below its current highest grade.",
+                    "Grades scale affected stats from E up through S, SS, SSS, and MAX (+30% bonus stats at MAX). You can safely re-grade any material repeatedly — the Material Grader never downgrades a material below its current highest grade.",
                 ],
             },
             {
@@ -152,7 +152,7 @@ TREES = [
                 "size": 1.2,
                 "desc": [
                     "Construct the Starlight Charger multiblock outdoors under clear night sky: surround the pedestal with four pillars topped by Crimson Steel Blocks (Tier 1), Azure Electrum Blocks (Tier 2), or Tyrian Steel Blocks (Tier 3) to unlock maximum Starlight capacity.",
-                    "Supercharging a MAX-graded material with Tier 3 Starlight adds massive flat stat multipliers and unlocks stellar durability and damage across every tool, weapon, armor plate, tip, and coating forged from it!",
+                    "Supercharging also needs catalyst dust fed into the charger (Starmetal Dust for Tier 3). A MAX-graded material supercharged to Tier 3 gains large stat bonuses across every tool, weapon, armor plate, tip, and coating forged from it!",
                 ],
             },
             {
@@ -378,7 +378,7 @@ TREES = [
                 "shape": "circle",
                 "desc": [
                     "Silent Gear offers far more than standard swords: craft fast-combo Katanas, wide-cleaving Machetes (which also harvest foliage/bamboo), extended-reach Spears, rapid Daggers, and modular Tridents.",
-                    "Pay close attention to offensive material traits — Jagged (bonus damage as durability drops), Mighty (Strength boost), Sharp, and Imperial/Synergistic alloy combinations let modular blades punch well above their raw tier.",
+                    "Pay close attention to offensive material traits — Jagged (bonus damage as durability drops), Mighty (Strength boost), Sharp, and Synergistic alloy combinations let modular blades punch well above their raw tier.",
                 ],
             },
             {
@@ -432,7 +432,7 @@ TREES = [
                 "xp": 70,
                 "shape": "square",
                 "desc": [
-                    "Simply Swords adds fifteen distinct melee classes built natively around Better Combat's multi-hit swing arcs: rapid Sai, Rapiers, Cutlasses, and Twinblades; agile Katanas and Chakrams; long-reach Spears, Glaives, Halberds, and Scythes; and devastating Claymores, Greataxes, and Greathammers.",
+                    "Simply Swords adds fifteen distinct melee classes built natively around Better Combat's multi-hit swing arcs: rapid Sai, Rapiers, Cutlasses, and Twinblades; agile Katanas and Chakrams; long-reach Spears, Glaives, Halberds, Scythes, and Warglaives; Longswords; and devastating Claymores, Greataxes, and Greathammers.",
                     "Test both heavy sweeping Claymores and rapid-combo Twinblades — every Simply Swords weapon supports full Apothic Enchanting, Reforging, and Gem Socketing in Vyx-Craft.",
                 ],
             },
@@ -450,8 +450,8 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.2,
                 "desc": [
-                    "In Vyx-Craft, Simply Swords Runic Tablets are crafted through a cross-mod progression bridge: combine Undergarden Froststeel Ingots, an Apotheosis Sigil of Socketing, a Tier 2 Bruiser milestone (#vyx:bruiser_t2 like Crimson Steel), and a #vyx:tier_2_catalyst.",
-                    "Vyx-Craft Bruiser Accelerator: Adding a central Diamond to the Froststeel + Sigil + Bruiser T2 + Tier 2 Catalyst grid yields 2x Runic Tablets at once! Use tablets at a Smithing Table to awaken any Netherite Simply Sword.",
+                    "In Vyx-Craft, Simply Swords Runic Tablets are crafted through a cross-mod grid of Undergarden Froststeel Ingots, an Apotheosis Sigil of Socketing, two Tier 2 Bruiser milestones (#vyx:bruiser_t2 like Crimson Steel), and two #vyx:tier_2_catalyst items. Press R in EMI for the exact pattern.",
+                    "A faster grid puts a Diamond in the center instead and yields 2x Runic Tablets at once. Use tablets at a Smithing Table to awaken any Netherite Simply Sword.",
                 ],
             },
             {
@@ -468,7 +468,7 @@ TREES = [
                 "shape": "square",
                 "desc": [
                     "Upgrade any Netherite Simply Swords weapon with a Runic Tablet on a Smithing Table to forge a Runic Blade. Each Runic weapon rolls a powerful passive Runic Power — such as Freeze, Wildfire, Trailblaze, Shielding, Frostbite, or Unstable.",
-                    "Socket Runefused Gems or Netherfused Gems (obtained from dungeon loot and smithing) into compatible runic slots to customize proc effects, then reinforce your favorite blade with Apothic affixes.",
+                    "Smith Runefused Gems (Runic Tablet + Empowered Remnant + Crying Obsidian) or Netherfused Gems (Runic Tablet + Empowered Remnant + Netherite Ingot) and socket them into compatible runic slots to customize proc effects, then reinforce your favorite blade with Apothic affixes.",
                 ],
             },
             {
@@ -484,7 +484,7 @@ TREES = [
                 "xp": 210,
                 "shape": "square",
                 "desc": [
-                    "Simply Cataclysm brings Cataclysm's legendary boss metallurgy straight into Simply Swords' 15 weapon classes. Start by forging Black Steel (looted and smelted from Cataclysm structures and Deepling/Koboleton encounters) into Black Steel Halberds, Katanas, Claymores, or Twinblades.",
+                    "Simply Cataclysm brings Cataclysm's legendary boss metallurgy straight into Simply Swords' 15 weapon classes. Start by forging Black Steel (looted from Cataclysm structures and Draugr encounters, or smelted from Cataclysm Black Steel gear) into Black Steel Halberds, Katanas, Claymores, or Twinblades.",
                     "Black Steel weapons serve as your reliable Tier 3 melee foundation before challenging the Harbinger, Maledictus, and Ignis for their apex alloys.",
                 ],
             },
@@ -537,7 +537,7 @@ TREES = [
                 "xp": 180,
                 "shape": "diamond",
                 "desc": [
-                    "Hunt high-tier dungeon chests, Nether fortresses, and Cataclysm/boss loot pools for Simply Swords' named Unique Weapons — starting with Emberblade (ignites targets and unleashes wildfire strikes) and Frostfall (a freezing greathammer that chills and shatters surrounding foes).",
+                    "Hunt rare dungeon chests for Simply Swords' named Unique Weapons (village chests do not spawn them in Vyx-Craft) — starting with Emberblade (Ember Ire charges up with attack charge) and Frostfall (a thrown sword that pulses on landing, slowing and pulling enemies, with innate Loyalty III).",
                     "Keep an eye out for sibling elemental uniques like Hearthflame, Flamewind, Icewhisper, and Bramblethorn — every unique carries bespoke active/passive abilities that layer on top of Apothic stats.",
                 ],
             },
@@ -571,7 +571,7 @@ TREES = [
                 "xp": 260,
                 "shape": "diamond",
                 "desc": [
-                    "Claim Soulkeeper (which banks the souls of slain enemies and releases them in devastating bursts of healing and damage) and Soulrender (a sweeping scythe that stacks debilitating rends on high-HP targets).",
+                    "Claim Soulkeeper (which summons orbiting soul lanterns that attack nearby enemies and gain speed with hits) and Soulrender (which stacks Soulrend effects on targets).",
                     "Soul relics pair phenomenally with Corail Tombstone's Magic Siphon / Spectral Bite enchantments and Apothic Life Steal gems for unstoppable sustain during long raid waves.",
                 ],
             },
@@ -588,7 +588,7 @@ TREES = [
                 "xp": 300,
                 "shape": "diamond",
                 "desc": [
-                    "Wield the ominous Watcher Claymore and Watching Warglaive — eldritch blades whose strikes siphon vitality and unleash uncanny abyssal procs against anything caught in their arc.",
+                    "Wield the Watcher Claymore and Watching Warglaive — hits build Dread stacks that summon bats. The Claymore's Final Omen barrage executes low-health targets at maximum Dread, and the Warglaive siphons life for each Dread stack consumed.",
                     "Keep hunting rare vaults for Brimstone Claymore, Shadowsting, Whisperwind, Stars' Edge, and The Devourer to assemble a complete Trophy Armory of Simply Swords uniques.",
                 ],
             },
@@ -606,7 +606,7 @@ TREES = [
                 "shape": "octagon",
                 "size": 1.2,
                 "desc": [
-                    "Awaken the ancient Lichblade from its Slumbering and Waking forms into the fearsome Awakened Lichblade, and transform Dormant Relics / Contained Remnants into Empowered Remnants to unlock Simply Swords' rarest endgame uniques.",
+                    "Awaken the Lichblade in the Runic Forge by adding Runic Tablets: levels 0-3 are Slumbering, 4-7 are Waking, and level 8 is Awakened. Smelt extra uniques or runic gems into Empowered Remnants for runefused and netherfused gems.",
                     "Remember that every Unique Weapon in Vyx-Craft can be reforged at the Apotheosis Reforging Table, socketed with Perfect Gems, and bound with a Corail Tombstone Book of Soulbound so it never leaves your side.",
                 ],
             },
@@ -616,19 +616,19 @@ TREES = [
             # =================================================================
             {
                 "id": "mf_spartan_handles",
-                "title": "Spartan Handles, Poles & Weapon Oils",
-                "subtitle": "Bind leather-wrapped shafts and brew alchemical blade coatings",
+                "title": "Spartan Handles & Poles",
+                "subtitle": "Bind leather-wrapped shafts for every Spartan weapon",
                 "x": 0.0,
                 "y": 2.5,
                 "deps": ["mf_blueprint_package"],
                 "item": "spartan_weaponry_unofficial:handle spartan_weaponry_unofficial:pole",
                 "icon": "spartan_weaponry_unofficial:handle",
-                "reward": "spartan_weaponry_unofficial:handle*4 spartan_weaponry_unofficial:pole*4 spartan_weaponry_unofficial:weapon_oil*2",
+                "reward": "spartan_weaponry_unofficial:handle*4 spartan_weaponry_unofficial:pole*4 minecraft:iron_ingot*8",
                 "xp": 45,
                 "shape": "square",
                 "desc": [
                     "Craft Spartan Handles (Sticks + Leather/Wool) and reinforced Poles — the backbone of Spartan Weaponry's medieval and polearm arsenal. Every Spartan weapon carries built-in tactical traits like Reach, Armor Piercing, Shield Breach, Sweeping, or Jousting.",
-                    "Brew Spartan Weapon Oils using potions and Slime/Grease to temporarily coat any melee weapon or arrow with Poison, Wither, Slowness, or Instant Damage procs!",
+                    "Batch craft Handles and Poles now. You will spend them on every Spartan blade, polearm, and thrown weapon that follows.",
                 ],
             },
             {
@@ -640,7 +640,7 @@ TREES = [
                 "deps": ["mf_spartan_handles"],
                 "item": "spartan_weaponry_unofficial:diamond_halberd spartan_weaponry_unofficial:diamond_pike spartan_weaponry_unofficial:diamond_lance",
                 "icon": "spartan_weaponry_unofficial:diamond_halberd",
-                "reward": "minecraft:diamond*4 spartan_weaponry_unofficial:weapon_oil*2",
+                "reward": "minecraft:diamond*4 minecraft:experience_bottle*8",
                 "xp": 100,
                 "shape": "circle",
                 "desc": [
@@ -679,7 +679,7 @@ TREES = [
                 "shape": "square",
                 "desc": [
                     "Craft Strengthened Longbows (longer range and higher arrow velocity than vanilla bows) and Strengthened Heavy Crossbows (firing armor-piercing Netherite Bolts), and equip a Large or Huge Arrow/Bolt Quiver to store stacks of ammo outside your main inventory.",
-                    "Vyx-Craft Ranged Scaling: Netherite Spartan ranged weapons receive a 1.35x global ranged damage multiplier (1.18x for Diamond/Steel) so dedicated archers keep pace with modded melee weapons!",
+                    "Vyx-Craft Ranged Scaling: Netherite Spartan ranged weapons receive a 1.38x global ranged damage multiplier (1.22x for Diamond/Steel) so dedicated archers keep pace with modded melee weapons!",
                 ],
             },
             {
@@ -712,7 +712,7 @@ TREES = [
                 "xp": 160,
                 "shape": "circle",
                 "desc": [
-                    "Progress through Better Crossbows' tiered frames — Copper, Gold (fast draw), Diamond (1.20x Vyx-Craft ranged damage scaling), and Netherite (1.35x scaling + fireproof durability).",
+                    "Progress through Better Crossbows' tiered frames — Copper, Gold, Diamond (1.20x Vyx-Craft ranged damage scaling), and Netherite (1.35x scaling + fireproof durability).",
                     "Combine Quick Charge III+, Multishot or Piercing, and Apothic Draw Speed / Arrow Velocity gems to turn a Netherite Crossbow into a rapid-fire boss shredder (especially with firework rockets!).",
                 ],
             },
@@ -729,7 +729,7 @@ TREES = [
                 "xp": 150,
                 "shape": "square",
                 "desc": [
-                    "Roll Paper, Gunpowder, and Iron Nuggets into Blackpowder Cartridges, then forge a Flintlock Pistol and Infantry Musket. Muskets fire blazing-fast high-impact rounds that deal 1.28x scaled ranged damage in Vyx-Craft.",
+                    "Roll Paper, Gunpowder, and Iron Nuggets into Blackpowder Cartridges, then forge a Flintlock Pistol and Infantry Musket. Muskets fire blazing-fast high-impact rounds that deal 1.30x scaled ranged damage in Vyx-Craft.",
                     "Pro tip: Carry two or three pre-loaded Pistols or Muskets across your hotbar (or offhand a Pistol beside a one-handed Rapier/Cutlass) to unleash devastating burst volleys before reloading behind cover!",
                 ],
             },
@@ -753,7 +753,7 @@ TREES = [
             {
                 "id": "mf_simply_bows",
                 "title": "Simply Bows: Unique Elemental Relics",
-                "subtitle": "Wield Echo, Cosmic, Ice, and Blossom bows with 1.40x Vyx-Craft scaling",
+                "subtitle": "Wield Echo, Ice, and Blossom bows with 1.45x Vyx-Craft scaling",
                 "x": 10.0,
                 "y": 7.5,
                 "deps": ["mf_blunderbuss_scoped"],
@@ -763,8 +763,8 @@ TREES = [
                 "xp": 235,
                 "shape": "diamond",
                 "desc": [
-                    "Seek out Simply Bows' Unique Bows (Echo, Cosmic, Ice, Blossom, Bubble, Earth, Vine, and Bee Bow variants) and enhance them with Reinforced Bow Frames, Enchanted Bow Strings, and Bounty/Chaos/Grace/Pain Rune Etchings.",
-                    "Vyx-Craft Ranged Scaling boosts all Simply Bows by 1.40x damage — pair a fully etched Unique Bow with Apothic Arrow Damage, Arrow Velocity, and Crit gems for true Tier 4–5 sniper DPS!",
+                    "Seek out Simply Bows' Unique Bows (Echo, Ice, Blossom, Bubble, Earth, Vine, and Bee Bow variants) and enhance them with Reinforced Bow Frames, Enchanted Bow Strings, and Bounty/Chaos/Grace/Pain Rune Etchings.",
+                    "Vyx-Craft Ranged Scaling boosts all Simply Bows by 1.45x damage. Pair a fully etched Unique Bow with Apothic Arrow Damage, Arrow Velocity, and Crit gems for true Tier 4–5 sniper DPS!",
                 ],
             },
             {
@@ -781,13 +781,13 @@ TREES = [
                 "shape": "square",
                 "desc": [
                     "L2Weaponry introduces high-skill weapon classes — stacking-combo Claws, backstabbing Daggers, sweeping Scythes, spinning Nunchaku, Javelins, Battle Axes, and defensive Round & Plate Shields — crafted from L2Complements' boss-tier metals.",
-                    "Start with Poseidite (grants surging conduit strength in water or rain) and Totemic Gold (heals on hit and smites undead cleanly), both enjoying a 1.28x Vyx-Craft ranged multiplier on thrown Javelins and Throwing Axes.",
+                    "Start with Poseidite (sharper and faster in rain or water) and Totemic Gold (heals the user when used and is effective against undead), both enjoying a 1.28x Vyx-Craft ranged multiplier on thrown Javelins and Throwing Axes.",
                 ],
             },
             {
                 "id": "mf_l2_shulkerate_sculkium",
                 "title": "Shulkerate & Sculkium War-Arms",
-                "subtitle": "Craft near-indestructible Tower Shields and armor-piercing Sculk blades",
+                "subtitle": "Craft near-indestructible Tower Shields and heavy Sculk blades",
                 "x": 20.0,
                 "y": 2.5,
                 "deps": ["mf_l2_poseidite_totemic"],
@@ -798,8 +798,8 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.2,
                 "desc": [
-                    "Forge Shulkerate (massive durability, knockback immunity, and 1.45x thrown scaling) into an imposing Plate Shield capable of shrugging off Cataclysm boss charges, and forge Sculkium from Warden Bone Shards into sonic-infused Battle Axes, Claws, or Spears.",
-                    "Sculkium weapons break through stubborn enemy armor and scale at 1.65x on L2 ranged throwables — making them premier Tier 4 weapons against L2Hostility's Tank and Adaptive elites.",
+                    "Forge Shulkerate (very durable, increased reach, and 1.45x thrown scaling) into an imposing Plate Shield capable of shrugging off Cataclysm boss charges, and forge Sculkium from Warden Bone Shards into sonic-infused Battle Axes, Claws, or Spears.",
+                    "Sculkium thrown weapons scale at 1.65x on L2 ranged throwables — making them premier Tier 4 weapons against L2Hostility's Tank and Adaptive elites.",
                 ],
             },
             {
@@ -816,7 +816,7 @@ TREES = [
                 "shape": "octagon",
                 "size": 1.2,
                 "desc": [
-                    "Synthesize Eternium Ingots from L2Complements' rarest boss materials to forge unbreakable Eternium L2Weaponry — immune to durability wear and radiating supreme melee reach and damage.",
+                    "Craft Eternium Ingots from enchanted books (Mending, Infinity, Protection, Unbreaking), an Explosion Shard, anvils, and Ender Pearls to forge Eternium L2Weaponry with 9,999 durability and high melee reach and damage.",
                     "Eternium Javelins and Throwing Axes sit at the very top of Vyx-Craft's ranged scaling curve (1.85x global multiplier), rivaling even Mythic bows and Ignitium siege relics!",
                 ],
             },

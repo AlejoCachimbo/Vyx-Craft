@@ -1,5 +1,5 @@
 // Vyx-Craft Expansion Integrations: 12 Path Keystones, Late-Game Keystone Upgrades,
-// and 32 Cross-Mod Recipes joining the newly added mods to the pack.
+// and cross-mod recipes joining the newly added mods to the pack.
 // All item, fluid, tag, and recipe type IDs verified against the installed NeoForge 1.21.1 jars.
 
 ServerEvents.recipes(event => {
@@ -52,12 +52,13 @@ ServerEvents.recipes(event => {
   }).id('vyx:keystone_starbound')
 
   // 2. Celestial Circuit: Astral Sorcery + Applied Energistics 2 (AE2 Inscriber)
+  // The catalyst slot keeps this gate at the same tier as the other keystones; a fluix pearl made it far cheaper than the Quantum Ring it locks.
   event.custom({
     type: 'ae2:inscriber',
     mode: 'press',
     ingredients: {
       top: { item: 'astralsorcery:resonating_gem' },
-      middle: { item: 'ae2:fluix_pearl' },
+      middle: { tag: 'vyx:tier_3_catalyst' },
       bottom: { item: 'astralsorcery:starmetal_ingot' },
     },
     result: { count: 1, id: 'vyx:keystone_celestial' },
@@ -241,7 +242,7 @@ ServerEvents.recipes(event => {
       P: { item: 'werewolves:dark_pelt' },
       B: { item: 'iceandfire:fire_dragon_blood' },
       T: { item: 'werewolves:werewolf_tooth' },
-      C: { tag: 'vyx:tier_2_catalyst' },
+      C: { tag: 'vyx:tier_3_catalyst' },
       L: { item: 'werewolves:liver' },
     },
     result: { count: 1, id: 'vyx:keystone_beast' },
@@ -1306,7 +1307,7 @@ ServerEvents.recipes(event => {
   }
 
   // =========================================================================
-  // 3. CROSS-MOD INTEGRATION RECIPES (32 thoughtful, one-good-way recipes)
+  // 3. CROSS-MOD INTEGRATION RECIPES (alternate routes at a similar cost to the original)
   // =========================================================================
 
   // --- A. Vampirism Blood <-> NeoVitae & EvilCraft (4 recipes) ---
@@ -1510,7 +1511,7 @@ ServerEvents.recipes(event => {
       G: { item: 'occultism:spirit_attuned_gem' },
       D: { item: 'minecraft:diamond' },
     },
-    result: { count: 2, id: 'occultism:spirit_attuned_crystal' },
+    result: { count: 1, id: 'occultism:spirit_attuned_crystal' },
   }).id('vyx:ni_thaum_occultism_spirit_crystal')
 
   // --- E. Ender IO & PneumaticCraft <-> Mekanism & AE2 (6 recipes) ---
@@ -1563,7 +1564,7 @@ ServerEvents.recipes(event => {
       middle: { item: 'ae2:fluix_dust' },
       bottom: { item: 'enderio:conduit_binder_composite' },
     },
-    result: { count: 8, id: 'enderio:conduit_binder' },
+    result: { count: 4, id: 'enderio:conduit_binder' },
   }).id('vyx:ni_ae2_eio_conduit_binder')
 
   event.custom({
@@ -1576,16 +1577,8 @@ ServerEvents.recipes(event => {
     results: [{ count: 1, id: 'mekanism:hdpe_sheet' }],
   }).id('vyx:ni_pnc_mek_hdpe_sheet')
 
-  // --- F. Immersive Engineering <-> Create (4 recipes) ---
-  event.custom({
-    type: 'create:filling',
-    ingredients: [
-      { tag: 'minecraft:planks' },
-      { type: 'neoforge:single', fluid: 'immersiveengineering:creosote', amount: 125 },
-    ],
-    results: [{ id: 'immersiveengineering:treated_wood_horizontal' }],
-  }).id('vyx:ni_create_ie_treated_wood')
-
+  // --- F. Immersive Engineering <-> Create (3 recipes) ---
+  // Treated wood by spout filling already exists in the Create jar compat recipes at the same cost, so no duplicate here.
   event.custom({
     type: 'immersiveengineering:arc_furnace',
     input: { tag: 'c:ingots/brass' },
@@ -1595,7 +1588,7 @@ ServerEvents.recipes(event => {
     ],
     energy: 51200,
     time: 100,
-    results: [{ basePredicate: { item: 'create:precision_mechanism' }, count: 2 }],
+    results: [{ basePredicate: { item: 'create:precision_mechanism' }, count: 1 }],
   }).id('vyx:ni_ie_create_precision_mechanism')
 
   event.custom({
@@ -1726,4 +1719,81 @@ ServerEvents.recipes(event => {
     techLevel: 'draconium',
     totalEnergy: 100000,
   }).id('vyx:ni_divinerpg_draconic_draconium')
+
+  // --- I. New connections (2nd review pass): pairs that had no recipe yet ---
+  // Ad Astra/Stellaris space metal replaces infused alloy as the base for Mekanism reinforced alloy.
+  event.custom({
+    type: 'mekanism:metallurgic_infusing',
+    item_input: { tag: 'c:ingots/desh', count: 1 },
+    chemical_input: { tag: 'mekanism:diamond', amount: 20 },
+    output: { id: 'mekanism:alloy_reinforced', count: 1 },
+    per_tick_usage: false,
+  }).id('vyx:ni_mek_adastra_reinforced_alloy')
+
+  // Ars source powers Iron's arcane essence, the same rate as the Create filling route.
+  event.custom({
+    type: 'ars_nouveau:enchanting_apparatus',
+    keepNbtOfReagent: false,
+    reagent: { item: 'ars_nouveau:source_gem' },
+    pedestalItems: [
+      { item: 'minecraft:amethyst_shard' },
+      { item: 'minecraft:amethyst_shard' },
+      { item: 'astralsorcery:stardust' },
+      { item: 'ars_nouveau:magebloom_fiber' },
+    ],
+    result: { count: 2, id: 'irons_spellbooks:arcane_essence' },
+    sourceCost: 1000,
+  }).id('vyx:ni_ars_irons_arcane_essence')
+
+  // EvilCraft blood lifts pure blood one tier, for players already running a blood infuser.
+  event.custom({
+    type: 'evilcraft:blood_infuser',
+    input_item: { item: 'vampirism:pure_blood_1' },
+    input_fluid: { id: 'evilcraft:blood', amount: 4000 },
+    output_item: { id: 'vampirism:pure_blood_2', count: 1 },
+    duration: 600,
+    xp: 3,
+    tier: 3,
+  }).id('vyx:ni_evilcraft_vampirism_pure_blood_2')
+
+  // Immersive Engineering steel tempers obsidian into Mekanism refined obsidian.
+  event.custom({
+    type: 'immersiveengineering:arc_furnace',
+    input: { item: 'minecraft:obsidian' },
+    additives: [
+      { tag: 'c:ingots/steel' },
+      { tag: 'c:dusts/diamond' },
+    ],
+    energy: 51200,
+    time: 100,
+    results: [{ basePredicate: { item: 'mekanism:ingot_refined_obsidian' }, count: 1 }],
+  }).id('vyx:ni_ie_mek_refined_obsidian')
+
+  // A Create spout fills the blood bottle the Vampirism altar normally fills by hand.
+  event.custom({
+    type: 'create:filling',
+    ingredients: [
+      { item: 'minecraft:glass_bottle' },
+      { type: 'neoforge:single', fluid: 'vampirism:blood', amount: 250 },
+    ],
+    results: [{ id: 'vampirism:vampire_blood_bottle' }],
+  }).id('vyx:ni_create_vampirism_blood_bottle')
+
+  // Hexerei herbs brew Malum wicked spirits for players who hunt with herbs instead of a harvester.
+  event.custom({
+    type: 'hexerei:mixingcauldron',
+    fluid: { id: 'minecraft:water', amount: 500 },
+    heatRequirement: 'heated',
+    ingredients: [
+      { item: 'hexerei:dried_belladonna_flowers' },
+      { item: 'hexerei:dried_belladonna_flowers' },
+      { item: 'hexerei:dried_sage' },
+      { item: 'hexerei:dried_sage' },
+      { item: 'hexerei:dried_mugwort_leaves' },
+      { item: 'hexerei:dried_mugwort_leaves' },
+      { item: 'hexalia:salt' },
+      { item: 'minecraft:glowstone_dust' },
+    ],
+    output: { id: 'malum:wicked_spirit', count: 2 },
+  }).id('vyx:ni_hexerei_malum_wicked_spirit')
 })

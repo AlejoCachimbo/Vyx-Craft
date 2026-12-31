@@ -25,7 +25,7 @@ TREES = [
                 "deps": [],
                 "item": "simulated:physics_assembler simulated:honey_glue",
                 "icon": "simulated:physics_assembler",
-                "reward": "simulated:honey_glue*2 create:andesite_casing*4",
+                "reward": "simulated:honey_glue create:andesite_casing*4",
                 "xp": 35,
                 "shape": "gear",
                 "desc": [
@@ -59,7 +59,7 @@ TREES = [
                 "deps": ["aero_diagram"],
                 "item": "aeronautics:white_envelope*8 aeronautics:adjustable_burner",
                 "icon": "aeronautics:adjustable_burner",
-                "reward": "aeronautics:white_envelope*16 aeronautics:white_envelope_encased_shaft*4",
+                "reward": "aeronautics:white_envelope*8 aeronautics:white_envelope_encased_shaft*4",
                 "xp": 65,
                 "shape": "hexagon",
                 "desc": [
@@ -144,7 +144,7 @@ TREES = [
                 "deps": ["aero_prop_bearing"],
                 "item": "aeronautics:smart_propeller aeronautics:steam_vent",
                 "icon": "aeronautics:smart_propeller",
-                "reward": "aeronautics:smart_propeller*2 create:fluid_pipe*8",
+                "reward": "aeronautics:smart_propeller create:fluid_pipe*8",
                 "xp": 235,
                 "shape": "square",
                 "desc": [
@@ -161,12 +161,12 @@ TREES = [
                 "deps": ["aero_smart_prop"],
                 "item": "aeronautics:end_stone_powder*4 aeronautics:levitite",
                 "icon": "aeronautics:levitite",
-                "reward": "aeronautics:end_stone_powder*8 create:zinc_ingot*8",
+                "reward": "aeronautics:end_stone_powder*4 create:zinc_ingot*8",
                 "xp": 320,
                 "shape": "octagon",
                 "desc": [
                     "Crush End Stone in Crushing Wheels to gather End Stone Powder. Mix four End Stone Powder with two Zinc Nuggets and fluid in a heated Basin to brew Levitite Blend.",
-                    "Crystallize Levitite Blend to obtain Levitite (and hunt the rare Pearlescent Levitite variant). Levitite provides compact, envelope-free buoyancy for late-game airships and sky stations.",
+                    "Crystallize Levitite Blend to obtain Levitite (and hunt the rare Pearlescent Levitite variant). Levitite provides compact, envelope-free buoyancy for late-game airships and sky stations. Shortcut: an Immersive Engineering Arc Furnace also turns End Stone Powder with Aluminum Dust and an Ender Pearl into two Levitite.",
                 ],
             },
 
@@ -233,7 +233,7 @@ TREES = [
                 "deps": ["aero_sensors"],
                 "item": "simulated:navigation_table simulated:docking_connector",
                 "icon": "simulated:docking_connector",
-                "reward": "simulated:docking_connector*2 simulated:redstone_magnet*2",
+                "reward": "simulated:docking_connector simulated:redstone_magnet*2",
                 "xp": 160,
                 "shape": "hexagon",
                 "desc": [
@@ -254,7 +254,7 @@ TREES = [
                 "xp": 175,
                 "shape": "square",
                 "desc": [
-                    "Craft an Aeroworks Control Desk using a Create Avionics Barometer (instead of a Transmitter) with Brass Casing, Precision Mechanism, and Electron Tube — press R in EMI for the exact recipe — then snap a Yoke Module onto it.",
+                    "Craft an Aeroworks Control Desk using a Create Avionics Barometer (instead of a Transmitter) with Brass Casing, Precision Mechanism, Electron Tube, and a Redstone Link — press R in EMI for the exact recipe — then snap a Yoke Module onto it.",
                     "Aeroworks lets you customize a single cockpit desk with yokes, joysticks, throttle quadrants, rudder pedals, and button panels so every flight control sits within reach.",
                 ],
             },
@@ -305,7 +305,7 @@ TREES = [
                 "deps": ["aero_engine"],
                 "item": "createpropulsion:copycat_wing*4",
                 "icon": "createpropulsion:copycat_wing",
-                "reward": "createpropulsion:copycat_wing*8 createpropulsion:symmetric_copycat_wing*4",
+                "reward": "createpropulsion:copycat_wing*4 createpropulsion:symmetric_copycat_wing*4",
                 "xp": 120,
                 "shape": "square",
                 "desc": [
@@ -343,7 +343,7 @@ TREES = [
                 "xp": 215,
                 "shape": "square",
                 "desc": [
-                    "Craft a Full RCS Thruster for multi-axis maneuvering and an Ion Thruster from Sturdy Sheets, Brass Sheets, a Chute, Crafter Slot Cover, and a Redstone Magnet.",
+                    "Craft a Full RCS Thruster for multi-axis maneuvering from Iron Sheets, Chutes, a Redstone Block, Redstone Links, and Copper Sheets, and an Ion Thruster from Sturdy Sheets, Brass Sheets, a Chute, a Crafter Slot Cover, and a Redstone Magnet.",
                     "RCS Thrusters keep heavy ships nimble during docking, while Ion Thrusters trade liquid fuel for steady electrical thrust.",
                 ],
             },
@@ -462,7 +462,7 @@ TREES = [
                 "deps": ["aero_large_tires"],
                 "item": "tracks:track_mount*2 tracks:small_track_drive_wheel tracks:small_suspension_track*2",
                 "icon": "tracks:small_track_drive_wheel",
-                "reward": "tracks:small_suspension_track*4 tracks:suspension_key",
+                "reward": "tracks:small_suspension_track*2 tracks:suspension_key",
                 "xp": 135,
                 "shape": "hexagon",
                 "desc": [
@@ -483,7 +483,7 @@ TREES = [
                 "deps": ["aero_winch"],
                 "item": "create_high_seas:white_sail*4 create_high_seas:rudder create_high_seas:anchor",
                 "icon": "create_high_seas:anchor",
-                "reward": "create_high_seas:white_sail*8 create_high_seas:wind_vane create_high_seas:buoy*2",
+                "reward": "create_high_seas:white_sail*4 create_high_seas:wind_vane create_high_seas:buoy*2",
                 "xp": 85,
                 "shape": "square",
                 "desc": [

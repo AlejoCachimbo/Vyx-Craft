@@ -145,7 +145,7 @@ TREES = [
                 "reward": "minecraft:prismarine_crystals*8 minecraft:cooked_salmon*8",
                 "desc": [
                     "Craft the Sigil of the Drowned Regent from Prismarine Crystals, Abyssal Amethyst, Gem Dust, and a Tier 2 Catalyst.",
-                    "To activate it, you must be in the Overworld in an ocean, beach, or river biome and click a block in or directly beside water.",
+                    "To activate it, you must be in the Overworld in an ocean, beach, river, shore, or coast biome and click a block in or directly beside water.",
                 ],
             },
             {

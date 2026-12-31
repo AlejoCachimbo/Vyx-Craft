@@ -82,7 +82,7 @@
 			size: 1.35d
 			tasks: [ { type: "checkmark", id: "1479185B11D6FDBF" } ]
 			rewards: [
-				{ type: "xp", xp: 55, id: "6906607A3F465F59" }
+				{ type: "xp", xp: 60, id: "6906607A3F465F59" }
 				{
 					type: "item"
 					item: { id: "apotheosis:gem_dust", count: 1 }
@@ -246,7 +246,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 255, id: "401EE05C9C31F2A9" }
+				{ type: "xp", xp: 295, id: "401EE05C9C31F2A9" }
 				{
 					type: "item"
 					item: { id: "apotheosis:gem_dust", count: 1 }

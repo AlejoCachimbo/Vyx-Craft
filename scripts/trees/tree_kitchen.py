@@ -64,7 +64,7 @@ TREES = [
                 "xp": 65,
                 "shape": "square",
                 "desc": [
-                    "Craft a Skillet to fry steaks, eggs, and bacon on any heat source, or hold it over a campfire while traveling. Craft Organic Compost from Dirt, Straw, and Bone Meal or Rotten Flesh, then place it near water and sunlight until it decays into Rich Soil.",
+                    "Craft a Skillet to fry steaks, eggs, and bacon on any heat source, or hold it over a campfire while traveling. Craft Organic Compost from Dirt, Straw, and Bone Meal or Rotten Flesh, then place it near water or mushrooms until it decays into Rich Soil.",
                     "Till Rich Soil into Rich Soil Farmland. Crops planted on Rich Soil Farmland never get trampled and receive periodic growth boosts, and mushrooms planted on Rich Soil grow into harvestable Colonies.",
                 ],
             },
@@ -98,7 +98,7 @@ TREES = [
                 "xp": 95,
                 "shape": "hexagon",
                 "desc": [
-                    "Cook Beef Stew for Comfort (regenerates health naturally regardless of hunger level and shields you from Slowness, Weakness, and Hunger) and Steak and Potatoes for Nourishment (stops sprinting, jumping, and fighting from draining saturation).",
+                    "Cook Beef Stew for Comfort (natural regeneration regardless of how hungry you are) and Steak and Potatoes for Nourishment (your food meter stops draining from sprinting, jumping, and fighting).",
                     "Stacking Comfort and Nourishment together before a boss fight lets you heal through sustained damage without burning through your food bar.",
                 ],
             },
@@ -133,7 +133,7 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.2,
                 "desc": [
-                    "Cook a Honey Glazed Ham (using Ham scavenged with a Knife, Sweet Berries, and Honey) and a Shepherd's Pie. Each feast serves four bowls with long-duration Nourishment.",
+                    "Cook a Honey Glazed Ham (using Smoked Ham, which you smoke from knife-scavenged Ham, with Sweet Berries and Honey) and a Shepherd's Pie. Each feast serves four bowls with long-duration Nourishment.",
                     "Once you automate these with Create: Central Kitchen, your entire server can grab top-tier combat rations straight from a pantry drawer.",
                 ],
             },
@@ -334,7 +334,7 @@ TREES = [
                 "shape": "square",
                 "desc": [
                     "Craft a Fiery Cooking Pot using Fiery Ingots from the Twilight Forest. It runs without an external heat source underneath and processes Twilight Delight recipes quickly.",
-                    "Harvest Naga Meat, Meef, Venison, Yeti Meat, and Hydra Chops across Twilight Forest biomes to unlock aura-based combat dishes.",
+                    "Harvest Naga Meat, Meef, Yeti Meat, and Hydra Chops across Twilight Forest biomes to unlock aura-based combat dishes.",
                 ],
             },
             {
@@ -350,7 +350,7 @@ TREES = [
                 "xp": 195,
                 "shape": "hexagon",
                 "desc": [
-                    "Fry Hydra Chops and cook a Chaos Stew Feast. Twilight Delight's signature dishes grant combat auras: Fire Range ignites nearby foes and makes you fireproof, Frozen Range freezes attackers and blocks Frosty, and Poison Range poisons nearby foes with Poison immunity.",
+                    "Fry Hydra Chops and cook a Chaos Stew Feast. Twilight Delight's signature dishes grant combat auras: Fire Range ignites nearby foes and keeps you from catching fire, Frozen Range freezes attackers and blocks Frosty, and Poison Range poisons nearby foes with Poison immunity.",
                     "Other standout effects include Phantom Blessing (your armor absorbs part of incoming damage), Aurora Glowing (highlights all nearby mobs in rainbow glow), and Lich Charge (repairs Lich Scepters in your hotbar).",
                 ],
             },
@@ -367,7 +367,7 @@ TREES = [
                 "xp": 145,
                 "shape": "square",
                 "desc": [
-                    "Craft a Holystone Stove and mine Arkenium in the Aether for an Arkenium Knife and Arkenium Blast Furnace. Prepare a Roast Moa Feast to feed your team during Aether dungeon runs.",
+                    "Craft a Holystone Stove and mine Arkenium in the Aether for an Arkenium Blast Furnace. Prepare a Roast Moa Feast to feed your team during Aether dungeon runs.",
                     "Pair Roast Moa with Flying Beef Stew, Swet Soup, and Ginger Soup for high-saturation sky-island rations.",
                 ],
             },
@@ -384,7 +384,7 @@ TREES = [
                 "xp": 165,
                 "shape": "square",
                 "desc": [
-                    "Harvest Aechor petals, White Apples, Ginger, and Blue Berries in the Aether to make Aechor Ice Cream, White Apple Pie, and Enchanted Berry Muffins.",
+                    "Harvest Aechor petals, White Apples, Ginger, and Blue Berries in the Aether. Make Aechor Ice Cream Base from petals, sugar, egg, milk, and a skyroot bucket, freeze it in an Aether Freezer, then serve portions from the frozen bucket block with a bowl. Make White Apple Pie and Enchanted Berry Muffins in a crafting table instead (see EMI).",
                     "White Apple and Ginger dishes provide quick, high-saturation recovery and pair smoothly with Aether exploration.",
                 ],
             },
@@ -452,8 +452,8 @@ TREES = [
                 "xp": 225,
                 "shape": "square",
                 "desc": [
-                    "Cook Sacred Starlight Soup and craft the Starlight Flower Headdress. While wearing the Headdress with Starlight Blessing active, all damage from Poison, Wither, and Crystal Infection is completely negated.",
-                    "Equip the Starfire Flower Strap reward as well to add bonus saturation to freshly cooked food, or craft a Thermal Springblade Strap to auto-smelt items cut on a Cutting Board.",
+                    "Cook Sacred Starlight Soup and loot the Starlight Flower Headdress from Eternal Starlight structure loot. While wearing the Headdress with Starlight Blessing active, all damage from Poison, Wither, and Crystal Infection is completely negated.",
+                    "Equip the Starfire Flower Strap reward as well to add bonus saturation to freshly cooked food, or loot a Thermal Springblade Strap to auto-smelt items cut on a Cutting Board.",
                 ],
             },
             {

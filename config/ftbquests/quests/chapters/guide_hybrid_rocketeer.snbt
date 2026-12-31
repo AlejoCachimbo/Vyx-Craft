@@ -164,8 +164,8 @@
 				}
 				{
 					type: "item"
-					item: { id: "divinerpg:divine_shards", count: 1 }
-					count: 4
+					item: { id: "draconicevolution:item_wyvern_flight", count: 1 }
+					count: 1
 					id: "2A462F1A808DC910"
 				}
 			]
@@ -214,7 +214,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 210, id: "16EF12B0A8E67507" }
+				{ type: "xp", xp: 195, id: "16EF12B0A8E67507" }
 				{
 					type: "item"
 					item: { id: "draconicevolution:draconium_ingot", count: 1 }
@@ -287,7 +287,7 @@
 				}
 				{
 					type: "item"
-					item: { id: "draconicevolution:awakened_draconium_ingot", count: 1 }
+					item: { id: "draconicevolution:draconium_core", count: 1 }
 					count: 2
 					id: "3B3011BBF23A2D4A"
 				}

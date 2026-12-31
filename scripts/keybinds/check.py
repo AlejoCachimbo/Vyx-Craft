@@ -151,12 +151,19 @@ def is_raw_key(kid: str) -> bool:
     return any(kid.startswith(p) for p in RAW_KEY_PREFIXES)
 
 
+# Create Jetpack, Create Hypertube, Create Tweaked Controllers and Create Encased are not in the pack.
+NOT_IN_PACK = ("key.jetpack.", "key.hypertube.", "create_tweaked_controllers.", "createcasing.")
+
+
 def load_options_keys(path: Path) -> dict[str, tuple[str, str]]:
+    # The sample options file comes from an instance with extra mods. Their keys are not ours to lay out.
     keys: dict[str, tuple[str, str]] = {}
     for line in path.read_text(encoding="utf-8").splitlines():
         if line.startswith("key_"):
             parts = line[4:].split(":")
             kid = parts[0]
+            if kid.startswith(NOT_IN_PACK):
+                continue
             kcode = parts[1] if len(parts) > 1 else UNBOUND
             kmod = parts[2] if len(parts) > 2 else "NONE"
             keys[kid] = (kcode, kmod)
@@ -271,17 +278,37 @@ def main() -> int:
                 errors.append(f"Vanilla key {kid} in migration.json")
             if "orig" not in entry or "target" not in entry:
                 errors.append(f"Malformed migration entry for {kid}")
-        # Verify embedded tables in both auto-updaters match migration.json
-        compact = json.dumps(mig, separators=(",", ":"), sort_keys=True)
+        # Verify embedded tables in both auto-updaters match migration.json.
+        # Updater tables carry an extra "v": 2 marker on post-v1 entries (see
+        # layout.sync_updaters), so compare parsed entries ignoring "v"
+        # instead of raw substrings, which can never match when markers exist.
+        def strip_v(table: dict) -> dict:
+            return {
+                kid: {k2: v2 for k2, v2 in entry.items() if k2 != "v"}
+                for kid, entry in table.items()
+            }
+
         repo_root = MIGRATION_OUT.parents[2]
-        for fname in ("vyx-auto-update.sh", "vyx-auto-update.ps1"):
+        for fname, pattern in (
+            ("vyx-auto-update.sh", r"MIGRATION = json\.loads\('(\{.*?\})'\)"),
+            ("vyx-auto-update.ps1", r"\$keybindMigrationJson = @'\n(\{.*?\})\n'@"),
+        ):
             up = repo_root / fname
             if not up.exists():
                 errors.append(f"Missing updater script: {up}")
-            else:
-                txt = up.read_text(encoding="utf-8")
-                if compact not in txt:
-                    errors.append(f"Embedded migration table in {fname} is out of sync with migration.json")
+                continue
+            txt = up.read_text(encoding="utf-8")
+            m = re.search(pattern, txt, re.S)
+            if m is None:
+                errors.append(f"Embedded migration table not found in {fname}")
+                continue
+            try:
+                embedded = strip_v(json.loads(m.group(1)))
+            except json.JSONDecodeError as exc:
+                errors.append(f"Embedded migration table in {fname} is invalid JSON: {exc}")
+                continue
+            if embedded != mig:
+                errors.append(f"Embedded migration table in {fname} is out of sync with migration.json")
 
     if errors:
         print(f"FAILED with {len(errors)} error(s):")

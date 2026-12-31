@@ -170,7 +170,7 @@ TREES = [
                 "shape": "octagon",
                 "size": 1.2,
                 "desc": [
-                    "Assault a village's Village Totem while transformed and defeat its defenders to claim the settlement for the Werewolf faction.",
+                    "Build a village totem with a crafted top (obsidian, a diamond, and a Vampire Book from advanced hunters, advanced vampires, or a Vampire Baron) and interact with it to start a capture, then defeat the defenders to claim the settlement for the Werewolf faction.",
                     "Werewolf-controlled villages house your Task Master, spawn allied pack guards, and give you a secure home base against Vampire Hunter raids.",
                 ],
             },
@@ -259,7 +259,7 @@ TREES = [
                 "shape": "circle",
                 "desc": [
                     "Unlock Leap to launch forward in the direction you look, and Sense to spot nearby mobs through walls during night hunts.",
-                    "Movement Tactics adds a dodge chance while sprinting, and Arrow Awareness gives you a high chance to dodge incoming projectiles while moving.",
+                    "Movement Tactics adds a dodge chance while sprinting, and Arrow Awareness gives you a high chance to dodge incoming arrows while moving.",
                 ],
             },
             {
@@ -365,7 +365,7 @@ TREES = [
                 "shape": "square",
                 "desc": [
                     "Craft a Silver Sword from Silver Ingots and a stick to exploit every werewolf's primary weakness. You can also forge full Silver tools and armor.",
-                    "Alternatively, brew Silver Oil from Plant Oil and apply it to any sword in a crafting grid for temporary anti-werewolf hits.",
+                    "Alternatively, make Silver Oil at a Vampirism Alchemical Table: add a silver ingot and vampire blood to a plain oil bottle for Silver I, then repeat with another silver ingot for Silver II. Apply the oil to any sword in a crafting grid for temporary anti-werewolf hits.",
                 ],
             },
             {
@@ -377,7 +377,7 @@ TREES = [
                 "deps": ["ww_silver_sword"],
                 "item": "werewolves:crossbow_arrow_silver_bolt*6",
                 "icon": "werewolves:crossbow_arrow_silver_bolt",
-                "reward": "werewolves:crossbow_arrow_silver_bolt*12 minecraft:feather*8",
+                "reward": "werewolves:crossbow_arrow_silver_bolt*6 minecraft:feather*8",
                 "xp": 115,
                 "shape": "circle",
                 "desc": [
@@ -394,7 +394,7 @@ TREES = [
                 "deps": ["ww_silver_ore"],
                 "item": "werewolves:wolfsbane werewolves:wolfsbane_finder",
                 "icon": "werewolves:wolfsbane",
-                "reward": "werewolves:wolfsbane*4 minecraft:bone_meal*8",
+                "reward": "werewolves:wolfsbane minecraft:bone_meal*8",
                 "xp": 90,
                 "shape": "circle",
                 "desc": [
@@ -415,7 +415,7 @@ TREES = [
                 "xp": 145,
                 "shape": "square",
                 "desc": [
-                    "Craft a Wolfsbane Diffuser from obsidian, planks, diamonds, and a Wolfsbane Diffuser Core (or Improved Core).",
+                    "Craft a Wolfsbane Diffuser from obsidian, diamonds, Hexerei Moon Dust, and an Improved Wolfsbane Diffuser Core. Upgrade a normal core in a Vampirism Alchemical Cauldron by adding Wolfsbane.",
                     "Place it in your settlement to spread wolfsbane particles that deter and weaken hostile werewolves.",
                 ],
             },
@@ -489,7 +489,7 @@ TREES = [
                 "size": 1.15,
                 "desc": [
                     "Late recipes across the blood and night mods require Sanguine Silver (vyx:keystone_sanguine), made by joining Vampirism, Werewolves, and NeoVitae, see EMI.",
-                    "Stockpile Silver Ingots, White Pelts, and Werewolf Teeth alongside Vampirism and NeoVitae blood reagents to craft it.",
+                    "For the main recipe, stockpile a Dark Pelt, a Human Heart, a NeoVitae Tabula Animata, and Blood-Infused Enhanced Iron Ingots (see EMI).",
                 ],
             },
             {

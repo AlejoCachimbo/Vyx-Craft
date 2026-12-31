@@ -44,11 +44,12 @@ TREES = [
                 "item": {"type": "checkmark"},
                 "icon": "vyx:crest_skyraider",
                 "reward": "createbigcannons:powder_charge*4 immersive_aircraft:enhanced_propeller*2",
-                "xp": 40,
+                "xp": 60,
                 "shape": "hexagon",
                 "desc": [
-                    "The Dreadnought Raider fuses Artillerist, Sky & Sea Architect, and Abyssal Mariner into a mobile gunship commander: cannon-armed airships, ocean warships, and abyssal siege vessels. Unlocking this Apex requires all three parent Tier-3 Gateway Milestones (your party shares Gateway credit).",
-                    "Always-on bonus (Slot 2): +12% projectile damage, +6 safe fall distance. Trait: Projectiles fired while airborne or in water deal 16% more damage; Water Breathing when submerged. Path Harmony: Slot 1 Warrior, Engineer, or Primordial grants +10% Elemental Resonance damage.",
+                    "Dreadnought Raider joins Artillerist, Sky and Sea Architect, and Abyssal Mariner. Your ship is the gun platform, and cannons plus your own bow or trident do the damage. The three parent Tier 3 Gateway Milestones open this page.",
+                    "Slot 2 bonus: +12% projectile damage, +6 safe fall distance. Trait: Projectiles fired while airborne or in water deal 16% more damage, and you get Water Breathing when submerged. Only one Slot 2 buff can be attuned at a time.",
+                    "Path Harmony: attune Warrior, Engineer, or Primordial in Slot 1 for +10% Elemental Resonance damage while this Crest is attuned in Slot 2.",
                 ],
             },
             {
@@ -58,14 +59,14 @@ TREES = [
                 "x": 2.5,
                 "y": -2.5,
                 "deps": ["dr_intro"],
-                "item": "immersive_aircraft:warship createbigcannons:autocannon_ammo_container create_radar:sky_radar",
+                "item": "immersive_aircraft:warship immersive_aircraft:bomb_bay create_radar:sky_radar",
                 "icon": "immersive_aircraft:warship",
-                "reward": "createbigcannons:flak_autocannon_round*12 immersive_aircraft:bomb_bay",
+                "reward": "createbigcannons:flak_autocannon_round*12 immersive_aircraft:propeller",
                 "xp": 180,
                 "shape": "square",
                 "desc": [
-                    "Mount Create Big Cannons autocannon feeds and a Sky Radar onto your fleet flagship or Immersive Aircraft Warship. Pairing aerial tracking with steady ammo containers keeps every high-altitude strafing run accurate against dragons and flying bosses.",
-                    "Airborne firing triggers your Crest's +16% projectile bonus on top of +12% base projectile damage, turning hovering broadsides into devastating openers.",
+                    "Mount a Bomb Bay on an Immersive Aircraft Warship, the slow heavily armed flying fortress airframe. The bomb bay drops its payload on a pass over the target.",
+                    "Put a Sky Radar Mount on a tower above its working height. It only detects targets above its own horizon, so it spots flyers for your ground crew.",
                 ],
             },
             {
@@ -77,12 +78,12 @@ TREES = [
                 "deps": ["dr_intro"],
                 "item": "aeronautics:levitite*2 create_radar:sonar_sensor aquamirae:shell_horn",
                 "icon": "aeronautics:levitite",
-                "reward": "simulated:docking_connector*2 aquamirae:abyssal_amethyst*2",
+                "reward": "simulated:docking_connector*2 aquamirae:fin*4",
                 "xp": 185,
                 "shape": "square",
                 "desc": [
-                    "Balance Aeronautics Levitite lift cores with Create Radar Sonar Sensors so your dreadnought transitions effortlessly from cloud altitude to deep-ocean Ice Mazes. Carry a Shell Horn from shipwreck raids to call abyssal fights right beneath your keel.",
-                    "Submerged combat benefits immediately from passive Water Breathing and your Crest's boosted underwater projectile damage.",
+                    "Levitite is buoyancy stock for Aeronautics balloons. Build the balloon ship that carries you over the sea lanes.",
+                    "A Sonar Sensor array sweeps with rotational power. Fluids carry the sonar signal and open air blocks it, so it finds things in water. Use a Shell Horn near water in an Ice Maze to summon Captain Cornelia.",
                 ],
             },
             {
@@ -98,8 +99,8 @@ TREES = [
                 "xp": 195,
                 "shape": "square",
                 "desc": [
-                    "Stock a Heavy Autocannon Ammo Box with Flak rounds alongside Aquamirae's Tempest Trident for relentless sea-and-sky fire. When cannons run dry mid-fight, a thrown trident scales directly with your airborne and underwater projectile bonuses.",
-                    "Keep APDS shells packed for heavily armored ocean leviathans and aerial siege targets.",
+                    "Stock a Heavy Autocannon Ammo Box with Flak rounds for armored flyers. Keep APDS shells for the toughest hulls. Check EMI for the make recipes.",
+                    "Your own thrown Tempest Trident is a projectile. Shots you fire while airborne or in water deal 16% more damage with this Crest.",
                 ],
             },
             {
@@ -111,12 +112,12 @@ TREES = [
                 "deps": ["dr_bridge_a", "dr_bridge_b", "dr_bridge_c"],
                 "item": "block_factorys_bosses:kraken_tooth",
                 "icon": "block_factorys_bosses:kraken_tooth",
-                "reward": "aquamirae:abyssal_amethyst*2 oritech:steel_ingot*8 minecraft:experience_bottle*20",
+                "reward": "aquamirae:fin*4 oritech:steel_ingot*8 minecraft:experience_bottle*20",
                 "xp": 280,
                 "shape": "diamond",
                 "desc": [
-                    "Sail across open oceans to find a colossal Kraken Ship haunted by Nerakyss, The Kraken (Optional Hunt). Bring Depth Strider, shield timing, and your airborne or submerged ordnance to clear its tentacles and punish every surfacing lunge.",
-                    "Hold a Kraken Tooth from its guaranteed drop (six to eight fall per kill) before forging the Dreadnought Raider Crest. Spare teeth craft the Kraken Trident.",
+                    "Sail open oceans to find the Kraken Ship and wake Nerakyss, the Kraken. Bring Depth Strider and shield timing for the tentacle grabs.",
+                    "It drops six to eight Kraken Teeth per kill. Hold a tooth for this trial. Spare teeth craft a Kraken Trident.",
                 ],
             },
             {
@@ -133,8 +134,8 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.35,
                 "desc": [
-                    "Combine an Autocannon Ammo Container, Sky Radar, Bomb Bay, Levitite, Abyssal Amethyst, and a Tier 3 Catalyst in any crafting grid to forge the Crest of the Dreadnought Raider.",
-                    "Right-click the Crest to attune it into Slot 2 for +12% projectile damage, +6 safe fall distance, +16% projectile damage while airborne or submerged, and Water Breathing underwater. Shift+Right-Click clears a slot anytime.",
+                    "Craft the Crest of the Dreadnought Raider in any crafting grid from an Autocannon Ammo Container, a Sky Radar, a Bomb Bay, Levitite, an Abyssal Amethyst, and a Tier 3 Catalyst. Check EMI for the shapeless recipe.",
+                    "Right-click the Crest to attune it in Slot 2 for +12% projectile damage and +6 safe fall distance. Shots you fire while airborne or in water deal 16% more damage, and you get Water Breathing underwater. Warrior, Engineer, or Primordial in Slot 1 gives Path Harmony. Shift and right click clears Slot 2.",
                 ],
             },
         ],
@@ -172,11 +173,12 @@ TREES = [
                 "item": {"type": "checkmark"},
                 "icon": "vyx:crest_siegemaster",
                 "reward": "create:redstone_link*4 createbigcannons:powder_charge*4",
-                "xp": 40,
+                "xp": 60,
                 "shape": "hexagon",
                 "desc": [
-                    "The Siege Master joins Contraption Engineer, Artillerist, and Boss Slayer: kinetic fortresses, heavy radar-slaved cannons, and boss-breaking firing lines. Unlocking this Apex requires all three parent Tier-3 Gateway Milestones (your party shares Gateway credit).",
-                    "Always-on bonus (Slot 2): +12% projectile damage, +25% knockback resistance, +2 armor toughness. Trait: Projectiles beyond 20 blocks deal +15% damage, and all hits deal +8% bonus damage to bosses. Path Harmony: Slot 1 Engineer or Warrior grants +10% Elemental Resonance damage.",
+                    "Siege Master joins Contraption Engineer, Artillerist, and Boss Slayer. Create rotation times your loaders, radar aims your cannon mount, and long range shots open every boss fight. The three parent Tier 3 Gateway Milestones open this page.",
+                    "Slot 2 bonus: +12% projectile damage, +25% knockback resistance, +2 armor toughness. Trait: Projectiles beyond 20 blocks deal +15% damage, and all hits deal +8% bonus damage to bosses. Only one Slot 2 buff can be attuned at a time.",
+                    "Path Harmony: attune Engineer or Warrior in Slot 1 for +10% Elemental Resonance damage while this Crest is attuned in Slot 2.",
                 ],
             },
             {
@@ -192,8 +194,8 @@ TREES = [
                 "xp": 180,
                 "shape": "square",
                 "desc": [
-                    "Drive cannon rams and rotary magazines with a Rotation Speed Controller and Sequenced Gearshift so your battery reloads in crisp, repeatable cycles. Fit Proximity Fuzes onto your shells to burst cleanly around moving bosses without needing pixel-perfect impacts.",
-                    "Engage past 20 blocks whenever arena sightlines allow to stack +15% long-range damage over your Crest's base projectile bonus.",
+                    "Drive cannon loaders with a Sequenced Gearshift and a Rotation Speed Controller so ram timing repeats every cycle.",
+                    "Fit Proximity Fuzes on shells to burst them near a moving target. Your own shots past 20 blocks deal 15% more damage with this Crest.",
                 ],
             },
             {
@@ -209,8 +211,8 @@ TREES = [
                 "xp": 190,
                 "shape": "square",
                 "desc": [
-                    "Wire Auto Yaw and Auto Pitch Controllers alongside an Immersive Engineering Turret Gun to lock down boss arenas and Surge waves. Radar guidance keeps heavy fire centered while you dodge sweeping beams and ground slams.",
-                    "Every hit from your weapons and projectiles benefits from the Siege Master's +8% bonus damage against bosses.",
+                    "Link Auto Yaw and Auto Pitch Controllers to a Cannon Mount through a Radar Network Controller and a Data Link. The radar then aims the cannon for you.",
+                    "Place an Immersive Engineering Gun Turret as a second guard. It needs power and ammo, then it targets hostile mobs on its own. Use it on adds while the radar cannon works on the boss.",
                 ],
             },
             {
@@ -226,8 +228,8 @@ TREES = [
                 "xp": 185,
                 "shape": "square",
                 "desc": [
-                    "Protect critical turret drives with Overstress Clutches so a jammed loader never stalls your entire fortress shaft, then armor blast gates with steel sheetmetal on a Gantry Carriage.",
-                    "Pair mobile cover with +25% knockback resistance and +2 armor toughness to hold ground directly inside boss firing arcs.",
+                    "Put an Overstress Clutch in a fortress shaft line. It cuts rotation when stress spikes, so one jammed loader does not stall the whole line.",
+                    "Armor blast gates and controller bunkers with Steel Sheetmetal. Move a gun platform on a Gantry Carriage, and hold your ground with 25% knockback resistance from this Crest.",
                 ],
             },
             {
@@ -237,14 +239,14 @@ TREES = [
                 "x": 5.0,
                 "y": 0.0,
                 "deps": ["sm_bridge_a", "sm_bridge_b", "sm_bridge_c"],
-                "item": "cataclysm:ancient_metal_ingot",
+                "item": {"type": "kill", "entity": "cataclysm:ancient_remnant", "value": 1},
                 "icon": "cataclysm:ancient_metal_ingot",
                 "reward": "cataclysm:black_steel_ingot*4 oritech:steel_ingot*8 minecraft:experience_bottle*20",
                 "xp": 285,
                 "shape": "diamond",
                 "desc": [
-                    "Follow an Eye of Desert to a Cursed Pyramid and topple the Ancient Remnant (Optional Hunt, Tier 3). Use long-range artillery openers, blast cover, and heavy knockback resistance to break through its tomb guards and massive bone frame.",
-                    "Break the dropped Ancient Metal Block into ingots (or recover one from desert guards and treasure chests) and hold an Ancient Metal Ingot for credit and your Crest recipe.",
+                    "Follow an Eye of Desert to a Cursed Pyramid and kill the Ancient Remnant. Open with long range shots past 20 blocks for the Crest bonus.",
+                    "Break the dropped Ancient Metal Block into nine ingots. Keep one ingot, because the Siege Master Crest recipe spends one ingot later.",
                 ],
             },
             {
@@ -261,8 +263,8 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.35,
                 "desc": [
-                    "Combine a Rotation Speed Controller, Overstress Clutch, Proximity Fuze, Auto Yaw Controller, Ancient Metal Ingot, and a Tier 3 Catalyst in any crafting grid to forge the Crest of the Siege Master.",
-                    "Right-click the Crest to attune it into Slot 2 for +12% projectile damage, +25% knockback resistance, +2 armor toughness, +15% damage beyond 20 blocks, and +8% boss damage. Shift+Right-Click clears a slot anytime.",
+                    "Craft the Crest of the Siege Master in any crafting grid from a Rotation Speed Controller, an Overstress Clutch, a Proximity Fuze, an Auto Yaw Controller, an Ancient Metal Ingot, and a Tier 3 Catalyst. Check EMI for the shapeless recipe.",
+                    "Right-click the Crest to attune it in Slot 2 for +12% projectile damage, +25% knockback resistance, and +2 armor toughness. Shots past 20 blocks deal 15% more damage, and hits on bosses deal 8% more. Engineer or Warrior in Slot 1 gives Path Harmony. Shift and right click clears Slot 2.",
                 ],
             },
         ],
@@ -300,11 +302,12 @@ TREES = [
                 "item": {"type": "checkmark"},
                 "icon": "vyx:crest_dragonsmith",
                 "reward": "immersiveengineering:ingot_steel*4 iceandfire:dragonbone*8",
-                "xp": 40,
+                "xp": 60,
                 "shape": "hexagon",
                 "desc": [
-                    "The Dragonsmith unites Heavy Industrialist, Dragonlord, and Blade-Forged Knight: Dragonsteel refined beside reinforced blast furnaces and hammered into Silent Gear and Spartan masterpieces. Unlocking this Apex requires all three parent Tier-3 Gateway Milestones (your party shares Gateway credit).",
-                    "Always-on bonus (Slot 2): +8% attack damage, +3 armor toughness, burn time halved. Trait: Melee hits on burning targets deal 14% more damage and ignite foes briefly. Path Harmony: Slot 1 Engineer, Primordial, or Warrior grants +10% Elemental Resonance damage.",
+                    "Dragonsmith joins Heavy Industrialist, Dragonlord, and Blade-Forged Knight. IE blast furnaces make your steel, a dragonforge makes Dragonsteel from iron and dragon blood, and Silent Gear steel makes your blade. The three parent Tier 3 Gateway Milestones open this page.",
+                    "Slot 2 bonus: +8% attack damage, +3 armor toughness, burn time halved. Trait: Melee hits on burning targets deal 14% more damage and ignite foes briefly. Only one Slot 2 buff can be attuned at a time.",
+                    "Path Harmony: attune Engineer, Primordial, or Warrior in Slot 1 for +10% Elemental Resonance damage while this Crest is attuned in Slot 2.",
                 ],
             },
             {
@@ -320,8 +323,8 @@ TREES = [
                 "xp": 185,
                 "shape": "square",
                 "desc": [
-                    "Pair an Improved Blast Furnace powered by a Preheater with a Fire Dragonforge Input in one unified foundry hall. Industrial steel output supplies heavy plate and boiler components while dragon breath tempers true Dragonsteel.",
-                    "Halved burn time from the Dragonsmith Crest lets you work comfortably beside open lava channels and roaring Fire Dragons.",
+                    "Build two foundries side by side. An Improved Blast Furnace with a Preheater makes steel for plates and heavy parts. Check EMI for the furnace layout.",
+                    "A Fire Dragonforge turns one Iron Ingot plus Fire Dragon Blood into one Fire Dragonsteel Ingot. Light the input with a fire dragon's breath. This Crest also halves your burn time when a fight sets you on fire.",
                 ],
             },
             {
@@ -337,8 +340,8 @@ TREES = [
                 "xp": 195,
                 "shape": "square",
                 "desc": [
-                    "Fuse Fire Dragonsteel Ingots, graded Silent Gear Crimson Steel, and long-reach Spartan polearms into an aggressive melee loadout. Once a strike ignites your foe, follow-up swings immediately trigger the Crest's +14% burning-target multiplier.",
-                    "Keep Fire Dragon Blood on hand for superheated Create mixing recipes that multiply Crimson Steel yield.",
+                    "The shaped Crimson Steel recipe takes Crimson Iron, Blaze Rods, and Magma Cream. Alloy making with a Crimson Iron Block returns three ingots instead of one. Check EMI.",
+                    "Set a target on fire, then strike it in melee. Melee hits on burning targets deal 14% more damage and refresh the burning time with this Crest.",
                 ],
             },
             {
@@ -348,14 +351,14 @@ TREES = [
                 "x": 2.5,
                 "y": 2.5,
                 "deps": ["ds_intro"],
-                "item": "oritech:biosteel_ingot*4 createdieselgenerators:burner createaddition:electrum_ingot*4",
+                "item": "oritech:biosteel_ingot*4 createdieselgenerators:burner iceandfire:ice_dragon_blood",
                 "icon": "oritech:biosteel_ingot",
                 "reward": "oritech:fluxite*4 draconicevolution:draconium_ingot*4",
                 "xp": 185,
                 "shape": "square",
                 "desc": [
-                    "Smelt Oritech Biosteel and Create Crafts & Additions Electrum over diesel Burners to feed your late-game weapon coatings, heavy armor upgrades, and alloy foundries.",
-                    "High-output steel and energy lines keep both repair kits and Draconium cores flowing smoothly.",
+                    "Use a Diesel Burner as the heat source for your Create Diesel Generators line. It heats basins for that mod's fluid recipes. Check EMI.",
+                    "In this pack, one Steel Ingot, one Ice Dragon Blood, one Crimson Steel Ingot, and one Biosteel Ingot craft three Ice Dragonsteel Ingots. Check EMI.",
                 ],
             },
             {
@@ -367,12 +370,12 @@ TREES = [
                 "deps": ["ds_bridge_a", "ds_bridge_b", "ds_bridge_c"],
                 "item": "block_factorys_bosses:dragon_skull",
                 "icon": "block_factorys_bosses:dragon_skull",
-                "reward": "iceandfire:dragonsteel_fire_ingot*2 draconicevolution:draconium_core minecraft:experience_bottle*20",
+                "reward": "iceandfire:fire_dragon_blood*2 minecraft:experience_bottle*20",
                 "xp": 290,
                 "shape": "diamond",
                 "desc": [
-                    "Locate a Dragon Tower in plains, jungles, swamps, savannas, or windswept hills and defeat the Infernal Dragon (Optional Hunt, Tier 3). Bring fire resistance, cover from aerial volleys, and punish its grounded phases with burning melee combos.",
-                    "Hold the dropped Dragon Skull (Ashlord Skull)—in Vyx-Craft it also crafts three Fire Dragonsteel Ingots with a Netherite ingot and a blaze rod.",
+                    "Find a Dragon Tower and kill the Infernal Dragon. Bring fire resistance and cover from its aerial attacks, then punish it in melee on the ground.",
+                    "Hold the dropped Dragon Skull for the trial. Later you can craft it with a Netherite Ingot and a Blaze Rod for three Fire Dragonsteel Ingots.",
                 ],
             },
             {
@@ -389,8 +392,8 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.35,
                 "desc": [
-                    "Combine a Steel Plate, Biosteel Ingot, Fire Dragonsteel Ingot, Draconium Core, Crimson Steel Ingot, and a Tier 3 Catalyst in any crafting grid to forge the Crest of the Dragonsmith.",
-                    "Right-click the Crest to attune it into Slot 2 for +8% attack damage, +3 armor toughness, halved burn time, and +14% melee damage plus re-ignition against burning foes. Shift+Right-Click clears a slot anytime.",
+                    "Craft the Crest of the Dragonsmith in any crafting grid from a Steel Plate, a Biosteel Ingot, a Fire Dragonsteel Ingot, a Draconium Core, a Crimson Steel Ingot, and a Tier 3 Catalyst. Check EMI for the shapeless recipe.",
+                    "Right-click the Crest to attune it in Slot 2 for +8% attack damage and +3 armor toughness, with burn time halved. Melee hits on burning targets deal 14% more damage. Engineer, Primordial, or Warrior in Slot 1 gives Path Harmony. Shift and right click clears Slot 2.",
                 ],
             },
         ],
@@ -428,11 +431,12 @@ TREES = [
                 "item": {"type": "checkmark"},
                 "icon": "vyx:crest_thaumicwarrior",
                 "reward": "thaumaturge:salis_mundus*4 irons_spellbooks:arcane_ingot*2",
-                "xp": 40,
+                "xp": 60,
                 "shape": "hexagon",
                 "desc": [
-                    "The Thaumic Warrior merges Thaumic Scholar, Blade-Forged Knight, and Battlemage into a front-line spellblade wielding void-metal runeblades, Iron's Spellbooks casting, and aspect-infused Fortress Plate. Unlocking this Apex requires all three parent Tier-3 Gateway Milestones (your party shares Gateway credit).",
-                    "Always-on bonus (Slot 2): +10% attack damage, +6% spell power, +50 max mana. Trait: Melee hits restore 5 mana; above 75% mana melee hits deal 12% more damage. Path Harmony: Slot 1 Archmage or Warrior grants +10% Elemental Resonance damage.",
+                    "Thaumic Warrior joins Thaumic Scholar, Blade-Forged Knight, and Battlemage. Thaumaturge armor and foci cover defense and Vis casts, and Iron's spells plus a sword cover mana. The three parent Tier 3 Gateway Milestones open this page.",
+                    "Slot 2 bonus: +10% attack damage, +6% spell power, +50 max mana. Trait: Melee hits restore 5 mana. Above 75% mana melee hits deal 12% more damage. Only one Slot 2 buff can be attuned at a time.",
+                    "Path Harmony: attune Archmage or Warrior in Slot 1 for +10% Elemental Resonance damage while this Crest is attuned in Slot 2.",
                 ],
             },
             {
@@ -448,8 +452,8 @@ TREES = [
                 "xp": 185,
                 "shape": "square",
                 "desc": [
-                    "Infuse a Thaumium Fortress Cuirass on your Runic Matrix while alloying graded Silent Gear Crimson Steel for fast katana or longsword combos. Thaumium plating brings fire and magic defense right alongside Runic Shielding.",
-                    "Rapid melee swings restore 5 mana each, pushing you back above the 75% threshold within seconds of casting an opener.",
+                    "Infuse a Thaumium Chestplate in a Thaumaturge infusion to make the Thaumium Fortress Cuirass. Research the fortress armor entry first, and check EMI for the aspects.",
+                    "Fortress armor protects like diamond and adds protection against magic and fire. Pair it with a Crimson Steel blade for fast melee combos. Every melee hit restores 5 mana with this Crest.",
                 ],
             },
             {
@@ -465,8 +469,8 @@ TREES = [
                 "xp": 190,
                 "shape": "square",
                 "desc": [
-                    "Pair a Simply Swords Runic Longsword with an Iron's Ring of Mana and Apotheosis Sigils of Socketing to expand both your spellcasting ceiling and melee burst. A wider mana pool makes the top 25% spending window much easier to hold.",
-                    "Imbue a quick buff or short-cooldown strike on an Arcane Anvil so blade combos and spells flow cleanly without downtime.",
+                    "Socket an Apotheosis gem into a Runic Longsword with a Sigil of Socketing. Wear a Ring of Mana for +100 max mana.",
+                    "Above 75% mana your melee hits deal 12% more damage with this Crest. Melee hits restore 5 mana, so open with casts, then let sword hits refill the pool.",
                 ],
             },
             {
@@ -482,8 +486,8 @@ TREES = [
                 "xp": 195,
                 "shape": "square",
                 "desc": [
-                    "Press Void Metal Plates for self-repairing endgame gear, tune custom wand focuses at a Focal Manipulator, and socket a Mana Upgrade Orb into your Fortress Cuirass. Wand casts draw ambient Vis rather than Iron's mana, preserving your above-75% melee bonus.",
-                    "Combined with +6% spell power and +50 max mana, both magic schools reinforce every duel.",
+                    "Craft Void Metal Plates for void gear. Tune a wand focus at a Focal Manipulator for your Thaumaturge casts.",
+                    "Apply a Mana Upgrade Orb to your spellbook, not to armor. It raises that book's mana. Wand casts spend Vis, a separate pool, so they leave your spellbook mana high for the melee bonus.",
                 ],
             },
             {
@@ -495,12 +499,12 @@ TREES = [
                 "deps": ["tw_bridge_a", "tw_bridge_b", "tw_bridge_c"],
                 "item": "legendary_monsters:corrupted_soul",
                 "icon": "legendary_monsters:corrupted_soul",
-                "reward": "silentgear:tyrian_steel_ingot*2 thaumaturge:salis_mundus*6 minecraft:experience_bottle*20",
+                "reward": "thaumaturge:ingot_thaumium*2 thaumaturge:salis_mundus*6 minecraft:experience_bottle*20",
                 "xp": 285,
                 "shape": "diamond",
                 "desc": [
-                    "Craft an Eye of Ghost to locate the underground Collapsed Kingdom and duel the Possessed Paladin (Optional Hunt, Tier 3). Weave shield parries, Iron's spells, and high-mana sword combos through both phases of its arena fight.",
-                    "Hold the dropped Corrupted Soul before spending it—it fills a T3 boss or martial slot and pairs with a Withered Horn, Froststeel, and a diamond for two Runic Tablets.",
+                    "Craft an Eye of Ghost and follow it to the Collapsed Kingdom. Kill the Possessed Paladin inside.",
+                    "Hold the dropped Corrupted Soul for the trial. It also crafts two Runic Tablets with a Withered Horn, a Froststeel Ingot, and a Diamond. Check EMI.",
                 ],
             },
             {
@@ -517,8 +521,8 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.35,
                 "desc": [
-                    "Combine a Thaumium Plate, Void Metal Plate, Crimson Steel Ingot, Tyrian Steel Ingot, Arcane Rune, and a Tier 3 Catalyst in any crafting grid to forge the Crest of the Thaumic Warrior.",
-                    "Right-click the Crest to attune it into Slot 2 for +10% attack damage, +6% spell power, +50 max mana, 5 mana restored per melee hit, and +12% melee damage above 75% mana. Shift+Right-Click clears a slot anytime.",
+                    "Craft the Crest of the Thaumic Warrior in any crafting grid from a Thaumium Plate, a Void Metal Plate, a Crimson Steel Ingot, a Tyrian Steel Ingot, an Arcane Rune, and a Tier 3 Catalyst. Check EMI for the shapeless recipe.",
+                    "Right-click the Crest to attune it in Slot 2 for +10% attack damage, +6% spell power, and +50 max mana. Melee hits restore 5 mana, and melee above 75% mana deals 12% more damage. Archmage or Warrior in Slot 1 gives Path Harmony. Shift and right click clears Slot 2.",
                 ],
             },
         ],
@@ -556,11 +560,12 @@ TREES = [
                 "item": {"type": "checkmark"},
                 "icon": "vyx:crest_arcanearcher",
                 "reward": "ars_nouveau:source_gem*6 minecraft:arrow*24",
-                "xp": 40,
+                "xp": 60,
                 "shape": "hexagon",
                 "desc": [
-                    "The Arcane Archer blends Source Weaver, Ranger, and Rift Arcanist: glyph-tipped bows, warp-shot arrows, and Forbidden & Arcanus precision. Unlocking this Apex requires all three parent Tier-3 Gateway Milestones (your party shares Gateway credit).",
-                    "Always-on bonus (Slot 2): +12% projectile damage, +60 max mana, +5% movement speed. Trait: Projectile hits mark targets for 6s; your next spell on a marked target deals 24% more damage. Path Harmony: Slot 1 Archmage or Warrior grants +10% Elemental Resonance damage.",
+                    "Arcane Archer joins Source Weaver, Ranger, and Rift Arcanist. A physical bow shot marks the target, then your inscribed spell spends the mark. The three parent Tier 3 Gateway Milestones open this page.",
+                    "Slot 2 bonus: +12% projectile damage, +60 max mana, +5% movement speed. Trait: Projectile hits mark targets for 6s. Your next spell on a marked target deals 24% more damage. Only one Slot 2 buff can be attuned at a time.",
+                    "Path Harmony: attune Archmage or Warrior in Slot 1 for +10% Elemental Resonance damage while this Crest is attuned in Slot 2.",
                 ],
             },
             {
@@ -570,14 +575,14 @@ TREES = [
                 "x": 2.5,
                 "y": -2.5,
                 "deps": ["aa_intro"],
-                "item": "ars_nouveau:spell_bow ars_nouveau:amplify_arrow*4 spartan_weaponry_unofficial:huge_arrow_quiver",
+                "item": "ars_nouveau:spell_bow ars_nouveau:amplify_arrow*4 spartan_weaponry_unofficial:longbow_iron_strengthened spartan_weaponry_unofficial:explosive_arrow*4",
                 "icon": "ars_nouveau:spell_bow",
-                "reward": "ars_nouveau:amplify_arrow*12 spartan_weaponry_unofficial:explosive_arrow*8",
+                "reward": "spartan_weaponry_unofficial:huge_arrow_quiver ars_nouveau:source_gem*4",
                 "xp": 180,
                 "shape": "square",
                 "desc": [
-                    "Scribe a payload spell onto an Ars Nouveau Enchanter's Bow and load Amplify Arrows alongside Spartan Explosive Arrows inside a Huge Arrow Quiver. Your opening arrow places the Crest's 6-second mark from across the arena.",
-                    "Immediately follow up with an inscribed glyph or spellbook cast to detonate that mark for +24% bonus spell damage.",
+                    "Inscribe a spell on an Enchanter's Bow at a Scribes Table. Amplify Arrows are augment ammo that empower the inscribed spell. The bow fires a spell arrow when you have mana and arrows.",
+                    "For the mark, use a strengthened longbow with Explosive Arrows first. A projectile hit marks the target for 6 seconds. Cast your inscribed spell inside that window for 24% more spell damage.",
                 ],
             },
             {
@@ -593,8 +598,8 @@ TREES = [
                 "xp": 185,
                 "shape": "square",
                 "desc": [
-                    "String your primary bow with Simply Bows' cross-forged Enchanted Bow-String (Magebloom Fiber, Gem Dust, String, and Crimson Steel), collect Deorum Ingots for Hephaestus upgrades, and carry a Warp Stone for fast reposition jumps.",
-                    "With +5% movement speed and instant Waystone escape routes, agile archers dictate range in every outdoor or planar fight.",
+                    "Craft the Enchanted Bowstring in this pack from Magebloom Fiber, Gem Dust, String, and Crimson Steel. It is a Simply Bows upgrade for a Simply Bows bow. Check EMI.",
+                    "Carry a Warp Stone for instant trips to a bound Waystone when a fight goes wrong. Deorum Ingots are Forbidden and Arcanus crafting stock for late gear upgrades.",
                 ],
             },
             {
@@ -604,14 +609,14 @@ TREES = [
                 "x": 2.5,
                 "y": 2.5,
                 "deps": ["aa_intro"],
-                "item": "ars_nouveau:spell_crossbow enderscape:nebulite*4 forbidden_arcanus:aureal_bottle*2",
+                "item": "ars_nouveau:spell_crossbow enderscape:nebulite*4 ars_nouveau:source_gem*4",
                 "icon": "ars_nouveau:spell_crossbow",
                 "reward": "ars_nouveau:magebloom_fiber*8 forbidden_arcanus:mundabitur_dust*4",
                 "xp": 190,
                 "shape": "square",
                 "desc": [
-                    "Pre-load an Enchanter's Crossbow and stockpile Enderscape Nebulite and Forbidden & Arcanus Aureal Bottles. High-impact crossbow bolts combine with +60 max mana to fuel long spell-mark rotations without running dry.",
-                    "Open encounters by snapping a loaded bolt at a boss's head, then release your strongest amplified spell during the 6-second vulnerability window.",
+                    "Load an Enchanter's Crossbow with a bolt and an inscribed spell. Crossbow shots cast the spell the same way the bow does.",
+                    "Nebulite fuels Enderscape mirror warps to a linked lodestone, so keep a mirror at your range base. This Crest adds 60 max mana for longer marked target rotations.",
                 ],
             },
             {
@@ -627,8 +632,8 @@ TREES = [
                 "xp": 280,
                 "shape": "diamond",
                 "desc": [
-                    "Seek a Brass Dungeon in the Deep Aether cloud biomes and challenge the Eye of the Storm (Optional Hunt, Tier 2). Keep mobile against its wind charges and chain marked shots into amplified spells across the airborne arena.",
-                    "Hold the Brass Dungeon Key before unlocking the treasure room—winning proves your glyph-and-bow loop dominates aerial bosses.",
+                    "Find a Brass Dungeon in the Deep Aether and kill the Eye of the Storm inside. Keep moving against its wind attacks.",
+                    "It drops a Brass Dungeon Key. Hold the key, then unlock the treasure room.",
                 ],
             },
             {
@@ -645,8 +650,8 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.35,
                 "desc": [
-                    "Combine Magebloom Fiber, an Amplify Arrow, an Explosive Arrow, an Enchanted Bow-String, Nebulite, and a Tier 3 Catalyst in any crafting grid to forge the Crest of the Arcane Archer.",
-                    "Right-click the Crest to attune it into Slot 2 for +12% projectile damage, +60 max mana, +5% movement speed, and a 6-second projectile mark boosting your next spell by 24%. Shift+Right-Click clears a slot anytime.",
+                    "Craft the Crest of the Arcane Archer in any crafting grid from Magebloom Fiber, an Amplify Arrow, an Explosive Arrow, an Enchanted Bowstring, Nebulite, and a Tier 3 Catalyst. Check EMI for the shapeless recipe.",
+                    "Right-click the Crest to attune it in Slot 2 for +12% projectile damage, +60 max mana, and +5% movement speed. Projectile hits mark targets for 6s, and your next spell on a marked target deals 24% more damage. Archmage or Warrior in Slot 1 gives Path Harmony. Shift and right click clears Slot 2.",
                 ],
             },
         ],
@@ -684,11 +689,12 @@ TREES = [
                 "item": {"type": "checkmark"},
                 "icon": "vyx:crest_radiantpaladin",
                 "reward": "apotheosis:gem_dust*8 divinerpg:arlemite_ingot*4",
-                "xp": 40,
+                "xp": 60,
                 "shape": "hexagon",
                 "desc": [
-                    "The Radiant Paladin unites Divine Champion, Grand Enchanter, and Blade-Forged Knight: Apotheosis-socketed holy plate, DivineRPG relics, Draconic resilience, and radiant forged blades. Unlocking this Apex requires all three parent Tier-3 Gateway Milestones (your party shares Gateway credit).",
-                    "Always-on bonus (Slot 2): +8% attack damage, +4 armor, +3 armor toughness. Trait: Blocking or killing undead/bosses grants Absorption I for 8s (30s CD). Path Harmony: Slot 1 Warrior or Archmage grants +10% Elemental Resonance damage.",
+                    "Radiant Paladin joins Divine Champion, Grand Enchanter, and Blade-Forged Knight. Apotheosis sockets and reforging tune your plate, and shield blocks feed your Absorption shield. The three parent Tier 3 Gateway Milestones open this page.",
+                    "Slot 2 bonus: +8% attack damage, +4 armor, +3 armor toughness. Trait: Blocking or killing undead or bosses grants Absorption I for 8s (30s CD). Only one Slot 2 buff can be attuned at a time.",
+                    "Path Harmony: attune Warrior or Archmage in Slot 1 for +10% Elemental Resonance damage while this Crest is attuned in Slot 2.",
                 ],
             },
             {
@@ -700,12 +706,12 @@ TREES = [
                 "deps": ["rp_intro"],
                 "item": "divinerpg:arlemite_ingot*4 apothic_enchanting:endshelf apotheosis:reforging_table",
                 "icon": "apothic_enchanting:endshelf",
-                "reward": "apotheosis:sigil_of_socketing*2 divinerpg:rupee_ingot*2",
+                "reward": "apotheosis:gem_dust*8 apothic_enchanting:deepshelf*4",
                 "xp": 185,
                 "shape": "square",
                 "desc": [
-                    "Upgrade your enchanting setup with Apothic Endshelves and a full Reforging Table while smelting DivineRPG Arlemite for sturdy paladin plate. Perfect affixes and max-level Protection push your armor and toughness far past vanilla limits.",
-                    "Paired with the Crest's +4 armor and +3 armor toughness, timed shield blocks brush off lethal boss slams and trigger Absorption I.",
+                    "Build an enchanting setup with Endshelves and a Reforging Table at full level. Smelt Arlemite from DivineRPG for paladin plate stock.",
+                    "Block a heavy hit with a shield. Blocking grants Absorption I for 8 seconds with this Crest, on a 30 second cooldown.",
                 ],
             },
             {
@@ -721,8 +727,8 @@ TREES = [
                 "xp": 190,
                 "shape": "square",
                 "desc": [
-                    "Alloy Silent Gear Tyrian Steel, enhance its Apotheosis affixes with a Sigil of Enhancement, and print spare top-tier enchantment books with Create Enchantment Industry. Every member of your squad can gear up from one sanctuary library.",
-                    "Add Smite or critical gems into open sockets to shred undead waves and reset your Absorption shield reliably.",
+                    "Print spare enchanted books on a Create Enchantment Industry Printer for your squad. Raise affixes on a piece with a Sigil of Enhancement.",
+                    "Socket Smite or damage gems into Tyrian Steel weapons. Kills on undead grant Absorption I with this Crest, so undead waves refill your shield.",
                 ],
             },
             {
@@ -738,8 +744,8 @@ TREES = [
                 "xp": 195,
                 "shape": "square",
                 "desc": [
-                    "Pair Draconium Cores and Divine Shards with a Simply Swords Runic Claymore so your front-line swings bridge both mortal steel and endgame ascension. Divine Shards also open your path toward Eden and deeper DivineRPG realms.",
-                    "Hold the frontline with +8% attack damage while blocking heavy telegraphs to refresh Absorption I every 30 seconds.",
+                    "Craft Draconium Cores for Draconic Evolution modules and gear. Divine Shards craft DivineRPG gear. Keep each stock for its own mod.",
+                    "Fight on the front line with a Runic Claymore. Blocking heavy hits and killing undead or bosses grants Absorption I for 8 seconds.",
                 ],
             },
             {
@@ -755,8 +761,8 @@ TREES = [
                 "xp": 285,
                 "shape": "diamond",
                 "desc": [
-                    "Enter the fiery sanctum of an Aether Gold Dungeon and face the Sun Spirit (Optional Hunt, Tier 2). Pack fire resistance and disciplined timing—deflect its pale blue ice orbs back into it to shatter its guard before closing in with radiant steel.",
-                    "Hold the dropped Gold Dungeon Key before opening the treasure chest to prove your shield-and-steel resolve.",
+                    "Enter an Aether Gold Dungeon and face the Sun Spirit. Hit it with snowballs to freeze it, then attack while it is frozen.",
+                    "Bring fire resistance for its burning aura. It drops a Gold Dungeon Key. Hold the key, then open the treasure chest.",
                 ],
             },
             {
@@ -773,8 +779,8 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.35,
                 "desc": [
-                    "Combine a Rupee Ingot, Draconium Core, Sigil of Socketing, Endshelf, Tyrian Steel Ingot, and a Tier 3 Catalyst in any crafting grid to forge the Crest of the Radiant Paladin.",
-                    "Right-click the Crest to attune it into Slot 2 for +8% attack damage, +4 armor, +3 armor toughness, and Absorption I for 8s (30s CD) on blocks or undead/boss kills. Shift+Right-Click clears a slot anytime.",
+                    "Craft the Crest of the Radiant Paladin in any crafting grid from a Rupee Ingot, a Draconium Core, a Sigil of Socketing, an Endshelf, a Tyrian Steel Ingot, and a Tier 3 Catalyst. Check EMI for the shapeless recipe.",
+                    "Right-click the Crest to attune it in Slot 2 for +8% attack damage, +4 armor, and +3 armor toughness. Blocking or killing undead or bosses grants Absorption I for 8s (30s CD). Warrior or Archmage in Slot 1 gives Path Harmony. Shift and right click clears Slot 2.",
                 ],
             },
         ],
@@ -811,12 +817,13 @@ TREES = [
                 "deps": [],
                 "item": {"type": "checkmark"},
                 "icon": "vyx:crest_ironcommando",
-                "reward": "create:railway_casing*4 spartan_weaponry_unofficial:diamond_arrow*16",
-                "xp": 40,
+                "reward": "create:track*16 spartan_weaponry_unofficial:diamond_arrow*16",
+                "xp": 60,
                 "shape": "hexagon",
                 "desc": [
-                    "The Armored Conductor joins Rail Baron, Heavy Industrialist, and Ranger: armored supply trains, diesel skirmishers, and long-range sniper patrols along your rail network. Unlocking this Apex requires all three parent Tier-3 Gateway Milestones (your party shares Gateway credit).",
-                    "Always-on bonus (Slot 2): +10% projectile damage, +3 armor, +6% movement speed. Trait: Speed I near teammates; long-range shots beyond 18 blocks apply Slowness II for 4s. Path Harmony: Slot 1 Engineer or Warrior grants +10% Elemental Resonance damage.",
+                    "Armored Conductor joins Rail Baron, Heavy Industrialist, and Ranger. Armored trains move your supplies, a diesel shaft line powers the depot, and longbow shots pin targets at range. The three parent Tier 3 Gateway Milestones open this page.",
+                    "Slot 2 bonus: +10% projectile damage, +3 armor, +6% movement speed. Trait: Speed I near teammates. Long range shots beyond 18 blocks apply Slowness II for 4s. Only one Slot 2 buff can be attuned at a time.",
+                    "Path Harmony: attune Engineer or Warrior in Slot 1 for +10% Elemental Resonance damage while this Crest is attuned in Slot 2.",
                 ],
             },
             {
@@ -832,8 +839,8 @@ TREES = [
                 "xp": 180,
                 "shape": "square",
                 "desc": [
-                    "Link Steam 'n' Rails Fuel Tanks and Railway Casings with a Create Diesel Generators engine line to drive heavy armored trains across distant mining outposts and frontier arenas.",
-                    "Refined diesel keeps locomotives, field workshops, and supply depots running on a single industrial backbone.",
+                    "Park a fuel tank on a long train consist for fuel hungry routes. Railway Casings armor the cars.",
+                    "Run a stationary Diesel Engine at the depot to make rotation for machinery. A Create Diesel Generators engine makes shaft power for depot machines. It does not pull the train.",
                 ],
             },
             {
@@ -845,12 +852,12 @@ TREES = [
                 "deps": ["ic_intro"],
                 "item": "immersiveengineering:plate_steel*6 spartan_weaponry_unofficial:longbow_diamond_strengthened spartan_weaponry_unofficial:explosive_arrow*8",
                 "icon": "spartan_weaponry_unofficial:longbow_diamond_strengthened",
-                "reward": "spartan_weaponry_unofficial:explosive_arrow*12 immersiveengineering:component_steel*4",
+                "reward": "spartan_weaponry_unofficial:diamond_arrow*16 immersiveengineering:component_steel*4",
                 "xp": 185,
                 "shape": "square",
                 "desc": [
-                    "Plate your field kit in Immersive Engineering Steel and carry a Diamond-Strengthened Longbow loaded with Explosive Arrows. High arrow velocity helps land shots beyond 18 blocks reliably on moving targets.",
-                    "Every distant hit applies Slowness II for 4s, pinning raiders and bosses cleanly along your rail corridor while teammates close in.",
+                    "Plate a field kit with Steel Plates and carry a Diamond Strengthened Longbow with Explosive Arrows.",
+                    "Land hits past 18 blocks. Those hits apply Slowness II for 4 seconds with this Crest, which pins a target while your team closes in.",
                 ],
             },
             {
@@ -866,8 +873,8 @@ TREES = [
                 "xp": 185,
                 "shape": "square",
                 "desc": [
-                    "Carry a Conductor's Whistle to summon your armored train, plan routes on the Create Railways Navigator, and launch Robo Bees to ferry arrows and rations straight to field patrols.",
-                    "Fighting beside friends activates constant Speed I on top of +6% base movement speed, keeping your sniper line always one step ahead.",
+                    "Blow a Conductor's Whistle at a station to call your train. Plan the route and timetable on a Railways Navigator.",
+                    "Pack arrows and food with a Mobile Packager and send them by Robo Bee to a postbox near your patrol. Near teammates this Crest grants Speed I on top of its movement bonus.",
                 ],
             },
             {
@@ -883,8 +890,8 @@ TREES = [
                 "xp": 280,
                 "shape": "diamond",
                 "desc": [
-                    "Summon Lord Pumpkinhead (Optional Hunt, Tier 2) at night across a wide clearing using an Infernal Evil Pumpkin. Slow his mounted Felsteed charge with 18+ block shots, kite his dismounted assault, and finish the floating head phase with disciplined ranged fire.",
-                    "Hold Soulbane from its guaranteed drop—a ruthless victory trophy alongside the Pumpkin Handgun.",
+                    "Right-click an Infernal Evil Pumpkin block with a Transmuting Elixir to summon Lord Pumpkinhead in a wide clearing. Check EMI for the elixir recipe. Slow the mounted charge with shots from past 18 blocks.",
+                    "Finish the floating head phase at range. Hold Soulbane, its drop, to finish the trial.",
                 ],
             },
             {
@@ -896,13 +903,13 @@ TREES = [
                 "deps": ["ic_trial"],
                 "item": "vyx:crest_ironcommando",
                 "icon": "vyx:crest_ironcommando",
-                "reward": "create:railway_casing*4 immersiveengineering:plate_steel*4 spartan_weaponry_unofficial:diamond_arrow*24 minecraft:experience_bottle*24",
+                "reward": "create:railway_casing*4 immersiveengineering:plate_steel*4 spartan_weaponry_unofficial:diamond_arrow*24 cataclysm:ancient_metal_ingot*2 minecraft:experience_bottle*24",
                 "xp": 380,
                 "shape": "hexagon",
                 "size": 1.35,
                 "desc": [
-                    "Combine a Railway Casing, Conductor's Whistle, Diesel Engine, Steel Plate, Diamond-Strengthened Longbow, and a Tier 3 Catalyst in any crafting grid to forge the Crest of the Armored Conductor.",
-                    "Right-click the Crest to attune it into Slot 2 for +10% projectile damage, +3 armor, +6% movement speed, Speed I near teammates, and Slowness II (4s) on shots past 18 blocks. Shift+Right-Click clears a slot anytime.",
+                    "Craft the Crest of the Armored Conductor in any crafting grid from a Railway Casing, a Conductor's Whistle, a Diesel Engine, a Steel Plate, a Diamond Strengthened Longbow, and a Tier 3 Catalyst. Check EMI for the shapeless recipe.",
+                    "Right-click the Crest to attune it in Slot 2 for +10% projectile damage, +3 armor, and +6% movement speed. You get Speed I near teammates, and shots past 18 blocks apply Slowness II for 4s. Engineer or Warrior in Slot 1 gives Path Harmony. Shift and right click clears Slot 2.",
                 ],
             },
         ],
@@ -940,11 +947,12 @@ TREES = [
                 "item": {"type": "checkmark"},
                 "icon": "vyx:crest_aegisvanguard",
                 "reward": "pneumaticcraft:ingot_iron_compressed*6 werewolves:wolf_berries*8",
-                "xp": 40,
+                "xp": 60,
                 "shape": "hexagon",
                 "desc": [
-                    "The Aegis Vanguard fuses Cybernetic Architect, Divine Champion, and Alpha Werewolf: pneumatic combat telemetry over Draconic-grade shields and feral lunar speed. Unlocking this Apex requires all three parent Tier-3 Gateway Milestones (your party shares Gateway credit).",
-                    "Always-on bonus (Slot 2): +4 armor, +3 armor toughness, +8% movement speed. Trait: Strength I at night or while below 60% health; take 8% less damage from bosses. Path Harmony: Slot 1 Engineer, Warrior, or Primordial grants +10% Elemental Resonance damage.",
+                    "Aegis Vanguard joins Cybernetic Architect, Divine Champion, and Alpha Werewolf. Pneumatic plate and Draconic modules anchor the front line, and night hunts give you Strength I. The three parent Tier 3 Gateway Milestones open this page.",
+                    "Slot 2 bonus: +4 armor, +3 armor toughness, +8% movement speed. Trait: Strength I at night or while below 60% health. Take 8% less damage from bosses. Only one Slot 2 buff can be attuned at a time.",
+                    "Path Harmony: attune Engineer, Warrior, or Primordial in Slot 1 for +10% Elemental Resonance damage while this Crest is attuned in Slot 2.",
                 ],
             },
             {
@@ -960,8 +968,8 @@ TREES = [
                 "xp": 185,
                 "shape": "square",
                 "desc": [
-                    "Pair a pressurized Pneumatic Chestplate linked to your Applied Pneumatics ME Pressure Interface with Draconium Cores for relentless frontline durability. Upgrade modules keep armor topped up while automated logistics recharge gear between waves.",
-                    "Combining high-pressure plating with -8% boss damage makes you an anchor in every Ascendant and Tier 4 arena.",
+                    "Wear a Pneumatic Chestplate and charge it at a Charging Station. Fit armor upgrades as you craft them.",
+                    "An ME Pressure Interface block ties your PneumaticCraft air system to the ME network. Draconium Cores craft Draconic Evolution modules. This Crest cuts boss damage taken by 8%.",
                 ],
             },
             {
@@ -977,8 +985,8 @@ TREES = [
                 "xp": 190,
                 "shape": "square",
                 "desc": [
-                    "Combine DivineRPG Arlemite with harvested Dark and White Werewolf Pelts so your Wear Armor skill stays active in feral form without sacrificing speed. Blood Moon waves drop bonus pelts and fangs to accelerate both armor lines.",
-                    "Under the night sky—or whenever health dips below 60%—your Crest locks in Strength I for aggressive counter-rushes.",
+                    "Stock Dark and White Pelts for Werewolves armor and upgrades. Arlemite smelts into DivineRPG plate stock for the same kit.",
+                    "At night, or while below 60% health, this Crest grants Strength I. Plan werewolf hunts after dark when that bonus is on.",
                 ],
             },
             {
@@ -990,12 +998,12 @@ TREES = [
                 "deps": ["av_intro"],
                 "item": "pneumaticcraft:printed_circuit_board*2 ae2:wireless_receiver enderio:dark_steel_ingot*4",
                 "icon": "pneumaticcraft:printed_circuit_board",
-                "reward": "ae2:engineering_processor*4 pneumaticcraft:speed_upgrade*2",
+                "reward": "ae2:logic_processor*4 pneumaticcraft:speed_upgrade*2",
                 "xp": 185,
                 "shape": "square",
                 "desc": [
-                    "Assemble Printed Circuit Boards, an AE2 Wireless Receiver, and Ender IO Dark Steel so your pack pulls healing, food, and ammo straight from home storage while sprinting across night hunts.",
-                    "Stack speed upgrades onto your Crest's +8% movement speed to close distances before ranged bosses can reposition.",
+                    "Link an ME Wireless Receiver to extend your home ME subnet to a night camp. Printed Circuit Boards are PneumaticCraft upgrade stock. Check EMI.",
+                    "Dark Steel Ingots craft Ender IO gear and conduits for the camp build. Stack speed upgrades with the 8% movement bonus from this Crest to close on ranged bosses.",
                 ],
             },
             {
@@ -1007,12 +1015,12 @@ TREES = [
                 "deps": ["av_bridge_a", "av_bridge_b", "av_bridge_c"],
                 "item": "legendary_monsters:withered_bone",
                 "icon": "legendary_monsters:withered_bone",
-                "reward": "draconicevolution:wyvern_core werewolves:white_pelt*2 minecraft:experience_bottle*20",
+                "reward": "draconicevolution:draconium_ingot*4 werewolves:white_pelt*2 minecraft:experience_bottle*20",
                 "xp": 295,
                 "shape": "diamond",
                 "desc": [
-                    "Craft an Eye of Soul to track down the Nether's Soul Fortress Remains and outlast the Withered Abomination (Optional Hunt, Tier 3). Use milk or cleansing charms, pressure-assisted armor, and your below-60% Strength I surge to weather its wither sweeps.",
-                    "Hold the guaranteed Withered Bone drop—a brutal vanguard trophy that also pairs with Withered Horns for wither-forged weapons.",
+                    "Craft an Eye of Soul and follow it to the Soul Fortress Remains in the Nether. Kill the Withered Abomination there.",
+                    "Hold the Withered Bone it drops. A Withered Bone plus a Withered Horn and a gold storage block crafts a Withered Scythe. Check EMI.",
                 ],
             },
             {
@@ -1029,8 +1037,8 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.35,
                 "desc": [
-                    "Combine a Printed Circuit Board, Engineering Processor, Rupee Ingot, Wyvern Core, Dark Pelt, and a Tier 3 Catalyst in any crafting grid to forge the Crest of the Aegis Vanguard.",
-                    "Right-click the Crest to attune it into Slot 2 for +4 armor, +3 armor toughness, +8% movement speed, Strength I at night or below 60% HP, and -8% boss damage. Shift+Right-Click clears a slot anytime.",
+                    "Craft the Crest of the Aegis Vanguard in any crafting grid from a Printed Circuit Board, an Engineering Processor, a Rupee Ingot, a Wyvern Core, a Dark Pelt, and a Tier 3 Catalyst. Check EMI for the shapeless recipe.",
+                    "Right-click the Crest to attune it in Slot 2 for +4 armor, +3 armor toughness, and +8% movement speed. You get Strength I at night or below 60% health, and take 8% less damage from bosses. Engineer, Warrior, or Primordial in Slot 1 gives Path Harmony. Shift and right click clears Slot 2.",
                 ],
             },
         ],

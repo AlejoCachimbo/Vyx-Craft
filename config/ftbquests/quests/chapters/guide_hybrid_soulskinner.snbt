@@ -82,7 +82,7 @@
 			size: 1.35d
 			tasks: [ { type: "checkmark", id: "6BA8A0FC1C429B4E" } ]
 			rewards: [
-				{ type: "xp", xp: 40, id: "66E81B181117A31B" }
+				{ type: "xp", xp: 60, id: "66E81B181117A31B" }
 				{
 					type: "item"
 					item: { id: "malum:wicked_spirit", count: 1 }
@@ -120,7 +120,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 145, id: "315BE5F1FC8A4B1A" }
+				{ type: "xp", xp: 170, id: "315BE5F1FC8A4B1A" }
 				{
 					type: "item"
 					item: { id: "malum:soul_stained_steel_ingot", count: 1 }
@@ -158,7 +158,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 150, id: "742CEC3081C8AE5D" }
+				{ type: "xp", xp: 180, id: "742CEC3081C8AE5D" }
 				{
 					type: "item"
 					item: { id: "waystones:bound_scroll", count: 1 }
@@ -221,9 +221,9 @@
 			size: 1.0d
 			tasks: [
 				{
-					type: "item"
-					item: { id: "darkdoppelganger:shadow_orb", count: 1 }
-					count: 1
+					type: "kill"
+					entity: "darkdoppelganger:dark_doppelganger"
+					value: 1
 					id: "21AD2BA05B56C0DC"
 				}
 			]

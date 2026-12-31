@@ -10,6 +10,7 @@ Run with:
 import io
 import json
 import random
+import zlib
 import sys
 import zipfile
 from pathlib import Path
@@ -115,6 +116,8 @@ BOSS_DEFINITIONS = [
     ("warped_fungussus",          "entity.legendary_monsters.warped_fungussus", "translation", "legendary_monsters",    "void",      "blue",   "Warped Fungussus"),
     ("mutant_enderman",           "entity.mutantmonsters.mutant_enderman",      "translation", "mutantmonsters",        "void",      "purple", "Mutant Enderman"),
     ("wildfire",                  "entity.friendsandfoes.wildfire",             "translation", "friendsandfoes",        "magma",     "fire",   "Wildfire"),
+    ("karkinos",                  "entity.hybrid_aquatic.karkinos",             "translation", "hybrid_aquatic",        "ocean",     "blue",   "Karkinos"),
+    ("shell_beast",               "entity.hybrid_aquatic.shell_beast",          "translation", "hybrid_aquatic",        "eldritch",  "red",    "Shell Beast"),
     ("iaf_hydra",                 "entity.iceandfire.hydra",                    "translation", "iceandfire",            "thorn",     "green",  "Hydra"),
     ("amethyst_crab",             "entity.cataclysm.amethyst_crab",             "translation", "cataclysm",             "void",      "purple", "Amethyst Crab"),
     ("kobolediator",              "entity.cataclysm.kobolediator",              "translation", "cataclysm",             "sand",      "yellow", "Kobolediator"),
@@ -419,7 +422,7 @@ def draw_rails(px, pal, style):
 def apply_phase2_damage_and_ignition(img, pal, seed_str):
     """Apply crisp 1x pixel-art battle damage and blazing energy wisps."""
     px = img.load()
-    rng = random.Random(hash(seed_str) & 0xFFFFFFFF)
+    rng = random.Random(zlib.crc32(seed_str.encode()))
 
     crack_xs = [38, 54, 71, 86, 138, 154, 170, 186]
     for cx in crack_xs:
@@ -851,6 +854,10 @@ def main():
         return
 
     # 3. Write lang file (ONLY bossbar.vyx.* keys)
+    # The same file holds other pack names (Silent Gear materials), so keep every key that is not ours.
+    if LANG_OUT_PATH.exists():
+        kept = json.loads(LANG_OUT_PATH.read_text(encoding="utf-8"))
+        lang_data = {k: v for k, v in kept.items() if not k.startswith("bossbar.vyx.")} | lang_data
     with open(LANG_OUT_PATH, "w", encoding="utf-8") as f:
         json.dump(lang_data, f, indent=2)
         f.write("\n")

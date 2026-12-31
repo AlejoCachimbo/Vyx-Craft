@@ -185,7 +185,7 @@
 				{
 					type: "item"
 					item: { id: "create_connected:item_silo", count: 1 }
-					count: 4
+					count: 2
 					id: "1424AA65C7BFC86B"
 				}
 				{
@@ -223,7 +223,7 @@
 				{
 					type: "item"
 					item: { id: "create_connected:empty_fan_catalyst", count: 1 }
-					count: 2
+					count: 1
 					id: "4BB46FD79A7079F9"
 				}
 				{

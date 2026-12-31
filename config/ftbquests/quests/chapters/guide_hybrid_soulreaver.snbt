@@ -82,7 +82,7 @@
 			size: 1.35d
 			tasks: [ { type: "checkmark", id: "36CB3EC8D11ED9F6" } ]
 			rewards: [
-				{ type: "xp", xp: 40, id: "27C9935609BCFA4E" }
+				{ type: "xp", xp: 60, id: "27C9935609BCFA4E" }
 				{
 					type: "item"
 					item: { id: "malum:spirit_jar", count: 1 }
@@ -126,7 +126,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 145, id: "2616AA4FD09F2B81" }
+				{ type: "xp", xp: 170, id: "2616AA4FD09F2B81" }
 				{
 					type: "item"
 					item: { id: "malum:hex_ash", count: 1 }
@@ -170,7 +170,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 155, id: "2BCEFC7560FFF7D4" }
+				{ type: "xp", xp: 180, id: "2BCEFC7560FFF7D4" }
 				{
 					type: "item"
 					item: { id: "neovitae:tabula_robur", count: 1 }
@@ -214,7 +214,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 155, id: "1627D114F954EAAE" }
+				{ type: "xp", xp: 190, id: "1627D114F954EAAE" }
 				{
 					type: "item"
 					item: { id: "malum:refined_soulstone", count: 1 }
@@ -232,21 +232,21 @@
 		}
 		{
 			id: "7D7B64B7F42F4174"
-			icon: { id: "darkdoppelganger:shadow_orb" }
+			icon: { id: "neovitae:frozen_marrow_shard" }
 			x: 5.0d
 			y: 0.0d
 			shape: "diamond"
 			size: 1.0d
 			tasks: [
 				{
-					type: "item"
-					item: { id: "darkdoppelganger:shadow_orb", count: 1 }
-					count: 1
+					type: "kill"
+					entity: "neovitae:daemonium_doloris"
+					value: 1
 					id: "3106721783CD9F5A"
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 270, id: "2DD581EC123A4397" }
+				{ type: "xp", xp: 300, id: "2DD581EC123A4397" }
 				{
 					type: "item"
 					item: { id: "malum:void_salts", count: 1 }

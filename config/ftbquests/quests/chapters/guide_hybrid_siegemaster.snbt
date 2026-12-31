@@ -82,7 +82,7 @@
 			size: 1.35d
 			tasks: [ { type: "checkmark", id: "39276C9F118CD676" } ]
 			rewards: [
-				{ type: "xp", xp: 40, id: "72FF5357778B8C1B" }
+				{ type: "xp", xp: 60, id: "72FF5357778B8C1B" }
 				{
 					type: "item"
 					item: { id: "create:redstone_link", count: 1 }
@@ -239,9 +239,9 @@
 			size: 1.0d
 			tasks: [
 				{
-					type: "item"
-					item: { id: "cataclysm:ancient_metal_ingot", count: 1 }
-					count: 1
+					type: "kill"
+					entity: "cataclysm:ancient_remnant"
+					value: 1
 					id: "5DED7B0CAD28B69A"
 				}
 			]

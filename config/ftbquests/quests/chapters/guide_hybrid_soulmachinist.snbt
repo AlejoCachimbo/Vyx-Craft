@@ -202,14 +202,14 @@
 				}
 				{
 					type: "item"
-					item: { id: "evilcraft:dark_tank", count: 1 }
-					count: 1
+					item: { id: "malum:arcane_spirit", count: 1 }
+					count: 4
 					id: "1B66C09C5222004D"
 				}
 				{
 					type: "item"
-					item: { id: "malum:arcane_spirit", count: 1 }
-					count: 4
+					item: { id: "malum:wicked_spirit", count: 1 }
+					count: 2
 					id: "55A447A406B26CA5"
 				}
 			]

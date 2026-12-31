@@ -68,6 +68,14 @@ spartan_weaponry_unofficial l2weaponry l2complements l2hostility simplyswords si
 better_crossbows bettertridents musketmod jewelry immersive_armors reliquified_irons_spells_and_spellbooks
 reliquified_ars_nouveau endrem
 explorerscompass naturescompass goetydelight
+twilightdelight arsdelight aethersdelight undergardendelight eternal_starlight_delight
+vampiresdelight farmers_spell structurize aeroclaims bellsandwhistles cccbridge
+create_aquatic_ambitions create_dragons_plus create_hypertube create_jetpack
+create_mechanical_extruder create_pattern_schematics create_power_loader
+create_simulated_additions create_tweaked_controllers createcasing createdeco
+creategoggles deployer dndecor eccentrictome escalated interiors mechanicals
+mekanism_turrets mekanismadditions mowzies_cataclysm reliquified_artifacts
+simulatedcoasters tmted trading_floor
 """.split())
 
 # (file name, title, one line shown in the resource pack screen, ribbon color)

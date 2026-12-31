@@ -12,9 +12,9 @@ var VyxContractFakePlayer = null
 var VyxContractFTBTeams = null
 var VyxContractLHMiscs = null
 
-try { VyxContractFakePlayer = Java.loadClass('net.neoforged.neoforge.common.util.FakePlayer') } catch (e) {}
-try { VyxContractFTBTeams = Java.loadClass('dev.ftb.mods.ftbteams.api.FTBTeamsAPI') } catch (e) {}
-try { VyxContractLHMiscs = Java.loadClass('dev.xkmc.l2hostility.init.registrate.LHMiscs') } catch (e) {}
+try { VyxContractFakePlayer = Java.loadClass('net.neoforged.neoforge.common.util.FakePlayer') } catch (e) { console.error('[Vyx WaystoneContracts] FakePlayer unavailable: ' + e) }
+try { VyxContractFTBTeams = Java.loadClass('dev.ftb.mods.ftbteams.api.FTBTeamsAPI') } catch (e) { console.error('[Vyx WaystoneContracts] FTBTeamsAPI unavailable: ' + e) }
+try { VyxContractLHMiscs = Java.loadClass('dev.xkmc.l2hostility.init.registrate.LHMiscs') } catch (e) { console.error('[Vyx WaystoneContracts] L2Hostility unavailable: ' + e) }
 
 var VYX_CONTRACT_WAYSTONE_TAG_RL = VyxContractRL.parse('waystones:waystones')
 var VYX_CONTRACT_ORE_TAG_RL = VyxContractRL.parse('c:ores')
@@ -23,10 +23,12 @@ var VYX_CONTRACT_DURATION_TICKS = 14400  // 12 minutes
 var VYX_CONTRACT_COOLDOWN_TICKS = 14400  // 12 minutes after contract ends
 var VYX_CONTRACT_MAX_PLACED_ORES = 2048
 var VYX_CONTRACT_MAX_RECENT_DEATHS = 256
-var VYX_CONTRACT_MAX_PENDING_QUEUE = 16
+var VYX_CONTRACT_MAX_PENDING_QUEUE = 64
 
 var VYX_CONTRACT_SP_ACTIVE = 'vyx_contracts_active'
 var VYX_CONTRACT_SP_COOLDOWNS = 'vyx_contracts_cd'
+var VYX_CONTRACT_SP_PLAYER_COOLDOWNS = 'vyx_contracts_player_cd'
+var VYX_CONTRACT_SP_PLACED = 'vyx_contracts_placed_ores'
 var VYX_CONTRACT_SP_PENDING_PREFIX = 'vyx_contract_pending_'
 
 // Fallback Waystone block IDs matching data/waystones/tags/block/waystones.json
@@ -168,6 +170,7 @@ var vyxContractReady = false
 var vyxContractErrOnce = {}
 var vyxContractActiveByTeam = new Map() // teamKey -> contract object
 var vyxContractCooldowns = new Map()    // teamKey -> readyAtTick
+var vyxContractPlayerCooldowns = new Map() // starter uuid -> readyAtTick (blocks team-hop cooldown bypass)
 var vyxContractPlacedOres = new Map()   // recently player-placed ores, so re-placing one never counts
 var vyxContractRecentDeaths = new Map() // mobUuid -> tick
 var vyxContractTickCounter = 0
@@ -199,7 +202,9 @@ function vyxContractIsFake(player) {
   try {
     if (VyxContractFakePlayer && player instanceof VyxContractFakePlayer) return true
     if (typeof player.isFakePlayer === 'function' && player.isFakePlayer()) return true
-  } catch (e) {}
+  } catch (e) {
+    vyxContractErr('isFake', e)
+  }
   return false
 }
 
@@ -208,7 +213,9 @@ function vyxContractPlayerName(player) {
   try {
     if (player.username) return String(player.username)
     if (typeof player.getName === 'function') return String(player.getName().getString())
-  } catch (e) {}
+  } catch (e) {
+    vyxContractErr('playerName', e)
+  }
   return 'Someone'
 }
 
@@ -335,7 +342,7 @@ function vyxContractFindOnlinePlayer(server, uuidStr) {
 function vyxContractBroadcastTeam(server, teamKey, component) {
   var members = vyxContractOnlineTeamMembers(server, teamKey)
   for (var i = 0; i < members.length; i++) {
-    try { members[i].tell(component) } catch (e) {}
+    try { members[i].tell(component) } catch (e) { vyxContractErr('broadcastTeam', e) }
   }
 }
 
@@ -430,8 +437,29 @@ function vyxContractSaveState(server) {
       }
     })
     sp.putString(VYX_CONTRACT_SP_COOLDOWNS, JSON.stringify(cdObj))
+
+    var pcdObj = {}
+    vyxContractPlayerCooldowns.forEach(function (pReadyAt, pKey) {
+      if (pReadyAt > now && (pReadyAt - now) <= VYX_CONTRACT_COOLDOWN_TICKS) {
+        pcdObj[pKey] = pReadyAt
+      }
+    })
+    sp.putString(VYX_CONTRACT_SP_PLAYER_COOLDOWNS, JSON.stringify(pcdObj))
   } catch (e) {
     vyxContractErr('saveState', e)
+  }
+}
+
+// Player-placed ores must survive restarts: otherwise quit-and-rejoin would let
+// pre-placed Silk Touch ores count toward a later ore contract.
+function vyxContractSavePlacedOres(server) {
+  if (!server || !server.persistentData) return
+  try {
+    var placedArr = []
+    vyxContractPlacedOres.forEach(function (placedVal, placedKey) { placedArr.push(placedKey) })
+    server.persistentData.putString(VYX_CONTRACT_SP_PLACED, JSON.stringify(placedArr))
+  } catch (e) {
+    vyxContractErr('savePlacedOres', e)
   }
 }
 
@@ -449,7 +477,8 @@ function vyxContractQueuePending(server, uuidStr, items, message) {
       }
     }
     if (list.length >= VYX_CONTRACT_MAX_PENDING_QUEUE) {
-      list.shift()
+      // Keep every package: dropping the oldest would silently delete a reward.
+      vyxContractErr('pendingQueueCap', 'pending queue full for ' + uuidStr + ' (' + list.length + ' packages); keeping all packages')
     }
     list.push({ items: items, message: message })
     sp.putString(key, JSON.stringify(list))
@@ -461,14 +490,20 @@ function vyxContractQueuePending(server, uuidStr, items, message) {
 function vyxContractGiveItemsToPlayer(player, items, message) {
   if (!player || !player.isAlive()) return false
   try {
-    for (var i = 0; i < items.length; i++) {
-      var entry = items[i]
-      if (!entry || !entry.id || !entry.count) continue
-      var stack = Item.of(entry.id, entry.count)
-      if (!stack.isEmpty()) {
-        if (!player.inventory.add(stack) && player.block) {
-          player.block.popItem(stack)
+    for (var giveIdx = 0; giveIdx < items.length; giveIdx++) {
+      var giveEntry = items[giveIdx]
+      if (!giveEntry || !giveEntry.id || !giveEntry.count) continue
+      try {
+        var giveStack = Item.of(giveEntry.id, giveEntry.count)
+        if (!giveStack.isEmpty()) {
+          // inventory.add shrinks the stack by what fit; drop any remainder at the feet.
+          player.inventory.add(giveStack)
+          if (!giveStack.isEmpty() && player.block) {
+            player.block.popItem(giveStack)
+          }
         }
+      } catch (giveErr) {
+        vyxContractErr('giveItem_' + giveEntry.id, giveErr)
       }
     }
     if (message) {
@@ -506,10 +541,14 @@ function vyxContractPayPending(player) {
     if (!raw) return
     var list = JSON.parse(raw)
     if (!Array.isArray(list)) return
-    for (var i = 0; i < list.length; i++) {
-      var pkg = list[i]
-      if (pkg && Array.isArray(pkg.items)) {
-        vyxContractGiveItemsToPlayer(player, pkg.items, pkg.message || 'Received pending contract reward.')
+    for (var payIdx = 0; payIdx < list.length; payIdx++) {
+      try {
+        var payPkg = list[payIdx]
+        if (payPkg && Array.isArray(payPkg.items)) {
+          vyxContractGiveItemsToPlayer(player, payPkg.items, payPkg.message || 'Received pending contract reward.')
+        }
+      } catch (payErr) {
+        vyxContractErr('payPendingPkg', payErr)
       }
     }
   } catch (e) {
@@ -539,6 +578,35 @@ function vyxContractLoadState(server) {
       }
     }
 
+    vyxContractPlayerCooldowns.clear()
+    if (sp.contains(VYX_CONTRACT_SP_PLAYER_COOLDOWNS)) {
+      var pcdRaw = String(sp.getString(VYX_CONTRACT_SP_PLAYER_COOLDOWNS) || '')
+      if (pcdRaw) {
+        var pcdObj = JSON.parse(pcdRaw)
+        var pcdKeys = Object.keys(pcdObj || {})
+        for (var pc = 0; pc < pcdKeys.length; pc++) {
+          var pck = pcdKeys[pc]
+          var pReadyAt = Number(pcdObj[pck] || 0)
+          if (pReadyAt > now && (pReadyAt - now) <= VYX_CONTRACT_COOLDOWN_TICKS) {
+            vyxContractPlayerCooldowns.set(pck, pReadyAt)
+          }
+        }
+      }
+    }
+
+    vyxContractPlacedOres.clear()
+    if (sp.contains(VYX_CONTRACT_SP_PLACED)) {
+      var placedRaw = String(sp.getString(VYX_CONTRACT_SP_PLACED) || '')
+      if (placedRaw) {
+        var placedArr = JSON.parse(placedRaw)
+        if (Array.isArray(placedArr)) {
+          for (var plIdx = 0; plIdx < placedArr.length && vyxContractPlacedOres.size < VYX_CONTRACT_MAX_PLACED_ORES; plIdx++) {
+            vyxContractPlacedOres.set(String(placedArr[plIdx]), true)
+          }
+        }
+      }
+    }
+
     vyxContractActiveByTeam.clear()
 
     if (sp.contains(VYX_CONTRACT_SP_ACTIVE)) {
@@ -551,7 +619,16 @@ function vyxContractLoadState(server) {
           var rec = actObj[k]
           if (!rec || !rec.teamKey) continue
           // Contracts run on game time, so one carries on where it was after a restart or /reload.
-          if (now < Number(rec.expiresAt || 0)) vyxContractActiveByTeam.set(k, rec)
+          if (now < Number(rec.expiresAt || 0)) {
+            vyxContractActiveByTeam.set(k, rec)
+          } else {
+            // Expired while the server was down: the normal cooldown still applies from expiry time.
+            var expiredReadyAt = Number(rec.expiresAt || 0) + VYX_CONTRACT_COOLDOWN_TICKS
+            if (expiredReadyAt > now) {
+              vyxContractCooldowns.set(k, expiredReadyAt)
+              if (rec.starterUuid) vyxContractPlayerCooldowns.set(String(rec.starterUuid), expiredReadyAt)
+            }
+          }
         }
       }
     }
@@ -618,9 +695,37 @@ function vyxContractReadCooldownRemaining(teamKey, now) {
   return readyAt - now
 }
 
+// The starter keeps a personal cooldown even after leaving the team, so
+// leaving and rejoining a team cannot skip the wait between contracts.
+function vyxContractSetPlayerCooldown(uuidStr, now) {
+  if (!uuidStr) return
+  if (vyxContractPlayerCooldowns.size > 256) {
+    vyxContractPlayerCooldowns.forEach(function (pReadyAt2, pKey2) {
+      if (now >= pReadyAt2) vyxContractPlayerCooldowns.delete(pKey2)
+    })
+  }
+  vyxContractPlayerCooldowns.set(String(uuidStr), now + VYX_CONTRACT_COOLDOWN_TICKS)
+}
+
+function vyxContractReadPlayerCooldownRemaining(uuidStr, now) {
+  if (!uuidStr) return 0
+  var pReadyAt3 = vyxContractPlayerCooldowns.get(String(uuidStr)) || 0
+  if (pReadyAt3 <= 0) return 0
+  if (pReadyAt3 - now > VYX_CONTRACT_COOLDOWN_TICKS) {
+    vyxContractPlayerCooldowns.delete(String(uuidStr))
+    return 0
+  }
+  if (now >= pReadyAt3) {
+    vyxContractPlayerCooldowns.delete(String(uuidStr))
+    return 0
+  }
+  return pReadyAt3 - now
+}
+
 function vyxContractComplete(server, contract, now) {
   vyxContractActiveByTeam.delete(contract.teamKey)
   vyxContractSetCooldown(contract.teamKey, now)
+  vyxContractSetPlayerCooldown(contract.starterUuid, now)
 
   var contributors = Object.keys(contract.contributors || {})
   if (contributors.length === 0 && contract.starterUuid) {
@@ -655,6 +760,7 @@ function vyxContractComplete(server, contract, now) {
 function vyxContractExpire(server, contract, now) {
   vyxContractActiveByTeam.delete(contract.teamKey)
   vyxContractSetCooldown(contract.teamKey, now)
+  vyxContractSetPlayerCooldown(contract.starterUuid, now)
 
   var desc = vyxContractObjectiveDesc(contract.type, contract.goal)
   vyxContractBroadcastTeam(
@@ -715,7 +821,9 @@ function vyxContractIsExcludedMob(entity) {
   try {
     if (typeof entity.isTame === 'function' && entity.isTame()) return true
     if (typeof entity.getOwnerUUID === 'function' && entity.getOwnerUUID() != null) return true
-  } catch (e) {}
+  } catch (e) {
+    vyxContractErr('tameCheck', e)
+  }
 
   // Exclude L2Hostility-summoned/minion mobs.
   if (VyxContractLHMiscs) {
@@ -745,23 +853,29 @@ function vyxContractIsHostileMob(entity) {
 function vyxContractIsEliteMob(entity, tier) {
   if (!vyxContractIsHostileMob(entity)) return false
 
+  // Bosses always count as elites, even when Hostility leaves them traitless.
+  try {
+    if (global.vyxGetBossDef && global.vyxGetBossDef(entity)) return true
+  } catch (bossErr) {
+    vyxContractErr('bossDefElite', bossErr)
+  }
+
   // Primary: L2Hostility MobTraitCap attachment via LHMiscs.MOB.type().getExisting(entity).
   if (VyxContractLHMiscs) {
     try {
       var opt = VyxContractLHMiscs.MOB.type().getExisting(entity)
       if (opt && opt.isPresent()) {
         var cap = opt.get()
-        if (cap && cap.traits && Number(cap.traits.size()) > 0) {
-          return true
-        }
+        // Hostility classified this mob: traits decide, no HP fallback.
+        return !!(cap && cap.traits && Number(cap.traits.size()) > 0)
       }
-      return false
+      // No attachment (Hostility never processed this mob): fall through to the HP check.
     } catch (e) {
       vyxContractErr('l2hTraitCheck', e)
     }
   }
 
-  // Fallback if L2Hostility attachment is unavailable: tier max-HP threshold.
+  // Fallback if L2Hostility attachment is absent: tier max-HP threshold.
   var threshold = VYX_CONTRACT_ELITE_HP_FALLBACK[tier] || 45
   return Number(entity.getMaxHealth()) >= threshold
 }
@@ -810,6 +924,22 @@ function vyxContractHandleRightClick(event) {
   var cdRem = vyxContractReadCooldownRemaining(teamKey, now)
   if (cdRem > 0) {
     vyxContractActionBar(player, 'Waystone Contract on cooldown (' + vyxContractFormatTime(cdRem) + ' remaining).', 0xFF5555)
+    return true
+  }
+
+  var pCdRem = vyxContractReadPlayerCooldownRemaining(String(player.uuid), now)
+  if (pCdRem > 0) {
+    vyxContractActionBar(player, 'You must wait ' + vyxContractFormatTime(pCdRem) + ' before starting another contract.', 0xFF5555)
+    return true
+  }
+
+  // Leaving the team must not allow a second contract while the first one still runs.
+  var ownRunning = null
+  vyxContractActiveByTeam.forEach(function (runContract) {
+    if (runContract.starterUuid === String(player.uuid) && now < runContract.expiresAt) ownRunning = runContract
+  })
+  if (ownRunning) {
+    vyxContractActionBar(player, 'The contract you started with your old team is still running (' + vyxContractFormatTime(ownRunning.expiresAt - now) + ' left).', 0xFF5555)
     return true
   }
 
@@ -941,6 +1071,7 @@ BlockEvents.placed(function (event) {
       if (!oldest.done) vyxContractPlacedOres.delete(oldest.value)
     }
     vyxContractPlacedOres.set(posKey, true)
+    vyxContractSavePlacedOres(level.server)
   } catch (e) {
     vyxContractErr('blockPlaced', e)
   }
@@ -954,6 +1085,7 @@ BlockEvents.broken(function (event) {
 
     var posKey = String(player.level.dimension) + '|' + Number(block.x) + ',' + Number(block.y) + ',' + Number(block.z)
     var wasPlayerPlaced = vyxContractPlacedOres.delete(posKey)
+    if (wasPlayerPlaced) vyxContractSavePlacedOres(player.server)
 
     if (vyxContractActiveByTeam.size === 0) return
     if (wasPlayerPlaced) return

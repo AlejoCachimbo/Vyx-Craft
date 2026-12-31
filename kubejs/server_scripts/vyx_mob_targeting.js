@@ -77,7 +77,7 @@ EntityEvents.afterHurt(function (event) {
     var now = vyxGameTime(level)
     var pdata = entity.getPersistentData()
     var lastSwitch = pdata.getLong('vyx_retarget_tick')
-    var currentInvalid = !vyxIsValidPlayerTarget(current) || current.level !== level
+    var currentInvalid = !vyxIsValidPlayerTarget(current) || String(current.level.dimension) !== String(level.dimension)
     var currentDistSq = currentInvalid ? 1e12 : entity.distanceToSqr(current)
     var maxChase = isBoss ? 56.0 : 38.0
 
@@ -86,12 +86,12 @@ EntityEvents.afterHurt(function (event) {
       return
     }
 
-    // Switch if attacker is closer, in melee range (<=10 blocks), or cooldown (2s) passed
+    // Switch to a closer attacker. A ranged attacker takes over only when the current target keeps out of
+    // reach (over 10 blocks): otherwise archers and mages would pull every mob off the tank in front of it.
     if (
       currentInvalid ||
       attackerDistSq < currentDistSq ||
-      attackerDistSq <= 100.0 ||
-      (now - lastSwitch) >= 40
+      (currentDistSq > 100.0 && (now - lastSwitch) >= 40)
     ) {
       entity.setTarget(attacker)
       pdata.putLong('vyx_retarget_tick', now)
@@ -137,7 +137,7 @@ LevelEvents.tick(function (event) {
       var retargetMaxSq = retargetMax * retargetMax
       var proximityAdvantage = isBoss ? 6.0 : 4.5
 
-      var targetInvalid = !vyxIsValidPlayerTarget(target) || target.level !== level
+      var targetInvalid = !vyxIsValidPlayerTarget(target) || String(target.level.dimension) !== String(level.dimension)
       var currentDistSq = targetInvalid ? 1e12 : entity.distanceToSqr(target)
 
       // Find the closest other valid player with line of sight

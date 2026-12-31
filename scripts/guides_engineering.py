@@ -45,7 +45,7 @@ GUIDES = [
             (
                 "Large Grid Crafting",
                 "create:mechanical_crafter",
-                "Polish Rose Quartz with Sand Paper, place it over an iron plate for an Electron Tube, and combine that tube with a Brass Casing and a crafting table for three Mechanical Crafters. This pack also offers a three-tube recipe from charged certus, a source gem, iron plate, and redstone.",
+                "Polish Rose Quartz with Sand Paper, place it over an iron plate for an Electron Tube, and combine that tube with a Brass Casing and a crafting table for three Mechanical Crafters. This pack also offers a recipe that turns charged certus, a source gem, an iron plate, and redstone into three Electron Tubes at once.",
                 "Arrange the crafter wall so every face arrow converges toward one exit pointing into a chest, and use the Wrench to adjust paths or merge rear inputs. Fill empty corner slots with Crafter Slot Covers, or pulse redstone to start partial recipes.",
             ),
             (

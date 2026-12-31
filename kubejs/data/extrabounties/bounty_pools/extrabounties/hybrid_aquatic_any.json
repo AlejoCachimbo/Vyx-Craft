@@ -1,0 +1,17 @@
+{
+  "requires": ["hybrid_aquatic"],
+  "content": {
+    "hybrid_aquatic_raw_fish_steak": {"type": "item", "content": "hybrid_aquatic:raw_fish_steak", "amount": {"min": 1, "max": 4}, "unitWorth": 1000},
+    "hybrid_aquatic_raw_fish_meat": {"type": "item", "content": "hybrid_aquatic:raw_fish_meat", "amount": {"min": 1, "max": 4}, "unitWorth": 1000},
+    "hybrid_aquatic_raw_crab": {"type": "item", "content": "hybrid_aquatic:raw_crab", "amount": {"min": 1, "max": 3}, "unitWorth": 1000},
+    "hybrid_aquatic_raw_crayfish": {"type": "item", "content": "hybrid_aquatic:raw_crayfish", "amount": {"min": 1, "max": 3}, "unitWorth": 1000},
+    "hybrid_aquatic_raw_shrimp": {"type": "item", "content": "hybrid_aquatic:raw_shrimp", "amount": {"min": 1, "max": 4}, "unitWorth": 1000},
+    "hybrid_aquatic_raw_lobster_tail": {"type": "item", "content": "hybrid_aquatic:raw_lobster_tail", "amount": {"min": 1, "max": 2}, "unitWorth": 1000},
+    "hybrid_aquatic_raw_tentacle": {"type": "item", "content": "hybrid_aquatic:raw_tentacle", "amount": {"min": 1, "max": 3}, "unitWorth": 1000},
+    "hybrid_aquatic_cooked_fish_steak": {"type": "item", "content": "hybrid_aquatic:cooked_fish_steak", "amount": {"min": 1, "max": 3}, "unitWorth": 1000},
+    "hybrid_aquatic_cooked_clam": {"type": "item", "content": "hybrid_aquatic:cooked_clam", "amount": {"min": 1, "max": 4}, "unitWorth": 1000},
+    "hybrid_aquatic_cooked_shrimp": {"type": "item", "content": "hybrid_aquatic:cooked_shrimp", "amount": {"min": 1, "max": 4}, "unitWorth": 1000},
+    "hybrid_aquatic_cooked_lobster_tail": {"type": "item", "content": "hybrid_aquatic:cooked_lobster_tail", "amount": {"min": 1, "max": 2}, "unitWorth": 1000},
+    "hybrid_aquatic_black_pearl": {"type": "item", "content": "hybrid_aquatic:black_pearl", "amount": {"min": 1, "max": 1}, "unitWorth": 4000, "rarity": "EPIC", "weightMult": 0.25}
+  }
+}

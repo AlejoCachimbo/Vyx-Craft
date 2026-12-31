@@ -82,7 +82,7 @@
 			size: 1.35d
 			tasks: [ { type: "checkmark", id: "345C480FDEB6C0E9" } ]
 			rewards: [
-				{ type: "xp", xp: 55, id: "67A8AC3B94D607E4" }
+				{ type: "xp", xp: 60, id: "67A8AC3B94D607E4" }
 				{
 					type: "item"
 					item: { id: "ae2:fluix_crystal", count: 1 }
@@ -152,8 +152,8 @@
 			tasks: [
 				{
 					type: "item"
-					item: { id: "forbidden_arcanus:mundabitur_dust", count: 1 }
-					count: 1
+					item: { id: "thaumaturge:salis_mundus", count: 1 }
+					count: 4
 					id: "5F8B1E9AAEEF92EA"
 				}
 				{
@@ -246,7 +246,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 265, id: "4FAAAEA0390FA9D4" }
+				{ type: "xp", xp: 305, id: "4FAAAEA0390FA9D4" }
 				{
 					type: "item"
 					item: { id: "minecraft:experience_bottle", count: 1 }

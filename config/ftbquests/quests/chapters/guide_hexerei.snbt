@@ -116,6 +116,15 @@
 			size: 1.3d
 			hide_dependency_lines: true
 		}
+		{
+			id: "1D7648A644B3CF49"
+			linked_quest: "1994D2162821315A"
+			x: 12.0d
+			y: 10.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
 	]
 	quests: [
 		{
@@ -303,8 +312,8 @@
 				}
 				{
 					type: "item"
-					item: { id: "hexerei:moon_dust", count: 1 }
-					count: 4
+					item: { id: "hexerei:selenite_shard", count: 1 }
+					count: 2
 					id: "2A0FD4332D8C0D89"
 				}
 			]
@@ -455,9 +464,15 @@
 				{ type: "xp", xp: 65, id: "19AE37670DCBBA28" }
 				{
 					type: "item"
-					item: { id: "hexerei:herb_jar", count: 1 }
-					count: 2
+					item: { id: "hexerei:dried_sage", count: 1 }
+					count: 4
 					id: "24CE9F9A64FCF677"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:glass", count: 1 }
+					count: 4
+					id: "6560016EF10ECEF6"
 				}
 			]
 			dependencies: [ "5111B11E1736B911", "34FF0FDD28B08DA6" ]
@@ -545,7 +560,7 @@
 				{ type: "xp", xp: 80, id: "186CEDEDB64C2118" }
 				{
 					type: "item"
-					item: { id: "hexerei:selenite_shard", count: 1 }
+					item: { id: "hexerei:candle", count: 1 }
 					count: 4
 					id: "1653C21BD07188E4"
 				}
@@ -673,9 +688,15 @@
 				{ type: "xp", xp: 75, id: "40A735F3A593EF68" }
 				{
 					type: "item"
-					item: { id: "hexerei:infused_fabric", count: 1 }
-					count: 4
+					item: { id: "minecraft:leather", count: 1 }
+					count: 8
 					id: "144E5470A0580B78"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:string", count: 1 }
+					count: 8
+					id: "7DD3EA3769D19237"
 				}
 			]
 			dependencies: [ "5111B11E1736B911" ]
@@ -1037,7 +1058,7 @@
 				{ type: "xp", xp: 75, id: "4C9ECA4F71C8865C" }
 				{
 					type: "item"
-					item: { id: "hexerei:seed_mixture", count: 1 }
+					item: { id: "hexerei:sage_seed", count: 1 }
 					count: 4
 					id: "198FC686048B0A1A"
 				}
@@ -1145,8 +1166,8 @@
 				}
 				{
 					type: "item"
-					item: { id: "hexerei:courier_package", count: 1 }
-					count: 2
+					item: { id: "minecraft:paper", count: 1 }
+					count: 8
 					id: "130C943C5CE6B244"
 				}
 			]

@@ -25,11 +25,11 @@ TREES = [
                 "deps": [],
                 "item": "createbigcannons:log_cannon_end createbigcannons:log_cannon_chamber createbigcannons:cannon_mount",
                 "icon": "createbigcannons:cannon_mount",
-                "reward": "createbigcannons:log_cannon_chamber*2 create:shaft*8",
+                "reward": "createbigcannons:log_cannon_chamber create:shaft*8",
                 "xp": 35,
                 "shape": "gear",
                 "desc": [
-                    "Craft a Log Cannon End and Log Cannon Chambers from Logs and Gunpowder, then craft a Cannon Mount from an Andesite Casing, Iron Sheets, Shafts, and Gunpowder.",
+                    "Craft a Log Cannon End from Logs, Gunpowder, and a Wooden Button, and Log Cannon Chambers from Logs and Gunpowder. Then craft a Cannon Mount from an Andesite Casing, Iron Sheets, Shafts, and Gunpowder.",
                     "Place the cannon blocks on top of the Cannon Mount, feed rotational power into its side shaft for pitch and bottom shaft for yaw, and pulse Redstone to assemble and fire. Open Create Production if you still need shafts, casings, or a Mechanical Press.",
                 ],
             },
@@ -59,7 +59,7 @@ TREES = [
                 "deps": ["cbc_carriage"],
                 "item": "createbigcannons:wrought_iron_cannon_end createbigcannons:wrought_iron_cannon_chamber",
                 "icon": "createbigcannons:wrought_iron_cannon_chamber",
-                "reward": "createbigcannons:wrought_iron_cannon_chamber*2 create:iron_sheet*8",
+                "reward": "createbigcannons:wrought_iron_cannon_chamber create:iron_sheet*8",
                 "xp": 75,
                 "shape": "square",
                 "desc": [
@@ -76,7 +76,7 @@ TREES = [
                 "deps": ["cbc_wrought_iron"],
                 "item": "createbigcannons:basin_foundry_lid createbigcannons:casting_sand*4",
                 "icon": "createbigcannons:basin_foundry_lid",
-                "reward": "createbigcannons:casting_sand*16 create:fluid_pipe*8",
+                "reward": "createbigcannons:casting_sand*4 create:fluid_pipe*8",
                 "xp": 100,
                 "shape": "hexagon",
                 "desc": [
@@ -148,7 +148,7 @@ TREES = [
                 "xp": 235,
                 "shape": "diamond",
                 "desc": [
-                    "Build a Cannon Builder to press concentric metal layers over one another into thick built-up chambers, and craft a Cannon Welder to fuse adjacent cannon blocks together.",
+                    "Build a Cannon Builder to press concentric metal layers over one another into thick built-up chambers, and craft a Cannon Welder, which requires a Ballistic Core keystone in Vyx-Craft, to fuse adjacent cannon blocks together.",
                     "Built-up multi-layer barrels are mandatory once you move into high-velocity Steel and Nethersteel artillery that fires heavy Nitropowder charges.",
                 ],
             },
@@ -216,7 +216,7 @@ TREES = [
                 "deps": ["cbc_loading"],
                 "item": "createbigcannons:powder_charge*4 createbigcannons:big_cartridge",
                 "icon": "createbigcannons:powder_charge",
-                "reward": "createbigcannons:powder_charge*8 createbigcannons:packed_gunpowder*4",
+                "reward": "createbigcannons:powder_charge*4 createbigcannons:packed_gunpowder*4",
                 "xp": 80,
                 "shape": "square",
                 "desc": [
@@ -233,11 +233,11 @@ TREES = [
                 "deps": ["cbc_propellants"],
                 "item": "createbigcannons:packed_guncotton*2 createbigcannons:nitropowder*4",
                 "icon": "createbigcannons:nitropowder",
-                "reward": "createbigcannons:nitropowder*12 createbigcannons:congealed_nitro*4",
+                "reward": "createbigcannons:nitropowder*4 createbigcannons:congealed_nitro*4",
                 "xp": 120,
                 "shape": "square",
                 "desc": [
-                    "Process Guncotton into Packed Guncotton and refine Nitropowder via Create mixing and pressing.",
+                    "Compact three Guncotton into Packed Guncotton, and mill Hardened Nitro into Nitropowder.",
                     "Packed Guncotton and Nitropowder unlock high-explosive shells, heavy artillery cartridges, and long-range Steel and Nethersteel salvos.",
                 ],
             },
@@ -250,7 +250,7 @@ TREES = [
                 "deps": ["cbc_propellants"],
                 "item": "createbigcannons:solid_shot createbigcannons:bag_of_grapeshot createbigcannons:drop_mortar_shell",
                 "icon": "createbigcannons:solid_shot",
-                "reward": "createbigcannons:solid_shot*4 createbigcannons:bag_of_grapeshot*4",
+                "reward": "createbigcannons:solid_shot createbigcannons:bag_of_grapeshot",
                 "xp": 115,
                 "shape": "circle",
                 "desc": [
@@ -267,7 +267,7 @@ TREES = [
                 "deps": ["cbc_shots", "cbc_nitropowder"],
                 "item": "createbigcannons:he_shell createbigcannons:shrapnel_shell createbigcannons:fluid_shell",
                 "icon": "createbigcannons:he_shell",
-                "reward": "createbigcannons:he_shell*4 createbigcannons:smoke_shell*2",
+                "reward": "createbigcannons:he_shell createbigcannons:smoke_shell*2",
                 "xp": 155,
                 "shape": "hexagon",
                 "desc": [
@@ -284,12 +284,12 @@ TREES = [
                 "deps": ["cbc_he_shrapnel"],
                 "item": "createbigcannons:ap_shell createbigcannons:block_armor_inspection_tool",
                 "icon": "createbigcannons:ap_shell",
-                "reward": "createbigcannons:ap_shell*4 createbigcannons:ap_shot*4",
+                "reward": "createbigcannons:ap_shell createbigcannons:ap_shot*4",
                 "xp": 190,
                 "shape": "square",
                 "desc": [
                     "Craft Armor Piercing (AP) Shells to penetrate heavy armor before detonating inside a target, and carry a Block Armor Inspection Tool.",
-                    "Right-click any block with the Inspection Tool to see its exact ballistic toughness and hardness when designing armored forts, airships, or tanks.",
+                    "Hover over any block with the Inspection Tool to see its Toughness and Hardness against projectile impacts when designing armored forts, airships, or tanks.",
                 ],
             },
             {
@@ -411,7 +411,7 @@ TREES = [
                 "xp": 330,
                 "shape": "octagon",
                 "desc": [
-                    "Craft Wrought Iron Medium Rocket Rails (Iron Ingots and Iron Bars) or cast and bore Steel Rocket Pods, then assemble HE, AP, or Flak rockets.",
+                    "Craft Wrought Iron Medium Rocket Rails (Iron Ingots and Iron Bars) or cast and bore Steel Rocket Pods, then assemble rockets in a crafting grid from an autocannon round, gunpowder, and paper. An HE round makes an HE Rocket, and more gunpowder burns longer.",
                     "Mount Rocket Pods on Create Aeronautics aircraft or tracked chassis to unleash rapid area-saturation barrages without heavy cannon recoil.",
                 ],
             },
@@ -428,7 +428,7 @@ TREES = [
                 "deps": ["cbc_wrought_iron"],
                 "item": "create_radar:radar_bearing create_radar:radar_receiver_block create_radar:radar_dish_block*4",
                 "icon": "create_radar:radar_dish_block",
-                "reward": "create_radar:radar_dish_block*8 create_radar:radar_plate_block*4",
+                "reward": "create_radar:radar_dish_block*4 create_radar:radar_plate_block*4",
                 "xp": 115,
                 "shape": "hexagon",
                 "desc": [
@@ -513,7 +513,7 @@ TREES = [
                 "deps": ["cbc_ew_sonar"],
                 "item": "create_radar:identification_transponder create_radar:sky_radar create_radar:plane_radar",
                 "icon": "create_radar:plane_radar",
-                "reward": "create_radar:identification_transponder*2 create:precision_mechanism",
+                "reward": "create_radar:identification_transponder create:precision_mechanism",
                 "xp": 280,
                 "shape": "hexagon",
                 "desc": [

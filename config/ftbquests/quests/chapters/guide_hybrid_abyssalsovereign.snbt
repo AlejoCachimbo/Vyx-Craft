@@ -82,7 +82,7 @@
 			size: 1.35d
 			tasks: [ { type: "checkmark", id: "15F3CA683FD351FD" } ]
 			rewards: [
-				{ type: "xp", xp: 40, id: "1442CC877522B68B" }
+				{ type: "xp", xp: 60, id: "1442CC877522B68B" }
 				{
 					type: "item"
 					item: { id: "aquamirae:fin", count: 1 }
@@ -126,11 +126,11 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 145, id: "277DE37A50A65702" }
+				{ type: "xp", xp: 170, id: "277DE37A50A65702" }
 				{
 					type: "item"
-					item: { id: "aquamirae:shell_horn", count: 1 }
-					count: 1
+					item: { id: "aquamirae:fin", count: 1 }
+					count: 4
 					id: "6B4C9BFC1A071DAB"
 				}
 				{
@@ -144,7 +144,7 @@
 		}
 		{
 			id: "2DFA4A29520CBA0C"
-			icon: { id: "aquamirae:tempest_trident" }
+			icon: { id: "aquamirae:shell_horn" }
 			x: 2.5d
 			y: 0.0d
 			shape: "square"
@@ -152,7 +152,7 @@
 			tasks: [
 				{
 					type: "item"
-					item: { id: "aquamirae:tempest_trident", count: 1 }
+					item: { id: "aquamirae:shell_horn", count: 1 }
 					count: 1
 					id: "221DD16E11576633"
 				}
@@ -173,8 +173,8 @@
 				{ type: "xp", xp: 160, id: "30E5A97CA03E93D6" }
 				{
 					type: "item"
-					item: { id: "minecraft:nautilus_shell", count: 1 }
-					count: 2
+					item: { id: "bettertridents:trident_fragment", count: 1 }
+					count: 1
 					id: "694FBE71A82DF4FF"
 				}
 				{
@@ -214,7 +214,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 155, id: "13FEC2B6C6B3F81F" }
+				{ type: "xp", xp: 190, id: "13FEC2B6C6B3F81F" }
 				{
 					type: "item"
 					item: { id: "goety:spirit_fabric", count: 1 }

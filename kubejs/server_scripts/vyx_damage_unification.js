@@ -40,7 +40,10 @@ function vyxClassifyMagicDamage(typeId, source) {
     if (typeId.indexOf('fire') >= 0) school = 'fire'
     else if (typeId.indexOf('ice') >= 0) school = 'frost'
     else if (typeId.indexOf('lightning') >= 0) school = 'lightning'
-    else if (typeId.indexOf('blood') >= 0 || typeId.indexOf('eldritch') >= 0) school = 'soul'
+    else if (typeId.indexOf('blood') >= 0) school = 'blood'
+    else if (typeId.indexOf('eldritch') >= 0) school = 'soul'
+    else if (typeId.indexOf('holy') >= 0) school = 'holy'
+    else if (typeId.indexOf('nature') >= 0 || typeId.indexOf('poison') >= 0) school = 'nature'
     return { system: 'irons', school: school }
   }
 
@@ -75,7 +78,11 @@ function vyxClassifyMagicDamage(typeId, source) {
       typeId === 'goety:ice_bouquet' ||
       typeId === 'goety:ice_spike' ||
       typeId === 'goety:direct_freeze' ||
-      typeId === 'goety:indirect_freeze'
+      typeId === 'goety:indirect_freeze' ||
+      typeId === 'goety:direct_drench' ||
+      typeId === 'goety:indirect_drench' ||
+      typeId === 'goety:drench' ||
+      typeId === 'goety:bubble_stream'
     ) {
       school = 'frost'
     } else if (
@@ -90,18 +97,22 @@ function vyxClassifyMagicDamage(typeId, source) {
       typeId === 'goety:indirect_soul' ||
       typeId === 'goety:soul_burn' ||
       typeId === 'goety:soul_leech' ||
-      typeId === 'goety:life_leech' ||
       typeId === 'goety:phobia' ||
       typeId === 'goety:doom' ||
-      typeId === 'goety:rot' ||
       typeId === 'goety:voided' ||
       typeId === 'goety:choke' ||
-      typeId === 'goety:venom' ||
-      typeId === 'goety:acid' ||
-      typeId === 'goety:swarm' ||
       typeId === 'goety:rage'
     ) {
       school = 'soul'
+    } else if (typeId === 'goety:life_leech') {
+      school = 'blood'
+    } else if (
+      typeId === 'goety:rot' ||
+      typeId === 'goety:venom' ||
+      typeId === 'goety:acid' ||
+      typeId === 'goety:swarm'
+    ) {
+      school = 'nature'
     }
     return { system: 'goety', school: school }
   }
@@ -116,7 +127,7 @@ function vyxClassifyMagicDamage(typeId, source) {
 
   if (typeId.indexOf('vampirism:') === 0) {
     if (typeId === 'vampirism:holy_water') {
-      return { system: 'vampirism', school: 'arcane' }
+      return { system: 'vampirism', school: 'holy' }
     }
     return null
   }
@@ -140,7 +151,7 @@ function vyxClassifyMagicDamage(typeId, source) {
     let school = 'arcane'
     if (typeId === 'thaumaturge:focus_fire') school = 'fire'
     else if (typeId === 'thaumaturge:focus_frost') school = 'frost'
-    else if (typeId === 'thaumaturge:eldritch_spell' || typeId === 'thaumaturge:taint') school = 'soul'
+    else if (typeId === 'thaumaturge:eldritch_spell' || typeId === 'thaumaturge:taint' || typeId === 'thaumaturge:tentacle') school = 'soul'
     return { system: 'thaumaturge', school: school }
   }
 
@@ -148,15 +159,78 @@ function vyxClassifyMagicDamage(typeId, source) {
     if (typeId === 'evilcraft:vengeance_beam' || typeId === 'evilcraft:distorted' || typeId === 'evilcraft:paling') {
       return { system: 'evilcraft', school: 'soul' }
     }
+    if (typeId === 'evilcraft:spiked') {
+      return { system: 'evilcraft', school: 'blood' }
+    }
     return null
   }
 
   if (typeId.indexOf('neovitae:') === 0) {
     if (typeId === 'neovitae:self_sacrifice') return null
-    if (typeId === 'neovitae:ritual' || typeId === 'neovitae:sacrifice') {
-      return { system: 'neovitae', school: 'soul' }
+    if (typeId === 'neovitae:ritual' || typeId === 'neovitae:sacrifice' || typeId === 'neovitae:spikes') {
+      return { system: 'neovitae', school: 'blood' }
     }
     return null
+  }
+
+  // Player-dealt types the hand list used to miss entirely (ids verified in the live damage_type registry).
+  // Mob-caused hits never reach the bridge: the pipeline only calls these hooks for player attackers.
+  if (typeId.indexOf('spell_power:') === 0) {
+    let spSchool = 'arcane'
+    if (typeId === 'spell_power:fire') spSchool = 'fire'
+    else if (typeId === 'spell_power:frost') spSchool = 'frost'
+    else if (typeId === 'spell_power:lightning') spSchool = 'lightning'
+    else if (typeId === 'spell_power:soul') spSchool = 'soul'
+    else if (typeId === 'spell_power:healing') spSchool = 'holy'
+    return { system: 'spell_power', school: spSchool }
+  }
+
+  if (typeId.indexOf('apothic_attributes:') === 0) {
+    if (typeId === 'apothic_attributes:fire_damage' || typeId === 'apothic_attributes:detonation') {
+      return { system: 'apotheosis', school: 'fire' }
+    }
+    if (typeId === 'apothic_attributes:cold_damage') {
+      return { system: 'apotheosis', school: 'frost' }
+    }
+    if (typeId === 'apothic_attributes:bleeding') {
+      return { system: 'apotheosis', school: 'blood' }
+    }
+    return null
+  }
+
+  if (typeId === 'apotheosis:psychic') return { system: 'apotheosis', school: 'arcane' }
+  if (typeId === 'apothic_enchanting:corrupted') return { system: 'apotheosis', school: 'soul' }
+
+  if (typeId.indexOf('iceandfire:') === 0) {
+    if (typeId === 'iceandfire:dragon_fire') return { system: 'iceandfire', school: 'fire' }
+    if (typeId === 'iceandfire:dragon_ice') return { system: 'iceandfire', school: 'frost' }
+    if (typeId === 'iceandfire:dragon_lightning') return { system: 'iceandfire', school: 'lightning' }
+    return null
+  }
+
+  if (typeId.indexOf('cataclysm:') === 0) {
+    if (typeId === 'cataclysm:flame_strike') return { system: 'cataclysm', school: 'fire' }
+    if (typeId === 'cataclysm:lightning' || typeId === 'cataclysm:storm_bringer') {
+      return { system: 'cataclysm', school: 'lightning' }
+    }
+    if (
+      typeId === 'cataclysm:abyssal_burn' ||
+      typeId === 'cataclysm:maledictio' ||
+      typeId === 'cataclysm:maledictio_anima' ||
+      typeId === 'cataclysm:maledictio_magicae' ||
+      typeId === 'cataclysm:maledictio_sagitta'
+    ) {
+      return { system: 'cataclysm', school: 'soul' }
+    }
+    // Lasers, EMP and shredder are machines, not spells: spell power must not raise them.
+    return null
+  }
+
+  if (typeId === 'minecraft:fireball' || typeId === 'minecraft:unattributed_fireball') {
+    return { system: 'generic_magic', school: 'fire' }
+  }
+  if (typeId === 'minecraft:wither_skull') {
+    return { system: 'generic_magic', school: 'soul' }
   }
 
   if (
@@ -179,8 +253,26 @@ function vyxClassifyMagicDamage(typeId, source) {
 
 function vyxAttrValue(player, attrId, fallback) {
   let attr = player.getAttribute(attrId)
-  if (attr) return Number(attr.getValue())
+  if (attr) {
+    let v = Number(attr.getValue())
+    return isFinite(v) ? v : fallback
+  }
   return fallback
+}
+
+// Servant and minion spells often carry the owner as the causing player while the projectile
+// belongs to the servant. Those hits already scale with the owner inside their own mod, so the
+// player bridge must not pay out a second time. A projectile with no owner (cannons, traps) passes.
+function vyxIsPlayerOwnedSource(source, attacker) {
+  let direct = source.immediate
+  if (!direct || direct === attacker) return true
+  try {
+    let owner = typeof direct.getOwner === 'function' ? direct.getOwner() : null
+    if (owner && owner !== attacker) return false
+  } catch (e) {
+    vyxDmgErr('ownerCheck', e)
+  }
+  return true
 }
 
 function vyxAttrExcessRatio(player, attrId) {
@@ -306,7 +398,8 @@ global.vyxCombatHooks.magicBonus = function (target, source, attacker, dmg) {
   }
 
   if (mult > 2.35) mult = 2.35
-  return dmg * mult + flatBonus
+  let bridged = dmg * mult + flatBonus
+  return isFinite(bridged) ? bridged : dmg
 }
 
 // Single unified pipeline for magic, ranged, party scaling, hit caps, and HP overflow.
@@ -328,7 +421,8 @@ global.vyxCombatHooks.pipeline = function (event) {
     let dmg = origDmg
 
     // Resonance reactions are built from a hit that already has these bonuses.
-    if (attacker && !target.isPlayer() && !hooks.inResonance) {
+    // Player targets (PvP) never get the bridge, and neither do servants casting through their owner.
+    if (attacker && !target.isPlayer() && !hooks.inResonance && vyxIsPlayerOwnedSource(source, attacker)) {
       if (hooks.magicBonus) {
         dmg = hooks.magicBonus(target, source, attacker, dmg)
       }
@@ -342,7 +436,7 @@ global.vyxCombatHooks.pipeline = function (event) {
         source.actual.persistentData.getBoolean('vyx_ascendant')) {
       let raw = Number(event.getOriginalDamage())
       let floor = 0.6 * vyxAttrValue(source.actual, 'minecraft:generic.attack_damage', 0.0)
-      if (raw > 0 && raw < floor) dmg = dmg * (floor / raw)
+      if (isFinite(raw) && raw > 0 && raw < floor) dmg = dmg * (floor / raw)
     }
 
     // Ascendants reuse ordinary mob types, so they are recognised by their flag, not the registry.
@@ -354,13 +448,18 @@ global.vyxCombatHooks.pipeline = function (event) {
       if (hooks.ascendantShield) dmg = hooks.ascendantShield(target, dmg)
       dmg = global.vyxCapBossHit(target, dmg, attacker, source)
       // Legacy fallback: old saved mobs with vyx_overflow > 1.0 keep their effective HP.
+      // Creative hits skip it, matching the hit cap exemption above.
+      let attackerCreative = attacker && typeof attacker.isCreative === 'function' && attacker.isCreative()
       let overflow = global.vyxGetEffectiveOverflow(target)
-      if (overflow > 1.0) {
+      if (overflow > 1.0 && !attackerCreative) {
         dmg = dmg / overflow
       }
     }
 
-    if (dmg !== origDmg) event.setNewDamage(dmg)
+    if (dmg !== origDmg) {
+      if (!isFinite(dmg) || dmg < 0) dmg = origDmg
+      event.setNewDamage(dmg)
+    }
   } catch (e) {
     vyxDmgErr('pipeline', e)
   }

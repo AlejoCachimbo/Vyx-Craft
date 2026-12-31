@@ -126,7 +126,7 @@
 				{
 					type: "item"
 					item: { id: "ae2:certus_quartz_crystal", count: 1 }
-					count: 16
+					count: 8
 					id: "3F0FCA2C7AF929B0"
 				}
 				{
@@ -214,7 +214,7 @@
 				{
 					type: "item"
 					item: { id: "ae2:charged_certus_quartz_crystal", count: 1 }
-					count: 8
+					count: 4
 					id: "2325D2B00D7693A7"
 				}
 				{
@@ -252,7 +252,7 @@
 				{
 					type: "item"
 					item: { id: "ae2:fluix_crystal", count: 1 }
-					count: 12
+					count: 8
 					id: "4EE03741D88EC48E"
 				}
 				{
@@ -1006,13 +1006,13 @@
 				{
 					type: "item"
 					item: { id: "ae2:wireless_booster", count: 1 }
-					count: 8
+					count: 4
 					id: "2D1021810EF8449D"
 				}
 				{
 					type: "item"
 					item: { id: "ae2:fluix_pearl", count: 1 }
-					count: 2
+					count: 1
 					id: "7D3E985FAE27E9F7"
 				}
 			]
@@ -1286,7 +1286,7 @@
 				{
 					type: "item"
 					item: { id: "ae2:energy_cell", count: 1 }
-					count: 2
+					count: 1
 					id: "60C43AF27402D344"
 				}
 				{
@@ -1374,7 +1374,7 @@
 				{
 					type: "item"
 					item: { id: "ae2:me_p2p_tunnel", count: 1 }
-					count: 4
+					count: 2
 					id: "306D30AC47141657"
 				}
 				{
@@ -1462,7 +1462,7 @@
 				{
 					type: "item"
 					item: { id: "ae2:spatial_pylon", count: 1 }
-					count: 8
+					count: 4
 					id: "5A4BB7CB4BECD92D"
 				}
 				{
@@ -1646,13 +1646,13 @@
 				{
 					type: "item"
 					item: { id: "arseng:source_p2p_tunnel", count: 1 }
-					count: 2
+					count: 1
 					id: "40D044577605372A"
 				}
 				{
 					type: "item"
 					item: { id: "arseng:spell_p2p_tunnel", count: 1 }
-					count: 2
+					count: 1
 					id: "571D52CE5DA2A05A"
 				}
 			]

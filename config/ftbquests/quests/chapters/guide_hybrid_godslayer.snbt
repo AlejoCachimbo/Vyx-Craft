@@ -86,13 +86,13 @@
 				{
 					type: "item"
 					item: { id: "relics:relic_experience_bottle", count: 1 }
-					count: 8
+					count: 4
 					id: "7C761A237279F275"
 				}
 				{
 					type: "item"
-					item: { id: "draconicevolution:wyvern_energy_core", count: 1 }
-					count: 1
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 8
 					id: "4F9ABAFEDAF4BB0B"
 				}
 			]
@@ -129,14 +129,14 @@
 				{ type: "xp", xp: 250, id: "2EC62E650F839995" }
 				{
 					type: "item"
-					item: { id: "relics:relic_experience_bottle", count: 1 }
-					count: 12
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 16
 					id: "69EC429AA9B030F2"
 				}
 				{
 					type: "item"
-					item: { id: "l2hostility:charm_of_looting_2", count: 1 }
-					count: 1
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 2
 					id: "6324EB0FA463F4E7"
 				}
 			]
@@ -173,14 +173,14 @@
 				{ type: "xp", xp: 270, id: "6A20107469333E4A" }
 				{
 					type: "item"
-					item: { id: "vyx:keystone_divine", count: 1 }
-					count: 1
+					item: { id: "divinerpg:eden_gem", count: 1 }
+					count: 4
 					id: "65DC7D850E489F97"
 				}
 				{
 					type: "item"
-					item: { id: "divinerpg:eden_gem", count: 1 }
-					count: 4
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 12
 					id: "34CAAF09545FC993"
 				}
 			]
@@ -217,14 +217,14 @@
 				{ type: "xp", xp: 240, id: "4848C896BDC1BFC1" }
 				{
 					type: "item"
-					item: { id: "relics:relic_experience_bottle", count: 1 }
-					count: 12
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 16
 					id: "1ABE98E7329EAE0F"
 				}
 				{
 					type: "item"
-					item: { id: "minecraft:experience_bottle", count: 1 }
-					count: 16
+					item: { id: "minecraft:golden_carrot", count: 1 }
+					count: 8
 					id: "4CDE26604B94CE0E"
 				}
 			]
@@ -249,21 +249,15 @@
 				{ type: "xp", xp: 350, id: "1395705BF44B7A2D" }
 				{
 					type: "item"
-					item: { id: "cataclysm:ancient_metal_ingot", count: 1 }
-					count: 4
-					id: "5AC8B7194EA2C2FA"
-				}
-				{
-					type: "item"
 					item: { id: "minecraft:golden_apple", count: 1 }
 					count: 3
-					id: "4BF4A031C1CADB04"
+					id: "5AC8B7194EA2C2FA"
 				}
 				{
 					type: "item"
 					item: { id: "minecraft:experience_bottle", count: 1 }
 					count: 16
-					id: "1F8D0025F4778343"
+					id: "4BF4A031C1CADB04"
 				}
 			]
 			dependencies: [ "205DF8E36CE0CA2B", "20F058C5034D6690", "5DE15612EEBBEE72" ]
@@ -287,21 +281,15 @@
 				{ type: "xp", xp: 450, id: "1558E58C492BA4F4" }
 				{
 					type: "item"
-					item: { id: "draconicevolution:awakened_draconium_ingot", count: 1 }
-					count: 4
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 24
 					id: "372C2EDB8E4DF2EF"
 				}
 				{
 					type: "item"
-					item: { id: "relics:relic_experience_bottle", count: 1 }
-					count: 16
+					item: { id: "minecraft:diamond", count: 1 }
+					count: 4
 					id: "6B41C871F2708F85"
-				}
-				{
-					type: "item"
-					item: { id: "minecraft:experience_bottle", count: 1 }
-					count: 24
-					id: "312855EFEA924D7D"
 				}
 			]
 			dependencies: [ "4B0F06C222607B6B" ]

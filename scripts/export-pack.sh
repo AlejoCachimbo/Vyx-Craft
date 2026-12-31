@@ -8,6 +8,7 @@ cd "$REPO_ROOT"
 
 VERSION="$(awk -F'"' '/^version[[:space:]]*=/ {print $2; exit}' pack.toml)"
 NAME="$(awk -F'"' '/^name[[:space:]]*=/ {print $2; exit}' pack.toml)"
+[[ -n "$VERSION" && -n "$NAME" ]] || { echo "ERROR: Could not read name/version from pack.toml." >&2; exit 1; }
 SAFE_NAME="${NAME// /-}"
 DIST_DIR="$REPO_ROOT/dist"
 mkdir -p "$DIST_DIR"

@@ -86,7 +86,7 @@
 				{
 					type: "item"
 					item: { id: "iceandfire:dragon_meal", count: 1 }
-					count: 6
+					count: 4
 					id: "3ABC0A498F0F2010"
 				}
 				{
@@ -129,14 +129,14 @@
 				{ type: "xp", xp: 260, id: "622B2318D918CA18" }
 				{
 					type: "item"
-					item: { id: "vyx:keystone_beast", count: 1 }
-					count: 1
+					item: { id: "iceandfire:dragonbone", count: 1 }
+					count: 4
 					id: "55F03BF59EF69F7D"
 				}
 				{
 					type: "item"
-					item: { id: "iceandfire:dragonsteel_lightning_ingot", count: 1 }
-					count: 2
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 12
 					id: "3E2A1A83BA8727C9"
 				}
 			]
@@ -249,21 +249,15 @@
 				{ type: "xp", xp: 330, id: "3A9849FBB08DBE72" }
 				{
 					type: "item"
-					item: { id: "iceandfire:fire_dragon_heart", count: 1 }
-					count: 1
-					id: "2D153CBD16799B86"
-				}
-				{
-					type: "item"
 					item: { id: "minecraft:golden_apple", count: 1 }
 					count: 3
-					id: "61E4E2F288C72A59"
+					id: "2D153CBD16799B86"
 				}
 				{
 					type: "item"
 					item: { id: "minecraft:experience_bottle", count: 1 }
 					count: 16
-					id: "630D4AA2745B9C7A"
+					id: "61E4E2F288C72A59"
 				}
 			]
 			dependencies: [ "5CD9DD62E866F792", "2F1AF5961A0C7B29", "41E1BC58953ADAAD" ]
@@ -287,8 +281,8 @@
 				{ type: "xp", xp: 450, id: "103F41673900D11C" }
 				{
 					type: "item"
-					item: { id: "iceandfire:dragonsteel_fire_ingot", count: 1 }
-					count: 4
+					item: { id: "iceandfire:dragonbone", count: 1 }
+					count: 8
 					id: "2DC8CED796A9FB52"
 				}
 				{

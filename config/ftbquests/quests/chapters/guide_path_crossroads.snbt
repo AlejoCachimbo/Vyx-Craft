@@ -269,6 +269,69 @@
 			size: 1.3d
 			hide_dependency_lines: true
 		}
+		{
+			id: "1A0228332D8B6564"
+			linked_quest: "75799F8404A6F783"
+			x: -2.5d
+			y: 13.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "4160E5FFEF5DC909"
+			linked_quest: "428C682B7D915D5F"
+			x: -2.5d
+			y: 15.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "458E59675A0A2D7F"
+			linked_quest: "23B16F6B65460E9D"
+			x: 0.0d
+			y: 15.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "1D281F1BB54DD467"
+			linked_quest: "283BECD3195AA87C"
+			x: 2.5d
+			y: 15.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "4FAF7E6FEA51516F"
+			linked_quest: "1CA83857E906D89F"
+			x: 5.0d
+			y: 15.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "7FAD8B9A1ADB29A4"
+			linked_quest: "627E068B1DCB891F"
+			x: 7.5d
+			y: 15.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "21D764652B620948"
+			linked_quest: "36159BF5FAF4BD6A"
+			x: 10.0d
+			y: 15.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
 	]
 	quests: [
 		{
@@ -282,7 +345,7 @@
 				{
 					type: "item"
 					item: { id: "pipez:item_pipe", count: 1 }
-					count: 8
+					count: 16
 					id: "365482D4609446ED"
 				}
 			]
@@ -315,7 +378,7 @@
 				{
 					type: "item"
 					item: { id: "immersive_aircraft:propeller", count: 1 }
-					count: 2
+					count: 3
 					id: "26E1AEB7A2D2289A"
 				}
 			]

@@ -62,7 +62,7 @@ TREES = [
                 "desc": [
                     "Retrieve the Town Hall block from your Supply Camp racks, or craft one from planks and two Build Tools. Place it with the Build Tool at the heart of your planned town square so you can check the claimed chunk borders.",
                     "Open the Town Hall GUI to create and name your colony, review happiness and citizen alerts, and set hiring rules. Keep a Clipboard on hand to read open colony requests from anywhere in town.",
-                    "Enhanced AI block-breaking against bases is disabled in Vyx-Craft, and claiming the same footprint with FTB Chunks adds full team protection around your early streets."
+                    "Enhanced AI miner mobs can dig toward targets in the Overworld in Vyx-Craft, so claiming the same footprint with FTB Chunks adds team protection around your early streets."
                 ],
             },
             {
@@ -274,9 +274,9 @@ TREES = [
                 "icon": "minecolonies:blockhutenchanter",
                 "deps": ["mc_hospital_library"],
                 "xp": 240,
-                "reward": "minecolonies:ancienttome*2 minecraft:experience_bottle*16",
+                "reward": "minecraft:experience_bottle*16",
                 "desc": [
-                    "Construct an Enchanter's Tower and assign an Enchanter to siphon experience from skilled citizens into Ancient Tomes and enchanted books. You can also recover Ancient Tomes from colony raids and dungeon chests.",
+                    "Construct an Enchanter's Tower and assign an Enchanter. The Enchanter consumes Ancient Tomes and experience gathered from citizens to produce enchanted books. Ancient Tomes drop from colony raid enemies, and Vyx-Craft also has a crafting recipe for them (press R in EMI).",
                     "Ancient Tomes are a major cross-mod currency in Vyx-Craft: combine them with Wizardry materials for Epic Ink or Blank Runes, or with Dark Magic ingredients for Spirit Attuned Gems and Hallowed Gold.",
                     "Once your Enchanter's Tower is humming alongside a stocked Warehouse and Barracks, your frontier colony stands as a self-sustaining fortress ready to back every endgame expedition."
                 ],
@@ -296,7 +296,7 @@ TREES = [
                 "xp": 25,
                 "reward": "farmersdelight:iron_knife farmersdelight:straw*8",
                 "desc": [
-                    "Craft a Flint Knife from one flint and one stick diagonally, then upgrade to an Iron, Diamond, or Netherite Knife as soon as spare metals allow.",
+                    "Craft a Flint Knife from one flint over one stick, then upgrade to an Iron, Diamond, or Netherite Knife as soon as spare metals allow.",
                     "Cut tall grass and mature wheat or rice with your knife to gather Straw—essential for Rope, Canvas, Organic Compost, and kitchen craftables.",
                     "Knives also double as fast melee tools that yield extra secondary drops like Ham from pigs and leather from cows when finishing livestock."
                 ],
@@ -368,7 +368,7 @@ TREES = [
                 "xp": 50,
                 "reward": "farmersdelight:fried_egg*6 farmersdelight:beef_patty*4",
                 "desc": [
-                    "Craft a Skillet from two iron ingots and a brick. Place it over a Stove or campfire to sizzle entire stacks of food at once without babysitting individual slots.",
+                    "Craft a Skillet from four iron ingots and a brick. Place it over a Stove or campfire to sizzle entire stacks of food at once without babysitting individual slots.",
                     "You can also hold the Skillet in your main hand with raw food in your offhand while standing near a campfire to fry quick field rations on expeditions.",
                     "Use the Skillet to whip up Fried Eggs and Beef Patties for fast Hamburgers and Bacon Sandwiches that keep your hotbar stocked on boss runs."
                 ],
@@ -384,7 +384,7 @@ TREES = [
                 "icon": "farmersdelight:rich_soil",
                 "deps": ["fd_skillet"],
                 "xp": 65,
-                "reward": "farmersdelight:rich_soil*8 minecraft:bone_meal*16",
+                "reward": "minecraft:bone_meal*16",
                 "desc": [
                     "Craft Organic Compost from dirt, straw, bone meal, and rotten flesh or tree bark, then place it in the world near water, sunlight, or mushrooms so it decomposes into Rich Soil.",
                     "Till Rich Soil with a hoe to create Rich Soil Farmland, which never reverts to dirt when jumped on and delivers random bonus growth ticks to every crop planted on it.",
@@ -438,9 +438,9 @@ TREES = [
                 "icon": "farmersdelight:steak_and_potatoes",
                 "deps": ["fd_cooking_pot"],
                 "xp": 65,
-                "reward": "farmersdelight:steak_and_potatoes*4",
+                "reward": "minecraft:cooked_beef*8 minecraft:baked_potato*8",
                 "desc": [
-                    "Simmer a baked potato, steak, onion, and cooked rice in your Cooking Pot with bowls loaded in the serving slot to plate Steak and Potatoes.",
+                    "Craft Steak and Potatoes in a crafting grid from a baked potato, cooked beef, onion, cooked rice, and a bowl of its own.",
                     "This hearty entree restores huge hunger and saturation alongside a long Nourishment buff that keeps your hunger bar from draining during sprints and boss dodges.",
                     "Pair a stack of plated entrees with a Sophisticated Feeding Upgrade later so you never pause mid-fight to eat."
                 ],
@@ -458,9 +458,9 @@ TREES = [
                 "xp": 80,
                 "reward": "farmersdelight:apple_cider*4 farmersdelight:hot_cocoa*4",
                 "desc": [
-                    "Craft Wheat Dough with water, slice it into Raw Pasta on your Cutting Board, and simmer it with Minced Beef and Tomato Sauce for Pasta with Meatballs.",
+                    "Craft Wheat Dough from three wheat and an egg, slice it into Raw Pasta on your Cutting Board, and simmer it with Minced Beef and Tomato Sauce for Pasta with Meatballs.",
                     "Brew Beef Stew from raw beef, carrots, and potatoes in the Cooking Pot to trigger the Comfort buff, giving passive health recovery in grueling caves and nether fortresses.",
-                    "Keep Apple Cider or Hot Cocoa in your side pouch to clear negative debuffs or boost absorption during multi-phase boss arenas."
+                    "Keep Hot Cocoa in your side pouch. Its tooltip says it clears one harmful effect, which helps in multi-phase boss arenas."
                 ],
             },
             {
@@ -478,7 +478,7 @@ TREES = [
                 "desc": [
                     "Assemble a Roast Chicken Feast Block from cooked chicken, onion, carrot, potato, egg, bread, and a bowl—then set it right on your dining table or boss staging camp.",
                     "Right-click the placed feast with bowls to serve four generous plates of Roast Chicken, granting Nourishment to your whole squad before stepping through a dimension portal.",
-                    "In Vyx-Craft, Farmer's Delight Feast Blocks also count toward high-tier colony culinary tags used across pack progression."
+                    "Press R in EMI for the exact recipe. It uses two carrots and two baked potatoes."
                 ],
             },
             {
@@ -530,7 +530,7 @@ TREES = [
                 "xp": 160,
                 "reward": "farmersdelight:sweet_berry_cheesecake farmersdelight:diamond_knife",
                 "desc": [
-                    "Bake a Shepherd's Pie Block from baked potatoes, milk, cooked mutton, onions, and a bowl to complete the four-feast culinary quartet recognized in Vyx-Craft.",
+                    "Bake a Shepherd's Pie Block from baked potatoes, milk, cooked mutton, onions, and a bowl to finish your feast collection.",
                     "Serve bowls from your banquet hall alongside Sweet Berry Cheesecake and Apple Pie slices to keep both players and colony workers operating at peak morale.",
                     "Claim your Diamond Knife reward as the mark of a master chef—ready to prep feasts and fuel every expedition ahead."
                 ],
@@ -548,9 +548,9 @@ TREES = [
                 "icon": "sophisticatedstorage:basic_tier_upgrade",
                 "deps": ["mc_supply_camp"],
                 "xp": 35,
-                "reward": "sophisticatedstorage:basic_tier_upgrade*4 sophisticatedstorage:packing_tape",
+                "reward": "sophisticatedstorage:basic_tier_upgrade sophisticatedstorage:packing_tape",
                 "desc": [
-                    "Craft a Basic Tier Upgrade from planks and a redstone torch, then right-click any placed vanilla chest or barrel in the world to convert it in place without spilling a single item.",
+                    "Craft a Basic Tier Upgrade from a lever and four sticks, then right-click any placed vanilla chest or barrel in the world to convert it in place without spilling a single item.",
                     "Craft Packing Tape from paper and slimeball so you can wrap filled Sophisticated chests or barrels and carry them safely to a new base room with their contents intact.",
                     "Every upgraded container gains dedicated upgrade slots, sort buttons, slot memory locks, and compatibility with the Storage Controller network."
                 ],
@@ -566,7 +566,7 @@ TREES = [
                 "icon": "sophisticatedstorage:limited_barrel_4",
                 "deps": ["ss_packing_tape"],
                 "xp": 45,
-                "reward": "sophisticatedstorage:limited_barrel_1*4 sophisticatedstorage:storage_tool",
+                "reward": "sophisticatedstorage:limited_barrel_1 sophisticatedstorage:storage_tool",
                 "desc": [
                     "Craft 1-slot, 2-slot, 3-slot, or 4-slot Limited Barrels to display stored items right on the front face—punch to extract stacks or right-click to deposit.",
                     "Unlike normal barrels, Limited Barrels hold vastly larger base stack multiples per slot and scale even further when paired with Stack Upgrades.",
@@ -623,7 +623,7 @@ TREES = [
                 "reward": "sophisticatedstorage:oak_storage_connector*8 minecraft:redstone*16",
                 "desc": [
                     "Craft a Storage Controller and place it touching your wall of Sophisticated chests and Limited Barrels. Every contiguous container within range links automatically into one unified inventory.",
-                    "Double-right-click the Controller face to deposit all matching items from your inventory straight into their assigned barrels in one click.",
+                    "Right-click the Controller to deposit matching items from your inventory straight into their assigned barrels.",
                     "Attach an AE2 Storage Bus, Pipez pipe, or hopper directly to the Storage Controller so your entire vault wall reads as a single massive inventory."
                 ],
             },
@@ -638,7 +638,7 @@ TREES = [
                 "icon": "sophisticatedstorage:storage_link",
                 "deps": ["ss_controller"],
                 "xp": 110,
-                "reward": "sophisticatedstorage:storage_link*4 minecraft:ender_pearl*4",
+                "reward": "sophisticatedstorage:storage_link minecraft:ender_pearl*4",
                 "desc": [
                     "Craft a Storage Link and place it touching a separate rack of chests or barrels across the room, then use the Storage Tool to bind that Link back to your main Storage Controller.",
                     "Shift-scroll with the Storage Tool to switch modes between Linking, Locking slots, toggling item count overlays, and hiding lock icons for clean aesthetics.",
@@ -674,7 +674,7 @@ TREES = [
                 "icon": "sophisticatedstorage:upgrade_base",
                 "deps": ["ss_storage_io"],
                 "xp": 100,
-                "reward": "sophisticatedstorage:upgrade_base*4 sophisticatedstorage:advanced_filter_upgrade",
+                "reward": "sophisticatedstorage:upgrade_base sophisticatedstorage:advanced_filter_upgrade",
                 "desc": [
                     "Craft Upgrade Bases—the chassis behind every Sophisticated Storage module—and assemble a Filter Upgrade to control exactly what pipes and hoppers may insert or extract.",
                     "In Vyx-Craft, Upgrade Bases also unlock a handy cross-mod shortcut: combine an Upgrade Base with a Pipez Improved Upgrade and Fluix Crystal to stamp two AE2 Storage Buses at once.",
@@ -712,9 +712,9 @@ TREES = [
                 "icon": "sophisticatedstorage:stack_upgrade_tier_2",
                 "deps": ["ss_controller"],
                 "xp": 90,
-                "reward": "sophisticatedstorage:stack_upgrade_tier_1*2 minecraft:iron_block*2",
+                "reward": "sophisticatedstorage:stack_upgrade_tier_1 minecraft:iron_block*2",
                 "desc": [
-                    "Craft Tier 1 (Iron, 2x) and Tier 2 (Gold, 4x) Stack Upgrades and slot them into Limited Barrels or bulk vaults to store hundreds of items per single slot.",
+                    "Craft Tier 1 (2x) and Tier 2 (4x) Stack Upgrades and slot them into Limited Barrels or bulk vaults to store hundreds of items per single slot.",
                     "Multiple Stack Upgrades installed in the same container multiply together, turning one iron-tier Limited Barrel into a massive quarry dump.",
                     "Remember that you can only remove a Stack Upgrade once stored stacks shrink back below the remaining capacity limit."
                 ],
@@ -722,7 +722,7 @@ TREES = [
             {
                 "id": "ss_stack_t3_t4",
                 "title": "Stack Upgrades (Tier 3 & 4)",
-                "subtitle": "Diamond 8x and Netherite 16x bulk storage multipliers",
+                "subtitle": "8x and 16x bulk storage multipliers",
                 "x": 15.0,
                 "y": 5.0,
                 "shape": "octagon",
@@ -732,7 +732,7 @@ TREES = [
                 "xp": 175,
                 "reward": "sophisticatedstorage:stack_upgrade_tier_3 minecraft:diamond*6",
                 "desc": [
-                    "Forge Tier 3 (Diamond, 8x) and Tier 4 (Netherite, 16x) Stack Upgrades for your highest-volume resources like cobblestone, deepslate, ore chunks, and farm harvests.",
+                    "Forge Tier 3 (8x) and Tier 4 (16x) Stack Upgrades for your highest-volume resources like cobblestone, deepslate, ore chunks, and farm harvests.",
                     "Stacking multiple Tier 4 upgrades inside a Netherite Limited Barrel holds millions of items in a single block—rivaling dedicated digital storage cells without consuming power.",
                     "When you eventually reach massive late-game production, check EMI for Tier 5 and Omega upgrades if even millions of items are not enough."
                 ],
@@ -889,7 +889,7 @@ TREES = [
                 "icon": "stellaris:coal_generator",
                 "deps": [],
                 "xp": 80,
-                "reward": "oritech:steel_ingot*16 minecraft:coal_block*4",
+                "reward": "oritech:steel_ingot*8 minecraft:coal_block*4",
                 "desc": [
                     "Mine Stellaris Steel Ore or alloy Steel Ingots through your tech workshop—every early cable, tank, suit piece, and launch pad consumes steel in bulk.",
                     "Craft a Coal Generator from seven steel ingots, a lapis lazuli above, and a blast furnace in the center, then load coal or charcoal to produce steady Forge Energy for your launchpad machines.",
@@ -907,7 +907,7 @@ TREES = [
                 "icon": "stellaris:solar_panel",
                 "deps": ["st_steel_coal_gen"],
                 "xp": 95,
-                "reward": "stellaris:cable*12 mekanism:nugget_steel*18",
+                "reward": "stellaris:cable*6 mekanism:nugget_steel*18",
                 "desc": [
                     "Craft Stellaris Cables from wool, steel nuggets, and a steel ingot to link generators cleanly to your Water Separator and Fuel Refinery.",
                     "Build a Solar Panel to generate maintenance-free daytime power on Earth—and continuous high-efficiency sunlight on airless worlds like the Moon and space stations.",
@@ -981,7 +981,7 @@ TREES = [
                 "xp": 220,
                 "reward": "stellaris:heavy_metal_ingot*8 minecraft:redstone_block*2",
                 "desc": [
-                    "In Vyx-Craft, the Rocket Station is a Tier 4 campaign gate: conquer the End or The Otherside for a Tier 4 Boss Trophy, a Tier 4 Catalyst, and two Tier 4 Realm materials.",
+                    "In Vyx-Craft, the Rocket Station is a Tier 4 campaign gate: it needs a Tier 4 Catalyst, a Tier 4 Boss Trophy, and two Tier 4 Realm materials. End and Otherside supplies count among the realm materials.",
                     "It also requires steel, a crafting table, an Astral Sorcery Starmetal Ingot (there is a boss-route recipe in EMI if you skip Astral Sorcery), and a Resonating Gem or Nether Star — press R in EMI for the exact recipe.",
                     "Hold the finished Rocket Station in your inventory long enough for both this tree and the Campaign Map to register the milestone, then set it down in your hangar."
                 ],
@@ -999,8 +999,8 @@ TREES = [
                 "xp": 200,
                 "reward": "stellaris:fuel_bucket*2 oritech:steel_ingot*16",
                 "desc": [
-                    "Craft a Rocket Engine from two Heavy Metal Plates/Blocks flanking redstone above steel legs—or use Vyx-Craft's Endgame Convergence recipe with a Tier 4 Tech part, two Tier 4 Realm materials, four steel, and a Tier 4 Catalyst to forge two engines at once.",
-                    "Craft one Rocket Nose Cone from steel and redstone, plus four Rocket Fins (five steel each) to stabilize your launch vehicle during ascent.",
+                    "Craft a Rocket Engine from two Heavy Metal Blocks flanking redstone above steel legs. You can also use Vyx-Craft's Endgame Convergence recipe with a Tier 4 Tech part, two Tier 4 Realm materials, four steel, and a Tier 4 Catalyst to forge two engines at once.",
+                    "Craft one Rocket Nose Cone from steel and redstone, plus four Rocket Fins (six steel each) to stabilize your launch vehicle during ascent.",
                     "Keep your second engine or spare fins in base storage so multiplayer squadmates or backup rescue rockets come together quickly."
                 ],
             },
@@ -1125,7 +1125,7 @@ TREES = [
                 "xp": 500,
                 "reward": "stellaris:earth_globe stellaris:desh_block*2",
                 "desc": [
-                    "Collect or craft the planetary Globes of the Moon, Mars, Venus, and Mercury as permanent trophies of your complete solar system campaign.",
+                    "Mine the placed planetary Globes on the Moon, Mars, Venus, and Mercury and bring all four home as permanent trophies of your complete solar system campaign. Globes have no crafting recipe, so look for a placed globe on each world.",
                     "Mount the spinning globes across your orbital space station or colony Town Hall alongside the Earth Globe reward to commemorate humanity's reach across Vyx-Craft.",
                     "With every planetary alloy in your vaults, turn toward the Draconic Evolution Fusion tree to forge awakened gear and confront the Chaos Guardian."
                 ],
@@ -1215,7 +1215,7 @@ TREES = [
                 "icon": "stellaris:pipe_t1",
                 "deps": ["st_diesel_power"],
                 "xp": 140,
-                "reward": "stellaris:pipe_t2*6 stellaris:fluid_cell*2",
+                "reward": "stellaris:pipe_t2*6 stellaris:fluid_cell",
                 "desc": [
                     "Craft Stellaris Fluid Pipes (Tier 1 through Tier 3) to connect Pumps, Water Separators, Fuel Refineries, Oxygen Distributors, and bulk tanks without bucket juggling.",
                     "Craft portable Fluid Cells to haul fuel, diesel, or liquid hydrogen neatly in your inventory when setting up remote planetary outposts.",
@@ -1287,11 +1287,11 @@ TREES = [
                 "icon": "stellaris:t3_tank",
                 "deps": ["st_fluid_pipes", "st_cable_tiers"],
                 "xp": 220,
-                "reward": "stellaris:t4_tank stellaris:fuel_bucket*2",
+                "reward": "stellaris:fluid_cell*2 stellaris:fuel_bucket*2",
                 "desc": [
                     "Upgrade from T1 to T2 and T3 Fluid Tanks to stockpile tens of buckets of Rocket Fuel, Diesel, Hydrogen, and Oxygen at your launch complex.",
                     "Dedicated reserve tanks ensure that multiple consecutive launches or oxygen refills never wait on slow refinery cycles.",
-                    "Claim the T4 Tank reward to anchor your main orbital depot with endgame fluid capacity."
+                    "Claim the bonus Fluid Cells and Fuel Buckets for your main orbital depot."
                 ],
             },
             {
@@ -1327,7 +1327,7 @@ TREES = [
                 "desc": [
                     "Once your Mercury expedition brings home Uranium Ingots, craft a Radioactive Generator from steel, lapis, and uranium to produce immense continuous power independent of sunlight.",
                     "Pair the Radioactive Generator with a Tier 4 Energy Bank to sustain sprawling multi-room space stations, automated refineries, and AE2 outposts anywhere in the solar system.",
-                    "Keep spare uranium ingots in a locked barrel feeding the generator so your orbital grid runs indefinitely."
+                    "Keep spare Uranium Ingots ready to load into the generator so your orbital grid keeps running."
                 ],
             },
 
@@ -1346,7 +1346,7 @@ TREES = [
                 "reward": "stellaris:heavy_metal_ingot*8 stellaris:heavy_metal_plate",
                 "desc": [
                     "Smelt iron ingots into Heavy Metal Ingots and compress nine ingots in a 3x3 grid into Heavy Metal Plates. Almost every mid- and high-tier Stellaris machine, engine, and vehicle relies on this alloy.",
-                    "In Vyx-Craft, Desh Ingots also bridge directly into combat endgame: four Desh Ingots, a Tier 4 Boss Trophy, Bruiser Tier 3 materials, and a Sigil of Socketing forge Apotheosis Godforged Pearls.",
+                    "In Vyx-Craft, Desh Ingots also bridge directly into combat endgame: four Desh Ingots, two Tier 4 Boss Trophies, Bruiser Tier 3 materials, and a Sigil of Socketing forge Apotheosis Godforged Pearls.",
                     "If you defeat Cataclysm's Ignis, you can even use a Remembrance shortcut with Ignitium and Desh to craft two Godforged Pearls at once!"
                 ],
             },
@@ -1379,7 +1379,7 @@ TREES = [
                 "icon": "stellaris:upgrade_station",
                 "deps": ["st_heavy_casing"],
                 "xp": 175,
-                "reward": "stellaris:base_module_tier_1*2 stellaris:fuel_module",
+                "reward": "stellaris:base_module_tier_1 stellaris:fuel_module",
                 "desc": [
                     "Build an Upgrade Station from Heavy Metal Ingots, Iron Plating Blocks, lapis, and a Tier 1 Base Module.",
                     "Place your Space Suit or Jet Suit pieces inside the Upgrade Station to snap in utility modules like Auto-Feeder, Fuel Storage, Oil Finder, and Jet thrusters.",
@@ -1399,7 +1399,7 @@ TREES = [
                 "xp": 185,
                 "reward": "stellaris:oil_finder_module stellaris:speed_upgrade",
                 "desc": [
-                    "Craft an Auto-Feeder Module so your suit automatically feeds you stored rations while mining underground on airless worlds without forcing you to pause.",
+                    "Craft an Auto-Feeder Module (a Tier 2 Base Module and a Vacuumator) so your suit automatically feeds you stored rations while mining underground on airless worlds without forcing you to pause.",
                     "Add a Fuel Module to increase onboard thruster endurance once you step up to Jet Suit flight, and try the Oil Finder Module reward to prospect oil passively while exploring.",
                     "Install all modules cleanly at your Upgrade Station before heading into longer planetary expeditions."
                 ],
@@ -1454,7 +1454,7 @@ TREES = [
                 "reward": "stellaris:hydrogen_bucket*2 stellaris:desh_ingot*8",
                 "desc": [
                     "Forge a Hydrogen Motor using lunar Desh, Ice Shards, and a Starbound Alloy keystone — press R in EMI for the exact recipe. It is your first leap beyond liquid-fuel rocketry.",
-                    "Remember all the Hydrogen your Water Separator produced as a byproduct of making Oxygen? Pipe it into tanks to fuel Hydrogen Motors cleanly.",
+                    "Its recipe uses a Desh Block, two Ice Shards, four Diamonds, a Starmetal Ingot, and a Starbound Alloy keystone. Press R in EMI for the exact layout.",
                     "Upgrading propulsion makes repeat supply flights between the Moon, Mars, and Venus fast and economical."
                 ],
             },
@@ -1561,7 +1561,7 @@ TREES = [
                 "icon": "minecraft:sea_lantern",
                 "deps": ["st_steel_tools", "st_oxygen_water_sep"],
                 "xp": 110,
-                "reward": "minecraft:sea_lantern*8 minecraft:glowstone*8",
+                "reward": "minecraft:sea_lantern*4 minecraft:glowstone*8",
                 "desc": [
                     "Regular torches go out in space where there is no oxygen. Pack Glowstone or Sea Lanterns before stepping onto airless worlds like the Moon.",
                     "Place vacuum-safe lights around your landing pad, airlock doors, and ore tunnels so hostile space mobs never ambush you in pitch darkness.",
@@ -1588,8 +1588,8 @@ TREES = [
             },
             {
                 "id": "st_suit_energy_pos",
-                "title": "Energy & Position Suit Modules",
-                "subtitle": "Expand suit power buffers and add live planetary telemetry",
+                "title": "Fuel & Oil Finder Suit Modules",
+                "subtitle": "Expand onboard fuel and prospect for oil from your suit",
                 "x": 12.5,
                 "y": 5.0,
                 "shape": "circle",
@@ -1599,9 +1599,9 @@ TREES = [
                 "xp": 195,
                 "reward": "stellaris:base_module_tier_1*2 stellaris:battery",
                 "desc": [
-                    "Install an Energy Module at your Upgrade Station to store supplemental FE directly inside your Space Suit or Jet Suit for power-hungry modules.",
-                    "Socket a Position Module into your suit so exact coordinates remain pinned cleanly on screen while charting crater veins and Martian ravines.",
-                    "Combining Energy, Position, Auto-Feeder, and Gravity Normalizer modules transforms your Jet Suit into a complete deep-space exploration platform."
+                    "Craft a Fuel Module from a Tier 1 Base Module and a Fuel Bucket, and an Oil Finder Module from a Tier 1 Base Module and an Oil Finder.",
+                    "Install the Fuel Module at your Upgrade Station to carry more onboard fuel, and the Oil Finder Module to prospect for oil while exploring.",
+                    "Keep spare Tier 1 Base Modules ready, since both modules build on them."
                 ],
             },
             {
@@ -1615,11 +1615,11 @@ TREES = [
                 "icon": "waystones:waystone",
                 "deps": ["st_vacuumator", "st_moon_desh"],
                 "xp": 230,
-                "reward": "waystones:waystone*2 waystones:warp_dust*8",
+                "reward": "waystones:waystone waystones:warp_dust*8",
                 "desc": [
                     "Always pack a Waystone inside your rocket cargo bay on every maiden planetary flight—dropping and naming it next to your landing pad immediately links that world to your home network.",
                     "Carry a bound Warp Stone so you can jump back to your Overworld foundry to drop off Desh, refill oxygen, or swap tools without burning another rocket launch.",
-                    "Use the two bonus Waystones from this reward to establish permanent jump gates on Mars and your orbital Space Station."
+                    "Use the bonus Waystone from this reward to establish a permanent jump gate on Mars or your orbital Space Station."
                 ],
             },
             {
@@ -1635,7 +1635,7 @@ TREES = [
                 "xp": 340,
                 "reward": "ae2:quantum_ring*8 ae2:quantum_link",
                 "desc": [
-                    "Build a 3x3 AE2 Quantum Ring with a Quantum Link Chamber in the center at your Earth base, and mirror the exact ring inside your pressurized Space Station or Mars outpost.",
+                    "Build a 3x3 AE2 Quantum Ring with a Quantum Link Chamber in the center at your Earth base, and mirror the exact ring inside your pressurized Space Station or Mars outpost. Each Quantum Ring also needs a Celestial keystone. Press R in EMI for the exact recipes.",
                     "Drop one half of a matched Quantum Entangled Singularity pair into each Link Chamber and power the remote ring locally with Solar Panels or a Radioactive Generator.",
                     "Once linked, every ME Terminal, Import Bus, and autocrafting CPU from Earth becomes live across the solar system—feeding planetary ores straight back home!"
                 ],
@@ -1653,7 +1653,7 @@ TREES = [
                 "xp": 360,
                 "reward": "tesseract:tesseract stellaris:pipe_t3*6",
                 "desc": [
-                    "Place paired Tesseracts at your Earth Pumpjack/Water Separator hub and your Venus or Mercury outposts to stream Rocket Fuel, Oxygen, and high-voltage FE across space instantaneously.",
+                    "Place paired Tesseracts at your Earth Pumpjack/Water Separator hub and your Venus or Mercury outposts to stream Rocket Fuel, Oxygen, and high-voltage FE across space instantaneously. Each Tesseract is gated behind Nebulite, Powah! Ender Cores, Tech Tier 3 parts, and a Tier 3 Catalyst. Press R in EMI for the exact recipe.",
                     "Configure separate item, fluid, and energy channels inside the Tesseract UI so planetary quarries dump raw ores straight into home processing while receiving nonstop power.",
                     "Claim the second Tesseract reward to immediately establish a two-way bridge without waiting on a second craft."
                 ],
@@ -1705,11 +1705,11 @@ TREES = [
                 "icon": "powah:ender_gate_nitro",
                 "deps": ["st_desh_architecture"],
                 "xp": 350,
-                "reward": "powah:ender_gate_nitro*2 powah:crystal_nitro*4",
+                "reward": "powah:ender_gate_nitro powah:crystal_nitro*4",
                 "desc": [
                     "Bind a Powah Nitro Ender Cell to your Overworld reactor or Mercury Radioactive Generator bank, then slap a compact Nitro Ender Gate directly onto any planetary Oxygen Distributor or AE2 Quantum Ring.",
                     "Powah Ender Gates require zero cables and deliver massive FE across every planet and dimension, ensuring life support never flickers during long planetary nights.",
-                    "Use the two bonus Nitro Ender Gates to power remote Mars and Venus forward bases the instant you touch down."
+                    "Use the bonus Nitro Ender Gate to power a remote Mars or Venus forward base the instant you touch down."
                 ],
             },
             {
@@ -1797,7 +1797,7 @@ TREES = [
                 "xp": 260,
                 "reward": "stellaris:skin_frozy stellaris:flag*4",
                 "desc": [
-                    "Apply Galaxy, Military, Frozy, or Rusty Skins inside your Rocket Station to give every interplanetary vessel in your hangar a signature fleet livery.",
+                    "Galaxy and Military skins drop in Meteor chests, and Rusty also drops in Mars and Mercury dungeon chests. Apply Galaxy, Military, Frozy, or Rusty Skins inside your Rocket Station to give every interplanetary vessel in your hangar a signature fleet livery.",
                     "Color-coding rockets by role—such as Galaxy for deep-space exploration and Military for heavy ore haulers—makes multiplayer launchpads effortless to manage.",
                     "Plant matching Flags at each world's landing pad to mark your team's territory across the solar system."
                 ],
@@ -1883,7 +1883,7 @@ TREES = [
                 "reward": "draconicevolution:draconium_block*2 minecraft:nether_star",
                 "desc": [
                     "In Vyx-Craft, the Wyvern Core bridges Space and Endgame Bosses: place four Tier 5 Space Metals (such as Lunar Desh) in the corners, a Tier 4 Catalyst above, a Nether Star below, a Tier 4 Boss Trophy in the center, and two Draconium Cores flanking it.",
-                    "Alternatively, defeat Cataclysm's Ender Guardian and Harbinger to use the Remembrance shortcut: combine a Void Core, Witherite Ingot, Tier 4 Catalyst, Draconium Core, and one Space Metal for TWO Wyvern Cores while saving your Nether Star!",
+                    "Alternatively, use the Remembrance shortcut: combine a Void Core (from the Ender Golem), a Witherite Ingot (from the Harbinger), a Tier 4 Catalyst, a Draconium Core, and one Space Metal for TWO Wyvern Cores while saving your Nether Star!",
                     "Your first Wyvern Core unlocks both the Fusion Crafting Core ahead and the lower Wyvern Modular Equipment branch."
                 ],
             },
@@ -2006,7 +2006,7 @@ TREES = [
                 "icon": "draconicevolution:chaos_shard",
                 "deps": ["de_awakened_injectors"],
                 "xp": 480,
-                "reward": "draconicevolution:chaos_shard*2 draconicevolution:awakened_core*2",
+                "reward": "draconicevolution:chaos_shard draconicevolution:awakened_core*2",
                 "desc": [
                     "Travel to a Chaos Island in the End (located every 10,000 blocks along the X and Z axes). Destroy all shielded Chaos Crystals ringing the obsidian pillars first—the Chaos Guardian stays invulnerable until every crystal shatters.",
                     "Dodge the Guardian's devastating laser sweep behind obsidian pillars and keep a fully charged Draconic Capacitor feeding your Chestpiece shield at all times. After defeating the Guardian, dig into the island's center to break the Chaos Crystal and claim Chaos Shards.",
@@ -2026,8 +2026,8 @@ TREES = [
                 "xp": 500,
                 "reward": "draconicevolution:chaotic_core draconicevolution:chaotic_capacitor",
                 "desc": [
-                    "Upgrade your Awakened Crafting Injectors into Chaotic Crafting Injectors using Chaotic Cores, Large Chaos Fragments, and Dragon Eggs or Awakened alloys (check EMI for exact injector counts).",
-                    "Chaotic Injectors process fusion crafts almost instantaneously and unlock Chaotic Staffs, Bows, Chestpieces, and Chaotic Modules.",
+                    "Fuse an Awakened Crafting Injector with four Large Chaos Fragments, a Dragon Egg, and four Diamonds to make a Chaotic Crafting Injector (press R in EMI for the exact layout).",
+                    "Chaotic Injectors unlock Chaotic-tier fusion recipes for Chaotic Staffs, Bows, Chestpieces, and Chaotic Modules.",
                     "You have mastered the highest technological pinnacle in Vyx-Craft—claim your Chaotic Capacitor and forge truly godlike modular equipment."
                 ],
             },
@@ -2046,8 +2046,8 @@ TREES = [
                 "xp": 135,
                 "reward": "minecraft:book*16 minecraft:experience_bottle*16",
                 "desc": [
-                    "Craft the Draconic Disenchanter from obsidian, blaze powder, a book, and a Draconium Core. Place an enchanted item and blank books inside to extract top enchantments one by one into clean enchanted books.",
-                    "Note that stripping enchantments damages the source item heavily—pair it with dungeon boss drops or spare affixed gear to rescue high-level Apotheosis and vanilla enchants.",
+                    "Craft the Draconic Disenchanter from two Emeralds, a Draconium Core, two Enchanted Books, an Enchanting Table, and three Bookshelves. Place an enchanted item and books inside to extract its enchantments into clean enchanted books.",
+                    "Extracting enchantments costs XP levels (the GUI shows the level cost for each enchantment), so bring levels or rescue enchants from spare looted gear.",
                     "Transfer those rescued books onto your Wyvern and Draconic weapons to push their output even further."
                 ],
             },
@@ -2082,7 +2082,7 @@ TREES = [
                 "xp": 210,
                 "reward": "minecraft:redstone_block*16 draconicevolution:draconium_block*2",
                 "desc": [
-                    "Craft four Energy Core Stabilizers to suspend the plasma sphere of a Draconic Energy Core and at least two Energy Pylons (one set to Input, one to Output) with glass directly above or below each Pylon.",
+                    "Craft four Energy Core Stabilizers to suspend the plasma sphere of a Draconic Energy Core and at least two Energy Pylons (one set to Input, one to Output) with a glass block directly above each Pylon.",
                     "Energy Pylons transfer practically unlimited FE into and out of the central core sphere across short air gaps—right-click the hovering glass orb on a Pylon to toggle Input/Output mode.",
                     "Tier 5 through Tier 8 Energy Cores upgrade each of the four Stabilizers into 3x3 Stabilizer rings, so leave wide open floor space around your chosen vault chamber."
                 ],
@@ -2134,7 +2134,7 @@ TREES = [
                 "icon": "draconicevolution:grinder",
                 "deps": ["de_flux_gate", "de_dragon_heart"],
                 "xp": 250,
-                "reward": "draconicevolution:infused_obsidian*16 draconicevolution:advanced_magnet",
+                "reward": "draconicevolution:infused_obsidian*8 draconicevolution:advanced_magnet",
                 "desc": [
                     "Fuse Infused Obsidian to build Wither-proof and blast-resistant containment walls around boss arenas and hazardous machinery.",
                     "Power a Draconic Mob Grinder facing a dark room or spawner cage to eliminate mobs instantly in a configurable area while collecting player-kill drops and experience.",
@@ -2154,8 +2154,8 @@ TREES = [
                 "xp": 370,
                 "reward": "draconicevolution:flux_gate*2 draconicevolution:awakened_draconium_block",
                 "desc": [
-                    "Craft four Reactor Stabilizers (from stabilizer frames, inner/outer rotors, and focus rings) and one Reactor Energy Injector to surround your future Reactor Core.",
-                    "Mount the four Stabilizers symmetrically around the core along a horizontal ring and point the Energy Injector directly into the core from above or below, keeping several air blocks of clearance.",
+                    "Craft four Reactor Stabilizers (from stabilizer frames, inner/outer rotors, and focus rings) and one Reactor Energy Injector to surround your future Reactor Core. Each Stabilizer also takes a Chaotic Core and fuses only in Chaotic Crafting Injectors, so beat the Chaos Guardian first.",
+                    "Mount the four Stabilizers symmetrically around the core along a horizontal ring and mount the Energy Injector directly below the core, keeping several air blocks of clearance.",
                     "Wire one Flux Gate into the Reactor Energy Injector and a second Flux Gate out of a Stabilizer before you even think about loading Awakened Draconium fuel."
                 ],
             },
@@ -2188,7 +2188,7 @@ TREES = [
                 "icon": "draconicevolution:basic_wireless_crystal",
                 "deps": ["de_crystal_binder"],
                 "xp": 165,
-                "reward": "draconicevolution:basic_wireless_crystal*2 draconicevolution:basic_relay_crystal*2",
+                "reward": "draconicevolution:basic_wireless_crystal draconicevolution:basic_relay_crystal",
                 "desc": [
                     "Mount a Basic Energy I/O Crystal directly on an Energy Pylon or generator, link it to a Basic Energy Relay Crystal for long-range hops, and link that to a Basic Wireless Energy Crystal.",
                     "Use your Crystal Binder to bind the Wireless Energy Crystal directly to every surrounding Fusion Crafting Injector—powering your entire fusion chamber cleanly through midair!",
@@ -2245,8 +2245,8 @@ TREES = [
                 "reward": "draconicevolution:awakened_draconium_block*2 draconicevolution:chaotic_energy_core",
                 "desc": [
                     "SAFETY WARNING: Build your Draconic Reactor FAR away from your main base and colony—ideally in an isolated desert or void dimension—because an uncontained meltdown vaporizes a crater hundreds of blocks wide!",
-                    "Load up to eight Awakened Draconium Blocks into the Reactor Core, charge the Containment Field above 50% and Temperature to 2000°C using your Input Flux Gate, then click Activate and ramp Output slowly while keeping Containment Field strictly above 15–20% and Temperature safely below 8000°C.",
-                    "Use comparators or ComputerCraft automation reading your Stabilizer to throttle Flux Gates automatically and shut the reactor down if Chaos saturation exceeds 90% or containment drops."
+                    "Load Awakened Draconium Blocks as fuel into the Reactor Core. Charge the Containment Field and Temperature with your Input Flux Gate, click Activate, then throttle Output slowly while watching the GUI readouts. Enable Semi-Automated Shutdown, which automatically shuts the reactor down when temperature drops below 2500°C and saturation reaches 99%.",
+                    "Use comparators or ComputerCraft automation reading your Stabilizer to throttle the Flux Gates automatically when the readouts go out of range."
                 ],
             },
             {
@@ -2262,7 +2262,7 @@ TREES = [
                 "xp": 320,
                 "reward": "draconicevolution:rain_sensor draconicevolution:awakened_draconium_ingot*6",
                 "desc": [
-                    "Craft a Celestial Manipulator and power it from your wireless crystal grid to shift time to sunrise, noon, sunset, or midnight and clear or summon storms on command.",
+                    "Craft a Celestial Manipulator (it is gated behind Divine keystones in Vyx-Craft; press R in EMI for the exact recipe) and power it from your wireless crystal grid to shift time to sunrise, noon, sunset, or midnight and clear or summon storms on command.",
                     "Pair it with the Rain Sensor reward to automatically dispel thunderstorms the moment rain threatens your outdoor builds or solar panels.",
                     "Set it atop a tower overlooking your colony or reactor observatory as the ultimate display of cosmic mastery."
                 ],
@@ -2301,7 +2301,7 @@ TREES = [
                 "reward": "draconicevolution:module_core*4 draconicevolution:draconium_ingot*16",
                 "desc": [
                     "Fuse a Wyvern Chestpiece in your Fusion Chamber—unlike traditional four-piece armor, Draconic Evolution 1.21.1 packs your energy shield, flight, speed, and protection into a modular Chestpiece grid!",
-                    "Equip the Chestpiece in your chest or Accessories slot (allowing you to wear favorite armored leggings, boots, and helmets underneath!) and press the Module Grid keybind to install upgrade modules.",
+                    "Equip the Chestpiece in your chest slot and open its Module Grid to install upgrade modules.",
                     "Unlocking the Wyvern Chestpiece immediately opens the Module Grid branch directly below so you can customize shields, flight, and survivability."
                 ],
             },
@@ -2736,8 +2736,8 @@ TREES = [
                 "reward": "draconicevolution:infused_obsidian*32 draconicevolution:awakened_core",
                 "desc": [
                     "Never rely on manual clicking alone to babysit a live Draconic Reactor: wire Flux Gates with redstone signal override modes, Potentiometers, or a ComputerCraft monitor script reading live Stabilizer telemetry.",
-                    "Program an automatic failsafe that throttles your Output Flux Gate to zero and maxes your Input Flux Gate whenever Containment Field dips below 25%, Temperature climbs past 7,800°C, or Fuel Conversion nears 85%.",
-                    "When fuel conversion saturates, click Shut Down, let the core cool to 2,000°C, extract the spent Chaos blocks, and reload fresh Awakened Draconium safely."
+                    "Program an automatic failsafe that throttles your Output Flux Gate and charges your Input Flux Gate to keep the Containment Field and Temperature in a safe range on the GUI readouts.",
+                    "Enable Semi-Automated Shutdown as a backstop. It automatically initiates shutdown when temperature drops below 2500°C and saturation reaches 99%, so you can shut down, let the core cool, extract the spent blocks, and reload fresh Awakened Draconium safely."
                 ],
             },
             {
@@ -2827,7 +2827,7 @@ TREES = [
                 "desc": [
                     "Chaos Islands generate in The End at every multiple of 10,000 blocks along X and Z (such as 10,000 / 0 or 0 / 10,000). Always mark a safe staging platform 300 blocks out with an Advanced Dislocator before engaging.",
                     "Phase 1: Destroy every shielded Chaos Crystal atop the obsidian towers (bait the Guardian's projectiles into shielded crystals or snipe exposed crystals with your Bow). Phase 2: Hug obsidian pillars during the sweeping laser beam and burst the Guardian down.",
-                    "Phase 3: Once the Guardian falls, immediately burrow into the island center, mine the exposed Chaos Crystal with an active Advanced Magnet, and Dislocate away before the island implodes!"
+                    "Phase 3: Once the Guardian falls, burrow into the island center and mine the exposed Chaos Crystal. Keep an Advanced Magnet active so shards do not fall into the void."
                 ],
             },
             {
@@ -2845,7 +2845,7 @@ TREES = [
                 "desc": [
                     "You have united every pinnacle pillar of Vyx-Craft: conquering planetary alloys in Stellaris, forging Awakened & Chaotic Fusion machinery, harnessing Tier 8 plasma storage, and defeating the End's ultimate Chaos Guardian.",
                     "Hold two Chaotic Cores and a Chaotic Energy Core to complete the Draconic Evolution guide—signifying mastery over both atomic engineering and void combat.",
-                    "Make sure all 36 bosses on the Hunt Board are complete for Master Hunter, then return to the Campaign Map to claim Champions of Vyx-Craft!"
+                    "Make sure all 42 bosses on the Hunt Board are complete for Master Hunter, then return to the Campaign Map to claim Champions of Vyx-Craft!"
                 ],
             },
         ],

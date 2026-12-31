@@ -129,14 +129,14 @@
 				{ type: "xp", xp: 240, id: "5B7C24A75A498C88" }
 				{
 					type: "item"
-					item: { id: "goety:soul_ruby", count: 1 }
-					count: 1
+					item: { id: "goety:ectoplasm", count: 1 }
+					count: 4
 					id: "572CF510D62697AF"
 				}
 				{
 					type: "item"
 					item: { id: "vampirism:vampire_fang", count: 1 }
-					count: 8
+					count: 4
 					id: "2C73B73F837C4AA9"
 				}
 			]
@@ -174,7 +174,7 @@
 				{
 					type: "item"
 					item: { id: "malum:hallowed_gold_ingot", count: 1 }
-					count: 6
+					count: 4
 					id: "2FD8F3A8F0564175"
 				}
 				{
@@ -249,21 +249,15 @@
 				{ type: "xp", xp: 330, id: "4F823E20F445B374" }
 				{
 					type: "item"
-					item: { id: "vyx:keystone_necrotic", count: 1 }
-					count: 1
-					id: "1445F38E3A6C3B61"
-				}
-				{
-					type: "item"
 					item: { id: "minecraft:golden_apple", count: 1 }
 					count: 3
-					id: "20BBC5271E9FFA02"
+					id: "1445F38E3A6C3B61"
 				}
 				{
 					type: "item"
 					item: { id: "minecraft:experience_bottle", count: 1 }
 					count: 16
-					id: "3ABAD0B378018548"
+					id: "20BBC5271E9FFA02"
 				}
 			]
 			dependencies: [ "701F6FC1330C6236", "2166DD866AB7D20E", "5A71864666165C81" ]
@@ -287,21 +281,15 @@
 				{ type: "xp", xp: 450, id: "273AAA220E3E259D" }
 				{
 					type: "item"
-					item: { id: "vyx:keystone_necrotic", count: 1 }
-					count: 1
-					id: "2F20D83D474A5843"
-				}
-				{
-					type: "item"
 					item: { id: "malum:hallowed_gold_ingot", count: 1 }
 					count: 6
-					id: "588216BAFE2C218F"
+					id: "2F20D83D474A5843"
 				}
 				{
 					type: "item"
 					item: { id: "minecraft:experience_bottle", count: 1 }
 					count: 24
-					id: "712A98E10CA89C1B"
+					id: "588216BAFE2C218F"
 				}
 			]
 			dependencies: [ "27CE2AAE5385802A" ]

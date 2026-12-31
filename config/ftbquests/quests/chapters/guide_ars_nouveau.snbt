@@ -199,7 +199,7 @@
 				{
 					type: "item"
 					item: { id: "ars_nouveau:source_gem", count: 1 }
-					count: 6
+					count: 1
 					id: "76CCDE509FAEE09B"
 				}
 				{
@@ -389,7 +389,7 @@
 				{
 					type: "item"
 					item: { id: "ars_nouveau:magebloom_fiber", count: 1 }
-					count: 8
+					count: 4
 					id: "4DB74E5E4AEC196A"
 				}
 				{
@@ -745,7 +745,7 @@
 				{
 					type: "item"
 					item: { id: "ars_nouveau:spell_prism", count: 1 }
-					count: 4
+					count: 1
 					id: "420284C8CFBF2452"
 				}
 				{
@@ -789,7 +789,7 @@
 				{
 					type: "item"
 					item: { id: "ars_nouveau:relay_splitter", count: 1 }
-					count: 2
+					count: 1
 					id: "3F67A4CF76EF4163"
 				}
 				{
@@ -1043,7 +1043,7 @@
 				{
 					type: "item"
 					item: { id: "ars_nouveau:warp_scroll", count: 1 }
-					count: 4
+					count: 1
 					id: "30ECD8C5921A5238"
 				}
 			]
@@ -1429,7 +1429,7 @@
 				{
 					type: "item"
 					item: { id: "ars_nouveau:blank_thread", count: 1 }
-					count: 4
+					count: 1
 					id: "27A4FC56675CF668"
 				}
 				{
@@ -1663,7 +1663,7 @@
 				{
 					type: "item"
 					item: { id: "ars_nouveau:mob_jar", count: 1 }
-					count: 4
+					count: 1
 					id: "560563884B2C5F3F"
 				}
 				{

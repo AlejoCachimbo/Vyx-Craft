@@ -775,15 +775,21 @@
 				{ type: "xp", xp: 260, id: "63296B19B91AA141" }
 				{
 					type: "item"
-					item: { id: "jewelry:unique_crit_ring", count: 1 }
-					count: 1
+					item: { id: "jewelry:ruby", count: 1 }
+					count: 2
 					id: "41EA5EB6D65E7634"
+				}
+				{
+					type: "item"
+					item: { id: "jewelry:sapphire", count: 1 }
+					count: 2
+					id: "34E5AAD2D3C7CBC9"
 				}
 				{
 					type: "item"
 					item: { id: "minecraft:netherite_scrap", count: 1 }
 					count: 2
-					id: "34E5AAD2D3C7CBC9"
+					id: "5695EF9075FBCF58"
 				}
 			]
 			dependencies: [ "192C491EEE46AFEF" ]

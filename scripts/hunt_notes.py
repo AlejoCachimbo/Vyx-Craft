@@ -282,7 +282,7 @@ HUNTS = {
     "b_lady_luna": (
         "Lady Luna",
         "divinerpg:lady_luna",
-        "Climb to the fourth layer of Vethea and find a Lunic Altar. Equip a melee weapon, a ranged weapon and an arcana weapon before using a Moon Clock at the altar.|"
+        "Climb to the fourth layer of Vethea and find a Lunic Altar. Buy a Moon Clock from The Hunger for 40 Shiny Pearls. Equip a melee weapon, a ranged weapon and an arcana weapon before using the Moon Clock at the altar.|"
         "Match your damage to Lady Luna’s color. Use melee against red, ranged attacks against green and arcana against blue. Defeat her for credit and collect the Ever-series weapons.",
     ),
 }

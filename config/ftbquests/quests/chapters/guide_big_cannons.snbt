@@ -141,7 +141,7 @@
 				{
 					type: "item"
 					item: { id: "createbigcannons:log_cannon_chamber", count: 1 }
-					count: 2
+					count: 1
 					id: "55492544B67719BC"
 				}
 				{
@@ -217,7 +217,7 @@
 				{
 					type: "item"
 					item: { id: "createbigcannons:wrought_iron_cannon_chamber", count: 1 }
-					count: 2
+					count: 1
 					id: "14A2CE61D0FF3232"
 				}
 				{
@@ -255,7 +255,7 @@
 				{
 					type: "item"
 					item: { id: "createbigcannons:casting_sand", count: 1 }
-					count: 16
+					count: 4
 					id: "72E4BB14D12C1A71"
 				}
 				{
@@ -571,7 +571,7 @@
 				{
 					type: "item"
 					item: { id: "createbigcannons:powder_charge", count: 1 }
-					count: 8
+					count: 4
 					id: "3587D02C2BD21391"
 				}
 				{
@@ -609,7 +609,7 @@
 				{
 					type: "item"
 					item: { id: "createbigcannons:nitropowder", count: 1 }
-					count: 12
+					count: 4
 					id: "455488CFA1D365C6"
 				}
 				{
@@ -653,13 +653,13 @@
 				{
 					type: "item"
 					item: { id: "createbigcannons:solid_shot", count: 1 }
-					count: 4
+					count: 1
 					id: "1F2CB60E60EF5F8B"
 				}
 				{
 					type: "item"
 					item: { id: "createbigcannons:bag_of_grapeshot", count: 1 }
-					count: 4
+					count: 1
 					id: "6DBD451ADBFB8A60"
 				}
 			]
@@ -697,7 +697,7 @@
 				{
 					type: "item"
 					item: { id: "createbigcannons:he_shell", count: 1 }
-					count: 4
+					count: 1
 					id: "398287BB2CC3433C"
 				}
 				{
@@ -735,7 +735,7 @@
 				{
 					type: "item"
 					item: { id: "createbigcannons:ap_shell", count: 1 }
-					count: 4
+					count: 1
 					id: "255A382E3C3F4575"
 				}
 				{
@@ -1081,7 +1081,7 @@
 				{
 					type: "item"
 					item: { id: "create_radar:radar_dish_block", count: 1 }
-					count: 8
+					count: 4
 					id: "57310FE6314C96FA"
 				}
 				{
@@ -1295,7 +1295,7 @@
 				{
 					type: "item"
 					item: { id: "create_radar:identification_transponder", count: 1 }
-					count: 2
+					count: 1
 					id: "23F1E037A40DD698"
 				}
 				{

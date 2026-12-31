@@ -55,9 +55,10 @@ TREES = [{'slug': 'malum',
               'desc': ['Forge a Crude Scythe from three iron ingots, two sticks, and a Refined Soulstone. '
                        'Landing the killing blow on any mob with a scythe splits loose glowing elemental '
                        "spirits matching that creature's nature.",
-                       'Passive animals yield Sacred and Earthen spirits, undead and monsters drop Wicked '
-                       'and Arcane spirits, Nether mobs shed Infernal spirits, and water mobs release '
-                       'Aqueous spirits. Carry a Soulwoven Pouch later so loose spirits never clutter your '
+                       'Cows and sheep yield Sacred and Earthen spirits, pigs and villagers Sacred, and '
+                       'flying creatures Aerial. Zombies yield Wicked, skeletons Arcane and Wicked, witches '
+                       'Wicked and Arcane, while Nether creatures yield Infernal and water creatures '
+                       'Aqueous. Carry a Soulwoven Pouch later so loose spirits never clutter your '
                        'inventory.',
                        'Vyx-Craft Synergy: Once you start EvilCraft, you can craft 2x Wicked Spirits '
                        'deterministically from one Crushed Dark Gem, one Condensed Blood, and one Hex '
@@ -97,7 +98,7 @@ TREES = [{'slug': 'malum',
               'reward': 'malum:soulwoven_pouch malum:runewood_planks*16',
               'desc': ['Plant Runewood Saplings beside your base so you have a renewable supply of '
                        'Runewood logs, saplings, and Runic Sap for pedestals and totems. Craft Spirit Jars '
-                       'from glass and Hallowed Gold or Runewood parts to display and store each spirit '
+                       'from Hallowed Gold and a glass block to display and store each spirit '
                        'type neatly.',
                        'Right-click a Spirit Jar with a spirit to lock its type and deposit your entire '
                        'stack, or punch it to pull spirits back out. You can also place filled Spirit Jars '
@@ -115,7 +116,7 @@ TREES = [{'slug': 'malum',
               'xp': 95,
               'reward': 'malum:hallowed_gold_ingot*4 malum:arcane_spirit*8',
               'desc': ['Place a gold ingot on your Spirit Altar with four Nether Quartz on surrounding '
-                       'pedestals, then infuse it with two Sacred Spirits and one Arcane Spirit to forge '
+                       'pedestals, then infuse it with one Sacred Spirit and one Arcane Spirit to forge '
                        'Hallowed Gold.',
                        "Hallowed Gold anchors Malum's gilded trinkets, Spirit Jars, and higher-tier "
                        'pedestals, and counts as a Tier 2 Dark Magic reagent (#vyx:dark_t2) across '
@@ -139,11 +140,11 @@ TREES = [{'slug': 'malum',
               'desc': ['Infuse an iron ingot on your Spirit Altar alongside four Refined Soulstone on '
                        'pedestals using three Wicked Spirits, one Earthen Spirit, and one Arcane Spirit to '
                        'create Soul-Stained Steel.',
-                       'This dark alloy unlocks upgraded scythes, Soulward armor, Runic Workbenches, and '
-                       'eventually Malignant Pewter. Keep a steady stock of Wicked and Arcane spirits on '
+                       'This dark alloy unlocks upgraded scythes, Soulward armor, and eventually '
+                       'Malignant Pewter. Keep a steady stock of Wicked and Arcane spirits on '
                        'hand because nearly every mid-game Malum machine requires it.',
-                       "Vyx-Craft Remembrance: Defeating The Graveyard's Corrupted Champion yields "
-                       'Corruption, which combines with a Dark Iron Ingot and an iron ingot for 4x '
+                       'Vyx-Craft Remembrance: Corruption from Graveyard crypt loot and corrupted mobs '
+                       'combines with a Dark Iron Ingot and an iron ingot for 4x '
                        'Soul-Stained Steel Ingots.'],
               'legacy': 'guide_malum_evilcraft:malum_soul_stained_steel'},
              {'id': 'malum_soulwood_workbench',
@@ -160,9 +161,10 @@ TREES = [{'slug': 'malum',
               'desc': ['Infuse a Runewood Sapling into a Soulwood Sapling (or trigger a Corrupted Totemic '
                        'Rite on a growing sapling) and plant it away from valuable crops—its roots spread '
                        'Blighted Earth and yield Soulwood Logs and Cursed Sap.',
-                       'Craft the Runic Workbench using Tainted Rock, Soul-Stained Steel, and Hallowed '
-                       'Gold. Right-click a Spirit Slab or Tainted/Twisted Rock onto the workbench with '
-                       'matching spirits to carve wearable Runes that empower your Accessories brooch slots.'],
+                       'Craft the Runic Workbench on your Spirit Altar with Sacred, Arcane, and Aqueous '
+                       'spirits, Runewood planks, Soulwoven Silk, Hallowed Gold, and a Runewood Item '
+                       'Pedestal. Socket a rune shape slate into the workbench with Tainted or Twisted Rock '
+                       'and matching spirits to carve wearable Runes for your Accessories brooch slots.'],
               'legacy': 'guide_malum_evilcraft:malum_soulwood_workbench'},
              {'id': 'malum_spirit_crucible',
               'title': 'Spirit Crucible & Spirit Focusing',
@@ -181,8 +183,8 @@ TREES = [{'slug': 'malum',
                        'Craft an Alchemical Impetus and infuse it into metal Impetus cores (Iron, Gold, '
                        'Copper, Silver, Lead, and more). Placing an Impetus inside the Crucible generates '
                        'metal Nodes that smelt directly into nuggets without consuming the ore.',
-                       'When an Impetus fractures from heavy use, repair it cleanly on a Repair Pylon with '
-                       'Alchemical Calx so your transmutation line runs indefinitely.'],
+                       'When an Impetus fractures from heavy use, repair it on a Repair Pylon with its '
+                       'repair material and spirits (check EMI) so your transmutation line keeps running.'],
               'legacy': 'guide_malum_evilcraft:malum_spirit_crucible'},
              {'id': 'malum_weeping_well',
               'title': 'The Weeping Well & Void Salts',
@@ -198,8 +200,8 @@ TREES = [{'slug': 'malum',
               'desc': ['Explore deep deepslate layers near bedrock to uncover a Weeping Well—a dark '
                        'Tainted Rock shrine framing a swirling black void pool. Toss Hex Ash into the well '
                        'and wait a moment for Void Salts to be spat out to the south.',
-                       'Never jump into the abyss unprepared! Toss Tainted Rock or other void-catalyzable '
-                       'offerings shown in EMI to harvest Null Slate and Void Salts. If the well spits an '
+                       'Never jump into the abyss unprepared! Toss Hex Ash for Void Salts or Refined '
+                       'Soulstone for Null Slate (check EMI for other offerings). If the well spits an '
                        'item straight back unchanged, verify the exact recipe in EMI before throwing a '
                        'full stack.',
                        "Void Salts count as a Tier 4 Dark Magic catalyst (#vyx:dark_t4) in Vyx-Craft's "
@@ -216,8 +218,8 @@ TREES = [{'slug': 'malum',
               'shape': 'diamond',
               'xp': 290,
               'reward': 'malum:umbral_spirit*4 malum:eldritch_spirit*4',
-              'desc': ['Feed high-tier offerings into the Weeping Well to condense Mnemonic Fragments and '
-                       "Malignant Lead—the raw building blocks of Malum's deepest eldritch craftwork.",
+              'desc': ['Feed Raw or Refined Brilliance into the Weeping Well for Mnemonic Fragments, and '
+                       "Cthonic Gold for Malignant Lead, the raw building blocks of Malum's deepest eldritch craftwork.",
                        'Unlock the Encyclopedia Esoterica by offering your Encyclopedia Arcana to the '
                        'Weeping Well so every Void-infused recipe, Malignant weapon, and Soul-resonating '
                        'trinket becomes visible in-game.'],
@@ -234,7 +236,7 @@ TREES = [{'slug': 'malum',
               'size': 1.3,
               'xp': 450,
               'reward': 'malum:malignant_pewter_plating*4 malum:void_salts*8',
-              'desc': ['In Vyx-Craft, Malignant Pewter is realm-gated to The Otherside and cross-lane '
+              'desc': ['In Vyx-Craft, Malignant Pewter needs Reinforced Echo Shards (Warden Carapace, echo shards, and phantom membranes) and cross-lane '
                        'mastery. Craft 2x Malignant Pewter Ingots using four Reinforced Echo Shards '
                        '(Deeper & Darker), two Soul-Stained Steel Ingots, two Tier 2 Dark Magic items '
                        '(#vyx:dark_t2), and one Tier 2 Bruiser item (#vyx:bruiser_t2).',
@@ -258,9 +260,9 @@ TREES = [{'slug': 'malum',
               'desc': ['Craft a Runewood Totem Base and a Totemic Staff, then stack up to five Runewood '
                        'Logs vertically directly on top of the base. Right-click each log with an '
                        'elemental spirit to carve glowing spirit runes into the pillar.',
-                       'Activate the completed totem by right-clicking the base with your Totemic Staff. '
-                       'Combinations like Sacred + Sacred heal nearby players and grow animals, while '
-                       'Earthen + Earthen boosts crops and breaks stone into deepslate.'],
+                       'Totems activate on their own when enough arcana flows through them. Holding the '
+                       'Totemic Staff visualizes the area each totem can affect. Rites like Healing mend '
+                       'nearby creatures, Nurturing ages animals, and Soaking grows crops.'],
               'legacy': 'guide_malum_evilcraft:malum_runewood_totem'},
              {'id': 'malum_repair_pylon',
               'title': 'Arcana & Repair Pylons',
@@ -273,9 +275,9 @@ TREES = [{'slug': 'malum',
               'shape': 'circle',
               'xp': 90,
               'reward': 'malum:alchemical_calx*8 malum:arcane_charcoal*8',
-              'desc': ['Place Arcana Pylons near your Spirit Altar or Crucible to channel stored spirits '
-                       'cleanly without manual throwing. Load Repair Pylons with Alchemical Calx next to '
-                       'your Spirit Crucible so fractured Impetus items mend automatically.',
+              'desc': ['Place Arcana Pylons near your Spirit Altar to accelerate infusion '
+                       'with spirits (each pylon adds speed, up to four). Socket a damaged item into a nearby holder '
+                       'with its repair material and spirits to repair it on a Repair Pylon.',
                        'Repair Pylons can also restore damaged Malum tools and armor placed on nearby '
                        'pedestals, making them a cornerstone of an automated dark-magic workshop.'],
               'legacy': 'guide_malum_evilcraft:malum_repair_pylon'},
@@ -290,11 +292,11 @@ TREES = [{'slug': 'malum',
               'shape': 'circle',
               'xp': 95,
               'reward': 'malum:ring_of_esoteric_spoils malum:hallowed_gold_nugget*12',
-              'desc': ['Shape Hallowed Gold and leather into Gilded Rings and Gilded Belts—the blanks for '
+              'desc': ['Shape Hallowed Gold and leather into Gilded Rings, and Hallowed Gold, leather, and a Refined Soulstone into Gilded Belts, the blanks for '
                        "Malum's powerful accessory trinket catalog. Infuse them on your Spirit Altar to "
                        'specialize into spirit looting, healing, mining, or raw melee damage.',
-                       'Start with the Ring of Esoteric Spoils to gain extra spirits from every scythe '
-                       'kill, dramatically accelerating all downstream altar recipes.'],
+                       'The Ring of Esoteric Spoils, infused from an Ornate Ring, lets you reap an '
+                       'additional spirit from every slain soul.'],
               'legacy': 'guide_malum_evilcraft:malum_gilded_trinkets'},
              {'id': 'malum_soul_steel_scythe',
               'title': 'Soul-Stained Steel Scythe',
@@ -311,8 +313,7 @@ TREES = [{'slug': 'malum',
                        'Wicked, Earthen, and Arcane spirits. The Soul-Stained Steel Scythe delivers '
                        'stronger sweeping arcs, higher durability, and superior spirit yield.',
                        "Enchant it with Malum's Rebound or Spirit Plunder enchantments to throw your "
-                       'scythe like a returning boomerang and harvest double spirit drops from tough '
-                       'mobs.'],
+                       'scythe like a returning boomerang and reap extra spirits when shattering a soul.'],
               'legacy': 'guide_malum_evilcraft:malum_soul_steel_scythe'},
              {'id': 'malum_runic_inscriptions',
               'title': 'Runic Brooches & Spirit Runes',
@@ -350,7 +351,7 @@ TREES = [{'slug': 'malum',
               'legacy': 'guide_malum_evilcraft:malum_tyrving'},
              {'id': 'malum_weight_of_worlds',
               'title': 'Weight of Worlds',
-              'subtitle': 'Unleash devastating guaranteed critical cleaves',
+              'subtitle': 'Sometimes strikes with critical force; kills guarantee the next critical strike',
               'x': 22.5,
               'y': -2.5,
               'deps': ['malum_tyrving'],
@@ -359,9 +360,9 @@ TREES = [{'slug': 'malum',
               'shape': 'diamond',
               'xp': 250,
               'reward': 'malum:earthen_spirit*12 malum:soul_stained_steel_ingot*4',
-              'desc': ['Forge Weight of Worlds at the Spirit Altar with Soul-Stained Steel, Hallowed Gold, '
-                       'and Earthen and Wicked spirits. This colossal battleaxe swings slowly but triggers '
-                       'devastating critical shockwaves on every fully charged strike.',
+              'desc': ['Forge Weight of Worlds at the Spirit Altar from a Soul-Stained Steel Axe with two '
+                       'Malignant Pewter Ingots and Earthen, Wicked, and Eldritch spirits. This colossal battleaxe swings slowly, sometimes strikes with critical force, and a kill with it guarantees a critical strike on your next swing. '
+                       '',
                        'Pair Weight of Worlds with Soulward rings and attack-speed runes to cleave through '
                        'clustered dungeon packs and stagger elite bosses.'],
               'legacy': 'guide_malum_evilcraft:malum_weight_of_worlds'},
@@ -376,9 +377,9 @@ TREES = [{'slug': 'malum',
               'shape': 'diamond',
               'xp': 300,
               'reward': 'malum:mnemonic_fragment*4 malum:void_salts*4',
-              'desc': ['Combine Mnemonic Fragments, Malignant Lead, and Soulwood on the Spirit Altar to '
-                       'construct the Mnemonic Hex Staff. Charging and firing the staff launches homing '
-                       'bolts of arcane spirit energy that scale with your Magic Proficiency.',
+              'desc': ['Infuse a Totemic Staff on the Spirit Altar with Mnemonic Fragments, Soul-Stained Steel Ingots, Soulwood planks, and Wicked, Aerial, Aqueous, and Eldritch spirits to '
+                       'construct the Mnemonic Hex Staff. It launches balls of liquefied Wicked spirit, holds up to 2 charges, and recharges itself from your soul. '
+                       '',
                        'Pair it with arcane-damage rings and Runes of Spell Mastery for a pure caster '
                        'loadout that never runs dry of ammunition.'],
               'legacy': 'guide_malum_evilcraft:malum_mnemonic_staff'},
@@ -394,11 +395,9 @@ TREES = [{'slug': 'malum',
               'size': 1.2,
               'xp': 420,
               'reward': 'malum:malignant_stronghold_leggings malum:malignant_stronghold_boots',
-              'desc': ['Upgrade your Soul-Stained Steel armor using Malignant Pewter Plating and Void '
-                       'Salts at the Spirit Altar to forge Malignant Stronghold Armor.',
-                       'Each piece amplifies Malignant Conversion—translating your defensive and magical '
-                       'attributes into devastating resonance bonuses—and grants massive Soulward '
-                       'shielding capable of shrugging off Cataclysm and Otherside boss hits.'],
+              'desc': ['Upgrade your Soul-Stained Steel armor at the Spirit Altar with Malignant Pewter Plating and Soulwoven Silk to '
+                       'forge Malignant Stronghold Armor.',
+                       'With the full set equipped, incoming harm is halved. Malignant Conversion absorbs magic you take and builds a Malignant Aegis barrier that can nullify most inbound harm. This armor has no Soul Ward shield. '],
               'legacy': 'guide_malum_evilcraft:malum_malignant_armor'},
              {'id': 'malum_soulwood_totem',
               'title': 'Soulwood Totems & Corrupted Rites',
@@ -412,15 +411,15 @@ TREES = [{'slug': 'malum',
               'xp': 140,
               'reward': 'malum:soulwood_planks*16 malum:cursed_sap*4',
               'desc': ['Build a Soulwood Totem Base and stack Soulwood Logs to unlock Corrupted '
-                       'Rites—inverted versions of standard Runewood totems. Corrupted rites can shear '
-                       'sheep, accelerate mob drops, convert stone into ore-bearing blocks, or inflict '
-                       'curses on hostile intruders.',
-                       "Place Rite Anchors to extend a totem's active radius cleanly across larger farms "
-                       'or defensive perimeters.'],
+                       'Rites in inverted versions of standard Runewood totems. Soulwood rites produce '
+                       'vastly different effects, and their locus transmutes blocks along transmutation '
+                       'trees (stone becomes cobblestone, then gravel, then sand, and finally blight).',
+                       "Socket Rite Anchors with spirit arcana to define a travel vector that directs and "
+                       'augments any passing rite locus.'],
               'legacy': 'guide_malum_evilcraft:malum_soulwood_totem'},
              {'id': 'malum_spirit_necklaces',
               'title': 'Arcane Necklaces & Mystic Mirrors',
-              'subtitle': 'Amplify Soulward absorption and magical retaliation',
+              'subtitle': 'Focus spirit energy into your other trinkets',
               'x': 12.5,
               'y': -5.0,
               'deps': ['malum_gilded_trinkets'],
@@ -429,12 +428,12 @@ TREES = [{'slug': 'malum',
               'shape': 'square',
               'xp': 145,
               'reward': 'malum:necklace_of_blissful_harmony malum:astral_weave*4',
-              'desc': ['Craft an Ornate Necklace from Hallowed Gold and Spectral/Astral materials, then '
+              'desc': ['Craft an Ornate Necklace from a Soul-Stained Steel Ingot and three string, then '
                        'infuse it into specialized spirit pendants like the Necklace of the Mystic Mirror '
                        'or Necklace of the Narrow Edge.',
-                       'The Mystic Mirror reflects incoming damage back through your Soulward barrier, '
-                       'turning defensive warding into free counterattack damage during intense boss '
-                       'duels.'],
+                       'The Mystic Mirror focuses excess energy from arcana you pick up and redistributes '
+                       'it to your other trinkets, increasing the effect of any that act on collecting '
+                       'spirits.'],
               'legacy': 'guide_malum_evilcraft:malum_spirit_necklaces'},
              {'id': 'malum_soul_steel_armor',
               'title': 'Soul-Stained Steel Armor',
@@ -447,7 +446,7 @@ TREES = [{'slug': 'malum',
               'shape': 'square',
               'xp': 165,
               'reward': 'malum:soul_stained_steel_leggings malum:soul_stained_steel_boots',
-              'desc': ['Smith Soul-Stained Steel Plating and Soulwoven Silk into Soul-Stained Steel Armor. '
+              'desc': ['Infuse an iron armor piece at the Spirit Altar with Soul-Stained Steel Plating, Refined Soulstone, and Twisted Rock to make Soul-Stained Steel Armor. '
                        'Wearing the set grants a recharging Soulward shield bar above your health that '
                        'absorbs heavy blows before your hearts take damage.',
                        'This set also serves as the direct upgrade base for endgame Malignant Stronghold '
@@ -465,8 +464,8 @@ TREES = [{'slug': 'malum',
               'xp': 185,
               'reward': 'malum:ring_of_echoing_arcana malum:astral_weave*6',
               'desc': ['Infuse a Ring of Arcane Prowess to supercharge your magic damage and scythe '
-                       "energy, and craft a Resonance Tuner to link and adjust Malum's waveform totems and "
-                       'spirit relays.',
+                       "energy, and craft a Resonance Tuner to dampen Crucible instability (the process "
+                       'takes longer, but instability drops sharply).',
                        'Combining Arcane Prowess with Echoing Arcana and Soulward gear turns Malum into a '
                        "cohesive spell-blade kit that pairs naturally with Iron's Spells or Ars Nouveau."],
               'legacy': 'guide_malum_evilcraft:malum_soulward_resonance'},
@@ -482,8 +481,9 @@ TREES = [{'slug': 'malum',
               'xp': 220,
               'reward': 'malum:belt_of_the_prospector malum:refined_brilliance*8',
               'desc': ['Infuse a Gilded Belt with Soul-Stained Steel, Twisted Rock, and Wicked Spirits to '
-                       'create the Belt of the Magebane. It dramatically expands your Soulward pool and '
-                       'shrugs off incoming magical attacks.',
+                       'create the Belt of the Magebane. It greatly speeds Soul Ward recovery, slightly '
+                       'raises Soul Ward capacity, and converts magical damage taken into immediate Soul '
+                       'Ward recovery.',
                        'Swap between the Belt of the Magebane for boss fights and the Belt of the '
                        'Prospector when mining underground for bonus ore fortune.'],
               'legacy': 'guide_malum_evilcraft:malum_magebane_belt'}]},
@@ -503,8 +503,8 @@ TREES = [{'slug': 'malum',
               'size': 1.2,
               'xp': 25,
               'reward': 'evilcraft:dark_gem*4 evilcraft:condensed_blood*4',
-              'desc': ['Craft Origins of Darkness by combining a book with a Dark Gem (or tossing a book '
-                       'onto a Blood Stain in the world). Every EvilCraft machine, promise tier, '
+              'desc': ['Obtain Origins of Darkness by feeding a Darkened Apple (an apple plus a Dark Gem) to a mob and quickly throwing a book at the anomaly it leaves behind. '
+                       'Every EvilCraft machine, promise tier, '
                        'multiblock, and broom part is documented inside.',
                        'Follow this lower branch to build a self-sustaining Blood economy that repairs '
                        'gear, strips enchantments, controls weather, and feeds cross-mod dark-magic '
@@ -520,7 +520,7 @@ TREES = [{'slug': 'malum',
               'icon': 'evilcraft:dark_gem',
               'shape': 'square',
               'xp': 40,
-              'reward': 'evilcraft:dark_gem_crushed*4 evilcraft:dark_spike*8',
+              'reward': 'evilcraft:dark_gem_crushed*2 evilcraft:dark_spike*8',
               'desc': ['Mine Dark Ore and Deepslate Dark Ore deep underground for Dark Gems. To obtain '
                        'Crushed Dark Gem directly from ore, you MUST mine Dark Ore using a pickaxe '
                        'enchanted with Fortune and without Silk Touch—plain or Silk Touch picks drop zero '
@@ -542,8 +542,8 @@ TREES = [{'slug': 'malum',
               'desc': ['Craft Dark Spikes from Dark Gems and iron ingots, then assemble a Blood Extractor '
                        'with three Dark Spikes, a glass block, and a Dark Gem. Carry it in your inventory '
                        'while slaying mobs to siphon liquid blood automatically.',
-                       'Build a Dark Tank from two Dark Gems, two iron ingots, and glass panes to store '
-                       'thousands of millibuckets of blood—Shift-right-click a Dark Tank to toggle '
+                       'Build a Dark Tank from two Dark Gems, two iron ingots, and one glass block to store '
+                       'about sixteen buckets of blood. Shift-right-click a Dark Tank to toggle '
                        'auto-supply into held blood items or adjacent machines, and place Spiked Plates on '
                        'a mob kill floor for passive blood farming.'],
               'legacy': 'guide_malum_evilcraft:evil_blood_extractor'},
@@ -633,12 +633,12 @@ TREES = [{'slug': 'malum',
               'shape': 'square',
               'xp': 215,
               'reward': 'evilcraft:vengeance_essence*8 evilcraft:piercing_vengeance_focus',
-              'desc': ['Craft a Vengeance Ring from iron, Crushed Dark Gems, and gold, then toggle it '
+              'desc': ['Craft a Vengeance Ring from four iron ingots and four Crushed Dark Gems, then toggle it '
                        'active when slaying mobs to summon invisible Vengeance Spirits into view. Warning: '
                        'active spirits will aggro onto you!',
                        'Hold right-click with a Vengeance Focus aimed at a Vengeance Spirit to freeze it '
                        'solid and harvest Vengeance Essence—a Tier 3 Dark Magic reagent (#vyx:dark_t3) '
-                       'required for Spirit Furnaces and endgame recipes.'],
+                       'used in Blood Infuser recipes such as Garmonbozia and endgame recipes.'],
               'legacy': 'guide_malum_evilcraft:evil_vengeance_ring'},
              {'id': 'evil_box_closure',
               'title': 'Box of Eternal Closure',
@@ -651,8 +651,8 @@ TREES = [{'slug': 'malum',
               'shape': 'square',
               'xp': 235,
               'reward': 'evilcraft:box_of_eternal_closure evilcraft:ender_tear*4',
-              'desc': ['Craft a Box of Eternal Closure using Crushed Dark Gems, an Ender Chest, and a '
-                       'Weakness potion. Place the open box on the ground near a Vengeance Spirit you have '
+              'desc': ['Craft a Box of Eternal Closure using six Crushed Dark Gems, an Ender Chest, and two '
+                       'Weakness potions. Place the open box on the ground near a Vengeance Spirit you have '
                        'frozen with your Vengeance Focus.',
                        'The box pulls the spirit inside and snaps shut, capturing the exact mob type whose '
                        'soul spawned it. Pick up the sealed box and label it for your Spirit Furnace.'],
@@ -667,8 +667,8 @@ TREES = [{'slug': 'malum',
               'icon': 'evilcraft:spirit_furnace',
               'shape': 'hexagon',
               'xp': 280,
-              'reward': 'evilcraft:dark_blood_brick*16 evilcraft:spirit_reanimator',
-              'desc': ['Infuse Stone Bricks with Blood in a Tier 2 Blood Infuser to produce Dark Blood '
+              'reward': 'evilcraft:dark_blood_brick*8 evilcraft:spirit_reanimator',
+              'desc': ['Craft Dark Bricks from Stone Bricks and a Dark Block, then infuse them with Blood in a Tier 2 Blood Infuser to produce Dark Blood '
                        'Bricks, then build a hollow cube (minimum 3x3x3, larger for tall mobs like '
                        'Endermen or Withers) with one Spirit Furnace block embedded in a wall.',
                        'Pipe blood into the Spirit Furnace and insert a filled Box of Eternal Closure. The '
@@ -687,8 +687,7 @@ TREES = [{'slug': 'malum',
               'size': 1.2,
               'xp': 360,
               'reward': 'evilcraft:mace_of_distortion evilcraft:dark_power_gem*2',
-              'desc': ['Upgrade a Mace of Distortion using Blood Infuser rituals, Dark Power Gems, and '
-                       "Vengeance Essence to forge EvilCraft's apex weapon: the Mace of Destruction.",
+              'desc': ['Craft the Mace of Destruction in a crafting grid from two Garmonbozia, one Empowered Inverted Potentia, and two Dark Sticks. Garmonbozia is made in a Tier 3 Blood Infuser from materialized Vengeance Essence and a huge amount of blood.',
                        'Charge it with liquid blood from a Dark Tank and hold right-click to unleash '
                        'massive shockwave explosions that obliterate enemy squads and bosses alike. Toggle '
                        'power levels with Shift-right-click so you do not accidentally crater your own '
@@ -722,12 +721,12 @@ TREES = [{'slug': 'malum',
               'icon': 'evilcraft:purifier',
               'shape': 'circle',
               'xp': 145,
-              'reward': 'evilcraft:blook*4 minecraft:book*8',
+              'reward': 'evilcraft:blook*2 minecraft:book*8',
               'desc': ['Build a Purifier and fill its basin with three buckets of blood, then infuse '
                        'ordinary books in your Blood Infuser into Blooks. Right-click an enchanted piece '
                        'of loot into the Purifier along with a Blook.',
-                       'The Purifier strips one enchantment cleanly onto the Blook—turning it into a '
-                       'reusable enchanted book—and can also strip negative curses off prized gear without '
+                       'The Purifier strips one enchantment cleanly onto the Blook—turning it into an '
+                       'enchanted book—and can also strip negative curses off prized gear without '
                        'destroying the item.'],
               'legacy': 'guide_malum_evilcraft:evil_purifier_blook'},
              {'id': 'evil_env_accumulator',
@@ -745,8 +744,8 @@ TREES = [{'slug': 'malum',
                        'Accumulators—toss items like Potentia Spheres or Biome Extracts into their beam to '
                        'transform them using the current weather.',
                        'Once you have an Environmental Accumulation Core, craft the Sanguinary '
-                       'Environmental Accumulator to run every weather-infusion recipe right inside your '
-                       'base using Blood instead of waiting for storms.'],
+                       'Environmental Accumulator from it with a Thaumium Ingot, a Blood Infusion Core, '
+                       'Garmonbozia, and Cobblestone to run every weather-infusion recipe right inside your base using Blood instead of waiting for storms. The Sanguinary Accumulator needs eight blood tanks spread around it to run.'],
               'legacy': 'guide_malum_evilcraft:evil_env_accumulator'},
              {'id': 'evil_weather_containers',
               'title': 'Weather Containers & Entangled Chalice',
@@ -911,8 +910,7 @@ TREES = [{'slug': 'malum',
               'shape': 'hexagon',
               'desc': ['Craft the Colossal Blood Chest core from Reinforced Undead Planks and a Blood '
                        'Infusion Core, then build its 3x3x3 hollow Reinforced Undead Plank multiblock.',
-                       'It repairs multiple damaged tools and armor pieces at once at a much lower Blood '
-                       'cost per durability point than a standard Blood Chest, and accepts Promise '
+                       'It repairs multiple damaged tools and armor pieces at once. Its base blood usage is higher than a standard Blood Chest, but it becomes more efficient the more items are being repaired simultaneously, and it accepts Promise '
                        'upgrades.']},
              {'id': 'evil_spirit_reanimator',
               'title': 'Spirit Reanimator',
@@ -1020,9 +1018,9 @@ TREES = [{'slug': 'malum',
               'desc': ["Draw Aviar's Circle in White Chalk using the Dictionary of Spirits preview, place "
                        'the Golden Sacrificial Bowl in the center, and set four Sacrificial Bowls around '
                        'it loaded with iron, gold, copper, and silver ingots.',
-                       'Bind a Book of Binding (Foliot) with your Dictionary of Spirits in a crafting '
-                       'grid, then right-click the center bowl to summon a Foliot Crusher. Toss raw ores '
-                       'or ingots at its feet to crush them into 2x dusts—note that Vyx-Craft keeps '
+                       'Bind a Book of Binding (Foliot) from an empty Book of Binding and four blue dye, '
+                       'then right-click the center bowl to summon a Foliot Crusher. Toss raw ores at its feet to crush them into 2x dusts. '
+                       'Note that Vyx-Craft keeps '
                        'Occultism as your primary silver refining route!']},
              {'id': 'occ_gold_chalk',
               'title': 'Golden Chalk & Djinni Pentacles',
@@ -1085,9 +1083,9 @@ TREES = [{'slug': 'malum',
               'size': 1.2,
               'xp': 225,
               'reward': 'occultism:afrit_essence minecraft:blaze_rod*6',
-              'desc': ["Draw Abras' Open Conjure with White, Golden, and Purple Chalk, candles, and Wither "
-                       'Skeleton Skulls to summon an Unbound Afrit—defeat the fiery demon in combat to '
-                       'claim Afrit Essence.',
+              'desc': ["Draw Kandar's Open Conjure (see the Dictionary preview for its chalks, candles, and skulls), load netherrack, iesnium ingots, a flint and steel, and gunpowder into sacrificial bowls, sacrifice a cow, and summon an Unbound Afrit. Defeat it in combat to "
+                       'claim Afrit Essence.'
+                       '',
                        'Vyx-Craft Synergy Shortcut: If you also progress Malum, you can craft 2x Afrit '
                        'Essence shapelessly from one Malum Infernal Spirit, one Hallowed Gold Ingot, one '
                        'Spirit Attuned Gem, and one Blaze Rod!',
@@ -1104,7 +1102,7 @@ TREES = [{'slug': 'malum',
               'shape': 'diamond',
               'xp': 265,
               'reward': 'occultism:raw_iesnium*6 occultism:spirit_attuned_crystal*2',
-              'desc': ['Combine Impure White Chalk with Afrit Essence and Nether Wart or Blaze reagents '
+              'desc': ['Combine Impure White Chalk with Afrit Essence, a Torchflower, and an Infernal Spirit (from Malum) '
                        '(check EMI) and toss it into Spiritfire to forge crimson Red Chalk.',
                        'Use Red Chalk to draw high-order pentacles and bind an Afrit Crusher—turning every '
                        'raw ore (including rare Nether Iesnium and modded metals) into 4x dust at '
@@ -1138,8 +1136,8 @@ TREES = [{'slug': 'malum',
               'size': 1.3,
               'xp': 450,
               'reward': 'occultism:iesnium_block occultism:spirit_attuned_crystal*4',
-              'desc': ['Bind a Book of Binding (Marid) inside a full Red-Chalk Marid pentacle flanked by '
-                       'Spirit Attuned Crystals and Sacrificial Bowls to summon a Marid Crusher.',
+              'desc': ['Bind a Book of Binding (Marid) inside a full Red-Chalk Marid pentacle (see the Dictionary preview), and load diamond blocks, iesnium blocks, emerald blocks, netherite blocks, and a ghast tear into sacrificial bowls to '
+                       'summon a Marid Crusher.',
                        'A Marid Crusher turns a single raw ore into 6x ore dust—the highest non-industrial '
                        'ore multiplier in Vyx-Craft. Pipe Dimensional Mineshaft outputs straight to your '
                        'Marid Crusher and into AE2 or Dimensional Storage for limitless ingots.']},
@@ -1154,7 +1152,7 @@ TREES = [{'slug': 'malum',
               'shape': 'square',
               'xp': 130,
               'reward': 'occultism:otherstone_pedestal minecraft:ender_pearl*4',
-              'desc': ['Draw the Djinni crafting pentacle with White and Golden Chalk, load four Quartz '
+              'desc': ['Draw the Djinni crafting pentacle with White and Golden Chalk, load three Quartz '
                        'Blocks and an Ender Pearl onto surrounding Sacrificial Bowls, and activate the '
                        'center with a bound Djinni book to forge a Dimensional Matrix.',
                        'This floating crystal core houses your entire magical inventory—once mounted onto '
@@ -1173,8 +1171,8 @@ TREES = [{'slug': 'malum',
               'xp': 155,
               'reward': 'occultism:storage_stabilizer_tier1 minecraft:hopper*2',
               'desc': ['Run the Foliot crafting ritual with an Otherstone Pedestal, two copper ingots, and '
-                       'a gold ingot to create the Storage Actuator Base, then place your Dimensional '
-                       'Matrix directly on top to form the Dimensional Storage Actuator.',
+                       'a gold ingot to create the Storage Actuator Base, then combine it with your Dimensional '
+                       'Matrix in a crafting grid to form the Dimensional Storage Actuator.',
                        'Open the Actuator to search, sort, and craft directly from stored stacks—zero '
                        'power cables required! Point up to six Storage Stabilizers at the floating crystal '
                        'to multiply its capacity dramatically.']},
@@ -1240,8 +1238,8 @@ TREES = [{'slug': 'malum',
               'shape': 'square',
               'xp': 230,
               'reward': 'occultism:magic_lamp_empty minecraft:experience_bottle*12',
-              'desc': ['Craft an Empty Magic Lamp using Iesnium and silver, then bind a Foliot Miner '
-                       'inside via ritual with an Iesnium Pickaxe (or Infused Pickaxe), iron, and gravel. '
+              'desc': ['Craft an Empty Magic Lamp from a Spirit Attuned Gem and five silver ingots, then bind a Foliot Miner '
+                       'inside via ritual with an Iesnium Pickaxe, iron, and gravel. '
                        'Slot the finished lamp into your Dimensional Mineshaft.',
                        'Enchant your Miner Lamp with Unbreaking, Mending, Efficiency, and Fortune—or '
                        'automate blood repair via an EvilCraft Blood Chest—so it mines indefinitely '
@@ -1257,7 +1255,7 @@ TREES = [{'slug': 'malum',
               'shape': 'square',
               'xp': 265,
               'reward': 'occultism:spirit_attuned_crystal*2 minecraft:diamond*4',
-              'desc': ['Bind a Djinni Ore Miner inside an Empty Magic Lamp at a Djinni crafting pentacle. '
+              'desc': ['Upgrade your Foliot Miner Lamp into a Djinni Ore Miner Lamp at a Djinni crafting pentacle. '
                        'Unlike the unspecialized Foliot lamp, the Djinni filters out filler stone and '
                        'returns pure Overworld and Nether ores.',
                        'Route its output straight into your Crusher spirit or an Oritech/Create '
@@ -1275,7 +1273,7 @@ TREES = [{'slug': 'malum',
               'reward': 'occultism:afrit_essence occultism:raw_iesnium*6',
               'desc': ['Craft an Afrit Deep Miner Lamp using Red Chalk pentacles and Afrit-tier binding. '
                        'The Afrit descends deeper into the mining dimension, returning richer hauls of '
-                       'diamonds, Ancient Debris, Iesnium, and modded ores per cycle.',
+                       'ores plus some deepslate ores per cycle. Ancient Debris and Iesnium ore come from the Marid miner.',
                        'Give it maximum Efficiency and Unbreaking—and keep a Blood Chest or Mending repair '
                        'loop ready—to flood your base with late-game resources.']},
              {'id': 'occ_stabilizer_t1',
@@ -1292,11 +1290,10 @@ TREES = [{'slug': 'malum',
               'desc': ['Place a Tier 1 Storage Stabilizer within five blocks of your Dimensional Storage '
                        'Actuator, aimed directly at the floating Dimensional Matrix crystal with an '
                        'unobstructed line of sight.',
-                       'You can point up to six stabilizers (one on each side, plus above and below) at a '
-                       'single Actuator to scale its item capacity into the hundreds of thousands.']},
+                       'Each Tier 1 Stabilizer adds 64 item types and 512,000 items of capacity, so a row of stabilizers scales a single Actuator into the millions.']},
              {'id': 'occ_stabilizer_t2',
               'title': 'Storage Stabilizer • Tier 2',
-              'subtitle': 'Upgrade stabilizer frames with gold and Spirit Attuned Gems',
+              'subtitle': 'Upgrade stabilizer frames with silver and Spirit Attuned Gems',
               'x': 17.5,
               'y': -5.0,
               'deps': ['occ_stabilizer_t1'],
@@ -1305,8 +1302,8 @@ TREES = [{'slug': 'malum',
               'shape': 'circle',
               'xp': 160,
               'reward': 'occultism:spirit_attuned_gem*4 minecraft:gold_ingot*8',
-              'desc': ['Upgrade your Tier 1 Stabilizer in a Djinni crafting ritual with Spirit Attuned '
-                       'Gems and gold to forge a Tier 2 Storage Stabilizer, doubling its slot expansion.',
+              'desc': ['Upgrade your Tier 1 Stabilizer in a Djinni crafting ritual with a Silver Block, '
+                       'a Ghast Tear, and two Spirit Attuned Gems to forge a Tier 2 Storage Stabilizer, doubling its slot expansion.',
                        "Check the Dimensional Storage Actuator's GUI tooltip after placing each stabilizer "
                        'to verify the beam locked on and raised your maximum item count.']},
              {'id': 'occ_stabilizer_t3',
@@ -1320,8 +1317,8 @@ TREES = [{'slug': 'malum',
               'shape': 'square',
               'xp': 210,
               'reward': 'occultism:iesnium_ingot*2 minecraft:diamond*4',
-              'desc': ['Infuse a Tier 2 Stabilizer with Iesnium and diamond-grade reagents to construct a '
-                       'Tier 3 Storage Stabilizer. Each Tier 3 unit adds huge storage headroom for bulk '
+              'desc': ['Upgrade a Tier 2 Stabilizer in an Afrit crafting ritual with a Gold Block, a '
+                       'Totem of Undying, a Spirit Attuned Crystal, and Afrit Essence to construct a Tier 3 Storage Stabilizer. Each Tier 3 unit adds huge storage headroom for bulk '
                        'quarry and Dimensional Mineshaft outputs.',
                        'Pair Tier 3 Stabilizers with a Stable Wormhole connected to an AE2 Storage Bus for '
                        'a clean hybrid magical-digital warehouse.']},
@@ -1351,7 +1348,7 @@ TREES = [{'slug': 'malum',
               'shape': 'octagon',
               'size': 1.2,
               'xp': 420,
-              'reward': 'occultism:miner_ancient_eldritch occultism:iesnium_block',
+              'reward': 'occultism:iesnium_ingot*8 occultism:iesnium_block',
               'desc': ['After securing Marid Essence from The Otherside recipe, bind a Marid Master Miner '
                        'inside a Magic Lamp using a Red-Chalk Marid crafting pentacle.',
                        'The Marid Master Miner extracts high-value ores and rare deep treasures at maximum '
@@ -1370,8 +1367,8 @@ TREES = [{'slug': 'malum',
               'reward': 'occultism:large_candle*8 minecraft:string*8',
               'desc': ['Craft an Occultism Butcher Knife from iron ingots and sticks, then use it to slay '
                        'livestock such as pigs, cows, sheep, or horses to harvest Tallow.',
-                       'Craft Tallow with string into ritual Candles—nearly every Djinni, Afrit, and Marid '
-                       'pentacle requires rings of candles to stabilize the summoning.']},
+                       'Craft Large Candles from string over tallow for pentacle decorations. Many Djinni, Afrit, and Marid '
+                       'pentacles include candle positions in their patterns.']},
              {'id': 'occ_spirit_gem_lenses',
               'title': 'Spirit Gems & Otherworld Goggles',
               'subtitle': 'Gain permanent Third Eye vision without eating fruit',
@@ -1390,7 +1387,7 @@ TREES = [{'slug': 'malum',
                        'Eye vision—exposing hidden Otherworld Trees and Nether Iesnium Ore effortlessly '
                        "without nausea from Demon's Dream Fruit.",
                        'Vyx-Craft Synergies: Combine Malum Arcane Spirit + Powah Energized Steel + Diamond '
-                       'for 3x Spirit Attuned Gems, or Ancient Tome + #vyx:dark_t1 + Diamond for 4x Spirit '
+                       'for 3x Spirit Attuned Gems, or Ancient Tome + Dark Gem + Diamond for 4x Spirit '
                        'Attuned Gems!']},
              {'id': 'occ_divination_rod',
               'title': 'Divination Rod',
@@ -1403,12 +1400,8 @@ TREES = [{'slug': 'malum',
               'shape': 'circle',
               'xp': 105,
               'reward': 'minecraft:golden_apple*2 minecraft:obsidian*8',
-              'desc': ['Craft a Divination Rod from sticks and a Spirit Attuned Gem. In the Nether, '
-                       'Shift-right-click Netherrack to attune the rod to hidden Iesnium Ore (which '
-                       'disguises itself as Netherrack unless viewed through Third Eye).',
-                       'Hold right-click to scan nearby terrain: the rod crystal turns white when an '
-                       'Iesnium vein is close and emits a guiding particle trail straight to the hidden '
-                       'block.']},
+              'desc': ['Craft a Divination Rod from two gold ingots, two glass blocks, and a Spirit Attuned Gem. Attune it by right-clicking a real-world material (netherrack in the Nether), and it resonates with its Otherworld counterpart, such as hidden Iesnium Ore.',
+                       'Hold right-click to scan nearby terrain: white means nothing was found, and the more purple you see, the closer the hidden material is.']},
              {'id': 'occ_infused_pickaxe',
               'title': 'Spirit-Attuned & Infused Pickaxe',
               'subtitle': 'Bind a Djinni pickaxe capable of mining Iesnium Ore',
@@ -1505,8 +1498,8 @@ TREES = [{'slug': 'malum',
               'shape': 'square',
               'xp': 135,
               'reward': 'minecraft:ender_pearl*8 occultism:spirit_attuned_gem*2',
-              'desc': ['Upgrade your Satchel at a Djinni crafting pentacle with an Ender Chest and Spirit '
-                       'Attuned Gems to create the Ender Satchel.',
+              'desc': ['Craft an Ender Satchel at a Djinni crafting pentacle from an Ender Chest, leather, string, silver, and gold to '
+                       'create the Ender Satchel.',
                        'Right-click (or bind a hotkey) to open your personal Ender Chest inventory '
                        'instantaneously without ever placing or breaking a block.']},
              {'id': 'occ_soul_gem',
@@ -1520,8 +1513,8 @@ TREES = [{'slug': 'malum',
               'shape': 'square',
               'xp': 150,
               'reward': 'occultism:fragile_soul_gem*2 occultism:spirit_attuned_gem*4',
-              'desc': ['Craft a Soul Gem via Djinni ritual using a diamond, silver, and Spirit Attuned '
-                       'Gems. Right-click almost any non-boss mob to trap it safely inside the crystal, '
+              'desc': ['Craft a Soul Gem via Djinni ritual from a Fragile Soul Gem (made with an egg, iron, and glass), a diamond, copper, silver, gold, and soul fire base blocks. '
+                       'Right-click almost any non-boss mob to trap it safely inside the crystal, '
                        'then right-click again to release it at your base.',
                        'Soul Gems are reusable and essential for transporting Villagers, moving Crusher '
                        'spirits between workshops, or bottling summoned Familiars.']},
@@ -1655,8 +1648,8 @@ TREES = [{'slug': 'malum',
                        'Feed items into the Smeltery with fuel (Alumentum burns super hot!) to break them '
                        'down cleanly into bottled Essentia.',
                        'Right-click filled Alembics with Glass Phials or empty Warded Jars to extract pure '
-                       'aspects—upgrading later to Thaumium or Void Smelteries with Auxiliary Slurry Ports '
-                       'cuts Flux emissions nearly to zero.'],
+                       'aspects. You can later upgrade to Thaumium or Void Smelters. '
+                       ''],
               'legacy': 'guide_thaumaturge_arcanus:th_smelter_alembic'},
              {'id': 'th_essentia_jars',
               'title': 'Warded Jars & Essentia Tubes',
@@ -1728,7 +1721,7 @@ TREES = [{'slug': 'malum',
               'shape': 'circle',
               'xp': 95,
               'reward': 'thaumaturge:amulet_vis thaumaturge:crystal_vitium*2',
-              'desc': ['Craft Goggles of Revealing on your Arcane Workbench using gold, leather, and '
+              'desc': ['Craft Goggles of Revealing on your Arcane Workbench using brass ingots, leather, and '
                        'Thaumometer lenses. Wearing them displays exact Essentia counts on every Warded '
                        'Jar, Alembic, and Crucible you look at, while reducing Vis crafting costs.',
                        'Pair your goggles with a Vis Amulet to passively recharge wands and Vis-powered '
@@ -1768,9 +1761,7 @@ TREES = [{'slug': 'malum',
               'desc': ['Assemble the 3x3x3 Advanced Alchemical Furnace multiblock from Alchemical '
                        'Constructs, Advanced Alchemical Constructs, and Alembics, then activate it to '
                        'replace your basic Smeltery.',
-                       'Toss stacks directly into its top chute—the furnace melts entire batches into '
-                       'Essentia in seconds and pipes them straight out of its side nozzles into your '
-                       'Warded Jar bank or Infusion Altar.'],
+                       'Use the Advanced Alchemical Furnace in place of your basic Essentia Smeltery to break items down into Essentia for your Warded Jar bank.'],
               'legacy': 'guide_thaumaturge_arcanus:th_adv_alchemical_furnace'},
              {'id': 'th_golem_press',
               'title': 'Golem Press & Clockwork Minds',
@@ -1825,7 +1816,7 @@ TREES = [{'slug': 'malum',
               'legacy': 'guide_thaumaturge_arcanus:th_void_robes'},
              {'id': 'th_primal_crusher',
               'title': 'The Primal Crusher',
-              'subtitle': 'Carve 3x3 tunnels with a self-repairing Void multitool',
+              'subtitle': 'Mine stone and dirt with one self-repairing Void multitool',
               'x': 20.0,
               'y': -2.5,
               'deps': ['th_void_robes'],
@@ -1838,9 +1829,7 @@ TREES = [{'slug': 'malum',
               'desc': ['Combine an Elemental Pickaxe, Elemental Shovel, Void Metal, a Primordial Pearl, '
                        'and a Thaumic Pact keystone on your Runic Infusion Altar (press R in EMI for '
                        'the exact recipe) to forge the Primal Crusher.',
-                       'It mines stone and dirt alike in a sweeping 3x3 square, repairs itself like Void '
-                       'Metal, and comes naturally imbued with Refining and innate AoE excavation '
-                       'speed—making deep mining expeditions effortless.'],
+                       'It functions as both a pickaxe and a shovel in one tool, repairs itself like other Void Metal gear, and is surprisingly effective against Taint.'],
               'legacy': 'guide_thaumaturge_arcanus:th_primal_crusher'},
              {'id': 'th_vis_battery',
               'title': 'Vis Battery & Storage',
@@ -1853,11 +1842,11 @@ TREES = [{'slug': 'malum',
               'reward': 'thaumaturge:stone_arcane*8 thaumaturge:salis_mundus*4',
               'xp': 45,
               'shape': 'circle',
-              'desc': ['Craft a Vis Battery at the Arcane Workbench using Arcane Stone Slabs, a Vis '
-                       'Resonator, and primal Vis crystals. Place batteries in your workshop chunk to '
+              'desc': ['Craft a Vis Battery at the Arcane Workbench using a Vis '
+                       'Resonator and eight Arcane Stone Slabs. Place batteries in your workshop chunk to '
                        'store surplus ambient Vis.',
-                       'Buffered Vis prevents chunk Vis depletion when crafting high-cost recipes and '
-                       'helps keep local Flux growth under control.']},
+                       'A battery absorbs Vis when the local Aura is above 95% of normal and discharges it below 75%, storing 10 points of Vis. '
+                       '']},
              {'id': 'th_nitor',
               'title': 'Nitor & Crucible Heat',
               'subtitle': 'Alchemical flame that heats crucibles cleanly',
@@ -1909,7 +1898,7 @@ TREES = [{'slug': 'malum',
                        'mid-tier aspects without hunting niche items.']},
              {'id': 'th_fortress_armor',
               'title': 'Thaumium Fortress Armor',
-              'subtitle': 'Infused heavy plate with strong Vis discount and defense',
+              'subtitle': 'Infused heavy plate with strong defense',
               'x': 15.0,
               'y': 2.5,
               'deps': ['th_thaumium_ingot'],
@@ -2018,8 +2007,8 @@ TREES = [{'slug': 'malum',
               'xp': 30,
               'reward': 'forbidden_arcanus:forbiddenomicon forbidden_arcanus:arcane_crystal_dust*8',
               'desc': ['Mine Arcane Crystal Ore underground for Arcane Crystals and smelt them into Arcane '
-                       'Crystal Dust. Combine Arcane Crystal Dust with redstone, bone meal, and '
-                       'quartz/phantom membrane (check EMI) to mix Mundabitur Dust.',
+                       'Crystal Dust. Combine Arcane Crystal Dust with redstone, bone meal, blaze powder, a phantom membrane, and gunpowder '
+                       'to mix Mundabitur Dust.',
                        'Both Arcane Crystals and Mundabitur Dust count as Tier 2 Dark Magic materials '
                        '(#vyx:dark_t2). From this root, follow the main spine up the five-tier Hephaestus '
                        'Forge ladder, branch upward into Thaumaturge Vis alchemy, or branch downward into '
@@ -2036,8 +2025,8 @@ TREES = [{'slug': 'malum',
               'shape': 'square',
               'xp': 50,
               'reward': 'forbidden_arcanus:deorum_ingot*4 forbidden_arcanus:darkstone*16',
-              'desc': ['Smelt or craft Arcane Crystal Dust, gold ingots, and charcoal into shimmering '
-                       'Deorum Ingots—the core metal of Forbidden & Arcanus.',
+              'desc': ['Craft Deorum Ingots from Arcane Crystal Dust, Mundabitur Dust, charcoal, and a gold ingot, the core metal of Forbidden & Arcanus. '
+                       '',
                        'Craft a Blacksmith Gavel Head and mount it on a handle to build an Iron Blacksmith '
                        'Gavel (upgrade later to Diamond, Netherite, or Reinforced Deorum). Striking a '
                        'loaded Hephaestus Forge with a Blacksmith Gavel is what initiates every ritual!'],
@@ -2072,12 +2061,12 @@ TREES = [{'slug': 'malum',
               'size': 1.2,
               'xp': 110,
               'reward': 'forbidden_arcanus:darkstone_pedestal*4 forbidden_arcanus:aureal_bottle*4',
-              'desc': ['Lay out the 9x9 Hephaestus Forge foundation using Polished Darkstone, Chiseled '
-                       'Arcane Polished Darkstone (at the center and cardinal/diagonal key spots), and '
-                       'Arcane Chiseled Polished Darkstone—check the Forbiddenomicon or EMI multiblock '
+              'desc': ['Lay out the 9x9 Hephaestus Forge foundation from 45 Polished Darkstone, 9 Gilded Chiseled Polished Darkstone, and 4 Chiseled '
+                       'Arcane Polished Darkstone. '
+                       'Check the Forbiddenomicon or EMI multiblock '
                        'preview for exact block coordinates.',
-                       'Place a vanilla Smithing Table on top of the central Chiseled Arcane Polished '
-                       'Darkstone and right-click it with Mundabitur Dust to transform it into a Tier 1 '
+                       'Place a vanilla Smithing Table in the center '
+                       'and right-click it with Mundabitur Dust to transform it into a Tier 1 '
                        'Hephaestus Forge!',
                        'Place Darkstone Pedestals on the marked ring blocks and supply Aureal, Souls, '
                        'Blood, and Experience to run your first Forge rituals.'],
@@ -2094,7 +2083,7 @@ TREES = [{'slug': 'malum',
               'xp': 145,
               'reward': 'forbidden_arcanus:arcane_crystal*6 forbidden_arcanus:soul*2',
               'desc': ['Check EMI for the Tier 2 Hephaestus Forge upgrade ritual: load the required '
-                       'Deorum, Arcane Crystal, and Spawner/Darkstone catalysts onto your surrounding '
+                       'four Arcane Crystals and four Spawner Scrap onto your surrounding '
                        "Darkstone Pedestals and fill the Forge's Aureal, Blood, Soul, and XP bars.",
                        'Right-click the Forge with your Blacksmith Gavel to watch lightning ascend the '
                        'block to Tier 2, expanding its internal essence tanks and unlocking mid-tier relic '
@@ -2111,12 +2100,12 @@ TREES = [{'slug': 'malum',
               'shape': 'hexagon',
               'xp': 185,
               'reward': 'forbidden_arcanus:artisan_relic forbidden_arcanus:stella_arcanum*2',
-              'desc': ['Upgrade your Hephaestus Forge to Tier 3 using Darkstone Pedestals and an '
+              'desc': ['Upgrade your Tier 2 Hephaestus Forge to Tier 3 with four Arcane Crystals and four Deorum Ingots on Darkstone Pedestals, striking it with an '
                        'Iron-or-better Blacksmith Gavel. Tier 3 unlocks crucial Forge Enhancer slots and '
                        'higher-tier relic rituals.',
                        'Keep an eye out for rare Stella Arcanum ore deep underground—be careful, because '
-                       'mining Stella Arcanum triggers a sharp explosion unless you brace yourself! Smelt '
-                       'it into Stellarite Pieces (#vyx:dark_t3) for Eternal Stella.'],
+                       'mining Stella Arcanum triggers a sharp explosion unless you brace yourself! Mining it drops Stellarite Pieces '
+                       '(#vyx:dark_t3) for Eternal Stella.'],
               'legacy': 'guide_thaumaturge_arcanus:fa_forge_t3'},
              {'id': 'fa_forge_t4',
               'title': 'Hephaestus Forge • Tier 4',
@@ -2129,8 +2118,8 @@ TREES = [{'slug': 'malum',
               'shape': 'hexagon',
               'xp': 235,
               'reward': 'forbidden_arcanus:stellarite_piece*2 forbidden_arcanus:diamond_blacksmith_gavel',
-              'desc': ['Ascend your Hephaestus Forge to Tier 4 by loading the required Dark Matter, '
-                       'Stellarite, and high-grade pedestals shown in EMI and striking it with a Diamond '
+              'desc': ['Ascend your Tier 3 Hephaestus Forge to Tier 4 by loading four Stellarite Pieces and four Runes onto pedestals, '
+                       'shown in EMI, and strike it with a Diamond '
                        'or Reinforced Deorum Blacksmith Gavel.',
                        'Tier 4 dramatically increases maximum Aureal, Soul, and Blood storage—place '
                        'multiple Arcane Crystal Obelisks around the perimeter so Aureal regenerates '
@@ -2149,16 +2138,16 @@ TREES = [{'slug': 'malum',
               'xp': 300,
               'reward': 'forbidden_arcanus:stellarite_piece*4 '
                         'forbidden_arcanus:reinforced_deorum_blacksmith_gavel',
-              'desc': ['Complete the Tier 5 ascension ritual to unlock the full majesty of the Hephaestus '
+              'desc': ['Complete the Tier 5 ascension ritual (four Sculk Catalysts, two Dark Nether Stars, and two Dragon Scales at a Tier 4 Forge) to unlock the full majesty of the Hephaestus '
                        'Forge. Every single ritual, enhancer slot, and endgame relic in Forbidden & '
                        'Arcanus is now at your command.',
                        'Slot Forge Enhancers such as the Artisan Relic, Crimson Stone, and Elementarium '
-                       'into the Forge GUI to slash essence consumption and enable Dark Nether Star '
-                       'synthesis.'],
+                       'into the Forge GUI to apply ritual-specific bonuses from EMI previews. '
+                       ''],
               'legacy': 'guide_thaumaturge_arcanus:fa_forge_t5'},
              {'id': 'fa_dark_nether_star',
               'title': 'Dark Nether Star',
-              'subtitle': "Corrupt a Wither's star at the Tier 5 Hephaestus Forge",
+              'subtitle': 'Craft a corrupted Nether Star from Obsidiansteel',
               'x': 20.0,
               'y': 0.0,
               'deps': ['fa_forge_t5'],
@@ -2167,9 +2156,7 @@ TREES = [{'slug': 'malum',
               'shape': 'diamond',
               'xp': 360,
               'reward': 'forbidden_arcanus:dragon_scale*4 forbidden_arcanus:aureal_bottle*4',
-              'desc': ['Place a Nether Star on your Tier 5 Hephaestus Forge ringed by Dark Matter, '
-                       'Obsidiansteel, and Corrupt Souls, then strike with your Blacksmith Gavel to '
-                       'condense a Dark Nether Star.',
+              'desc': ['Craft a Dark Nether Star in a crafting grid from four Obsidiansteel Ingots and a Nether Star.',
                        "Dark Nether Stars power Forbidden & Arcanus's top-tier rituals and count as a Tier "
                        "4 Dark Magic catalyst (#vyx:dark_t4) in Vyx-Craft's endgame convergence."],
               'legacy': 'guide_thaumaturge_arcanus:fa_dark_nether_star'},
@@ -2206,9 +2193,9 @@ TREES = [{'slug': 'malum',
               'icon': 'forbidden_arcanus:draco_arcanus_chestplate',
               'shape': 'diamond',
               'xp': 400,
-              'reward': 'forbidden_arcanus:golden_dragon_scale*2 forbidden_arcanus:draco_arcanus_arrow*16',
-              'desc': ['Run the Hephaestus Forge ritual to transmute a Draco Arcanus Chestplate and craft '
-                       'Draco Arcanus Arrows from Dragon Scales and Dragon Breath.',
+              'reward': 'forbidden_arcanus:golden_dragon_scale*2 forbidden_arcanus:draco_arcanus_arrow*8',
+              'desc': ['Run the Tier 2 Hephaestus Forge ritual to transmute a Netherite Chestplate with four Dragon Scales and three Obsidiansteel Ingots into a Draco Arcanus Chestplate, and craft '
+                       'Draco Arcanus Arrows from four arrows and a Dragon Breath.',
                        'Apply an Eternal Stella to your Draco Arcanus plate so it never breaks during '
                        'Enderscape and Stellaris expeditions.'],
               'legacy': 'guide_thaumaturge_arcanus:fa_draco_weapons'},
@@ -2224,9 +2211,9 @@ TREES = [{'slug': 'malum',
               'size': 1.3,
               'xp': 500,
               'reward': 'forbidden_arcanus:draco_arcanus_leggings forbidden_arcanus:draco_arcanus_boots',
-              'desc': ['Forge the Draco Arcanus Helmet and Chestplate from Dragon Scales and '
-                       'Obsidiansteel/Deorum plates to crown your Forbidden & Arcanus mastery.',
-                       'Together with Eternal Stella and your Tier 5 Hephaestus Forge, this armor turns '
+              'desc': ['Transmute Netherite armor at a Tier 2 Hephaestus Forge with Dragon Scales and '
+                       'Obsidiansteel Ingots to crown your Forbidden & Arcanus mastery.',
+                       'Together with Eternal Stella, this armor turns '
                        'you into an indestructible arcane juggernaut ready for Cataclysm titans and the '
                        'Chaos Guardian.'],
               'legacy': 'guide_thaumaturge_arcanus:fa_draco_armor'},
@@ -2242,12 +2229,12 @@ TREES = [{'slug': 'malum',
               'xp': 60,
               'reward': 'forbidden_arcanus:edelwood_planks*16 forbidden_arcanus:edelwood_oil*2',
               'desc': ['Locate gnarled Edelwood trees in dark forests (or grow Edelwood saplings) to '
-                       'harvest Edelwood Planks, Edelwood Oil, and Edelwood Buckets—which can safely hold '
-                       'lava, water, or even scoop up small mobs!',
+                       'harvest Edelwood Planks and Edelwood Oil, and craft Edelwood Buckets that can safely hold '
+                       'lava and water!',
                        'Vyx-Craft Recipe Fix: Craft Utrem Jars using one Edelwood Plank centered above '
                        'five colorless glass blocks (leaving the top corners and center empty). '
-                       'Right-click them with water, lava, or Pixies to turn them into decorative or '
-                       'functional vessels.'],
+                       'Right-click a Utrem Jar with a Soul to store it inside as a decorative vessel. '
+                       ''],
               'legacy': 'guide_thaumaturge_arcanus:fa_edelwood_utrem'},
              {'id': 'fa_soul_extractor',
               'title': 'Soul Extractor & Corrupted Souls',
@@ -2260,11 +2247,8 @@ TREES = [{'slug': 'malum',
               'shape': 'square',
               'xp': 85,
               'reward': 'forbidden_arcanus:corrupt_soul*2 minecraft:soul_sand*16',
-              'desc': ['Craft a Soul Extractor using Malum Refined Soulstone (instead of Quartz) with '
-                       'Deorum and Nether Bricks — press R in EMI for the exact recipe — then hold '
-                       'right-click on Soul Sand blocks to extract trapped Souls (turning the block into '
-                       'Soulless Sand).',
-                       'Combine Souls with Corrupti Dust to create Corrupt Souls, or right-click Souls '
+              'desc': ['Craft a Soul Extractor using Malum Refined Soulstone, quartz, Nether Bricks, and a Utrem Jar (press R in EMI for the exact recipe), then hold right-click on Soul Sand blocks to extract trapped Souls (turning the block into Soulless Sand).',
+                       'Forge rituals spend Souls as essence, or right-click Souls '
                        'directly into your Hephaestus Forge to fill its Soul essence gauge for high-tier '
                        'rituals.'],
               'legacy': 'guide_thaumaturge_arcanus:fa_soul_extractor'},
@@ -2278,12 +2262,12 @@ TREES = [{'slug': 'malum',
               'icon': 'forbidden_arcanus:clibano_core',
               'shape': 'square',
               'xp': 120,
-              'reward': 'forbidden_arcanus:obsidiansteel_ingot*4 '
+              'reward': 'forbidden_arcanus:obsidiansteel_ingot*2 '
                         'forbidden_arcanus:polished_darkstone_bricks*16',
               'desc': ['Build a 3x3x3 Clibano multiblock from Polished Darkstone, Polished Darkstone '
                        'Bricks, and a Clibano Core in the front center, then right-click the Core with '
                        'Mundabitur Dust to ignite the soul-fueled smelter.',
-                       'Smelt Obsidian and iron/deorum mixtures inside the Clibano (boosted with Souls or '
+                       'Combust copper, an Artisan Relic, obsidian, and raw iron inside the Clibano (boosted with Souls or '
                        'Enchanted Souls for double speed and special recipes) to cast Obsidiansteel '
                        'Ingots.'],
               'legacy': 'guide_thaumaturge_arcanus:fa_clibano_smelter'},
@@ -2315,7 +2299,7 @@ TREES = [{'slug': 'malum',
               'shape': 'circle',
               'xp': 180,
               'reward': 'forbidden_arcanus:ender_pearl_fragment*8 forbidden_arcanus:deorum_ingot*4',
-              'desc': ['Forge the Spectral Eye Amulet at your Tier 3 Hephaestus Forge. While active in '
+              'desc': ['Craft the Spectral Eye Amulet from deorum ingots, string, an ender eye, and a nether star. While active in '
                        'your inventory or Accessories slot, every creature within range glows with a Spectral '
                        'outline visible through walls and ceilings.',
                        'Right-click the amulet to toggle it off whenever you want a clean screen around '
@@ -2348,8 +2332,8 @@ TREES = [{'slug': 'malum',
               'icon': 'forbidden_arcanus:dark_matter',
               'shape': 'hexagon',
               'xp': 285,
-              'reward': 'forbidden_arcanus:xpetrified_orb*4 forbidden_arcanus:dark_matter*2',
-              'desc': ['Synthesize Dark Matter at your Hephaestus Forge and pair it with Corrupti Dust. '
+              'reward': 'forbidden_arcanus:xpetrified_orb*4 forbidden_arcanus:dark_matter*1',
+              'desc': ['Smelt an Edelwood Log into Dark Matter and pair it with Corrupti Dust. '
                        'Drop one Dark Matter and one Corrupti Dust together on the ground—away from chests '
                        'you love!—to trigger an in-world Black Hole.',
                        'The hovering Black Hole vacuums up loose items tossed near it and converts massive '
@@ -2367,11 +2351,11 @@ TREES = [{'slug': 'malum',
               'shape': 'diamond',
               'xp': 325,
               'reward': 'forbidden_arcanus:crimson_stone forbidden_arcanus:divine_pact',
-              'desc': ['Craft or discover Forge Enhancers—including the Artisan Relic, Elementarium, '
+              'desc': ['Find Forge Enhancers in loot chests, including the Artisan Relic, Elementarium, '
                        'Crimson Stone, and Divine Pact—and place them into the dedicated enhancer slots '
                        'inside your Hephaestus Forge UI.',
-                       'Enhancers dramatically cut Blood, Soul, and Aureal costs and are strictly required '
-                       "to unlock the Forge's highest-tier recipes like Tyr Armor and Dark Nether Stars."],
+                       'Enhancers socketed into the Forge apply ritual-specific bonuses that can cut essence costs. '
+                       ''],
               'legacy': 'guide_thaumaturge_arcanus:fa_enhancers'},
              {'id': 'fa_essence_jar',
               'title': 'Essence Utrem Jars',
@@ -2399,7 +2383,7 @@ TREES = [{'slug': 'malum',
               'icon': 'forbidden_arcanus:blood_test_tube',
               'shape': 'circle',
               'xp': 95,
-              'reward': 'forbidden_arcanus:test_tube*2 forbidden_arcanus:corrupti_dust*4',
+              'reward': 'forbidden_arcanus:test_tube*2 forbidden_arcanus:corrupti_dust*2',
               'desc': ['Craft a Test Tube and carry it in your hotbar or inventory while fighting '
                        'mobs—every kill automatically fills it into a Blood Test Tube. Right-click the '
                        'filled tube into your Hephaestus Forge to top off its Blood tank.',
@@ -2427,7 +2411,7 @@ TREES = [{'slug': 'malum',
               'legacy': 'guide_thaumaturge_arcanus:fa_prism_modifiers'},
              {'id': 'fa_mortem_armor',
               'title': 'Refined Dragon Scales',
-              'subtitle': 'Plate Dragon Scales in Gold and Silver for Hephaestus armor rituals',
+              'subtitle': 'Refine Dragon Scales with Deorum and crystal dust for Hephaestus armor rituals',
               'x': 10.0,
               'y': 5.0,
               'deps': ['fa_obsidian_skull'],
@@ -2436,8 +2420,8 @@ TREES = [{'slug': 'malum',
               'shape': 'square',
               'xp': 175,
               'reward': 'forbidden_arcanus:aquatic_dragon_scale*2 forbidden_arcanus:obsidiansteel_ingot*4',
-              'desc': ['Refine Dragon Scales with Deorum, Gold, and Silver into Golden and Silver Dragon '
-                       'Scales (check EMI for the exact recipes) to prepare for late-game Hephaestus Forge '
+              'desc': ['Refine Dragon Scales into Golden Dragon Scales with four Deorum Ingots, and into Silver Dragon Scales with four Arcane Crystal Dust and four iron ingots '
+                       'to prepare for late-game Hephaestus Forge '
                        'transmutations.',
                        'Combine them with Aquatic Dragon Scales when forging Tyr and Draco Arcanus endgame '
                        'armor sets.'],
@@ -2453,11 +2437,11 @@ TREES = [{'slug': 'malum',
               'shape': 'diamond',
               'xp': 280,
               'reward': 'forbidden_arcanus:quantum_injector forbidden_arcanus:aureal_wardstone',
-              'desc': ['Upgrade your Quantum Catcher at a high-tier Hephaestus Forge using Dark Matter and '
-                       'Stellarite reagents to construct the Boss Catcher—designed for relocating massive '
+              'desc': ['Upgrade your Quantum Catcher at a Tier 4 Hephaestus Forge with a Nether Star and three Stellarite Pieces to '
+                       'construct the Boss Catcher, designed for relocating massive '
                        'heavy entities that defy ordinary containment.',
-                       'Pair it with a Quantum Injector and Aureal Wardstone to safeguard your base '
-                       'perimeter and transport high-value mobs cleanly.'],
+                       'Keep it for boss-tier captures that ordinary Quantum Catchers refuse. '
+                       ''],
               'legacy': 'guide_thaumaturge_arcanus:fa_boss_catcher'},
              {'id': 'fa_tyr_armor',
               'title': 'Armor of Tyr',
@@ -2471,8 +2455,8 @@ TREES = [{'slug': 'malum',
               'size': 1.2,
               'xp': 420,
               'reward': 'forbidden_arcanus:tyr_leggings forbidden_arcanus:tyr_boots',
-              'desc': ['Combine Aquatic and Golden Dragon Scales with Obsidiansteel and Forge Enhancers at '
-                       'your Tier 5 Hephaestus Forge to craft the legendary Armor of Tyr.',
+              'desc': ['Transmute Draco Arcanus armor pieces at a Tier 4 Hephaestus Forge with Aquatic and Golden Dragon Scales '
+                       'to craft the legendary Armor of Tyr.',
                        'With colossal armor toughness, high enchantability, and full compatibility with '
                        'Eternal Stella indestructibility, Tyr Armor rivals Draco Arcanus as one of the '
                        'strongest magical plate sets in Vyx-Craft.'],

@@ -137,6 +137,9 @@ function vyxFindWeaponRule(id) {
 // rule: the weapon's rule. base: attack damage modifier (without the player's own 1). speed: swings per second.
 // magic: extra magic damage the weapon deals on every hit. Returns the new attack damage modifier.
 function vyxTierDamage(id, rule, base, speed, magic) {
+  if (!isFinite(base)) return base
+  if (!isFinite(speed) || speed <= 0) speed = 1.6
+  if (!isFinite(magic) || magic < 0) magic = 0
   let dmg = base
   if (rule.mult !== 1.0 || rule.allowNerf) {
     let scaled = Math.min(base * rule.mult, rule.cap)
@@ -151,7 +154,8 @@ function vyxTierDamage(id, rule, base, speed, magic) {
     if (dmg > hi) dmg = hi
     if (dmg < lo && !VYX_NOT_LIFTED.test(id)) dmg = lo
   }
-  return Math.max(1.0, Math.round(dmg * 2.0) / 2.0)
+  let rounded = Math.max(1.0, Math.round(dmg * 2.0) / 2.0)
+  return isFinite(rounded) ? rounded : Math.max(1.0, base)
 }
 
 // Reads damage, swings per second and extra magic damage from a list of attribute modifiers.
@@ -179,6 +183,15 @@ function vyxReadWeapon(list) {
 // Damage already set below. Goety overwrites it for most of its weapons, but not for all of them.
 const vyxGoetyDone = {}
 
+// Warn, never error: KubeJS refuses to start the game when a startup script logs an error.
+// First occurrence per site only, with the item id: a silent skip here hid whole weapon families.
+let vyxBalErrSeen = {}
+function vyxBalErr(site, id, e) {
+  if (vyxBalErrSeen[site]) return
+  vyxBalErrSeen[site] = true
+  console.warn('[Vyx CombatBalance] ' + site + ' ' + id + ': ' + e)
+}
+
 ItemEvents.modification(event => {
   let seen = {}
   for (let i = 0; i < VYX_WEAPON_RULES.length; i++) {
@@ -199,7 +212,7 @@ ItemEvents.modification(event => {
             }
           }
         } catch (e) {
-          // Non-weapon items (armor, materials, etc.) safely skipped
+          vyxBalErr('weaponDamage', id, e)
         }
       }
 
@@ -214,30 +227,54 @@ ItemEvents.modification(event => {
         })
         if (durability > 0) item.setMaxDamage(durability)
       } catch (e) {
-        // Non-tiered items safely skipped
+        // Cataclysm weapons are not tiered items, so they have no tier to raise.
+        if (String(e).indexOf('not a tool') < 0) vyxBalErr('setTierEnch', id, e)
       }
     })
   }
 })
 
 // Goety overrides weapon attack damage at runtime via ItemAttributeModifierEvent (ConfiguredItemAttributeEvents),
-// which overwrites ItemEvents.modification changes. Apply VYX_WEAPON_RULES at LOWEST priority for goety:* weapons.
+// which overwrites ItemEvents.modification changes. Live gear shows the same for Cataclysm weapons (all unscaled),
+// Legendary Monsters (ItemAttributesRegistry event) and Deep Aether's skyjade rework event: their live damage
+// sits outside their tier bands. Apply VYX_WEAPON_RULES at LOWEST priority for those namespaces too. The
+// vyxGoetyDone guard keeps this once-only: if ItemEvents.modification already stuck, the base already matches.
 let vyxGoetyAttrLogged = false
+const VYX_ATTR_EVENT_PREFIXES = ['goety:', 'cataclysm:', 'legendary_monsters:', 'deep_aether:',
+  'spartan_weaponry_unofficial:', 'evilcraft:', 'bosses_of_mass_destruction:']
 
 NativeEvents.onEvent('lowest', VyxItemAttrEvent, event => {
   try {
     let stack = event.getItemStack()
     if (!stack || stack.isEmpty()) return
     let id = String(stack.id)
-    if (id.indexOf('goety:') !== 0) return
+    let inScope = false
+    for (let p = 0; p < VYX_ATTR_EVENT_PREFIXES.length; p++) {
+      if (id.indexOf(VYX_ATTR_EVENT_PREFIXES[p]) === 0) { inScope = true; break }
+    }
+    if (!inScope) return
     let rule = vyxFindWeaponRule(id)
     if (!rule) return
 
     let w = vyxReadWeapon(event.getModifiers())
+    // Some mods give their weapon damage under their own modifier id. The first plain main hand bonus is the weapon's own.
+    let ownId = null
+    if (w.base < 0) {
+      let mods = event.getModifiers()
+      for (let m = 0; m < mods.size() && ownId === null; m++) {
+        let own = mods.get(m)
+        if (own.attribute().equals(VyxBalanceAttrs.ATTACK_DAMAGE) && String(own.modifier().operation()) === 'ADD_VALUE' &&
+            String(own.slot().getSerializedName()) === 'mainhand') {
+          ownId = own.modifier().id()
+          w.base = Number(own.modifier().amount())
+        }
+      }
+    }
     if (w.base < 2.0) return
     if (vyxGoetyDone[id] && Math.abs(vyxGoetyDone[id] - w.base) < 0.01) return // already scaled
     let scaled = vyxTierDamage(id, rule, w.base, w.speed, w.magic)
     if (Math.abs(scaled - w.base) >= 0.01) {
+      if (ownId !== null) event.removeModifier(VyxBalanceAttrs.ATTACK_DAMAGE, ownId)
       event.replaceModifier(
         VyxBalanceAttrs.ATTACK_DAMAGE,
         new VyxBalanceAttrMod(VyxBalanceItem.BASE_ATTACK_DAMAGE_ID, scaled, VyxBalanceAttrOp.ADD_VALUE),
@@ -247,7 +284,7 @@ NativeEvents.onEvent('lowest', VyxItemAttrEvent, event => {
   } catch (e) {
     if (!vyxGoetyAttrLogged) {
       vyxGoetyAttrLogged = true
-      console.error('[Vyx CombatBalance] goety ItemAttributeModifierEvent: ' + e)
+      console.warn('[Vyx CombatBalance] weapon ItemAttributeModifierEvent: ' + e)
     }
   }
 })
@@ -291,7 +328,7 @@ ItemEvents.modification(event => {
         }
         if (changed) next.forEach(n => item.addAttributeModifier(n[0], n[1], n[2]))
       } catch (e) {
-        console.error('[Vyx CombatBalance] armor ' + set.match + ': ' + e)
+        console.warn('[Vyx CombatBalance] armor ' + set.match + ': ' + e)
       }
     })
   })

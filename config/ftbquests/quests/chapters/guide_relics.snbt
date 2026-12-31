@@ -124,8 +124,8 @@
 				{ type: "xp", xp: 55, id: "48F325934CAC5959" }
 				{
 					type: "item"
-					item: { id: "relics:relic_experience_bottle", count: 1 }
-					count: 4
+					item: { id: "minecraft:lapis_lazuli", count: 1 }
+					count: 8
 					id: "7C9CAF6D4CA8101C"
 				}
 				{
@@ -476,8 +476,8 @@
 				{ type: "xp", xp: 80, id: "2D112894373BCF12" }
 				{
 					type: "item"
-					item: { id: "relics:pet_bone", count: 1 }
-					count: 2
+					item: { id: "minecraft:bone", count: 1 }
+					count: 16
 					id: "22447561DCAFB1BE"
 				}
 				{
@@ -1084,8 +1084,8 @@
 				{ type: "xp", xp: 115, id: "6A4EACB50C15D627" }
 				{
 					type: "item"
-					item: { id: "bountiful:decree", count: 1 }
-					count: 2
+					item: { id: "minecraft:emerald", count: 1 }
+					count: 4
 					id: "5D4CC0E0264AC86A"
 				}
 				{

@@ -72,9 +72,9 @@ APEX_GROUPS = [
 MAIN_BUFFS = {
     "engineer": (
         "+0.75 block reach, +15% mining speed",
-        "Haste I while holding tools and slower hunger drain near active work.",
+        "Haste I and slower hunger drain while holding a tool.",
         "+1.5 block reach, +25% mining speed, +3 armor",
-        "Haste II while holding tools, slower hunger drain, and +10% projectile & machine combat damage.",
+        "Haste II and slower hunger drain while holding a tool, and +10% projectile damage.",
         ("grandartificer", "singularityarch"),
         "tech",
     ),
@@ -116,18 +116,18 @@ MAIN_BUFFS = {
 # slug: (bonus_text, trait_text, school)
 SPEC_BUFFS = {
     # Engineer
-    "contraption":   ("+0.5 block reach, +10% mining speed", "Mining blocks has a 4% chance to drop bonus experience.", "tech"),
+    "contraption":   ("+0.5 block reach, +10% mining speed", "Mining blocks has a 4% chance to grant 4 bonus experience.", "tech"),
     "railbaron":     ("+6% movement speed, +1 luck", "Speed I and Haste I while riding a train or near teammates.", "tech"),
     "skycaptain":    ("+6 safe fall distance, +5% movement speed", "Slow Falling safeguard when dropping below 30% health mid-air.", "sky"),
     "industrialist": ("+3 armor, +1 armor toughness", "Burn time reduced by 35% and +8% melee damage vs burning mobs.", "fire"),
-    "atomic":        ("+3 armor, +2 armor toughness", "Resistance I on other planets, in orbit, or while above 80% health.", "tech"),
+    "atomic":        ("+3 armor, +2 armor toughness", "Resistance I on other planets, in orbit, or above Y=160.", "tech"),
     "network":       ("+2 armor, +0.5 block reach", "Kills recharge held FE gear slightly and grant brief Speed I.", "tech"),
     # Archmage
     "battlemage":    ("+6% spell power, +4% attack damage", "Melee hits restore 3 mana.", "arcane"),
     "sourceweaver":  ("+50 max mana, +5% spell power", "Spell kills grant Haste I for 6 seconds.", "arcane"),
-    "thaumic":       ("+40 max mana, +6% spell power", "Killing hostile mobs restores small Vis/mana bursts.", "void"),
+    "thaumic":       ("+40 max mana, +6% spell power", "Killing a hostile mob restores 10 mana.", "void"),
     "stargazer":     ("+5% spell power, +4 safe fall distance", "Night Vision and +8% spell power under the open night sky.", "star"),
-    "enchanter":     ("+1.5 luck, +0.5 block reach", "5% chance on kill to drop extra XP orbs.", "arcane"),
+    "enchanter":     ("+1.5 luck, +0.5 block reach", "5% chance on kill to gain 12 bonus experience.", "arcane"),
     "riftarcanist":  ("+6% movement speed, +40 max mana", "Take 6% less damage outside the Overworld.", "void"),
     # Occultist
     "vampire":       ("+4% attack damage, +2 max health", "Kills heal 6% of your max health (10s cooldown).", "blood"),
@@ -139,7 +139,7 @@ SPEC_BUFFS = {
     # Warrior
     "bladeforged":   ("+6% attack damage, +2 armor", "Sprinting melee strikes apply Weakness for 3 seconds.", "steel"),
     "ranger":        ("+8% projectile damage, +5% movement speed", "Arrows hitting beyond 18 blocks deal 10% extra damage.", "steel"),
-    "artillerist":   ("+8% projectile damage, +15% knockback resistance", "Explosion and cannon recoil resistance; +10% projectile damage off-ground.", "steel"),
+    "artillerist":   ("+8% projectile damage, +15% knockback resistance", "Take 10% less explosion damage. Projectiles fired while airborne deal 10% more damage.", "steel"),
     "relichunter":   ("+1.5 luck, +4% movement speed", "Kills have a 3% chance to drop a Relic Experience Bottle.", "arcane"),
     "slayer":        ("+5% attack damage, +2 armor toughness", "Deal 8% more damage to bosses.", "steel"),
     "divine":        ("+4% attack damage, +3 armor toughness", "Take 6% less damage from bosses and Ascendants.", "star"),
@@ -181,7 +181,7 @@ HYBRIDS = {
         "Grand Artificer", ("contraption", "railbaron", "skycaptain"), "apex_pure", True,
         "Pure Engineer mastery: kinetic factories, railways, airships and submarines united",
         "+1.25 block reach, +10% movement speed, +8 safe fall distance",
-        "Haste II while mining or building; Regeneration I while airborne, riding trains, or piloting craft.",
+        "Haste II while holding a tool. Regeneration I while airborne or riding.",
         "tech",
     ),
     "singularityarch": (
@@ -237,7 +237,7 @@ HYBRIDS = {
         "Apex Beastlord", ("werewolf", "dragonlord", "beasttamer"), "apex_pure", True,
         "Pure Primordial mastery: lunar alpha riding dragons and commanding mythical wild packs",
         "+9% attack damage, +4 max health, +3 armor toughness",
-        "You, your mount and nearby tamed companions gain Resistance I and Strength I while fighting together.",
+        "Your mount gains Resistance I and Strength I while you ride it. Nearby tamed companions gain both.",
         "wild",
     ),
     "worldshaper": (
@@ -388,7 +388,7 @@ HYBRIDS = {
     "warlock": (
         "Warlock", ("battlemage", "demonologist", "divine"), "apex_occult", False,
         "Forbidden pacts, destructive Iron's spells and Divine/Draconic dark ascension",
-        "+15% spell power, +50 max mana, -2 max health",
+        "+15% spell power, +50 max mana, -4 max health",
         "Spell kills restore 35 mana, grant 15 Goety soul energy, and deal +8% bonus damage to bosses.",
         "soul",
     ),

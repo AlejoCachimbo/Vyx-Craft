@@ -121,6 +121,9 @@ function getBossBarSpec(entity) {
     external: false,
     mini: Boolean(def.mini),
     titleKey: dotKey,
+    // Named structure bosses (ad_astra_more_structures) have no lang entry for that key;
+    // their display name is the title Enhanced Boss Bars matches on.
+    name: def.name ? String(def.name) : null,
     color: parseBarColor(def.color),
     overlay: BossBarOverlay.PROGRESS,
   }
@@ -132,6 +135,9 @@ function buildBarTitle(entity, spec) {
   }
   if (entity.hasCustomName()) {
     return entity.getCustomName()
+  }
+  if (spec.name) {
+    return Component.literal(spec.name)
   }
   return Component.translatable(spec.titleKey)
 }

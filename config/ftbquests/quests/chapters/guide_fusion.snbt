@@ -6,7 +6,7 @@
 	autofocus_id: "3A4861ED76B711D3"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 105
+	order_index: 106
 	quest_links: [
 		{
 			id: "5F556C6880D3DF5A"
@@ -399,7 +399,7 @@
 				{
 					type: "item"
 					item: { id: "draconicevolution:chaos_shard", count: 1 }
-					count: 2
+					count: 1
 					id: "490DB6791B0287C9"
 				}
 				{
@@ -641,7 +641,7 @@
 				{
 					type: "item"
 					item: { id: "draconicevolution:infused_obsidian", count: 1 }
-					count: 16
+					count: 8
 					id: "2C3915DFF7EE376E"
 				}
 				{
@@ -755,13 +755,13 @@
 				{
 					type: "item"
 					item: { id: "draconicevolution:basic_wireless_crystal", count: 1 }
-					count: 2
+					count: 1
 					id: "4BB0863F6482DFDB"
 				}
 				{
 					type: "item"
 					item: { id: "draconicevolution:basic_relay_crystal", count: 1 }
-					count: 2
+					count: 1
 					id: "50091A06E64312CF"
 				}
 			]

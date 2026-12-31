@@ -239,9 +239,9 @@
 			size: 1.0d
 			tasks: [
 				{
-					type: "item"
-					item: { id: "darkdoppelganger:shadow_orb", count: 1 }
-					count: 1
+					type: "kill"
+					entity: "darkdoppelganger:dark_doppelganger"
+					value: 1
 					id: "79A53443550BF929"
 				}
 			]

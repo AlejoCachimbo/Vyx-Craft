@@ -22,7 +22,7 @@ def read_jars(folder):
         with zipfile.ZipFile(file) as z:
             for path in z.namelist():
                 if path == "META-INF/neoforge.mods.toml":
-                    mods.update(m["modId"] for m in tomllib.loads(z.read(path).decode())["mods"])
+                    mods.update(m["modId"] for m in tomllib.loads(z.read(path).decode()).get("mods", []))
                 match = re.fullmatch(r"data/([^/]+)/(tags/item|recipe)/(.+)\.json", path)
                 if not match:
                     continue
@@ -35,7 +35,7 @@ def read_jars(folder):
                 if kind == "recipe":
                     recipes[key] = data
                 else:
-                    for entry in data["values"]:
+                    for entry in data.get("values", []):
                         tags[key].add(entry if isinstance(entry, str) else entry["id"])
     if "minecraft:crafting_table" not in recipes or "c:ingots/steel" not in tags:
         raise ValueError("Missing vanilla or mod data. Pass the complete jar directory.")
@@ -44,7 +44,7 @@ def read_jars(folder):
 
 def condition(c, mods, expand):
     """Return None for unknown conditions, including when nested under NOT."""
-    if c["type"] == "neoforge:mod_loaded":
+    if c.get("type") == "neoforge:mod_loaded":
         return c["modid"] in mods
     if c["type"] == "neoforge:tag_empty":
         return not expand(c["tag"])
@@ -146,6 +146,11 @@ def scan(recipes, tags, mods):
         elif kind == "crafting_shaped":
             pattern = d["pattern"]
             rows = [n for n, row in enumerate(pattern) if row.strip()]
+            if not rows:
+                print("Empty input:", name)
+                counts["unresolved"] += 1
+                unresolved.append(name)
+                continue
             cols = [j for row in pattern for j, c in enumerate(row) if c != " "]
             pattern = [s[min(cols):max(cols)+1] for s in pattern[min(rows):max(rows)+1]]
             width = len(pattern[0])

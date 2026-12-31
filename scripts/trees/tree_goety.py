@@ -85,7 +85,7 @@ TREES = [
                 "size": 1.2,
                 "desc": [
                     "Craft a Cursed Cage, Pedestals from Shade Stone, and a Dark Altar. Place the Dark Altar directly on top of the Cursed Cage and ring it with Pedestals to hold ritual ingredients.",
-                    "Feed Soul Energy into the Cursed Cage (or bind it to your Arca later). Each ritual type requires specific nearby blocks such as anvils for Forge, graves or sculk at night for Necroturgy, or obsidian and soul fire for Sabbath.",
+                    "Feed Soul Energy into the Cursed Cage (or bind it to your Arca later). Each ritual type requires specific nearby blocks such as an anvil for Forge, Sculk or Grave Soil at night for Necroturgy, or obsidian and soul fire for Sabbath.",
                 ],
             },
             {
@@ -119,8 +119,8 @@ TREES = [
                 "xp": 180,
                 "shape": "square",
                 "desc": [
-                    "Craft a Soul Absorber via Forge ritual and set it atop your Arca or Cursed Cage to convert soul-rich items into Soul Energy automatically.",
-                    "Build a Soul Menderer (anvil, soul campfire, and Shadow Essence) over a Cursed Cage to repair damaged tools and armor with Soul Energy.",
+                    "Craft a Soul Absorber via Forge ritual and place it on your Arca to siphon Soul Energy from a Totem of Souls, Evoker's Totems, and Soul Sand into the Arca.",
+                    "Build a Soul Menderer (anvil, soul campfire, and Shadow Essence) on top of a Cursed Cage holding a Totem or Transfer Gem, then put a damaged weapon or tool inside it to repair slowly with Soul Energy.",
                 ],
             },
             {
@@ -136,7 +136,7 @@ TREES = [
                 "xp": 210,
                 "shape": "square",
                 "desc": [
-                    "Refine Dark Alloy Ingots through your Dark Altar and craft Goety's Dark gear, including the Ominous Scythe for sweeping melee strikes that gather Soul Energy.",
+                    "Make Dark Alloy Ingots in a Necro Brazier from a Cursed Ingot plus Sculk and either a Ghast Tear or Shadow Essence, spending Soul Energy. Then craft Goety's Dark gear, including the Ominous Scythe for sweeping melee strikes that gather Soul Energy.",
                     "Dark Alloy also unlocks Dark Armor, Dark Anvils, and late-game boss summoning recipes.",
                 ],
             },
@@ -190,8 +190,8 @@ TREES = [
                 "shape": "pentagon",
                 "size": 1.2,
                 "desc": [
-                    "Craft the Unholy Hat and Unholy Robe using Unholy Blood and Unholy Fabric. Both pieces grant Fire Resistance, reduce Nether spell soul cost, and halve Nether cast times.",
-                    "Wearing the Unholy Hat and Robe together upgrades fire spells to deal hellfire damage and lets Nether servants heal from your Soul Energy.",
+                    "Craft the Unholy Hat and Unholy Robe from Unholy Fabric (made with Pure Unholy Blood from an Apostle killed in the Nether) by upgrading a Nether Crown and Nether Robe. They give immunity to fire and Burn Hexes.",
+                    "Both pieces empower some spells with hellfire. The hat reduces damage taken in the Nether and caps damage taken, like the Apostle. The robe resists hellfire damage.",
                 ],
             },
             # =================================================================
@@ -206,12 +206,12 @@ TREES = [
                 "deps": ["gt_cursed_infuser"],
                 "item": "goety:dark_wand goety:empty_focus",
                 "icon": "goety:dark_wand",
-                "reward": "goety:empty_focus*2 goety:ectoplasm*4",
+                "reward": "goety:magic_fabric*2 goety:ectoplasm*4",
                 "xp": 60,
                 "shape": "square",
                 "desc": [
                     "Infuse Amethyst on a Cursed Infuser (or craft Amethyst around a Totem) to create Empty Focuses, then craft a Dark Wand.",
-                    "Press Period (.) while holding the wand to open the Focus Wheel, or Shift+Period for its slot, to socket any crafted Focus. Casting draws Soul Energy straight from your Totem or Arca.",
+                    "While holding the wand, press Z (default Open Wand Focus Slot) to fit a Focus, or X (default Focus Circle) to open the Focus Wheel. Casting draws Soul Energy straight from your Totem or Arca.",
                 ],
             },
             {
@@ -262,7 +262,7 @@ TREES = [
                 "shape": "square",
                 "desc": [
                     "Craft a Necro Staff to summon more undead per cast and strengthen Necroturgy focuses.",
-                    "Add a Flight Focus to your Focus Bag for sustained Soul-powered flight when scouting structures or dodging boss arenas.",
+                    "Add a Flight Focus to your Focus Bag and hold right mouse button to fly when scouting structures or dodging boss arenas.",
                 ],
             },
             {
@@ -314,7 +314,7 @@ TREES = [
                 "shape": "square",
                 "desc": [
                     "Craft a Witch Hat and Witch Robe from Dark Fabric. Wearing the Witch Hat gives a chance not to consume potions when drinking or throwing them.",
-                    "The Witch Robe grants magic resistance and carries a portable Brewing Stand (bind Goety Open Witches Robe in Controls), plus wearing witch attire lets you trade with witches and Witch Servants.",
+                    "The Witch Robe grants magic resistance and carries a portable Brewing Stand (default Open Witches Robe key is V). Wearing the Witch Hat and Witch Robe together makes witches and warlocks neutral. Right-click them with an emerald to barter if they are not holding anything.",
                 ],
             },
             # =================================================================
@@ -351,8 +351,8 @@ TREES = [
                 "shape": "hexagon",
                 "size": 1.2,
                 "desc": [
-                    "Perform a nighttime Necroturgic Ritual (16 non-wooden slabs, 16 Sculk or Grave Soil, 8 filled Flower Pots) with Unholy Blood and a Villager sacrifice to brew the Potion of Transformation, then drink it at night.",
-                    "As a Lich, hunger freezes, Soul Energy heals injuries, undead ignore you, and Harming heals while Healing harms. Wear a helmet or Fire Resistance in sunlight, and keep your Arca fueled or dying will strip your Lichdom.",
+                    "Perform a nighttime Necroturgic Ritual (16 non-wooden slabs, 16 Sculk or Grave Soil, 8 filled Flower Pots) with Unholy Blood and a Villager sacrifice to brew the Potion of Transformation, then drink it on a Full Moon with a placed Arca ready to anchor your soul.",
+                    "As a Lich, hunger freezes, Soul Energy heals injuries, undead ignore you, and Harming heals while Healing harms. Wear a helmet or Fire Resistance in sunlight, and keep your Arca placed. Removing it can strip your Lichdom.",
                 ],
             },
             {
@@ -368,7 +368,7 @@ TREES = [
                 "xp": 280,
                 "shape": "square",
                 "desc": [
-                    "Forge the Necro Crown and Necro Cape to pair with your Lich form. They reduce Necroturgy spell costs, extend servant lifespans, and let your undead servants heal from your Soul Energy.",
+                    "Forge the Necro Crown and Necro Cape to pair with your Lich form. The crown halves Necromancy casting time and keeps your undead horde from decaying like Vexes. The cape lets Skeleton arrows pass through allies and lets Zombies turn wild Zombies into servants.",
                     "Upgrade later to the Nameless Crown and Nameless Staff for maximum undead army command.",
                 ],
             },
@@ -398,7 +398,7 @@ TREES = [
                 "subtitle": "Summon loyal Zombie and Skeleton servants with focuses",
                 "x": 7.5,
                 "y": 2.5,
-                "deps": ["gt_dark_altar"],
+                "deps": ["gt_dark_altar", "gt_animation_core"],
                 "item": "goety:rotting_focus goety:osseous_focus",
                 "icon": "goety:rotting_focus",
                 "reward": "minecraft:rotten_flesh*16 minecraft:bone*16",
@@ -406,7 +406,7 @@ TREES = [
                 "shape": "square",
                 "desc": [
                     "Craft the Rotting Focus and Osseous Focus through Necroturgy rituals to summon loyal Zombie and Skeleton servants.",
-                    "Equip your servants with spare armor and weapons by right-clicking them, and keep a Necro Cape on so your Arca mends them after fights.",
+                    "Equip zombie servants with armor and swords or axes by right-clicking them.",
                 ],
             },
             {
@@ -422,8 +422,8 @@ TREES = [
                 "xp": 135,
                 "shape": "circle",
                 "desc": [
-                    "Craft a Command Focus to order all nearby servants to focus a single target or move to a point, and a Call Focus to teleport bound servants to your side.",
-                    "Right-click individual servants while crouching to toggle between Follow, Wander, and Stay stances.",
+                    "Craft a Command Focus to command one servant to move to your clicked position or target. Shift-right-click the air to clear it. Craft a Call Focus to save one servant and summon it to your side when cast.",
+                    "With a Call Focus, left-click a servant to save it. Right-click the air while crouching to remove the save.",
                 ],
             },
             {
@@ -449,15 +449,15 @@ TREES = [
                 "subtitle": "Build a Redstone Golem mold and awaken it with an Animation Core",
                 "x": 10.0,
                 "y": 5.0,
-                "deps": ["gt_servants_basic"],
+                "deps": ["gt_dark_altar"],
                 "item": "goety:animation_core minecraft:redstone_block*4",
                 "icon": "goety:animation_core",
                 "reward": "minecraft:redstone_block*4 goety:cursed_ingot*4",
                 "xp": 185,
                 "shape": "square",
                 "desc": [
-                    "Craft an Animation Core and build the Redstone Golem multiblock mold from Redstone Blocks and stone bricks, then right-click the center with your Animation Core to awaken a Redstone Golem servant.",
-                    "Redstone Golems smash crowds with melee cleaves and mines, and can be repaired with Redstone Blocks. If one falls, it drops its skull so you can revive it.",
+                    "Craft an Animation Core and build the Redstone Golem mold from Diamonds and Stone Bricks around a center Redstone Block, then right-click the center Redstone Block with your Animation Core to awaken a Redstone Golem servant.",
+                    "Redstone Golems are stronger than Iron Golems and can be repaired with Redstone Dust or Redstone Blocks. If one falls, it drops its skull so you can revive it.",
                 ],
             },
             {
@@ -473,7 +473,7 @@ TREES = [
                 "xp": 205,
                 "shape": "circle",
                 "desc": [
-                    "Build the Grave Golem multiblock mold from Shade Stone Bricks and Bone Blocks (see the Black Book), then animate it with an Animation Core to raise a Grave Golem servant.",
+                    "Build the Grave Golem mold around a Skull Pile from Crypt Stone and Shade Stone variants (see the Black Book), then right-click the Skull Pile with an Animation Core to raise a Grave Golem servant.",
                     "Grave Golems summon haunting skulls in battle and serve as stepping stones toward the towering Redstone Monstrosity.",
                 ],
             },

@@ -82,7 +82,7 @@
 			size: 1.35d
 			tasks: [ { type: "checkmark", id: "45B3B178428C2423" } ]
 			rewards: [
-				{ type: "xp", xp: 40, id: "2A095FA4AE476524" }
+				{ type: "xp", xp: 60, id: "2A095FA4AE476524" }
 				{
 					type: "item"
 					item: { id: "minecraft:arrow", count: 1 }
@@ -120,7 +120,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 135, id: "3BE99769B7D0933A" }
+				{ type: "xp", xp: 170, id: "3BE99769B7D0933A" }
 				{
 					type: "item"
 					item: { id: "naturalist:cooked_venison", count: 1 }
@@ -158,7 +158,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 145, id: "27BDA46407FC97ED" }
+				{ type: "xp", xp: 180, id: "27BDA46407FC97ED" }
 				{
 					type: "item"
 					item: { id: "hexalia:rustic_bottle", count: 1 }
@@ -196,7 +196,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 150, id: "59CDC99AF89F6FC1" }
+				{ type: "xp", xp: 190, id: "59CDC99AF89F6FC1" }
 				{
 					type: "item"
 					item: { id: "naturalist:fur", count: 1 }
@@ -228,7 +228,7 @@
 				}
 			]
 			rewards: [
-				{ type: "xp", xp: 260, id: "5B0F374813C56FBD" }
+				{ type: "xp", xp: 300, id: "5B0F374813C56FBD" }
 				{
 					type: "item"
 					item: { id: "minecraft:experience_bottle", count: 1 }

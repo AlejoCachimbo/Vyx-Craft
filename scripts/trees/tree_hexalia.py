@@ -64,7 +64,7 @@ TREES = [
                 "deps": ["hl_mortar"],
                 "item": "hexalia:salt hexalia:ritual_brazier",
                 "icon": "hexalia:salt",
-                "reward": "hexalia:salt*16 hexalia:ritual_brazier*3",
+                "reward": "hexalia:salt hexalia:ritual_brazier",
                 "xp": 65,
                 "shape": "square",
                 "desc": [
@@ -117,7 +117,7 @@ TREES = [
                 "deps": ["hl_nodes", "hl_mutavis"],
                 "item": "hexalia:celestial_crystal",
                 "icon": "hexalia:celestial_crystal",
-                "reward": "hexalia:celestial_crystal*3 minecraft:experience_bottle*12",
+                "reward": "hexalia:celestial_crystal minecraft:experience_bottle*12",
                 "xp": 180,
                 "shape": "hexagon",
                 "size": 1.2,
@@ -141,8 +141,8 @@ TREES = [
                 "shape": "octagon",
                 "size": 1.3,
                 "desc": [
-                    "Upgrade each piece of your Silkweave armor on the Ritual Table using Celestial Infusion with Celestial Crystals, Silk Fiber, Phantom Membranes, and Diamonds.",
-                    "Full Moonweave armor delivers strong physical protection alongside Hexalia's magic resistance set bonus, capping your botanical witchcraft progression.",
+                    "Upgrade each piece of your Silkweave armor on the Ritual Table using Celestial Infusion with Celestial Crystals, Silk Fiber, and Diamonds. The hood and mantle also need a Phantom Membrane, and the footwraps need a Feather.",
+                    "Full Moonweave armor gives strong protection against magical damage, and wearing the full set extends your Hexalia brew durations.",
                 ],
             },
             # =================================================================
@@ -161,7 +161,7 @@ TREES = [
                 "xp": 40,
                 "shape": "circle",
                 "desc": [
-                    "Craft an Athame from Flint and a Stick. Right-click Cottonwood Logs or Dark Oak Logs with it to harvest Tree Resin, and use it on Lotus Flowers for Lotus Blossoms.",
+                    "Craft an Athame from Flint and a Stick. Right-click Cottonwood, Dark Oak or Willow logs with it to harvest Tree Resin, and use it on Lotus Flowers for Lotus Blossoms.",
                     "You also use the Athame to collect soul offerings required by Hexalia's Summoning Rituals.",
                 ],
             },
@@ -174,11 +174,11 @@ TREES = [
                 "deps": ["hl_mortar"],
                 "item": "hexalia:spirit_powder hexalia:ghost_powder hexalia:siren_paste hexalia:dream_paste",
                 "icon": "hexalia:spirit_bloom",
-                "reward": "hexalia:herb_jar*2 hexalia:spirit_powder*4",
+                "reward": "hexalia:herb_jar*2 hexalia:spirit_powder",
                 "xp": 65,
                 "shape": "square",
                 "desc": [
-                    "Search wetlands, caves, oceans, and Herbalist Huts in swamps for Spirit Bloom, Ghost Fern, Siren Kelp, and Dreamshroom, then grind them in your Mortar and Pestle.",
+                    "Mutate vanilla plants with Mutavis to grow them: Blue Orchid becomes Spirit Bloom, Fern becomes Ghost Fern, Kelp becomes Siren Kelp, and Brown Mushroom becomes Dreamshroom. Herbalist Hut chests in swamps also hold some of these herbs and powders. Then grind them in your Mortar and Pestle.",
                     "Spirit Powder, Ghost Powder, Siren Paste, and Dream Paste are the core reagents for brews, salves, Mutavis, and ritual crafting.",
                 ],
             },
@@ -195,7 +195,7 @@ TREES = [
                 "xp": 75,
                 "shape": "square",
                 "desc": [
-                    "Find Wild Mandrakes in forests and Wild Sunfire Tomatoes in savannas, and grow Rabbage alongside them on Infused Dirt (crafted from Dirt and Siren Kelp).",
+                    "Find Wild Mandrakes in meadows and birch or flower forests and Wild Sunfire Tomatoes in savannas. Rabbage seeds come from a Nature Ritual with beetroot seeds (see EMI), then grow Rabbage on Infused Dirt (crafted from Dirt and Siren Kelp).",
                     "Wear Earplugs when harvesting Mandrakes to protect against their area-of-effect stunning cry. Fully grown crops around your Ritual Table supply energy for Nature Rituals.",
                 ],
             },
@@ -208,7 +208,7 @@ TREES = [
                 "deps": ["hl_herbs", "hl_athame"],
                 "item": "hexalia:mutavis",
                 "icon": "hexalia:mutavis",
-                "reward": "hexalia:mutavis*4 hexalia:celestial_bloom*2",
+                "reward": "hexalia:mutavis hexalia:celestial_bloom*2",
                 "xp": 85,
                 "shape": "hexagon",
                 "desc": [
@@ -230,7 +230,7 @@ TREES = [
                 "shape": "square",
                 "desc": [
                     "Perform a Nature Ritual with a Coven's Concord keystone and Hexalia reagents to grow a Morphora — press R in EMI for the exact recipe.",
-                    "Activate Morphora with Mutavis to mutate compatible blocks around it automatically, saving hand-crafted Mutavis on bulk stone or plant conversions.",
+                    "Activate Morphora with Mutavis to mutate compatible blocks around it in one spread, so one use can convert a whole patch at once.",
                 ],
             },
             {
@@ -246,7 +246,7 @@ TREES = [
                 "xp": 165,
                 "shape": "hexagon",
                 "desc": [
-                    "Craft Enchanted Plants on the Ritual Table: Aegiflora (Dandelion + Gunpowder + Ghost Powder + Lotus Blossom + Moss), Astrylis (Lily of the Valley + Celestial Crystal + Earth Node), and Windsong (Oxeye Daisy + Air Node + Phantom Membrane).",
+                    "Craft Enchanted Plants on the Ritual Table: Aegiflora (Dandelion + Gunpowder + Ghost Powder + Lotus Blossom + Moss Block), Astrylis (Lily of the Valley + Celestial Crystal + Earth Node + Bone Meal + Sunflower + Celestial Bloom), and Windsong (Oxeye Daisy + Air Node + Ghost Powder + Feather + Phantom Membrane).",
                     "Each Enchanted Plant influences the world around it when activated. You can automate activation with a Hex Focus inside a Dispenser.",
                 ],
             },
@@ -263,8 +263,8 @@ TREES = [
                 "xp": 180,
                 "shape": "square",
                 "desc": [
-                    "Craft Veilroot via Nature Ritual (Willow Sapling, Bottle of Warp Sap, Tree Resin, Silk Fiber, Astrylis) and place it on the side of the lower of two stacked logs with two open blocks beside it to grow a gateway.",
-                    "Right-click a Veilroot Gateway with your Hex Focus to cycle its linked color channel, or craft a Waylock from Celestial Bloom, Ender Pearl, and Celestial Crystal.",
+                    "Craft Veilroot via Nature Ritual (Willow Sapling, Bottle of Warp Sap, Tree Resin, Silk Fiber, Astrylis, Celestial Crystal, and Ender Pearl) and place it on the side of the lower of two stacked logs with two open blocks beside it to grow a gateway.",
+                    "Right-click a Veilroot Gateway with your Hex Focus to cycle its linked color channel, or craft a Waylock on the Ritual Table from a Celestial Bloom with an Ender Pearl, Celestial Crystal, Tree Resin, Silk Fiber, Amethyst Shard, and Obsidian.",
                 ],
             },
             # =================================================================
@@ -279,7 +279,7 @@ TREES = [
                 "deps": ["hl_herbs"],
                 "item": "hexalia:menders_salve hexalia:brambleguard_salve hexalia:brineglow_salve",
                 "icon": "hexalia:brambleguard_salve",
-                "reward": "hexalia:menders_salve*2 hexalia:brineglow_salve*2",
+                "reward": "hexalia:menders_salve hexalia:brineglow_salve",
                 "xp": 90,
                 "shape": "circle",
                 "desc": [
@@ -300,7 +300,7 @@ TREES = [
                 "xp": 85,
                 "shape": "square",
                 "desc": [
-                    "Craft a Censer from Bricks, Coal, and Logs. Place two compatible Hexalia herbs inside an unlit Censer one at a time, then light it with Flint and Steel.",
+                    "Craft a Censer from Hexerei Dried Sage, any Coal, and any Logs. Place two compatible Hexalia herbs inside an unlit Censer one at a time, then light it with Flint and Steel.",
                     "Both herbs are consumed as the Censer burns, projecting a combined aura across a 16-block radius for 6 minutes.",
                 ],
             },
@@ -313,11 +313,11 @@ TREES = [
                 "deps": ["hl_nodes"],
                 "item": "hexalia:dreamcatcher hexalia:salt_lamp",
                 "icon": "hexalia:dreamcatcher",
-                "reward": "hexalia:fire_node hexalia:salt_lamp*2",
+                "reward": "hexalia:fire_node hexalia:salt_lamp",
                 "xp": 100,
                 "shape": "circle",
                 "desc": [
-                    "Craft a Dreamcatcher from Sticks, String, and Feathers. Fuel it with a Fire Node so it activates at night to weaken and burn nearby Phantoms.",
+                    "Craft a Dreamcatcher from Sticks, String, and Aether Aechor Petals. Fuel it with a Fire Node so it activates at night to weaken and burn nearby Phantoms.",
                     "Pair it with Salt Lamps (Copper Ingot, Torch, Salt) and Herb Jars to keep your ritual garden safe and lit.",
                 ],
             },
@@ -367,7 +367,7 @@ TREES = [
                 "deps": ["hl_cauldron"],
                 "item": "hexalia:rustic_bottle hexalia:shelf",
                 "icon": "hexalia:rustic_bottle",
-                "reward": "hexalia:rustic_bottle*6 hexalia:shelf",
+                "reward": "hexalia:rustic_bottle hexalia:shelf",
                 "xp": 60,
                 "shape": "circle",
                 "desc": [
@@ -418,7 +418,7 @@ TREES = [
                 "deps": ["hl_crops"],
                 "item": "hexalia:mandrake_stew hexalia:chillberry_pie hexalia:galeberries_cookie",
                 "icon": "hexalia:mandrake_stew",
-                "reward": "hexalia:spicy_sandwich*2 hexalia:galeberries_cookie*4",
+                "reward": "hexalia:spicy_sandwich*2 hexalia:galeberries_cookie",
                 "xp": 80,
                 "shape": "circle",
                 "desc": [
@@ -438,11 +438,11 @@ TREES = [
                 "deps": ["hl_ritual_table"],
                 "item": "hexalia:nesting_block hexalia:silk_fiber",
                 "icon": "hexalia:silk_fiber",
-                "reward": "hexalia:silk_fiber*8 hexalia:nesting_block",
+                "reward": "hexalia:silk_fiber hexalia:nesting_block",
                 "xp": 100,
                 "shape": "square",
                 "desc": [
-                    "Find Silk Moths in forests (they are drawn to lights) or summon one at the Ritual Table with Fragrant Nectar, String, Wool, Spirit Powder, and Honeycomb.",
+                    "Find Silk Moths in forests (they are drawn to lights) or summon one at the Ritual Table with Fragrant Nectar, String, White Wool, Spirit Powder, Honeycomb, a Torch, and Leaves, plus an Athame soul offered during the Summoning Ritual.",
                     "Craft a Nesting Block from Planks, Leaves, and String to raise Silkworms into Cocoons and harvest Silk Fiber for Idols and Silkweave armor.",
                 ],
             },
@@ -459,7 +459,7 @@ TREES = [
                 "xp": 105,
                 "shape": "circle",
                 "desc": [
-                    "Cacofey inhabit jungles and love stealing food, or you can summon one on the Ritual Table using a Galeberries Cookie, Spirit Powder, Jungle Sapling, Cocoa Beans, and Melon.",
+                    "Cacofey inhabit jungles and love stealing food, or you can summon one on the Ritual Table using a Galeberries Cookie, Spirit Powder, Jungle Sapling, Cocoa Beans, Melon Slice, Wheat Seeds, and a Moss Block, plus an Athame soul offered during the Summoning Ritual.",
                     "Once tamed, a Cacofey stops pilfering snacks and helps tend your nearby crops.",
                 ],
             },
@@ -472,7 +472,7 @@ TREES = [
                 "deps": ["hl_silk_moth", "hl_salt"],
                 "item": "hexalia:silk_idol hexalia:purity_idol",
                 "icon": "hexalia:purity_idol",
-                "reward": "hexalia:silk_idol*2 hexalia:salt*12",
+                "reward": "hexalia:silk_idol hexalia:salt*12",
                 "xp": 120,
                 "shape": "square",
                 "desc": [
@@ -510,8 +510,8 @@ TREES = [
                 "xp": 135,
                 "shape": "square",
                 "desc": [
-                    "Upgrade Leather armor with Silk Fiber, Wool, and String into Silkweave armor for Magic Resistance, and later upgrade it into Moonweave via Celestial Infusion.",
-                    "You can also craft Bloomwrap armor via Nature Rituals, Bogshade Boots for Poison Immunity and Water Breathing, or a Ghostveil chestpiece to avoid mob detection.",
+                    "Upgrade Leather armor with Silk Fiber and Wool (and String on every piece except the hood) into Silkweave armor for Magic Resistance, and later upgrade it into Moonweave via Celestial Infusion.",
+                    "You can also craft Bloomwrap armor via Nature Rituals, Bogshade Boots that improve movement through water and muddy ground, or a Ghostveil chestpiece to avoid mob detection.",
                 ],
             },
             {
@@ -527,7 +527,7 @@ TREES = [
                 "xp": 165,
                 "shape": "hexagon",
                 "desc": [
-                    "Run Nature Rituals around Ancient Seeds and Elemental Nodes to forge the Kelpweave Blade (slows foes and boosts water movement), Cinderhew (+2 fire damage axe), and Rootshaper Pickaxe (sneak to toggle 3x3 mining).",
+                    "Run Nature Rituals around Ancient Seeds and Elemental Nodes to forge the Kelpweave Blade (slows foes and boosts water movement), Cinderhew (a fire damage axe), and Rootshaper Pickaxe (sneak to toggle 3x3 mining).",
                     "Craft the Thornbow from Sticks, String, Earth Node, and Rabbage for a bow that consumes no arrows and inflicts Bleeding on hit.",
                 ],
             },
@@ -547,8 +547,8 @@ TREES = [
                 "xp": 145,
                 "shape": "square",
                 "desc": [
-                    "Craft a Sage Pendant at the Ritual Table using a Coven's Concord keystone alongside Gold, Book, Spirit Powder, and Lapis (press R in EMI for the exact recipe) to bank 25% extra XP gained; shift-right-click to absorb stored XP.",
-                    "Craft a Spiritroot Tether (Earth Node, Ender Pearl, String) to capture and release mobs at a bound spot. Also check EMI for Witchheart Cluster (+2 hearts), Green Omen (10% double crop drops), Wyrd Feather, and Moonward Ring.",
+                    "Craft a Sage Pendant at the Ritual Table using a Coven's Concord keystone alongside a Gold Ingot, an Experience Bottle, Spirit Powder, and Tree Resin to bank 25% extra XP gained; shift-right-click to absorb stored XP.",
+                    "Craft a Spiritroot Tether (Earth Node, Ender Pearl, and Twilight Forest Liveroot) to capture and release mobs at a bound spot. Also check EMI for Witchheart Cluster (+2 hearts), Green Omen (10% double crop drops), Wyrd Feather, and Moonward Ring.",
                 ],
             },
             {
@@ -578,7 +578,7 @@ TREES = [
                 "deps": ["hl_crops", "hl_foods"],
                 "item": "hexalia:herb_jar",
                 "icon": "hexalia:herb_jar",
-                "reward": "hexalia:herb_jar*2 hexalia:infused_dirt*8",
+                "reward": "hexalia:herb_jar hexalia:infused_dirt*8",
                 "xp": 95,
                 "shape": "circle",
                 "desc": [
