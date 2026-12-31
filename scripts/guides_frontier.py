@@ -15,7 +15,7 @@ GUIDES = [
             (
                 "Supply Camp",
                 "minecolonies:supplycampdeployer",
-                "Craft a Supply Camp from five chests arranged in a U shape across the bottom two rows of the crafting grid. Clear a broad, flat patch of terrain away from steep cliffs, caves, or deep water.",
+                "Craft a Supply Camp from five chests arranged in a U shape across the bottom two rows of the crafting grid. It can go anywhere: the ground does not need to be flat or cleared.",
                 "Right-click your cleared ground with the Supply Camp to spawn starter racks, crafting stations, and your first Town Hall block. If placement says space is blocked, flatten stray grass, logs, or floating dirt inside the preview outline.",
             ),
             (

@@ -1,6 +1,6 @@
 {
   "name": "Vyx Craft",
-  "version": "0.1.10",
+  "version": "0.1.11",
   "minecraft": "1.21.1",
   "neoforge": "21.1.269",
   "rawBase": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main",
@@ -2587,27 +2587,27 @@
     },
     {
       "path": "resourcepacks/Vyx-Craft-Pixlli-1-Essentials-Blocks.zip",
-      "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.3/Vyx-Craft-Pixlli-1-Essentials-Blocks.zip",
-      "sha1": "1cfe80e61023ffe8dcdf6f80f70f21f1c68e4076",
-      "size": 182527796
+      "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.11/Vyx-Craft-Pixlli-1-Essentials-Blocks.zip",
+      "sha1": "0a65507d59b0cd0dda7b590db4576da87b37c734",
+      "size": 310709205
     },
     {
       "path": "resourcepacks/Vyx-Craft-Pixlli-2-Essentials-Tools-Items.zip",
-      "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.3/Vyx-Craft-Pixlli-2-Essentials-Tools-Items.zip",
-      "sha1": "8dff503f7148f3cf0ed38a7bd5384b810b92a226",
-      "size": 83481896
+      "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.11/Vyx-Craft-Pixlli-2-Essentials-Tools-Items.zip",
+      "sha1": "00cdc49ed5cac4d646a6d0ca2bef4efaa3e5430d",
+      "size": 167069840
     },
     {
       "path": "resourcepacks/Vyx-Craft-Pixlli-3-Addons-Blocks.zip",
-      "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.3/Vyx-Craft-Pixlli-3-Addons-Blocks.zip",
-      "sha1": "69abeea442ff0d00ef827ecb1bc39f891a7bb42f",
-      "size": 33382687
+      "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.11/Vyx-Craft-Pixlli-3-Addons-Blocks.zip",
+      "sha1": "06508ff9ce4e2af5426006d40bf74db4d72cc4a6",
+      "size": 65728058
     },
     {
       "path": "resourcepacks/Vyx-Craft-Pixlli-4-Addons-Tools-Items.zip",
-      "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.3/Vyx-Craft-Pixlli-4-Addons-Tools-Items.zip",
-      "sha1": "02df154a32d7e90553dbba61da77c786ddec5098",
-      "size": 28568992
+      "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.11/Vyx-Craft-Pixlli-4-Addons-Tools-Items.zip",
+      "sha1": "95ad8296863e5e9e26bf1594dabf72514bfbd345",
+      "size": 149839975
     },
     {
       "path": "shaderpacks/ComplementaryUnbound_r5.10.1.zip",
@@ -2644,8 +2644,8 @@
     {
       "path": "config/AdvancedBackups.properties",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/AdvancedBackups.properties",
-      "sha256": "6e05a67d33b8377f13c5aa1ea7389af09ccc713941a39c4e3fcb62a677410d76",
-      "size": 1336
+      "sha256": "6be7b4da4636f07ed6bad8ab8a5a00c4c3822cbfa7195d2a3401d546f7fd1af1",
+      "size": 1408
     },
     {
       "path": "config/DistantHorizons.toml",
@@ -2811,6 +2811,12 @@
       "size": 1008
     },
     {
+      "path": "config/easy_mob_farm/mob_capture_card.cfg",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/easy_mob_farm/mob_capture_card.cfg",
+      "sha256": "20ee97376e5d10b7f2a2fe9f812e34c0c82aaff2cc4a9c5ae63b98b98301328f",
+      "size": 2263
+    },
+    {
       "path": "config/eccentrictome-common.toml",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/eccentrictome-common.toml",
       "sha256": "36c403feac3ba7fb5b729d7f6a348ab97ca0d253c48730c5998021a16a98d734",
@@ -2873,7 +2879,7 @@
     {
       "path": "config/fancymenu/customization/title_screen_layout.txt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/fancymenu/customization/title_screen_layout.txt",
-      "sha256": "c0c3987fc87e1350da8956c47ae1910899db132d36504ce087b2c0e4de72b652",
+      "sha256": "5c14559aff0915c71701cfe7fc1a77996bbe7fc7068a6c044b311b8fd89269af",
       "size": 9974
     },
     {
@@ -3564,8 +3570,8 @@
     {
       "path": "config/ftbquests/quests/lang/en_us.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/lang/en_us.snbt",
-      "sha256": "add4812a590fe5e53456418eada3471fa4004901332329186ded76b3a95fd56a",
-      "size": 1692717
+      "sha256": "d5173daf8284b223f1f9f910ad9135f278a899ce02feaf6c6b00a80ec266519b",
+      "size": 1692770
     },
     {
       "path": "config/goety/goety.toml",
@@ -3859,6 +3865,12 @@
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/lootr-common.toml",
       "sha256": "5f99e5c5952c2ede093816be6dd48b625f8b47d478170a6bfc74f60c4a8e43d4",
       "size": 1226
+    },
+    {
+      "path": "config/minecolonies-server.toml",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/minecolonies-server.toml",
+      "sha256": "245cdcef962ba7532d51cbaf46b5964960a54bd1ffd2ac42215ead5718f41f2c",
+      "size": 9062
     },
     {
       "path": "config/modernfix-mixins.properties",
@@ -5712,8 +5724,8 @@
     {
       "path": "config/servercore/config.yml",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/servercore/config.yml",
-      "sha256": "77eae19579b177da1eb3ccb9fab90abad90d5425d7d295f11852c9e79445f328",
-      "size": 13373
+      "sha256": "9944b88afbc17a947cf752ab6e48cf03ef08599baee2c7b6eb4ba7a6fa75565d",
+      "size": 13628
     },
     {
       "path": "config/silentgear-common.toml",

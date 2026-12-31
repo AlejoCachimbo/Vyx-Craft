@@ -8,7 +8,8 @@
 
 Only the textures listed in keep.txt are packed (see pick_textures.py); everything else uses the mod's own texture.
 Oversized textures are packed smaller (see SHRINK and smaller()): all blocks and items share one big texture sheet,
-and it only fits in half of the video memory while it stays under about 130 megapixels.
+and the sheet doubles in size (and in video memory) at 134 and again at 268 megapixels.
+Textures in hires.txt (tools, weapons, moving block parts, see refresh_gear_and_parts.py) always keep their full size.
 A texture and its _n, _s and .mcmeta files always land in the same pack. A mod that is not listed in
 ESSENTIALS or ADDONS stops the build, so a new mod has to be sorted on purpose.
 
@@ -41,9 +42,9 @@ evilcraft vampirism werewolves tombstone
 eternal_starlight twilightforest divinerpg aether undergarden deeperdarker enderscape
 cataclysm iceandfire legendary_monsters block_factorys_bosses bosses_of_mass_destruction mowziesmobs
 born_in_chaos_v1 mutantmonsters aquamirae
-silentgear relics artifacts
+silentgear relics artifacts apotheosis apothic_enchanting
 minecolonies domum_ornamentum farmersdelight sophisticatedstorage sophisticatedbackpacks
-waystones lootr
+waystones lootr quark
 """.split())
 
 ADDONS = set("""
@@ -75,7 +76,7 @@ create_mechanical_extruder create_pattern_schematics create_power_loader
 create_simulated_additions create_tweaked_controllers createcasing createdeco
 creategoggles deployer dndecor eccentrictome escalated interiors mechanicals
 mekanism_turrets mekanismadditions mowzies_cataclysm reliquified_artifacts
-simulatedcoasters tmted trading_floor
+simulatedcoasters tmted trading_floor aces_spell_utils
 """.split())
 
 # (file name, title, one line shown in the resource pack screen, ribbon color)
@@ -85,7 +86,7 @@ PACKS = {
     ("essentials", "tools"): ("Vyx-Craft-Pixlli-2-Essentials-Tools-Items.zip", "Essentials: Tools & Items",
                               "Base game and main mods, tools, weapons and armor", (255, 214, 102)),
     ("addons", "blocks"): ("Vyx-Craft-Pixlli-3-Addons-Blocks.zip", "Add-ons: Blocks",
-                           "Add-on mods. Turn off first to save video memory", (170, 120, 245)),
+                           "Add-on mods, blocks and machines", (170, 120, 245)),
     ("addons", "tools"): ("Vyx-Craft-Pixlli-4-Addons-Tools-Items.zip", "Add-ons: Tools & Items",
                           "Extra weapon collections, trinkets and add-on gear", (240, 120, 150)),
 }
@@ -101,6 +102,7 @@ SHRINK = [
     (re.compile(r"assets/better_crossbows/textures/item/golden_crossbow_\w+_esp\.png"), 120),
     (re.compile(r"assets/astralsorcery/textures/item/lumen_crystal(_prismatic)?\.png"), 120),
 ]
+HIRES = set((Path(__file__).parent / "hires.txt").read_text().split())
 MODEL_ITEMS = re.compile(r"textures/models?/(armor|curios|devhats|shaders)/")
 
 
@@ -110,7 +112,7 @@ def texture_id(name: str) -> str | None:
 
 
 def sort_entry(name: str) -> tuple[str, str]:
-    m = re.match(r"assets/([^/]+)/textures/([^/]+)/", name)
+    m = re.match(r"assets/([^/]+)/textures/(?:([^/]+)/)?[^/]+", name)
     if not m:
         raise SystemExit(f"Unexpected file in the combined pack: {name}")
     ns, folder = m.groups()
@@ -144,10 +146,10 @@ def halve(data: bytes, limit: int, smooth: bool = True) -> bytes:
 
 def smaller(name: str, data: bytes, animated: bool) -> bytes:
     """Model sheets that were already big come out of the Pixlli step far too big; items never need more than 64."""
-    m = re.match(r"assets/([^/]+)/textures/([^/]+)/", name)
+    m = re.match(r"assets/([^/]+)/textures/(?:([^/]+)/)?", name)
     if re.match(r"assets/irons_spellbooks/textures/models/armor/", name):  # this mod puts its armor in the sheet too
         return halve(data, 192, smooth=not re.search(r"_[ns]\.png$", name))
-    if animated or MODEL_ITEMS.search(name):
+    if animated or MODEL_ITEMS.search(name) or texture_id(name) in HIRES:
         return data
     limit = 64 if m[2] == "item" and "/item/model" not in name else 256 if m[2] in ("block", "part") else 512
     if m[1] == "pneumaticcraft" and m[2] == "pnc_model":
@@ -222,7 +224,7 @@ def write_pack(job: tuple[str, str, tuple[str, str], list[str], dict[str, bytes]
                 main_png = re.sub(r"_[ns]\.png$", ".png", name)
                 data = smaller(name, data, main_png + ".mcmeta" in have)
             put(name, data)
-            if re.search(r"/textures/(block|item|part)/.*(?<!_[ns])\.png$", name):
+            if re.search(r"/textures/(block|item|part|blocks)/.*(?<!_[ns])\.png$", name):
                 w, h = Image.open(io.BytesIO(data)).size
                 atlas += w * (w if name + ".mcmeta" in have and h > w else h)
         for name, data in sorted(extra.items()):

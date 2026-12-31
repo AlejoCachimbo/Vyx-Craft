@@ -1,6 +1,6 @@
 {
   "name": "Vyx Craft",
-  "version": "0.1.10",
+  "version": "0.1.11",
   "minecraft": "1.21.1",
   "neoforge": "21.1.269",
   "rawBase": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main",
@@ -2242,8 +2242,8 @@
     {
       "path": "config/AdvancedBackups.properties",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/AdvancedBackups.properties",
-      "sha256": "6e05a67d33b8377f13c5aa1ea7389af09ccc713941a39c4e3fcb62a677410d76",
-      "size": 1336
+      "sha256": "6be7b4da4636f07ed6bad8ab8a5a00c4c3822cbfa7195d2a3401d546f7fd1af1",
+      "size": 1408
     },
     {
       "path": "config/DistantHorizons.toml",
@@ -2352,6 +2352,12 @@
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/dungeonconfig/dungeonconfig.json5",
       "sha256": "ef7bed1f286e6040a4d2c5fc5b5e21ae938986375a9e89fe47b90ba5cd230796",
       "size": 1008
+    },
+    {
+      "path": "config/easy_mob_farm/mob_capture_card.cfg",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/easy_mob_farm/mob_capture_card.cfg",
+      "sha256": "20ee97376e5d10b7f2a2fe9f812e34c0c82aaff2cc4a9c5ae63b98b98301328f",
+      "size": 2263
     },
     {
       "path": "config/eccentrictome-common.toml",
@@ -3052,8 +3058,8 @@
     {
       "path": "config/ftbquests/quests/lang/en_us.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/lang/en_us.snbt",
-      "sha256": "add4812a590fe5e53456418eada3471fa4004901332329186ded76b3a95fd56a",
-      "size": 1692717
+      "sha256": "d5173daf8284b223f1f9f910ad9135f278a899ce02feaf6c6b00a80ec266519b",
+      "size": 1692770
     },
     {
       "path": "config/goety/goety.toml",
@@ -3312,6 +3318,12 @@
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/lootr-common.toml",
       "sha256": "5f99e5c5952c2ede093816be6dd48b625f8b47d478170a6bfc74f60c4a8e43d4",
       "size": 1226
+    },
+    {
+      "path": "config/minecolonies-server.toml",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/minecolonies-server.toml",
+      "sha256": "245cdcef962ba7532d51cbaf46b5964960a54bd1ffd2ac42215ead5718f41f2c",
+      "size": 9062
     },
     {
       "path": "config/modernfix-mixins.properties",
@@ -5146,8 +5158,8 @@
     {
       "path": "config/servercore/config.yml",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/servercore/config.yml",
-      "sha256": "77eae19579b177da1eb3ccb9fab90abad90d5425d7d295f11852c9e79445f328",
-      "size": 13373
+      "sha256": "9944b88afbc17a947cf752ab6e48cf03ef08599baee2c7b6eb4ba7a6fa75565d",
+      "size": 13628
     },
     {
       "path": "config/silentgear-common.toml",

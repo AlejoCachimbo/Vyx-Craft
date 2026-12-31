@@ -42,8 +42,8 @@ TREES = [
                 "xp": 35,
                 "reward": "minecraft:chest*4 minecraft:cooked_beef*8",
                 "desc": [
-                    "Craft a Supply Camp from five chests arranged in a U shape across the bottom two rows of a crafting grid, or craft a Supply Ship if you are founding a coastal harbor on open ocean water.",
-                    "Clear a broad, flat patch of ground free of tall grass, stray logs, or deep holes, then right-click with the Supply Camp to preview its footprint. Confirm placement to spawn starter storage racks, crafting stations, and your first Town Hall block.",
+                    "Craft a Supply Camp from five chests arranged in a U shape across the bottom two rows of a crafting grid, or craft a Supply Ship if you want a harbor look.",
+                    "Right-click with the Supply Camp to preview its footprint. Vyx-Craft lets you place both anywhere: the ground does not need to be flat or cleared, and a ship does not need water. Keep the preview away from anything you built, then confirm placement to spawn starter storage racks, crafting stations, and your first Town Hall block.",
                     "You can only deploy one Supply Camp or Supply Ship per player, so inspect the surrounding terrain for flat expansion space, nearby forest, and easy access to iron before committing."
                 ],
             },

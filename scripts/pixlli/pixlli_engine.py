@@ -1263,7 +1263,7 @@ def process_texture(rgba, namespace, rel_path, kind, spec=None, target_res=None,
 
 _SKIP_NAME = re.compile(r"^(destroy_stage_|missing|debug)|empty_slot|empty_armor_slot|_[ns]$")
 # Machines and held tools drawn by code keep their art in these folders instead of block/ or item/.
-MODEL_DIRS = ("model", "models", "pnc_model", "render", "special")
+MODEL_DIRS = ("model", "models", "pnc_model", "render", "special", "entity")
 _TEXTURE_PATH = re.compile(r"^assets/([a-z0-9_.\-]+)/textures/((block|item|part|model|models|pnc_model|render|special)/.+)\.png$")
 
 

@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/AdvancedBackups.properties"
-hash = "6e05a67d33b8377f13c5aa1ea7389af09ccc713941a39c4e3fcb62a677410d76"
+hash = "6be7b4da4636f07ed6bad8ab8a5a00c4c3822cbfa7195d2a3401d546f7fd1af1"
 
 [[files]]
 file = "config/DistantHorizons.toml"
@@ -109,6 +109,10 @@ file = "config/dungeonconfig/dungeonconfig.json5"
 hash = "ef7bed1f286e6040a4d2c5fc5b5e21ae938986375a9e89fe47b90ba5cd230796"
 
 [[files]]
+file = "config/easy_mob_farm/mob_capture_card.cfg"
+hash = "20ee97376e5d10b7f2a2fe9f812e34c0c82aaff2cc4a9c5ae63b98b98301328f"
+
+[[files]]
 file = "config/eccentrictome-common.toml"
 hash = "36c403feac3ba7fb5b729d7f6a348ab97ca0d253c48730c5998021a16a98d734"
 
@@ -150,7 +154,7 @@ hash = "4c68ab99c906dd487952f61bf33c0635039a8bbff3f02099e3cd8272fe51b4aa"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
-hash = "c0c3987fc87e1350da8956c47ae1910899db132d36504ce087b2c0e4de72b652"
+hash = "5c14559aff0915c71701cfe7fc1a77996bbe7fc7068a6c044b311b8fd89269af"
 
 [[files]]
 file = "config/fancymenu/options.txt"
@@ -610,7 +614,7 @@ hash = "99984a2077a3fda072d4448b0bda175e1793a5bcdfe7cbccf3e65d193b3a7171"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "add4812a590fe5e53456418eada3471fa4004901332329186ded76b3a95fd56a"
+hash = "d5173daf8284b223f1f9f910ad9135f278a899ce02feaf6c6b00a80ec266519b"
 
 [[files]]
 file = "config/goety/goety.toml"
@@ -803,6 +807,10 @@ hash = "3a6940d32b732fd7a8957338f0c5090c72537b5340e2b9a190689fbb454dc376"
 [[files]]
 file = "config/lootr-common.toml"
 hash = "5f99e5c5952c2ede093816be6dd48b625f8b47d478170a6bfc74f60c4a8e43d4"
+
+[[files]]
+file = "config/minecolonies-server.toml"
+hash = "245cdcef962ba7532d51cbaf46b5964960a54bd1ffd2ac42215ead5718f41f2c"
 
 [[files]]
 file = "config/modernfix-mixins.properties"
@@ -2038,7 +2046,7 @@ hash = "a920dcb0da3d62b6dceb4b77cfeb2ed78c46e1bd248caaed19562b32372bb68f"
 
 [[files]]
 file = "config/servercore/config.yml"
-hash = "77eae19579b177da1eb3ccb9fab90abad90d5425d7d295f11852c9e79445f328"
+hash = "9944b88afbc17a947cf752ab6e48cf03ef08599baee2c7b6eb4ba7a6fa75565d"
 
 [[files]]
 file = "config/silentgear-common.toml"
@@ -6760,22 +6768,22 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/vyx-craft-pixlli-1-essentials-blocks.pw.toml"
-hash = "8eaf79eb73167c98fb376d44c989eff59a3b565b51fea9d61e08373fa193bdd2"
+hash = "69b7398cd71888bf812e5df9cd52930a6730297ef0af7dd65425b6502649cd9d"
 metafile = true
 
 [[files]]
 file = "resourcepacks/vyx-craft-pixlli-2-essentials-tools-items.pw.toml"
-hash = "069df7cba6f42139f30c1f6f5476a3754a7ba178a47a029bfebe114edc0d7d0b"
+hash = "7bd8fc2fc3f4c866dacb68c9aaaf7751fee075f1ffa3b00b7810deee05f9fb48"
 metafile = true
 
 [[files]]
 file = "resourcepacks/vyx-craft-pixlli-3-addons-blocks.pw.toml"
-hash = "0636970c37d9f04dd3103ecb7715df5341f3855b52dc02fe55677f10716d0e1c"
+hash = "0cfba63c1e6db942254c782f6fa4eba29f7795fafb15eb1ba4b5eb66bc89c459"
 metafile = true
 
 [[files]]
 file = "resourcepacks/vyx-craft-pixlli-4-addons-tools-items.pw.toml"
-hash = "aae2c41566e3e41048667965737939c4a1b7fc65738a25ceaa7d8c94b2af00bf"
+hash = "588069163fa126f6c8ad9739415f9a052de345aeca637701baaef3760c195d2b"
 metafile = true
 
 [[files]]

@@ -9,7 +9,7 @@
 ## 1. Quick Start, RAM, Shaders & Multiplayer Setup
 
 ### Client Setup (Prism Launcher)
-1. Import **`Vyx-Craft-0.1.10.mrpack`** into Prism Launcher (`Add Instance → Import`).
+1. Import **`Vyx-Craft-0.1.11.mrpack`** into Prism Launcher (`Add Instance → Import`).
 2. **Keep the instance updated:** In Prism, open **Edit Instance**, go to **Settings**, then **Custom Commands**, enable **Custom commands**, and set **Pre-launch command** to `powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$INST_MC_DIR/vyx-auto-update.ps1"` on Windows or `bash "$INST_MC_DIR/vyx-auto-update.sh"` on Linux/macOS. Prism runs it before each launch. It downloads changed mods and configs and leaves your saves, options, and added mods alone.
 3. **Java:** Java 21 (Temurin or Zulu recommended).
 4. **Client RAM & GC:** `6144–10240 MiB` (`6–10 GB`) with Java 21 **tuned low-pause G1GC** (`-XX:+UseG1GC -XX:MaxGCPauseMillis=50`, preset in [`prism/client-ram.cfg`](../prism/client-ram.cfg)) for smooth frametimes without Generational ZGC crashes.
@@ -20,7 +20,8 @@
      - **1 Essentials: Blocks** and **2 Essentials: Tools & Items** cover the base game and the main mods.
      - **3 Add-ons: Blocks** and **4 Add-ons: Tools & Items** cover the add-on mods and the extra weapon collections.
      - Food, ingredients and crafting parts keep their original textures, which keeps the packs small and quick to load.
-     - Low on video memory? Turn off **3 Add-ons: Blocks** first, then **4**. Those mods then use their original textures.
+     - Tools, weapons and moving machine parts are drawn in 128x with smooth outlines. Other mod blocks are 64x.
+     - Low on video memory? Block and item textures take about 4.3 GB with shaders and 1.4 GB without, so on cards with 6 GB or less turn shaders off first (`Ctrl+O`). Turning off packs **1** and **2** together halves both numbers; turning off just one pack does not help.
 6. **Custom Start Screen:** FancyMenu v3 displays pack version, RAM/shader tips, and multiplayer features cleanly on the title screen with Realms clutter hidden.
 
 ### Dedicated Server Setup
