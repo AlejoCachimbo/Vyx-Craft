@@ -1,6 +1,6 @@
 {
   "name": "Vyx Craft",
-  "version": "0.1.9",
+  "version": "0.1.10",
   "minecraft": "1.21.1",
   "neoforge": "21.1.269",
   "rawBase": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main",
@@ -954,6 +954,12 @@
       "size": 1164704
     },
     {
+      "path": "mods/collective-1.21.1-9.13.jar",
+      "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/dJCXJcx2/collective-1.21.1-9.13.jar",
+      "sha1": "c78679b3082ab33efa690f452e2a4c67e22e0752",
+      "size": 1844368
+    },
+    {
       "path": "mods/colorfulhearts-neoforge-1.21.1-10.5.9.jar",
       "url": "https://cdn.modrinth.com/data/wQfMUdZT/versions/us0gze50/colorfulhearts-neoforge-1.21.1-10.5.9.jar",
       "sha1": "ec63110d126cf95dabe220116bd394e701265de7",
@@ -1332,6 +1338,12 @@
       "size": 1111538
     },
     {
+      "path": "mods/emi-qol-tweaks-neoforge-1.2.jar",
+      "url": "https://cdn.modrinth.com/data/vrv0jJyI/versions/TP3aTluA/emi-qol-tweaks-neoforge-1.2.jar",
+      "sha1": "3194afe3f6570b92473c44592cb690b32c3a22ae",
+      "size": 40690
+    },
+    {
       "path": "mods/emi_create_schematics-1.1.1.jar",
       "url": "https://cdn.modrinth.com/data/5bgqgixq/versions/hGVRaiQ5/emi_create_schematics-1.1.1.jar",
       "sha1": "369c0955ae3210c7e0e5fdac637cbb9dd25f994b",
@@ -1510,6 +1522,12 @@
       "url": "https://mediafilez.forgecdn.net/files/9434/81/ftb-teams-neoforge-2101.1.12.jar",
       "sha1": "9c831fbbbccf2178827c3ccf278b2f2a0ce57306",
       "size": 308430
+    },
+    {
+      "path": "mods/ftb-xmod-compat-neoforge-21.1.15.jar",
+      "url": "https://mediafilez.forgecdn.net/files/10118/842/ftb-xmod-compat-neoforge-21.1.15.jar",
+      "sha1": "8c5fe7c6f070ef82603a9a95ee84bd6bfac4e38f",
+      "size": 156168
     },
     {
       "path": "mods/fzzy_config-0.7.7+fix1+1.21+neoforge.jar",
@@ -2364,6 +2382,12 @@
       "size": 222955
     },
     {
+      "path": "mods/stackrefill-1.21.1-6.2.jar",
+      "url": "https://cdn.modrinth.com/data/mQWkB9ON/versions/x5Nx1d4e/stackrefill-1.21.1-6.2.jar",
+      "sha1": "4ae6462ef07c3528175ebeb5af86fc64d390c291",
+      "size": 66342
+    },
+    {
       "path": "mods/stellaris-1.21-neoforge-1.4.25.jar",
       "url": "https://cdn.modrinth.com/data/ItTQpuBn/versions/5BraaKfR/stellaris-1.21-neoforge-1.4.25.jar",
       "sha1": "d1d5801d054b7ba0b22ce2b35d8d4ec5a5e43401",
@@ -2542,12 +2566,6 @@
       "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/irjR7dHk/xaerominimap-neoforge-1.21.1-26.6.0.jar",
       "sha1": "551e8e2aa3498b506cc949a74606cdc0380e5e00",
       "size": 2186351
-    },
-    {
-      "path": "mods/xaeros_waystones_compatibility-NeoForge-1.21.1-2.1.0.jar",
-      "url": "https://cdn.modrinth.com/data/7mLhyqIY/versions/k8wIAiWT/xaeros_waystones_compatibility-NeoForge-1.21.1-2.1.0.jar",
-      "sha1": "88abd70fae3e78dc6c2fdfc726bc453f97494c19",
-      "size": 7308
     },
     {
       "path": "mods/xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
@@ -2777,8 +2795,8 @@
     {
       "path": "config/defaultoptions/keybindings.txt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/defaultoptions/keybindings.txt",
-      "sha256": "0d8bd0a257368a88ab2962d2e8ba62931c0ed649788f0beabda6b1f620e7b680",
-      "size": 13112
+      "sha256": "f908031394cca76c69f4a38cdea55b70646549c374d5df4ad30b4180d7ff6cce",
+      "size": 13169
     },
     {
       "path": "config/defaultoptions/options.txt",
@@ -2855,8 +2873,8 @@
     {
       "path": "config/fancymenu/customization/title_screen_layout.txt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/fancymenu/customization/title_screen_layout.txt",
-      "sha256": "ce7e9bb02f81eefc18fe20e7bd5e67624391187660604ba9fbff01124714bfeb",
-      "size": 9973
+      "sha256": "c0c3987fc87e1350da8956c47ae1910899db132d36504ce087b2c0e4de72b652",
+      "size": 9974
     },
     {
       "path": "config/fancymenu/options.txt",
@@ -3540,8 +3558,8 @@
     {
       "path": "config/ftbquests/quests/data.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/data.snbt",
-      "sha256": "168e94a18516f450af8b6a946585858ee76388ad3adde14274a12b272db869ab",
-      "size": 514
+      "sha256": "99984a2077a3fda072d4448b0bda175e1793a5bcdfe7cbccf3e65d193b3a7171",
+      "size": 513
     },
     {
       "path": "config/ftbquests/quests/lang/en_us.snbt",
@@ -5684,6 +5702,12 @@
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/powah.json5",
       "sha256": "ccc0d22d0d84452114ad1135cbffa97ae6306a9c10987d515f832266071ae252",
       "size": 3927
+    },
+    {
+      "path": "config/serilum/stackrefill.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/serilum/stackrefill.json",
+      "sha256": "a920dcb0da3d62b6dceb4b77cfeb2ed78c46e1bd248caaed19562b32372bb68f",
+      "size": 1701
     },
     {
       "path": "config/servercore/config.yml",
@@ -8014,6 +8038,12 @@
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/assets/vyx/textures/item/twilight_key.png",
       "sha256": "dc40bdf394be29bd7d9ca9dc5d1dc2e0d92e255fff646490f3f7c431772b4379",
       "size": 116
+    },
+    {
+      "path": "kubejs/client_scripts/vyx_waystone_waypoints.js",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/client_scripts/vyx_waystone_waypoints.js",
+      "sha256": "4c3eaf3a9df63807eeaaf222a38184ea160caa7993d2bc3196f88c53fc6d2ab3",
+      "size": 4437
     },
     {
       "path": "kubejs/data/ad_astra/planets/earth.json",

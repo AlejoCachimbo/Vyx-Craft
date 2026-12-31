@@ -1,5 +1,5 @@
 # Vyx-Craft Dedicated Server JVM Arguments (Java 21 required)
-# Tuned for the full v0.1.9 pack with all dimensions and MineColonies:
+# Tuned for the full v0.1.10 pack with all dimensions and MineColonies:
 #   2-4 players  : -Xms8G  -Xmx10G
 #   4-10 players : -Xms12G -Xmx12G (recommended default)
 #   10+ players  : -Xms14G -Xmx16G

@@ -1,6 +1,6 @@
 # Vyx-Craft Master Playbook & Player Guide
 
-**Minecraft `1.21.1` · NeoForge `21.1.269` · 426 Mods · One shared questbook · 5 Main Paths · 30 Specializations · 50 Triple-Combined Apex Specializations (6 folders) · 147 Scaled Bosses · 15 Ascendants**
+**Minecraft `1.21.1` · NeoForge `21.1.269` · 429 Mods · One shared questbook · 5 Main Paths · 30 Specializations · 50 Triple-Combined Apex Specializations (6 folders) · 147 Scaled Bosses · 15 Ascendants**
 
 **How to win** — Check **Welcome to Vyx-Craft** in FTB Quests. Complete the [15 Main Story Boss contracts across Tiers 1–5](PROGRESSION.md#main-story-bosses) and finish the space campaign by defeating **The Chaos Guardian** in the End and recovering a Chaos Shard. Claim **Champions of Vyx-Craft** just below Welcome. You can keep playing after winning.
 
@@ -9,7 +9,7 @@
 ## 1. Quick Start, RAM, Shaders & Multiplayer Setup
 
 ### Client Setup (Prism Launcher)
-1. Import **`Vyx-Craft-0.1.9.mrpack`** into Prism Launcher (`Add Instance → Import`).
+1. Import **`Vyx-Craft-0.1.10.mrpack`** into Prism Launcher (`Add Instance → Import`).
 2. **Keep the instance updated:** In Prism, open **Edit Instance**, go to **Settings**, then **Custom Commands**, enable **Custom commands**, and set **Pre-launch command** to `powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$INST_MC_DIR/vyx-auto-update.ps1"` on Windows or `bash "$INST_MC_DIR/vyx-auto-update.sh"` on Linux/macOS. Prism runs it before each launch. It downloads changed mods and configs and leaves your saves, options, and added mods alone.
 3. **Java:** Java 21 (Temurin or Zulu recommended).
 4. **Client RAM & GC:** `6144–10240 MiB` (`6–10 GB`) with Java 21 **tuned low-pause G1GC** (`-XX:+UseG1GC -XX:MaxGCPauseMillis=50`, preset in [`prism/client-ram.cfg`](../prism/client-ram.cfg)) for smooth frametimes without Generational ZGC crashes.
@@ -42,6 +42,9 @@ Before upgrading a shared world, stop the server and back up the save. Update ev
 - **Map & Waypoints:** **Xaero's Minimap**, **Xaero's World Map**, and **XaeroPlus** handle minimap, fullscreen world mapping, cave mode, and cross-dimension boss/Waystone waypoints (FTB Chunks' built-in minimap HUD is pre-disabled in [`config/ftbchunks-client.snbt`](../config/ftbchunks-client.snbt) so there is zero HUD overlap while keeping FTB Chunks base claiming & force-loading active).
 - **Keybinds:** the pack ships one conflict-checked layout with Shift/Ctrl/Alt families. See [`KEYBINDS.md`](KEYBINDS.md) or the **Controls & Keybinds** quest next to Welcome. Keys you changed yourself are kept.
 - **FTB Teams:** Click the top-left inventory icon (or run `/ftbteams party create`) to form a Party. Party members share quest progress across the entire map and can work on different paths. Each member claims their own rewards.
+- **Quest to recipe:** left-click an item under **Tasks** in any quest, even a locked one, to open its recipe in EMI. With the mouse over it, `R` shows recipes and `U` shows uses. Close the recipe to return to the quest. Boss trophies, relics and other drops have no recipe page.
+- **Waystone waypoints:** every waystone you can warp to, including ones your team shares, appears on the minimap, the world map and in the world. Renaming or removing the waystone updates its waypoint. To hide them, turn off **Discovered Waystone Waypoints** in Xaero's Minimap settings.
+- **Hand restock:** when you use up the stack in your hand, or your tool breaks, a matching one from your inventory takes its place. Dropping the last item with `Q` or emptying a bucket does not trigger it. Backpacks have their own refill upgrade.
 - **Faster ladders:** look up while climbing to go up about four times faster. To slide down fast, look down and let go of forward. The steeper you look, the faster you move.
 - **Lootr & Starter Sovereign Pack:** Every dungeon, structure, and stronghold chest generates **private per-player loot**—nobody steals your party's early Relics, Spellbooks, or End Remastered Eyes. Every player automatically receives their own unique **✦ Vyx-Craft Sovereign Pack ✦** on first join (120-slot / 7-upgrade Astral Obsidian & Cyan Netherite Backpack, pre-fitted with Everlasting, 4× Stack, Crafting, and Sleeping upgrades, and pre-packed with every essential mod guidebook, compasses, Waystones, starter tools, and rations).
 - **Smart Monsters, Zero Base Griefing:**

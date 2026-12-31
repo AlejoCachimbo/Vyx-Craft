@@ -1,6 +1,6 @@
 # Vyx-Craft Progression & Cross-Mod Interconnect Design
 
-**Target:** Minecraft `1.21.1` · NeoForge `21.1.269` · 426 Mods
+**Target:** Minecraft `1.21.1` · NeoForge `21.1.269` · 429 Mods
 **Paths & Crests:** See [`docs/PLAYSTYLES.md`](./PLAYSTYLES.md) and [`docs/PATHS.md`](./PATHS.md)  
 **Core Pillars:**
 1. **5 Main Paths** — *The Engineer*, *The Archmage*, *The Occultist*, *The Warrior*, and *The Primordial* — with travel woven into every path, optional **MineColonies** on the Campaign Map, and **Farmer's Delight + Campfire Feasts** as baseline utilities.

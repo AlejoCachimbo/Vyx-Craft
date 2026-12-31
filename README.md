@@ -1,6 +1,6 @@
 # Vyx-Craft
 
-**Minecraft `1.21.1` · NeoForge `21.1.269` · 426 Mods · One shared questbook · 5 Main Paths · 30 Specializations · 50 Triple-Combined Apex Specializations (6 folders) · 147 Scaled Bosses · 15 Ascendants**
+**Minecraft `1.21.1` · NeoForge `21.1.269` · 429 Mods · One shared questbook · 5 Main Paths · 30 Specializations · 50 Triple-Combined Apex Specializations (6 folders) · 147 Scaled Bosses · 15 Ascendants**
 
 ## World generation in 0.1.9
 
@@ -21,7 +21,7 @@ Update clients and servers together. Back up an existing world before upgrading.
 - **Dedicated Server:** **12 GB RAM** (`-Xms12G -Xmx12G`, pre-configured in [`server/user_jvm_args.txt`](server/user_jvm_args.txt); `8G–10G` for 2–4 players, `14G–16G` for 10+)
 
 ## Install
-Download `Vyx-Craft-0.1.9.mrpack` from the [GitHub Releases page](https://github.com/AlejoCachimbo/Vyx-Craft/releases). In Prism Launcher, choose **Add Instance**, then **Import**, and select the file. Use Java 21 and set client memory to 6144-10240 MiB (see Recommended RAM above).
+Download `Vyx-Craft-0.1.10.mrpack` from the [GitHub Releases page](https://github.com/AlejoCachimbo/Vyx-Craft/releases). In Prism Launcher, choose **Add Instance**, then **Import**, and select the file. Use Java 21 and set client memory to 6144-10240 MiB (see Recommended RAM above).
 
 Set a pre-launch command so Prism updates the instance before each launch. In Prism, open **Edit Instance**, go to **Settings**, then **Custom Commands**, enable **Custom commands**, and set **Pre-launch command** to one of these:
 - Windows: `powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$INST_MC_DIR/vyx-auto-update.ps1"`

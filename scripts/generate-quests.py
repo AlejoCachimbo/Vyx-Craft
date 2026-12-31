@@ -706,7 +706,7 @@ def render():
     safe_lang = ftb_escape(lang)
     safe_groups = [{"id": grp["id"], "title": ftb_escape(grp["title"])} for grp in chapter_groups]
     data = dict(version=13, default_autoclaim_rewards="disabled", default_consume_items=False,
-                default_quest_disable_jei=False, default_quest_shape="circle", default_reward_team=False,
+                default_quest_disable_jei=True, default_quest_shape="circle", default_reward_team=False,
                 detection_delay=20, drop_book_on_death=False, drop_loot_crates=False, emergency_items_cooldown=300,
                 grid_scale=0.5, icon={"id": "vyx:tier_5_catalyst"}, lock_message="", fallback_locale="en_us",
                 loot_crate_no_drop=dict(boss=0, monster=600, passive=4000), pause_game=False,

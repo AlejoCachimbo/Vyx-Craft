@@ -98,7 +98,7 @@ hash = "954e33ef7c78847c990ecea9619d23f8c5ff34a4378c6ada7306537462df8a7e"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
-hash = "0d8bd0a257368a88ab2962d2e8ba62931c0ed649788f0beabda6b1f620e7b680"
+hash = "f908031394cca76c69f4a38cdea55b70646549c374d5df4ad30b4180d7ff6cce"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
@@ -150,7 +150,7 @@ hash = "4c68ab99c906dd487952f61bf33c0635039a8bbff3f02099e3cd8272fe51b4aa"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
-hash = "ce7e9bb02f81eefc18fe20e7bd5e67624391187660604ba9fbff01124714bfeb"
+hash = "c0c3987fc87e1350da8956c47ae1910899db132d36504ce087b2c0e4de72b652"
 
 [[files]]
 file = "config/fancymenu/options.txt"
@@ -606,7 +606,7 @@ hash = "585c50254dcac1f5af6152a196010ca59fe10c6041a508f4261e510beb4575cd"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
-hash = "168e94a18516f450af8b6a946585858ee76388ad3adde14274a12b272db869ab"
+hash = "99984a2077a3fda072d4448b0bda175e1793a5bcdfe7cbccf3e65d193b3a7171"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
@@ -2031,6 +2031,10 @@ hash = "e829e081f36cbdb8813bd895108da18f3179c47627c796b1d03c9118b01eec22"
 [[files]]
 file = "config/powah.json5"
 hash = "ccc0d22d0d84452114ad1135cbffa97ae6306a9c10987d515f832266071ae252"
+
+[[files]]
+file = "config/serilum/stackrefill.json"
+hash = "a920dcb0da3d62b6dceb4b77cfeb2ed78c46e1bd248caaed19562b32372bb68f"
 
 [[files]]
 file = "config/servercore/config.yml"
@@ -3581,6 +3585,10 @@ file = "kubejs/assets/vyx/textures/item/twilight_key.png"
 hash = "dc40bdf394be29bd7d9ca9dc5d1dc2e0d92e255fff646490f3f7c431772b4379"
 
 [[files]]
+file = "kubejs/client_scripts/vyx_waystone_waypoints.js"
+hash = "4c3eaf3a9df63807eeaaf222a38184ea160caa7993d2bc3196f88c53fc6d2ab3"
+
+[[files]]
 file = "kubejs/data/ad_astra/planets/earth.json"
 hash = "b13ab02e89d77d198efe3ec306a220d0d2bfdad9e2d18104922cd2d642e7807f"
 
@@ -4956,6 +4964,11 @@ hash = "3aebeed4f603153bd08e6c206d3f728e92116de1c99df6b0bc1b89397519bc15"
 metafile = true
 
 [[files]]
+file = "mods/collective.pw.toml"
+hash = "8929cbf47182fd771d08dce08d2fb7ea9bf372226e56b90486afc700f89f8a16"
+metafile = true
+
+[[files]]
 file = "mods/colorful-hearts.pw.toml"
 hash = "3f6e74711a0c2677548ec3a5ef36a3fbf79b5a9f2b406aab73b1ca678fc518f9"
 metafile = true
@@ -5351,6 +5364,11 @@ hash = "1f7ee5ea0a84276fa059773e57e6b14c76ce1cf2954fe0b3cce938f268047c6e"
 metafile = true
 
 [[files]]
+file = "mods/emi-qol-tweaks.pw.toml"
+hash = "462d6da82adbb21119f313267be2d8347a6432262d5eb2b447c0e1e552c8688b"
+metafile = true
+
+[[files]]
 file = "mods/emi.pw.toml"
 hash = "67bb77eae0b644960be3b1074178ceb5d54facbb42f326981b9d94625238a54a"
 metafile = true
@@ -5538,6 +5556,11 @@ metafile = true
 [[files]]
 file = "mods/ftb-teams-forge.pw.toml"
 hash = "d1665d3000a0857df2d4ea5d3b3a6c5e2b0a60b0c83f8c0f30f05b5305b1878f"
+metafile = true
+
+[[files]]
+file = "mods/ftb-xmod-compat.pw.toml"
+hash = "a5d8d95f1b4cf8420e7e44ba3f607db4b2de41c8bde6084fc28cf3ad1552fcd2"
 metafile = true
 
 [[files]]
@@ -6436,6 +6459,11 @@ hash = "167e5e7579e0df1665be0ede62504780672e73570e498b6675e7b476207aa8f6"
 metafile = true
 
 [[files]]
+file = "mods/stack-refill.pw.toml"
+hash = "1986d4303ca24193e2ccfaa19e3c902872bb69582ede061b270269e3f404f84f"
+metafile = true
+
+[[files]]
 file = "mods/stellaris.pw.toml"
 hash = "06094f9d641eca3fad232ff9e2c615e323a9a689e15b2c558ebe33a27c59f4c8"
 metafile = true
@@ -6643,11 +6671,6 @@ metafile = true
 [[files]]
 file = "mods/xaeroplus.pw.toml"
 hash = "7e18981719e361463b6d0a22619738e15aae1e1824d4a2d004708d6353afc4e0"
-metafile = true
-
-[[files]]
-file = "mods/xaeros-minimap-world-map-waystones-compatibility-forge.pw.toml"
-hash = "637bc567eb5260d55ce89e6471c31e4369d454607f3d6f40139f7f7bdef90af9"
 metafile = true
 
 [[files]]
