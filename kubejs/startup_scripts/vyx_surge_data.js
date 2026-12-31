@@ -31,10 +31,11 @@ global.VYX_SURGES = {
   blood_moon: {
     id: 'blood_moon',
     name: 'Blood Moon',
-    description: 'A crimson moon rises over the Overworld. Vampires, werewolves and worse hunt until dawn. Sleeping through the night ends it.',
+    description: 'A crimson moon rises over the Overworld. Vampires, werewolves and worse hunt until dawn. Nobody can sleep until it ends.',
     tier: 1,
     dims: ['minecraft:overworld'],
     nightOnly: true,
+    blocksSleep: true, // no beds, sleeping bags or coffins in its dimension while it runs
     color: 'RED',
     peaceful: false,
     waves: 3,
@@ -875,4 +876,21 @@ global.VYX_SURGES = {
       { item: 'enderio:octadic_capacitor', count: 1 },
     ],
   },
+}
+
+// Runs after every other mod's sleep rules. The game has already saved the bed as respawn point by then.
+// A warning only: an error in a startup script would stop the game from loading.
+try {
+  let VyxCanSleepEvent = Java.loadClass('net.neoforged.neoforge.event.entity.player.CanPlayerSleepEvent')
+  let VyxSleepProblem = Java.loadClass('net.minecraft.world.entity.player.Player$BedSleepingProblem')
+  NativeEvents.onEvent('lowest', VyxCanSleepEvent, event => {
+    let blocks = global.VYX_SURGE_HOOKS.blocksSleep
+    if (!blocks || !blocks(event.getEntity())) return
+    // OTHER_PROBLEM carries no text, so ours stays on screen. Vampirism's coffin and tent would send that
+    // missing text to the player and break the connection, so they get the "monsters nearby" one.
+    let isVampirism = String(event.getState().getBlock().getId()).indexOf('vampirism:') === 0
+    event.setProblem(isVampirism ? VyxSleepProblem.NOT_SAFE : VyxSleepProblem.OTHER_PROBLEM)
+  })
+} catch (e) {
+  console.warn('[Vyx Surges] sleep hook unavailable: ' + e)
 }

@@ -1,6 +1,6 @@
 {
   "name": "Vyx Craft",
-  "version": "0.1.11",
+  "version": "0.1.12",
   "minecraft": "1.21.1",
   "neoforge": "21.1.269",
   "rawBase": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main",
@@ -3058,8 +3058,8 @@
     {
       "path": "config/ftbquests/quests/lang/en_us.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/lang/en_us.snbt",
-      "sha256": "d5173daf8284b223f1f9f910ad9135f278a899ce02feaf6c6b00a80ec266519b",
-      "size": 1692770
+      "sha256": "2752bed6a02fbafd664b58f0284fe1c228c2165041d83077fcaeaad3d0c88c74",
+      "size": 1692787
     },
     {
       "path": "config/goety/goety.toml",
@@ -6730,8 +6730,8 @@
     {
       "path": "kubejs/server_scripts/vyx_surges.js",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_surges.js",
-      "sha256": "a968c11bd25923cd05ed63a386124bd399315d26eb1a1a00231fe4f4be3a4bc2",
-      "size": 56566
+      "sha256": "a5f2423bb07751beab52434850595f2f3fb6a5947de55e8760b2ba742ee7ab94",
+      "size": 57595
     },
     {
       "path": "kubejs/server_scripts/vyx_synergies.js",
@@ -6820,8 +6820,8 @@
     {
       "path": "kubejs/startup_scripts/vyx_surge_data.js",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/startup_scripts/vyx_surge_data.js",
-      "sha256": "478edccc968b71873cc9fc5e7e4d47e1b58665cee244991320983eeb498e95fa",
-      "size": 32048
+      "sha256": "429cf04086b0e7f2c43632f7b9f4c9c830f5a8d8bd91672a0daf8bdd6a7ea4c5",
+      "size": 33180
     }
   ],
   "retired": [

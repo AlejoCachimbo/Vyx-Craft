@@ -1064,6 +1064,7 @@ function vyxStartSurge(server, surgeId, forcedDim) {
   st.runId = String(Date.now())
 
   vyxSaveState(server, st)
+  if (surge.blocksSleep) vyxWakeSleepers(server, dim)
   vyxAnnounceSurgeStart(server, surge, dim)
   vyxUpdateSurgeBar(server, st, surge)
   return { ok: true, id: surge.id, dim: dim }
@@ -1113,6 +1114,31 @@ function vyxNightClock(server) {
     day: Math.floor(total / 24000),
     time: time,
     isNight: time >= cfg.nightStart && time < cfg.nightEnd,
+  }
+}
+
+// Asked by the sleep hook in startup_scripts/vyx_surge_data.js. Tells the player why when it says no.
+function vyxSurgeBlocksSleep(player) {
+  try {
+    var st = vyxLoadState(player.server)
+    var surge = st.active && global.VYX_SURGES ? global.VYX_SURGES[st.surgeId] : null
+    if (!surge || !surge.blocksSleep || String(player.level.dimension) !== st.dim) return false
+    player.displayClientMessage(Component.literal('You cannot sleep during a ' + surge.name).red(), true)
+    return true
+  } catch (e) {
+    vyxSurgeLogOnce('blocks_sleep', e)
+    return false
+  }
+}
+
+function vyxWakeSleepers(server, dimId) {
+  var players = vyxGetOnlinePlayers(server)
+  for (var i = 0; i < players.length; i++) {
+    try {
+      if (players[i].isSleeping() && String(players[i].level.dimension) === dimId) players[i].stopSleepInBed(true, true)
+    } catch (e) {
+      vyxSurgeLogOnce('wake_sleepers', e)
+    }
   }
 }
 
@@ -1228,7 +1254,7 @@ ServerEvents.tick(event => {
     st.ticksLeft -= interval
     if (surge.nightOnly) {
       var now = vyxNightClock(server)
-      if (now && now.day !== st.lastNight && !now.isNight) st.ticksLeft = 0 // slept through, dawn came early
+      if (now && now.day !== st.lastNight && !now.isNight) st.ticksLeft = 0 // a ritual or command skipped the night
     }
     if (!st.warned5m && st.ticksLeft <= vyxSurgeCfg().warningBeforeEndTicks && st.ticksLeft > 0) {
       st.warned5m = true
@@ -1558,6 +1584,7 @@ ServerEvents.commandRegistry(event => {
 // =========================================================================
 if (global.VYX_SURGE_HOOKS) {
   global.VYX_SURGE_HOOKS.startSurge = vyxStartSurge
+  global.VYX_SURGE_HOOKS.blocksSleep = vyxSurgeBlocksSleep
   global.VYX_SURGE_HOOKS.stopSurge = vyxStopSurge
   global.VYX_SURGE_HOOKS.loadState = vyxLoadState
   global.VYX_SURGE_HOOKS.saveState = vyxSaveState

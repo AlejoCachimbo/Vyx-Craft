@@ -9,7 +9,7 @@
 ## 1. Quick Start, RAM, Shaders & Multiplayer Setup
 
 ### Client Setup (Prism Launcher)
-1. Import **`Vyx-Craft-0.1.11.mrpack`** into Prism Launcher (`Add Instance → Import`).
+1. Import **`Vyx-Craft-0.1.12.mrpack`** into Prism Launcher (`Add Instance → Import`).
 2. **Keep the instance updated:** In Prism, open **Edit Instance**, go to **Settings**, then **Custom Commands**, enable **Custom commands**, and set **Pre-launch command** to `powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$INST_MC_DIR/vyx-auto-update.ps1"` on Windows or `bash "$INST_MC_DIR/vyx-auto-update.sh"` on Linux/macOS. Prism runs it before each launch. It downloads changed mods and configs and leaves your saves, options, and added mods alone.
 3. **Java:** Java 21 (Temurin or Zulu recommended).
 4. **Client RAM & GC:** `6144–10240 MiB` (`6–10 GB`) with Java 21 **tuned low-pause G1GC** (`-XX:+UseG1GC -XX:MaxGCPauseMillis=50`, preset in [`prism/client-ram.cfg`](../prism/client-ram.cfg)) for smooth frametimes without Generational ZGC crashes.
@@ -160,7 +160,7 @@ Every damage mod takes part, from Iron's Spells and Goety to Astral Sorcery, Imm
 ### Boss Echoes & Dimensional Surges
 - **Boss Echoes:** a boss kill also feeds the mods each participant uses, such as energy items, mana, Neo Vitae blood, Goety soul energy, PneumaticCraft air, Relics experience, and food for your MineColonies citizens. Vampires are fed by the kill.
 - **Dimensional Surges:** every 3–5 in-game days, one dimension gets a 20-minute event with waves away from your base, better drops and a cache for those who joined. Types range from **Colony Festival** in the Overworld to **Solar Flare** in space. `/vyxsurge` shows the current one, `/vyxsurge off` opts you out.
-- **Blood Moon:** separate from the other surges. Each night has its own 1 in 8 chance, and it always happens at night.
+- **Blood Moon:** separate from the other surges. Each night has its own 1 in 8 chance, and it always happens at night. Nobody in the Overworld can sleep until it ends, though beds still set your respawn point.
 - **Campfire Feasts:** right-click a lit campfire, soul campfire or Farmer's Delight stove with a cooked meal. For 30 seconds anyone who sneaks within 10 blocks joins. Alone: `+2` max health for 10 minutes, Haste I and Speed I for 3. With two or more: `+4` max health and Absorption I. 15-minute cooldown per player.
 - **Waystone Contracts:** sneak and right-click a Waystone with Warp Dust to start a 12-minute team job: 4 Resonances, 12 hostile mobs, 2 elites or 20 natural ores. Everyone who helps gets a kit for that dimension's tier, plus an extra Relic Experience Bottle if two or more helped. 12-minute cooldown.
 
