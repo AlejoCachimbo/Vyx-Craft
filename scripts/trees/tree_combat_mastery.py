@@ -331,7 +331,7 @@ TREES = [
                 "xp": 40,
                 "reward": "minecraft:emerald*4 minecraft:cooked_beef*6",
                 "desc": [
-                    "Blood Moon (Overworld): rolls a 1 in 8 chance each Overworld night after day 3, separate from normal surges, ending at dawn. You cannot sleep through it. Grants Night Vision & Speed I; spawns undead, vampires, werewolves, and Sir Pumpkinhead (28% bonus drops).",
+                    "Blood Moon (Overworld): rolls a 1 in 20 chance each Overworld night after day 3, separate from normal surges, ending at dawn. You cannot sleep through it. Grants Night Vision & Speed I; spawns undead, vampires, werewolves, and Sir Pumpkinhead (28% bonus drops).",
                     "Colony Festival (Overworld, Peaceful): zero combat waves; grants Hero of the Village I, Haste I, and Regeneration I, plus a Gift Cache after 2 minutes with an Ancient Tome, food, and early supplies.",
                 ],
             },

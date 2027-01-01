@@ -21,7 +21,7 @@ global.VYX_SURGE_CONFIG = {
   activeWaveCheckRadius: 64,
   bossBarHideRadius: 56,
   // Blood Moon runs on its own nightly roll instead of the surge rotation.
-  bloodMoonChance: 0.125,      // 1 in 8 nights
+  bloodMoonChance: 0.05,       // 1 in 20 nights
   bloodMoonGraceDays: 3,       // no Blood Moon during the first 3 days of a world
   nightStart: 12500,           // just before beds become usable
   nightEnd: 23000,

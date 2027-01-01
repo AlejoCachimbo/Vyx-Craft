@@ -321,7 +321,7 @@ def build():
     add("world_systems", "How this world works", "Getting started • 2-Slot Buffs, Apex Paths & Surges",
         "Progression runs across five tiers (T1–T5) linked by craftable Tier Catalysts (check EMI). Cross-mod or teammate elemental hits trigger Elemental Resonance combos.|"
         "2-Slot Active Buffs: Right-click any earned Main Path or Paragon Emblem for Slot 1, and any Specialization Emblem or 3-way Apex Crest for Slot 2 (Shift+Right-Click clears a slot; run /vyx buffs to inspect). Matching your Slot 1 Main Path to your Slot 2 Apex grants Path Harmony (+10% or +20% Resonance power).|"
-        "Reach each Specialization's hexagonal Tier-3 Gateway Milestone to unlock its 5 Apex Specializations (1 Pure Path Master + 4 Cross-Path Hybrids). Dimensional Surges strike visited realms, plus a 1 in 8 Blood Moon chance after day 3 (/vyxsurge off opts out).",
+        "Reach each Specialization's hexagonal Tier-3 Gateway Milestone to unlock its 5 Apex Specializations (1 Pure Path Master + 4 Cross-Path Hybrids). Dimensional Surges strike visited realms, plus a 1 in 20 Blood Moon chance after day 3 (/vyxsurge off opts out).",
         -5.0, -5, "welcome", {"type": "checkmark"}, 15, "experience_bottle*4 torch*8", section=HOME,
         icon="vyx:tier_1_catalyst", shape="square")
     add("relic_training", "Relic training", "Optional • Hunt supplies",

@@ -154,7 +154,7 @@ function vyxSurgeCfg() {
     groupRadius: 48,
     activeWaveCheckRadius: 64,
     bossBarHideRadius: 56,
-    bloodMoonChance: 0.125,
+    bloodMoonChance: 0.05,
     bloodMoonGraceDays: 3,
     nightStart: 12500,
     nightEnd: 23000,
