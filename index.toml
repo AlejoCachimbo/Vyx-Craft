@@ -154,7 +154,7 @@ hash = "4c68ab99c906dd487952f61bf33c0635039a8bbff3f02099e3cd8272fe51b4aa"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
-hash = "13ccd7c2b924f12d81a96b76206d69e18f1aeefc276868f23861e715858866ce"
+hash = "7449eb2759661ae0a36ad3874b388838330ce375449d1fa37f61a0f77b0ea019"
 
 [[files]]
 file = "config/fancymenu/options.txt"
@@ -3759,6 +3759,10 @@ hash = "69ce5d7d61bb9098b400f23cfbc493a0502292c21112c102a5bcc8307acef971"
 [[files]]
 file = "kubejs/data/enderio/loot_table/chests/alloy_loot.json"
 hash = "16d911b8ad4bfe5529d01ca4bb5528c1ed25441ee37b6e97139330dba66faf86"
+
+[[files]]
+file = "kubejs/data/evilcraft/loot_modifiers/inject_broom.json"
+hash = "d72c09e527cd3e4e9cad1888dee2e5f796be7d24790b0069ac0f136ed3fe4c79"
 
 [[files]]
 file = "kubejs/data/extrabounties/bounty_decrees/extrabounties/hybrid_aquatic.json"

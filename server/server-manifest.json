@@ -1,6 +1,6 @@
 {
   "name": "Vyx Craft",
-  "version": "0.1.19",
+  "version": "0.1.20",
   "minecraft": "1.21.1",
   "neoforge": "21.1.269",
   "rawBase": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main",
@@ -5544,6 +5544,12 @@
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/data/enderio/loot_table/chests/alloy_loot.json",
       "sha256": "16d911b8ad4bfe5529d01ca4bb5528c1ed25441ee37b6e97139330dba66faf86",
       "size": 2635
+    },
+    {
+      "path": "kubejs/data/evilcraft/loot_modifiers/inject_broom.json",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/data/evilcraft/loot_modifiers/inject_broom.json",
+      "sha256": "d72c09e527cd3e4e9cad1888dee2e5f796be7d24790b0069ac0f136ed3fe4c79",
+      "size": 365
     },
     {
       "path": "kubejs/data/extrabounties/bounty_decrees/extrabounties/hybrid_aquatic.json",
