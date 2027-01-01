@@ -17,7 +17,7 @@ from scipy.sparse.linalg import cg, spsolve
 from scripts.pixlli import grid32
 from scripts.pixlli import pixlli_items as items
 from scripts.vyxpack import core
-from scripts.vyxpack.core import CLEAR, LUM, SIDES, SSS, SURFACE, Mat, roll, up, value
+from scripts.vyxpack.core import CLEAR, LUM, SIDES, SSS, SURFACE, Mat, contact, roll, up, value
 
 
 ROUGH = {"stone", "soil", "sand", "bark", "flesh", "leaf", "plant", "fire", "fluid", "ice", "snow", "slime", "crystal", "bone"}  # natural shapes, not built ones
@@ -185,7 +185,7 @@ def render(art: np.ndarray, p: Plan, c: int, seed: int, grid: int = 16):
     alpha = np.full((H, W), 255, np.float32)
     if p.parallax and solid.all():  # 1 texel is 1/64 of a block, and the full range is 1/4 of a block in most shaders
         alpha = 255 - np.clip((np.percentile(lie, 99) - LIE) * 11, 0, 70)
-    normal = np.dstack([127.5 - 127.5 * gx * nz, 127.5 - 127.5 * gy * nz, 252 - 20 * np.minimum(rim, 1) - 62 * np.minimum(deep, 1), alpha])
+    normal = np.dstack([127.5 - 127.5 * gx * nz, 127.5 - 127.5 * gy * nz, 255 * contact(LIE, c, lambda a, s: ndimage.gaussian_filter(a, s, mode="wrap" if wrap else "nearest")), alpha])
     normal = np.clip(np.rint(normal), 0, 255).astype(np.uint8)
     normal[~big] = (128, 128, 255, 255)
     spec[..., 0] = np.clip((spec[..., 0] + gloss) * (1 - 0.12 * np.minimum(rim, 1)), 4, 254)

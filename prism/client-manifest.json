@@ -1,6 +1,6 @@
 {
   "name": "Vyx Craft",
-  "version": "0.1.15",
+  "version": "0.1.16",
   "minecraft": "1.21.1",
   "neoforge": "21.1.269",
   "rawBase": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main",
@@ -2581,75 +2581,75 @@
     },
     {
       "path": "resourcepacks/Vyx-Craft-Textures-16x-Building-Blocks.zip",
-      "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.15/Vyx-Craft-Textures-16x-Building-Blocks.zip",
-      "sha1": "b8c1d167361fde1eee9de340f2cd0265e0190ecb",
-      "size": 120618659
+      "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.16/Vyx-Craft-Textures-16x-Building-Blocks.zip",
+      "sha1": "8cb779fdc3f130947270cc1994c1accf68aa6e83",
+      "size": 129581005
     },
     {
       "path": "resourcepacks/Vyx-Craft-Textures-16x-Chests-Armor-Models.zip",
-      "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.15/Vyx-Craft-Textures-16x-Chests-Armor-Models.zip",
-      "sha1": "3c6426eb92c7cb9103d80c0e61238b6242082403",
-      "size": 104420127
+      "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.16/Vyx-Craft-Textures-16x-Chests-Armor-Models.zip",
+      "sha1": "a83ea7748e005b36128a00cbd9b62e9e74778a1a",
+      "size": 107779864
     },
     {
       "path": "resourcepacks/Vyx-Craft-Textures-16x-Items.zip",
-      "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.15/Vyx-Craft-Textures-16x-Items.zip",
-      "sha1": "736fd4b7614fea693f83472bf56a2a4259647a35",
-      "size": 205414460
+      "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.16/Vyx-Craft-Textures-16x-Items.zip",
+      "sha1": "b300359aa7ac1a9c9521933b1c74830790f5859b",
+      "size": 205414645
     },
     {
       "path": "resourcepacks/Vyx-Craft-Textures-16x-Machines.zip",
-      "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.15/Vyx-Craft-Textures-16x-Machines.zip",
-      "sha1": "178a7cafddfb21452fdbc1325d75156120213eec",
-      "size": 138436748
+      "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.16/Vyx-Craft-Textures-16x-Machines.zip",
+      "sha1": "a69590d723ff2b31c6d5479c99b73b16ac1ce8b2",
+      "size": 144256777
     },
     {
       "path": "resourcepacks/Vyx-Craft-Textures-16x-Plants.zip",
-      "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.15/Vyx-Craft-Textures-16x-Plants.zip",
-      "sha1": "d034f0023592ebe92bd109ba740c12aee7c4ad9c",
-      "size": 30900909
+      "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.16/Vyx-Craft-Textures-16x-Plants.zip",
+      "sha1": "5cfba27d6cb5c930e772dcd588293dccf3ffe458",
+      "size": 32206058
     },
     {
       "path": "resourcepacks/Vyx-Craft-Textures-16x-Terrain.zip",
-      "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.15/Vyx-Craft-Textures-16x-Terrain.zip",
-      "sha1": "05168ed0e4e84401b9a78350ec0621bd0d08e342",
-      "size": 65079313
+      "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.16/Vyx-Craft-Textures-16x-Terrain.zip",
+      "sha1": "b32df3880ba300d3723183953ad27a3923cb45c9",
+      "size": 68495916
     },
     {
       "path": "resourcepacks/Vyx-Craft-Textures-32x-Building-Blocks.zip",
-      "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.15/Vyx-Craft-Textures-32x-Building-Blocks.zip",
-      "sha1": "14775a5a275bc2283a5fb5d7538183e964988098",
-      "size": 137831692
+      "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.16/Vyx-Craft-Textures-32x-Building-Blocks.zip",
+      "sha1": "8695c73f8a8b2e10b4c5a48d7e404c092e8d98c2",
+      "size": 141610004
     },
     {
       "path": "resourcepacks/Vyx-Craft-Textures-32x-Chests-Armor-Models.zip",
-      "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.15/Vyx-Craft-Textures-32x-Chests-Armor-Models.zip",
-      "sha1": "1e71f3f94808c59db4a0aa6eba7354eeae6ff4d2",
-      "size": 111937937
+      "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.16/Vyx-Craft-Textures-32x-Chests-Armor-Models.zip",
+      "sha1": "a4d6ce1ff9aa9d6a9913e4db28b66b3e456bb5fd",
+      "size": 113162549
     },
     {
       "path": "resourcepacks/Vyx-Craft-Textures-32x-Items.zip",
-      "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.15/Vyx-Craft-Textures-32x-Items.zip",
-      "sha1": "07ffa8260062feb4741d9fef74c1816423b10bf9",
-      "size": 214599803
+      "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.16/Vyx-Craft-Textures-32x-Items.zip",
+      "sha1": "6f61cc64cd0e48ebeebe0cbc713c6481d39fc4e5",
+      "size": 214599988
     },
     {
       "path": "resourcepacks/Vyx-Craft-Textures-32x-Machines.zip",
-      "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.15/Vyx-Craft-Textures-32x-Machines.zip",
-      "sha1": "016835644a13eedc65069f21bdcba38fee4a7b9a",
-      "size": 145452485
+      "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.16/Vyx-Craft-Textures-32x-Machines.zip",
+      "sha1": "bd0eaa0f66bc682e59d603dd9c3466807ce70db9",
+      "size": 147171748
     },
     {
       "path": "resourcepacks/Vyx-Craft-Textures-32x-Plants.zip",
-      "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.15/Vyx-Craft-Textures-32x-Plants.zip",
-      "sha1": "dceb676967f75a220b5dd4d4f1d01bc5e37b85b6",
-      "size": 34279036
+      "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.16/Vyx-Craft-Textures-32x-Plants.zip",
+      "sha1": "5b2a5158774d823e0bbf5d7467aad393fa39aa16",
+      "size": 34478874
     },
     {
       "path": "resourcepacks/Vyx-Craft-Textures-32x-Terrain.zip",
-      "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.15/Vyx-Craft-Textures-32x-Terrain.zip",
-      "sha1": "01f9f1b1ce5e2b297f6e9347c37fa7c14de19b21",
-      "size": 71648402
+      "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.16/Vyx-Craft-Textures-32x-Terrain.zip",
+      "sha1": "881d3e850a458dd399adeb3bdad04e2cf3ef81fe",
+      "size": 72423809
     },
     {
       "path": "shaderpacks/ComplementaryUnbound_r5.10.1.zip",
@@ -2704,7 +2704,7 @@
     {
       "path": ".ruff_cache/0.17.8/6657451689361190803",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/.ruff_cache/0.17.8/6657451689361190803",
-      "sha256": "ce5c2ae515344926e071b93af7ee6136318c2675c4537fc066d2ba3000c84df6",
+      "sha256": "52fabd2772461609b765a13daac7578ad668cc99ed48216e313078e665b438fc",
       "size": 1396
     },
     {
@@ -2957,7 +2957,7 @@
     {
       "path": "config/fancymenu/customization/title_screen_layout.txt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/fancymenu/customization/title_screen_layout.txt",
-      "sha256": "d7d10d06c6e6d3b797e7fdd7da37931dd8fa324cdad7d024377620239615e52e",
+      "sha256": "37d185358cd13454a32b14fb5cf514ac84fc3971051e36fecda3223fe1d05a9f",
       "size": 9974
     },
     {
@@ -9675,8 +9675,8 @@
     {
       "path": "shaderpacks/Eclipse-Shader-Unstable.zip.txt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/shaderpacks/Eclipse-Shader-Unstable.zip.txt",
-      "sha256": "4037c58dcc306f9fb82d9062c154d8900141e8300521a0dfec9261bdc82d7ff6",
-      "size": 1932,
+      "sha256": "cedefdfe913ff52cfc1f32b465e89f5b4415df2e611a183971758ff941264928",
+      "size": 2046,
       "once": true
     },
     {
@@ -9689,14 +9689,14 @@
     {
       "path": "vyx-auto-update.ps1",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/vyx-auto-update.ps1",
-      "sha256": "b3fd949ae6427d2455ddadff12bca62101933e3cd1204d8dc54d4404eb37ffc1",
-      "size": 35816
+      "sha256": "b7dbaaeb8df60f6e3cfdbbc4339f5ba3f5671676897e917b3fce76f03af56679",
+      "size": 37303
     },
     {
       "path": "vyx-auto-update.sh",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/vyx-auto-update.sh",
-      "sha256": "a3ea10645acfd31cb605a87a006bcbc9ce6484c7cef0edc84c00474e2fbbc5d1",
-      "size": 27606
+      "sha256": "4b75b415e86c86721202b2c56c29a51828bda09782c02900cd923a941a76e6fe",
+      "size": 28585
     }
   ],
   "retired": [

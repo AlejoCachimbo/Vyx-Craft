@@ -65,6 +65,15 @@ SURFACE = {"brick": "stone", "soil": "food", "sand": "stone", "bark": "wood", "i
 SSS = {"leaf": 150, "plant": 150, "slime": 200, "ice": 170, "snow": 90, "crystal": 120}
 
 
+def contact(z: np.ndarray, c: int, soft) -> np.ndarray:
+    """Ambient occlusion: a plate throws a soft shadow on the lower one beside it and has a light rim itself.
+    Torch light in shaders does not use the normal map, so indoors this map is what makes the pieces stand out."""
+    near, wide = soft(z, max(0.28 * c, 0.5)) - z, soft(z, max(0.8 * c, 0.8)) - z
+    near = np.sign(near) * np.maximum(np.abs(near) - 0.06, 0)  # the grain of a plate is no edge
+    shadow = 0.55 * np.tanh(4 * np.maximum(near, 0)) + 0.26 * np.tanh(1.3 * np.maximum(wide - 0.06, 0))
+    return np.clip(0.82 - shadow + 0.18 * np.tanh(9 * np.maximum(-near, 0)), 0.1, 1)
+
+
 def roll(a: np.ndarray, dy: int, dx: int, wrap: bool, fill=0) -> np.ndarray:
     """The neighbor a[y + dy, x + dx] of every place."""
     return np.roll(a, (-dy, -dx), (0, 1)) if wrap else items._shift(a, dy, dx, fill=fill)
@@ -219,7 +228,7 @@ def render(art: np.ndarray, look: Look, c: int, seed: int, grid: int = 16):
     if look.parallax and solid.all():  # 1 texel is 1/64 of a block, and the full range is 1/4 of a block in most shaders
         z = LIE + (look.form if look.form is not None else 0)
         alpha = 255 - np.clip((np.percentile(z, 99) - z) * 11, 0, 70)
-    normal = np.dstack([127.5 - 127.5 * gx * nz, 127.5 - 127.5 * gy * nz, 252 - 20 * np.minimum(rim, 1) - 46 * np.minimum(deep, 1), alpha])
+    normal = np.dstack([127.5 - 127.5 * gx * nz, 127.5 - 127.5 * gy * nz, 255 * contact(LIE if look.form is None else LIE + soft(look.form, 0.9), c, soft), alpha])
     normal = np.clip(np.rint(normal), 0, 255).astype(np.uint8)
     normal[~big] = (128, 128, 255, 255)
 

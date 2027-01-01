@@ -9,7 +9,7 @@
 ## 1. Quick Start, RAM, Shaders & Multiplayer Setup
 
 ### Client Setup (Prism Launcher)
-1. Import **`Vyx-Craft-0.1.15.mrpack`** into Prism Launcher (`Add Instance → Import`).
+1. Import **`Vyx-Craft-0.1.16.mrpack`** into Prism Launcher (`Add Instance → Import`).
 2. **Keep the instance updated:** In Prism, open **Edit Instance**, go to **Settings**, then **Custom Commands**, enable **Custom commands**, and set **Pre-launch command** to `powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$INST_MC_DIR/vyx-auto-update.ps1"` on Windows or `bash "$INST_MC_DIR/vyx-auto-update.sh"` on Linux/macOS. Prism runs it before each launch. It downloads changed mods and configs and leaves your saves, options, and added mods alone.
 3. **Java:** Java 21 (Temurin or Zulu recommended).
 4. **Client RAM & GC:** `6144–10240 MiB` (`6–10 GB`) with Java 21 **tuned low-pause G1GC** (`-XX:+UseG1GC -XX:MaxGCPauseMillis=50`, preset in [`prism/client-ram.cfg`](../prism/client-ram.cfg)) for smooth frametimes without Generational ZGC crashes.
@@ -32,7 +32,7 @@
 
 Tectonic and Terralith shape mountain ranges, island chains and deep ocean basins. Follow rivers through mountain tunnels, scout broad plains for a colony, or take a submarine to Hybrid Aquatic's reefs and trenches. Regions Unexplored adds landscapes such as chalk cliffs and autumnal maple forests. Geophilic and Terraphilic add detail to familiar biomes, and YUNG's Cave Biomes adds Frosted Caves and Lost Caves.
 
-Watch for ducks and dragonflies in bayous, moose among autumn maples and fireflies near willow forests at dusk. Flower fields carry pollen and fungal caves shed spores. With LabPBR enabled, Paxi automatically supplies extra surface detail for the new woods, cave blocks and underwater plants.
+Watch for ducks and dragonflies in bayous, moose among autumn maples and fireflies near willow forests at dusk. Flower fields carry pollen and fungal caves shed spores. Our texture packs give the new woods, cave blocks and underwater plants the same surface detail as everything else.
 
 For the Cursed Pyramid and Sandworm Nest, scout Joshua and Saguaro deserts as well as vanilla desert. Yeti Hideouts can also appear in tundra, wintry lowlands and cold shrubland. A suitable biome gives a structure a chance to generate there. Take a boat on longer trips, since several ocean biomes can run together.
 

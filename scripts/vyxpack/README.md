@@ -55,7 +55,10 @@ They replace Pixlli. Nothing in them comes from Pixlli's files: every texture is
   - `items` everything you hold (16 x 16 items use the approved style of `scripts/pixlli/pixlli_items.py`)
   - `models` what the game draws by code: chests, beds, signs, pots, worn armor, machine models
 - `static/` files that are copied as they are, such as block models.
-- `plan.json` in `~/.cache/vyxpack` says for each texture: family, `c` (texels per original pixel), frame size, and mod.
-  Drawings with more than 16 pixels per block keep their own grid (`c` of 2 or 1) in both packs.
+- `build.py` draws and packs. `deepen` stretches the height maps of everything placed in the world for the 3D effect (POM). Each pack
+  also holds `assets/minecraft/optifine/texture.properties`; without it shaders do not know the maps are LabPBR and ignore glow,
+  occlusion, skin light and wetness.
+- Torch light in Eclipse ignores the normal map. Indoors only the occlusion map (`contact` in `core.py`) and the height show relief,
+  and only with `MATERIAL_AO=true` in `shaderpacks/Eclipse-Shader-Unstable.zip.txt`. `sheet.py --torch` shows that look.
 
 All textures together must stay below 268 megapixels (16384 x 16384), or the game cannot load them. `plan` and `pack` print the sum.

@@ -77,6 +77,24 @@ try:
 except Exception as e:
     print(f"[Vyx-Craft] Note: could not switch to the new textures ({e}).")
 
+# One-time C: Eclipse uses the occlusion maps of our textures, so that walls keep their depth in torch light.
+try:
+    relief_marker = target / ".vyx-relief-v1"
+    eclipse = target / "shaderpacks" / "Eclipse-Shader-Unstable.zip.txt"
+    if not relief_marker.exists():
+        if eclipse.exists():
+            lines, eol, has_trailing = read_options(eclipse)
+            before = list(lines)
+            lines = ["POM_DEPTH=0.25" if ln.strip() == "POM_DEPTH=0.20" else ln for ln in lines]
+            if not any(ln.startswith("MATERIAL_AO=") for ln in lines):
+                lines.append("MATERIAL_AO=true")
+            if lines != before:
+                write_atomic_utf8(eclipse, eol.join(lines) + eol)
+                print("[Vyx-Craft] Turned on texture shading (Material Ambient Occlusion) in the Eclipse shader settings.")
+        relief_marker.write_bytes(b"1")
+except Exception as e:
+    print(f"[Vyx-Craft] Note: could not update the Eclipse shader settings ({e}).")
+
 # One-time B: Clean default keybinds migration (preserves user customizations, UTF-8 without BOM).
 # v2 adds the keys of the v0.1.3 mods. Players who already had v1 only get those.
 try:

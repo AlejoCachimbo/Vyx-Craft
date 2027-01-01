@@ -4,6 +4,7 @@
 uv run -q --with pillow --with numpy --with scipy python -m scripts.vyxpack.sheet out.png [--cell 136] [--per 2] [--pixlli] [--tile] ID_OR_REGEX...
 A plain name such as stone means minecraft:block/stone; anything with a regex sign matches whole ids, and --n N takes N spread out over the matches.
 --tile shows every face 2 x 2, to check that it repeats without a seam. --grid 16 or 32 shows only one grid.
+--torch shows the color and the look in torch light with the occlusion map.
 """
 from __future__ import annotations
 
@@ -35,6 +36,13 @@ def light(a, n, s):
     return o
 
 
+def torch(a, n):
+    """Torch light in Eclipse with Material Ambient Occlusion on: no normal map, only color and occlusion."""
+    o = a.copy()
+    o[..., :3] = a[..., :3] * (0.5 + 0.5 * n[..., 2:3] / 255.)
+    return o
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("out")
@@ -45,6 +53,7 @@ def main() -> int:
     ap.add_argument("--grid", type=int, choices=(16, 32))
     ap.add_argument("--pixlli", action="store_true")
     ap.add_argument("--tile", action="store_true")
+    ap.add_argument("--torch", action="store_true")
     a = ap.parse_args()
     textures, plan = build.load()
     ids = []
@@ -68,14 +77,14 @@ def main() -> int:
         if pz:
             n = "assets/{}/textures/{}".format(*t.split(":", 1))
             have = set(pz.namelist())
-            cells.append(light(*[np.array(Image.open(io.BytesIO(pz.read(n + e + ".png"))).convert("RGBA"))[:128 * fh // fw, :128] for e in ("", "_n", "_s")])
+            cells.append((lambda *m: torch(*m[:2]) if a.torch else light(*m))(*[np.array(Image.open(io.BytesIO(pz.read(n + e + ".png"))).convert("RGBA"))[:128 * fh // fw, :128] for e in ("", "_n", "_s")])
                          if all(n + e + ".png" in have for e in ("", "_n", "_s")) else None)
         for g in grids:
             tex.grid = g
             m = [q[:fh * tex.c, :fw * tex.c] for q in build.draw(tex, p["family"])]
-            cells += [m[0], light(*m), np.dstack([m[1][..., :3], m[0][..., 3]])]
+            cells += [m[0], light(*m), np.dstack([m[1][..., :3], m[0][..., 3]])] if not a.torch else [m[0], torch(*m[:2])]
         rows.append((t, cells))
-    heads = ["original"] + ["Pixlli lit"] * bool(pz) + [x for g in grids for x in (f"{g} grid", "lit", "normal")]
+    heads = ["original"] + ["Pixlli lit"] * bool(pz) + [x for g in grids for x in ((f"{g} grid", "torch") if a.torch else (f"{g} grid", "lit", "normal"))]
     W = len(heads) * C + 16
     im = Image.new("RGB", (a.per * W, 18 + -(-len(rows) // a.per) * (C + 14)), BG)
     d = ImageDraw.Draw(im)

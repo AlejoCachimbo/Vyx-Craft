@@ -168,6 +168,31 @@ function Invoke-VyxOneTimeMigrations {
         Write-Host "[Vyx-Craft] Note: could not switch to the new textures ($($_.Exception.Message))."
     }
 
+    # One-time C: Eclipse uses the occlusion maps of our textures, so that walls keep their depth in torch light.
+    try {
+        $reliefMarker = Join-Path $Dir ".vyx-relief-v1"
+        $eclipse = Join-Path $Dir "shaderpacks\Eclipse-Shader-Unstable.zip.txt"
+        if (-not (Test-Path -LiteralPath $reliefMarker)) {
+            if (Test-Path -LiteralPath $eclipse) {
+                $before = [System.IO.File]::ReadAllText($eclipse, $utf8NoBom)
+                if ($before.Length -gt 0 -and [int]$before[0] -eq 0xFEFF) { $before = $before.Substring(1) }
+                $eol = if ($before.Contains("`r`n")) { "`r`n" } else { "`n" }
+                $after = [regex]::Replace($before, "(?m)^POM_DEPTH=0\.20[ \t]*(?=\r?$)", "POM_DEPTH=0.25")
+                if (-not [regex]::IsMatch($after, "(?m)^MATERIAL_AO=")) {
+                    if ($after.Length -gt 0 -and -not $after.EndsWith("`n")) { $after += $eol }
+                    $after += "MATERIAL_AO=true" + $eol
+                }
+                if ($after -cne $before) {
+                    Write-TextAtomicUtf8NoBom -Path $eclipse -Content $after
+                    Write-Host "[Vyx-Craft] Turned on texture shading (Material Ambient Occlusion) in the Eclipse shader settings."
+                }
+            }
+            [System.IO.File]::WriteAllText($reliefMarker, "1", $utf8NoBom)
+        }
+    } catch {
+        Write-Host "[Vyx-Craft] Note: could not update the Eclipse shader settings ($($_.Exception.Message))."
+    }
+
     # One-time B: Clean default keybinds migration (preserves user customizations, UTF-8 without BOM).
     # v2 adds the keys of the v0.1.3 mods. Players who already had v1 only get those.
     try {

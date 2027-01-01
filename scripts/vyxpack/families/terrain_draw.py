@@ -17,7 +17,7 @@ from scipy.sparse.linalg import spsolve
 
 from scripts.pixlli import grid32, pixlli_items as items
 from scripts.vyxpack import draw32
-from scripts.vyxpack.core import CLEAR, LUM, SIDES, SSS, SURFACE, Look, Mat, step, up, value
+from scripts.vyxpack.core import CLEAR, LUM, SIDES, SSS, SURFACE, Look, Mat, contact, step, up, value
 
 
 @dataclass
@@ -244,7 +244,7 @@ def render(art: Art, look: Ground, c: int, seed: int, grid: int):
     if look.parallax and solid.all():
         z = LIE + (look.form if look.form is not None else 0)
         alpha = 255 - np.clip((np.percentile(z, 99) - z) * 11, 0, 70)
-    normal = np.dstack([127.5 - 127.5 * gx * nz, 127.5 - 127.5 * gy * nz, 252 - 20 * np.minimum(rim, 1) - 46 * np.minimum(deep, 1), alpha])
+    normal = np.dstack([127.5 - 127.5 * gx * nz, 127.5 - 127.5 * gy * nz, 255 * contact(LIE, c, soft), alpha])
     normal = np.clip(np.rint(normal), 0, 255).astype(np.uint8)
     normal[~big] = (128, 128, 255, 255)
     spec[..., 0] = np.clip((spec[..., 0] + gloss) * (1 - 0.12 * np.minimum(rim, 1)), 4, 254)

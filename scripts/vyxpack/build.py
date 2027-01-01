@@ -89,6 +89,16 @@ def slim(normal: np.ndarray, spec: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
     return np.concatenate([xy, z, up], 2).astype(np.uint8), s
 
 
+def deepen(normal: np.ndarray, holes: bool) -> np.ndarray:
+    """Height map for parallax. Shaders like Eclipse light torch-lit rooms without the normal map, so there only
+    the depth makes relief visible. Small steps grow 3.6 times, deep joints less, down to 35% of the full range."""
+    d = 255.0 - normal[..., 3]
+    top, curve = (45, 25) if holes else (90, 25)  # a hole seen from the side must not eat the edge around it
+    out = normal.copy()
+    out[..., 3] = np.round(255 - top * (1 - np.exp(-d / curve)))
+    return out
+
+
 def faults(t: Tex, maps, family: str) -> list[str]:
     """What is wrong with a finished texture, in words."""
     a, n, s = maps
@@ -122,10 +132,15 @@ def faults(t: Tex, maps, family: str) -> list[str]:
     return out
 
 
-def files_of(t: Tex, maps, frame: list[int], animated: bool) -> dict[str, bytes]:
+def files_of(t: Tex, maps, frame: list[int], animated: bool, family: str) -> dict[str, bytes]:
     base = f"assets/{t.ns}/textures/{t.path}"
     fh, fw = frame[1] * t.c, frame[0] * t.c
     color, normal, spec = maps
+    if family not in ("items", "plants"):  # shaders use no parallax on things in the hand
+        normal = deepen(normal, bool((t.rgba[..., 3] < 128).any()))
+    if family != "items":
+        normal = normal.copy()
+        normal[spec[..., 3] < 255, 2] = 255  # what glows is not shaded
     normal, spec = slim(normal, spec)
     one = animated and (normal.shape[0] // fh) * (normal.shape[1] // fw) > MAX_MAP_FRAMES
     if one:
@@ -150,7 +165,7 @@ def work(job):
     try:
         tex = make(t, p, data, raw, grid)
         maps = draw(tex, p["family"])
-        return t, files_of(tex, maps, p["frame"], p["animated"]), faults(tex, maps, p["family"])
+        return t, files_of(tex, maps, p["frame"], p["animated"], p["family"]), faults(tex, maps, p["family"])
     except Exception:
         return t, {}, ["ERROR " + traceback.format_exc(limit=-3)]
 
@@ -203,6 +218,8 @@ def cmd_pack(a) -> int:
         with zipfile.ZipFile(CACHE / "out" / str(a.grid) / f"{f}.zip") as part, zipfile.ZipFile(tmp, "w") as z:
             put(z, "pack.mcmeta", (json.dumps(meta, indent=2) + "\n").encode())
             put(z, "pack.png", icon(part, face))
+            # Without this file shaders do not know that the maps are LabPBR and ignore glow, skin light and wetness.
+            put(z, "assets/minecraft/optifine/texture.properties", b"format=lab-pbr/1.3\n")
             for n in part.namelist():
                 if n in done:
                     raise SystemExit(f"{n} is in two families")
