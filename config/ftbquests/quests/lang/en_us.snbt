@@ -3,7 +3,7 @@
 	quest.27A888C397DF9193.quest_subtitle: "Start here • 15 Story Bosses and the Chaos Guardian"
 	quest.27A888C397DF9193.quest_desc: [
 		"Check here, then open the Hunt Board before your first fight. Complete the 15 rounded squares and check Story Champion. The 27 diamonds are optional and count toward Master Hunter and Apex Specialization trials."
-		"Follow the Campaign Map to the Stellaris Moon. Visit Mars or build the Fusion Crafting Core, defeat the Chaos Guardian in the End and hold a Chaos Shard. With both victories, claim Champions of Vyx-Craft here."
+		"Follow the Campaign Map to the End, defeat the Chaos Guardian there and hold a Chaos Shard. Space travel is optional. With both victories, claim Champions of Vyx-Craft here."
 		"Explore The Five Paths (Engineer, Archmage, Occultist, Warrior, Primordial) and the mod guides freely. Hold quest items before spending them."
 	]
 	quest.5C674D8B5FA1E7B7.title: "A shared workbench"
@@ -159,10 +159,10 @@
 		"Fill the portal with any 12 distinct End Remastered Eyes. Collect dragon breath and Enderscape Nebulite."
 	]
 	quest.686DF9CE4A1EACC7.title: "Rocket Station"
-	quest.686DF9CE4A1EACC7.quest_subtitle: "Campaign • End or Otherside"
+	quest.686DF9CE4A1EACC7.quest_subtitle: "Optional • End or Otherside"
 	quest.686DF9CE4A1EACC7.quest_desc: [
 		"Needs a T4 trophy, two T4 realm materials, a T4 catalyst, steel, a crafting table, an Astral Sorcery Starmetal Ingot (skip Astral Sorcery? a second recipe makes four from a T4 catalyst, iron and an amethyst shard), and a Resonating Gem or Nether Star. Press R in EMI for the exact recipe."
-		"This campaign counts the Stellaris Moon and Mars. Ad Astra has its own page as an optional second way to space. Prepare oxygen and a safe return before launching."
+		"You can win without going to space. This branch counts the Stellaris Moon and Mars, and its metals make strong gear for the Chaos Guardian. Ad Astra has its own page as a second way to space. Prepare oxygen and a safe return before launching."
 	]
 	quest.34469EAF011051AF.title: "Moon landing"
 	quest.34469EAF011051AF.quest_subtitle: "Campaign • Visit this dimension"
@@ -175,14 +175,14 @@
 		"Expand your mining network beyond the Moon. Keep Desh for Godforged Pearls."
 	]
 	quest.6DC3F9EA5C53B21B.title: "Awaken the forge"
-	quest.6DC3F9EA5C53B21B.quest_subtitle: "Campaign • Fusion"
+	quest.6DC3F9EA5C53B21B.quest_subtitle: "Optional • Fusion"
 	quest.6DC3F9EA5C53B21B.quest_desc: [
 		"Make a Wyvern Core from four T5 realm materials, a T4 trophy, a T4 catalyst, two Draconium Cores and a Nether Star. Then craft the Fusion Crafting Core from four Draconium Ingots, two T4 realm materials, a T4 trophy, a T4 catalyst and the Wyvern Core."
 	]
 	quest.68EC3488CA3A1184.title: "The Chaos Guardian"
-	quest.68EC3488CA3A1184.quest_subtitle: "Victory pillar • Hold a Chaos Shard after Mars or fusion"
+	quest.68EC3488CA3A1184.quest_subtitle: "Victory pillar • Hold a Chaos Shard from the End"
 	quest.68EC3488CA3A1184.quest_desc: [
-		"After Mars or fusion, enter the End even if you took the Otherside route to space. Bring reliable flight, charged gear and a ranged weapon. Mark a safe return point well away from the Chaos Island."
+		"Opens once you complete The End, Mars or fusion. The fight is in the outer End, and space is optional. Bring reliable flight, charged gear and a ranged weapon. Mark a safe return point well away from the Chaos Island."
 		"Break the Guardian’s crystal defenses and defeat it. Mine the Chaos Crystal at the island center and escape the implosion. Hold a Chaos Shard for team credit."
 		"Claim Story Champion for the 15 Main Story Bosses, then check Champions of Vyx-Craft. The other 27 hunts are optional."
 	]

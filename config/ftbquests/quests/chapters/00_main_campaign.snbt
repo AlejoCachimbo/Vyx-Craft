@@ -883,7 +883,7 @@
 			id: "6DC3F9EA5C53B21B"
 			icon: { id: "draconicevolution:crafting_core" }
 			x: 25.0d
-			y: 2.0d
+			y: 1.0d
 			shape: "hexagon"
 			size: 1.0d
 			tasks: [
@@ -909,7 +909,7 @@
 			id: "68EC3488CA3A1184"
 			icon: { id: "draconicevolution:chaos_shard" }
 			x: 28.0d
-			y: 0.0d
+			y: 3.0d
 			shape: "hexagon"
 			size: 1.6d
 			tasks: [
@@ -930,7 +930,7 @@
 				}
 			]
 			min_required_dependencies: 1
-			dependencies: [ "6DC3F9EA5C53B21B", "15613BDFAE179D1A" ]
+			dependencies: [ "2A88A0842F2ACF5A", "6DC3F9EA5C53B21B", "15613BDFAE179D1A" ]
 		}
 		{
 			id: "442C20FFBADBB96B"

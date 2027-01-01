@@ -389,6 +389,9 @@ for pair in combinations(["t1_tf_dim", "t2_nether", "t2_aether"], 2):
     for realm in ("t4_end", "t4_otherside"):
         for final in ("t5_mars", "t5_draconic"):
             assert victory in reachable(skip_guides | optional | {master} | {campaign(k) for k in (*pair, realm, final)})
+# Space is optional: the End alone must lead to victory.
+space = {campaign(k) for k in ("t5_rocket_station", "t5_moon", "t5_mars", "t5_draconic")}
+assert victory in reachable(skip_guides | optional | {master} | space)
 assert not any(t.get("item", {}).get("id", "").startswith("endrem:") for q in quests for t in q["tasks"])
 
 

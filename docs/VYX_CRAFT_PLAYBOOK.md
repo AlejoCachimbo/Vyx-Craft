@@ -2,14 +2,14 @@
 
 **Minecraft `1.21.1` · NeoForge `21.1.269` · 429 Mods · One shared questbook · 5 Main Paths · 30 Specializations · 50 Triple-Combined Apex Specializations (6 folders) · 147 Scaled Bosses · 15 Ascendants**
 
-**How to win** — Check **Welcome to Vyx-Craft** in FTB Quests. Complete the [15 Main Story Boss contracts across Tiers 1–5](PROGRESSION.md#main-story-bosses) and finish the space campaign by defeating **The Chaos Guardian** in the End and recovering a Chaos Shard. Claim **Champions of Vyx-Craft** just below Welcome. You can keep playing after winning.
+**How to win** — Check **Welcome to Vyx-Craft** in FTB Quests. Complete the [15 Main Story Boss contracts across Tiers 1–5](PROGRESSION.md#main-story-bosses) and defeat **The Chaos Guardian** in the End to recover a Chaos Shard. Space travel is optional. Claim **Champions of Vyx-Craft** just below Welcome. You can keep playing after winning.
 
 ---
 
 ## 1. Quick Start, RAM, Shaders & Multiplayer Setup
 
 ### Client Setup (Prism Launcher)
-1. Import **`Vyx-Craft-0.1.18.mrpack`** into Prism Launcher (`Add Instance → Import`).
+1. Import **`Vyx-Craft-0.1.19.mrpack`** into Prism Launcher (`Add Instance → Import`).
 2. **Keep the instance updated:** In Prism, open **Edit Instance**, go to **Settings**, then **Custom Commands**, enable **Custom commands**, and set **Pre-launch command** to `powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$INST_MC_DIR/vyx-auto-update.ps1"` on Windows or `bash "$INST_MC_DIR/vyx-auto-update.sh"` on Linux/macOS. Prism runs it before each launch. It downloads changed mods and configs and leaves your saves, options, and added mods alone.
 3. **Java:** Java 21 (Temurin or Zulu recommended).
 4. **Client RAM & GC:** `6144–10240 MiB` (`6–10 GB`) with Java 21 **tuned low-pause G1GC** (`-XX:+UseG1GC -XX:MaxGCPauseMillis=50`, preset in [`prism/client-ram.cfg`](../prism/client-ram.cfg)) for smooth frametimes without Generational ZGC crashes.
@@ -60,7 +60,7 @@ Before upgrading a shared world, stop the server and back up the save. Update ev
 2. Read **Choose your next realm** after any first visit. The Undergarden and Eternal Starlight open independently. You can reach the Otherside using a Warden drop or the backup recipe.
 3. To enter the End, collect **12 distinct End Remastered Eyes**. Eight types have extra crafting recipes. Find the rest while exploring. The book checks your arrival in the End, so any valid combination works.
 4. Visiting either the End or the Otherside opens the Rocket Station quest. The crafting recipe still needs a T4 trophy, realm materials and a catalyst.
-5. Reach the Moon and either visit Mars or make the Fusion Crafting Core. For help, open **Stellaris • First launch** or **Draconic Evolution • Fusion**. Both branches lead to the outer End. The Otherside route delays the End trip until the finale.
+5. Completing **The End** opens the Chaos Guardian quest. Space is an optional way to get stronger gear first: reach the Moon, then visit Mars or make the Fusion Crafting Core. Either one also opens the quest. For help, open **Stellaris • First launch** or **Draconic Evolution • Fusion**.
 6. Defeat the Chaos Guardian, mine the Chaos Crystal and escape the island. Hold a Chaos Shard to complete **The Chaos Guardian**. The book checks possession of the shard, so a teammate can bring it back. Return to **Champions of Vyx-Craft** on the Campaign Map.
 
 The Chaos Guardian is separate from the 42 Hunt Board contracts. Only the 15 Main Story Bosses count toward the victory requirement on the board.

@@ -1,6 +1,6 @@
 {
   "name": "Vyx Craft",
-  "version": "0.1.18",
+  "version": "0.1.19",
   "minecraft": "1.21.1",
   "neoforge": "21.1.269",
   "rawBase": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main",
@@ -2410,8 +2410,8 @@
     {
       "path": "config/ftbquests/quests/chapters/00_main_campaign.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/chapters/00_main_campaign.snbt",
-      "sha256": "ce71a5522635dab6c9d16b5530b10c78ac15893f52bc625fd8ebec8e2a0744f4",
-      "size": 19331
+      "sha256": "62d120af02d5ec66ef2bf166d411a74a6443d3ec4b46af4da035905425c0b2af",
+      "size": 19351
     },
     {
       "path": "config/ftbquests/quests/chapters/guide_ad_astra.snbt",
@@ -3058,8 +3058,8 @@
     {
       "path": "config/ftbquests/quests/lang/en_us.snbt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/ftbquests/quests/lang/en_us.snbt",
-      "sha256": "fc3036722c7e8a84b3d5599144a0ef762acc05c607818a010ef951464f03c0dc",
-      "size": 1692789
+      "sha256": "a151d9b33afcbd63fda5bcd55b9fbde858318b5e507fa5b31e6223f4eb680d67",
+      "size": 1692845
     },
     {
       "path": "config/goety/goety.toml",
