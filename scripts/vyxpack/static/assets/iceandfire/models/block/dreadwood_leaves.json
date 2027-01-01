@@ -1,7 +1,0 @@
-{
- "render_type": "minecraft:cutout",
- "parent": "minecraft:block/vyx/bush_1",
- "textures": {
-  "all": "iceandfire:block/dreadwood_leaves"
- }
-}

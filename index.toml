@@ -1,30 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = ".ruff_cache/0.17.8/10555388547655629208"
-hash = "c810c5f91923698305a36ce3b3cdd5accba64c3b12535d0c75c26660f08c6835"
-
-[[files]]
-file = ".ruff_cache/0.17.8/15268975631318195898"
-hash = "f5c1527ad6bbaf44a29196f134ce750c8da03e6176f1b55cb455369660dfb28d"
-
-[[files]]
-file = ".ruff_cache/0.17.8/4933439534500816290"
-hash = "d54e775aeb3d81dc0b86d9def8791d3acb474e92d2b496f4f8653bff3f094c8e"
-
-[[files]]
-file = ".ruff_cache/0.17.8/6657451689361190803"
-hash = "52fabd2772461609b765a13daac7578ad668cc99ed48216e313078e665b438fc"
-
-[[files]]
-file = ".ruff_cache/0.17.8/9105719001522956261"
-hash = "ac560a1a7243a4b7de92d65eafd761d9618eb4c015d1e23aaad619396284c536"
-
-[[files]]
-file = ".ruff_cache/CACHEDIR.TAG"
-hash = "5953156d7e0c564a427251316eaf26f8870e6483ae2197f916b630e4f93e31ae"
-
-[[files]]
 file = "config/AdvancedBackups.properties"
 hash = "6be7b4da4636f07ed6bad8ab8a5a00c4c3822cbfa7195d2a3401d546f7fd1af1"
 
@@ -178,7 +154,7 @@ hash = "4c68ab99c906dd487952f61bf33c0635039a8bbff3f02099e3cd8272fe51b4aa"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
-hash = "37d185358cd13454a32b14fb5cf514ac84fc3971051e36fecda3223fe1d05a9f"
+hash = "2863a408a67623753dbff1fd133d9b04c0270c2bb43b39a44c039d3a7163fcfa"
 
 [[files]]
 file = "config/fancymenu/options.txt"
@@ -6787,62 +6763,62 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/vyx-craft-textures-16x-building-blocks.pw.toml"
-hash = "3183177e90db3c270726c7269b735b829e34b13df512659bcbbded414c759e71"
+hash = "04e91a487fe90d44c48771e2bb196748c6d62d45d9eb5c12adf4228df536ce06"
 metafile = true
 
 [[files]]
 file = "resourcepacks/vyx-craft-textures-16x-chests-armor-models.pw.toml"
-hash = "815011b53e84e9de5f97bae01aa6eaf189151f05c54c9b7e2624666b3a36947d"
+hash = "7c12a43e31a15e8ca9f244d36434fefaf9abf12da02b47e5f49dd0e9ce1bbd59"
 metafile = true
 
 [[files]]
 file = "resourcepacks/vyx-craft-textures-16x-items.pw.toml"
-hash = "38625e6697068a23cbac13699414018eb1d08298115a827814de635289432d07"
+hash = "2e9eb5de87ae26ce1b9f7b1d5c582619d41beec9dea8cdf73b6b68108764ba4d"
 metafile = true
 
 [[files]]
 file = "resourcepacks/vyx-craft-textures-16x-machines.pw.toml"
-hash = "92e5596e69581c75026b4080de55663335672e2b6e9b4ebde5a7257629e21b95"
+hash = "b71e62a92ee48d026140aadfadca0aff01603f9266b0a484ad2ee3a555dc3ee3"
 metafile = true
 
 [[files]]
 file = "resourcepacks/vyx-craft-textures-16x-plants.pw.toml"
-hash = "11bc154bf126a2fcc7b9622ef945db0a5d3384b60ea4f9eb60784423737a5cf1"
+hash = "ebc5d366441e9360be3207d235534f7e52952b477f4a89fb104b160a019be33e"
 metafile = true
 
 [[files]]
 file = "resourcepacks/vyx-craft-textures-16x-terrain.pw.toml"
-hash = "34c68161d225b5e3c37bd18ed95a1dea4cf07e545231b25f529ad067fcb0751e"
+hash = "17338a2450b921a9d6cb1b9a2a085b432ff920691812280f7d6831fccaa9fc4c"
 metafile = true
 
 [[files]]
 file = "resourcepacks/vyx-craft-textures-32x-building-blocks.pw.toml"
-hash = "0e761f5cd0a51a946493a4df14696b14db839236b55df40b7c0e24fd1a7ec29e"
+hash = "37b161bb7939a0ffc5904f61a34f394b4a5892fbcbe930fb5d5263657ae740b3"
 metafile = true
 
 [[files]]
 file = "resourcepacks/vyx-craft-textures-32x-chests-armor-models.pw.toml"
-hash = "d6ced666c272b7269bc4c67c2f9b902a869d696b0cf59a63adb3d8198b6dfb3f"
+hash = "fe86324c88a6ca3285af336f89422fa89f7882d0111456938e38a31c17113ae4"
 metafile = true
 
 [[files]]
 file = "resourcepacks/vyx-craft-textures-32x-items.pw.toml"
-hash = "70a15e915a71ec82eb9d42816b9a3bc085cde61ffb6d3bdea57ad95ac420d978"
+hash = "58fc8e8072550a01f159e03a24651ff273ea9e4e3eec441d0c8cb9ad745c6069"
 metafile = true
 
 [[files]]
 file = "resourcepacks/vyx-craft-textures-32x-machines.pw.toml"
-hash = "ecc5dd44b8134de141480ca23a8a36f55ea8de06fccce89777633a03d79fc0f0"
+hash = "3ea95befed6edb393f386a0f8ae7946f3dccbd814aba3848afde06028f9db36a"
 metafile = true
 
 [[files]]
 file = "resourcepacks/vyx-craft-textures-32x-plants.pw.toml"
-hash = "c77e5a4c4fe868c783e65599c1860cf211b9af095a5046f91e180e5995589f38"
+hash = "11c8a7f9ce4f8a09491cce51119a7342652695b21b7c5dd56a4ad83818af74bf"
 metafile = true
 
 [[files]]
 file = "resourcepacks/vyx-craft-textures-32x-terrain.pw.toml"
-hash = "8c452710b6c7032d40fda986d1efde31c6dc68d82832d076b359913dbac09816"
+hash = "7f96acd33d827179acc629bcdd5ba426b5c34c8ebe19e2c0f6a71b58ffc61a93"
 metafile = true
 
 [[files]]

@@ -1,12 +1,12 @@
 name = "Vyx Craft"
 author = "AlejoCachimbo"
-version = "0.1.16"
+version = "0.1.17"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "e6f738a7bb2cc7cf4ff2f149dbaddbf283e6ebc2e926c5ea150ae5bdf3795ddc"
+hash = "62455026de0b11ec605450f427dee7c1ffe79d7038ef67346a433a71e8007f15"
 
 [versions]
 minecraft = "1.21.1"
