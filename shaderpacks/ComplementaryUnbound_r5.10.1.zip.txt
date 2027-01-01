@@ -28,5 +28,5 @@ BLOOM_ENABLED=true
 BLOOM_STRENGTH=0.025
 GENERATED_NORMALS=false
 COATED_TEXTURES=false
-# RP_MODE=3 selects LabPBR for Pixlli V58.
+# RP_MODE=3 selects LabPBR for the Vyx-Craft textures.
 RP_MODE=3

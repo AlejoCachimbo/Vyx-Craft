@@ -9,19 +9,18 @@
 ## 1. Quick Start, RAM, Shaders & Multiplayer Setup
 
 ### Client Setup (Prism Launcher)
-1. Import **`Vyx-Craft-0.1.14.mrpack`** into Prism Launcher (`Add Instance → Import`).
+1. Import **`Vyx-Craft-0.1.15.mrpack`** into Prism Launcher (`Add Instance → Import`).
 2. **Keep the instance updated:** In Prism, open **Edit Instance**, go to **Settings**, then **Custom Commands**, enable **Custom commands**, and set **Pre-launch command** to `powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$INST_MC_DIR/vyx-auto-update.ps1"` on Windows or `bash "$INST_MC_DIR/vyx-auto-update.sh"` on Linux/macOS. Prism runs it before each launch. It downloads changed mods and configs and leaves your saves, options, and added mods alone.
 3. **Java:** Java 21 (Temurin or Zulu recommended).
 4. **Client RAM & GC:** `6144–10240 MiB` (`6–10 GB`) with Java 21 **tuned low-pause G1GC** (`-XX:+UseG1GC -XX:MaxGCPauseMillis=50`, preset in [`prism/client-ram.cfg`](../prism/client-ram.cfg)) for smooth frametimes without Generational ZGC crashes.
-5. **Default Shader, Distant Horizons & Pixlli PBR (Pre-Tuned):**
+5. **Default Shader, Distant Horizons & Textures (Pre-Tuned):**
    - **Default Shader:** **Eclipse Shader `Unstable`** pre-configured on **Balanced (Medium)** + **3D Shader Grass ON** (Medium density/quality, `32.5` range) + **Seasons ON** (leaves and grass change color, 8 in-game days per season) + **LabPBR 1.3 / POM** + **Distant Horizons** fading/AO/SSR (entity shadows disabled for FPS, player shadow kept). Alternate shaders (**Complementary Unbound `r5.10.1`**, **Photon `v1.4`**, **Solas `V3.10`**, **Rethinking Voxels `r0.1-beta9`**) are included — press **`Ctrl+O`** to toggle or **`Shift+O`** to switch.
    - **Moderate Distant Horizons (`config/DistantHorizons.toml`):** Active by default at **`128`-chunk radius**, `MEDIUM` horizontal/vertical quality, **`PRE_EXISTING_ONLY`** chunk generation capped at **2 low-priority threads (`threadPriority = 2`, `50%` duty cycle)**, with non-terrain pocket/orbit dimensions ignored and DH clouds/SSAO handed off to Eclipse so your CPU never pegs at 100%.
-   - **PBR Resource Packs:** Includes **Pixlli `V58` [3D Foliage] (128x LabPBR/POM)** plus four **Vyx-Craft Pixlli** packs with matching textures for the mods' blocks, tools, weapons and armor. All are on by default; switch each on or off in *Options → Resource Packs*:
-     - **1 Essentials: Blocks** and **2 Essentials: Tools & Items** cover the base game and the main mods.
-     - **3 Add-ons: Blocks** and **4 Add-ons: Tools & Items** cover the add-on mods and the extra weapon collections.
-     - Food, ingredients and crafting parts keep their original textures, which keeps the packs small and quick to load.
-     - Tools, weapons and moving machine parts are drawn in 128x with smooth outlines. Other mod blocks are 64x.
-     - Low on video memory? Block and item textures take about 4.3 GB with shaders and 1.4 GB without, so on cards with 6 GB or less turn shaders off first (`Ctrl+O`). Turning off packs **1** and **2** together halves both numbers; turning off just one pack does not help.
+   - **Texture Packs:** Our own **Vyx-Craft textures** cover every block and item of the base game and of all mods, in 64x with normal and material maps (LabPBR), so seams, rivets and edges stand out with shaders. There are six packs: **Terrain**, **Building Blocks**, **Plants**, **Machines**, **Items**, and **Chests, Armor & Models**. Each comes in two versions:
+     - **16x** (on by default) keeps the 16 x 16 drawing of the game and the mods, with real depth and materials.
+     - **32x** is redrawn on a 32 x 32 grid, with finer edges and details. To use it, swap a 16x pack for its 32x twin in *Options → Resource Packs*. You can mix them, for example 16x blocks with 32x items. Keep only one version of each pack on.
+     - Mobs, menus, particles and paintings keep their original look.
+     - Low on video memory? Block and item textures take about 4.3 GB with shaders and 1.4 GB without, so on cards with 6 GB or less turn shaders off first (`Ctrl+O`), or turn off the **Items**, **Building Blocks** and **Machines** packs.
 6. **Custom Start Screen:** FancyMenu v3 displays pack version, RAM/shader tips, and multiplayer features cleanly on the title screen with Realms clutter hidden.
 
 ### Dedicated Server Setup

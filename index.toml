@@ -1,6 +1,30 @@
 hash-format = "sha256"
 
 [[files]]
+file = ".ruff_cache/0.17.8/10555388547655629208"
+hash = "c810c5f91923698305a36ce3b3cdd5accba64c3b12535d0c75c26660f08c6835"
+
+[[files]]
+file = ".ruff_cache/0.17.8/15268975631318195898"
+hash = "f5c1527ad6bbaf44a29196f134ce750c8da03e6176f1b55cb455369660dfb28d"
+
+[[files]]
+file = ".ruff_cache/0.17.8/4933439534500816290"
+hash = "d54e775aeb3d81dc0b86d9def8791d3acb474e92d2b496f4f8653bff3f094c8e"
+
+[[files]]
+file = ".ruff_cache/0.17.8/6657451689361190803"
+hash = "ce5c2ae515344926e071b93af7ee6136318c2675c4537fc066d2ba3000c84df6"
+
+[[files]]
+file = ".ruff_cache/0.17.8/9105719001522956261"
+hash = "ac560a1a7243a4b7de92d65eafd761d9618eb4c015d1e23aaad619396284c536"
+
+[[files]]
+file = ".ruff_cache/CACHEDIR.TAG"
+hash = "5953156d7e0c564a427251316eaf26f8870e6483ae2197f916b630e4f93e31ae"
+
+[[files]]
 file = "config/AdvancedBackups.properties"
 hash = "6be7b4da4636f07ed6bad8ab8a5a00c4c3822cbfa7195d2a3401d546f7fd1af1"
 
@@ -102,7 +126,7 @@ hash = "f908031394cca76c69f4a38cdea55b70646549c374d5df4ad30b4180d7ff6cce"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
-hash = "33bde5bde5d054f592c31e233c294d02ea1809aa558980257b967176a35963d7"
+hash = "321eaa51e59041c3a1f8eaa1341e287b41a9356bccdb8bd6c31e0f572de62742"
 
 [[files]]
 file = "config/dungeonconfig/dungeonconfig.json5"
@@ -154,7 +178,7 @@ hash = "4c68ab99c906dd487952f61bf33c0635039a8bbff3f02099e3cd8272fe51b4aa"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
-hash = "4d8ef0be7f46b064309f903c5997f854f42c02ade7355bc5ab10e207f6acb5ce"
+hash = "d7d10d06c6e6d3b797e7fdd7da37931dd8fa324cdad7d024377620239615e52e"
 
 [[files]]
 file = "config/fancymenu/options.txt"
@@ -814,11 +838,11 @@ hash = "245cdcef962ba7532d51cbaf46b5964960a54bd1ffd2ac42215ead5718f41f2c"
 
 [[files]]
 file = "config/modernfix-mixins.properties"
-hash = "175b2c6e8d3092188ecfae6aee616e8e67477117b3e8be535d22a530dd620bc6"
+hash = "f6973c2cda0e3b1d05db8af4344ae172c80b17bd1004b8012e4a698b37cb8ef4"
 
 [[files]]
 file = "config/moreculling.toml"
-hash = "40c5f149c61cc05c0ec4c815866a1ac605baf9ca456c0ae7270ec23ec0898048"
+hash = "c24bbe384ec8294f7cd423e1a8223d48c74364cac023cb909f4b8aed7874fa9c"
 
 [[files]]
 file = "config/neat-client.toml"
@@ -2023,10 +2047,6 @@ hash = "aa9e5afdc7a973ca152119d29be847ac4e56d1a0884ddfbe82bb0eca7fd27a93"
 [[files]]
 file = "config/paxi/datapacks/vyx_progression/pack.mcmeta"
 hash = "80b0018372aec33d7d33721730142dcaf9290a3c221d9af32efae2b28cd59329"
-
-[[files]]
-file = "config/paxi/resourcepacks/Vyx-Craft-Worldgen-PBR.zip"
-hash = "592b326c23bd60a76f0fcb78cce19e76bb0f04a6db87ed233d5d40fd644a16f9"
 
 [[files]]
 file = "config/persistent_mining.json5"
@@ -6766,37 +6786,72 @@ hash = "cfb7ce4c2b00cedd2e61f7d345b824d6bcc1471021668d2319ee2e4079108639"
 metafile = true
 
 [[files]]
-file = "resourcepacks/pixlli.pw.toml"
-hash = "a36ed929ddad1ed2494afe36bdc45082351fbba5cfe0f9a74134e6eb76a25550"
+file = "resourcepacks/vyx-craft-textures-16x-building-blocks.pw.toml"
+hash = "d8a49fd6293110c7fbf0f4ea30ab51d341174df1c3eeb58d4b8feb7440a21843"
 metafile = true
 
 [[files]]
-file = "resourcepacks/vyx-craft-pixlli-1-essentials-blocks.pw.toml"
-hash = "69b7398cd71888bf812e5df9cd52930a6730297ef0af7dd65425b6502649cd9d"
+file = "resourcepacks/vyx-craft-textures-16x-chests-armor-models.pw.toml"
+hash = "fde8d6c531cc22455f22e1f60588d100d4bda070955dcedc0bdd059e983dcd77"
 metafile = true
 
 [[files]]
-file = "resourcepacks/vyx-craft-pixlli-2-essentials-tools-items.pw.toml"
-hash = "7bd8fc2fc3f4c866dacb68c9aaaf7751fee075f1ffa3b00b7810deee05f9fb48"
+file = "resourcepacks/vyx-craft-textures-16x-items.pw.toml"
+hash = "694445efae05ff9d0da44f7c2a9928ee3c984af4db19ce5d6e476d2027fcffe5"
 metafile = true
 
 [[files]]
-file = "resourcepacks/vyx-craft-pixlli-3-addons-blocks.pw.toml"
-hash = "0cfba63c1e6db942254c782f6fa4eba29f7795fafb15eb1ba4b5eb66bc89c459"
+file = "resourcepacks/vyx-craft-textures-16x-machines.pw.toml"
+hash = "ce1cd4ff7764d73303004bd7b6e6366eae40a4d2a6aaf099863045a289ed1087"
 metafile = true
 
 [[files]]
-file = "resourcepacks/vyx-craft-pixlli-4-addons-tools-items.pw.toml"
-hash = "588069163fa126f6c8ad9739415f9a052de345aeca637701baaef3760c195d2b"
+file = "resourcepacks/vyx-craft-textures-16x-plants.pw.toml"
+hash = "22a86f54adaed470cdc114b3a1de58646e1f8c2c9ed2163e31c5906dd9e8db15"
+metafile = true
+
+[[files]]
+file = "resourcepacks/vyx-craft-textures-16x-terrain.pw.toml"
+hash = "7022ee0ce7103d39e0430c210bfcc05bbf8e9972738598d4fadba7430ceae1a2"
+metafile = true
+
+[[files]]
+file = "resourcepacks/vyx-craft-textures-32x-building-blocks.pw.toml"
+hash = "18c4538f06988a016bf4f3155197bea9357c06d1b96de5e6a4401ab8b42079ad"
+metafile = true
+
+[[files]]
+file = "resourcepacks/vyx-craft-textures-32x-chests-armor-models.pw.toml"
+hash = "adc553ba86f2d7ba874a04e82a2d22500d6e150779fd64d379213b6986e276fe"
+metafile = true
+
+[[files]]
+file = "resourcepacks/vyx-craft-textures-32x-items.pw.toml"
+hash = "54f775c2309c97b031b27946c9ebf905869845c3d1b6a4de4369b60f62c2e65a"
+metafile = true
+
+[[files]]
+file = "resourcepacks/vyx-craft-textures-32x-machines.pw.toml"
+hash = "96fbc6a4b59c41bd3a31af3aa7f3b069afe5030f9fe9bbf80a662bc0155a3585"
+metafile = true
+
+[[files]]
+file = "resourcepacks/vyx-craft-textures-32x-plants.pw.toml"
+hash = "677cd71ddaff3c8018b443fbd50463d613d51264ff01a34a4c40d5555a8268b8"
+metafile = true
+
+[[files]]
+file = "resourcepacks/vyx-craft-textures-32x-terrain.pw.toml"
+hash = "d361b4d8fe3687786b1f379673cd4dc5f4c5825ec4100667b464c0852bebe632"
 metafile = true
 
 [[files]]
 file = "shaderpacks/ComplementaryUnbound_r5.10.1.zip.txt"
-hash = "ca9b0bc7397b922466deedfe2abb48cc90428035733a992b97093c2fcbf5aa04"
+hash = "ad8b78c29296914e0fd4e4ca123814fb6b4b7d9ea677e163a8731725cd7672c6"
 
 [[files]]
 file = "shaderpacks/Eclipse-Shader-Unstable.zip.txt"
-hash = "f899f721676a7a02150131709ff22932a8c74b6ef4bd5ecf6cd0501feae4b1d2"
+hash = "4037c58dcc306f9fb82d9062c154d8900141e8300521a0dfec9261bdc82d7ff6"
 
 [[files]]
 file = "shaderpacks/complementary-unbound.pw.toml"
@@ -6815,7 +6870,7 @@ metafile = true
 
 [[files]]
 file = "shaderpacks/photon_v1.4.zip.txt"
-hash = "03af8ae0d04fac7f225b408cf106715320e1773be3b8588422ad318a0ab44b8c"
+hash = "90ac67865cf89544f06129aab46a113795fdf0ec3674378885f1f3aaadf41651"
 
 [[files]]
 file = "shaderpacks/rethinking-voxels.pw.toml"
@@ -6829,8 +6884,8 @@ metafile = true
 
 [[files]]
 file = "vyx-auto-update.ps1"
-hash = "561c1331371372a9d830b0ee0912fdcba54459d05c25b5b52acbe1aae1178486"
+hash = "b3fd949ae6427d2455ddadff12bca62101933e3cd1204d8dc54d4404eb37ffc1"
 
 [[files]]
 file = "vyx-auto-update.sh"
-hash = "604e77c1c28efea801c034e7ba02e2a70eae6bb9c63e95d152a8663d5b6ab342"
+hash = "a3ea10645acfd31cb605a87a006bcbc9ce6484c7cef0edc84c00474e2fbbc5d1"

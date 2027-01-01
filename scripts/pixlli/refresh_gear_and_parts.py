@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Redraw tools, weapons and moving block parts in 128x and put them into the master pack.
+"""Redraw tools and weapons (64x) and moving block parts (128x) and put them into the master pack.
 
   gear    every tool and weapon (sprites, pulling and charged frames, Silent Gear layers, 3D sheets): smooth_gear.py
   moving  block textures that rotate, slide or play an animation: pixlli_engine at 128x, without the light that is
@@ -39,10 +39,10 @@ from scripts.pixlli import smooth_gear  # noqa: E402
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[1]
-GEAR_RES = 128
+GEAR_RES = 64
 MOVING_RES = 128
 # Longest side of a sheet that holds several faces. All sheets at 128 pixels per block would not fit in the game's
-# one big texture sheet (16384x16384 = 268 megapixels), so only weapons and the Neo Vitae altars and forges get 512.
+# one big texture sheet (16384x16384 = 268 megapixels), so only the Neo Vitae altars and forges get 512.
 MAX_SHEET = 256
 MAX_SHEET_BIG = 512
 MAX_MAP_FRAMES = 24  # longer animations share one normal and one material map, or they would fill the memory
@@ -441,6 +441,7 @@ def main() -> None:
     ap.add_argument("paths", nargs=5, type=Path)
     ap.add_argument("--only")
     ap.add_argument("--stage", type=Path, help="write loose files here instead of a new master")
+    ap.add_argument("--match", help="only textures whose id matches this pattern (for trials with --stage)")
     ap.add_argument("--plan", action="store_true", help="only print how big the sheets would get")
     ap.add_argument("--workers", type=int, default=10)
     args = ap.parse_args()
@@ -460,6 +461,8 @@ def main() -> None:
             ns, p = t.split(":", 1)
             if f"assets/{ns}/textures/{p}.png" in pixlli or args.only not in (None, mode):
                 continue
+            if args.match and not re.search(args.match, t):
+                continue
             if mode == "moving" and t not in keep and not KEEP_ALSO.match(t):
                 continue  # fluids and blocks pick_textures.py left out on purpose
             spec = "auto"
@@ -475,8 +478,8 @@ def main() -> None:
             g = gear.get(t, {"flat": False, "stack": ()})
             target = 64 if mode == "parts" else MOVING_RES if mode == "moving" else GEAR_RES
             if t in density and not g["flat"]:
-                per_block = 128 if mode == "gear" or ns in KINETIC else 64
-                longest = MAX_SHEET_BIG if mode == "gear" or ns == "neovitae" else MAX_SHEET
+                per_block = 128 if mode != "gear" and ns in KINETIC else 64
+                longest = MAX_SHEET_BIG if ns == "neovitae" else MAX_SHEET
                 target = max(target, sheet_target(frame_size(data, meta), density[t], per_block, longest))
             jobs.append((t, mode, data, meta, (spec, target), g["flat"], [a.png[s][0] for s in sorted(g["stack"]) if s != t] if mode == "gear" else ()))
     print(Counter(j[1] for j in jobs))

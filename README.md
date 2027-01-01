@@ -10,18 +10,16 @@ Biomes are about twice as wide as in 0.1.8. Across two 10,240-block squares of a
 
 Three files set the sizes: [`config/tectonic.json`](config/tectonic.json) for continents and climate (higher scale means smaller biomes), [`config/terrablender.toml`](config/terrablender.toml) for how often each biome mod takes over (each step doubles the area's width), and [`overworld.json`](kubejs/data/lithostitched/lithostitched/fast_noise_config/region/overworld.json) for the Regions Unexplored and Thaumaturge areas (lower frequency means larger).
 
-Paxi automatically loads the client-only Worldgen PBR pack alongside Pixlli. It adds normal and specular maps for 1,039 block and equipment textures. The [material generator](scripts/pixlli/worldgen_materials.py) documents how to rebuild the pack from the pinned mods.
-
 Update clients and servers together. Back up an existing world before upgrading. Explored chunks keep their terrain, so newly generated land can have visible seams at the boundary. Start a fresh world for continuous terrain from spawn.
 
 ## Recommended RAM, Java & Shaders
 - **Java:** **Java 21** (required for both client and server)
 - **Client (Prism Launcher):** **6–10 GB RAM** (`Min: 6144 MiB`, `Max: 10240 MiB`) with Java 21 **tuned low-pause G1GC** — ready-to-paste settings in [`prism/client-ram.cfg`](prism/client-ram.cfg)
-- **Shaders, Distant Horizons & PBR Textures:** Ships with **Eclipse Shader `Unstable`** (default, Balanced + Shader Grass + Seasons + LabPBR/POM) + **Moderate Distant Horizons (`128` chunks, CPU-safe 2-thread / low-priority `PRE_EXISTING_ONLY`)** + **Pixlli V58 [3D Foliage] (128x LabPBR)** + **four Vyx-Craft Pixlli packs (Essentials Blocks, Essentials Tools & Items, Add-ons Blocks, Add-ons Tools & Items; switch each on or off in *Options → Resource Packs*)** + 4 alternate shaders (**Complementary Unbound `r5.10.1`**, **Photon `v1.4`**, **Solas `V3.10`**, **Rethinking Voxels `r0.1-beta9`** — press **`Ctrl+O`** to toggle or **`Shift+O`** to switch shaders)
+- **Shaders, Distant Horizons & PBR Textures:** Ships with **Eclipse Shader `Unstable`** (default, Balanced + Shader Grass + Seasons + LabPBR/POM) + **Moderate Distant Horizons (`128` chunks, CPU-safe 2-thread / low-priority `PRE_EXISTING_ONLY`)** + **our own Vyx-Craft textures for every block and item of the game and all mods (64x LabPBR; six packs drawn on a 16 x 16 grid are on by default, and the same six redrawn on a 32 x 32 grid can be swapped in under *Options → Resource Packs*; [how they are made](scripts/vyxpack/README.md))** + 4 alternate shaders (**Complementary Unbound `r5.10.1`**, **Photon `v1.4`**, **Solas `V3.10`**, **Rethinking Voxels `r0.1-beta9`** — press **`Ctrl+O`** to toggle or **`Shift+O`** to switch shaders)
 - **Dedicated Server:** **12 GB RAM** (`-Xms12G -Xmx12G`, pre-configured in [`server/user_jvm_args.txt`](server/user_jvm_args.txt); `8G–10G` for 2–4 players, `14G–16G` for 10+)
 
 ## Install
-Download `Vyx-Craft-0.1.14.mrpack` from the [GitHub Releases page](https://github.com/AlejoCachimbo/Vyx-Craft/releases). In Prism Launcher, choose **Add Instance**, then **Import**, and select the file. Use Java 21 and set client memory to 6144-10240 MiB (see Recommended RAM above).
+Download `Vyx-Craft-0.1.15.mrpack` from the [GitHub Releases page](https://github.com/AlejoCachimbo/Vyx-Craft/releases). In Prism Launcher, choose **Add Instance**, then **Import**, and select the file. Use Java 21 and set client memory to 6144-10240 MiB (see Recommended RAM above).
 
 Set a pre-launch command so Prism updates the instance before each launch. In Prism, open **Edit Instance**, go to **Settings**, then **Custom Commands**, enable **Custom commands**, and set **Pre-launch command** to one of these:
 - Windows: `powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$INST_MC_DIR/vyx-auto-update.ps1"`

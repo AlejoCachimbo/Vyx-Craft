@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:block/vyx/bush_tinted_2",
+ "textures": {
+  "all": "regions_unexplored:block/red_maple_leaves"
+ }
+}

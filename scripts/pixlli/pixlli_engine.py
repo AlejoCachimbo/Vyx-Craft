@@ -120,7 +120,7 @@ MATERIAL_PRESETS = {
     "stone": _p(blue=0, smooth=(45, 130), bevel=0.40, grain_normal=0.26, grain_color=0.075, crevice=0.14, ao=34, pom=24, pom_crevice=10),
     "deepslate": _p(blue=0, smooth=(45, 128), bevel=0.48, grain_normal=0.30, grain_color=0.09, crevice=0.17, ao=48, pom=30, pom_crevice=12, merge=8),
     "cobble": _p(blue=0, bevel=0.52, level=0.28, pom=34, pom_crevice=10, ao=52, crevice=0.17, smooth=(50, 145)),
-    "brick": _p(blue=0, bevel=0.50, level=0.28, mortar=True, merge=14, pom=34, ao=52, crevice=0.17, smooth=(22, 102)),
+    "brick": _p(blue=0, bevel=0.50, level=0.28, mortar=True, merge=20, pom=34, ao=52, crevice=0.17, smooth=(22, 102)),
     "terracotta": _p(blue=0, grain="fine", grain_color=0.05, grain_normal=0.22, crevice=0.13, smooth=(45, 100), merge=7),
     "obsidian": _p(blue=0, smooth=(75, 150), facet=0.28, grain_color=0.09, merge=7, crevice=0.18),
     "netherrack": _p(blue=0, grain="cells", grain_normal=0.50, grain_color=0.085, bevel=0.56, smooth=(40, 110)),

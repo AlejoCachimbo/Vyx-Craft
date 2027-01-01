@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:block/vyx/bush_tinted_1",
+ "textures": {
+  "all": "goety:block/marsh_leaves"
+ }
+}

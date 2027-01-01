@@ -1,0 +1,8 @@
+name = "Vyx Craft Textures 16x Terrain"
+filename = "Vyx-Craft-Textures-16x-Terrain.zip"
+side = "client"
+
+[download]
+url = "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.15/Vyx-Craft-Textures-16x-Terrain.zip"
+hash-format = "sha512"
+hash = "ba8576459f6e1e652db12c6985ea049fa87218eb47854330157e4da8d0ad8a63692ac450bd97a89949130a3ab7058982772be745ba270a8c19711dfa1c06249b"

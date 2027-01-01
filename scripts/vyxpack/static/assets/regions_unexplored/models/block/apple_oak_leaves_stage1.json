@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/vyx/bush_tinted_2",
+ "textures": {
+  "all": "regions_unexplored:block/apple_oak_leaves_stage_1",
+  "particle": "block/oak_leaves"
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "variants": {
+  "": [
+   {
+    "model": "minecraft:block/vyx/flowering_azalea_leaves_0",
+    "uvlock": true
+   },
+   {
+    "model": "minecraft:block/vyx/flowering_azalea_leaves_0",
+    "y": 90,
+    "uvlock": true
+   },
+   {
+    "model": "minecraft:block/vyx/flowering_azalea_leaves_0",
+    "y": 180,
+    "uvlock": true
+   },
+   {
+    "model": "minecraft:block/vyx/flowering_azalea_leaves_0",
+    "y": 270,
+    "uvlock": true
+   },
+   {
+    "model": "minecraft:block/vyx/flowering_azalea_leaves_1",
+    "uvlock": true
+   },
+   {
+    "model": "minecraft:block/vyx/flowering_azalea_leaves_1",
+    "y": 90,
+    "uvlock": true
+   },
+   {
+    "model": "minecraft:block/vyx/flowering_azalea_leaves_1",
+    "y": 180,
+    "uvlock": true
+   },
+   {
+    "model": "minecraft:block/vyx/flowering_azalea_leaves_1",
+    "y": 270,
+    "uvlock": true
+   },
+   {
+    "model": "minecraft:block/vyx/flowering_azalea_leaves_2",
+    "uvlock": true
+   },
+   {
+    "model": "minecraft:block/vyx/flowering_azalea_leaves_2",
+    "y": 90,
+    "uvlock": true
+   },
+   {
+    "model": "minecraft:block/vyx/flowering_azalea_leaves_2",
+    "y": 180,
+    "uvlock": true
+   },
+   {
+    "model": "minecraft:block/vyx/flowering_azalea_leaves_2",
+    "y": 270,
+    "uvlock": true
+   }
+  ]
+ }
+}

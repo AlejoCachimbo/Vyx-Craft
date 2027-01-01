@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/vyx/bush_tinted_0",
+ "render_type": "minecraft:cutout_mipped",
+ "textures": {
+  "all": "eternal_starlight:block/northland_leaves"
+ }
+}

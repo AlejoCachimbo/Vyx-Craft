@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:block/vyx/bush_1",
+ "textures": {
+  "all": "undergarden:block/wigglewood_leaves"
+ }
+}

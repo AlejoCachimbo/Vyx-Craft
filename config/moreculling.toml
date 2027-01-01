@@ -1,5 +1,5 @@
 # Vyx-Craft MoreCulling Lossless Performance Defaults
-# Uses DEPTH leaf culling (amount=2) so dense Pixlli 3D Foliage forests look identical from outside while skipping hidden interior leaf faces.
+# Uses DEPTH leaf culling (amount=2) so dense forests with 3D leaves look identical from outside while skipping hidden interior leaf faces.
 version = 1
 enableSodiumMenu = true
 cloudCulling = true

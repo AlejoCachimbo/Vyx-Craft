@@ -1,6 +1,6 @@
 {
   "name": "Vyx Craft",
-  "version": "0.1.14",
+  "version": "0.1.15",
   "minecraft": "1.21.1",
   "neoforge": "21.1.269",
   "rawBase": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main",
@@ -2240,6 +2240,42 @@
   ],
   "overrides": [
     {
+      "path": ".ruff_cache/0.17.8/10555388547655629208",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/.ruff_cache/0.17.8/10555388547655629208",
+      "sha256": "c810c5f91923698305a36ce3b3cdd5accba64c3b12535d0c75c26660f08c6835",
+      "size": 212
+    },
+    {
+      "path": ".ruff_cache/0.17.8/15268975631318195898",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/.ruff_cache/0.17.8/15268975631318195898",
+      "sha256": "f5c1527ad6bbaf44a29196f134ce750c8da03e6176f1b55cb455369660dfb28d",
+      "size": 324
+    },
+    {
+      "path": ".ruff_cache/0.17.8/4933439534500816290",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/.ruff_cache/0.17.8/4933439534500816290",
+      "sha256": "d54e775aeb3d81dc0b86d9def8791d3acb474e92d2b496f4f8653bff3f094c8e",
+      "size": 1700
+    },
+    {
+      "path": ".ruff_cache/0.17.8/6657451689361190803",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/.ruff_cache/0.17.8/6657451689361190803",
+      "sha256": "ce5c2ae515344926e071b93af7ee6136318c2675c4537fc066d2ba3000c84df6",
+      "size": 1396
+    },
+    {
+      "path": ".ruff_cache/0.17.8/9105719001522956261",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/.ruff_cache/0.17.8/9105719001522956261",
+      "sha256": "ac560a1a7243a4b7de92d65eafd761d9618eb4c015d1e23aaad619396284c536",
+      "size": 212
+    },
+    {
+      "path": ".ruff_cache/CACHEDIR.TAG",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/.ruff_cache/CACHEDIR.TAG",
+      "sha256": "5953156d7e0c564a427251316eaf26f8870e6483ae2197f916b630e4f93e31ae",
+      "size": 43
+    },
+    {
       "path": "config/AdvancedBackups.properties",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/AdvancedBackups.properties",
       "sha256": "6be7b4da4636f07ed6bad8ab8a5a00c4c3822cbfa7195d2a3401d546f7fd1af1",
@@ -3328,8 +3364,8 @@
     {
       "path": "config/modernfix-mixins.properties",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/modernfix-mixins.properties",
-      "sha256": "175b2c6e8d3092188ecfae6aee616e8e67477117b3e8be535d22a530dd620bc6",
-      "size": 847
+      "sha256": "f6973c2cda0e3b1d05db8af4344ae172c80b17bd1004b8012e4a698b37cb8ef4",
+      "size": 858
     },
     {
       "path": "config/oritech-common.toml",
@@ -6885,6 +6921,7 @@
     "config/ftbquests/quests/chapters/guide_relics_artifacts.snbt",
     "config/ftbquests/quests/chapters/guide_silent_gear_combat.snbt",
     "config/ftbquests/quests/chapters/guide_thaumaturge_arcanus.snbt",
+    "config/paxi/resourcepacks/Vyx-Craft-Worldgen-PBR.zip",
     "kubejs/server_scripts/vyx_path_links_voyager.js"
   ]
 }

@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/vyx/bush_2",
+ "textures": {
+  "all": "ars_nouveau:block/blue_archwood_leaves",
+  "particle": "ars_nouveau:block/blue_archwood_leaves"
+ }
+}

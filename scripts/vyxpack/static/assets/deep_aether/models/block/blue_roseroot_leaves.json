@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:block/vyx/bush_2",
+ "textures": {
+  "all": "deep_aether:block/blue_roseroot_leaves"
+ }
+}

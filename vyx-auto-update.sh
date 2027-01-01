@@ -29,82 +29,53 @@ def read_options(path: Path) -> tuple[list[str], str, bool]:
     lines = text.splitlines()
     return lines, eol, has_trailing
 
-# One-time A: Enable Pixlli resource packs in options.txt
+# One-time A: our own texture packs replace Pixlli. They take Pixlli's place in the list of packs.
 try:
-    pixlli_marker = target / ".vyx-pixlli-enabled"
-    if not pixlli_marker.exists():
-        opt_file = target / "options.txt"
-        default_opt = target / "config" / "defaultoptions" / "options.txt"
-        pixlli_packs = [
-            "file/Vyx-Craft-Pixlli-1-Essentials-Blocks.zip",
-            "file/Vyx-Craft-Pixlli-2-Essentials-Tools-Items.zip",
-            "file/Vyx-Craft-Pixlli-3-Addons-Blocks.zip",
-            "file/Vyx-Craft-Pixlli-4-Addons-Tools-Items.zip",
-            "file/Pixlli V58 [3D Foliage] 26.3-1.13 128x.zip",
-        ]
-        if not opt_file.exists() and default_opt.exists():
-            shutil.copy2(default_opt, opt_file)
-            pixlli_marker.write_bytes(b"1")
-        elif opt_file.exists():
-            lines, eol, has_trailing = read_options(opt_file)
-            found = False
-            changed = False
-            for i, ln in enumerate(lines):
-                if ln.startswith("resourcePacks:"):
-                    found = True
-                    arr = json.loads(ln[len("resourcePacks:"):].strip())
-                    for p in pixlli_packs:
-                        if p not in arr:
-                            arr.append(p)
-                            changed = True
-                    if changed:
-                        lines[i] = "resourcePacks:" + json.dumps(arr, separators=(",", ":"))
-                    break
-            if not found:
-                lines.append("resourcePacks:" + json.dumps(["vanilla", "mod_resources"] + pixlli_packs, separators=(",", ":")))
-                changed = True
-            if changed:
-                out_text = eol.join(lines) + (eol if has_trailing else "")
-                write_atomic_utf8(opt_file, out_text)
-                print("[Vyx-Craft] Enabled Pixlli PBR resource packs in options.txt.")
-            # Only mark done once options.txt exists: if the game has not created it yet, retry next launch.
-            pixlli_marker.write_bytes(b"1")
-except Exception as e:
-    print(f"[Vyx-Craft] Note: could not auto-enable Pixlli in options.txt ({e}).")
-
-# One-time A2: the single Vyx-Craft Pixlli pack became four packs. Turns them on once for everyone.
-try:
-    split_marker = target / ".vyx-pixlli-split-v1"
+    tex_marker = target / ".vyx-textures-v1"
     opt_file = target / "options.txt"
-    split_packs = [
+    default_opt = target / "config" / "defaultoptions" / "options.txt"
+    new_packs = [
+        "file/Vyx-Craft-Textures-16x-Terrain.zip",
+        "file/Vyx-Craft-Textures-16x-Building-Blocks.zip",
+        "file/Vyx-Craft-Textures-16x-Plants.zip",
+        "file/Vyx-Craft-Textures-16x-Machines.zip",
+        "file/Vyx-Craft-Textures-16x-Items.zip",
+        "file/Vyx-Craft-Textures-16x-Chests-Armor-Models.zip",
+    ]
+    old_packs = [
+        "file/Vyx-Craft-Pixlli-Complete.zip",
         "file/Vyx-Craft-Pixlli-1-Essentials-Blocks.zip",
         "file/Vyx-Craft-Pixlli-2-Essentials-Tools-Items.zip",
         "file/Vyx-Craft-Pixlli-3-Addons-Blocks.zip",
         "file/Vyx-Craft-Pixlli-4-Addons-Tools-Items.zip",
+        "file/Pixlli V58 [3D Foliage] 26.3-1.13 128x.zip",
     ]
-    # Wait until all four are downloaded: the game forgets packs that are switched on but missing.
-    ready = all((target / "resourcepacks" / p[5:]).exists() for p in split_packs)
-    if not split_marker.exists() and opt_file.exists() and ready:
-        old_pack, pixlli = "file/Vyx-Craft-Pixlli-Complete.zip", "file/Pixlli V58 [3D Foliage] 26.3-1.13 128x.zip"
+    if not tex_marker.exists() and not opt_file.exists() and default_opt.exists():
+        shutil.copy2(default_opt, opt_file)
+        tex_marker.write_bytes(b"1")
+    # Wait until all of them are downloaded: the game forgets packs that are switched on but missing.
+    elif not tex_marker.exists() and opt_file.exists() and all((target / "resourcepacks" / p[5:]).exists() for p in new_packs):
         lines, eol, has_trailing = read_options(opt_file)
-        found_rp = False
-        for i, ln in enumerate(lines):
-            if ln.startswith("resourcePacks:"):
-                found_rp = True
-                arr = json.loads(ln[len("resourcePacks:"):].strip())
-                # Keep the old pack's place in the order, else go right below Pixlli, else on top.
-                at = arr.index(old_pack) if old_pack in arr else arr.index(pixlli) if pixlli in arr else len(arr)
-                missing = [p for p in split_packs if p not in arr]
-                new = [p for p in arr[:at] + missing + arr[at:] if p != old_pack]
-                if new != arr:
-                    lines[i] = "resourcePacks:" + json.dumps(new, separators=(",", ":"))
-                    write_atomic_utf8(opt_file, eol.join(lines) + (eol if has_trailing else ""))
-                    print("[Vyx-Craft] Turned on the four new Vyx-Craft texture packs in options.txt.")
-                break
-        if found_rp:
-            split_marker.write_bytes(b"1")
+        at_line = next((i for i, ln in enumerate(lines) if ln.startswith("resourcePacks:")), None)
+        if at_line is None:
+            lines.append('resourcePacks:["vanilla","mod_resources"]')
+            at_line = len(lines) - 1
+        arr = json.loads(lines[at_line][len("resourcePacks:"):].strip())
+        used = [i for i, p in enumerate(arr) if p in old_packs]
+        # No Pixlli pack in the list although we once turned it on: this player wants the plain textures.
+        turned_off = not used and (target / ".vyx-pixlli-enabled").exists()
+        if not turned_off:
+            at = used[0] if used else len(arr)
+            arr[at:at] = [p for p in new_packs if p not in arr]
+        arr = [p for p in arr if p not in old_packs]
+        line = "resourcePacks:" + json.dumps(arr, separators=(",", ":"), ensure_ascii=False)
+        if line != lines[at_line]:
+            lines[at_line] = line
+            write_atomic_utf8(opt_file, eol.join(lines) + (eol if has_trailing else ""))
+            print("[Vyx-Craft] The new Vyx-Craft textures replace the Pixlli packs in options.txt.")
+        tex_marker.write_bytes(b"1")
 except Exception as e:
-    print(f"[Vyx-Craft] Note: could not turn on the split texture packs ({e}).")
+    print(f"[Vyx-Craft] Note: could not switch to the new textures ({e}).")
 
 # One-time B: Clean default keybinds migration (preserves user customizations, UTF-8 without BOM).
 # v2 adds the keys of the v0.1.3 mods. Players who already had v1 only get those.

@@ -1,0 +1,8 @@
+name = "Vyx Craft Textures 16x Items"
+filename = "Vyx-Craft-Textures-16x-Items.zip"
+side = "client"
+
+[download]
+url = "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.15/Vyx-Craft-Textures-16x-Items.zip"
+hash-format = "sha512"
+hash = "52f44407a407b8f884f33813aecc08fdfd7260145470f1008eba4624947c2cb1977017ed5a916465bf70f04c08939696832ea547dbf0a708effc4b84503f43db"

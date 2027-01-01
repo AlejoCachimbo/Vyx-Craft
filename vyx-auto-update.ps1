@@ -103,116 +103,69 @@ function Get-VyxVerifiedFile {
 function Invoke-VyxOneTimeMigrations {
     param([string]$Dir)
 
-    # One-time A: Enable Pixlli resource packs in options.txt (UTF-8 without BOM, preserves line endings)
+    # One-time A: our own texture packs replace Pixlli. They take Pixlli's place in the list of packs.
     try {
-        $pixlliMarker = Join-Path $Dir ".vyx-pixlli-enabled"
-        if (-not (Test-Path -LiteralPath $pixlliMarker)) {
-            $optFile = Join-Path $Dir "options.txt"
-            $defaultOpt = Join-Path $Dir "config\defaultoptions\options.txt"
-            $pixlliPacks = @(
-                "file/Vyx-Craft-Pixlli-1-Essentials-Blocks.zip",
-                "file/Vyx-Craft-Pixlli-2-Essentials-Tools-Items.zip",
-                "file/Vyx-Craft-Pixlli-3-Addons-Blocks.zip",
-                "file/Vyx-Craft-Pixlli-4-Addons-Tools-Items.zip",
-                "file/Pixlli V58 [3D Foliage] 26.3-1.13 128x.zip"
-            )
-            if (-not (Test-Path -LiteralPath $optFile) -and (Test-Path -LiteralPath $defaultOpt)) {
-                Copy-Item -LiteralPath $defaultOpt -Destination $optFile -Force
-                [System.IO.File]::WriteAllText($pixlliMarker, "1", $utf8NoBom)
-            } elseif (Test-Path -LiteralPath $optFile) {
-                $rawText = [System.IO.File]::ReadAllText($optFile, $utf8NoBom)
-                if ($rawText.Length -gt 0 -and [int]$rawText[0] -eq 0xFEFF) {
-                    $rawText = $rawText.Substring(1)
-                }
-                $eol = if ($rawText.Contains("`r`n")) { "`r`n" } else { "`n" }
-                $hasTrailing = $rawText.EndsWith("`n")
-                $lines = [System.Collections.Generic.List[string]]::new()
-                foreach ($ln in ($rawText -split "`r?`n")) { $lines.Add($ln) }
-                if ($hasTrailing -and $lines.Count -gt 0 -and $lines[$lines.Count - 1] -eq "") {
-                    $lines.RemoveAt($lines.Count - 1)
-                }
-                $foundLine = $false
-                $changed = $false
-                for ($i = 0; $i -lt $lines.Count; $i++) {
-                    if ($lines[$i].StartsWith("resourcePacks:")) {
-                        $foundLine = $true
-                        $jsonRaw = $lines[$i].Substring("resourcePacks:".Length).Trim()
-                        $parsed = $jsonRaw | ConvertFrom-Json
-                        $arr = [System.Collections.Generic.List[string]]::new()
-                        foreach ($x in $parsed) { $arr.Add([string]$x) }
-                        foreach ($p in $pixlliPacks) {
-                            if (-not $arr.Contains($p)) {
-                                $arr.Add($p)
-                                $changed = $true
-                            }
-                        }
-                        if ($changed) {
-                            $lines[$i] = "resourcePacks:" + (ConvertTo-VyxJsonArray $arr)
-                        }
-                        break
-                    }
-                }
-                if (-not $foundLine) {
-                    $rpArr = @("vanilla", "mod_resources") + $pixlliPacks
-                    $lines.Add("resourcePacks:" + (ConvertTo-VyxJsonArray $rpArr))
-                    $changed = $true
-                }
-                if ($changed) {
-                    $outText = [string]::Join($eol, $lines) + $(if ($hasTrailing) { $eol } else { "" })
-                    Write-TextAtomicUtf8NoBom -Path $optFile -Content $outText
-                    Write-Host "[Vyx-Craft] Enabled Pixlli PBR resource packs in options.txt."
-                }
-                # Only mark done once options.txt exists: if the game has not created it yet, retry next launch.
-                [System.IO.File]::WriteAllText($pixlliMarker, "1", $utf8NoBom)
-            }
-        }
-    } catch {
-        Write-Host "[Vyx-Craft] Note: could not auto-enable Pixlli in options.txt ($($_.Exception.Message))."
-    }
-
-    # One-time A2: the single Vyx-Craft Pixlli pack became four packs. Turns them on once for everyone.
-    try {
-        $splitMarker = Join-Path $Dir ".vyx-pixlli-split-v1"
+        $texMarker = Join-Path $Dir ".vyx-textures-v1"
         $optFile = Join-Path $Dir "options.txt"
-        $splitPacks = @(
+        $defaultOpt = Join-Path $Dir "config\defaultoptions\options.txt"
+        $newPacks = @(
+            "file/Vyx-Craft-Textures-16x-Terrain.zip",
+            "file/Vyx-Craft-Textures-16x-Building-Blocks.zip",
+            "file/Vyx-Craft-Textures-16x-Plants.zip",
+            "file/Vyx-Craft-Textures-16x-Machines.zip",
+            "file/Vyx-Craft-Textures-16x-Items.zip",
+            "file/Vyx-Craft-Textures-16x-Chests-Armor-Models.zip"
+        )
+        $oldPacks = @(
+            "file/Vyx-Craft-Pixlli-Complete.zip",
             "file/Vyx-Craft-Pixlli-1-Essentials-Blocks.zip",
             "file/Vyx-Craft-Pixlli-2-Essentials-Tools-Items.zip",
             "file/Vyx-Craft-Pixlli-3-Addons-Blocks.zip",
-            "file/Vyx-Craft-Pixlli-4-Addons-Tools-Items.zip"
+            "file/Vyx-Craft-Pixlli-4-Addons-Tools-Items.zip",
+            "file/Pixlli V58 [3D Foliage] 26.3-1.13 128x.zip"
         )
-        # Wait until all four are downloaded: the game forgets packs that are switched on but missing.
+        $todo = -not (Test-Path -LiteralPath $texMarker)
         $ready = $true
-        foreach ($p in $splitPacks) {
+        foreach ($p in $newPacks) {
             if (-not (Test-Path -LiteralPath (Join-Path $Dir ("resourcepacks\" + $p.Substring(5))))) { $ready = $false }
         }
-        if ($ready -and -not (Test-Path -LiteralPath $splitMarker) -and (Test-Path -LiteralPath $optFile)) {
-            $oldPack = "file/Vyx-Craft-Pixlli-Complete.zip"
-            $pixlliPack = "file/Pixlli V58 [3D Foliage] 26.3-1.13 128x.zip"
+        if ($todo -and -not (Test-Path -LiteralPath $optFile) -and (Test-Path -LiteralPath $defaultOpt)) {
+            Copy-Item -LiteralPath $defaultOpt -Destination $optFile -Force
+            [System.IO.File]::WriteAllText($texMarker, "1", $utf8NoBom)
+        # Wait until all of them are downloaded: the game forgets packs that are switched on but missing.
+        } elseif ($todo -and (Test-Path -LiteralPath $optFile) -and $ready) {
             $rawText = [System.IO.File]::ReadAllText($optFile, $utf8NoBom)
+            if ($rawText.Length -gt 0 -and [int]$rawText[0] -eq 0xFEFF) { $rawText = $rawText.Substring(1) }
             $match = [regex]::Match($rawText, "(?m)^resourcePacks:([^\r\n]*)")
-            if ($match.Success) {
-                $arr = [System.Collections.Generic.List[string]]::new()
-                $parsed = $match.Groups[1].Value.Trim() | ConvertFrom-Json
-                foreach ($x in $parsed) { $arr.Add([string]$x) }
-                $at = $arr.IndexOf($oldPack)
-                if ($at -lt 0) { $at = $arr.IndexOf($pixlliPack) }
-                # Keep the old pack's place in the order, else go right below Pixlli, else on top.
-                if ($at -lt 0) { $at = $arr.Count }
-                foreach ($p in $splitPacks) {
-                    if (-not $arr.Contains($p)) { $arr.Insert($at, $p); $at++ }
-                }
-                $null = $arr.Remove($oldPack)
-                $newJson = ConvertTo-VyxJsonArray $arr
-                $outText = $rawText.Substring(0, $match.Groups[1].Index) + $newJson + $rawText.Substring($match.Groups[1].Index + $match.Groups[1].Length)
-                if ($outText -ne $rawText) {
-                    Write-TextAtomicUtf8NoBom -Path $optFile -Content $outText
-                    Write-Host "[Vyx-Craft] Turned on the four new Vyx-Craft texture packs in options.txt."
-                }
-                [System.IO.File]::WriteAllText($splitMarker, "1", $utf8NoBom)
+            if (-not $match.Success) {
+                $eol = if ($rawText.Contains("`r`n")) { "`r`n" } else { "`n" }
+                if ($rawText.Length -gt 0 -and -not $rawText.EndsWith("`n")) { $rawText += $eol }
+                $rawText += 'resourcePacks:["vanilla","mod_resources"]' + $eol
+                $match = [regex]::Match($rawText, "(?m)^resourcePacks:([^\r\n]*)")
             }
+            $parsed = $match.Groups[1].Value.Trim() | ConvertFrom-Json
+            $arr = [System.Collections.Generic.List[string]]::new()
+            $used = $false
+            $missing = @($newPacks | Where-Object { $parsed -notcontains $_ })
+            foreach ($x in $parsed) {
+                if ($oldPacks -contains [string]$x) {
+                    if (-not $used) { foreach ($p in $missing) { $arr.Add($p) } }
+                    $used = $true
+                } else { $arr.Add([string]$x) }
+            }
+            # No Pixlli pack in the list although we once turned it on: this player wants the plain textures.
+            $turnedOff = -not $used -and (Test-Path -LiteralPath (Join-Path $Dir ".vyx-pixlli-enabled"))
+            if (-not $used -and -not $turnedOff) { foreach ($p in $missing) { $arr.Add($p) } }
+            $newJson = ConvertTo-VyxJsonArray $arr
+            $outText = $rawText.Substring(0, $match.Groups[1].Index) + $newJson + $rawText.Substring($match.Groups[1].Index + $match.Groups[1].Length)
+            if ($newJson -ne $match.Groups[1].Value.Trim()) {
+                Write-TextAtomicUtf8NoBom -Path $optFile -Content $outText
+                Write-Host "[Vyx-Craft] The new Vyx-Craft textures replace the Pixlli packs in options.txt."
+            }
+            [System.IO.File]::WriteAllText($texMarker, "1", $utf8NoBom)
         }
     } catch {
-        Write-Host "[Vyx-Craft] Note: could not turn on the split texture packs ($($_.Exception.Message))."
+        Write-Host "[Vyx-Craft] Note: could not switch to the new textures ($($_.Exception.Message))."
     }
 
     # One-time B: Clean default keybinds migration (preserves user customizations, UTF-8 without BOM).
@@ -455,7 +408,7 @@ foreach ($delRel in $deleteSet) {
     }
 }
 
-# 5. Run one-time migrations (Pixlli + keybinds)
+# 5. Run one-time migrations (textures + keybinds)
 Invoke-VyxOneTimeMigrations -Dir $TargetDir
 
 # 6. Record synced manifest state (files that failed to delete stay tracked for a retry)

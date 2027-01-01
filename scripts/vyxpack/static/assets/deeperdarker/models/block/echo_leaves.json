@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/vyx/bush_0",
+ "render_type": "minecraft:cutout",
+ "textures": {
+  "all": "deeperdarker:block/echo_leaves"
+ }
+}

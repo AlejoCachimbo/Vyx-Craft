@@ -1,6 +1,6 @@
 {
   "name": "Vyx Craft",
-  "version": "0.1.14",
+  "version": "0.1.15",
   "minecraft": "1.21.1",
   "neoforge": "21.1.269",
   "rawBase": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main",
@@ -2580,34 +2580,76 @@
       "size": 1118651
     },
     {
-      "path": "resourcepacks/Pixlli V58 [3D Foliage] 26.3-1.13 128x.zip",
-      "url": "https://cdn.modrinth.com/data/E8fGzGhh/versions/BRgIVev0/Pixlli%20V58%20%5B3D%20Foliage%5D%2026.3-1.13%20128x.zip",
-      "sha1": "b438a3da9ebc03c5ea22058cde44243bf80d70a5",
-      "size": 159419099
+      "path": "resourcepacks/Vyx-Craft-Textures-16x-Building-Blocks.zip",
+      "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.15/Vyx-Craft-Textures-16x-Building-Blocks.zip",
+      "sha1": "b8c1d167361fde1eee9de340f2cd0265e0190ecb",
+      "size": 120618659
     },
     {
-      "path": "resourcepacks/Vyx-Craft-Pixlli-1-Essentials-Blocks.zip",
-      "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.11/Vyx-Craft-Pixlli-1-Essentials-Blocks.zip",
-      "sha1": "0a65507d59b0cd0dda7b590db4576da87b37c734",
-      "size": 310709205
+      "path": "resourcepacks/Vyx-Craft-Textures-16x-Chests-Armor-Models.zip",
+      "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.15/Vyx-Craft-Textures-16x-Chests-Armor-Models.zip",
+      "sha1": "3c6426eb92c7cb9103d80c0e61238b6242082403",
+      "size": 104420127
     },
     {
-      "path": "resourcepacks/Vyx-Craft-Pixlli-2-Essentials-Tools-Items.zip",
-      "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.11/Vyx-Craft-Pixlli-2-Essentials-Tools-Items.zip",
-      "sha1": "00cdc49ed5cac4d646a6d0ca2bef4efaa3e5430d",
-      "size": 167069840
+      "path": "resourcepacks/Vyx-Craft-Textures-16x-Items.zip",
+      "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.15/Vyx-Craft-Textures-16x-Items.zip",
+      "sha1": "736fd4b7614fea693f83472bf56a2a4259647a35",
+      "size": 205414460
     },
     {
-      "path": "resourcepacks/Vyx-Craft-Pixlli-3-Addons-Blocks.zip",
-      "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.11/Vyx-Craft-Pixlli-3-Addons-Blocks.zip",
-      "sha1": "06508ff9ce4e2af5426006d40bf74db4d72cc4a6",
-      "size": 65728058
+      "path": "resourcepacks/Vyx-Craft-Textures-16x-Machines.zip",
+      "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.15/Vyx-Craft-Textures-16x-Machines.zip",
+      "sha1": "178a7cafddfb21452fdbc1325d75156120213eec",
+      "size": 138436748
     },
     {
-      "path": "resourcepacks/Vyx-Craft-Pixlli-4-Addons-Tools-Items.zip",
-      "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.11/Vyx-Craft-Pixlli-4-Addons-Tools-Items.zip",
-      "sha1": "95ad8296863e5e9e26bf1594dabf72514bfbd345",
-      "size": 149839975
+      "path": "resourcepacks/Vyx-Craft-Textures-16x-Plants.zip",
+      "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.15/Vyx-Craft-Textures-16x-Plants.zip",
+      "sha1": "d034f0023592ebe92bd109ba740c12aee7c4ad9c",
+      "size": 30900909
+    },
+    {
+      "path": "resourcepacks/Vyx-Craft-Textures-16x-Terrain.zip",
+      "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.15/Vyx-Craft-Textures-16x-Terrain.zip",
+      "sha1": "05168ed0e4e84401b9a78350ec0621bd0d08e342",
+      "size": 65079313
+    },
+    {
+      "path": "resourcepacks/Vyx-Craft-Textures-32x-Building-Blocks.zip",
+      "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.15/Vyx-Craft-Textures-32x-Building-Blocks.zip",
+      "sha1": "14775a5a275bc2283a5fb5d7538183e964988098",
+      "size": 137831692
+    },
+    {
+      "path": "resourcepacks/Vyx-Craft-Textures-32x-Chests-Armor-Models.zip",
+      "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.15/Vyx-Craft-Textures-32x-Chests-Armor-Models.zip",
+      "sha1": "1e71f3f94808c59db4a0aa6eba7354eeae6ff4d2",
+      "size": 111937937
+    },
+    {
+      "path": "resourcepacks/Vyx-Craft-Textures-32x-Items.zip",
+      "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.15/Vyx-Craft-Textures-32x-Items.zip",
+      "sha1": "07ffa8260062feb4741d9fef74c1816423b10bf9",
+      "size": 214599803
+    },
+    {
+      "path": "resourcepacks/Vyx-Craft-Textures-32x-Machines.zip",
+      "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.15/Vyx-Craft-Textures-32x-Machines.zip",
+      "sha1": "016835644a13eedc65069f21bdcba38fee4a7b9a",
+      "size": 145452485
+    },
+    {
+      "path": "resourcepacks/Vyx-Craft-Textures-32x-Plants.zip",
+      "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.15/Vyx-Craft-Textures-32x-Plants.zip",
+      "sha1": "dceb676967f75a220b5dd4d4f1d01bc5e37b85b6",
+      "size": 34279036
+    },
+    {
+      "path": "resourcepacks/Vyx-Craft-Textures-32x-Terrain.zip",
+      "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.15/Vyx-Craft-Textures-32x-Terrain.zip",
+      "sha1": "01f9f1b1ce5e2b297f6e9347c37fa7c14de19b21",
+      "size": 71648402
     },
     {
       "path": "shaderpacks/ComplementaryUnbound_r5.10.1.zip",
@@ -2641,6 +2683,42 @@
     }
   ],
   "overrides": [
+    {
+      "path": ".ruff_cache/0.17.8/10555388547655629208",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/.ruff_cache/0.17.8/10555388547655629208",
+      "sha256": "c810c5f91923698305a36ce3b3cdd5accba64c3b12535d0c75c26660f08c6835",
+      "size": 212
+    },
+    {
+      "path": ".ruff_cache/0.17.8/15268975631318195898",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/.ruff_cache/0.17.8/15268975631318195898",
+      "sha256": "f5c1527ad6bbaf44a29196f134ce750c8da03e6176f1b55cb455369660dfb28d",
+      "size": 324
+    },
+    {
+      "path": ".ruff_cache/0.17.8/4933439534500816290",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/.ruff_cache/0.17.8/4933439534500816290",
+      "sha256": "d54e775aeb3d81dc0b86d9def8791d3acb474e92d2b496f4f8653bff3f094c8e",
+      "size": 1700
+    },
+    {
+      "path": ".ruff_cache/0.17.8/6657451689361190803",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/.ruff_cache/0.17.8/6657451689361190803",
+      "sha256": "ce5c2ae515344926e071b93af7ee6136318c2675c4537fc066d2ba3000c84df6",
+      "size": 1396
+    },
+    {
+      "path": ".ruff_cache/0.17.8/9105719001522956261",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/.ruff_cache/0.17.8/9105719001522956261",
+      "sha256": "ac560a1a7243a4b7de92d65eafd761d9618eb4c015d1e23aaad619396284c536",
+      "size": 212
+    },
+    {
+      "path": ".ruff_cache/CACHEDIR.TAG",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/.ruff_cache/CACHEDIR.TAG",
+      "sha256": "5953156d7e0c564a427251316eaf26f8870e6483ae2197f916b630e4f93e31ae",
+      "size": 43
+    },
     {
       "path": "config/AdvancedBackups.properties",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/AdvancedBackups.properties",
@@ -2801,8 +2879,8 @@
     {
       "path": "config/defaultoptions/options.txt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/defaultoptions/options.txt",
-      "sha256": "33bde5bde5d054f592c31e233c294d02ea1809aa558980257b967176a35963d7",
-      "size": 735
+      "sha256": "321eaa51e59041c3a1f8eaa1341e287b41a9356bccdb8bd6c31e0f572de62742",
+      "size": 761
     },
     {
       "path": "config/dungeonconfig/dungeonconfig.json5",
@@ -2879,7 +2957,7 @@
     {
       "path": "config/fancymenu/customization/title_screen_layout.txt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/fancymenu/customization/title_screen_layout.txt",
-      "sha256": "4d8ef0be7f46b064309f903c5997f854f42c02ade7355bc5ab10e207f6acb5ce",
+      "sha256": "d7d10d06c6e6d3b797e7fdd7da37931dd8fa324cdad7d024377620239615e52e",
       "size": 9974
     },
     {
@@ -3875,14 +3953,14 @@
     {
       "path": "config/modernfix-mixins.properties",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/modernfix-mixins.properties",
-      "sha256": "175b2c6e8d3092188ecfae6aee616e8e67477117b3e8be535d22a530dd620bc6",
-      "size": 847
+      "sha256": "f6973c2cda0e3b1d05db8af4344ae172c80b17bd1004b8012e4a698b37cb8ef4",
+      "size": 858
     },
     {
       "path": "config/moreculling.toml",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/moreculling.toml",
-      "sha256": "40c5f149c61cc05c0ec4c815866a1ac605baf9ca456c0ae7270ec23ec0898048",
-      "size": 735
+      "sha256": "c24bbe384ec8294f7cd423e1a8223d48c74364cac023cb909f4b8aed7874fa9c",
+      "size": 732
     },
     {
       "path": "config/neat-client.toml",
@@ -5690,12 +5768,6 @@
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/paxi/datapacks/vyx_progression/pack.mcmeta",
       "sha256": "80b0018372aec33d7d33721730142dcaf9290a3c221d9af32efae2b28cd59329",
       "size": 119
-    },
-    {
-      "path": "config/paxi/resourcepacks/Vyx-Craft-Worldgen-PBR.zip",
-      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/paxi/resourcepacks/Vyx-Craft-Worldgen-PBR.zip",
-      "sha256": "592b326c23bd60a76f0fcb78cce19e76bb0f04a6db87ed233d5d40fd644a16f9",
-      "size": 1395797
     },
     {
       "path": "config/persistent_mining.json5",
@@ -9596,35 +9668,35 @@
     {
       "path": "shaderpacks/ComplementaryUnbound_r5.10.1.zip.txt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/shaderpacks/ComplementaryUnbound_r5.10.1.zip.txt",
-      "sha256": "ca9b0bc7397b922466deedfe2abb48cc90428035733a992b97093c2fcbf5aa04",
-      "size": 850,
+      "sha256": "ad8b78c29296914e0fd4e4ca123814fb6b4b7d9ea677e163a8731725cd7672c6",
+      "size": 862,
       "once": true
     },
     {
       "path": "shaderpacks/Eclipse-Shader-Unstable.zip.txt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/shaderpacks/Eclipse-Shader-Unstable.zip.txt",
-      "sha256": "f899f721676a7a02150131709ff22932a8c74b6ef4bd5ecf6cd0501feae4b1d2",
-      "size": 1958,
+      "sha256": "4037c58dcc306f9fb82d9062c154d8900141e8300521a0dfec9261bdc82d7ff6",
+      "size": 1932,
       "once": true
     },
     {
       "path": "shaderpacks/photon_v1.4.zip.txt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/shaderpacks/photon_v1.4.zip.txt",
-      "sha256": "03af8ae0d04fac7f225b408cf106715320e1773be3b8588422ad318a0ab44b8c",
-      "size": 222,
+      "sha256": "90ac67865cf89544f06129aab46a113795fdf0ec3674378885f1f3aaadf41651",
+      "size": 226,
       "once": true
     },
     {
       "path": "vyx-auto-update.ps1",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/vyx-auto-update.ps1",
-      "sha256": "561c1331371372a9d830b0ee0912fdcba54459d05c25b5b52acbe1aae1178486",
-      "size": 38200
+      "sha256": "b3fd949ae6427d2455ddadff12bca62101933e3cd1204d8dc54d4404eb37ffc1",
+      "size": 35816
     },
     {
       "path": "vyx-auto-update.sh",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/vyx-auto-update.sh",
-      "sha256": "604e77c1c28efea801c034e7ba02e2a70eae6bb9c63e95d152a8663d5b6ab342",
-      "size": 29028
+      "sha256": "a3ea10645acfd31cb605a87a006bcbc9ce6484c7cef0edc84c00474e2fbbc5d1",
+      "size": 27606
     }
   ],
   "retired": [
@@ -9682,6 +9754,7 @@
     "config/ftbquests/quests/chapters/guide_relics_artifacts.snbt",
     "config/ftbquests/quests/chapters/guide_silent_gear_combat.snbt",
     "config/ftbquests/quests/chapters/guide_thaumaturge_arcanus.snbt",
+    "config/paxi/resourcepacks/Vyx-Craft-Worldgen-PBR.zip",
     "kubejs/server_scripts/vyx_path_links_voyager.js"
   ]
 }

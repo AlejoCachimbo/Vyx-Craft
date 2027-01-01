@@ -3,7 +3,7 @@ set -euo pipefail
 
 # Uploads Eclipse-Shader-Unstable.zip to a GitHub Release, replaces the local bundled zip in
 # packwiz with a SHA-512 .pw.toml download metafile, and rebuilds a lean .mrpack.
-# The Vyx-Craft Pixlli texture packs have their own script: scripts/publish-resourcepacks.sh
+# The Vyx-Craft texture packs have their own script: scripts/publish-resourcepacks.sh
 # An existing release tag is refused unless --force is given: installed clients pin the asset by hash.
 #
 # Prerequisite: gh must be logged into an account with write access to AlejoCachimbo/Vyx-Craft
