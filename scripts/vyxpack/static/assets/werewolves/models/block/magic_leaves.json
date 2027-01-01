@@ -1,7 +1,0 @@
-{
- "parent": "minecraft:block/vyx/bush_tinted_1",
- "render_type": "minecraft:cutout",
- "textures": {
-  "all": "werewolves:block/magic_leaves"
- }
-}

@@ -1,6 +1,6 @@
 {
   "name": "Vyx Craft",
-  "version": "0.1.16",
+  "version": "0.1.17",
   "minecraft": "1.21.1",
   "neoforge": "21.1.269",
   "rawBase": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main",
@@ -2239,42 +2239,6 @@
     }
   ],
   "overrides": [
-    {
-      "path": ".ruff_cache/0.17.8/10555388547655629208",
-      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/.ruff_cache/0.17.8/10555388547655629208",
-      "sha256": "c810c5f91923698305a36ce3b3cdd5accba64c3b12535d0c75c26660f08c6835",
-      "size": 212
-    },
-    {
-      "path": ".ruff_cache/0.17.8/15268975631318195898",
-      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/.ruff_cache/0.17.8/15268975631318195898",
-      "sha256": "f5c1527ad6bbaf44a29196f134ce750c8da03e6176f1b55cb455369660dfb28d",
-      "size": 324
-    },
-    {
-      "path": ".ruff_cache/0.17.8/4933439534500816290",
-      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/.ruff_cache/0.17.8/4933439534500816290",
-      "sha256": "d54e775aeb3d81dc0b86d9def8791d3acb474e92d2b496f4f8653bff3f094c8e",
-      "size": 1700
-    },
-    {
-      "path": ".ruff_cache/0.17.8/6657451689361190803",
-      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/.ruff_cache/0.17.8/6657451689361190803",
-      "sha256": "52fabd2772461609b765a13daac7578ad668cc99ed48216e313078e665b438fc",
-      "size": 1396
-    },
-    {
-      "path": ".ruff_cache/0.17.8/9105719001522956261",
-      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/.ruff_cache/0.17.8/9105719001522956261",
-      "sha256": "ac560a1a7243a4b7de92d65eafd761d9618eb4c015d1e23aaad619396284c536",
-      "size": 212
-    },
-    {
-      "path": ".ruff_cache/CACHEDIR.TAG",
-      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/.ruff_cache/CACHEDIR.TAG",
-      "sha256": "5953156d7e0c564a427251316eaf26f8870e6483ae2197f916b630e4f93e31ae",
-      "size": 43
-    },
     {
       "path": "config/AdvancedBackups.properties",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/AdvancedBackups.properties",
