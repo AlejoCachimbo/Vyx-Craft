@@ -154,7 +154,7 @@ hash = "4c68ab99c906dd487952f61bf33c0635039a8bbff3f02099e3cd8272fe51b4aa"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
-hash = "406c79c2d0aa062cae7d28d8af3000a1dfc8e24cdde14568d7a8ddd371e20bfc"
+hash = "7abe5f08a85ac15abcaf912a832d0904e1ac7700f81288788f7a7568992431c1"
 
 [[files]]
 file = "config/fancymenu/options.txt"
@@ -2102,7 +2102,7 @@ hash = "dd5db24241eaac98c1acd1b7d1a7503b881855d4092196ccce9f7156c4b1030d"
 
 [[files]]
 file = "config/treechop-common.toml"
-hash = "623e2f17a7892b5457d59618093b6f8c734d1e2fcd78d28b5f514cefc7736a69"
+hash = "8683e6307522b34c73149eaa4c836b5576d6b722f6ec0ad0a2af81a0f5260f3f"
 
 [[files]]
 file = "config/twilightforest-common.toml"
@@ -4507,6 +4507,10 @@ hash = "09d4ab4504b7d6725eaee64215fd9dacc1d088cdec82c2c22fe52f3cec362478"
 [[files]]
 file = "kubejs/server_scripts/vyx_new_integrations.js"
 hash = "b326fe4b5f8c439a32993cb064182cff28f1312cbe5364a39b595f98ed1762f2"
+
+[[files]]
+file = "kubejs/server_scripts/vyx_otherworld_drops.js"
+hash = "5b51c196d74b326379b28ff420fe632fd278904c2d6b2c35baf27f042ba2e9da"
 
 [[files]]
 file = "kubejs/server_scripts/vyx_pack_order.js"

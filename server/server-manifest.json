@@ -1,6 +1,6 @@
 {
   "name": "Vyx Craft",
-  "version": "0.1.12",
+  "version": "0.1.13",
   "minecraft": "1.21.1",
   "neoforge": "21.1.269",
   "rawBase": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main",
@@ -5206,8 +5206,8 @@
     {
       "path": "config/treechop-common.toml",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/treechop-common.toml",
-      "sha256": "623e2f17a7892b5457d59618093b6f8c734d1e2fcd78d28b5f514cefc7736a69",
-      "size": 9295
+      "sha256": "8683e6307522b34c73149eaa4c836b5576d6b722f6ec0ad0a2af81a0f5260f3f",
+      "size": 9345
     },
     {
       "path": "config/twilightforest-common.toml",
@@ -6660,6 +6660,12 @@
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_new_integrations.js",
       "sha256": "b326fe4b5f8c439a32993cb064182cff28f1312cbe5364a39b595f98ed1762f2",
       "size": 64239
+    },
+    {
+      "path": "kubejs/server_scripts/vyx_otherworld_drops.js",
+      "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_otherworld_drops.js",
+      "sha256": "5b51c196d74b326379b28ff420fe632fd278904c2d6b2c35baf27f042ba2e9da",
+      "size": 2612
     },
     {
       "path": "kubejs/server_scripts/vyx_pack_order.js",

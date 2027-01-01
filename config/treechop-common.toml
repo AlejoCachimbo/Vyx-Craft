@@ -41,7 +41,7 @@
 	#Who to credit for breaking tree blocks (logs and leaves), which can change item drops, trigger enchantment effects, etc.
 	#Use with caution: may cause unexpected interactions with other mods
 	#Allowed Values: NONE, PLAYER_NOT_TOOL, PLAYER_AND_TOOL
-	fellCredit = "NONE"
+	fellCredit = "PLAYER_AND_TOOL"
 	#Non-decayable leaves are ignored when detecting leaves
 	ignorePersistentLeaves = true
 	#Maximum distance from log blocks to destroy leaves blocks when felling
@@ -155,7 +155,7 @@
 	[compatibility.trees]
 		#Leaves in this list will break instead of decaying. This gives players credit for breaking leaves, which is potentially useful for advanced loot tables and functionalities added by other mods.
 		#Specify using registry names (mod:block), tags (#mod:tag), and namespaces (@mod)
-		leafDecayExceptions = ["#spectrum:colored_leaves"]
+		leafDecayExceptions = ["#spectrum:colored_leaves", "occultism:otherworld_leaves_natural"]
 
 		[compatibility.trees.hugeMushrooms]
 			logs = ["#forge:mushroom_stems"]
