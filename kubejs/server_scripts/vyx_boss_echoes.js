@@ -74,7 +74,6 @@ var VyxEchoGoetyTotem = null
 var VyxEchoAirCap = null
 var VyxEchoVampire = null
 var VyxEchoDrinkCtx = null
-var VyxEchoLogicalSide = null
 var VyxEchoAstralMgr = null
 var VyxEchoAstralHelper = null
 var VyxEchoSkillsAPI = null
@@ -101,7 +100,6 @@ try {
   VyxEchoDrinkCtx = Java.loadClass('de.teamlapen.vampirism.entity.vampire.DrinkBloodContext')
 } catch (e) { vyxEchoErr('load_vampire', e) }
 try {
-  VyxEchoLogicalSide = Java.loadClass('net.neoforged.fml.LogicalSide')
   VyxEchoAstralMgr = Java.loadClass('hellfirepvp.astralsorcery.common.research.ResearchManager')
   VyxEchoAstralHelper = Java.loadClass('hellfirepvp.astralsorcery.common.research.ResearchHelper')
 } catch (e) { vyxEchoErr('load_astral', e) }
@@ -682,9 +680,9 @@ function vyxEchoGrantToPlayer(player, meta) {
   }
 
   // 15. Astral Sorcery: Perk XP for attuned players, or Stardust for pre-attunement stargazers
-  if (!isFake && VyxEchoAstralMgr && VyxEchoAstralHelper && VyxEchoLogicalSide) {
+  if (!isFake && VyxEchoAstralMgr && VyxEchoAstralHelper) {
     try {
-      var aProg = VyxEchoAstralMgr.getProgress(player, VyxEchoLogicalSide.SERVER)
+      var aProg = VyxEchoAstralMgr.getProgress(player, 'SERVER')
       if (aProg && aProg.isValid()) {
         if (aProg.isAttuned()) {
           var perkXp = Math.max(25, Math.round(tier * 75 * scale))

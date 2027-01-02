@@ -72,7 +72,7 @@ element {
 # --- Version & Mod Count Subtitle ---
 element {
   interactable = false
-  source = v0.1.29 · NeoForge {"placeholder":"mcversion"} · {"placeholder":"loadedmods"} Mods
+  source = v0.1.30 · NeoForge {"placeholder":"mcversion"} · {"placeholder":"loadedmods"} Mods
   source_mode = direct
   shadow = true
   scale = 0.78

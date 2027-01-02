@@ -1,6 +1,6 @@
 {
   "name": "Vyx Craft",
-  "version": "0.1.29",
+  "version": "0.1.30",
   "minecraft": "1.21.1",
   "neoforge": "21.1.269",
   "rawBase": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main",
@@ -9364,8 +9364,8 @@
     {
       "path": "kubejs/server_scripts/vyx_apex_recipes.js",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_apex_recipes.js",
-      "sha256": "3758d2923afbf3c01a2d8b6de90fd49defebb585c612d8d7907d88c6d3e16dd5",
-      "size": 42543
+      "sha256": "58c081b30f27e8f4c5a94f750750d97c107aca53a43da1a84f8aa6ae13f27837",
+      "size": 42540
     },
     {
       "path": "kubejs/server_scripts/vyx_ascendant_recipes.js",
@@ -9400,8 +9400,8 @@
     {
       "path": "kubejs/server_scripts/vyx_boss_echoes.js",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_boss_echoes.js",
-      "sha256": "581660ddcfeed939de8008dfca0f1543ac9b9536999c197179a4283b360e3227",
-      "size": 46762
+      "sha256": "14c5de99ed42e8f7a5a41977144c15e48f88eb8770658ea2fcfea9b1d5f71608",
+      "size": 46622
     },
     {
       "path": "kubejs/server_scripts/vyx_boss_scaling.js",
@@ -9610,8 +9610,8 @@
     {
       "path": "kubejs/server_scripts/vyx_surges.js",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/kubejs/server_scripts/vyx_surges.js",
-      "sha256": "f72e408872d2202ad7ea1786ba633fe5c3bf7074ee650ff334c265023b30bb35",
-      "size": 94741
+      "sha256": "3ca0ebf7be53f48acb8f521263936c2811536dc63140d67bebe8c7102db036d3",
+      "size": 94515
     },
     {
       "path": "kubejs/server_scripts/vyx_synergies.js",

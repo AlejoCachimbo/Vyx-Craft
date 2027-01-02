@@ -32,7 +32,6 @@ var VyxSurgeArsCap = null
 var VyxSurgeIronsMagic = null
 var VyxSurgeSyncMana = null
 var VyxSurgePacketDist = null
-var VyxSurgeLogicalSide = null
 var VyxSurgeAstralMgr = null
 var VyxSurgeAstralHelper = null
 var VyxSurgeGearHelper = null
@@ -105,7 +104,6 @@ try {
   VyxSurgePacketDist = Java.loadClass('net.neoforged.neoforge.network.PacketDistributor')
 } catch (e) { /* optional */ }
 try {
-  VyxSurgeLogicalSide = Java.loadClass('net.neoforged.fml.LogicalSide')
   VyxSurgeAstralMgr = Java.loadClass('hellfirepvp.astralsorcery.common.research.ResearchManager')
   VyxSurgeAstralHelper = Java.loadClass('hellfirepvp.astralsorcery.common.research.ResearchHelper')
 } catch (e) { /* optional */ }
@@ -1440,9 +1438,9 @@ function vyxApplyCrossModSurgeTick(server, st, surge, intervalTicks, tickSeq) {
       }
       var seesSky = false
       try { seesSky = Boolean(p.level && p.level.canSeeSky(p.blockPosition())) } catch (ske) { /* ignore */ }
-      if (seesSky && isEvery20s && VyxSurgeAstralMgr && VyxSurgeAstralHelper && VyxSurgeLogicalSide) {
+      if (seesSky && isEvery20s && VyxSurgeAstralMgr && VyxSurgeAstralHelper) {
         try {
-          var aProg = VyxSurgeAstralMgr.getProgress(p, VyxSurgeLogicalSide.SERVER)
+          var aProg = VyxSurgeAstralMgr.getProgress(p, 'SERVER')
           if (aProg && aProg.isValid() && aProg.isAttuned()) {
             VyxSurgeAstralHelper.addPerkExp(p, 10.0)
           }
@@ -1554,10 +1552,10 @@ function vyxApplyCrossModSurgeKill(server, st, surge, entity, killer, isMiniBoss
   }
 
   // Starfall: Astral Perk XP on kill (10s CD)
-  if (surge.astralPerkXpOnKill && !isFake && VyxSurgeAstralMgr && VyxSurgeAstralHelper && VyxSurgeLogicalSide) {
+  if (surge.astralPerkXpOnKill && !isFake && VyxSurgeAstralMgr && VyxSurgeAstralHelper) {
     if (vyxSurgeCheckKillCd(killer, 'sf_astral', 10000)) {
       try {
-        var aProg = VyxSurgeAstralMgr.getProgress(killer, VyxSurgeLogicalSide.SERVER)
+        var aProg = VyxSurgeAstralMgr.getProgress(killer, 'SERVER')
         if (aProg && aProg.isValid() && aProg.isAttuned()) {
           VyxSurgeAstralHelper.addPerkExp(killer, isMiniBoss ? surge.astralPerkXpOnKill * 3 : surge.astralPerkXpOnKill)
         }
@@ -1666,9 +1664,9 @@ function vyxApplyCrossModSurgeKill(server, st, surge, entity, killer, isMiniBoss
 
   // Twilight Eclipse: Astral Perk XP + Relic XP (10s CD)
   if (surge.eclipseCrossMod && !isFake && vyxSurgeCheckKillCd(killer, 'tw_eclipse', 10000)) {
-    if (VyxSurgeAstralMgr && VyxSurgeAstralHelper && VyxSurgeLogicalSide) {
+    if (VyxSurgeAstralMgr && VyxSurgeAstralHelper) {
       try {
-        var eProg = VyxSurgeAstralMgr.getProgress(killer, VyxSurgeLogicalSide.SERVER)
+        var eProg = VyxSurgeAstralMgr.getProgress(killer, 'SERVER')
         if (eProg && eProg.isValid() && eProg.isAttuned()) {
           VyxSurgeAstralHelper.addPerkExp(killer, isMiniBoss ? 36 : 12)
         }

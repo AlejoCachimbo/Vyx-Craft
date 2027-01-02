@@ -651,7 +651,7 @@ ServerEvents.recipes(event => {
   ]).id('vyx:apex/arcaneinquisitor_2')
 
   // 58. Celestial Artificer (enchanter, stargazer, riftarcanist)
-  event.shapeless('3x astralsorcery:celestial_crystal', [
+  event.shapeless('astralsorcery:celestial_crystal', [
     'apotheosis:gem_fused_slate',
     'astralsorcery:resonating_gem',
     'eternal_starlight:aethersent_ingot',
