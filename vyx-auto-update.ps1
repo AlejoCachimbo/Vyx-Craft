@@ -193,6 +193,25 @@ function Invoke-VyxOneTimeMigrations {
         Write-Host "[Vyx-Craft] Note: could not update the Eclipse shader settings ($($_.Exception.Message))."
     }
 
+    # One-time D: everyone who has a shader selected moves to Vyx Shaders. Shaders that are turned off stay off.
+    # Iris falls back to no shader when the selected file is missing, so wait until it is downloaded.
+    try {
+        $shaderMarker = Join-Path $Dir ".vyx-shaders-v1"
+        $iris = Join-Path $Dir "config\iris.properties"
+        if (-not (Test-Path -LiteralPath $shaderMarker) -and (Test-Path -LiteralPath $iris) -and (Test-Path -LiteralPath (Join-Path $Dir "shaderpacks\Vyx-Shaders.zip"))) {
+            $before = [System.IO.File]::ReadAllText($iris, $utf8NoBom)
+            if ($before.Length -gt 0 -and [int]$before[0] -eq 0xFEFF) { $before = $before.Substring(1) }
+            $after = [regex]::Replace($before, "(?m)^shaderPack=[ \t]*[^\s][^\r\n]*", "shaderPack=Vyx-Shaders.zip")
+            if ($after -cne $before) {
+                Write-TextAtomicUtf8NoBom -Path $iris -Content $after
+                Write-Host "[Vyx-Craft] Vyx Shaders is now your shader. Shift+O in the game picks another one."
+            }
+            [System.IO.File]::WriteAllText($shaderMarker, "1", $utf8NoBom)
+        }
+    } catch {
+        Write-Host "[Vyx-Craft] Note: could not switch to Vyx Shaders ($($_.Exception.Message))."
+    }
+
     # One-time B: Clean default keybinds migration (preserves user customizations, UTF-8 without BOM).
     # v2 adds the keys of the v0.1.3 mods. Players who already had v1 only get those.
     try {

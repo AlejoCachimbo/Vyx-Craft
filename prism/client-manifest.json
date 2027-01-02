@@ -1,6 +1,6 @@
 {
   "name": "Vyx Craft",
-  "version": "0.1.22",
+  "version": "0.1.23",
   "minecraft": "1.21.1",
   "neoforge": "21.1.269",
   "rawBase": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main",
@@ -2921,7 +2921,7 @@
     {
       "path": "config/fancymenu/customization/title_screen_layout.txt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/fancymenu/customization/title_screen_layout.txt",
-      "sha256": "405f1d97bd5735825724f75becaf11e0f4212a25285d031a465e2e833d511dd2",
+      "sha256": "8daff31bbf6871da3bf2179aee5ac8cf2bd29230c8b27c758408edaef920c26d",
       "size": 9971
     },
     {
@@ -9668,14 +9668,14 @@
     {
       "path": "vyx-auto-update.ps1",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/vyx-auto-update.ps1",
-      "sha256": "44459305af77a48d76a9cb8c06a3116b81af0795b4338b6d7d02eb705f8ce33f",
-      "size": 37435
+      "sha256": "62f1c9c107f856091cde77ee95fa9fda6083bf8846acb85c06b4ad3ed5db7a34",
+      "size": 38676
     },
     {
       "path": "vyx-auto-update.sh",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/vyx-auto-update.sh",
-      "sha256": "050b02221bd212a47c95a06289e8d9cdecd1330b3fd7d0fdd083f45f597fabad",
-      "size": 28695
+      "sha256": "b83448b4511231c23e64b0e0c32bf37625515c70616590c4f5a4dd3714db6e4b",
+      "size": 29672
     }
   ],
   "retired": [

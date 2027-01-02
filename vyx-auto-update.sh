@@ -95,6 +95,22 @@ try:
 except Exception as e:
     print(f"[Vyx-Craft] Note: could not update the Eclipse shader settings ({e}).")
 
+# One-time D: everyone who has a shader selected moves to Vyx Shaders. Shaders that are turned off stay off.
+# Iris falls back to no shader when the selected file is missing, so wait until it is downloaded.
+try:
+    shader_marker = target / ".vyx-shaders-v1"
+    iris = target / "config" / "iris.properties"
+    if not shader_marker.exists() and iris.exists() and (target / "shaderpacks" / "Vyx-Shaders.zip").exists():
+        lines, eol, has_trailing = read_options(iris)
+        before = list(lines)
+        lines = ["shaderPack=Vyx-Shaders.zip" if ln.startswith("shaderPack=") and ln[11:].strip() else ln for ln in lines]
+        if lines != before:
+            write_atomic_utf8(iris, eol.join(lines) + (eol if has_trailing else ""))
+            print("[Vyx-Craft] Vyx Shaders is now your shader. Shift+O in the game picks another one.")
+        shader_marker.write_bytes(b"1")
+except Exception as e:
+    print(f"[Vyx-Craft] Note: could not switch to Vyx Shaders ({e}).")
+
 # One-time B: Clean default keybinds migration (preserves user customizations, UTF-8 without BOM).
 # v2 adds the keys of the v0.1.3 mods. Players who already had v1 only get those.
 try:
