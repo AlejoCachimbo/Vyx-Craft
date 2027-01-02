@@ -154,7 +154,7 @@ hash = "4c68ab99c906dd487952f61bf33c0635039a8bbff3f02099e3cd8272fe51b4aa"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
-hash = "767615af4c82446f02109c2079ed8788ee62ed0ffe21ae4d7b092fddfead5f38"
+hash = "405f1d97bd5735825724f75becaf11e0f4212a25285d031a465e2e833d511dd2"
 
 [[files]]
 file = "config/fancymenu/options.txt"
@@ -634,7 +634,7 @@ hash = "e6b68cf800d59347f47e6da10901517db033ad3c60b07a9b94eeff023a3127de"
 
 [[files]]
 file = "config/iris.properties"
-hash = "f65194bce5049bdbcfd9fc535ccc981d1e6b954ba9b79a44cf93f67b694aac57"
+hash = "b54937f5caba27b030cd4c3ab9f2af7ce3dcef87bb55c7c5eb175f7c663fe073"
 
 [[files]]
 file = "config/irons_spellbooks-server.toml"
@@ -6767,62 +6767,62 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/vyx-craft-textures-16x-building-blocks.pw.toml"
-hash = "7142bdc5662f88a172fa2c880227c2d4cf51353565aebb82ed96c20951382242"
+hash = "95920fe1fd6e1e670d7c0b5f3bb7d26397e9232d9d25e0ed0c3d16c28f74487f"
 metafile = true
 
 [[files]]
 file = "resourcepacks/vyx-craft-textures-16x-chests-armor-models.pw.toml"
-hash = "816a60fe07c9f9ba73a478768182e60b71ba0b68470400a463b7917e813f8822"
+hash = "3dc87ccfe1b27423c927a209833f7efa608a580d5d9b8a292d77496c2d373882"
 metafile = true
 
 [[files]]
 file = "resourcepacks/vyx-craft-textures-16x-items.pw.toml"
-hash = "69be07acc866c0a25b03b668a1a87b5f402d15dcc3fe3a0ba6162fcc0232411e"
+hash = "534a9422ae78ff8b32670530be09a3bf45e278de6925c87001e76b448bfb0158"
 metafile = true
 
 [[files]]
 file = "resourcepacks/vyx-craft-textures-16x-machines.pw.toml"
-hash = "97e72be8864efb0d49a722998fae53b430686123d054d48b82a6c8445121c696"
+hash = "b6d76fcddf9bdf92f692d930537786a801cca3235802ec64b81f8525b2eeea25"
 metafile = true
 
 [[files]]
 file = "resourcepacks/vyx-craft-textures-16x-plants.pw.toml"
-hash = "76405a75f792e5c1ec8ba0b33588128426517c747b54f8b79d75a8cbc05387c9"
+hash = "23488769fc4ad82cc948ba870a5c196c41f86cf6a6580beadf2c2d9ea22cd838"
 metafile = true
 
 [[files]]
 file = "resourcepacks/vyx-craft-textures-16x-terrain.pw.toml"
-hash = "374a3fd60e236792a592efc9ee81ab07e2a9122057afed45e1e19b8fd1391b0a"
+hash = "6a47ec95b878fb9765a480d3d14a9d95b3e94a7c0b15ba9c5f820bf34a0dd293"
 metafile = true
 
 [[files]]
 file = "resourcepacks/vyx-craft-textures-32x-building-blocks.pw.toml"
-hash = "00da2011d0cdc0b194040ff0ef28a83fa47a5097c12635c25af04f81a8bc322f"
+hash = "b6c72aa8462adbbbcce168228c037e13522f9574b39ea11b694d5cf8b3f668a9"
 metafile = true
 
 [[files]]
 file = "resourcepacks/vyx-craft-textures-32x-chests-armor-models.pw.toml"
-hash = "d54b4a42a15d71d9c6f59e217c697a4be7ef7521678cd6f4dc72150887129147"
+hash = "324efe691c974182d8cd2f115caaa244fc16188d825d1da4f932f2e9e749d055"
 metafile = true
 
 [[files]]
 file = "resourcepacks/vyx-craft-textures-32x-items.pw.toml"
-hash = "626f1d831a284a6a396ecbb46b386a3566e709cf9966c0b3405844b008627799"
+hash = "8d58c290a4ed5f0e4e8ddffd7cb1fbde6adc43e0ad2a37c6c2ffe9e83dfff3fc"
 metafile = true
 
 [[files]]
 file = "resourcepacks/vyx-craft-textures-32x-machines.pw.toml"
-hash = "1ddf7485c519190e69282c6ba0cd9b80d88703f1a907ce6b258f6be8f6bd05d9"
+hash = "ca49b1146b0eb4c23901d06f26721228d6d75b943392370e08a17247de4e803b"
 metafile = true
 
 [[files]]
 file = "resourcepacks/vyx-craft-textures-32x-plants.pw.toml"
-hash = "7d18f1c1795a8ec8e78c822ac63065da6efb8e331a35f4b859af247066c76f46"
+hash = "d8bcca0eaaabd52060bce6cd1313a21629cf4bafd5c311ac855c28637737d68d"
 metafile = true
 
 [[files]]
 file = "resourcepacks/vyx-craft-textures-32x-terrain.pw.toml"
-hash = "0a61d5a1759eb43e956af04cb6e3b98f035f716e39368ba39ba20c844f7b06ec"
+hash = "a6766efa611d4defcdbe9ef819e36c58b6924653659b6bf408de39974738b19c"
 metafile = true
 
 [[files]]
@@ -6830,17 +6830,8 @@ file = "shaderpacks/ComplementaryUnbound_r5.10.1.zip.txt"
 hash = "ad8b78c29296914e0fd4e4ca123814fb6b4b7d9ea677e163a8731725cd7672c6"
 
 [[files]]
-file = "shaderpacks/Eclipse-Shader-Unstable.zip.txt"
-hash = "cedefdfe913ff52cfc1f32b465e89f5b4415df2e611a183971758ff941264928"
-
-[[files]]
 file = "shaderpacks/complementary-unbound.pw.toml"
 hash = "9367acc0c715d432bc3b99329cddf1f576046b4787679e5c9fcad99614585c5c"
-metafile = true
-
-[[files]]
-file = "shaderpacks/eclipse-shader-unstable.pw.toml"
-hash = "c1d5a5af9f504276995e54a7ea7b2b4381dce76d494c46fe6ef334c18ad14ddb"
 metafile = true
 
 [[files]]
@@ -6863,9 +6854,14 @@ hash = "dd65f06a03b8f4cb4a176530e49b39680df915d49e60375882a5870659759691"
 metafile = true
 
 [[files]]
+file = "shaderpacks/vyx-shaders.pw.toml"
+hash = "8735b2e6435f1eb02998319fea45e5edc788cbdb72f5702313533478a06eb21c"
+metafile = true
+
+[[files]]
 file = "vyx-auto-update.ps1"
-hash = "b7dbaaeb8df60f6e3cfdbbc4339f5ba3f5671676897e917b3fce76f03af56679"
+hash = "44459305af77a48d76a9cb8c06a3116b81af0795b4338b6d7d02eb705f8ce33f"
 
 [[files]]
 file = "vyx-auto-update.sh"
-hash = "4b75b415e86c86721202b2c56c29a51828bda09782c02900cd923a941a76e6fe"
+hash = "050b02221bd212a47c95a06289e8d9cdecd1330b3fd7d0fdd083f45f597fabad"

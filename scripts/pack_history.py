@@ -22,6 +22,27 @@ SEED_ONCE = (
     "shaderpacks/*.txt",
 )
 
+# No longer part of the pack, but instances that have them keep them: the updaters neither download nor delete these.
+# The sizes and hashes are those of the last shipped files. "once" stops updaters that do not know "keep" yet.
+KEPT = (
+    {
+        "path": "shaderpacks/Eclipse-Shader-Unstable.zip",
+        "url": "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/assets-v0.1.0/Eclipse-Shader-Unstable.zip",
+        "sha256": "78eaaab64c057b38a58f910a63c89c117fa3ac26bf55a7582e0cf97451dc9923",
+        "size": 47063604,
+        "once": True,
+        "keep": True,
+    },
+    {
+        "path": "shaderpacks/Eclipse-Shader-Unstable.zip.txt",
+        "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/shaderpacks/Eclipse-Shader-Unstable.zip.txt",
+        "sha256": "cedefdfe913ff52cfc1f32b465e89f5b4415df2e611a183971758ff941264928",
+        "size": 2046,
+        "once": True,
+        "keep": True,
+    },
+)
+
 
 def is_seed_once(rel: str) -> bool:
     return any(fnmatch.fnmatchcase(rel, pattern) for pattern in SEED_ONCE)

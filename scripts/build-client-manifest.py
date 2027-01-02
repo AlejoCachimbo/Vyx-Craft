@@ -19,7 +19,7 @@ import tomllib
 import urllib.parse
 import urllib.request
 
-from pack_history import is_seed_once, retired_files
+from pack_history import KEPT, is_seed_once, retired_files
 
 _ORIG_GETADDRINFO = socket.getaddrinfo
 
@@ -239,6 +239,8 @@ def main() -> None:
             src = cached
         hs = hashes_of(src)
         files_out.append({"path": dest_rel, "url": url, "sha1": hs["sha1"], "size": hs["size"]})
+
+    overrides.extend(KEPT)
 
     files_out.sort(key=lambda x: x["path"])
     overrides.sort(key=lambda x: x["path"])

@@ -362,6 +362,8 @@ foreach ($ov in $manifest.overrides) {
         continue
     }
     $null = $currentManaged.Add($ov.path)
+    # "keep" files left the pack: never downloaded again, never deleted where they exist.
+    if ($ov.keep) { $ovSkip++; continue }
     $relWin = $ov.path -replace '/', '\'
     $dest = Join-Path $TargetDir $relWin
     $destParent = Split-Path -Parent $dest

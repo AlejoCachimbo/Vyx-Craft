@@ -24,7 +24,7 @@ import tomllib
 import urllib.parse
 import urllib.request
 
-from pack_history import is_seed_once, retired_files
+from pack_history import KEPT, is_seed_once, retired_files
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 PRISM_INSTANCES = Path("/mnt/c/Users/alejo/AppData/Roaming/PrismLauncher/instances")
@@ -167,7 +167,7 @@ def main() -> None:
         except Exception:
             prev_managed = set()
 
-    current_managed: set[str] = set()
+    current_managed: set[str] = {k["path"] for k in KEPT}
     meta_jobs: list[tuple[Path, dict]] = []
     override_files: list[str] = []
 

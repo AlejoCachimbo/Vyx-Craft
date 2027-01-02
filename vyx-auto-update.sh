@@ -253,7 +253,8 @@ for ov in manifest["overrides"]:
     current.add(ov["path"])
     dst = target / ov["path"]
     # "once" files hold the player's own preferences (shaders, map, video): only written when missing.
-    if dst.exists() and ov.get("once"):
+    # "keep" files left the pack: never downloaded again, never deleted where they exist.
+    if ov.get("keep") or (dst.exists() and ov.get("once")):
         ov_s += 1
         continue
     cur_hash = fhash(dst, "sha256") if dst.exists() else None

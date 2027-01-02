@@ -1,0 +1,8 @@
+name = "Vyx Shaders"
+filename = "Vyx-Shaders.zip"
+side = "client"
+
+[download]
+url = "https://github.com/AlejoCachimbo/Vyx-Shaders/releases/download/vyx-0.2.0/Vyx-Shaders-0.2.0.zip"
+hash-format = "sha512"
+hash = "65d460400179dcde6644236d582302a9eef57ec5d9968bbf9006d291e1d2d4a4214f3fdbde3e1cac76d4da3eb37b87c124a8e323523cb31a04524e08512ba701"
