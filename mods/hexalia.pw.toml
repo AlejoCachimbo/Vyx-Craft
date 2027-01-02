@@ -1,13 +1,13 @@
 name = "Hexalia"
-filename = "hexalia-neoforge-1.3.9.jar"
+filename = "hexalia-neoforge-1.3.9.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/bkz5C0dQ/versions/wpdJdUzA/hexalia-neoforge-1.3.9.jar"
+url = "https://cdn.modrinth.com/data/bkz5C0dQ/versions/Dwh3sSAl/hexalia-neoforge-1.3.9.1.jar"
 hash-format = "sha512"
-hash = "bd128331d56afe6291f68d6301317c88ded14147793eef6109f46a6396f88f0f7f840c52548f30b4b9b89f34b360c85f162266bade1327593e45913ac9d7e8ec"
+hash = "4b7c03ef71c088f17d42b55b4ced882f01ddc0184c63b21045ac2cb76370ec2613fbfc750483e060d038fee343e4a53fdea315abd86cffac969a2a6edd770ba7"
 
 [update]
 [update.modrinth]
 mod-id = "bkz5C0dQ"
-version = "wpdJdUzA"
+version = "Dwh3sSAl"

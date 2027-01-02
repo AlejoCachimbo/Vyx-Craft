@@ -1,13 +1,13 @@
 name = "Ad-Astra: Giselle Addon"
-filename = "Ad-Astra-Giselle-Addon-neoforge-1.21.1-8.1.jar"
+filename = "Ad-Astra-Giselle-Addon-neoforge-1.21.1-8.9.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/XQDxCBVw/versions/ACL2XPNJ/Ad-Astra-Giselle-Addon-neoforge-1.21.1-8.1.jar"
+url = "https://cdn.modrinth.com/data/XQDxCBVw/versions/aLgyz9Bd/Ad-Astra-Giselle-Addon-neoforge-1.21.1-8.9.jar"
 hash-format = "sha512"
-hash = "f87db7faf700c8b4f8ee7090060ca2f9999bab34ec384600d8daa4b80d861d5ed5d750a96a318ae1872a8891221cdc22c99265e6ecf6ec91f624a58795ced598"
+hash = "304a8bd85adfcfa5f249b47a9f9675d0f796772e627179304b5b4c8cbca4ac259d5f2dff281f5c42fa5afc02323ea7cae9aa72f3a672d903a2a28e4cdbf42421"
 
 [update]
 [update.modrinth]
 mod-id = "XQDxCBVw"
-version = "ACL2XPNJ"
+version = "aLgyz9Bd"
