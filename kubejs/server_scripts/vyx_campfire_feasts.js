@@ -1,7 +1,7 @@
-// Vyx-Craft Campfire Feasts (NeoForge 1.21.1 · KubeJS 7)
-// Right-click (main hand, not sneaking) a lit campfire, soul campfire, or Farmer's Delight stove
-// with a cooked meal (#farmersdelight:meals) to host a 30-second Campfire Feast.
-// Nearby players who sneak within 10 blocks join once for a 10-minute Raid Meal buff.
+// Vyx-Craft Campfire Feasts v2 (NeoForge 1.21.1 · KubeJS 7)
+// Right-click (main hand, not sneaking) any lit campfire, modded stove, Hexalia rustic oven,
+// or Vampirism fireplace with a cooked meal (#vyx:feast_meals) to host a 30-second Campfire Feast.
+// Nearby players who sneak within 10 blocks join once for a 10-minute Raid Meal + Domain Flavor buff.
 
 var VyxFeastRL = Java.loadClass('net.minecraft.resources.ResourceLocation')
 var VyxFeastAttrMod = Java.loadClass('net.minecraft.world.entity.ai.attributes.AttributeModifier')
@@ -10,10 +10,39 @@ var VyxFeastSoundSource = Java.loadClass('net.minecraft.sounds.SoundSource')
 var VyxFeastBuiltInReg = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
 
 var VyxFeastFakePlayer = null
+var VyxFeastVampire = null
+var VyxFeastDrinkCtx = null
+var VyxFeastWerewolf = null
+var VyxFeastArsCap = null
+var VyxFeastIronsMagic = null
+var VyxFeastSyncMana = null
+var VyxFeastPacketDist = null
+var VyxFeastGoetySouls = null
+var VyxFeastGoetyTotem = null
+
 try { VyxFeastFakePlayer = Java.loadClass('net.neoforged.neoforge.common.util.FakePlayer') } catch (e) { console.error('[Vyx CampfireFeasts] FakePlayer unavailable: ' + e) }
+try {
+  VyxFeastVampire = Java.loadClass('de.teamlapen.vampirism.entity.player.vampire.VampirePlayer')
+  VyxFeastDrinkCtx = Java.loadClass('de.teamlapen.vampirism.entity.vampire.DrinkBloodContext')
+} catch (e) { /* optional */ }
+try { VyxFeastWerewolf = Java.loadClass('de.teamlapen.werewolves.entities.player.werewolf.WerewolfPlayer') } catch (e) { /* optional */ }
+try { VyxFeastArsCap = Java.loadClass('com.hollingsworth.arsnouveau.setup.registry.CapabilityRegistry') } catch (e) { /* optional */ }
+try {
+  VyxFeastIronsMagic = Java.loadClass('io.redspace.ironsspellbooks.api.magic.MagicData')
+  VyxFeastSyncMana = Java.loadClass('io.redspace.ironsspellbooks.network.SyncManaPacket')
+  VyxFeastPacketDist = Java.loadClass('net.neoforged.neoforge.network.PacketDistributor')
+} catch (e) { /* optional */ }
+try {
+  VyxFeastGoetySouls = Java.loadClass('com.Polarice3.Goety.utils.SEHelper')
+  VyxFeastGoetyTotem = Java.loadClass('com.Polarice3.Goety.utils.TotemFinder')
+} catch (e) { /* optional */ }
 
 var VYX_FEAST_MOD_ID = VyxFeastRL.fromNamespaceAndPath('vyx', 'raid_feast')
+var VYX_FEAST_TAG_RL = VyxFeastRL.parse('vyx:feast_meals')
 var VYX_FEAST_MEAL_TAG_RL = VyxFeastRL.parse('farmersdelight:meals')
+var VYX_FEAST_ARS_MAGIC_TAG_RL = VyxFeastRL.parse('ars_nouveau:magic_food')
+var VYX_FEAST_VAMP_FOOD_TAG_RL = VyxFeastRL.parse('vampiresdelight:vampire_food')
+var VYX_FEAST_HUNTER_FOOD_TAG_RL = VyxFeastRL.parse('vampiresdelight:hunter_food')
 
 var VYX_FEAST_WINDOW_TICKS = 600        // 30 seconds to join
 var VYX_FEAST_DURATION_TICKS = 12000    // 10 minutes Raid Meal max health
@@ -29,10 +58,19 @@ var VYX_FEAST_PD_HP = 'vyx_feast_hp'
 var VYX_FEAST_PD_CD = 'vyx_feast_cd'
 var VYX_FEAST_SP_PENDING = 'vyx_feast_pending_upgrades'
 
+// 'lit' requires blockstate lit=true; 'always' works unconditionally unless lit=false.
 var VYX_FEAST_BLOCKS = {
-  'minecraft:campfire': true,
-  'minecraft:soul_campfire': true,
-  'farmersdelight:stove': true,
+  'minecraft:campfire': 'lit',
+  'minecraft:soul_campfire': 'lit',
+  'farmersdelight:stove': 'lit',
+  'twilightdelight:maze_stove': 'lit',
+  'aethersdelight:holystone_stove': 'lit',
+  'vampiresdelight:dark_stone_stove': 'lit',
+  'goetydelight:shade_stove': 'lit',
+  'goetydelight:night_stove': 'lit',
+  'eternal_starlight_delight:starlight_stove': 'lit',
+  'hexalia:rustic_oven': 'always',
+  'vampirism:fire_place': 'always',
 }
 
 // Fallback meal list matching data/farmersdelight/tags/item/meals.json (used only if tag lookup is unavailable).
@@ -83,7 +121,7 @@ var VYX_FEAST_FALLBACK_MEALS = {
   'eternal_starlight_delight:marimold_stew': true,
 }
 
-// Cooked Hybrid Aquatic seafood: campfire-ready dishes that belong at a feast.
+// Inline fallback for cooked Hybrid Aquatic seafood (synced with global.VYX_FEAST_EXTRA_MEALS if provided).
 var VYX_FEAST_EXTRA_MEALS = {
   'hybrid_aquatic:cooked_clam': true,
   'hybrid_aquatic:cooked_crab': true,
@@ -97,11 +135,69 @@ var VYX_FEAST_EXTRA_MEALS = {
   'hybrid_aquatic:cooked_tentacle': true,
 }
 
+var VYX_FEAST_HUNTER_ITEMS = {
+  'vampiresdelight:garlic_soup': true,
+  'vampiresdelight:borscht': true,
+  'vampiresdelight:fish_burger': true,
+  'vampiresdelight:hardtack': true,
+  'vampiresdelight:roasted_garlic': true,
+  'vampirism:garlic_bread': true,
+}
+
+// 10 Domain Courses (with vampiresdelight split cleanly into Sanguine Table vs Hunter Table).
+// Strictly utility & recovery buffs — zero Strength, Attack Damage, or Spell Power creep.
+var VYX_FEAST_FLAVORS = {
+  heartland: {
+    name: 'Heartland Feast',
+    summary: 'Saturation & Regeneration',
+  },
+  arcane: {
+    name: 'Arcane Banquet',
+    summary: 'Mana Regen & +25% Mana Refill',
+  },
+  twilight: {
+    name: 'Twilight Feast',
+    summary: 'Night Vision & Jump Boost',
+  },
+  undergarden: {
+    name: 'Spore & Rot Course',
+    summary: 'Resistance I & Toxin Cleanse',
+  },
+  aether: {
+    name: 'Skyloft Fare',
+    summary: 'Slow Falling & Swift Wind',
+  },
+  starlight: {
+    name: 'Starlight Course',
+    summary: 'Night Vision & Luck',
+  },
+  dark: {
+    name: 'Dark Banquet',
+    summary: 'Fire Resistance & Goety Soul Energy',
+  },
+  coastal: {
+    name: 'Coastal Boil',
+    summary: "Water Breathing & Dolphin's Grace",
+  },
+  coven: {
+    name: 'Coven Hearth',
+    summary: 'Regeneration, Luck & Full Debuff Cleanse',
+  },
+  sanguine: {
+    name: 'Sanguine Table',
+    summary: 'Vampire Blood Feast & Night Vision',
+  },
+  hunter: {
+    name: 'Hunter Table',
+    summary: 'Garlic Ward (Resistance I & Cleanse)',
+  },
+}
+
 var vyxFeastReady = false
 var vyxFeastErrOnce = {}
 var vyxFeastActiveSessions = new Map()  // posKey -> session
 var vyxFeastTrackedBuffs = new Set()    // online player UUID strings with active Raid Meal
-var vyxFeastPendingUpgrades = new Map() // offline player UUID -> { exp, hp, grantAbsorption }
+var vyxFeastPendingUpgrades = new Map() // offline player UUID -> { exp, hp, grantAbsorption, flavorId }
 var vyxFeastTickCounter = 0
 
 function vyxFeastErr(ctx, err) {
@@ -203,11 +299,17 @@ function vyxFeastActionBar(player, msg, colorHex) {
 function vyxFeastIsLitFeastBlock(block) {
   if (!block) return false
   var id = String(block.id)
-  if (!VYX_FEAST_BLOCKS[id]) return false
+  var mode = VYX_FEAST_BLOCKS[id]
+  if (!mode) return false
   try {
     var props = block.properties
-    if (!props) return false
-    var litVal = typeof props.get === 'function' ? props.get('lit') : props.lit
+    var litVal = null
+    if (props) {
+      litVal = typeof props.get === 'function' ? props.get('lit') : props.lit
+    }
+    if (mode === 'always') {
+      return litVal == null || String(litVal) !== 'false'
+    }
     return String(litVal) === 'true'
   } catch (e) {
     vyxFeastErr('checkLit', e)
@@ -215,18 +317,228 @@ function vyxFeastIsLitFeastBlock(block) {
   }
 }
 
+function vyxFeastInGlobalExtra(mealId) {
+  var g = global.VYX_FEAST_EXTRA_MEALS
+  if (!g) return false
+  if (Array.isArray(g)) return g.indexOf(mealId) >= 0
+  if (typeof g === 'object') return Boolean(g[mealId])
+  return false
+}
+
 function vyxFeastIsMeal(item) {
   if (!item || item.isEmpty()) return false
   var mealId = String(item.id)
-  if (VYX_FEAST_EXTRA_MEALS[mealId]) return true
+  if (VYX_FEAST_EXTRA_MEALS[mealId] || vyxFeastInGlobalExtra(mealId)) return true
   try {
     if (typeof item.hasTag === 'function') {
-      return Boolean(item.hasTag(VYX_FEAST_MEAL_TAG_RL))
+      if (Boolean(item.hasTag(VYX_FEAST_TAG_RL))) return true
+      if (Boolean(item.hasTag(VYX_FEAST_MEAL_TAG_RL))) return true
     }
   } catch (e) {
     vyxFeastErr('mealTag', e)
   }
   return Boolean(VYX_FEAST_FALLBACK_MEALS[mealId])
+}
+
+function vyxFeastIsVampire(player) {
+  if (!player || !VyxFeastVampire || vyxFeastIsFake(player)) return false
+  try {
+    var vamp = VyxFeastVampire.get(player)
+    return Boolean(vamp && Number(vamp.getLevel()) > 0)
+  } catch (e) {
+    vyxFeastErr('vampCheck', e)
+    return false
+  }
+}
+
+function vyxFeastClassifyFlavor(item) {
+  if (!item || item.isEmpty()) return 'heartland'
+  var id = String(item.id)
+  var colon = id.indexOf(':')
+  var modId = colon > 0 ? id.substring(0, colon) : 'minecraft'
+
+  if (VYX_FEAST_HUNTER_ITEMS[id]) return 'hunter'
+  try {
+    if (typeof item.hasTag === 'function') {
+      if (item.hasTag(VYX_FEAST_HUNTER_FOOD_TAG_RL)) return 'hunter'
+      if (item.hasTag(VYX_FEAST_VAMP_FOOD_TAG_RL)) return 'sanguine'
+    }
+  } catch (e) {
+    vyxFeastErr('classifyVampTag', e)
+  }
+
+  if (modId === 'vampiresdelight') return 'sanguine'
+  if (modId === 'arsdelight') return 'arcane'
+  try {
+    if (typeof item.hasTag === 'function' && item.hasTag(VYX_FEAST_ARS_MAGIC_TAG_RL)) return 'arcane'
+  } catch (e2) { vyxFeastErr('classifyArsTag', e2) }
+  if (modId === 'twilightdelight') return 'twilight'
+  if (modId === 'undergardendelight') return 'undergarden'
+  if (modId === 'aethersdelight') return 'aether'
+  if (modId === 'eternal_starlight_delight') return 'starlight'
+  if (modId === 'goetydelight') return 'dark'
+  if (modId === 'hybrid_aquatic') return 'coastal'
+  if (modId === 'hexalia') return 'coven'
+  return 'heartland'
+}
+
+function vyxFeastRemoveEffects(player, effectIds) {
+  if (!player) return
+  for (var i = 0; i < effectIds.length; i++) {
+    try {
+      var rl = VyxFeastRL.tryParse(effectIds[i])
+      if (!rl) continue
+      var holder = VyxFeastBuiltInReg.MOB_EFFECT.getHolder(rl)
+      if (holder && holder.isPresent()) {
+        player.removeEffect(holder.get())
+      }
+    } catch (e) {
+      vyxFeastErr('removeEffect_' + effectIds[i], e)
+    }
+  }
+}
+
+function vyxFeastCleanseHarmful(player) {
+  if (!player) return
+  try {
+    var active = vyxFeastToArray(player.getActiveEffects())
+    var toRemove = []
+    for (var i = 0; i < active.length; i++) {
+      var inst = active[i]
+      if (!inst) continue
+      var effHolder = inst.getEffect()
+      var effVal = effHolder && typeof effHolder.value === 'function' ? effHolder.value() : effHolder
+      if (effVal && typeof effVal.isBeneficial === 'function' && !effVal.isBeneficial()) {
+        toRemove.push(effHolder)
+      }
+    }
+    for (var r = 0; r < toRemove.length; r++) {
+      player.removeEffect(toRemove[r])
+    }
+  } catch (e) {
+    vyxFeastErr('cleanseHarmful', e)
+  }
+}
+
+// Applies the 10-Domain flavor bonus (solo or co-op). When isUpgrade is true, grants only the incremental co-op delta.
+function vyxFeastApplyFlavorBuff(player, flavorId, isCoop, isUpgrade) {
+  if (!player || !player.isAlive() || vyxFeastIsFake(player)) return
+  var fId = VYX_FEAST_FLAVORS[flavorId] ? flavorId : 'heartland'
+  var isVamp = vyxFeastIsVampire(player)
+  var dur = isCoop ? 6000 : 3600
+
+  try {
+    if (fId === 'heartland') {
+      if (!isUpgrade) player.potionEffects.add('minecraft:saturation', 10, 0, false, false)
+      player.potionEffects.add('minecraft:regeneration', isCoop ? 300 : 200, 0, false, true)
+    } else if (fId === 'arcane') {
+      player.potionEffects.add('ars_nouveau:mana_regen', isCoop ? 4800 : 3600, isCoop ? 1 : 0, false, true)
+      if (!isUpgrade) {
+        if (VyxFeastArsCap) {
+          try {
+            var acap = VyxFeastArsCap.getMana(player)
+            if (acap) {
+              var amax = Number(acap.getMaxMana())
+              var acur = Number(acap.getCurrentMana())
+              var aAdd = Math.min(Math.max(0, amax - acur), Math.round(amax * 0.25))
+              if (aAdd > 0) acap.addMana(aAdd)
+            }
+          } catch (ae) { vyxFeastErr('flavor_ars_mana', ae) }
+        }
+        if (VyxFeastIronsMagic) {
+          try {
+            var imd = VyxFeastIronsMagic.getPlayerMagicData(player)
+            if (imd) {
+              var imaxAttr = player.getAttribute('irons_spellbooks:max_mana')
+              var imax = imaxAttr ? Number(imaxAttr.getValue()) : 100
+              var icur = Number(imd.getMana())
+              var iAdd = Math.min(Math.max(0, imax - icur), Math.round(imax * 0.25))
+              if (iAdd > 0) {
+                imd.setMana(icur + iAdd)
+                if (VyxFeastPacketDist && VyxFeastSyncMana) {
+                  try { VyxFeastPacketDist.sendToPlayer(player, new VyxFeastSyncMana(imd)) } catch (se) { vyxFeastErr('flavor_irons_sync', se) }
+                }
+              }
+            }
+          } catch (ie) { vyxFeastErr('flavor_irons_mana', ie) }
+        }
+      }
+    } else if (fId === 'twilight') {
+      player.potionEffects.add('minecraft:night_vision', 3600, 0, false, false)
+      player.potionEffects.add('minecraft:jump_boost', isCoop ? 4800 : 3600, isCoop ? 1 : 0, false, true)
+    } else if (fId === 'undergarden') {
+      player.potionEffects.add('minecraft:resistance', isCoop ? 3000 : 1800, 0, false, true)
+      if (!isUpgrade) vyxFeastRemoveEffects(player, ['minecraft:poison', 'minecraft:wither'])
+    } else if (fId === 'aether') {
+      player.potionEffects.add('minecraft:slow_falling', dur, 0, false, true)
+      if (isCoop) {
+        player.potionEffects.add('minecraft:speed', 1200, 1, false, true)
+      }
+    } else if (fId === 'starlight') {
+      player.potionEffects.add('minecraft:night_vision', 3600, 0, false, false)
+      player.potionEffects.add('minecraft:luck', dur, isCoop ? 1 : 0, false, true)
+    } else if (fId === 'dark') {
+      player.potionEffects.add('minecraft:fire_resistance', dur, 0, false, true)
+      if (VyxFeastGoetySouls) {
+        try {
+          var totem = VyxFeastGoetyTotem ? VyxFeastGoetyTotem.FindTotem(player) : null
+          if (VyxFeastGoetySouls.getSEActive(player) || (totem && !totem.isEmpty())) {
+            var soulAmt = isUpgrade ? 75 : (isCoop ? 150 : 75)
+            VyxFeastGoetySouls.increaseSouls(player, soulAmt)
+          }
+        } catch (ge) { vyxFeastErr('flavor_goety_souls', ge) }
+      }
+    } else if (fId === 'coastal') {
+      player.potionEffects.add('minecraft:water_breathing', dur, 0, false, true)
+      player.potionEffects.add('minecraft:dolphins_grace', isCoop ? 3600 : 2400, 0, false, true)
+    } else if (fId === 'coven') {
+      player.potionEffects.add('minecraft:regeneration', isCoop ? 600 : 400, 0, false, true)
+      player.potionEffects.add('minecraft:luck', 3600, 0, false, true)
+      if (!isUpgrade) vyxFeastCleanseHarmful(player)
+    } else if (fId === 'sanguine') {
+      player.potionEffects.add('minecraft:night_vision', 3600, 0, false, false)
+      if (isVamp && VyxFeastVampire && VyxFeastDrinkCtx) {
+        try {
+          var vamp = VyxFeastVampire.get(player)
+          if (vamp && Number(vamp.getLevel()) > 0) {
+            var bloodSip = isUpgrade ? 4 : (isCoop ? 10 : 6)
+            vamp.drinkBlood(bloodSip, 1.0, false, VyxFeastDrinkCtx.none())
+          }
+        } catch (ve) { vyxFeastErr('flavor_vamp_blood', ve) }
+        player.potionEffects.add('minecraft:regeneration', isCoop ? 300 : 200, 0, false, true)
+      }
+    } else if (fId === 'hunter') {
+      if (!isVamp) {
+        player.potionEffects.add('minecraft:resistance', isCoop ? 2400 : 1800, 0, false, true)
+        if (!isUpgrade) vyxFeastRemoveEffects(player, ['minecraft:weakness', 'minecraft:poison'])
+      }
+    }
+
+    // Fellowship sip for vampires joining any non-garlic co-op feast with human teammates
+    if (isCoop && isVamp && fId !== 'sanguine' && fId !== 'hunter' && VyxFeastVampire && VyxFeastDrinkCtx) {
+      try {
+        var vampFellow = VyxFeastVampire.get(player)
+        if (vampFellow && Number(vampFellow.getLevel()) > 0) {
+          vampFellow.drinkBlood(2, 0.5, false, VyxFeastDrinkCtx.none())
+        }
+      } catch (vfe) { vyxFeastErr('flavor_vamp_fellowship', vfe) }
+    }
+  } catch (e) {
+    vyxFeastErr('applyFlavor_' + fId, e)
+  }
+}
+
+function vyxFeastGrantSkillsXp(player, amount, reason) {
+  if (!player || vyxFeastIsFake(player)) return
+  try {
+    if (global.VYX_SKILLS_HOOKS && typeof global.VYX_SKILLS_HOOKS.grant === 'function') {
+      global.VYX_SKILLS_HOOKS.grant(player, 'primordial', amount, reason)
+    } else if (typeof global.vyxGrantSkillXp === 'function') {
+      global.vyxGrantSkillXp(player, 'primordial', amount, reason)
+    }
+  } catch (e) {
+    vyxFeastErr('skillsHook', e)
+  }
 }
 
 function vyxFeastGetLevelByDim(server, dimId) {
@@ -364,8 +676,13 @@ function vyxFeastSyncPlayer(player, notifyOnExpire) {
     if (now < pending.exp && (pending.exp - now) <= VYX_FEAST_DURATION_TICKS && player.persistentData) {
       player.persistentData.putLong(VYX_FEAST_PD_EXP, pending.exp)
       player.persistentData.putInt(VYX_FEAST_PD_HP, pending.hp)
-      if (pending.grantAbsorption && player.isAlive()) {
-        player.potionEffects.add('minecraft:absorption', VYX_FEAST_EFFECT_TICKS, 0, false, true)
+      if (player.isAlive()) {
+        if (pending.grantAbsorption) {
+          player.potionEffects.add('minecraft:absorption', VYX_FEAST_EFFECT_TICKS, 0, false, true)
+        }
+        if (pending.flavorId) {
+          vyxFeastApplyFlavorBuff(player, pending.flavorId, true, true)
+        }
       }
     }
   }
@@ -402,7 +719,7 @@ function vyxFeastSyncPlayer(player, notifyOnExpire) {
   vyxFeastTrackedBuffs.add(pUuid)
 }
 
-function vyxFeastGrantRaidMeal(player, isCoop, now) {
+function vyxFeastGrantRaidMeal(player, isCoop, now, flavorId) {
   if (!player || !player.persistentData) return
   var hpBonus = isCoop ? 4 : 2
   var exp = now + VYX_FEAST_DURATION_TICKS
@@ -419,6 +736,7 @@ function vyxFeastGrantRaidMeal(player, isCoop, now) {
     if (isCoop) {
       player.potionEffects.add('minecraft:absorption', VYX_FEAST_EFFECT_TICKS, 0, false, true)
     }
+    vyxFeastApplyFlavorBuff(player, flavorId || 'heartland', isCoop, false)
   }
   vyxFeastTrackedBuffs.add(String(player.uuid))
 }
@@ -453,15 +771,16 @@ function vyxFeastLoadPending(server) {
   }
 }
 
-function vyxFeastUpgradePlayerToCoop(server, uuidStr, joinerName, now) {
+function vyxFeastUpgradePlayerToCoop(server, uuidStr, joinerName, now, flavorId) {
   var exp = now + VYX_FEAST_DURATION_TICKS
+  var fId = flavorId || 'heartland'
   var target = vyxFeastFindOnlinePlayer(server, uuidStr)
   if (!target) {
     if (vyxFeastPendingUpgrades.size >= VYX_FEAST_MAX_PENDING_UPGRADES) {
       var oldest = vyxFeastPendingUpgrades.keys().next()
       if (!oldest.done) vyxFeastPendingUpgrades.delete(oldest.value)
     }
-    vyxFeastPendingUpgrades.set(uuidStr, { exp: exp, hp: 4, grantAbsorption: true })
+    vyxFeastPendingUpgrades.set(uuidStr, { exp: exp, hp: 4, grantAbsorption: true, flavorId: fId })
     vyxFeastSavePending(server)
     return
   }
@@ -473,17 +792,19 @@ function vyxFeastUpgradePlayerToCoop(server, uuidStr, joinerName, now) {
   if (target.isAlive()) {
     vyxFeastApplyHealthModifier(target, 4)
     target.potionEffects.add('minecraft:absorption', VYX_FEAST_EFFECT_TICKS, 0, false, true)
+    vyxFeastApplyFlavorBuff(target, fId, true, true)
     vyxFeastPlaySound(target.level, Number(target.x), Number(target.y), Number(target.z), 'minecraft:block.note_block.chime', VyxFeastSoundSource.PLAYERS, 0.85, 1.45)
   }
   vyxFeastTrackedBuffs.add(uuidStr)
+  var flv = VYX_FEAST_FLAVORS[fId] || VYX_FEAST_FLAVORS.heartland
   target.tell(
     Component.literal('[Campfire Feast] ').color(0xFFAA00)
-      .append(Component.literal(joinerName + ' joined! Raid Meal upgraded to +4 max health and Absorption I.').color(0x55FF55))
+      .append(Component.literal(joinerName + ' joined! ' + flv.name + ' upgraded to Co-op (+4 max health, Absorption I & boosted course buffs).').color(0x55FF55))
   )
 }
 
 // =========================================================================
-// FEAST START (RIGHT-CLICK LIT CAMPFIRE / SOUL CAMPFIRE / FD STOVE)
+// FEAST START (RIGHT-CLICK LIT CAMPFIRE / MODDED STOVE / OVEN / FIREPLACE)
 // =========================================================================
 function vyxFeastHandleRightClick(event) {
   var level = event.level
@@ -500,6 +821,15 @@ function vyxFeastHandleRightClick(event) {
 
   var item = event.item
   if (!vyxFeastIsMeal(item)) return false
+
+  var flavorId = vyxFeastClassifyFlavor(item)
+  var flavorDef = VYX_FEAST_FLAVORS[flavorId] || VYX_FEAST_FLAVORS.heartland
+
+  // Vampires cannot host a garlic/hunter feast (prevents self-harm & wasted meals)
+  if (flavorId === 'hunter' && vyxFeastIsVampire(player)) {
+    vyxFeastActionBar(player, 'Garlic turns your stomach — use a Vampire dish instead!', 0xFF5555)
+    return true
+  }
 
   var now = vyxFeastNow(level)
   var dimId = String(level.dimension)
@@ -519,6 +849,9 @@ function vyxFeastHandleRightClick(event) {
     vyxFeastActionBar(player, 'Raid Meal on cooldown (' + vyxFeastFormatTime(cdRem) + ' remaining).', 0xFF5555)
     return true
   }
+
+  var dishLabel = ''
+  try { dishLabel = String(item.getHoverName().getString()) } catch (de) { dishLabel = String(item.id) }
 
   // Consume one meal (and return empty bowl/container if any) in survival/adventure.
   if (!player.isCreative()) {
@@ -565,14 +898,18 @@ function vyxFeastHandleRightClick(event) {
     z: bz,
     cookUuid: cookUuid,
     cookName: cookName,
+    flavorId: flavorId,
+    dishLabel: dishLabel,
     expiresAt: now + VYX_FEAST_WINDOW_TICKS,
     joiners: joiners,
     upgraded: false,
     cdNotified: {},
+    vampBlocked: {},
   })
 
-  // Cook immediately joins with solo Raid Meal (upgrades automatically if another player joins).
-  vyxFeastGrantRaidMeal(player, false, now)
+  // Cook immediately joins with solo Raid Meal + Domain Flavor (upgrades automatically if another player joins).
+  vyxFeastGrantRaidMeal(player, false, now, flavorId)
+  vyxFeastGrantSkillsXp(player, 35, 'campfire_feast_host')
 
   var cx = bx + 0.5
   var cy = by + 0.9
@@ -583,13 +920,13 @@ function vyxFeastHandleRightClick(event) {
 
   player.tell(
     Component.literal('[Campfire Feast] ').color(0xFFAA00)
-      .append(Component.literal('Feast ready for 30s! Solo Raid Meal active (+2 max health, Haste I, Speed I). Teammates can sneak within 10 blocks to upgrade everyone.').color(0xFFFFFF))
+      .append(Component.literal(cookName + ' served a ' + flavorDef.name + ' (' + dishLabel + ')! Solo Raid Meal + ' + flavorDef.summary + ' active. Teammates can sneak within 10 blocks in 30s to upgrade everyone.').color(0xFFFFFF))
   )
 
   // Notify nearby players so they know to sneak and join.
   var nearbyPlayers = vyxFeastToArray(level.players)
   var inviteMsg = Component.literal('[Campfire Feast] ').color(0xFFAA00)
-    .append(Component.literal(cookName + ' started a feast! Sneak within 10 blocks in the next 30s to join.').color(0xFFFF55))
+    .append(Component.literal(cookName + ' served a ' + flavorDef.name + ' (' + dishLabel + ')! Sneak within 10 blocks in the next 30s to join.').color(0xFFFF55))
   for (var i = 0; i < nearbyPlayers.length; i++) {
     var other = nearbyPlayers[i]
     if (!other || other === player || !other.isAlive() || other.isSpectator() || vyxFeastIsFake(other)) continue
@@ -646,6 +983,8 @@ function vyxFeastProcessSessions(server, now, emitParticles) {
       level.spawnParticles('minecraft:heart', true, cx, cy + 0.6, cz, 0.5, 0.2, 0.5, 2, 0.02)
     }
 
+    var flavorId = session.flavorId || 'heartland'
+    var flavorDef = VYX_FEAST_FLAVORS[flavorId] || VYX_FEAST_FLAVORS.heartland
     var players = vyxFeastToArray(level.players)
     for (var i = 0; i < players.length; i++) {
       var p = players[i]
@@ -666,6 +1005,15 @@ function vyxFeastProcessSessions(server, now, emitParticles) {
       var dz = Number(p.z) - cz
       if (dx * dx + dy * dy + dz * dz > VYX_FEAST_JOIN_RADIUS_SQ) continue
 
+      // Prevent vampires from joining a garlic/hunter feast
+      if (flavorId === 'hunter' && vyxFeastIsVampire(p)) {
+        if (!session.vampBlocked[pUuid]) {
+          session.vampBlocked[pUuid] = true
+          vyxFeastActionBar(p, 'Garlic turns your stomach — use a Vampire dish instead!', 0xFF5555)
+        }
+        continue
+      }
+
       var cdRem = vyxFeastReadCooldownRemaining(p, now)
       if (cdRem > 0) {
         if (!session.cdNotified[pUuid]) {
@@ -681,23 +1029,24 @@ function vyxFeastProcessSessions(server, now, emitParticles) {
       var isCoop = (prevJoiners.length + 1) >= 2
       var joinerName = vyxFeastPlayerName(p)
 
-      vyxFeastGrantRaidMeal(p, isCoop, now)
+      vyxFeastGrantRaidMeal(p, isCoop, now, flavorId)
+      vyxFeastGrantSkillsXp(p, 20, 'campfire_feast_join')
       vyxFeastPlaySound(level, Number(p.x), Number(p.y), Number(p.z), 'minecraft:block.note_block.chime', VyxFeastSoundSource.PLAYERS, 0.85, 1.2)
       level.spawnParticles('minecraft:heart', true, Number(p.x), Number(p.y) + 1.2, Number(p.z), 0.3, 0.3, 0.3, 5, 0.02)
 
       var buffDesc = isCoop
-        ? '+4 max health (10m), Haste I, Speed I, Absorption I (3m).'
-        : '+2 max health (10m), Haste I, Speed I (3m).'
+        ? '+4 max health (10m), Haste I, Speed I, Absorption I (3m) + ' + flavorDef.summary + '.'
+        : '+2 max health (10m), Haste I, Speed I (3m) + ' + flavorDef.summary + '.'
       p.tell(
         Component.literal('[Campfire Feast] ').color(0xFFAA00)
-          .append(Component.literal('Joined ' + session.cookName + "'s feast! Raid Meal: " + buffDesc).color(0x55FF55))
+          .append(Component.literal('Joined ' + session.cookName + "'s " + flavorDef.name + '! Raid Meal: ' + buffDesc).color(0x55FF55))
       )
 
       // Upgrade any earlier solo joiners (e.g. the cook) as soon as a 2nd player joins.
       if (isCoop && !session.upgraded) {
         session.upgraded = true
         for (var j = 0; j < prevJoiners.length; j++) {
-          vyxFeastUpgradePlayerToCoop(server, prevJoiners[j], joinerName, now)
+          vyxFeastUpgradePlayerToCoop(server, prevJoiners[j], joinerName, now, flavorId)
         }
       }
     }

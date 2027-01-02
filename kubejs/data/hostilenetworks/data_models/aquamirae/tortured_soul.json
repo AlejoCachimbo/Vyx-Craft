@@ -1,0 +1,45 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "aquamirae"
+    }
+  ],
+  "entity": "aquamirae:tortured_soul",
+  "variants": [
+    "aquamirae:scuttler",
+    "aquamirae:shellback",
+    "aquamirae:spinefish"
+  ],
+  "name_color": "#5998C5",
+  "display": {
+    "scale": 0.85
+  },
+  "sim_cost": 512,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "vyx.hnn.trivia.aquamirae_tortured_soul",
+  "fabricator_drops": [
+    {
+      "id": "aquamirae:spinefish",
+      "count": 8
+    },
+    {
+      "id": "aquamirae:sharp_bones",
+      "count": 6
+    },
+    {
+      "id": "minecraft:emerald",
+      "count": 6
+    },
+    {
+      "id": "minecraft:string",
+      "count": 16
+    }
+  ]
+}

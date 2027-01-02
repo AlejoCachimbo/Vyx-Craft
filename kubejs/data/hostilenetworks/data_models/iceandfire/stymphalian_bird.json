@@ -1,0 +1,39 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "iceandfire"
+    }
+  ],
+  "entity": "iceandfire:stymphalian_bird",
+  "variants": [
+    "iceandfire:cockatrice"
+  ],
+  "name_color": "#B8860B",
+  "display": {
+    "scale": 0.75
+  },
+  "sim_cost": 512,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "vyx.hnn.trivia.iceandfire_stymphalian_bird",
+  "fabricator_drops": [
+    {
+      "id": "iceandfire:stymphalian_bird_feather",
+      "count": 12
+    },
+    {
+      "id": "iceandfire:witherbone",
+      "count": 6
+    },
+    {
+      "id": "iceandfire:cockatrice_eye",
+      "count": 2
+    }
+  ]
+}

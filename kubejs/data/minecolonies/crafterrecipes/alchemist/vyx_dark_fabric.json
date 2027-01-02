@@ -1,0 +1,26 @@
+{
+  "type": "recipe",
+  "crafter": "alchemist_crafting",
+  "inputs": [
+    {
+      "id": "minecraft:black_wool",
+      "count": 2
+    },
+    {
+      "id": "goety:ectoplasm",
+      "count": 2
+    },
+    {
+      "id": "minecraft:string",
+      "count": 2
+    }
+  ],
+  "intermediate": "minecraft:air",
+  "min-building-level": 3,
+  "result": {
+    "id": "goety:dark_fabric",
+    "count": 2
+  },
+  "show-tooltip": true,
+  "research-id": "minecolonies:effects/vyx_occult_brews_unlock"
+}

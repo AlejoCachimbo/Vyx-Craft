@@ -1,0 +1,28 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "vyx_client_bridge"
+version = "1.0.0"
+displayName = "Vyx Client Bridge"
+description = "Native Jade boss/resonance telemetry HUD and smooth World Surge atmosphere fog/sky tinting for Vyx-Craft."
+
+[[dependencies.vyx_client_bridge]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+side = "BOTH"
+
+[[dependencies.vyx_client_bridge]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+side = "BOTH"
+
+[[dependencies.vyx_client_bridge]]
+modId = "jade"
+type = "optional"
+versionRange = "[15.0,)"
+ordering = "AFTER"
+side = "BOTH"

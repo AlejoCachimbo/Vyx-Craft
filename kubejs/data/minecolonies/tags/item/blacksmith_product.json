@@ -1,0 +1,26 @@
+{
+  "replace": false,
+  "values": [
+    "create:andesite_alloy",
+    "create:brass_sheet",
+    "create:iron_sheet",
+    "create:copper_sheet",
+    "immersiveengineering:component_iron",
+    "immersiveengineering:stick_steel",
+    "pneumaticcraft:ingot_iron_compressed",
+    "silentgear:template_board",
+    "immersive_armors:heavy_helmet",
+    "immersive_armors:heavy_chestplate",
+    "immersive_armors:heavy_leggings",
+    "immersive_armors:heavy_boots",
+    "immersive_armors:prismarine_helmet",
+    "immersive_armors:prismarine_chestplate",
+    "immersive_armors:prismarine_leggings",
+    "immersive_armors:prismarine_boots",
+    "aquamirae:terrible_helmet",
+    "aquamirae:terrible_chestplate",
+    "aquamirae:terrible_leggings",
+    "aquamirae:terrible_boots",
+    "aquamirae:terrible_blade"
+  ]
+}

@@ -6,7 +6,7 @@
 	autofocus_id: "26848BF2E0686D21"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 82
+	order_index: 40
 	quest_links: [
 		{
 			id: "39891EB916A24A79"
@@ -36,8 +36,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "59522F0AED70664A"
-			linked_quest: "43BF0DA005FD3AB5"
+			id: "23ABE53F530D5C48"
+			linked_quest: "2F68071C00589754"
 			x: 5.0d
 			y: 3.0d
 			shape: "hexagon"
@@ -45,8 +45,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "25A8800EB3134B2C"
-			linked_quest: "5281D747FAE9F2ED"
+			id: "42BDF9EE5DB3B84D"
+			linked_quest: "67103909042379E0"
 			x: 7.5d
 			y: 3.0d
 			shape: "hexagon"
@@ -54,8 +54,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "401D39AA52EDC11E"
-			linked_quest: "7D8EB4766C34942C"
+			id: "1320DB99EFF5B54E"
+			linked_quest: "59726AB9651CA4B9"
 			x: 10.0d
 			y: 3.0d
 			shape: "hexagon"
@@ -63,8 +63,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "248259269FAD22EB"
-			linked_quest: "7CCDA17B602B44DB"
+			id: "5BB51F54065B2827"
+			linked_quest: "2805A735E6FC0A95"
 			x: 12.5d
 			y: 3.0d
 			shape: "hexagon"
@@ -72,8 +72,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "4C807424E8F5ED06"
-			linked_quest: "50F1A1E8FD9ABAA3"
+			id: "60146143FCCE79AE"
+			linked_quest: "1D38BE73B57A8374"
 			x: 15.0d
 			y: 3.0d
 			shape: "hexagon"
@@ -90,18 +90,9 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "60146143FCCE79AE"
-			linked_quest: "1D38BE73B57A8374"
-			x: 0.0d
-			y: 5.5d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
 			id: "3E9E1ED526FFE946"
 			linked_quest: "1504ECC47182EC53"
-			x: 2.5d
+			x: 0.0d
 			y: 5.5d
 			shape: "hexagon"
 			size: 1.3d
@@ -110,7 +101,7 @@
 		{
 			id: "2B605CCE3E8774E7"
 			linked_quest: "257AB164D8AAF98E"
-			x: 5.0d
+			x: 2.5d
 			y: 5.5d
 			shape: "hexagon"
 			size: 1.3d
@@ -119,6 +110,15 @@
 		{
 			id: "10F30299CF635B4D"
 			linked_quest: "33376FC64D560177"
+			x: 5.0d
+			y: 5.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "1EAE38928743AABF"
+			linked_quest: "46A65EAE77F33757"
 			x: 7.5d
 			y: 5.5d
 			shape: "hexagon"

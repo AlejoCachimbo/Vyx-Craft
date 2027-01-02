@@ -1,0 +1,62 @@
+{
+  "experience_per_level": {
+    "type": "expression",
+    "data": {
+      "expression": "min(level ^ 1.55 * 18 + 60, 1200)"
+    }
+  },
+  "level_limit": 25,
+  "sources": [
+    {
+      "type": "puffish_skills:fish_item",
+      "data": {
+        "variables": {
+          "cnt": {
+            "operations": [
+              {
+                "type": "get_fished_item_stack"
+              },
+              {
+                "type": "get_count"
+              }
+            ]
+          }
+        },
+        "experience": "max(cnt * 12, 12)"
+      }
+    },
+    {
+      "type": "pufferfish_unofficial_additions:harvest_crops",
+      "data": {
+        "variables": {
+          "crops": {
+            "operations": [
+              {
+                "type": "dropped_crops"
+              }
+            ]
+          }
+        },
+        "experience": "min(max(crops * 3, 4), 16)"
+      }
+    },
+    {
+      "type": "puffish_skills:eat_food",
+      "data": {
+        "variables": {
+          "nut": {
+            "operations": [
+              {
+                "type": "get_eaten_item_stack"
+              },
+              {
+                "type": "get_nutrition"
+              }
+            ]
+          }
+        },
+        "experience": "min(nut * 1.5, 18)"
+      }
+    }
+  ]
+}

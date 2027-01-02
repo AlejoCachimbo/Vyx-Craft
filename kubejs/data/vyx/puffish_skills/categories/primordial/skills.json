@@ -1,0 +1,170 @@
+{
+  "root": {
+    "x": 0,
+    "y": 0,
+    "definition": "pri_root",
+    "root": true
+  },
+  "n1": {
+    "x": 0,
+    "y": -64,
+    "definition": "pri_mount",
+    "root": false
+  },
+  "n2": {
+    "x": 0,
+    "y": -128,
+    "definition": "pri_sprint",
+    "root": false
+  },
+  "n3l": {
+    "x": -64,
+    "y": -192,
+    "definition": "pri_mount",
+    "root": false
+  },
+  "n3r": {
+    "x": 64,
+    "y": -192,
+    "definition": "pri_jump",
+    "root": false
+  },
+  "n4l": {
+    "x": -96,
+    "y": -256,
+    "definition": "pri_sprint",
+    "root": false
+  },
+  "n4r": {
+    "x": 96,
+    "y": -256,
+    "definition": "pri_jump",
+    "root": false
+  },
+  "n5": {
+    "x": 0,
+    "y": -256,
+    "definition": "pri_mount",
+    "root": false
+  },
+  "n6": {
+    "x": 0,
+    "y": -320,
+    "definition": "pri_jump",
+    "root": false
+  },
+  "n_cap": {
+    "x": 0,
+    "y": -384,
+    "definition": "pri_cap_wilds",
+    "root": false
+  },
+  "sw1": {
+    "x": -64,
+    "y": 48,
+    "definition": "pri_tamed_dmg",
+    "root": false
+  },
+  "sw2": {
+    "x": -128,
+    "y": 96,
+    "definition": "pri_tamed_res",
+    "root": false
+  },
+  "sw3l": {
+    "x": -208,
+    "y": 96,
+    "definition": "pri_tamed_dmg",
+    "root": false
+  },
+  "sw3r": {
+    "x": -144,
+    "y": 176,
+    "definition": "pri_healing",
+    "root": false
+  },
+  "sw4l": {
+    "x": -272,
+    "y": 144,
+    "definition": "pri_tamed_res",
+    "root": false
+  },
+  "sw4r": {
+    "x": -208,
+    "y": 224,
+    "definition": "pri_tamed_dmg",
+    "root": false
+  },
+  "sw5": {
+    "x": -224,
+    "y": 160,
+    "definition": "pri_healing",
+    "root": false
+  },
+  "sw6": {
+    "x": -288,
+    "y": 208,
+    "definition": "pri_tamed_res",
+    "root": false
+  },
+  "sw_cap": {
+    "x": -352,
+    "y": 256,
+    "definition": "pri_cap_pack",
+    "root": false
+  },
+  "se1": {
+    "x": 64,
+    "y": 48,
+    "definition": "pri_trident",
+    "root": false
+  },
+  "se2": {
+    "x": 128,
+    "y": 96,
+    "definition": "pri_axe_speed",
+    "root": false
+  },
+  "se3l": {
+    "x": 144,
+    "y": 176,
+    "definition": "pri_trident",
+    "root": false
+  },
+  "se3r": {
+    "x": 208,
+    "y": 96,
+    "definition": "pri_consume",
+    "root": false
+  },
+  "se4l": {
+    "x": 208,
+    "y": 224,
+    "definition": "pri_axe_speed",
+    "root": false
+  },
+  "se4r": {
+    "x": 272,
+    "y": 144,
+    "definition": "pri_trident",
+    "root": false
+  },
+  "se5": {
+    "x": 224,
+    "y": 160,
+    "definition": "pri_consume",
+    "root": false
+  },
+  "se6": {
+    "x": 288,
+    "y": 208,
+    "definition": "pri_axe_speed",
+    "root": false
+  },
+  "se_cap": {
+    "x": 352,
+    "y": 256,
+    "definition": "pri_cap_tides",
+    "root": false
+  }
+}

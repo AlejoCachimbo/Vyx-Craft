@@ -1,0 +1,101 @@
+{
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "metal",
+      "advanced"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "item": "deep_aether:stratus_ingot"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FFC8B7E8",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "translate": "material.vyx.stratus"
+    },
+    "name_prefix": ""
+  },
+  "properties": {
+    "silentgear:main": {
+      "armor": 20,
+      "armor/boots": 3,
+      "armor/chestplate": 8,
+      "armor/helmet": 3,
+      "armor/leggings": 6,
+      "armor_durability": 37,
+      "magic_armor": 13,
+      "armor_toughness": 6,
+      "attack_damage": 4.75,
+      "attack_speed": 0.0,
+      "charging_value": 1.0,
+      "draw_speed": 0.0,
+      "durability": 1680,
+      "enchantment_value": 17,
+      "harvest_speed": 11.0,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "minecraft:incorrect_for_diamond_tool",
+        "level_hint": "3",
+        "name": "diamond"
+      },
+      "magic_damage": 5,
+      "projectile_accuracy": 1.15,
+      "projectile_speed": 1.0,
+      "ranged_damage": 2.38,
+      "rarity": 58,
+      "traits": [
+        {
+          "conditions": [
+            {
+              "type": "silentgear:material_ratio",
+              "ratio": 0.5
+            }
+          ],
+          "level": 1,
+          "trait": "silentgear:wind_blast"
+        },
+        {
+          "conditions": [
+            {
+              "type": "silentgear:material_ratio",
+              "ratio": 0.5
+            }
+          ],
+          "level": 3,
+          "trait": "silentgear:flutter"
+        }
+      ]
+    },
+    "silentgear:rod": {
+      "durability": {
+        "operation": "MULTIPLY_BASE",
+        "value": 0.12
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:wind_blast"
+        }
+      ]
+    },
+    "silentgear:coating": {
+      "armor_toughness": {
+        "operation": "ADD",
+        "value": 1
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:flutter"
+        }
+      ]
+    }
+  }
+}

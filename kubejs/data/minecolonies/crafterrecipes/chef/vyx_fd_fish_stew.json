@@ -1,0 +1,25 @@
+{
+  "type": "recipe",
+  "crafter": "chef_crafting",
+  "inputs": [
+    {
+      "id": "minecraft:cod"
+    },
+    {
+      "id": "farmersdelight:tomato"
+    },
+    {
+      "id": "farmersdelight:onion"
+    },
+    {
+      "id": "minecraft:bowl"
+    }
+  ],
+  "intermediate": "minecraft:air",
+  "min-building-level": 2,
+  "result": {
+    "id": "farmersdelight:fish_stew"
+  },
+  "show-tooltip": true,
+  "research-id": "minecolonies:effects/vyx_delight_kitchen_unlock"
+}

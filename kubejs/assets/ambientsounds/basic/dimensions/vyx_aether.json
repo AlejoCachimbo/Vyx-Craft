@@ -1,0 +1,54 @@
+{
+  "name": "vyx_aether",
+  "dimension-names": [
+    "aether:the_aether"
+  ],
+  "average-height": 60,
+  "biome-selector": {
+    "always": false
+  },
+  "regions": [
+    {
+      "name": "sky_isles",
+      "volume": 0.45,
+      "sound-collections": [
+        "wind"
+      ],
+      "sounds": [
+        {
+          "name": "wind-in-leaves",
+          "category": "wind",
+          "files": [
+            "ambientsounds:wind.wind-in-leaves"
+          ],
+          "air": {
+            "min": 0.5
+          },
+          "features": [
+            "tree"
+          ],
+          "volume": 0.35
+        },
+        {
+          "name": "sky-birds",
+          "category": "bird_day",
+          "files": [
+            "ambientsounds:animals.bird-ambience1",
+            "ambientsounds:animals.bird-ambience2",
+            "ambientsounds:animals.bird-ambience3",
+            "ambientsounds:animals.bird-ambience4"
+          ],
+          "sky": {
+            "min": 0.3
+          },
+          "length": {
+            "min": 1800,
+            "max": 3000
+          },
+          "transition": 400,
+          "volume": 0.35
+        }
+      ]
+    }
+  ]
+}

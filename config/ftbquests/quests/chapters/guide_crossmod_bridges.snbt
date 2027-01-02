@@ -1,18 +1,27 @@
 {
 	id: "6EA13A6F1BDD604B"
 	filename: "guide_crossmod_bridges"
-	group: "63F82C86E9599879"
+	group: "186030DF3A070411"
 	icon: { id: "tesseract:tesseract" }
 	autofocus_id: "11F7FAB49EE2F8D4"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 61
+	order_index: 55
 	quest_links: [
 		{
 			id: "620E4D19D2938B89"
 			linked_quest: "27A888C397DF9193"
 			x: -3.0d
 			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "283A5B812473F074"
+			linked_quest: "1CA83857E906D89F"
+			x: 0.0d
+			y: 13.0d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true

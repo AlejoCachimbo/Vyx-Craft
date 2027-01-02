@@ -6,7 +6,7 @@
 	autofocus_id: "2F81EA342E05A7E3"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 75
+	order_index: 33
 	quest_links: [
 		{
 			id: "5424F552BB0BD85B"
@@ -36,8 +36,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "4E9374102F7D7FEA"
-			linked_quest: "146D57AFA21E6F84"
+			id: "31EC0403932E2E09"
+			linked_quest: "508E3DBE14100F42"
 			x: 5.0d
 			y: 8.0d
 			shape: "hexagon"
@@ -45,8 +45,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "11423A014892CEFE"
-			linked_quest: "5737F2D6244ADF11"
+			id: "1F5FA86DBF2C87F0"
+			linked_quest: "5E4D5157D08A4145"
 			x: 7.5d
 			y: 8.0d
 			shape: "hexagon"
@@ -54,8 +54,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "3BDC69F272F1636A"
-			linked_quest: "7CCDA17B602B44DB"
+			id: "1FEF1EB377872F64"
+			linked_quest: "444D7F3CD9FD4A8D"
 			x: 10.0d
 			y: 8.0d
 			shape: "hexagon"
@@ -63,8 +63,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "5B1D5A9EFADF2548"
-			linked_quest: "5CA70C1102758B91"
+			id: "17503E1DBE325E0A"
+			linked_quest: "2F68071C00589754"
 			x: 12.5d
 			y: 8.0d
 			shape: "hexagon"
@@ -72,9 +72,18 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "2D3AA32655CA71B3"
-			linked_quest: "78AEFA5DE0E15791"
+			id: "2FE88671005D0782"
+			linked_quest: "59726AB9651CA4B9"
 			x: 15.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "5246543D3316115F"
+			linked_quest: "2805A735E6FC0A95"
+			x: 17.5d
 			y: 8.0d
 			shape: "hexagon"
 			size: 1.3d
@@ -83,8 +92,8 @@
 		{
 			id: "48755701F8B9D212"
 			linked_quest: "1504ECC47182EC53"
-			x: 17.5d
-			y: 8.0d
+			x: 0.0d
+			y: 10.5d
 			shape: "hexagon"
 			size: 1.3d
 			hide_dependency_lines: true
@@ -92,7 +101,16 @@
 		{
 			id: "61FFCE06D58F9E94"
 			linked_quest: "257AB164D8AAF98E"
-			x: 0.0d
+			x: 2.5d
+			y: 10.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "37EB268A960170CF"
+			linked_quest: "122F5CE56938AD98"
+			x: 5.0d
 			y: 10.5d
 			shape: "hexagon"
 			size: 1.3d

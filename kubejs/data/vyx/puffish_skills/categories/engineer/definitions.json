@@ -1,0 +1,320 @@
+{
+  "eng_root": {
+    "title": "Apprentice Machinist",
+    "description": "+3% Pickaxe Speed",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "vyx:emblem_engineer"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:pickaxe_speed",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "size": 1.2
+  },
+  "eng_pick_speed": {
+    "title": "Calibrated Pickaxe",
+    "description": "+4% Pickaxe Speed",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_pickaxe"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:pickaxe_speed",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "eng_shovel_speed": {
+    "title": "Trench Excavator",
+    "description": "+6% Shovel Speed",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_shovel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:shovel_speed",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "eng_break_speed": {
+    "title": "Kinetic Bore",
+    "description": "+3% Breaking Speed",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:mechanical_drill"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:breaking_speed",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "eng_fortune_minor": {
+    "title": "Ore Assay",
+    "description": "+0.25 Fortune",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:crushed_raw_iron"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:fortune",
+          "value": 0.25,
+          "operation": "addition"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    }
+  },
+  "eng_cap_excavation": {
+    "title": "Master Quarryman",
+    "description": "+0.5 Fortune & +8% Pickaxe Speed",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "mekanism:ingot_osmium"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:fortune",
+          "value": 0.5,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:pickaxe_speed",
+          "value": 0.08,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "size": 1.25
+  },
+  "eng_repair_cost": {
+    "title": "Precision Refit",
+    "description": "-4% Anvil Repair Cost",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:wrench"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:repair_cost",
+          "value": -0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "eng_xp_gain": {
+    "title": "Blueprint Telemetry",
+    "description": "+4% Experience Gain",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:experience_nugget"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:experience",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "eng_cap_artifice": {
+    "title": "Master Artificer",
+    "description": "-12% Anvil Repair Cost & +10% Experience",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:precision_mechanism"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:repair_cost",
+          "value": -0.12,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:experience",
+          "value": 0.1,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "size": 1.25
+  },
+  "eng_crossbow_vel": {
+    "title": "Pneumatic Bolt Rail",
+    "description": "+6% Crossbow Projectile Speed",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:crossbow"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:crossbow_projectile_speed",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "eng_fall_red": {
+    "title": "Shock Dampeners",
+    "description": "+5% Fall Damage Reduction",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "pneumaticcraft:air_canister"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:fall_reduction",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "eng_stamina": {
+    "title": "Pressurized Servos",
+    "description": "+4% Stamina",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:brass_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "eng_cap_ballistics": {
+    "title": "Siege Ballistics",
+    "description": "+15% Crossbow Velocity & +12% Fall Reduction",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "immersiveengineering:component_iron"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:crossbow_projectile_speed",
+          "value": 0.15,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:fall_reduction",
+          "value": 0.12,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "size": 1.25
+  }
+}

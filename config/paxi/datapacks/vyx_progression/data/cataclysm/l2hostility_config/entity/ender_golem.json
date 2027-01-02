@@ -2,7 +2,21 @@
   "list": [
     {
       "attackScale": 0.8,
-      "blacklist": [],
+      "blacklist": [
+        "l2hostility:arena",
+        "l2hostility:dementor",
+        "l2hostility:dispell",
+        "l2hostility:grenade",
+        "l2hostility:growth",
+        "l2hostility:invisible",
+        "l2hostility:ragnarok",
+        "l2hostility:reflect",
+        "l2hostility:regenerate",
+        "l2hostility:shulker",
+        "l2hostility:split",
+        "l2hostility:teleport",
+        "l2hostility:undying"
+      ],
       "difficulty": {
         "apply_chance": 1.0,
         "base": 25,
@@ -16,21 +30,21 @@
       "healthScale": 0.7,
       "items": [],
       "maxLevel": 0,
-      "maxTraitCount": -1,
+      "maxTraitCount": 3,
       "minSpawnLevel": 0,
       "presetTraitsOnly": false,
       "specialConditions": [],
       "traits": [
         {
           "cap": false,
-          "free": 0,
-          "min": 1,
-          "trait": "l2hostility:adaptive"
+          "free": 1,
+          "min": 2,
+          "trait": "l2hostility:tank"
         },
         {
           "cap": false,
-          "free": 0,
-          "min": 1,
+          "free": 1,
+          "min": 2,
           "trait": "l2hostility:weakness"
         }
       ]

@@ -1,0 +1,77 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "astralsorcery:marble_arch",
+      "required": false
+    },
+    {
+      "id": "astralsorcery:marble_bricks",
+      "required": false
+    },
+    {
+      "id": "astralsorcery:marble_chiseled",
+      "required": false
+    },
+    {
+      "id": "astralsorcery:marble_engraved",
+      "required": false
+    },
+    {
+      "id": "astralsorcery:marble_pillar",
+      "required": false
+    },
+    {
+      "id": "astralsorcery:marble_raw",
+      "required": false
+    },
+    {
+      "id": "astralsorcery:marble_runed",
+      "required": false
+    },
+    {
+      "id": "astralsorcery:marble_slab",
+      "required": false
+    },
+    {
+      "id": "astralsorcery:marble_stairs",
+      "required": false
+    },
+    {
+      "id": "astralsorcery:sooty_marble_arch",
+      "required": false
+    },
+    {
+      "id": "astralsorcery:sooty_marble_bricks",
+      "required": false
+    },
+    {
+      "id": "astralsorcery:sooty_marble_chiseled",
+      "required": false
+    },
+    {
+      "id": "astralsorcery:sooty_marble_engraved",
+      "required": false
+    },
+    {
+      "id": "astralsorcery:sooty_marble_pillar",
+      "required": false
+    },
+    {
+      "id": "astralsorcery:sooty_marble_raw",
+      "required": false
+    },
+    {
+      "id": "astralsorcery:sooty_marble_runed",
+      "required": false
+    },
+    {
+      "id": "astralsorcery:sooty_marble_slab",
+      "required": false
+    },
+    {
+      "id": "astralsorcery:sooty_marble_stairs",
+      "required": false
+    }
+  ]
+}

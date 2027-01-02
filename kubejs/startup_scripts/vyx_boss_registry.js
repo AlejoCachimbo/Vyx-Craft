@@ -143,7 +143,7 @@ global.VYX_BOSSES = {
   'goety:wither_necromancer': { tier: 3, mini: true, native: true },
 
   // ===== Tier 4: Abyssal =====
-  'minecraft:warden': { tier: 4, native: true },
+  'minecraft:warden': { tier: 4, native: false, color: 'BLUE' },
   'minecraft:ender_dragon': { tier: 4, native: true },
   'bosses_of_mass_destruction:obsidilith': { tier: 4, native: true },
   'cataclysm:the_harbinger': { tier: 4, native: true },

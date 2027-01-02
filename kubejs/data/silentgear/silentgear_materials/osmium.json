@@ -1,0 +1,97 @@
+{
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "metal",
+      "intermediate"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "c:ingots/osmium"
+    },
+    "part_substitutes": {
+      "silentgear:rod": {
+        "tag": "c:rods/osmium"
+      }
+    }
+  },
+  "display": {
+    "color": "#FF92A6B8",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "translate": "material.silentgear.osmium"
+    },
+    "name_prefix": ""
+  },
+  "properties": {
+    "silentgear:main": {
+      "armor": 17,
+      "armor/boots": 4,
+      "armor/chestplate": 6,
+      "armor/helmet": 2,
+      "armor/leggings": 5,
+      "armor_durability": 22,
+      "armor_toughness": 2,
+      "attack_damage": 3.0,
+      "attack_speed": -0.05,
+      "charging_value": 0.9,
+      "draw_speed": 0.0,
+      "durability": 540,
+      "enchantment_value": 12,
+      "harvest_speed": 7.5,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",
+        "level_hint": "2",
+        "name": "iron"
+      },
+      "knockback_resistance": 0.5,
+      "magic_armor": 5,
+      "magic_damage": 2,
+      "projectile_accuracy": 1.05,
+      "projectile_speed": 1.0,
+      "ranged_damage": 1.5,
+      "rarity": 35,
+      "traits": [
+        {
+          "conditions": [
+            {
+              "type": "silentgear:material_ratio",
+              "ratio": 0.5
+            }
+          ],
+          "level": 2,
+          "trait": "silentgear:malleable"
+        },
+        {
+          "conditions": [
+            {
+              "type": "silentgear:material_ratio",
+              "ratio": 0.5
+            }
+          ],
+          "level": 1,
+          "trait": "silentgear:heavy"
+        }
+      ]
+    },
+    "silentgear:rod": {
+      "durability": {
+        "operation": "MULTIPLY_BASE",
+        "value": 0.1
+      },
+      "repair_efficiency": {
+        "operation": "MULTIPLY_BASE",
+        "value": 0.1
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:malleable"
+        }
+      ]
+    }
+  }
+}

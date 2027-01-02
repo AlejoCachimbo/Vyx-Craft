@@ -74,6 +74,23 @@ var VyxEchoGoetyTotem = null
 var VyxEchoAirCap = null
 var VyxEchoVampire = null
 var VyxEchoDrinkCtx = null
+var VyxEchoLogicalSide = null
+var VyxEchoAstralMgr = null
+var VyxEchoAstralHelper = null
+var VyxEchoSkillsAPI = null
+var VyxEchoWerewolf = null
+var VyxEchoWerewolfForm = null
+var VyxEchoBacktankUtil = null
+var VyxEchoBacktankItem = null
+var VyxEchoBacktankAirComp = null
+var VyxEchoJavaInt = null
+var VyxEchoSubDivingSuit = null
+var VyxEchoArchFluidStack = null
+var VyxEchoGearHelper = null
+var VyxEchoGearData = null
+var VyxEchoBroomBrush = null
+var VyxEchoChalkItem = null
+var VyxEchoMinerSpirit = null
 try {
   VyxEchoGoetySouls = Java.loadClass('com.Polarice3.Goety.utils.SEHelper')
   VyxEchoGoetyTotem = Java.loadClass('com.Polarice3.Goety.utils.TotemFinder')
@@ -83,6 +100,40 @@ try {
   VyxEchoVampire = Java.loadClass('de.teamlapen.vampirism.entity.player.vampire.VampirePlayer')
   VyxEchoDrinkCtx = Java.loadClass('de.teamlapen.vampirism.entity.vampire.DrinkBloodContext')
 } catch (e) { vyxEchoErr('load_vampire', e) }
+try {
+  VyxEchoLogicalSide = Java.loadClass('net.neoforged.fml.LogicalSide')
+  VyxEchoAstralMgr = Java.loadClass('hellfirepvp.astralsorcery.common.research.ResearchManager')
+  VyxEchoAstralHelper = Java.loadClass('hellfirepvp.astralsorcery.common.research.ResearchHelper')
+} catch (e) { vyxEchoErr('load_astral', e) }
+try { VyxEchoSkillsAPI = Java.loadClass('net.puffish.skillsmod.api.SkillsAPI') } catch (e) { vyxEchoErr('load_puffish', e) }
+try {
+  VyxEchoWerewolf = Java.loadClass('de.teamlapen.werewolves.entities.player.werewolf.WerewolfPlayer')
+  VyxEchoWerewolfForm = Java.loadClass('de.teamlapen.werewolves.api.entities.werewolf.WerewolfForm')
+} catch (e) { vyxEchoErr('load_werewolves', e) }
+try {
+  VyxEchoBacktankUtil = Java.loadClass('com.simibubi.create.content.equipment.armor.BacktankUtil')
+  VyxEchoBacktankItem = Java.loadClass('com.simibubi.create.content.equipment.armor.BacktankItem')
+  VyxEchoBacktankAirComp = Java.loadClass('com.simibubi.create.AllDataComponents').BACKTANK_AIR
+  VyxEchoJavaInt = Java.loadClass('java.lang.Integer')
+} catch (e) { vyxEchoErr('load_create_backtank', e) }
+try { VyxEchoSubDivingSuit = Java.loadClass('com.maxenonyme.createsubmarine.submarine.item.DivingSuitItem') } catch (e) { vyxEchoErr('load_create_submarine', e) }
+try { VyxEchoArchFluidStack = Java.loadClass('dev.architectury.fluid.FluidStack') } catch (e) { vyxEchoErr('load_arch_fluid', e) }
+try {
+  VyxEchoGearHelper = Java.loadClass('net.silentchaos512.gear.util.GearHelper')
+  VyxEchoGearData = Java.loadClass('net.silentchaos512.gear.util.GearData')
+} catch (e) { vyxEchoErr('load_silentgear', e) }
+try { VyxEchoBroomBrush = Java.loadClass('net.joefoxe.hexerei.item.custom.BroomBrushItem') } catch (e) { vyxEchoErr('load_hexerei_brush', e) }
+try {
+  VyxEchoChalkItem = Java.loadClass('com.klikli_dev.occultism.common.item.tool.ChalkItem')
+  VyxEchoMinerSpirit = Java.loadClass('com.klikli_dev.occultism.common.item.spirit.MinerSpiritItem')
+} catch (e) { vyxEchoErr('load_occultism_tools', e) }
+
+var VYX_ECHO_HEXEREI_BRUSH_IDS = {
+  'hexerei:broom_brush': true,
+  'hexerei:herb_enhanced_broom_brush': true,
+  'hexerei:moon_dust_brush': true,
+  'hexerei:broom_thruster_brush': true,
+}
 
 var vyxEchoBossDamagers = new Map() // bossUuid -> { tick, players: Set<playerUuid> }
 var vyxEchoPaidBosses = new Map()   // bossUuid -> paidAtTick
@@ -163,12 +214,17 @@ function vyxEchoScanPlayerGear(player) {
     evilFluidStacks: [],
     feStacks: [],
     airStacks: [],
+    backtankStacks: [],
+    oxygenStacks: [],
+    silentGearStacks: [],
+    hexereiBrushStacks: [],
+    occultRepairStacks: [],
     malumPouch: null,
     relicStacks: [],
     hasApothGear: false,
   }
 
-  var inspect = function (stack, isEquipped) {
+  var inspect = function (stack, isEquipped, isHotbar) {
     if (!stack || stack.isEmpty()) return
     var id = String(stack.id)
     var colon = id.indexOf(':')
@@ -196,6 +252,42 @@ function vyxEchoScanPlayerGear(player) {
         if (stack.getCapability(VyxEchoAirCap)) gear.airStacks.push(stack)
       } catch (e) { vyxEchoErr('scan_air_cap', e) }
     }
+    if (VyxEchoBacktankAirComp && Number(stack.getCount()) === 1) {
+      try {
+        var isBt = (VyxEchoBacktankItem && stack.getItem() instanceof VyxEchoBacktankItem) ||
+          id === 'create_submarine:diving_chestplate' ||
+          Boolean(typeof stack.has === 'function' && stack.has(VyxEchoBacktankAirComp))
+        if (isBt) gear.backtankStacks.push(stack)
+      } catch (e) { vyxEchoErr('scan_backtank', e) }
+    }
+    if ((modId === 'ad_astra' || modId === 'stellaris') && Number(stack.getCount()) === 1) {
+      try {
+        var sItem = stack.getItem()
+        var isO2 = id.indexOf('space_suit') >= 0 || id.indexOf('jet_suit') >= 0 || id.indexOf('oxygen_tank') >= 0 ||
+          (sItem && typeof sItem.getFluidTank === 'function')
+        if (isO2) gear.oxygenStacks.push(stack)
+      } catch (e) { vyxEchoErr('scan_oxygen', e) }
+    }
+    if ((isEquipped || isHotbar) && VyxEchoGearHelper && gear.silentGearStacks.length < 12) {
+      try {
+        if (VyxEchoGearHelper.isGear(stack)) gear.silentGearStacks.push(stack)
+      } catch (e) { vyxEchoErr('scan_silentgear', e) }
+    }
+    if (modId === 'hexerei' && Number(stack.getCount()) === 1) {
+      try {
+        if (VYX_ECHO_HEXEREI_BRUSH_IDS[id] || (VyxEchoBroomBrush && stack.getItem() instanceof VyxEchoBroomBrush)) {
+          gear.hexereiBrushStacks.push(stack)
+        }
+      } catch (e) { vyxEchoErr('scan_hexerei_brush', e) }
+    }
+    if (modId === 'occultism' && Number(stack.getCount()) === 1) {
+      try {
+        var oItem = stack.getItem()
+        if ((VyxEchoChalkItem && oItem instanceof VyxEchoChalkItem) || (VyxEchoMinerSpirit && oItem instanceof VyxEchoMinerSpirit)) {
+          gear.occultRepairStacks.push(stack)
+        }
+      } catch (e) { vyxEchoErr('scan_occult_tools', e) }
+    }
     if (isEquipped && VyxEchoIRelic && gear.relicStacks.length < 4) {
       try {
         if (stack.getItem() instanceof VyxEchoIRelic) gear.relicStacks.push(stack)
@@ -222,15 +314,15 @@ function vyxEchoScanPlayerGear(player) {
   var inv = player.inventory
   if (inv) {
     for (var i = 0; i < 36; i++) {
-      inspect(inv.getItem(i), i === inv.selected)
+      inspect(inv.getItem(i), i === inv.selected, i < 9)
     }
   }
-  inspect(player.offHandItem, true)
+  inspect(player.offHandItem, true, true)
   try {
     var armor = player.armorSlots
     if (armor) {
       var ait = armor.iterator()
-      while (ait.hasNext()) inspect(ait.next(), true)
+      while (ait.hasNext()) inspect(ait.next(), true, false)
     }
   } catch (e) { vyxEchoErr('scan_armor', e) }
 
@@ -241,7 +333,7 @@ function vyxEchoScanPlayerGear(player) {
         var eq = opt.get().getAllEquipped()
         for (var j = 0; j < eq.size(); j++) {
           var ref = eq.get(j)
-          if (ref) inspect(ref.stack(), true)
+          if (ref) inspect(ref.stack(), true, false)
         }
       }
     } catch (e) { vyxEchoErr('scan_accessories', e) }
@@ -586,6 +678,306 @@ function vyxEchoGrantToPlayer(player, meta) {
     } catch (e) {
       // MineColonies permission check or empty colony list: non-fatal
       vyxEchoErr('minecolonies', e)
+    }
+  }
+
+  // 15. Astral Sorcery: Perk XP for attuned players, or Stardust for pre-attunement stargazers
+  if (!isFake && VyxEchoAstralMgr && VyxEchoAstralHelper && VyxEchoLogicalSide) {
+    try {
+      var aProg = VyxEchoAstralMgr.getProgress(player, VyxEchoLogicalSide.SERVER)
+      if (aProg && aProg.isValid()) {
+        if (aProg.isAttuned()) {
+          var perkXp = Math.max(25, Math.round(tier * 75 * scale))
+          if (VyxEchoAstralHelper.addPerkExp(player, perkXp)) {
+            parts.push('+' + perkXp + ' Astral Perk XP')
+          }
+        } else if (gear.mods['astralsorcery']) {
+          var dustCnt = Math.max(1, Math.round(tier * 0.5 * scale))
+          var dustStack = Item.of('astralsorcery:stardust', dustCnt)
+          if (!dustStack.isEmpty()) {
+            player.give(dustStack)
+            parts.push('Stardust x' + dustCnt)
+          }
+        }
+      }
+    } catch (e) {
+      vyxEchoErr('astralsorcery', e)
+    }
+  }
+
+  // 16. Pufferfish's Skills: Path Mastery XP via VYX_SKILLS_HOOKS (with direct SkillsAPI fallback)
+  if (!isFake) {
+    try {
+      var skillHookAmt = Math.max(15, Math.round(tier * 45 * scale))
+      var skillGranted = 0
+      if (global.VYX_SKILLS_HOOKS && typeof global.VYX_SKILLS_HOOKS.grant === 'function') {
+        skillGranted = Number(global.VYX_SKILLS_HOOKS.grant(player, 'warrior', skillHookAmt, 'boss_echo') || 0)
+      } else if (typeof global.vyxGrantSkillXp === 'function') {
+        skillGranted = Number(global.vyxGrantSkillXp(player, 'warrior', skillHookAmt, 'boss_echo') || 0)
+      }
+      if (skillGranted > 0) {
+        parts.push('+' + skillGranted + ' Path Skill XP')
+      } else if (VyxEchoSkillsAPI) {
+        var catList = VyxEchoSkillsAPI.streamUnlockedCategories(player).toList()
+        var expCats = []
+        for (var sc = 0; sc < catList.size(); sc++) {
+          var catObj = catList.get(sc)
+          if (!catObj) continue
+          var expOpt = catObj.getExperience()
+          if (expOpt && expOpt.isPresent()) expCats.push(expOpt.get())
+        }
+        if (expCats.length > 0) {
+          var totalSkillXp = Math.max(15, Math.round(tier * 30 * scale))
+          var perCatXp = Math.max(5, Math.floor(totalSkillXp / expCats.length))
+          var awardedTotal = 0
+          for (var ec = 0; ec < expCats.length; ec++) {
+            expCats[ec].addTotal(player, perCatXp)
+            awardedTotal += perCatXp
+          }
+          if (awardedTotal > 0) parts.push('+' + awardedTotal + ' Skill XP')
+        }
+      }
+    } catch (e) {
+      vyxEchoErr('puffish_skills', e)
+    }
+  }
+
+  // 17. Werewolves: pack progress, carnivore sustenance & shifted fury
+  if (!isFake && VyxEchoWerewolf) {
+    try {
+      var ww = VyxEchoWerewolf.get(player)
+      if (ww && Number(ww.getLevel()) > 0) {
+        var wwNotes = []
+        var lh = ww.getLevelHandler()
+        if (lh && Number(ww.getLevel()) < Number(ww.getMaxLevel()) && Number(lh.getNeededProgress()) > 0) {
+          var wwPts = Math.max(1, Math.round(tier * scale))
+          lh.increaseProgress(wwPts)
+          ww.syncLevelHandler()
+          wwNotes.push('+' + wwPts + ' Pack Progress')
+        }
+        player.getFoodData().eat(Math.min(10, Math.round(tier * 2 * scale)), 0.8)
+        if (VyxEchoWerewolfForm && ww.getForm() != VyxEchoWerewolfForm.NONE) {
+          player.potionEffects.add('minecraft:strength', 100 + tier * 40, 0, false, false)
+          wwNotes.push('Feral Fury')
+        }
+        parts.push(wwNotes.length > 0 ? ('Werewolf: ' + wwNotes.join(', ')) : 'Werewolf sated')
+      }
+    } catch (e) {
+      vyxEchoErr('werewolves', e)
+    }
+  }
+
+  // 18. Create Backtanks & Diving Suits: direct BACKTANK_AIR component top-off
+  if (VyxEchoBacktankUtil && VyxEchoBacktankAirComp && VyxEchoJavaInt) {
+    try {
+      var btStacks = []
+      var addUniqueBt = function (st) {
+        if (!st || st.isEmpty()) return
+        for (var u = 0; u < btStacks.length; u++) {
+          if (btStacks[u] === st) return
+        }
+        btStacks.push(st)
+      }
+      try {
+        var wornBt = VyxEchoBacktankUtil.getAllWithAir(player)
+        if (wornBt) {
+          for (var wb = 0; wb < wornBt.size(); wb++) addUniqueBt(wornBt.get(wb))
+        }
+      } catch (wbe) { vyxEchoErr('backtank_worn', wbe) }
+      if (VyxEchoSubDivingSuit) {
+        try {
+          var subBt = VyxEchoSubDivingSuit.carriedBacktanks(player)
+          if (subBt) {
+            for (var sb = 0; sb < subBt.size(); sb++) addUniqueBt(subBt.get(sb))
+          }
+        } catch (sbe) { vyxEchoErr('backtank_submarine', sbe) }
+      }
+      for (var gb = 0; gb < gear.backtankStacks.length; gb++) addUniqueBt(gear.backtankStacks[gb])
+
+      if (btStacks.length > 0) {
+        var btBudget = Math.max(90, Math.round(tier * 180 * scale))
+        var btAdded = 0
+        for (var bti = 0; bti < btStacks.length && btBudget > 0; bti++) {
+          var btStack = btStacks[bti]
+          var maxAir = Number(VyxEchoBacktankUtil.maxAir(btStack))
+          var curAir = Number(VyxEchoBacktankUtil.getAir(btStack))
+          if (maxAir > curAir) {
+            var addAir = Math.min(maxAir - curAir, btBudget)
+            if (addAir > 0) {
+              btStack.set(VyxEchoBacktankAirComp, VyxEchoJavaInt.valueOf(curAir + addAir))
+              btAdded += addAir
+              btBudget -= addAir
+            }
+          }
+        }
+        if (btAdded > 0) parts.push('+' + btAdded + 's Backtank Air')
+      }
+    } catch (e) {
+      vyxEchoErr('create_backtank', e)
+    }
+  }
+
+  // 19. Ad Astra & Stellaris Spacesuits / Oxygen Tanks
+  if (gear.oxygenStacks.length > 0) {
+    try {
+      var o2Budget = Math.max(250, Math.round(tier * 500 * scale))
+      var o2Added = 0
+      var aaO2Fluid = VyxEchoBuiltInReg.FLUID.get(VyxEchoRL.fromNamespaceAndPath('ad_astra', 'oxygen'))
+      var stO2Fluid = VyxEchoBuiltInReg.FLUID.get(VyxEchoRL.fromNamespaceAndPath('stellaris', 'oxygen'))
+      for (var oi = 0; oi < gear.oxygenStacks.length && o2Budget > 0; oi++) {
+        var oStack = gear.oxygenStacks[oi]
+        if (!oStack || oStack.isEmpty() || Number(oStack.getCount()) !== 1) continue
+        var oId = String(oStack.id)
+        var isStellaris = oId.indexOf('stellaris:') === 0
+        var targetFluid = isStellaris ? stO2Fluid : aaO2Fluid
+        if (!targetFluid) continue
+        var filledO2 = 0
+        if (VyxEchoFluidCap && VyxEchoFluidStack && VyxEchoFluidExec) {
+          try {
+            var oCap = oStack.getCapability(VyxEchoFluidCap)
+            if (oCap) {
+              filledO2 = Number(oCap.fill(new VyxEchoFluidStack(targetFluid, o2Budget), VyxEchoFluidExec))
+            }
+          } catch (oce) { vyxEchoErr('oxygen_cap', oce) }
+        }
+        if (filledO2 <= 0 && isStellaris && VyxEchoArchFluidStack) {
+          try {
+            var oItem = oStack.getItem()
+            if (oItem && typeof oItem.getFluidTank === 'function') {
+              var sTank = oItem.getFluidTank(oStack)
+              if (sTank) {
+                filledO2 = Number(sTank.fill(VyxEchoArchFluidStack.create(targetFluid, o2Budget), false))
+              }
+            }
+          } catch (ste) { vyxEchoErr('oxygen_stellaris_tank', ste) }
+        }
+        if (filledO2 > 0) {
+          o2Added += filledO2
+          o2Budget -= filledO2
+        }
+      }
+      if (o2Added > 0) parts.push('+' + o2Added + ' mB Oxygen')
+    } catch (e) {
+      vyxEchoErr('oxygen_refill', e)
+    }
+  }
+
+  // 20. Silent Gear: repair pulse on equipped/hotbar gear + tier-matched Starlight Charger catalyst dust
+  if (gear.silentGearStacks.length > 0 && VyxEchoGearHelper) {
+    try {
+      var sgRepaired = 0
+      var sgTotalDur = 0
+      for (var sgi = 0; sgi < gear.silentGearStacks.length && sgRepaired < 4; sgi++) {
+        var sgStack = gear.silentGearStacks[sgi]
+        if (!sgStack || sgStack.isEmpty() || !sgStack.isDamageableItem() || !sgStack.isDamaged()) continue
+        var maxD = Number(sgStack.getMaxDamage())
+        var curD = Number(sgStack.getDamageValue())
+        if (maxD <= 1 || curD <= 0) continue
+        var wasBroken = Boolean(VyxEchoGearHelper.isBroken(sgStack))
+        var rep = Math.min(curD, Math.max(15, Math.round(maxD * (0.08 + 0.04 * tier) * scale)))
+        if (rep > 0) {
+          sgStack.setDamageValue(curD - rep)
+          if (wasBroken && VyxEchoGearData) {
+            try { VyxEchoGearData.recalculateGearData(sgStack, player) } catch (rce) { vyxEchoErr('sg_recalc', rce) }
+          }
+          sgRepaired++
+          sgTotalDur += rep
+        }
+      }
+      var sgDustId = tier >= 4 ? 'silentgear:starmetal_dust' : (tier === 3 ? 'silentgear:azure_silver_dust' : 'silentgear:blaze_gold_dust')
+      var sgDustCnt = Math.max(1, Math.round(tier * 0.5 * scale))
+      var sgDust = Item.of(sgDustId, sgDustCnt)
+      if (!sgDust.isEmpty()) player.give(sgDust)
+      if (sgRepaired > 0) {
+        parts.push('Silent Gear repaired (' + sgRepaired + ', +' + sgTotalDur + ' dur) + Catalyst x' + sgDustCnt)
+      } else if (!sgDust.isEmpty()) {
+        parts.push('Silent Gear Catalyst x' + sgDustCnt)
+      }
+    } catch (e) {
+      vyxEchoErr('silentgear', e)
+    }
+  }
+
+  // 21. Hexerei & Hexalia: broom brush repair + thematic botanical reagents
+  if (gear.mods['hexerei'] || gear.mods['hexalia']) {
+    try {
+      var hxNotes = []
+      var brushRep = 0
+      for (var hbi = 0; hbi < gear.hexereiBrushStacks.length; hbi++) {
+        var bStack = gear.hexereiBrushStacks[hbi]
+        if (!bStack || bStack.isEmpty() || !bStack.isDamageableItem() || !bStack.isDamaged()) continue
+        var bMax = Number(bStack.getMaxDamage())
+        var bCur = Number(bStack.getDamageValue())
+        var bAdd = Math.min(bCur, Math.max(10, Math.round(bMax * (0.15 + 0.05 * tier) * scale)))
+        if (bAdd > 0) {
+          bStack.setDamageValue(bCur - bAdd)
+          brushRep++
+        }
+      }
+      if (brushRep > 0) hxNotes.push('Brush repaired')
+
+      var herbCnt = Math.max(1, Math.round(tier * 0.6 * scale))
+      if (gear.mods['hexerei']) {
+        var hxPool = tier >= 3
+          ? ['hexerei:moon_dust', 'hexerei:moon_dust', 'hexerei:dried_sage', 'hexerei:dried_belladonna_flowers', 'hexerei:dried_mugwort_leaves']
+          : ['hexerei:dried_sage', 'hexerei:dried_belladonna_flowers', 'hexerei:dried_mugwort_leaves', 'hexerei:moon_dust']
+        var hxPick = hxPool[Math.floor(Math.random() * hxPool.length)]
+        var hxStack = Item.of(hxPick, herbCnt)
+        if (!hxStack.isEmpty()) {
+          player.give(hxStack)
+          hxNotes.push('Hexerei herbs x' + herbCnt)
+        }
+      }
+      if (gear.mods['hexalia']) {
+        var hlPool = tier >= 3
+          ? ['hexalia:spirit_powder', 'hexalia:mutavis', 'hexalia:dream_paste']
+          : ['hexalia:salt', 'hexalia:spirit_powder', 'hexalia:dream_paste']
+        var hlPick = hlPool[Math.floor(Math.random() * hlPool.length)]
+        var hlStack = Item.of(hlPick, herbCnt)
+        if (!hlStack.isEmpty()) {
+          player.give(hlStack)
+          hxNotes.push('Hexalia reagents x' + herbCnt)
+        }
+      }
+      if (hxNotes.length > 0) parts.push(hxNotes.join(', '))
+    } catch (e) {
+      vyxEchoErr('hexerei_hexalia', e)
+    }
+  }
+
+  // 22. Occultism: repair carried Chalks & Miner Spirits (or grant spirit gem / Afrit essence fallback)
+  if (gear.mods['occultism']) {
+    try {
+      var occRepaired = 0
+      for (var oci = 0; oci < gear.occultRepairStacks.length && occRepaired < 4; oci++) {
+        var ocStack = gear.occultRepairStacks[oci]
+        if (!ocStack || ocStack.isEmpty() || !ocStack.isDamageableItem() || !ocStack.isDamaged()) continue
+        var ocMax = Number(ocStack.getMaxDamage())
+        var ocCur = Number(ocStack.getDamageValue())
+        var ocAdd = Math.min(ocCur, Math.max(8, Math.round(ocMax * (0.12 + 0.05 * tier) * scale)))
+        if (ocAdd > 0) {
+          ocStack.setDamageValue(ocCur - ocAdd)
+          occRepaired++
+        }
+      }
+      if (occRepaired > 0) {
+        parts.push('Occult tools mended (' + occRepaired + ')')
+      } else if (tier >= 4 && !meta.mini) {
+        var afritStack = Item.of('occultism:afrit_essence', 1)
+        if (!afritStack.isEmpty()) {
+          player.give(afritStack)
+          parts.push('Afrit Essence x1')
+        }
+      } else {
+        var gemCnt = Math.max(1, Math.min(2, Math.round(tier * 0.6 * scale)))
+        var occGem = Item.of('occultism:spirit_attuned_gem', gemCnt)
+        if (!occGem.isEmpty()) {
+          player.give(occGem)
+          parts.push('Spirit Gem x' + gemCnt)
+        }
+      }
+    } catch (e) {
+      vyxEchoErr('occultism', e)
     }
   }
 

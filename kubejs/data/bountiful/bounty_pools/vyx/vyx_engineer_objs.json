@@ -1,0 +1,94 @@
+{
+  "content": {
+    "andesite_alloy": {
+      "type": "item",
+      "content": "create:andesite_alloy",
+      "amount": {
+        "min": 6,
+        "max": 24
+      },
+      "unitWorth": 300
+    },
+    "brass_sheet": {
+      "type": "item",
+      "content": "create:brass_sheet",
+      "amount": {
+        "min": 4,
+        "max": 16
+      },
+      "unitWorth": 650
+    },
+    "cogwheel": {
+      "type": "item",
+      "content": "create:cogwheel",
+      "amount": {
+        "min": 4,
+        "max": 16
+      },
+      "unitWorth": 350
+    },
+    "ie_stick_steel": {
+      "type": "item",
+      "content": "immersiveengineering:stick_steel",
+      "amount": {
+        "min": 4,
+        "max": 16
+      },
+      "unitWorth": 550
+    },
+    "ie_wire_copper": {
+      "type": "item",
+      "content": "immersiveengineering:wire_copper",
+      "amount": {
+        "min": 6,
+        "max": 24
+      },
+      "unitWorth": 320
+    },
+    "pnc_plastic": {
+      "type": "item",
+      "content": "pneumaticcraft:plastic",
+      "amount": {
+        "min": 4,
+        "max": 16
+      },
+      "unitWorth": 500
+    },
+    "pnc_pressure_tube": {
+      "type": "item",
+      "content": "pneumaticcraft:pressure_tube",
+      "amount": {
+        "min": 4,
+        "max": 16
+      },
+      "unitWorth": 480
+    },
+    "ae2_certus": {
+      "type": "item",
+      "content": "ae2:certus_quartz_crystal",
+      "amount": {
+        "min": 4,
+        "max": 18
+      },
+      "unitWorth": 520
+    },
+    "mek_osmium": {
+      "type": "item",
+      "content": "mekanism:ingot_osmium",
+      "amount": {
+        "min": 4,
+        "max": 16
+      },
+      "unitWorth": 600
+    },
+    "mek_cable": {
+      "type": "item",
+      "content": "mekanism:basic_universal_cable",
+      "amount": {
+        "min": 4,
+        "max": 16
+      },
+      "unitWorth": 450
+    }
+  }
+}

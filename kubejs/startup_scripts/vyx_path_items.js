@@ -1,7 +1,7 @@
 // Vyx-Craft path emblems, Paragon emblems, and keystones.
 // Slugs match scripts/paths/registry.py.
 // Emblems: quest icons and attunable Slot 1 / Slot 2 buffs.
-// Paragon Emblems: ascended Slot 1 buffs unlocked after both Pure Apexes of a Main Path.
+// Paragon Emblems: ascended Slot 1 buffs unlocked after any 2 of the 6 Pure Path Masters of a Main Path.
 // Keystones: made by joining mods.
 
 StartupEvents.registry('item', event => {
@@ -75,6 +75,7 @@ StartupEvents.registry('item', event => {
       b.tooltip('§bAlways-On: ' + buff.bonusText)
       b.tooltip('§6Trait: ' + buff.traitText)
     }
+    b.tooltip('§7Unlocked by mastering any 2 of 6 Pure Path Masters')
     b.tooltip('§8Right-click to attune • Shift+Right-click to clear')
   })
 
@@ -93,6 +94,7 @@ StartupEvents.registry('item', event => {
       b.tooltip('§bAlways-On: ' + buff.bonusText)
       b.tooltip('§6Trait: ' + buff.traitText)
     }
+    b.tooltip('§7Unlocked by mastering any 2 of 6 Pure Path Masters')
     b.tooltip('§8Right-click to attune • Shift+Right-click to clear')
   })
 

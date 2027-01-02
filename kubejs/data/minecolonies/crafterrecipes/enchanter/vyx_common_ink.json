@@ -1,0 +1,24 @@
+{
+  "type": "recipe",
+  "crafter": "enchanter_custom",
+  "inputs": [
+    {
+      "id": "minecraft:glass_bottle"
+    },
+    {
+      "id": "minecraft:ink_sac",
+      "count": 2
+    },
+    {
+      "id": "irons_spellbooks:arcane_essence",
+      "count": 2
+    }
+  ],
+  "intermediate": "minecraft:air",
+  "min-building-level": 2,
+  "result": {
+    "id": "irons_spellbooks:common_ink"
+  },
+  "show-tooltip": true,
+  "research-id": "minecolonies:effects/vyx_source_scribes_unlock"
+}

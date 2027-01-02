@@ -1,0 +1,318 @@
+{
+  "occ_root": {
+    "title": "Covenant Acolyte",
+    "description": "+3% Healing Received",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "vyx:emblem_occultist"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "size": 1.2
+  },
+  "occ_lifesteal": {
+    "title": "Crimson Siphon",
+    "description": "+1% Life Steal",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "vampirism:vampire_fang"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:life_steal",
+          "value": 0.01,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "occ_healing": {
+    "title": "Vital Pact",
+    "description": "+4% Healing Received",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "evilcraft:condensed_blood"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "occ_nat_regen": {
+    "title": "Undying Ichor",
+    "description": "+5% Natural Regeneration",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "neovitae:tabula_rasa"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:natural_regeneration",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "occ_cap_sanguine": {
+    "title": "Sanguine Ascendant",
+    "description": "+3% Life Steal & +10% Healing",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "vampirism:vampire_blood_bottle"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:life_steal",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.1,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "size": 1.25
+  },
+  "occ_stealth": {
+    "title": "Veil of Dusk",
+    "description": "+5% Stealth",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "goety:ectoplasm"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stealth",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "occ_sprint": {
+    "title": "Nightstep",
+    "description": "+3% Sprinting Speed",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "hexerei:infused_fabric"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:sprinting_speed",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "occ_fall": {
+    "title": "Wraith Descent",
+    "description": "+5% Fall Reduction",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "malum:hex_ash"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:fall_reduction",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "occ_cap_shadow": {
+    "title": "Umbral Stalker",
+    "description": "+15% Stealth & +35% Night Vision Duration",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "malum:wicked_spirit"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stealth",
+          "value": 0.15,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "pufferfish_unofficial_additions:effect",
+        "data": {
+          "effect": "minecraft:night_vision",
+          "type": "modify",
+          "amplifier": 0,
+          "show_icon": true,
+          "duration_modification": "x1.35"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "size": 1.25
+  },
+  "occ_reflect": {
+    "title": "Spiteful Ward",
+    "description": "+3% Damage Reflection",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "evilcraft:dark_gem"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:damage_reflection",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "occ_mshred": {
+    "title": "Soul Rend",
+    "description": "+4% Magic Resistance Shred",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tombstone:grave_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_resistance_shred",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "occ_mres": {
+    "title": "Hex Proofing",
+    "description": "+4% Magic Resistance",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "goety:dark_fabric"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_resistance",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "occ_cap_hex": {
+    "title": "Covenant Retribution",
+    "description": "+10% Damage Reflection & +25% Regeneration Duration",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "malum:arcane_spirit"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:damage_reflection",
+          "value": 0.1,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "pufferfish_unofficial_additions:effect",
+        "data": {
+          "effect": "minecraft:regeneration",
+          "type": "modify",
+          "amplifier": 0,
+          "show_icon": true,
+          "duration_modification": "x1.25"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "size": 1.25
+  }
+}

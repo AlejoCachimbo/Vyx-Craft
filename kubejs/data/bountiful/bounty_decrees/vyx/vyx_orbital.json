@@ -1,0 +1,9 @@
+{
+  "objectives": [
+    "vyx_orbital_objs"
+  ],
+  "rewards": [
+    "vyx_orbital_rews",
+    "vyx_utility_rews"
+  ]
+}

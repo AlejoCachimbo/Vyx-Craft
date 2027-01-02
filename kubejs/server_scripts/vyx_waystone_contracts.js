@@ -11,10 +11,18 @@ var VyxContractEnemy = Java.loadClass('net.minecraft.world.entity.monster.Enemy'
 var VyxContractFakePlayer = null
 var VyxContractFTBTeams = null
 var VyxContractLHMiscs = null
+var VyxContractColonyMgr = null
+var VyxContractEntityTypeTags = null
+var VyxContractRegistries = null
+var VyxContractBlockPos = null
 
 try { VyxContractFakePlayer = Java.loadClass('net.neoforged.neoforge.common.util.FakePlayer') } catch (e) { console.error('[Vyx WaystoneContracts] FakePlayer unavailable: ' + e) }
 try { VyxContractFTBTeams = Java.loadClass('dev.ftb.mods.ftbteams.api.FTBTeamsAPI') } catch (e) { console.error('[Vyx WaystoneContracts] FTBTeamsAPI unavailable: ' + e) }
 try { VyxContractLHMiscs = Java.loadClass('dev.xkmc.l2hostility.init.registrate.LHMiscs') } catch (e) { console.error('[Vyx WaystoneContracts] L2Hostility unavailable: ' + e) }
+try { VyxContractColonyMgr = Java.loadClass('com.minecolonies.api.colony.IColonyManager') } catch (e) { /* optional */ }
+try { VyxContractEntityTypeTags = Java.loadClass('net.minecraft.tags.EntityTypeTags') } catch (e) { /* optional */ }
+try { VyxContractRegistries = Java.loadClass('net.minecraft.core.registries.Registries') } catch (e) { /* optional */ }
+try { VyxContractBlockPos = Java.loadClass('net.minecraft.core.BlockPos') } catch (e) { /* optional */ }
 
 var VYX_CONTRACT_WAYSTONE_TAG_RL = VyxContractRL.parse('waystones:waystones')
 var VYX_CONTRACT_ORE_TAG_RL = VyxContractRL.parse('c:ores')
@@ -90,9 +98,9 @@ var VYX_CONTRACT_DIM_NAMES = {
   'divinerpg:vethea': 'Vethea',
 }
 
-// Tier 1-5 utility reward kits: never contain #vyx:realm_t3/4/5, catalysts, or boss trophies.
-// Each completion pays the tier's base utility + 1 random path supply (Create, Ars Nouveau,
-// Malum, Goety, Iron's) + 1 bonus relics:relic_experience_bottle each if 2+ players contributed.
+// Tier 1-5 utility reward kits: never contain #vyx:realm_t1..5, #vyx:boss_t1..4, catalysts, or boss trophies.
+// Each completion pays the tier's base utility + 1 random path supply (13 mods represented per tier;
+// Tier 3-5 Co-op completions pay 2 distinct supplies!) + 1 bonus relics:relic_experience_bottle on co-op.
 var VYX_CONTRACT_REWARDS = {
   1: {
     base: [
@@ -106,6 +114,14 @@ var VYX_CONTRACT_REWARDS = {
       { id: 'malum:raw_soulstone', count: 3 },
       { id: 'goety:dark_fabric', count: 2 },
       { id: 'irons_spellbooks:common_ink', count: 2 },
+      { id: 'pneumaticcraft:ingot_iron_compressed', count: 3 },
+      { id: 'immersiveengineering:coal_coke', count: 4 },
+      { id: 'enderio:conductive_alloy_ingot', count: 3 },
+      { id: 'mekanism:ingot_osmium', count: 4 },
+      { id: 'astralsorcery:aquamarine', count: 3 },
+      { id: 'hexerei:dried_sage', count: 4 },
+      { id: 'occultism:spirit_attuned_gem', count: 2 },
+      { id: 'silentgear:crimson_iron_ingot', count: 3 },
     ],
   },
   2: {
@@ -120,6 +136,14 @@ var VYX_CONTRACT_REWARDS = {
       { id: 'malum:blazing_quartz', count: 3 },
       { id: 'goety:jade', count: 2 },
       { id: 'irons_spellbooks:uncommon_ink', count: 2 },
+      { id: 'pneumaticcraft:plastic', count: 4 },
+      { id: 'immersiveengineering:component_iron', count: 2 },
+      { id: 'enderio:energetic_alloy_ingot', count: 3 },
+      { id: 'mekanism:alloy_infused', count: 3 },
+      { id: 'astralsorcery:stardust', count: 3 },
+      { id: 'hexerei:infused_fabric', count: 3 },
+      { id: 'occultism:burnt_otherstone', count: 4 },
+      { id: 'silentgear:blaze_gold_ingot', count: 3 },
     ],
   },
   3: {
@@ -134,6 +158,14 @@ var VYX_CONTRACT_REWARDS = {
       { id: 'malum:alchemical_calx', count: 4 },
       { id: 'goety:magic_emerald', count: 2 },
       { id: 'irons_spellbooks:rare_ink', count: 2 },
+      { id: 'pneumaticcraft:printed_circuit_board', count: 1 },
+      { id: 'immersiveengineering:component_electronic', count: 2 },
+      { id: 'enderio:vibrant_alloy_ingot', count: 2 },
+      { id: 'mekanism:alloy_reinforced', count: 3 },
+      { id: 'astralsorcery:starmetal_ingot', count: 2 },
+      { id: 'hexerei:moon_dust', count: 3 },
+      { id: 'occultism:iesnium_ingot', count: 2 },
+      { id: 'silentgear:crimson_steel_ingot', count: 2 },
     ],
   },
   4: {
@@ -148,6 +180,14 @@ var VYX_CONTRACT_REWARDS = {
       { id: 'malum:cthonic_gold_fragment', count: 3 },
       { id: 'goety:soul_emerald', count: 2 },
       { id: 'irons_spellbooks:blank_rune', count: 2 },
+      { id: 'pneumaticcraft:advanced_pressure_tube', count: 4 },
+      { id: 'immersiveengineering:component_electronic_adv', count: 2 },
+      { id: 'enderio:end_steel_ingot', count: 2 },
+      { id: 'mekanism:alloy_atomic', count: 3 },
+      { id: 'astralsorcery:resonating_gem', count: 2 },
+      { id: 'hexerei:blood_sigil', count: 1 },
+      { id: 'occultism:afrit_essence', count: 1 },
+      { id: 'silentgear:azure_electrum_ingot', count: 2 },
     ],
   },
   5: {
@@ -162,8 +202,112 @@ var VYX_CONTRACT_REWARDS = {
       { id: 'malum:mnemonic_fragment', count: 3 },
       { id: 'goety:soul_ruby', count: 1 },
       { id: 'irons_spellbooks:mithril_scrap', count: 2 },
+      { id: 'pneumaticcraft:capacitor', count: 4 },
+      { id: 'immersiveengineering:plate_duroplast', count: 4 },
+      { id: 'enderio:octadic_capacitor', count: 1 },
+      { id: 'mekanism:elite_control_circuit', count: 2 },
+      { id: 'astralsorcery:celestial_crystal', count: 1 },
+      { id: 'hexerei:crystal_ball', count: 1 },
+      { id: 'occultism:marid_essence', count: 1 },
+      { id: 'silentgear:tyrian_steel_ingot', count: 1 },
     ],
   },
+}
+
+var VYX_CONTRACT_SOUL_DIMS = {
+  'minecraft:overworld': true,
+  'minecraft:the_nether': true,
+  'twilightforest:twilight_forest': true,
+  'undergarden:undergarden': true,
+  'deeperdarker:otherside': true,
+  'divinerpg:mortum': true,
+  'thaumaturge:outer_lands': true,
+}
+
+var VYX_CONTRACT_SOUL_MODS = {
+  vampirism: true,
+  werewolves: true,
+  goety: true,
+  evilcraft: true,
+  malum: true,
+  graveyard: true,
+  born_in_chaos_v1: true,
+  neovitae: true,
+  occultism: true,
+}
+
+var VYX_CONTRACT_MARINE_DIMS = {
+  'minecraft:overworld': true,
+  'undergarden:undergarden': true,
+  'eternal_starlight:starlight': true,
+}
+
+var VYX_CONTRACT_MARINE_PREDATORS = {
+  'minecraft:drowned': true,
+  'minecraft:guardian': true,
+  'minecraft:elder_guardian': true,
+  'cataclysm:coralssus': true,
+  'cataclysm:the_leviathan': true,
+  'iceandfire:sea_serpent': true,
+  'iceandfire:siren': true,
+  'undergarden:gwib': true,
+  'hybrid_aquatic:anglerfish': true,
+  'hybrid_aquatic:barracuda': true,
+  'hybrid_aquatic:bull_shark': true,
+  'hybrid_aquatic:frilled_shark': true,
+  'hybrid_aquatic:goblin_shark': true,
+  'hybrid_aquatic:great_white_shark': true,
+  'hybrid_aquatic:hammerhead_shark': true,
+  'hybrid_aquatic:hound_shark': true,
+  'hybrid_aquatic:karkinos': true,
+  'hybrid_aquatic:lantern_shark': true,
+  'hybrid_aquatic:moray_eel': true,
+  'hybrid_aquatic:needlefish': true,
+  'hybrid_aquatic:piranha': true,
+  'hybrid_aquatic:sand_tiger_shark': true,
+  'hybrid_aquatic:sixgill_shark': true,
+  'hybrid_aquatic:sleeper_shark': true,
+  'hybrid_aquatic:stingray': true,
+  'hybrid_aquatic:thresher_shark': true,
+}
+
+var VYX_CONTRACT_AERIAL_MOBS = {
+  'minecraft:phantom': true,
+  'minecraft:ghast': true,
+  'minecraft:blaze': true,
+  'minecraft:vex': true,
+  'minecraft:breeze': true,
+  'minecraft:ender_dragon': true,
+  'aether:zephyr': true,
+  'deep_aether:baby_zephyr': true,
+  'aether:valkyrie': true,
+  'aether:cockatrice': true,
+  'iceandfire:fire_dragon': true,
+  'iceandfire:ice_dragon': true,
+  'iceandfire:lightning_dragon': true,
+  'iceandfire:stymphalian_bird': true,
+  'iceandfire:amphithere': true,
+  'born_in_chaos_v1:bloody_gadfly': true,
+  'twilightforest:wraith': true,
+  'twilightforest:carminite_ghastguard': true,
+  'twilightforest:carminite_ghastling': true,
+  'twilightforest:ur_ghast': true,
+}
+
+var VYX_CONTRACT_AERIAL_MOUNT_MODS = {
+  immersive_aircraft: true,
+  man_of_many_planes: true,
+  hexerei: true,
+  iceandfire: true,
+  aether: true,
+}
+
+var VYX_CONTRACT_COLONY_FRIENDLY_TYPES = {
+  'minecolonies:citizen': true,
+  'minecolonies:visitor': true,
+  'minecolonies:mercenary': true,
+  'minecolonies:sittingentity': true,
+  'minecolonies:cavalry_horse': true,
 }
 
 var vyxContractReady = false
@@ -363,15 +507,108 @@ function vyxContractNoOresDim(dimId) {
   return false
 }
 
-function vyxContractEligibleObjectives(dimId) {
+function vyxContractIsOrbitDim(dimId) {
+  return String(dimId || '').indexOf('_orbit') >= 0
+}
+
+function vyxContractNearMarineContext(level, player) {
+  if (!level || !player) return false
+  try {
+    if (typeof player.isInWaterOrBubble === 'function' && player.isInWaterOrBubble()) return true
+    var inv = player.inventory
+    if (inv) {
+      for (var i = 0; i < 9; i++) {
+        var st = inv.getItem(i)
+        if (!st || st.isEmpty()) continue
+        var sid = String(st.id)
+        if (sid.indexOf('aquamirae:') === 0 || sid.indexOf('hybrid_aquatic:') === 0 ||
+            sid.indexOf('create_submarine:') === 0 || sid === 'minecraft:trident' || sid === 'minecraft:turtle_helmet') {
+          return true
+        }
+      }
+    }
+    if (VyxContractBlockPos && typeof level.getBiome === 'function') {
+      var px = Math.floor(Number(player.x))
+      var py = Math.floor(Number(player.y))
+      var pz = Math.floor(Number(player.z))
+      var offsets = [[0, 0], [48, 0], [-48, 0], [0, 48], [0, -48], [96, 0], [-96, 0], [0, 96], [0, -96]]
+      for (var o = 0; o < offsets.length; o++) {
+        var sx = px + offsets[o][0]
+        var sz = pz + offsets[o][1]
+        if (typeof level.hasChunk === 'function' && !level.hasChunk(sx >> 4, sz >> 4)) continue
+        var bHolder = level.getBiome(new VyxContractBlockPos(sx, py, sz))
+        if (bHolder && typeof bHolder.unwrapKey === 'function') {
+          var bOpt = bHolder.unwrapKey()
+          if (bOpt && bOpt.isPresent()) {
+            var bName = String(bOpt.get().location()).toLowerCase()
+            if (bName.indexOf('ocean') >= 0 || bName.indexOf('river') >= 0 || bName.indexOf('swamp') >= 0 ||
+                bName.indexOf('beach') >= 0 || bName.indexOf('abyss') >= 0 || bName.indexOf('sea') >= 0 ||
+                bName.indexOf('mangrove') >= 0 || bName.indexOf('lagoon') >= 0) {
+              return true
+            }
+          }
+        }
+      }
+    }
+  } catch (e) {
+    vyxContractErr('marineContext', e)
+  }
+  return false
+}
+
+function vyxContractNearColony(level, bx, by, bz, maxDist) {
+  if (!VyxContractColonyMgr || !VyxContractBlockPos || !level) return false
+  try {
+    var mgr = VyxContractColonyMgr.getInstance()
+    if (!mgr) return false
+    var bp = new VyxContractBlockPos(Math.floor(bx), Math.floor(by), Math.floor(bz))
+    var col = mgr.getClosestColony(level, bp)
+    if (!col) return false
+    if (typeof col.isCoordInColony === 'function' && col.isCoordInColony(level, bp)) return true
+    var center = typeof col.getCenter === 'function' ? col.getCenter() : null
+    if (!center) return false
+    var dx = Number(center.getX()) - bx
+    var dz = Number(center.getZ()) - bz
+    return (dx * dx + dz * dz) <= (maxDist * maxDist)
+  } catch (e) {
+    vyxContractErr('nearColony', e)
+    return false
+  }
+}
+
+function vyxContractIsAerialDim(dimId) {
+  var s = String(dimId || '')
+  if (vyxContractIsOrbitDim(s)) return false
+  if (s === 'aether:the_aether' || s === 'minecraft:the_end' || s === 'minecraft:the_nether' || s === 'minecraft:overworld') return true
+  if (s.indexOf('stellaris:') === 0 || s.indexOf('ad_astra:') === 0) return true
+  return false
+}
+
+function vyxContractEligibleObjectives(dimId, level, player, block) {
+  var s = String(dimId || '')
   var list = [{ type: 'hostiles', goal: 12 }]
   // Vethea keeps its own difficulty, so its mobs never get the traits that make an elite.
-  if (String(dimId) !== 'divinerpg:vethea') list.push({ type: 'elites', goal: 2 })
+  if (s !== 'divinerpg:vethea') list.push({ type: 'elites', goal: 2 })
   if (typeof global.VYX_RESONANCE !== 'undefined' && global.VYX_RESONANCE) {
     list.push({ type: 'resonance', goal: 4 })
   }
-  if (!vyxContractNoOresDim(dimId)) {
+  if (!vyxContractNoOresDim(s)) {
     list.push({ type: 'ores', goal: 20 })
+  }
+  if (VYX_CONTRACT_MARINE_DIMS[s] && vyxContractNearMarineContext(level, player)) {
+    list.push({ type: 'marine_hunt', goal: 8 })
+  }
+  if (block && vyxContractNearColony(level, Number(block.x), Number(block.y), Number(block.z), 192)) {
+    list.push({ type: 'colony_defense', goal: 6 })
+  }
+  if (VYX_CONTRACT_SOUL_DIMS[s]) {
+    list.push({ type: 'soul_blood_harvest', goal: 10 })
+  }
+  if (vyxContractIsAerialDim(s)) {
+    list.push({ type: 'aerial_patrol', goal: 8 })
+  }
+  if (!vyxContractIsOrbitDim(s)) {
+    list.push({ type: 'dungeon_clear', goal: 10 })
   }
   return list
 }
@@ -381,6 +618,11 @@ function vyxContractObjectiveDesc(type, goal) {
   if (type === 'hostiles') return 'Defeat ' + goal + ' hostile mobs'
   if (type === 'elites') return 'Defeat ' + goal + ' elite mobs'
   if (type === 'ores') return 'Mine ' + goal + ' natural ore blocks'
+  if (type === 'marine_hunt') return 'Defeat ' + goal + ' aquatic or abyssal threats'
+  if (type === 'colony_defense') return 'Slay ' + goal + ' raiders or colony threats'
+  if (type === 'soul_blood_harvest') return 'Reap ' + goal + ' undead, dark, or bloodbound foes'
+  if (type === 'aerial_patrol') return 'Down ' + goal + ' flying or high-altitude hostiles'
+  if (type === 'dungeon_clear') return 'Clear ' + goal + ' dungeon or structure defenders'
   return 'Complete objective (' + goal + ')'
 }
 
@@ -389,7 +631,44 @@ function vyxContractObjectiveShort(type) {
   if (type === 'hostiles') return 'Hostiles'
   if (type === 'elites') return 'Elites'
   if (type === 'ores') return 'Ores'
+  if (type === 'marine_hunt') return 'Marine Hunt'
+  if (type === 'colony_defense') return 'Colony Defense'
+  if (type === 'soul_blood_harvest') return 'Soul Harvest'
+  if (type === 'aerial_patrol') return 'Aerial Patrol'
+  if (type === 'dungeon_clear') return 'Dungeon Delve'
   return 'Contract'
+}
+
+function vyxContractNotifyWaypoints(server, teamKey) {
+  try {
+    var ws = global.VYX_WAYPOINT_SYNC
+    if (!ws) return
+    if (typeof ws.syncContractForTeam === 'function') {
+      ws.syncContractForTeam(server, teamKey)
+    } else if (typeof ws.broadcast === 'function') {
+      ws.broadcast(server, 'contracts', teamKey)
+    }
+  } catch (e) {
+    vyxContractErr('waypointSync', e)
+  }
+}
+
+function vyxContractGrantSkillsXp(player, objType, tier, isCoop) {
+  if (!player || vyxContractIsFake(player)) return
+  try {
+    var fallbackPath = 'primordial'
+    if (objType === 'resonance') fallbackPath = 'archmage'
+    else if (objType === 'soul_blood_harvest') fallbackPath = 'occultist'
+    else if (objType === 'elites' || objType === 'colony_defense' || objType === 'dungeon_clear') fallbackPath = 'warrior'
+    var xpAmt = 40 + Number(tier || 1) * 25 + (isCoop ? 15 : 0)
+    if (global.VYX_SKILLS_HOOKS && typeof global.VYX_SKILLS_HOOKS.grant === 'function') {
+      global.VYX_SKILLS_HOOKS.grant(player, fallbackPath, xpAmt, 'waystone_contract')
+    } else if (typeof global.vyxGrantSkillXp === 'function') {
+      global.vyxGrantSkillXp(player, fallbackPath, xpAmt, 'waystone_contract')
+    }
+  } catch (e) {
+    vyxContractErr('skillsHook', e)
+  }
 }
 
 function vyxContractIsWaystone(block) {
@@ -642,7 +921,7 @@ function vyxContractLoadState(server) {
 // =========================================================================
 // CONTRACT COMPLETION, TIMEOUT & PROGRESS
 // =========================================================================
-function vyxContractBuildRewardKit(tier, isCoop, supplyIndex) {
+function vyxContractBuildRewardKit(tier, isCoop, supplyIndex, supplyIndex2) {
   var cfg = VYX_CONTRACT_REWARDS[tier] || VYX_CONTRACT_REWARDS[1]
   var items = []
   var i
@@ -654,6 +933,14 @@ function vyxContractBuildRewardKit(tier, isCoop, supplyIndex) {
       ? (supplyIndex % cfg.supplies.length)
       : Math.floor(Math.random() * cfg.supplies.length)
     items.push({ id: cfg.supplies[idx].id, count: cfg.supplies[idx].count })
+    if (isCoop && tier >= 3 && cfg.supplies.length > 1) {
+      var idx2 = (typeof supplyIndex2 === 'number' && supplyIndex2 >= 0)
+        ? (supplyIndex2 % cfg.supplies.length)
+        : ((idx + 1 + Math.floor(Math.random() * (cfg.supplies.length - 1))) % cfg.supplies.length)
+      if (idx2 !== idx) {
+        items.push({ id: cfg.supplies[idx2].id, count: cfg.supplies[idx2].count })
+      }
+    }
   }
   if (isCoop) {
     var addedBottle = false
@@ -732,29 +1019,34 @@ function vyxContractComplete(server, contract, now) {
     contributors.push(contract.starterUuid)
   }
   var isCoop = contributors.length >= 2
-  var supplyIndex = Math.floor(Math.random() * 5)
+  var cfg = VYX_CONTRACT_REWARDS[contract.tier] || VYX_CONTRACT_REWARDS[1]
+  var supLen = (cfg.supplies && cfg.supplies.length > 0) ? cfg.supplies.length : 1
+  var supplyIndex = Math.floor(Math.random() * supLen)
+  var supplyIndex2 = supLen > 1 ? ((supplyIndex + 1 + Math.floor(Math.random() * (supLen - 1))) % supLen) : -1
   var desc = vyxContractObjectiveDesc(contract.type, contract.goal)
 
   vyxContractBroadcastTeam(
     server,
     contract.teamKey,
     Component.literal('[Waystone Contract] ').color(0x55FFFF)
-      .append(Component.literal('Complete! ' + desc + ' finished. ' + (isCoop ? 'Co-op bonus (+1 Relic XP bottle) awarded!' : 'Rewards delivered.')).color(0x55FF55))
+      .append(Component.literal('Complete! ' + desc + ' finished. ' + (isCoop ? 'Co-op bonus (+1 Relic XP bottle' + (contract.tier >= 3 ? ' & bonus path supply' : '') + ') awarded!' : 'Rewards delivered.')).color(0x55FF55))
   )
 
-  var rewardNote = 'Tier ' + contract.tier + ' contract reward delivered' + (isCoop ? ' (includes co-op bonus bottle).' : '.')
+  var rewardNote = 'Tier ' + contract.tier + ' contract reward delivered' + (isCoop ? ' (includes co-op bonus).' : '.')
   for (var i = 0; i < contributors.length; i++) {
     var uuidStr = contributors[i]
-    var kit = vyxContractBuildRewardKit(contract.tier, isCoop, supplyIndex)
+    var kit = vyxContractBuildRewardKit(contract.tier, isCoop, supplyIndex, supplyIndex2)
     var p = vyxContractFindOnlinePlayer(server, uuidStr)
     if (p && p.isAlive()) {
       vyxContractGiveItemsToPlayer(p, kit, rewardNote)
+      vyxContractGrantSkillsXp(p, contract.type, contract.tier, isCoop)
     } else {
       vyxContractQueuePending(server, uuidStr, kit, rewardNote)
     }
   }
 
   vyxContractSaveState(server)
+  vyxContractNotifyWaypoints(server, contract.teamKey)
 }
 
 function vyxContractExpire(server, contract, now) {
@@ -771,6 +1063,7 @@ function vyxContractExpire(server, contract, now) {
   )
 
   vyxContractSaveState(server)
+  vyxContractNotifyWaypoints(server, contract.teamKey)
 }
 
 function vyxContractAdvance(server, player, expectedType, extraContributor) {
@@ -805,6 +1098,7 @@ function vyxContractAdvance(server, player, expectedType, extraContributor) {
   var bar = 'Contract: ' + vyxContractObjectiveShort(contract.type) + ' ' + contract.progress + '/' + contract.goal + ' (' + remStr + ')'
   vyxContractBroadcastActionBar(server, teamKey, bar, 0x55FFFF)
   vyxContractSaveState(server)
+  vyxContractNotifyWaypoints(server, teamKey)
   return true
 }
 
@@ -880,6 +1174,158 @@ function vyxContractIsEliteMob(entity, tier) {
   return Number(entity.getMaxHealth()) >= threshold
 }
 
+function vyxContractSpawnTypeStr(entity) {
+  try {
+    if (typeof entity.getSpawnType === 'function') return String(entity.getSpawnType() || '')
+  } catch (e) { /* non-mob */ }
+  return ''
+}
+
+function vyxContractIsSpawnerBorn(entity) {
+  var st = vyxContractSpawnTypeStr(entity)
+  return st === 'SPAWNER' || st === 'TRIAL_SPAWNER'
+}
+
+function vyxContractMatchesMarineHunt(entity, killer) {
+  if (vyxContractIsExcludedMob(entity) || vyxContractIsSpawnerBorn(entity)) return false
+  var id = String(entity.type)
+  if (id.indexOf('aquamirae:') === 0) return true
+  if (VYX_CONTRACT_MARINE_PREDATORS[id]) return true
+  if (id.indexOf('cataclysm:deepling') === 0) return true
+  if (id.indexOf('eternal_starlight:tangled') === 0) return true
+  if (vyxContractIsHostileMob(entity)) {
+    try {
+      var entWet = typeof entity.isInWaterOrBubble === 'function' && entity.isInWaterOrBubble()
+      var killerWet = killer && typeof killer.isInWaterOrBubble === 'function' && killer.isInWaterOrBubble()
+      if (entWet || killerWet) return true
+    } catch (e) { vyxContractErr('marineWetCheck', e) }
+  }
+  return false
+}
+
+function vyxContractMatchesColonyDefense(entity) {
+  if (vyxContractIsExcludedMob(entity) || vyxContractIsSpawnerBorn(entity)) return false
+  var st = vyxContractSpawnTypeStr(entity)
+  if (st === 'MOB_SUMMONED') return false
+  var id = String(entity.type)
+  if (VYX_CONTRACT_COLONY_FRIENDLY_TYPES[id]) return false
+  if (id.indexOf('minecolonies:') === 0) {
+    if (id.indexOf('pirate') >= 0 || id.indexOf('barbarian') >= 0 || id.indexOf('amazon') >= 0 ||
+        id.indexOf('mummy') >= 0 || id.indexOf('norsemen') >= 0 || id.indexOf('pharao') >= 0 ||
+        id.indexOf('shieldmaiden') >= 0) {
+      return true
+    }
+    return false
+  }
+  if (!vyxContractIsHostileMob(entity)) return false
+  try {
+    if (VyxContractEntityTypeTags && VyxContractEntityTypeTags.RAIDERS && entity.getType().is(VyxContractEntityTypeTags.RAIDERS)) {
+      return true
+    }
+  } catch (re) { vyxContractErr('raiderTagCheck', re) }
+  return vyxContractNearColony(entity.level, Number(entity.x), Number(entity.y), Number(entity.z), 128)
+}
+
+function vyxContractMatchesSoulBloodHarvest(entity, killer) {
+  if (vyxContractIsExcludedMob(entity) || vyxContractIsSpawnerBorn(entity)) return false
+  var st = vyxContractSpawnTypeStr(entity)
+  if (st === 'BREEDING' || st === 'MOB_SUMMONED') return false
+  var id = String(entity.type)
+  if (id.indexOf('neovitae:necromancy_summon') === 0) return false
+  if (!vyxContractIsHostileMob(entity)) return false
+
+  try {
+    if (VyxContractEntityTypeTags && VyxContractEntityTypeTags.UNDEAD && entity.getType().is(VyxContractEntityTypeTags.UNDEAD)) return true
+    if (typeof entity.isInvertedHealAndHarm === 'function' && entity.isInvertedHealAndHarm()) return true
+  } catch (ue) { vyxContractErr('undeadCheck', ue) }
+
+  var colon = id.indexOf(':')
+  var modId = colon > 0 ? id.substring(0, colon) : 'minecraft'
+  if (VYX_CONTRACT_SOUL_MODS[modId]) return true
+
+  try {
+    var main = killer ? killer.mainHandItem : null
+    if (main && !main.isEmpty()) {
+      var wid = String(main.id)
+      if ((wid.indexOf('malum:') === 0 && wid.indexOf('scythe') >= 0) ||
+          (wid.indexOf('neovitae:') === 0 && (wid.indexOf('dagger') >= 0 || wid.indexOf('sentient_') >= 0)) ||
+          wid.indexOf('vampirism:') === 0 || wid.indexOf('evilcraft:') === 0) {
+        return true
+      }
+    }
+  } catch (we) { vyxContractErr('soulWeaponCheck', we) }
+  return false
+}
+
+function vyxContractMatchesAerialPatrol(entity, killer) {
+  if (vyxContractIsExcludedMob(entity) || vyxContractIsSpawnerBorn(entity)) return false
+  if (!vyxContractIsHostileMob(entity)) return false
+  var id = String(entity.type)
+  if (VYX_CONTRACT_AERIAL_MOBS[id]) return true
+  try {
+    if (!entity.onGround() && Number(entity.y) >= 100) return true
+    if (killer) {
+      if (typeof killer.isFallFlying === 'function' && killer.isFallFlying()) return true
+      var veh = typeof killer.getVehicle === 'function' ? killer.getVehicle() : null
+      if (veh) {
+        var vid = String(veh.type)
+        var vColon = vid.indexOf(':')
+        var vMod = vColon > 0 ? vid.substring(0, vColon) : ''
+        if (VYX_CONTRACT_AERIAL_MOUNT_MODS[vMod]) return true
+      }
+    }
+  } catch (ae) { vyxContractErr('aerialCheck', ae) }
+  return false
+}
+
+function vyxContractIsInDungeonStructure(level, entity) {
+  if (!level || !entity) return false
+  try {
+    if (entity.persistentData && entity.persistentData.getBoolean('vyx_dungeon_scaled')) return true
+    if (typeof level.structureManager !== 'function') return false
+    var sm = level.structureManager()
+    if (!sm) return false
+    var structs = sm.getAllStructuresAt(entity.blockPosition())
+    if (!structs || Number(structs.size()) === 0) return false
+    var structReg = null
+    if (VyxContractRegistries && typeof level.registryAccess === 'function') {
+      try { structReg = level.registryAccess().registryOrThrow(VyxContractRegistries.STRUCTURE) } catch (re) { /* fallback */ }
+    }
+    var it = structs.keySet().iterator()
+    while (it.hasNext()) {
+      var stObj = it.next()
+      var keyStr = structReg ? String(structReg.getKey(stObj) || '') : ''
+      if (keyStr.indexOf('minecraft:village') === 0 || keyStr.indexOf('towns_and_towers:') === 0) continue
+      return true
+    }
+  } catch (e) {
+    vyxContractErr('dungeonStructCheck', e)
+  }
+  return false
+}
+
+function vyxContractMatchesDungeonClear(server, entity, contract) {
+  if (vyxContractIsExcludedMob(entity)) return false
+  if (!vyxContractIsHostileMob(entity)) return false
+  if (!vyxContractIsInDungeonStructure(entity.level, entity)) return false
+
+  // Block spawner grinders inside FTB claims / colonies / near beds
+  if (vyxContractIsSpawnerBorn(entity)) {
+    if (typeof vyxIsProtectedPosition === 'function' &&
+        vyxIsProtectedPosition(server, entity.level, Number(entity.x), Number(entity.y), Number(entity.z))) {
+      return false
+    }
+  }
+
+  // Per-chunk cap of 4 kills per contract so a single-room grinder cannot complete the delve
+  if (!contract.chunkCounts) contract.chunkCounts = {}
+  var ck = (Math.floor(Number(entity.x)) >> 4) + ',' + (Math.floor(Number(entity.z)) >> 4)
+  var curCnt = Number(contract.chunkCounts[ck] || 0)
+  if (curCnt >= 4) return false
+  contract.chunkCounts[ck] = curCnt + 1
+  return true
+}
+
 // =========================================================================
 // STARTING A CONTRACT (SNEAK + RIGHT-CLICK WAYSTONE WITH WARP DUST)
 // =========================================================================
@@ -949,7 +1395,7 @@ function vyxContractHandleRightClick(event) {
 
   var dimId = String(level.dimension)
   var tier = vyxContractDimTier(dimId)
-  var choices = vyxContractEligibleObjectives(dimId)
+  var choices = vyxContractEligibleObjectives(dimId, level, player, block)
   var pick = choices[Math.floor(Math.random() * choices.length)]
 
   var contract = {
@@ -963,11 +1409,16 @@ function vyxContractHandleRightClick(event) {
     progress: 0,
     startedAt: now,
     expiresAt: now + VYX_CONTRACT_DURATION_TICKS,
+    anchorX: Math.floor(Number(block.x)),
+    anchorY: Math.floor(Number(block.y)),
+    anchorZ: Math.floor(Number(block.z)),
+    chunkCounts: {},
     contributors: {},
   }
 
   vyxContractActiveByTeam.set(teamKey, contract)
   vyxContractSaveState(server)
+  vyxContractNotifyWaypoints(server, teamKey)
 
   var bx = Number(block.x) + 0.5
   var by = Number(block.y) + 1.0
@@ -1030,7 +1481,13 @@ EntityEvents.death(function (event) {
     var teamKey = vyxContractGetTeamKey(killer)
     var contract = vyxContractActiveByTeam.get(teamKey)
     if (!contract) return
-    if (contract.type !== 'hostiles' && contract.type !== 'elites') return
+    var cType = contract.type
+    if (cType !== 'hostiles' && cType !== 'elites' && cType !== 'marine_hunt' &&
+        cType !== 'colony_defense' && cType !== 'soul_blood_harvest' &&
+        cType !== 'aerial_patrol' && cType !== 'dungeon_clear') return
+
+    // Dimension check before mutating chunkCounts or recentDeaths
+    if (String(entity.level.dimension) !== contract.dim) return
 
     // Deduplicate by entity UUID in case death fires more than once.
     var mobUuid = String(entity.uuid)
@@ -1041,13 +1498,33 @@ EntityEvents.death(function (event) {
     }
     vyxContractRecentDeaths.set(mobUuid, vyxContractNow(server))
 
-    if (contract.type === 'hostiles') {
+    if (cType === 'hostiles') {
       if (vyxContractIsHostileMob(entity)) {
         vyxContractAdvance(server, killer, 'hostiles', null)
       }
-    } else if (contract.type === 'elites') {
+    } else if (cType === 'elites') {
       if (vyxContractIsEliteMob(entity, contract.tier)) {
         vyxContractAdvance(server, killer, 'elites', null)
+      }
+    } else if (cType === 'marine_hunt') {
+      if (vyxContractMatchesMarineHunt(entity, killer)) {
+        vyxContractAdvance(server, killer, 'marine_hunt', null)
+      }
+    } else if (cType === 'colony_defense') {
+      if (vyxContractMatchesColonyDefense(entity)) {
+        vyxContractAdvance(server, killer, 'colony_defense', null)
+      }
+    } else if (cType === 'soul_blood_harvest') {
+      if (vyxContractMatchesSoulBloodHarvest(entity, killer)) {
+        vyxContractAdvance(server, killer, 'soul_blood_harvest', null)
+      }
+    } else if (cType === 'aerial_patrol') {
+      if (vyxContractMatchesAerialPatrol(entity, killer)) {
+        vyxContractAdvance(server, killer, 'aerial_patrol', null)
+      }
+    } else if (cType === 'dungeon_clear') {
+      if (vyxContractMatchesDungeonClear(server, entity, contract)) {
+        vyxContractAdvance(server, killer, 'dungeon_clear', null)
       }
     }
   } catch (e) {

@@ -1,0 +1,21 @@
+{
+  "type": "recipe",
+  "crafter": "alchemist_crafting",
+  "inputs": [
+    {
+      "id": "minecraft:charcoal",
+      "count": 2
+    },
+    {
+      "id": "malum:raw_soulstone"
+    }
+  ],
+  "intermediate": "minecraft:air",
+  "min-building-level": 3,
+  "result": {
+    "id": "malum:hex_ash",
+    "count": 4
+  },
+  "show-tooltip": true,
+  "research-id": "minecolonies:effects/vyx_occult_brews_unlock"
+}

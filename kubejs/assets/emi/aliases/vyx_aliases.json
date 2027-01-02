@@ -1,0 +1,211 @@
+{
+  "aliases": [
+    {
+      "stacks": [
+        "item:vyx:keystone_starbound",
+        "item:vyx:keystone_celestial",
+        "item:vyx:keystone_sanguine",
+        "item:vyx:keystone_necrotic",
+        "item:vyx:keystone_coven",
+        "item:vyx:keystone_thaumic",
+        "item:vyx:keystone_skyforged",
+        "item:vyx:keystone_pressure",
+        "item:vyx:keystone_ballistic",
+        "item:vyx:keystone_divine",
+        "item:vyx:keystone_spellsteel",
+        "item:vyx:keystone_beast"
+      ],
+      "text": [
+        "alias.vyx.keystone",
+        "alias.vyx.boss_route",
+        "alias.vyx.cross_mod"
+      ]
+    },
+    {
+      "stacks": [
+        "item:vyx:tier_1_catalyst",
+        "item:vyx:tier_2_catalyst",
+        "item:vyx:tier_3_catalyst",
+        "item:vyx:tier_4_catalyst",
+        "item:vyx:tier_5_catalyst"
+      ],
+      "text": [
+        "alias.vyx.catalyst",
+        "alias.vyx.dimension_gate"
+      ]
+    },
+    {
+      "stacks": "item:vyx:twilight_key",
+      "text": [
+        "alias.vyx.twilight_portal",
+        "alias.vyx.dimension_gate"
+      ]
+    },
+    {
+      "stacks": [
+        "item:vyx:emblem_engineer",
+        "item:vyx:emblem_archmage",
+        "item:vyx:emblem_occultist",
+        "item:vyx:emblem_warrior",
+        "item:vyx:emblem_primordial",
+        "item:vyx:paragon_engineer",
+        "item:vyx:paragon_archmage",
+        "item:vyx:paragon_occultist",
+        "item:vyx:paragon_warrior",
+        "item:vyx:paragon_primordial"
+      ],
+      "text": [
+        "alias.vyx.slot_1",
+        "alias.vyx.harmony",
+        "alias.vyx.paragon",
+        "alias.vyx.attune",
+        "alias.vyx.buff"
+      ]
+    },
+    {
+      "stacks": [
+        "item:vyx:emblem_contraption",
+        "item:vyx:emblem_railbaron",
+        "item:vyx:emblem_skycaptain",
+        "item:vyx:emblem_industrialist",
+        "item:vyx:emblem_atomic",
+        "item:vyx:emblem_network",
+        "item:vyx:emblem_battlemage",
+        "item:vyx:emblem_sourceweaver",
+        "item:vyx:emblem_thaumic",
+        "item:vyx:emblem_stargazer",
+        "item:vyx:emblem_enchanter",
+        "item:vyx:emblem_riftarcanist",
+        "item:vyx:emblem_vampire",
+        "item:vyx:emblem_necromancer",
+        "item:vyx:emblem_bloodmage",
+        "item:vyx:emblem_reaper",
+        "item:vyx:emblem_demonologist",
+        "item:vyx:emblem_witch",
+        "item:vyx:emblem_bladeforged",
+        "item:vyx:emblem_ranger",
+        "item:vyx:emblem_artillerist",
+        "item:vyx:emblem_relichunter",
+        "item:vyx:emblem_slayer",
+        "item:vyx:emblem_divine",
+        "item:vyx:emblem_werewolf",
+        "item:vyx:emblem_dragonlord",
+        "item:vyx:emblem_mariner",
+        "item:vyx:emblem_beasttamer",
+        "item:vyx:emblem_realmwalker",
+        "item:vyx:emblem_druid"
+      ],
+      "text": [
+        "alias.vyx.slot_2",
+        "alias.vyx.harmony",
+        "alias.vyx.attune",
+        "alias.vyx.buff"
+      ]
+    },
+    {
+      "stacks": [
+        "item:vyx:sigil_briar_king",
+        "item:vyx:sigil_tempest_wyrm",
+        "item:vyx:sigil_cinderlord",
+        "item:vyx:sigil_drowned_regent",
+        "item:vyx:sigil_rotking",
+        "item:vyx:sigil_fallen_constellation",
+        "item:vyx:sigil_sanguine_sovereign",
+        "item:vyx:sigil_outer_warden",
+        "item:vyx:sigil_hollow_choir",
+        "item:vyx:sigil_void_herald",
+        "item:vyx:sigil_mars_broodmother",
+        "item:vyx:sigil_venus_matriarch",
+        "item:vyx:sigil_mercury_courier",
+        "item:vyx:sigil_jupiter_storm",
+        "item:vyx:sigil_convergence",
+        "item:vyx:remembrance_briar_king",
+        "item:vyx:remembrance_tempest_wyrm",
+        "item:vyx:remembrance_cinderlord",
+        "item:vyx:remembrance_drowned_regent",
+        "item:vyx:remembrance_rotking",
+        "item:vyx:remembrance_fallen_constellation",
+        "item:vyx:remembrance_sanguine_sovereign",
+        "item:vyx:remembrance_outer_warden",
+        "item:vyx:remembrance_hollow_choir",
+        "item:vyx:remembrance_void_herald",
+        "item:vyx:remembrance_mars_broodmother",
+        "item:vyx:remembrance_venus_matriarch",
+        "item:vyx:remembrance_mercury_courier",
+        "item:vyx:remembrance_jupiter_storm",
+        "item:vyx:remembrance_convergence",
+        "item:vyx:seal_of_realms",
+        "item:vyx:seal_of_cosmos"
+      ],
+      "text": [
+        "alias.vyx.ascendant",
+        "alias.vyx.summon",
+        "alias.vyx.remembrance",
+        "alias.vyx.convergence"
+      ]
+    },
+    {
+      "stacks": [
+        "item:minecraft:campfire",
+        "item:minecraft:soul_campfire",
+        "item:farmersdelight:stove"
+      ],
+      "text": [
+        "alias.vyx.campfire_feast",
+        "alias.vyx.raid_meal"
+      ]
+    },
+    {
+      "stacks": [
+        "item:waystones:warp_dust",
+        "#item:waystones:waystones"
+      ],
+      "text": [
+        "alias.vyx.waystone_contract"
+      ]
+    },
+    {
+      "stacks": [
+        "item:vyx:tier_1_catalyst",
+        "item:ars_nouveau:novice_spell_book",
+        "item:ars_nouveau:apprentice_spell_book",
+        "item:ars_nouveau:archmage_spell_book",
+        "item:irons_spellbooks:iron_spell_book",
+        "item:irons_spellbooks:diamond_spell_book",
+        "item:irons_spellbooks:netherite_spell_book"
+      ],
+      "text": [
+        "alias.vyx.resonance",
+        "alias.vyx.thermal_shock",
+        "alias.vyx.superconduct",
+        "alias.vyx.wildfire",
+        "alias.vyx.shatter",
+        "alias.vyx.overload",
+        "alias.vyx.overcharge",
+        "alias.vyx.combo"
+      ]
+    },
+    {
+      "stacks": [
+        "item:evilcraft:bucket_blood",
+        "item:evilcraft:condensed_blood",
+        "item:neovitae:essentia_vitae_bucket",
+        "item:irons_spellbooks:blood_vial"
+      ],
+      "text": [
+        "alias.vyx.blood_ring"
+      ]
+    },
+    {
+      "stacks": [
+        "item:hostilenetworks:prediction_matrix",
+        "item:hostilenetworks:blank_data_model",
+        "item:sanguine_networks:virtual_sacrificer",
+        "item:sanguine_networks:suffering_incorporated"
+      ],
+      "text": [
+        "alias.vyx.sanguine_hnn"
+      ]
+    }
+  ]
+}

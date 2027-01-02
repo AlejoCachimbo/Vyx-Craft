@@ -1,0 +1,42 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hybrid_aquatic"
+    }
+  ],
+  "entity": "hybrid_aquatic:nautilus",
+  "variants": [
+    "hybrid_aquatic:vampire_squid",
+    "hybrid_aquatic:octopus",
+    "hybrid_aquatic:crown_jellyfish"
+  ],
+  "name_color": "#6A4C93",
+  "display": {
+    "scale": 0.9,
+    "y_offset": 0.15
+  },
+  "sim_cost": 512,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "vyx.hnn.trivia.hybrid_aquatic_abyssal_cephalopod",
+  "fabricator_drops": [
+    {
+      "id": "hybrid_aquatic:raw_tentacle",
+      "count": 12
+    },
+    {
+      "id": "hybrid_aquatic:glowslime",
+      "count": 8
+    },
+    {
+      "id": "minecraft:nautilus_shell",
+      "count": 4
+    }
+  ]
+}

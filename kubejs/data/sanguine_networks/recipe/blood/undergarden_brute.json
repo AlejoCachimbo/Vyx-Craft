@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "undergarden"
+    }
+  ],
+  "type": "sanguine_networks:blood",
+  "blood": [
+    0,
+    225,
+    450,
+    750,
+    1300
+  ],
+  "energy": 1600,
+  "entity": "undergarden:brute"
+}

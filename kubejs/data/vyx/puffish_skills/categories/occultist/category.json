@@ -1,0 +1,13 @@
+{
+  "unlocked_by_default": true,
+  "title": "Path of the Occultist",
+  "description": "Mastery of sanguine drain, nocturnal stealth, and hex retribution.",
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "vyx:emblem_occultist"
+    }
+  },
+  "background": "minecraft:textures/block/crying_obsidian.png",
+  "spent_points_limit": 25
+}

@@ -1,0 +1,40 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "born_in_chaos_v1"
+    }
+  ],
+  "entity": "born_in_chaos_v1:fallen_chaos_knight",
+  "variants": [
+    "born_in_chaos_v1:door_knight",
+    "born_in_chaos_v1:bonescaller"
+  ],
+  "name_color": "#5E2750",
+  "display": {
+    "scale": 0.85
+  },
+  "sim_cost": 512,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "vyx.hnn.trivia.born_in_chaos_v1_fallen_chaos_knight",
+  "fabricator_drops": [
+    {
+      "id": "born_in_chaos_v1:pieceofdarkmetal",
+      "count": 6
+    },
+    {
+      "id": "born_in_chaos_v1:seedof_chaos",
+      "count": 4
+    },
+    {
+      "id": "born_in_chaos_v1:spiritual_dust",
+      "count": 6
+    }
+  ]
+}

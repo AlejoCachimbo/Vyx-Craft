@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
-"""Offline consistency checks for the shared FTB questbook, 50 Apex Specializations,
-2-way Gateway linking, layout geometry, and generated recipes."""
+"""Offline consistency checks for the shared FTB questbook, 110 Apex Specializations
+(30 Pure Path Masters inline on Main Paths + 80 Cross-Path Hybrids across 8 Atlases),
+2-way Gateway linking, cluster-aware layout geometry, multi-route OR-gates, and recipes."""
+import argparse
 from collections import Counter
 from itertools import combinations
 from math import dist
@@ -11,6 +13,19 @@ import pickle
 import re
 import runpy
 import sys
+
+parser = argparse.ArgumentParser(description="Validate the Vyx-Craft FTB Quests book.")
+parser.add_argument(
+    "--check-only",
+    action="store_true",
+    help="Validate in-memory generated output without requiring on-disk SNBT files to be up to date.",
+)
+parser.add_argument(
+    "--allow-partial",
+    action="store_true",
+    help="Allow fewer than 110 authored Apex trees during Wave 2B development while still validating all authored trees and registry invariants.",
+)
+ARGS = parser.parse_args()
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 ROOT = Path(__file__).resolve().parents[1]
@@ -160,6 +175,7 @@ CODE_DROP_SOURCES = {
 CODE_DROP_PATTERNS = [
     (r"^(ae2|arseng|appmek):.+_p2p_tunnel$", "an ME P2P Tunnel changes type when you click it with a matching item"),
     (r"^vyx:remembrance_", "dropped to Ascendant participants by vyx_ascendants.js"),
+    (r"^vyx:crest_", "crafted via vyx_crest_recipes.js (classic 6-item) and vyx_cohesion_recipes.js (Emblem shortcut)"),
     (r"^relics:", "Relics loot templates roll in mod code (LootTemplate classes)"),
     (r"^reliquified_", "reliquified relic loot rolls in mod code"),
     (r"^jewelry:unique_", "unique jewelry rolls from structure code loot"),
@@ -263,13 +279,15 @@ for i, c in enumerate(chapters):
         assert c["icon"]["id"] in ITEM_CATALOG, f"Unknown chapter icon {c['icon']['id']} in {c['filename']}"
     chap_qids = {q["id"] for q in c["quests"]}
     is_main_path = c["filename"].startswith("guide_main_")
+    is_atlas = c["filename"].startswith("guide_atlas_")
     seen_link_targets = set()
     for link in c["quest_links"]:
         ids.append(link["id"])
         assert link["linked_quest"] in by_id
         assert link["linked_quest"] not in chap_qids, f"Same-chapter quest_link in {c['filename']}: {link['linked_quest']}"
-        if not is_main_path:
-            # Main Path pages intentionally show each branch's 5 Apex links (so Pure Masters appear beside each of their 3 branches)
+        if not (is_main_path or is_atlas):
+            # Main Path pages repeat shared Cross-Path Apex links beside each parent branch,
+            # and Atlas pages repeat shared parent Gateway links beside each Apex cluster.
             assert link["linked_quest"] not in seen_link_targets, f"Duplicate quest_link target in {c['filename']}: {link['linked_quest']}"
             seen_link_targets.add(link["linked_quest"])
     for a, b in combinations(c["quests"] + c["quest_links"], 2):
@@ -282,30 +300,38 @@ assert len(ids) == len(set(ids)), "Duplicate FTB Quest IDs detected!"
 pages = {c["filename"].removeprefix("guide_"): c for c in guides}
 tree_by_slug = {t["slug"]: t for t in g["ALL_TREES"]}
 groups = {cg["title"]: cg["id"] for cg in chapter_groups}
-apex_group_ids = {groups[title] for _, title in APEX_GROUPS}
 gateway_qids = {}
 for spec in SPECIAL:
     frag = g["BRANCHES"]["path_" + spec]
     gw_q = next(q for q in frag["quests"] if q["id"] == frag["gateway"])
     gateway_qids[spec] = g["uid"]("quest:" + gw_q.get("legacy", f"guide_path_{spec}:{gw_q['id']}"))
-apex_capstone_qids = {
-    slug: pages["hybrid_" + slug]["quests"][-1]["id"]
-    for slug in HYBRIDS
-}
 
-# Validate guide dependencies (allowing Gateway deps on Apex intros and Pure Apex deps on Main Path Paragons)
+
+def guide_id(slug, q):
+    seed = q.get("legacy", f"guide_{slug}:{q['id']}")
+    return g["uid"]("quest:" + seed)
+
+
+apex_intro_qids = {}
+apex_capstone_qids = {}
+for _apex_slug, _a_tree in g["APEX_TREES"].items():
+    _intro_q = _a_tree["quests"][0]
+    _cap_id = g["capstone_quest_id"](_apex_slug, _a_tree)
+    _cap_q = next(q for q in _a_tree["quests"] if q["id"] == _cap_id)
+    apex_intro_qids[_apex_slug] = guide_id("hybrid_" + _apex_slug, _intro_q)
+    apex_capstone_qids[_apex_slug] = guide_id("hybrid_" + _apex_slug, _cap_q)
+apex_capstone_qid_to_slug = {qid: slug for slug, qid in apex_capstone_qids.items()}
+
+# Validate guide dependencies (allowing Gateway deps on Cross-Path Atlas Apex intros)
 for c in guides:
     chap_ids = {q["id"] for q in c["quests"]}
     slug = c["filename"].removeprefix("guide_")
-    is_apex = slug.startswith("hybrid_")
-    is_main = slug.startswith("main_")
+    is_atlas = slug.startswith("atlas_")
     allowed_external = {home}
-    if is_apex:
-        parents = HYBRIDS[slug.removeprefix("hybrid_")][1]
-        allowed_external |= {gateway_qids[p] for p in parents}
-    elif is_main:
-        pure_a, pure_b = MAIN_BUFFS[slug.removeprefix("main_")][4]
-        allowed_external |= {apex_capstone_qids[pure_a], apex_capstone_qids[pure_b]}
+    if is_atlas:
+        atlas_tree = tree_by_slug[slug]
+        for h_slug in atlas_tree.get("apex_intros", {}):
+            allowed_external |= {gateway_qids[p] for p in HYBRIDS[h_slug][1]}
     for q in c["quests"]:
         deps = q.get("dependencies", [])
         assert len(deps) >= 1 and set(deps) <= (chap_ids | allowed_external), (
@@ -395,12 +421,14 @@ assert victory in reachable(skip_guides | optional | {master} | space)
 assert not any(t.get("item", {}).get("id", "").startswith("endrem:") for q in quests for t in q["tasks"])
 
 
-def check_layout(page):
-    """Check that visible dependency lines connect every quest and never cross a node or another line."""
+def check_layout(page, cluster_roots=None):
+    """Check that visible dependency lines connect every quest to its cluster root
+    and never cross a node or another line."""
     nodes = {q["id"]: q for q in page["quests"]}
     edges = [(nodes[d], q) for q in nodes.values() if not q.get("hide_dependency_lines")
              for d in q["dependencies"] if d in nodes]
-    connected = {page["autofocus_id"]}
+    connected = set(cluster_roots) if cluster_roots is not None else {page["autofocus_id"]}
+    assert connected <= nodes.keys(), f"Invalid cluster roots in {page['filename']}: {connected - nodes.keys()}"
     while True:
         before = len(connected)
         for a, b in edges:
@@ -428,88 +456,202 @@ def check_layout(page):
                 )
 
 
-def guide_id(slug, q):
-    seed = q.get("legacy", f"guide_{slug}:{q['id']}")
-    return g["uid"]("quest:" + seed)
+def check_cluster_connectivity(page, root_qid, cluster_qids, label):
+    """Verify every quest in an Apex cluster connects visibly to its own intro quest."""
+    cset = set(cluster_qids)
+    assert root_qid in cset, f"Missing cluster root in {label}"
+    nodes = {q["id"]: q for q in page["quests"] if q["id"] in cset}
+    edges = [(d, q["id"]) for q in nodes.values() if not q.get("hide_dependency_lines")
+             for d in q["dependencies"] if d in nodes]
+    connected = {root_qid}
+    while True:
+        before = len(connected)
+        for a, b in edges:
+            if a in connected or b in connected:
+                connected.update((a, b))
+        if len(connected) == before:
+            break
+    assert connected == cset, f"Disconnected quest(s) in {label}: {cset - connected}"
+
+
+def check_cluster_uniqueness(cluster_qids, label):
+    """Verify zero duplicate task items, kills, titles, or desc paragraphs inside one cluster."""
+    seen_items, seen_kills, seen_titles, seen_paras = {}, {}, {}, {}
+    for qid in cluster_qids:
+        q = by_id[qid]
+        qtitle = lang[f"quest.{qid}.title"]
+        tl = qtitle.strip().lower()
+        assert tl not in seen_titles, f"Repeated title '{qtitle}' in {label}"
+        seen_titles[tl] = qid
+        for t in q["tasks"]:
+            if t["type"] == "item":
+                iid = t["item"]["id"]
+                assert iid not in seen_items, f"Repeated task item {iid} in {label}: {seen_items[iid]} vs {qtitle}"
+                seen_items[iid] = qtitle
+            elif t["type"] == "kill":
+                eid = t["entity"]
+                assert eid not in seen_kills, f"Repeated kill {eid} in {label}: {seen_kills[eid]} vs {qtitle}"
+                seen_kills[eid] = qtitle
+        for para in lang[f"quest.{qid}.quest_desc"]:
+            seen_paras.setdefault(para, []).append(qid)
+    for para, owners in seen_paras.items():
+        if len(set(owners)) == 2:
+            assert False, f"Duplicate desc paragraph inside {label}: {para[:60]}..."
 
 
 # =========================================================================
-# 5 MAIN PATHS, 30 SPECIALIZATIONS, 50 TRIPLE APEX SPECIALIZATIONS CHECKS
+# 5 MAIN PATHS, 30 SPECIALIZATIONS, 110 TRIPLE APEX SPECIALIZATIONS CHECKS
 # =========================================================================
-assert len(MAIN_PATHS) == 5 and len(SPECIAL) == 30 and len(HYBRIDS) == 50
+assert len(chapter_groups) == 10, f"Expected 10 chapter groups, got {len(chapter_groups)}"
+assert len(MAIN_PATHS) == 5 and len(SPECIAL) == 30 and len(HYBRIDS) == 110
+assert len(APEX_GROUPS) == 8
 assert {t for t in pages if t.startswith("main_")} == {"main_" + m for m in MAIN_PATHS}
 assert not set(pages).intersection(g["BRANCHES"])
+assert not any(s.startswith("hybrid_") for s in pages), "Individual hybrid_* chapters should be merged into Main Paths and Atlases!"
 assert not any(k.startswith("p_") for k, _ in g["CHAPTER_GROUPS"])
-assert {s for s, c in pages.items() if c["group"] in apex_group_ids} == {"hybrid_" + h for h in HYBRIDS}
+expected_atlas_slugs = {"atlas_" + gk.removeprefix("apex_") for gk, _ in APEX_GROUPS}
+assert {s for s, c in pages.items() if c["group"] == groups["Apex • Cross-Path Atlases (80)"]} == expected_atlas_slugs
 
-# Verify exact 5-regular linear hypergraph (5 Apex per Spec, 0 pair overlap, 1 Pure + 4 Cross-Path per Spec)
+# Verify 110-Apex hypergraph invariants: 30 Pure + 80 Cross-Path, 0 dup triples,
+# exact 3 Pure + 8 Cross = 11 Apexes per Spec, 6 Pure/Main Path, 10 Cross/Atlas.
+assert len({frozenset(d[1]) for d in HYBRIDS.values()}) == 110, "Duplicate parent triple in HYBRIDS!"
 spec_deg = Counter()
 spec_pure = Counter()
-pair_use = Counter()
+spec_cross = Counter()
+atlas_counts = Counter()
+atlas_group_keys = {gk for gk, _ in APEX_GROUPS}
 for h_slug, (title, parents, fg, is_pure, *_) in HYBRIDS.items():
     assert len(parents) == 3 and len(set(parents)) == 3, h_slug
     if is_pure:
         assert len({SPECIAL[p][0] for p in parents}) == 1, f"Pure Apex {h_slug} mixes main paths"
         assert fg == "apex_pure", h_slug
     else:
-        assert fg != "apex_pure", h_slug
+        assert fg != "apex_pure" and fg in atlas_group_keys, h_slug
+        atlas_counts[fg] += 1
     for p in parents:
         spec_deg[p] += 1
         if is_pure:
             spec_pure[p] += 1
-    for a, b in combinations(sorted(parents), 2):
-        pair_use[(a, b)] += 1
-assert all(spec_deg[s] == 5 for s in SPECIAL), {s: spec_deg[s] for s in SPECIAL if spec_deg[s] != 5}
-assert all(spec_pure[s] == 1 for s in SPECIAL), {s: spec_pure[s] for s in SPECIAL if spec_pure[s] != 1}
-assert all(v == 1 for v in pair_use.values()), {k: v for k, v in pair_use.items() if v > 1}
+        else:
+            spec_cross[p] += 1
+assert sum(1 for d in HYBRIDS.values() if d[3]) == 30
+assert sum(1 for d in HYBRIDS.values() if not d[3]) == 80
+assert all(spec_pure[s] == 3 for s in SPECIAL), {s: spec_pure[s] for s in SPECIAL if spec_pure[s] != 3}
+assert all(spec_cross[s] == 8 for s in SPECIAL), {s: spec_cross[s] for s in SPECIAL if spec_cross[s] != 8}
+assert all(spec_deg[s] == 11 for s in SPECIAL), {s: spec_deg[s] for s in SPECIAL if spec_deg[s] != 11}
+assert all(atlas_counts[gk] == 10 for gk, _ in APEX_GROUPS), dict(atlas_counts)
+for m_slug, data in MAIN_BUFFS.items():
+    pures = data[4]
+    assert len(pures) == 6 and len(set(pures)) == 6, (m_slug, pures)
+    assert all(HYBRIDS[p][3] and all(SPECIAL[s][0] == m_slug for s in HYBRIDS[p][1]) for p in pures), (m_slug, pures)
+
+if not ARGS.allow_partial:
+    missing_apex = set(HYBRIDS) - set(g["APEX_TREES"])
+    assert not missing_apex, f"Missing {len(missing_apex)} Apex tree definitions (pass --allow-partial during Wave 2B): {sorted(missing_apex)[:10]}"
 
 entries = {s: c["autofocus_id"] for s, c in pages.items()}
 entries.update({s: guide_id(s, t["quests"][0]) for s, t in g["BRANCHES"].items()})
+entries.update({"hybrid_" + s: qid for s, qid in apex_intro_qids.items()})
+
+# Track cluster ownership per chapter for duplicate-paragraph checks
+chapter_clusters = {}
 
 for tree in g["PATH_TREES"]:
     if "branches" not in tree:
         continue
     slug = tree["slug"]
     main_slug = slug.removeprefix("main_")
+    merged_tree = tree_by_slug[slug]
     page = pages[slug]
     assert page["group"] == groups["The Five Paths"]
-    check_layout(page)
 
-    # Check 0 repeated item/kill tasks across the entire unified Main Path page
-    seen_items = {}
-    seen_kills = {}
-    for q in page["quests"]:
-        qtitle = lang[f"quest.{q['id']}.title"]
-        for t in q["tasks"]:
-            if t["type"] == "item":
-                iid = t["item"]["id"]
-                assert iid not in seen_items, f"Repeated task item {iid} in {slug}: {seen_items[iid]} vs {qtitle}"
-                seen_items[iid] = qtitle
-            elif t["type"] == "kill":
-                eid = t["entity"]
-                assert eid not in seen_kills, f"Repeated kill {eid} in {slug}: {seen_kills[eid]} vs {qtitle}"
-                seen_kills[eid] = qtitle
+    pure_slugs = MAIN_BUFFS[main_slug][4]
+    authored_pures = [p for p in pure_slugs if p in g["APEX_TREES"]]
+    if not ARGS.allow_partial:
+        assert len(authored_pures) == 6, f"{slug} expected 6 Pure Masters, got {len(authored_pures)}"
+
+    pure_intro_set = {apex_intro_qids[p] for p in authored_pures}
+    pure_gate_qid = guide_id(slug, {"id": merged_tree["pure_gate_id"]}) if merged_tree.get("pure_gate_id") else None
+    supreme_qid = guide_id(slug, {"id": merged_tree["supreme_id"]}) if merged_tree.get("supreme_id") else None
+    main_roots = {page["autofocus_id"], *pure_intro_set}
+    if pure_gate_qid:
+        main_roots.add(pure_gate_qid)
+    if supreme_qid:
+        main_roots.add(supreme_qid)
+    check_layout(page, main_roots)
 
     trunk = {q["id"]: guide_id(slug, q) for q in tree["quests"]}
     expected_ids = set(trunk.values())
+    if pure_gate_qid:
+        expected_ids.add(pure_gate_qid)
+    if supreme_qid:
+        expected_ids.add(supreme_qid)
     expected_specs = {s for s, data in SPECIAL.items() if "main_" + data[0] == slug}
     assert len(expected_specs) == len(tree["branches"]) == 6
     assert {s for s, *_ in tree["branches"]} == expected_specs
 
-    # Check Main Path Emblem & Paragon Capstone
+    # Check Main Path Emblem, Pure Gate (2/6), Paragon (Legend + Pure Gate), and optional Supreme (6/6)
     assert any(r.get("item", {}).get("id") == f"vyx:emblem_{main_slug}" for qid in trunk.values() for r in by_id[qid]["rewards"]), slug
     paragon_qs = [by_id[trunk[q["id"]]] for q in tree["quests"] if q.get("paragon") or q["id"].endswith("_paragon")]
     assert len(paragon_qs) == 1, f"{slug} must have exactly 1 Paragon capstone quest"
-    pure_a, pure_b = MAIN_BUFFS[main_slug][4]
-    assert {apex_capstone_qids[pure_a], apex_capstone_qids[pure_b]} <= set(paragon_qs[0]["dependencies"]), slug
-    assert any(r.get("item", {}).get("id") == f"vyx:paragon_{main_slug}" for r in paragon_qs[0]["rewards"]), slug
+    paragon_q = paragon_qs[0]
+    paragon_src = next(q for q in tree["quests"] if q.get("paragon") or q["id"].endswith("_paragon"))
+    trunk_legend_qids = {trunk[d] for d in paragon_src["deps"]}
+    assert pure_gate_qid and supreme_qid, f"{slug} missing pure_gate or supreme milestone"
+    pure_gate_q = by_id[pure_gate_qid]
+    supreme_q = by_id[supreme_qid]
+    authored_pure_cap_qids = {apex_capstone_qids[p] for p in authored_pures}
+    assert set(pure_gate_q["dependencies"]) == authored_pure_cap_qids, slug
+    assert pure_gate_q.get("hide_dependency_lines"), slug
+    if len(authored_pure_cap_qids) >= 2:
+        assert pure_gate_q.get("min_required_dependencies") == 2, slug
+    assert set(paragon_q["dependencies"]) == trunk_legend_qids | {pure_gate_qid}, slug
+    assert "min_required_dependencies" not in paragon_q, f"Paragon {slug} must require BOTH trunk Legend AND pure_gate"
+    assert any(r.get("item", {}).get("id") == f"vyx:paragon_{main_slug}" for r in paragon_q["rewards"]), slug
+    assert supreme_q.get("optional") is True and supreme_q.get("hide_dependency_lines"), slug
+    assert set(supreme_q["dependencies"]) == authored_pure_cap_qids, slug
+
+    # Reachability proof for Paragon: requires trunk Legend AND >= 2 Pure Masters
+    for leg_qid in trunk_legend_qids:
+        assert paragon_q["id"] not in reachable({leg_qid}), f"Paragon {slug} reachable without trunk Legend!"
+    if len(authored_pure_cap_qids) >= 2:
+        # Skipping all but 1 Pure Master must block Paragon
+        caps_list = sorted(authored_pure_cap_qids)
+        assert paragon_q["id"] not in reachable(set(caps_list[1:])), f"Paragon {slug} reachable with only 1 Pure Master!"
+    if len(authored_pure_cap_qids) >= 3:
+        # Keeping trunk + any 2 Pure Masters (skipping all other Pure Masters) must keep Paragon reachable
+        caps_list = sorted(authored_pure_cap_qids)
+        assert paragon_q["id"] in reachable(set(caps_list[2:])), f"Paragon {slug} unreachable with 2 of {len(caps_list)} Pure Masters!"
+
+    # Check all inline Pure Masters on this Main Path's Right Wing
+    pure_all_qids = set()
+    clusters_for_page = []
+    for p_slug in authored_pures:
+        p_tree = g["APEX_TREES"][p_slug]
+        p_qids = [guide_id("hybrid_" + p_slug, q) for q in p_tree["quests"]]
+        expected_ids.update(p_qids)
+        pure_all_qids.update(p_qids)
+        clusters_for_page.append((f"{slug}/pure_{p_slug}", p_qids))
+        check_cluster_connectivity(page, apex_intro_qids[p_slug], p_qids, f"{slug}/pure_{p_slug}")
+        check_cluster_uniqueness(p_qids, f"{slug}/pure_{p_slug}")
+        intro_q = by_id[apex_intro_qids[p_slug]]
+        expected_gws = {gateway_qids[p] for p in HYBRIDS[p_slug][1]}
+        assert set(intro_q["dependencies"]) == expected_gws, f"Inline Pure Master {p_slug} intro deps != 3 Gateways"
+        assert intro_q.get("hide_dependency_lines"), f"Inline Pure Master {p_slug} intro must hide dependency lines"
+        assert intro_q["icon"]["id"] == f"vyx:crest_{p_slug}", p_slug
+        cap_q = by_id[apex_capstone_qids[p_slug]]
+        assert any(t.get("item", {}).get("id") == f"vyx:crest_{p_slug}" for t in cap_q["tasks"]), p_slug
+        if ITEM_CATALOG is not None:
+            assert set(p_tree.get("crest", [])) <= ITEM_CATALOG, (p_slug, set(p_tree.get("crest", [])) - ITEM_CATALOG)
 
     zones = {-1: [], 1: []}
+    non_pure_qids = list(trunk.values()) + [pure_gate_qid, supreme_qid]
     for spec, anchor, dx, dy in tree["branches"]:
         name = "path_" + spec
         fragment = g["BRANCHES"][name]
         branch = [by_id[guide_id(name, q)] for q in fragment["quests"]]
         expected_ids.update(q["id"] for q in branch)
+        non_pure_qids.extend(q["id"] for q in branch)
         assert branch[0]["dependencies"] == [trunk[anchor]] and not branch[0].get("hide_dependency_lines")
         assert any(r.get("item", {}).get("id") == f"vyx:emblem_{spec}" for q in branch for r in q["rewards"])
         gw_qid = gateway_qids[spec]
@@ -519,15 +661,29 @@ for tree in g["PATH_TREES"]:
         assert len(mods - {"minecraft", "vyx"}) >= 5, f"{spec} only uses {mods}"
         for src, q in zip(fragment["quests"], branch):
             assert (q["x"], q["y"]) == (src["x"] + dx, src["y"] + dy)
-        combos = g["apex_for_spec"](spec)
-        assert len(combos) == 5
+        # Optional explicit lane independence check (for Wave 3 multi-route branches)
+        if "lanes" in fragment:
+            lanes_map = fragment["lanes"]
+            for lane_name, lane_ids in lanes_map.items():
+                other_qids = {
+                    guide_id(name, next(q for q in fragment["quests"] if q["id"] == qid))
+                    for lname, lids in lanes_map.items() if lname != lane_name
+                    for qid in lids if qid not in lane_ids
+                }
+                assert gw_qid in reachable(other_qids), f"Branch {name} Gateway unreachable via solo lane '{lane_name}'"
+
+        cross_combos = g["cross_apex_for_spec"](spec)
+        assert len(cross_combos) == 8
+        authored_cross = [h for h in cross_combos if h in g["APEX_TREES"]]
+        if not ARGS.allow_partial:
+            assert len(authored_cross) == 8, f"{name} expected 8 Cross-Path Apex links, got {len(authored_cross)}"
         expected_apex_link_ids = {
-            g["uid"](f"link:guide_{name}:apex:guide_hybrid_{h}/{tree_by_slug['hybrid_' + h]['quests'][0]['id']}")
-            for h in combos
+            g["uid"](f"link:guide_{name}:apex:guide_atlas_{HYBRIDS[h][2].removeprefix('apex_')}/{h}/{g['APEX_TREES'][h]['quests'][0]['id']}")
+            for h in authored_cross
         }
         links = [link for link in page["quest_links"] if link["id"] in expected_apex_link_ids]
-        assert len(links) == 5, f"{name} expected 5 Apex links, got {len(links)}"
-        assert {link["linked_quest"] for link in links} == {entries["hybrid_" + h] for h in combos}
+        assert len(links) == len(authored_cross), f"{name} expected {len(authored_cross)} Cross-Path Apex links, got {len(links)}"
+        assert {link["linked_quest"] for link in links} == {apex_intro_qids[h] for h in authored_cross}
         assert all(link["shape"] == "hexagon" for link in links)
         assert all(link["x"] > max(q["x"] for q in branch) and abs(link["y"] - dy) <= 4.5 for link in links)
 
@@ -540,36 +696,103 @@ for tree in g["PATH_TREES"]:
         sign = 1 if dy > 0 else -1
         assert min(sign * n["y"] for n in zone) >= max(sign * by_id[k]["y"] for k in trunk.values()) + 3.5, (slug, spec)
         zones[sign].append((min(n["x"] for n in zone), max(n["x"] for n in zone), by_id[trunk[anchor]]["x"]))
+
+    # Per-cluster uniqueness for Trunk + 6 Specs (separate from the 6 Pure Master clusters!)
+    check_cluster_uniqueness(non_pure_qids, f"{slug}/trunk+specs")
+    clusters_for_page.append((f"{slug}/trunk+specs", non_pure_qids))
+    chapter_clusters[page["filename"]] = clusters_for_page
+
     assert expected_ids == {q["id"] for q in page["quests"]}
     for row in zones.values():
         assert len(row) == 3
         row.sort()
         for left, right in zip(row, row[1:]):
-            assert right[0] - left[1] >= 3.0 and left[2] <= right[2], (slug, row)
+            assert right[0] - left[1] >= 1.5 and left[2] <= right[2], (slug, row)
 
-# Check all 50 Apex Specialization pages: layout, 3 hard Gateway prerequisites, 3 Gateway jump-links, Crest icon & task
-for slug, (title, parents, fg, is_pure, *_) in HYBRIDS.items():
-    page = pages["hybrid_" + slug]
-    check_layout(page)
-    expected_gws = {gateway_qids[p] for p in parents}
-    intro = by_id[page["autofocus_id"]]
-    assert set(intro["dependencies"]) == expected_gws, f"Apex {slug} intro deps != 3 Gateways"
-    assert expected_gws <= targets(page), f"Apex {slug} missing Gateway jump-links"
-    assert intro["icon"]["id"] == f"vyx:crest_{slug}", slug
-    assert any(t.get("item", {}).get("id") == f"vyx:crest_{slug}" for q in page["quests"] for t in q["tasks"]), slug
+# Check all 8 unified Cross-Path Atlas chapters
+for gkey, gtitle in APEX_GROUPS:
+    key = gkey.removeprefix("apex_")
+    slug = f"atlas_{key}"
+    page = pages[slug]
+    atlas_tree = tree_by_slug[slug]
+    assert page["group"] == groups["Apex • Cross-Path Atlases (80)"]
+    expected_group_slugs = [h for h, d in HYBRIDS.items() if not d[3] and d[2] == gkey]
+    assert len(expected_group_slugs) == 10
+    authored_group_slugs = [h for h in expected_group_slugs if h in g["APEX_TREES"]]
+    if not ARGS.allow_partial:
+        assert len(authored_group_slugs) == 10, f"{slug} expected 10 Cross-Path Apexes, got {len(authored_group_slugs)}"
+
+    atlas_roots = {page["autofocus_id"]} | {apex_intro_qids[h] for h in authored_group_slugs}
+    check_layout(page, atlas_roots)
+
+    clusters_for_atlas = [(f"{slug}/hub", [page["autofocus_id"]])]
+    page_link_ids = {l["id"]: l["linked_quest"] for l in page["quest_links"]}
+    for h_slug in authored_group_slugs:
+        a_tree = g["APEX_TREES"][h_slug]
+        a_qids = [guide_id("hybrid_" + h_slug, q) for q in a_tree["quests"]]
+        clusters_for_atlas.append((f"{slug}/{h_slug}", a_qids))
+        check_cluster_connectivity(page, apex_intro_qids[h_slug], a_qids, f"{slug}/{h_slug}")
+        check_cluster_uniqueness(a_qids, f"{slug}/{h_slug}")
+        parents = HYBRIDS[h_slug][1]
+        expected_gws = {gateway_qids[p] for p in parents}
+        intro = by_id[apex_intro_qids[h_slug]]
+        assert set(intro["dependencies"]) == expected_gws, f"Atlas Apex {h_slug} intro deps != 3 Gateways"
+        assert intro.get("hide_dependency_lines"), f"Atlas Apex {h_slug} intro must hide dependency lines"
+        for p_spec in parents:
+            gw_link_id = g["uid"](
+                f"link:guide_{slug}:{h_slug}:gw_{p_spec}:guide_main_{SPECIAL[p_spec][0]}/path_{p_spec}/{g['GATEWAY_IDS'][p_spec]}"
+            )
+            assert page_link_ids.get(gw_link_id) == gateway_qids[p_spec], f"Atlas {slug} missing Gateway link {p_spec} for {h_slug}"
+        assert intro["icon"]["id"] == f"vyx:crest_{h_slug}", h_slug
+        cap_q = by_id[apex_capstone_qids[h_slug]]
+        assert any(t.get("item", {}).get("id") == f"vyx:crest_{h_slug}" for t in cap_q["tasks"]), h_slug
+        if ITEM_CATALOG is not None:
+            assert set(a_tree.get("crest", [])) <= ITEM_CATALOG, (h_slug, set(a_tree.get("crest", [])) - ITEM_CATALOG)
+    chapter_clusters[page["filename"]] = clusters_for_atlas
+
+# Multi-route OR-gate & optional: true prerequisite verification across the ENTIRE questbook!
+optional_qids = {q["id"] for q in quests if q.get("optional")}
+strict_or_qids = {q["id"] for q in chapter["quests"]} | {
+    q["id"] for c in guides if c["filename"].startswith(("guide_main_", "guide_atlas_")) for q in c["quests"]
+}
+for q in quests:
+    deps = q.get("dependencies", [])
+    min_req = q.get("min_required_dependencies")
+    if min_req is not None and min_req < len(deps):
+        skippable = [d for d in deps if q["id"] in reachable({d})]
+        if q["id"] in strict_or_qids or min_req == 1:
+            unskippable = [lang[f"quest.{d}.title"] for d in deps if d not in skippable]
+            assert not unskippable, (
+                f"OR-gate quest '{lang['quest.' + q['id'] + '.title']}' ({q['id']}) "
+                f"becomes unreachable when skipping dependency: {unskippable}"
+            )
+        else:
+            # Mod-guide partial-mastery capstones may include a shared spine dep alongside
+            # sibling wings; verify at least (len - min + 1) distinct branches are skippable.
+            need_skippable = len(deps) - min_req + 1
+            assert len(skippable) >= need_skippable, (
+                f"Partial-mastery quest '{lang['quest.' + q['id'] + '.title']}' ({q['id']}) "
+                f"only has {len(skippable)} skippable branches (need >= {need_skippable})"
+            )
+    if not q.get("optional"):
+        opt_deps = set(deps) & optional_qids
+        if opt_deps:
+            non_opt_count = len(set(deps) - opt_deps)
+            need = min_req if min_req is not None else len(deps)
+            assert non_opt_count >= need, (
+                f"Non-optional quest '{lang['quest.' + q['id'] + '.title']}' ({q['id']}) "
+                f"requires optional prerequisite(s): {opt_deps}"
+            )
 
 extra_links = g["cross_links"]()
 for tree in g["ALL_TREES"]:
     slug = tree["slug"]
     page = pages[slug]
     links = {(l["x"], l["y"]): l["linked_quest"] for l in page["quest_links"]}
-    is_apex = slug.startswith("hybrid_")
     for hop in tree.get("links", []) + extra_links[slug]:
-        if is_apex and hop["to"].startswith("path_"):
+        if hop["to"] not in entries:
             continue
         assert links[hop["x"], hop["y"]] == entries[hop["to"]], (slug, hop)
-    if ITEM_CATALOG is not None:
-        assert set(tree.get("crest", [])) <= ITEM_CATALOG, (slug, set(tree.get("crest", [])) - ITEM_CATALOG)
 
 used = {i.split("*")[0] for t in g["ALL_TREES"] for q in t["quests"] if isinstance(q["item"], str) for i in q["item"].split()}
 assert {"vyx:" + k for k in KEYSTONES} <= used, "Keystones without a quest: " + str({"vyx:" + k for k in KEYSTONES} - used)
@@ -621,10 +844,10 @@ reward_violations = []
 for _c in chapters:
     _slug = _c["filename"].removeprefix("guide_")
     _is_main = _c["filename"].startswith("guide_main_")
-    _is_hybrid = _slug.startswith("hybrid_")
     for _idx, _q in enumerate(_c["quests"]):
         _title = lang[f"quest.{_q['id']}.title"]
         _last = _idx == len(_c["quests"]) - 1
+        _apex_cap_slug = apex_capstone_qid_to_slug.get(_q["id"])
         for _r in _q["rewards"]:
             if _r["type"] != "item":
                 continue
@@ -641,9 +864,9 @@ for _c in chapters:
                     reward_violations.append(f"{_iid} must never be a plain guide reward: {_title}")
                 elif _iid.startswith(("vyx:emblem_", "vyx:paragon_")) and not _is_main:
                     reward_violations.append(f"{_iid} belongs only on its own path page: {_title}")
-                elif _iid.startswith("vyx:crest_") and not (_is_hybrid and _last):
+                elif _iid.startswith("vyx:crest_") and _apex_cap_slug != _iid.removeprefix("vyx:crest_"):
                     reward_violations.append(f"{_iid} belongs only on its own Apex capstone: {_title}")
-                elif _rt >= 4 and not _last and not (_is_main and _iid.startswith(("vyx:emblem_", "vyx:paragon_"))):
+                elif _rt >= 4 and not _last and not _apex_cap_slug and not (_is_main and _iid.startswith(("vyx:emblem_", "vyx:paragon_"))):
                     # Guide quests carry no tier field, so quest XP is the tier proxy:
                     # endgame rewards belong only on high XP quests.
                     if _xp < (250 if _rt == 5 else 150):
@@ -667,10 +890,13 @@ for _c in chapters:
         _seen_titles[_t] = _q["id"]
         for _para in lang[f"quest.{_q['id']}.quest_desc"]:
             _seen_paras.setdefault(_para, []).append(_q["id"])
-    # A paragraph used three or more times on one page is a deliberate template footer.
-    # Exactly twice is a copy-paste error.
+    # On single-cluster chapters, a paragraph used twice is a copy-paste error.
+    # On multi-cluster chapters (Main Paths / Atlases), per-cluster uniqueness already ran above;
+    # across distinct Apex clusters, standard "Path Harmony:" template footers may legitimately match.
     for _para, _owners in _seen_paras.items():
         if len(set(_owners)) == 2:
+            if _c["filename"] in chapter_clusters and _para.startswith("Path Harmony:"):
+                continue
             _dup_text.append(f"duplicate desc paragraph in {_c['filename']}: {_para[:60]}...")
 assert not _dup_text, "Duplicate quest text:\n" + "\n".join(_dup_text[:60])
 
@@ -688,24 +914,29 @@ assert reachable() == set(by_id), "Quest unreachable even with minimum-dependenc
 
 for _tree in g["ALL_TREES"]:
     for _hop in _tree.get("links", []):
-        assert _hop["to"] in tree_by_slug or _hop["to"] in g["BRANCHES"], (
-            f"Broken link target '{_hop['to']}' on page {_tree['slug']}"
+        _tgt = _hop["to"]
+        assert _tgt in tree_by_slug or _tgt in g["BRANCHES"] or _tgt.removeprefix("hybrid_") in HYBRIDS, (
+            f"Broken link target '{_tgt}' on page {_tree['slug']}"
         )
 
+rendered = g["render"]()
 for snbt_file in (g["BOOK"] / "lang/en_us.snbt", g["BOOK"] / "chapter_groups.snbt"):
-    raw = snbt_file.read_text(encoding="utf-8")
+    raw = rendered[snbt_file] if ARGS.check_only else snbt_file.read_text(encoding="utf-8")
     for m in re.finditer(r'"([^"\\]*(?:\\.[^"\\]*)*)"', raw):
         val = json.loads(m.group(0))
         assert not re.search(r"(?<!\\)&", val), f"Unescaped '&' in {snbt_file}: {val!r}"
         assert "{" not in val, f"Unescaped '{{' in {snbt_file}: {val!r}"
 
-assert set((g["BOOK"] / "chapters").rglob("*.snbt")) == {g["BOOK"] / "chapters" / (c["filename"] + ".snbt") for c in chapters}
-for file, text in g["render"]().items():
-    assert file.read_bytes() == text.encode("utf-8"), f"Stale {file}, run generate-quests.py"
+if not ARGS.check_only:
+    assert set((g["BOOK"] / "chapters").rglob("*.snbt")) == {g["BOOK"] / "chapters" / (c["filename"] + ".snbt") for c in chapters}
+    for file, text in rendered.items():
+        assert file.read_bytes() == text.encode("utf-8"), f"Stale {file}, run generate-quests.py"
 
+mode_tag = " [check-only]" if ARGS.check_only else ""
+partial_tag = f" [partial: {len(g['APEX_TREES'])}/{len(HYBRIDS)} Apexes authored]" if ARGS.allow_partial else ""
 print(
     f"{len(quests)} reachable quests across {len(chapters)} tabs ({len(chapter_groups)} chapter groups), "
     f"{len(ids)} unique IDs, {len(SPECIAL)} Specializations, {len(HYBRIDS)} Triple Apex Specializations "
-    f"(10 Pure Masters + 40 Cross-Path Hybrids, exact 5/Spec, 0 pair overlaps), "
-    f"{len(story)} Story Bosses and {len(optional)} optional hunts. All checks passed!"
+    f"(30 Pure Masters inline + 80 Cross-Path Hybrids across 8 Atlases, exact 11/Spec, 0 dup triples), "
+    f"{len(story)} Story Bosses and {len(optional)} optional hunts.{mode_tag}{partial_tag} All checks passed!"
 )

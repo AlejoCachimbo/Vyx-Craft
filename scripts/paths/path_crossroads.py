@@ -1,4 +1,4 @@
-"""Questbook Crossroads page: the 8 joint projects and 12 cross-mod keystones."""
+"""Questbook Crossroads page: the 8 joint projects, 12 cross-mod keystones, and links to all 5 Paths, 30 Specializations & 8 Cross-Path Atlases."""
 
 TREES = [
     {
@@ -42,6 +42,14 @@ TREES = [
             {"to": "path_realmwalker", "x": 5.0, "y": 15.5},
             {"to": "path_relichunter", "x": 7.5, "y": 15.5},
             {"to": "path_slayer", "x": 10.0, "y": 15.5},
+            {"to": "atlas_magitech", "x": -2.5, "y": 18.0},
+            {"to": "atlas_industry", "x": 0.0, "y": 18.0},
+            {"to": "atlas_warfare", "x": 2.5, "y": 18.0},
+            {"to": "atlas_occult_war", "x": 5.0, "y": 18.0},
+            {"to": "atlas_dark_arts", "x": 7.5, "y": 18.0},
+            {"to": "atlas_primal", "x": 10.0, "y": 18.0},
+            {"to": "atlas_arcana", "x": 12.5, "y": 18.0},
+            {"to": "atlas_horizons", "x": 15.0, "y": 18.0},
         ],
         "quests": [
             # =================================================================
@@ -51,7 +59,7 @@ TREES = [
             {
                 "id": "cr_joint_1_12",
                 "title": "Joint Project: Warehouse Sorters",
-                "subtitle": "Engineer & Colony Governor • Shapeless 16x Item Pipe",
+                "subtitle": "Engineer & MineColonies • Shapeless 16x Item Pipe",
                 "x": 0.0,
                 "y": -3.0,
                 "deps": [],
@@ -69,7 +77,7 @@ TREES = [
             {
                 "id": "cr_joint_12_8",
                 "title": "Joint Project: Airmail",
-                "subtitle": "Sky Captain & Grand Chef • Shapeless 3x Propeller",
+                "subtitle": "Sky & Sea Architect & Kitchen • Shapeless 3x Propeller",
                 "x": 2.5,
                 "y": -3.0,
                 "deps": [],
@@ -87,7 +95,7 @@ TREES = [
             {
                 "id": "cr_joint_2_5",
                 "title": "Joint Project: Crystal Electronics",
-                "subtitle": "Network Architect & Source Weaver • Shapeless 3x Electron Tube",
+                "subtitle": "Cybernetic Architect & Source Weaver • Shapeless 3x Electron Tube",
                 "x": 5.0,
                 "y": -3.0,
                 "deps": [],
@@ -105,7 +113,7 @@ TREES = [
             {
                 "id": "cr_joint_5_11",
                 "title": "Joint Project: Academy Rune Press",
-                "subtitle": "Colony Governor & Archmage • Shapeless 3x Blank Rune",
+                "subtitle": "MineColonies & Archmage • Shapeless 3x Blank Rune",
                 "x": 7.5,
                 "y": -3.0,
                 "deps": [],
@@ -141,7 +149,7 @@ TREES = [
             {
                 "id": "cr_joint_6_9",
                 "title": "Joint Project: The Colony Mint",
-                "subtitle": "Colony Governor & Occultist • Shapeless 3x Hallowed Gold",
+                "subtitle": "MineColonies & Occultist • Shapeless 3x Hallowed Gold",
                 "x": 2.5,
                 "y": -0.5,
                 "deps": [],
@@ -159,7 +167,7 @@ TREES = [
             {
                 "id": "cr_joint_4_10",
                 "title": "Joint Project: Field Workshop",
-                "subtitle": "Warrior & Sky Captain • Shapeless 2x Industrial Gears",
+                "subtitle": "Warrior & Sky & Sea Architect • Shapeless 2x Industrial Gears",
                 "x": 5.0,
                 "y": -0.5,
                 "deps": [],
@@ -210,7 +218,7 @@ TREES = [
                 "shape": "hexagon",
                 "desc": [
                     "Starbound Alloy is made by joining Astral Sorcery, Stellaris and Ad Astra, see EMI for the exact recipe.",
-                    "Late recipes across all three space and starlight mods call for this keystone, linking the Archmage's Stargazer and the Voyager's Star Path.",
+                    "Late recipes across all three space and starlight mods call for this keystone, linking the Archmage's Stargazer and the Engineer's Atomic & Orbital Scientist.",
                 ],
             },
             {
@@ -227,7 +235,7 @@ TREES = [
                 "shape": "hexagon",
                 "desc": [
                     "Celestial Circuit is made by joining Astral Sorcery and Applied Energistics 2, see EMI for the exact recipe.",
-                    "It bridges starlight crafting with digital ME networks, unlocking late recipes for Stargazer and Network Architect builds.",
+                    "It bridges starlight crafting with digital ME networks, unlocking late recipes for Stargazer and Cybernetic Architect builds.",
                 ],
             },
             {
@@ -278,7 +286,7 @@ TREES = [
                 "shape": "hexagon",
                 "desc": [
                     "Coven's Concord is made by joining Hexerei, Hexalia and Farmer's Delight, see EMI for the exact recipe.",
-                    "It connects the Hedge Witch's herb brews with the Grand Chef's kitchen to unlock high-tier recipes in all three mods.",
+                    "It connects the Dark Covenist's and Verdant Druid's herb brews with the Frontier Kitchen to unlock high-tier recipes in all three mods.",
                 ],
             },
             {
@@ -312,7 +320,7 @@ TREES = [
                 "shape": "hexagon",
                 "desc": [
                     "Skyforged Engine is made by joining Create Aeronautics and Immersive Engineering, see EMI for the exact recipe.",
-                    "It brings heavy industrial steel and wiring onto physics airships, unlocking late recipes for Sky Captains and Heavy Industrialists.",
+                    "It brings heavy industrial steel and wiring onto physics airships, unlocking late recipes for Sky & Sea Architects and Heavy Industrialists.",
                 ],
             },
             {
@@ -329,7 +337,7 @@ TREES = [
                 "shape": "hexagon",
                 "desc": [
                     "Pressure Lattice is made by joining PneumaticCraft, Mekanism and Ender IO, see EMI for the exact recipe.",
-                    "It links compressed air drones, atomic processing and conduit grids for late Pressure Technician, Atomic Scientist and Network Architect recipes.",
+                    "It links compressed air drones, atomic processing and conduit grids for late Atomic & Orbital Scientist and Cybernetic Architect recipes.",
                 ],
             },
             {
@@ -410,4 +418,5 @@ for _quest in TREES[0]["quests"]:
     _quest["hide"] = not _quest["deps"]
     if _quest["id"].startswith("cr_ks_"):
         _quest["desc"].append(
-            "Skipping one of these mods? The second recipe uses four Tier 4 Catalysts, a keystone-specific item in the center, a Tier 4 boss trophy and a Nether Star. Check EMI.")
+            "Skipping one of these mods? The second recipe uses four Tier 4 Catalysts, a keystone-specific item in the center, a Tier 4 boss trophy and a Nether Star. Check EMI. "
+            "Every Specialization offers multi-route paths into its Tier-3 Gateway, feeding 110 Triple Apex Specializations (6 Pure Masters inline on each Main Path + 80 Cross-Path Hybrids across the 8 Atlases linked below).")

@@ -1,0 +1,88 @@
+{
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "metal",
+      "intermediate"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "c:ingots/amaramber"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FFE09145",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "translate": "material.vyx.amaramber"
+    },
+    "name_prefix": ""
+  },
+  "properties": {
+    "silentgear:main": {
+      "armor": 18,
+      "armor/boots": 3,
+      "armor/chestplate": 7,
+      "armor/helmet": 3,
+      "armor/leggings": 5,
+      "armor_durability": 26,
+      "magic_armor": 11,
+      "armor_toughness": 3,
+      "attack_damage": 3.75,
+      "attack_speed": 0.0,
+      "charging_value": 0.95,
+      "draw_speed": 0.0,
+      "durability": 980,
+      "enchantment_value": 16,
+      "harvest_speed": 9.5,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "minecraft:incorrect_for_diamond_tool",
+        "level_hint": "3",
+        "name": "diamond"
+      },
+      "magic_damage": 4,
+      "projectile_accuracy": 1.1,
+      "projectile_speed": 1.0,
+      "ranged_damage": 1.88,
+      "rarity": 44,
+      "traits": [
+        {
+          "conditions": [
+            {
+              "type": "silentgear:material_ratio",
+              "ratio": 0.5
+            }
+          ],
+          "level": 2,
+          "trait": "silentgear:light"
+        },
+        {
+          "conditions": [
+            {
+              "type": "silentgear:material_ratio",
+              "ratio": 0.5
+            }
+          ],
+          "level": 2,
+          "trait": "silentgear:flexible"
+        }
+      ]
+    },
+    "silentgear:rod": {
+      "durability": {
+        "operation": "MULTIPLY_BASE",
+        "value": 0.12
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:light"
+        }
+      ]
+    }
+  }
+}

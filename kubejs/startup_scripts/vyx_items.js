@@ -39,3 +39,44 @@ StartupEvents.registry('item', event => {
     .glow(true)
     .tooltip('§7Endgame convergence catalyst for Orbital & Chaos mastery.')
 })
+
+// Shared reload-safe hook tables allocated in startup_scripts (never assign global.X = ... in server/client scripts).
+global.VYX_WAYPOINT_SYNC = global.VYX_WAYPOINT_SYNC || {}
+global.VYX_SKILLS_HOOKS = global.VYX_SKILLS_HOOKS || {}
+global.VYX_ATMOSPHERE_HOOKS = global.VYX_ATMOSPHERE_HOOKS || {}
+global.VYX_CLIENT_STATUS = global.VYX_CLIENT_STATUS || {}
+global.VYX_FEAST_EXTRA_MEALS = global.VYX_FEAST_EXTRA_MEALS || [
+  'hybrid_aquatic:cooked_clam',
+  'hybrid_aquatic:cooked_crab',
+  'hybrid_aquatic:cooked_crayfish',
+  'hybrid_aquatic:cooked_fish_meat',
+  'hybrid_aquatic:cooked_fish_steak',
+  'hybrid_aquatic:cooked_lobster',
+  'hybrid_aquatic:cooked_lobster_tail',
+  'hybrid_aquatic:cooked_mussel',
+  'hybrid_aquatic:cooked_shrimp',
+  'hybrid_aquatic:cooked_tentacle',
+]
+
+// NeoForge PlayerChangedDimensionEvent bridge for waypoint & atmosphere resync (warn only in startup scripts).
+try {
+  var VyxItemsDimChangeEvent = Java.loadClass('net.neoforged.neoforge.event.entity.player.PlayerEvent$PlayerChangedDimensionEvent')
+  NativeEvents.onEvent(VyxItemsDimChangeEvent, event => {
+    try {
+      if (global.VYX_WAYPOINT_SYNC && typeof global.VYX_WAYPOINT_SYNC.onDimChange === 'function') {
+        global.VYX_WAYPOINT_SYNC.onDimChange(event)
+      }
+    } catch (we) {
+      console.warn('[Vyx Items] waypoint onDimChange error: ' + we)
+    }
+    try {
+      if (global.VYX_ATMOSPHERE_HOOKS && typeof global.VYX_ATMOSPHERE_HOOKS.onDimChange === 'function') {
+        global.VYX_ATMOSPHERE_HOOKS.onDimChange(event)
+      }
+    } catch (ae) {
+      console.warn('[Vyx Items] atmosphere onDimChange error: ' + ae)
+    }
+  })
+} catch (e) {
+  console.warn('[Vyx Items] PlayerChangedDimensionEvent bridge unavailable: ' + e)
+}

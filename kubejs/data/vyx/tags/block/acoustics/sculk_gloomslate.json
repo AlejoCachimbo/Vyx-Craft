@@ -1,0 +1,157 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "deeperdarker:chiseled_gloomslate",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:chiseled_sculk_stone",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:cobbled_gloomslate",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:cobbled_gloomslate_slab",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:cobbled_gloomslate_stairs",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:cobbled_gloomslate_wall",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:cobbled_sculk_stone",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:cobbled_sculk_stone_slab",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:cobbled_sculk_stone_stairs",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:cobbled_sculk_stone_wall",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:cut_gloomslate",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:cut_gloomslate_slab",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:cut_gloomslate_stairs",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:cut_gloomslate_wall",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:cut_sculk_stone",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:cut_sculk_stone_slab",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:cut_sculk_stone_stairs",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:cut_sculk_stone_wall",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:echo_soil",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:enriched_gloomslate_bricks",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:gloomslate",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:polished_gloomslate",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:polished_gloomslate_slab",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:polished_gloomslate_stairs",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:polished_gloomslate_wall",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:polished_sculk_stone",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:polished_sculk_stone_slab",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:polished_sculk_stone_stairs",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:polished_sculk_stone_wall",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:sculk_stone",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:smooth_gloomslate",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:smooth_gloomslate_slab",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:smooth_gloomslate_stairs",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:smooth_gloomslate_wall",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:smooth_sculk_stone",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:smooth_sculk_stone_slab",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:smooth_sculk_stone_stairs",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:smooth_sculk_stone_wall",
+      "required": false
+    }
+  ]
+}

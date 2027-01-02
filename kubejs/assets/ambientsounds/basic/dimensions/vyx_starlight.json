@@ -1,0 +1,57 @@
+{
+  "name": "vyx_starlight",
+  "dimension-names": [
+    "eternal_starlight:starlight"
+  ],
+  "biome-selector": {
+    "always": false
+  },
+  "regions": [
+    {
+      "name": "starlight_wilds",
+      "volume": 0.3,
+      "sound-collections": [
+        "wind"
+      ],
+      "sounds": [
+        {
+          "name": "starlight-crickets",
+          "category": "cricket_night",
+          "files": [
+            "ambientsounds:animals.cricket-night",
+            "ambientsounds:animals.cricket-night2"
+          ],
+          "features": [
+            "tree"
+          ],
+          "volume": 0.25
+        },
+        {
+          "name": "starlight-owl",
+          "category": "bird_night",
+          "files": [
+            "ambientsounds:animals.owl"
+          ],
+          "features": [
+            "tree"
+          ],
+          "pause": {
+            "min": 600,
+            "max": 2000
+          },
+          "volume": 0.25
+        }
+      ]
+    },
+    {
+      "name": "starlight_dark_swamp",
+      "biomes": [
+        "dark_swamp"
+      ],
+      "volume": 0.3,
+      "sound-collections": [
+        "suspense"
+      ]
+    }
+  ]
+}

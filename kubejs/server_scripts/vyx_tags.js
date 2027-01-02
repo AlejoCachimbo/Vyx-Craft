@@ -405,4 +405,204 @@ ServerEvents.tags('item', event => {
     'divinerpg:arksiane_lump',
     'mekanism:pellet_antimatter',
   ])
+
+  // === VYX PATH EMBLEM, PARAGON, KEYSTONE & 110-APEX CREST TAGS ===
+  // Used by Legendary Tooltips frame definitions, EMI categories, and cross-mod selectors.
+  event.add('vyx:main_emblems', [
+    'vyx:emblem_engineer',
+    'vyx:emblem_archmage',
+    'vyx:emblem_occultist',
+    'vyx:emblem_warrior',
+    'vyx:emblem_primordial',
+  ])
+
+  event.add('vyx:paragon_emblems', [
+    'vyx:paragon_engineer',
+    'vyx:paragon_archmage',
+    'vyx:paragon_occultist',
+    'vyx:paragon_warrior',
+    'vyx:paragon_primordial',
+  ])
+
+  event.add('vyx:spec_emblems', [
+    // Engineer
+    'vyx:emblem_contraption',
+    'vyx:emblem_railbaron',
+    'vyx:emblem_skycaptain',
+    'vyx:emblem_industrialist',
+    'vyx:emblem_atomic',
+    'vyx:emblem_network',
+    // Archmage
+    'vyx:emblem_battlemage',
+    'vyx:emblem_sourceweaver',
+    'vyx:emblem_thaumic',
+    'vyx:emblem_stargazer',
+    'vyx:emblem_enchanter',
+    'vyx:emblem_riftarcanist',
+    // Occultist
+    'vyx:emblem_vampire',
+    'vyx:emblem_necromancer',
+    'vyx:emblem_bloodmage',
+    'vyx:emblem_reaper',
+    'vyx:emblem_demonologist',
+    'vyx:emblem_witch',
+    // Warrior
+    'vyx:emblem_bladeforged',
+    'vyx:emblem_ranger',
+    'vyx:emblem_artillerist',
+    'vyx:emblem_relichunter',
+    'vyx:emblem_slayer',
+    'vyx:emblem_divine',
+    // Primordial
+    'vyx:emblem_werewolf',
+    'vyx:emblem_dragonlord',
+    'vyx:emblem_mariner',
+    'vyx:emblem_beasttamer',
+    'vyx:emblem_realmwalker',
+    'vyx:emblem_druid',
+  ])
+
+  event.add('vyx:keystones', [
+    'vyx:keystone_starbound',
+    'vyx:keystone_celestial',
+    'vyx:keystone_sanguine',
+    'vyx:keystone_necrotic',
+    'vyx:keystone_coven',
+    'vyx:keystone_thaumic',
+    'vyx:keystone_skyforged',
+    'vyx:keystone_pressure',
+    'vyx:keystone_ballistic',
+    'vyx:keystone_divine',
+    'vyx:keystone_spellsteel',
+    'vyx:keystone_beast',
+  ])
+
+  event.add('vyx:pure_apex_crests', [
+    // Engineer (6)
+    'vyx:crest_grandartificer',
+    'vyx:crest_singularityarch',
+    'vyx:crest_titanfoundry',
+    'vyx:crest_omnigridadmiral',
+    'vyx:crest_ironfreightmaster',
+    'vyx:crest_stratospheresov',
+    // Archmage (6)
+    'vyx:crest_grandmagister',
+    'vyx:crest_astralthaumaturge',
+    'vyx:crest_spellforgesavant',
+    'vyx:crest_nexusarchon',
+    'vyx:crest_arcaneinquisitor',
+    'vyx:crest_celestialartificer',
+    // Occultist (6)
+    'vyx:crest_bloodbinder',
+    'vyx:crest_undyingsovereign',
+    'vyx:crest_nightmaredemon',
+    'vyx:crest_crimsonsoulwitch',
+    'vyx:crest_sanguinepactlord',
+    'vyx:crest_nightshadevampire',
+    // Warrior (6)
+    'vyx:crest_warmaster',
+    'vyx:crest_godslayer',
+    'vyx:crest_vanguardparagon',
+    'vyx:crest_siegestalker',
+    'vyx:crest_dreadnoughtknight',
+    'vyx:crest_relicmarksman',
+    // Primordial (6)
+    'vyx:crest_beastrider',
+    'vyx:crest_worldshaper',
+    'vyx:crest_wyrmtidesovereign',
+    'vyx:crest_moongrovealpha',
+    'vyx:crest_primalleviathan',
+    'vyx:crest_wildwoodpilgrim',
+  ])
+
+  event.add('vyx:hybrid_apex_crests', [
+    // Atlas 1: Magitech & Forge (10)
+    'vyx:crest_technomancer',
+    'vyx:crest_spellwright',
+    'vyx:crest_soulmachinist',
+    'vyx:crest_bloodengineer',
+    'vyx:crest_biomachinist',
+    'vyx:crest_sanguinemainframe',
+    'vyx:crest_arcreactorsmith',
+    'vyx:crest_crimsonreactor',
+    'vyx:crest_clockworkenchanter',
+    'vyx:crest_solarforgewarden',
+    // Atlas 2: Engines, Rails & Sky (10)
+    'vyx:crest_rocketeer',
+    'vyx:crest_riftrail',
+    'vyx:crest_ironcommando',
+    'vyx:crest_frontierfleet',
+    'vyx:crest_abyssalautomaton',
+    'vyx:crest_spiritlineexpress',
+    'vyx:crest_phantomcovenline',
+    'vyx:crest_crimsoncorsair',
+    'vyx:crest_covenskyfleet',
+    'vyx:crest_hellfirewartrain',
+    // Atlas 3: War, Steel & Ordnance (10)
+    'vyx:crest_powertrooper',
+    'vyx:crest_skyraider',
+    'vyx:crest_siegemaster',
+    'vyx:crest_dragonsmith',
+    'vyx:crest_radiantpaladin',
+    'vyx:crest_aegisvanguard',
+    'vyx:crest_arcanefoundry',
+    'vyx:crest_orbitalexterminator',
+    'vyx:crest_planarbombardier',
+    'vyx:crest_dreadartillerist',
+    // Atlas 4: Blood, Blade & Shadow (10)
+    'vyx:crest_blooddragon',
+    'vyx:crest_sanguineoverlord',
+    'vyx:crest_bloodknight',
+    'vyx:crest_gravehunter',
+    'vyx:crest_soulreaver',
+    'vyx:crest_soulskinner',
+    'vyx:crest_bloodmoonpredator',
+    'vyx:crest_demonberserker',
+    'vyx:crest_soulexecutioner',
+    'vyx:crest_blightedreaver',
+    // Atlas 5: Coven, Soul & Necromancy (10)
+    'vyx:crest_warlock',
+    'vyx:crest_plaguewitch',
+    'vyx:crest_abyssalsovereign',
+    'vyx:crest_dreadmechanist',
+    'vyx:crest_cursebreaker',
+    'vyx:crest_dracolich',
+    'vyx:crest_starlitironlich',
+    'vyx:crest_sanguinebotanist',
+    'vyx:crest_familiararchon',
+    'vyx:crest_voidspellsinger',
+    // Atlas 6: Dragon, Beast & Tide (10)
+    'vyx:crest_dragonsorcerer',
+    'vyx:crest_moonseer',
+    'vyx:crest_wildwarden',
+    'vyx:crest_wyrmbinder',
+    'vyx:crest_tidecaller',
+    'vyx:crest_hexstalker',
+    'vyx:crest_leviathanhunter',
+    'vyx:crest_mythiclycan',
+    'vyx:crest_radiantwildhunter',
+    'vyx:crest_tidalbotanist',
+    // Atlas 7: Starlight, Rift & Runes (10)
+    'vyx:crest_thaumicwarrior',
+    'vyx:crest_arcanearcher',
+    'vyx:crest_voidpilgrim',
+    'vyx:crest_starforged',
+    'vyx:crest_runicmainframe',
+    'vyx:crest_chronoartificer',
+    'vyx:crest_cyberspellblade',
+    'vyx:crest_arcanerelicshot',
+    'vyx:crest_eclipseharbinger',
+    'vyx:crest_celestialoracle',
+    // Atlas 8: Realms, Relics & Convergence (10)
+    'vyx:crest_relictamer',
+    'vyx:crest_treasurehunter',
+    'vyx:crest_astralnavigator',
+    'vyx:crest_dimensionalstalker',
+    'vyx:crest_riftwyrmadmiral',
+    'vyx:crest_ironrelichunter',
+    'vyx:crest_riftbladetamer',
+    'vyx:crest_astralmonarch',
+    'vyx:crest_safarifoundry',
+    'vyx:crest_moonrailstalker',
+  ])
 })

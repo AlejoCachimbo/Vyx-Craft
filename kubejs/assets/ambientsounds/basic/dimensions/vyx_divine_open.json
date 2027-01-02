@@ -1,0 +1,39 @@
+{
+  "name": "vyx_divine_open",
+  "dimension-names": [
+    "divinerpg:eden",
+    "divinerpg:wildwood",
+    "divinerpg:apalachia",
+    "divinerpg:skythern"
+  ],
+  "surface-selector": {
+    "regions": [
+      "surface"
+    ]
+  },
+  "regions": [
+    {
+      "name": "divine_breeze",
+      "volume": 0.2,
+      "sound-collections": [
+        "wind"
+      ],
+      "sounds": [
+        {
+          "name": "wind-in-leaves",
+          "category": "wind",
+          "files": [
+            "ambientsounds:wind.wind-in-leaves"
+          ],
+          "air": {
+            "min": 0.5
+          },
+          "features": [
+            "tree"
+          ],
+          "volume": 0.2
+        }
+      ]
+    }
+  ]
+}

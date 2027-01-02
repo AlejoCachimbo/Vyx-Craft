@@ -3,6 +3,8 @@ set -euo pipefail
 cd "$(dirname "$0")"
 if [[ -n ${JAVA_HOME:-} ]]; then
     export PATH="$JAVA_HOME/bin:$PATH"
+elif ! command -v javac >/dev/null 2>&1 && [[ -x /home/alejo/.cache/vyx-testserver/jdk/bin/javac ]]; then
+    export PATH="/home/alejo/.cache/vyx-testserver/jdk/bin:$PATH"
 fi
 
 mkdir -p dist/deps

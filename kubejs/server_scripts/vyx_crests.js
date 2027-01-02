@@ -1,5 +1,5 @@
 // Vyx-Craft 2-Slot Active Buff System — Main/Paragon Emblems (Slot 1),
-// 30 Specialization Emblems & 50 Triple Apex Crests (Slot 2), Path Harmony, & /vyx buffs
+// 30 Specialization Emblems & 110 Triple Apex Crests (Slot 2), Path Harmony, & /vyx buffs
 // (NeoForge 1.21.1 · KubeJS 7)
 // Reads global.VYX_MAIN_BUFFS / VYX_MAIN_MOD_IDS / VYX_SPEC_BUFFS / VYX_CRESTS / VYX_CREST_MOD_IDS
 // from startup_scripts/vyx_crests.js.
@@ -188,6 +188,63 @@ function vyxGetHarmonyLevel(player) {
   if (matches >= 3) return 2
   if (matches >= 1) return 1
   return 0
+}
+
+// Tracks which Pure Path Masters (out of 6 per Main Path) a player has unlocked via attunement or inventory.
+// Paragon Ascension unlocks cleanly once any 2 of the 6 Pure Path Masters on that Main Path are mastered.
+function vyxRecordPureMaster(player, crestSlug) {
+  if (!player || !player.persistentData || !global.VYX_CRESTS) return
+  var c = global.VYX_CRESTS[crestSlug]
+  if (!c || !c.isPure || !c.mainPath) return
+  var pKey = 'vyx_pure_mastered_' + c.mainPath
+  var raw = String(player.persistentData.getString(pKey) || '')
+  var parts = raw ? raw.split(',') : []
+  if (parts.indexOf(crestSlug) === -1) {
+    parts.push(crestSlug)
+    player.persistentData.putString(pKey, parts.join(','))
+  }
+}
+
+function vyxGetParagonProgress(player, mainPath) {
+  var mainDef = global.VYX_MAIN_BUFFS ? global.VYX_MAIN_BUFFS[mainPath] : null
+  var pool = (mainDef && mainDef.purePair) ? mainDef.purePair : []
+  var required = (mainDef && mainDef.paragonRequired) ? mainDef.paragonRequired : 2
+  var seen = {}
+  if (player && player.persistentData) {
+    var raw = String(player.persistentData.getString('vyx_pure_mastered_' + mainPath) || '')
+    if (raw) {
+      var saved = raw.split(',')
+      for (var i = 0; i < saved.length; i++) {
+        if (pool.indexOf(saved[i]) !== -1) seen[saved[i]] = true
+      }
+    }
+    var curS2 = vyxCrestGetAttuned(player)
+    if (curS2 && pool.indexOf(curS2) !== -1) seen[curS2] = true
+  }
+  if (player && player.inventory) {
+    try {
+      var sz = player.inventory.getContainerSize()
+      for (var s = 0; s < sz; s++) {
+        var st = player.inventory.getItem(s)
+        if (!st || st.isEmpty()) continue
+        var id = String(st.id)
+        if (id.indexOf('vyx:crest_') === 0) {
+          var cSlug = id.substring('vyx:crest_'.length)
+          if (pool.indexOf(cSlug) !== -1) seen[cSlug] = true
+        }
+      }
+    } catch (e) {
+      vyxCrestErr('paragonScanInv', e)
+    }
+  }
+  var slugs = Object.keys(seen)
+  return {
+    count: slugs.length,
+    required: required,
+    total: pool.length,
+    unlocked: slugs.length >= required,
+    mastered: slugs,
+  }
 }
 
 function vyxCrestPlaySound(player, soundId, volume, pitch) {
@@ -946,6 +1003,46 @@ function vyxCrestOutgoingDamage(target, source, attacker, dmg) {
         if (hpRatio < 0.35) mult *= 1.12
       } else if (slot2 === 'starforged') {
         if (isMelee && target.isOnFire()) mult *= 1.12
+      // ---- 60 New Apex Crests (20 Pure Masters + 40 Cross-Path Hybrids) ----
+      } else if (slot2 === 'titanfoundry') {
+        if (isMelee && target.isOnFire()) mult *= 1.14
+      } else if (slot2 === 'arcaneinquisitor') {
+        if ((isSpell || isMelee) && vyxCrestManaRatio(attacker) > 0.70) mult *= 1.12
+      } else if (slot2 === 'crimsonsoulwitch' || slot2 === 'phantomcovenline' || slot2 === 'blightedreaver') {
+        if (hpRatio < 0.35) mult *= 1.12
+      } else if (slot2 === 'sanguinepactlord') {
+        if (hpRatio < 0.35) mult *= 1.10
+      } else if (slot2 === 'vanguardparagon' || slot2 === 'dreadnoughtknight' || slot2 === 'orbitalexterminator' || slot2 === 'mythiclycan') {
+        if (isBoss) mult *= 1.12
+      } else if (slot2 === 'siegestalker') {
+        if (isProj && (projInfo.dist > 18.0 || projInfo.airborne)) mult *= 1.16
+      } else if (slot2 === 'relicmarksman') {
+        if (isProj && projInfo.dist > 18.0) mult *= 1.16
+      } else if (slot2 === 'wyrmtidesovereign' || slot2 === 'primalleviathan') {
+        if (vyxCrestIsRidingLiving(attacker) || vyxCrestIsWet(attacker) || target.isOnFire()) mult *= 1.14
+      } else if (slot2 === 'blooddragon') {
+        if (vyxCrestIsRidingLiving(attacker) || target.isOnFire()) mult *= 1.14
+      } else if (slot2 === 'dragonsorcerer') {
+        if (vyxCrestIsRidingLiving(attacker) || target.isOnFire()) mult *= 1.12
+      } else if (slot2 === 'riftwyrmadmiral') {
+        if (vyxCrestIsRidingLiving(attacker) || !attacker.onGround()) mult *= 1.12
+      } else if (slot2 === 'abyssalautomaton') {
+        if (vyxCrestIsWet(attacker)) mult *= 1.14
+      } else if (slot2 === 'arcanefoundry') {
+        if (target.isOnFire()) mult *= 1.12
+      } else if (slot2 === 'leviathanhunter') {
+        if (vyxCrestIsWet(attacker)) mult *= 1.14
+        if (isBoss) mult *= 1.10
+      } else if (slot2 === 'soulexecutioner') {
+        if (isBoss || hpRatio < 0.35) mult *= 1.14
+      } else if (slot2 === 'planarbombardier') {
+        if (isProj && projInfo.airborne) mult *= 1.14
+      } else if (slot2 === 'arcanerelicshot' || slot2 === 'radiantwildhunter') {
+        if (isProj && projInfo.dist > 18.0) mult *= 1.14
+      } else if (slot2 === 'dreadartillerist') {
+        if (vyxCrestIsWet(attacker) || hpRatio < 0.35) mult *= 1.14
+      } else if (slot2 === 'bloodmoonpredator') {
+        if (isProj && projInfo.dist > 18.0) mult *= 1.12
       }
     }
 
@@ -974,18 +1071,36 @@ function vyxCrestIncomingDamage(target, source, dmg) {
     var attacker = source.actual
     var fromBoss = !!(attacker && vyxCrestIsBoss(attacker))
 
+    var isExpl = (tidIn === 'minecraft:explosion' || tidIn === 'minecraft:player_explosion' || tidIn === 'minecraft:fireball' || tidIn.indexOf('explosion') >= 0)
+    var isFire = (tidIn === 'minecraft:in_fire' || tidIn === 'minecraft:on_fire' || tidIn === 'minecraft:lava' || tidIn === 'minecraft:hot_floor' || tidIn === 'minecraft:fireball')
+
     if (slot2.indexOf('spec:') === 0) {
       var sp = slot2.substring(5)
-      if (sp === 'artillerist' && (tidIn === 'minecraft:explosion' || tidIn === 'minecraft:player_explosion' || tidIn === 'minecraft:fireball' || tidIn.indexOf('explosion') >= 0)) mult *= 0.90
+      if (sp === 'artillerist' && isExpl) mult *= 0.90
       else if (sp === 'riftarcanist' && outsideOW) mult *= 0.94
       else if (sp === 'realmwalker' && vyxCrestIsOuterRealm(target.level)) mult *= 0.93
       else if (sp === 'divine' && fromBoss) mult *= 0.94
     } else {
-      if ((slot2 === 'astralthaumaturge' || slot2 === 'worldshaper' || slot2 === 'treasurehunter' || slot2 === 'voidpilgrim') && outsideOW) {
+      if ((slot2 === 'astralthaumaturge' || slot2 === 'worldshaper' || slot2 === 'treasurehunter' || slot2 === 'voidpilgrim' ||
+           slot2 === 'nexusarchon' || slot2 === 'celestialartificer' || slot2 === 'wyrmtidesovereign' || slot2 === 'wildwoodpilgrim') && outsideOW) {
         mult *= 0.90
-      } else if ((slot2 === 'riftrail' || slot2 === 'soulskinner' || slot2 === 'astralnavigator' || slot2 === 'dimensionalstalker') && outsideOW) {
+      } else if ((slot2 === 'riftrail' || slot2 === 'soulskinner' || slot2 === 'astralnavigator' || slot2 === 'dimensionalstalker' ||
+                  slot2 === 'riftwyrmadmiral' || slot2 === 'orbitalexterminator' || slot2 === 'eclipseharbinger' ||
+                  slot2 === 'riftbladetamer' || slot2 === 'safarifoundry' || slot2 === 'moonrailstalker') && outsideOW) {
         mult *= 0.92
-      } else if (slot2 === 'aegisvanguard' && fromBoss) {
+      } else if (slot2 === 'planarbombardier') {
+        if (outsideOW) mult *= 0.90
+        if (isExpl) mult *= 0.88
+      } else if (slot2 === 'ironfreightmaster' && (isFire || isExpl)) {
+        mult *= 0.90
+      } else if ((slot2 === 'dreadnoughtknight' || slot2 === 'arcanefoundry') && isExpl) {
+        mult *= 0.85
+      } else if (slot2 === 'hellfirewartrain' && isExpl) {
+        mult *= 0.88
+      } else if (slot2 === 'vanguardparagon' && fromBoss) {
+        mult *= 0.90
+      } else if ((slot2 === 'aegisvanguard' || slot2 === 'relicmarksman' || slot2 === 'dracolich' ||
+                  slot2 === 'celestialoracle' || slot2 === 'radiantwildhunter' || slot2 === 'astralmonarch') && fromBoss) {
         mult *= 0.92
       }
     }
@@ -1137,6 +1252,7 @@ function vyxHandleSlot2Use(player, slot2Key, title) {
 
   pdata.putString('vyx_crest', slot2Key)
   pdata.putLong('vyx_crest_cd_until', now + VYX_BUFF_SWITCH_COOLDOWN_TICKS)
+  if (slot2Key.indexOf('spec:') !== 0) vyxRecordPureMaster(player, slot2Key)
   vyxCrestSyncModifiers(player)
 
   var harmony = vyxGetHarmonyLevel(player)
@@ -1220,7 +1336,11 @@ PlayerEvents.cloned(event => {
     var oldData = event.oldPlayer ? event.oldPlayer.persistentData : null
     var newData = event.entity ? event.entity.persistentData : null
     if (oldData && newData) {
-      var keys = ['vyx_main_buff', 'vyx_crest']
+      var keys = [
+        'vyx_main_buff', 'vyx_crest',
+        'vyx_pure_mastered_engineer', 'vyx_pure_mastered_archmage',
+        'vyx_pure_mastered_occultist', 'vyx_pure_mastered_warrior', 'vyx_pure_mastered_primordial',
+      ]
       for (var i = 0; i < keys.length; i++) {
         var v = String(oldData.getString(keys[i]) || '')
         if (v) newData.putString(keys[i], v)
@@ -1268,6 +1388,7 @@ if (global.VYX_CREST_HOOKS) {
   global.VYX_CREST_HOOKS.handleUse = vyxCrestHandleUse
   global.VYX_CREST_HOOKS.syncModifiers = vyxCrestSyncModifiers
   global.VYX_CREST_HOOKS.getHarmonyLevel = vyxGetHarmonyLevel
+  global.VYX_CREST_HOOKS.getParagonProgress = vyxGetParagonProgress
 }
 
 // =========================================================================
@@ -1276,6 +1397,8 @@ if (global.VYX_CREST_HOOKS) {
 var VYX_PROJ_TRACK_SPECS = { 'spec:ranger': true, 'spec:artillerist': true }
 var VYX_PROJ_TRACK_APEX = {
   siegemaster: true, skyraider: true, warmaster: true, ironcommando: true,
+  siegestalker: true, relicmarksman: true, planarbombardier: true, arcanerelicshot: true,
+  bloodmoonpredator: true, radiantwildhunter: true, riftwyrmadmiral: true, dreadartillerist: true,
 }
 
 EntityEvents.spawned(event => {
@@ -1345,6 +1468,14 @@ EntityEvents.afterHurt(event => {
       } else if (tSlot2 === 'radiantpaladin' && target.isBlocking()) {
         if (vyxCrestCheckCooldown(target, 'radiantpaladin', 600)) {
           target.potionEffects.add('minecraft:absorption', 160, 0, false, true)
+        }
+      } else if ((tSlot2 === 'stratospheresov' || tSlot2 === 'riftwyrmadmiral' || tSlot2 === 'crimsoncorsair') && !target.onGround() && hpFrac < 0.35) {
+        if (vyxCrestCheckCooldown(target, tSlot2 + '_fall', 600)) {
+          target.potionEffects.add('minecraft:slow_falling', 120, 0, false, true)
+        }
+      } else if (tSlot2 === 'crimsonreactor' && hpFrac < 0.40) {
+        if (vyxCrestCheckCooldown(target, 'crimsonreactor', 1600)) {
+          target.potionEffects.add('minecraft:absorption', 200, 1, false, true)
         }
       }
       return
@@ -1443,6 +1574,48 @@ EntityEvents.afterHurt(event => {
       if (isMelee) {
         vyxCrestRestoreMana(attacker, 4)
         if (Math.random() < 0.12) attacker.heal(2.0)
+      }
+    } else if (aSlot2 === 'spellforgesavant' || aSlot2 === 'arcaneinquisitor') {
+      if (isMelee) vyxCrestRestoreMana(attacker, 6)
+    } else if (aSlot2 === 'crimsonsoulwitch') {
+      if ((isMelee || isSpell) && tid !== 'minecraft:wither' && Math.random() < 0.16) {
+        attacker.heal(3.0)
+        if (target.isLiving()) target.potionEffects.add('minecraft:wither', 80, 0, false, true)
+      }
+    } else if (aSlot2 === 'nightshadevampire' || aSlot2 === 'phantomcovenline' || aSlot2 === 'covenskyfleet') {
+      if (aSlot2 === 'covenskyfleet' && isMelee) vyxCrestRestoreMana(attacker, 4)
+      var hexChance = aSlot2 === 'nightshadevampire' ? 0.15 : 0.14
+      if (target.isLiving() && tid !== 'minecraft:wither' && tid !== 'minecraft:poison' && Math.random() < hexChance) {
+        var hexEff = Math.random() < 0.5 ? 'minecraft:poison' : 'minecraft:wither'
+        target.potionEffects.add(hexEff, 80, 0, false, true)
+      }
+    } else if (aSlot2 === 'vanguardparagon' || aSlot2 === 'dreadnoughtknight' || aSlot2 === 'cyberspellblade' || aSlot2 === 'demonberserker' || aSlot2 === 'riftbladetamer') {
+      if (aSlot2 === 'cyberspellblade' && isMelee) vyxCrestRestoreMana(attacker, 5)
+      if (target.isLiving() && isMelee && attacker.isSprinting()) {
+        target.potionEffects.add('minecraft:weakness', 80, 0, false, true)
+      }
+    } else if (aSlot2 === 'blooddragon') {
+      if ((isMelee || isSpell) && Math.random() < 0.16) {
+        if (target.isLiving()) target.setRemainingFireTicks(Math.max(Number(target.remainingFireTicks || 0), 80))
+        attacker.heal(vyxCrestIsRidingLiving(attacker) ? 5.0 : 3.0)
+      }
+    } else if (aSlot2 === 'sanguinemainframe' || aSlot2 === 'crimsonreactor') {
+      if ((isMelee || isSpell) && Math.random() < 0.12) attacker.heal(2.5)
+    } else if (aSlot2 === 'arcreactorsmith') {
+      if (isMelee) vyxCrestRestoreMana(attacker, 5)
+    } else if (aSlot2 === 'arcanerelicshot') {
+      if (isProj) {
+        var arsPi = vyxCrestProjDistAndAirborne(source, attacker, target)
+        if (arsPi.dist > 18.0) vyxCrestRestoreMana(attacker, 6)
+      }
+    } else if (aSlot2 === 'sanguinebotanist') {
+      if ((isProj || isSpell) && tid !== 'minecraft:poison' && Math.random() < 0.14) {
+        attacker.heal(2.5)
+        if (target.isLiving()) target.potionEffects.add('minecraft:poison', 80, 0, false, true)
+      }
+    } else if (aSlot2 === 'solarforgewarden') {
+      if (target.isLiving() && tid !== 'minecraft:wither' && Math.random() < 0.14) {
+        target.potionEffects.add('minecraft:wither', 80, 0, false, true)
       }
     }
   } catch (e) {
@@ -1562,6 +1735,89 @@ EntityEvents.death(event => {
         attacker.heal(Number(attacker.getMaxHealth()) * 0.08)
       }
       if (aSlot2 === 'runicmainframe') vyxCrestRestoreMana(attacker, 20)
+    } else if (aSlot2 === 'omnigridadmiral') {
+      vyxCrestChargeHeldFE(attacker, 3000)
+    } else if (aSlot2 === 'stratospheresov' || aSlot2 === 'abyssalautomaton' || aSlot2 === 'sanguinemainframe') {
+      vyxCrestChargeHeldFE(attacker, 2500)
+    } else if (aSlot2 === 'nexusarchon') {
+      if (isSpell) {
+        attacker.potionEffects.add('minecraft:haste', 160, 1, false, true)
+        attacker.giveExperiencePoints(12)
+      }
+    } else if (aSlot2 === 'celestialartificer') {
+      if (Math.random() < 0.08) attacker.giveExperiencePoints(16)
+    } else if (aSlot2 === 'nightmaredemon') {
+      if (vyxCrestCheckCooldown(attacker, 'nightmaredemon', 160)) {
+        attacker.heal(Number(attacker.getMaxHealth()) * 0.10)
+      }
+      if (VyxCrestGoetySouls) VyxCrestGoetySouls.increaseSouls(attacker, 20)
+    } else if (aSlot2 === 'sanguinepactlord') {
+      if (isSpell || isMeleeKill) {
+        vyxCrestRestoreMana(attacker, 25)
+        if (VyxCrestGoetySouls) VyxCrestGoetySouls.increaseSouls(attacker, 18)
+        attacker.heal(2.5)
+      }
+    } else if (aSlot2 === 'nightshadevampire') {
+      if (vyxCrestCheckCooldown(attacker, 'nightshadevampire', 180)) {
+        attacker.heal(Number(attacker.getMaxHealth()) * 0.10)
+      }
+    } else if (aSlot2 === 'siegestalker' || aSlot2 === 'relicmarksman' || aSlot2 === 'astralmonarch') {
+      vyxCrestDropRelicXP(entity, 0.05)
+    } else if (aSlot2 === 'ironrelichunter') {
+      vyxCrestDropRelicXP(entity, 0.05)
+      if (Math.random() < 0.06) attacker.giveExperiencePoints(14)
+    } else if (aSlot2 === 'blooddragon') {
+      if (vyxCrestCheckCooldown(attacker, 'blooddragon', 160)) {
+        attacker.heal(Number(attacker.getMaxHealth()) * 0.10)
+      }
+    } else if (aSlot2 === 'dragonsorcerer') {
+      if (isSpell) {
+        vyxCrestRestoreMana(attacker, 20)
+        attacker.potionEffects.add('minecraft:resistance', 120, 0, false, true)
+      }
+    } else if (aSlot2 === 'dracolich' || aSlot2 === 'demonberserker') {
+      if (VyxCrestGoetySouls) VyxCrestGoetySouls.increaseSouls(attacker, 15)
+    } else if (aSlot2 === 'crimsonreactor') {
+      vyxCrestRestoreMana(attacker, 18)
+    } else if (aSlot2 === 'cyberspellblade') {
+      vyxCrestChargeHeldFE(attacker, 2500)
+      attacker.potionEffects.add('minecraft:speed', 80, 0, true, false)
+    } else if (aSlot2 === 'clockworkenchanter') {
+      vyxCrestChargeHeldFE(attacker, 2000)
+      if (Math.random() < 0.08) attacker.giveExperiencePoints(14)
+    } else if (aSlot2 === 'arcanefoundry' || aSlot2 === 'solarforgewarden') {
+      vyxCrestRestoreMana(attacker, 15)
+    } else if (aSlot2 === 'spiritlineexpress' || aSlot2 === 'familiararchon') {
+      if (isSpell) {
+        vyxCrestRestoreMana(attacker, aSlot2 === 'familiararchon' ? 20 : 18)
+        if (VyxCrestGoetySouls) VyxCrestGoetySouls.increaseSouls(attacker, 10)
+      }
+    } else if (aSlot2 === 'crimsoncorsair') {
+      if (vyxCrestCheckCooldown(attacker, 'crimsoncorsair', 180)) {
+        attacker.heal(Number(attacker.getMaxHealth()) * 0.09)
+      }
+      if (isSpell) attacker.potionEffects.add('minecraft:haste', 160, 0, false, true)
+    } else if (aSlot2 === 'hellfirewartrain') {
+      if (VyxCrestGoetySouls) VyxCrestGoetySouls.increaseSouls(attacker, 12)
+    } else if (aSlot2 === 'mythiclycan') {
+      if (Math.random() < 0.06) attacker.giveExperiencePoints(14)
+    } else if (aSlot2 === 'soulexecutioner') {
+      if (Math.random() < 0.06) attacker.giveExperiencePoints(16)
+    } else if (aSlot2 === 'arcanerelicshot' || aSlot2 === 'blightedreaver') {
+      vyxCrestDropRelicXP(entity, 0.04)
+    } else if (aSlot2 === 'bloodmoonpredator') {
+      if (vyxCrestCheckCooldown(attacker, 'bloodmoonpredator', 180)) {
+        attacker.heal(Number(attacker.getMaxHealth()) * 0.09)
+      }
+    } else if (aSlot2 === 'eclipseharbinger') {
+      if (vyxCrestCheckCooldown(attacker, 'eclipseharbinger', 200)) {
+        attacker.heal(Number(attacker.getMaxHealth()) * 0.08)
+      }
+    } else if (aSlot2 === 'voidspellsinger') {
+      if (isSpell) {
+        vyxCrestRestoreMana(attacker, 22)
+        attacker.potionEffects.add('minecraft:haste', 160, 0, false, true)
+      }
     }
   } catch (e) {
     vyxCrestErr('death', e)
@@ -1580,6 +1836,10 @@ BlockEvents.broken(event => {
         player.giveExperiencePoints(6)
         vyxCrestRestoreMana(player, 5)
       }
+    } else if (slot2 === 'titanfoundry' || slot2 === 'clockworkenchanter') {
+      if (Math.random() < 0.06) player.giveExperiencePoints(6)
+    } else if (slot2 === 'tidalbotanist') {
+      if (Math.random() < 0.05) player.giveExperiencePoints(5)
     }
   } catch (e) {
     vyxCrestErr('blockBroken', e)
@@ -1591,8 +1851,11 @@ ItemEvents.foodEaten(event => {
     var entity = event.entity
     if (!entity || !entity.isPlayer() || entity.level.isClientSide()) return
     var slot2 = vyxCrestGetAttuned(entity)
-    if (slot2 !== 'cursebreaker') return
-    vyxCrestCleanse(entity, 2.0, 'cursebreaker_eat', 400)
+    if (slot2 === 'cursebreaker') {
+      vyxCrestCleanse(entity, 2.0, 'cursebreaker_eat', 400)
+    } else if (slot2 === 'celestialoracle') {
+      vyxCrestCleanse(entity, 2.0, 'celestialoracle_eat', 400)
+    }
   } catch (e) {
     vyxCrestErr('foodEaten', e)
   }
@@ -1847,6 +2110,159 @@ function vyxCrestTickPlayer(player) {
     }
   } else if (slot2 === 'dimensionalstalker') {
     vyxCrestBuffCompanions(player, -1, 0, true)
+  } else if (slot2 === 'titanfoundry') {
+    if (vyxCrestIsHoldingTool(player)) {
+      player.potionEffects.add('minecraft:haste', 45, 1, true, false)
+    }
+  } else if (slot2 === 'omnigridadmiral' || slot2 === 'hellfirewartrain') {
+    if (vyxCrestOnTrain(player) || vyxCrestHasNearbyTeammate(player)) {
+      player.potionEffects.add('minecraft:speed', 45, 0, true, false)
+      player.potionEffects.add('minecraft:haste', 45, 0, true, false)
+    }
+  } else if (slot2 === 'ironfreightmaster') {
+    var onTr = vyxCrestOnTrain(player)
+    if (onTr) player.potionEffects.add('minecraft:speed', 45, 0, true, false)
+    if (onTr || vyxCrestIsHoldingTool(player)) {
+      player.potionEffects.add('minecraft:haste', 45, 1, true, false)
+    }
+  } else if (slot2 === 'stratospheresov') {
+    if (vyxCrestIsOtherPlanet(player.level) || Number(player.y) > 150.0) {
+      player.potionEffects.add('minecraft:resistance', 45, 0, true, false)
+    }
+    var ssHp = Number(player.getMaxHealth()) > 0 ? Number(player.getHealth()) / Number(player.getMaxHealth()) : 1.0
+    if (!player.onGround() && ssHp < 0.35 && vyxCrestCheckCooldown(player, 'stratospheresov_fall', 600)) {
+      player.potionEffects.add('minecraft:slow_falling', 120, 0, false, true)
+    }
+  } else if (slot2 === 'spellforgesavant') {
+    if (vyxCrestIsNightOpenSky(player)) {
+      player.potionEffects.add('minecraft:night_vision', 260, 0, true, false)
+      nightSPBonus = Math.max(nightSPBonus, 0.14)
+    }
+  } else if (slot2 === 'celestialartificer' || slot2 === 'dragonsorcerer') {
+    if (vyxCrestIsNightOpenSky(player)) {
+      nightSPBonus = Math.max(nightSPBonus, 0.12)
+    }
+  } else if (slot2 === 'nightmaredemon' || slot2 === 'nightshadevampire') {
+    vyxCrestBuffCompanions(player, 1, -1, false)
+  } else if (slot2 === 'wyrmtidesovereign' || slot2 === 'abyssalautomaton' || slot2 === 'leviathanhunter') {
+    if (vyxCrestIsWet(player)) {
+      player.potionEffects.add('minecraft:water_breathing', 45, 0, true, false)
+      player.potionEffects.add('minecraft:dolphins_grace', 45, 0, true, false)
+    }
+  } else if (slot2 === 'moongrovealpha') {
+    if (vyxCrestIsNightOpenSky(player)) {
+      player.potionEffects.add('minecraft:strength', 45, 0, true, false)
+      player.potionEffects.add('minecraft:night_vision', 260, 0, true, false)
+    }
+    if (vyxCrestIsOutdoors(player)) vyxCrestExtendRegen(player, 0)
+    vyxCrestBuffCompanions(player, 0, 0, true)
+  } else if (slot2 === 'primalleviathan') {
+    if (vyxCrestIsWet(player)) {
+      player.potionEffects.add('minecraft:water_breathing', 45, 0, true, false)
+      player.potionEffects.add('minecraft:dolphins_grace', 45, 0, true, false)
+    }
+    if (vyxCrestIsNightOpenSky(player)) {
+      player.potionEffects.add('minecraft:strength', 45, 0, true, false)
+    }
+  } else if (slot2 === 'wildwoodpilgrim') {
+    if (vyxCrestIsOutdoors(player)) vyxCrestExtendRegen(player, 0)
+    vyxCrestBuffCompanions(player, 0, 0, true)
+  } else if (slot2 === 'dracolich') {
+    vyxCrestBuffCompanions(player, 1, 0, false)
+  } else if (slot2 === 'riftwyrmadmiral' || slot2 === 'crimsoncorsair') {
+    var rfHp = Number(player.getMaxHealth()) > 0 ? Number(player.getHealth()) / Number(player.getMaxHealth()) : 1.0
+    if (!player.onGround() && rfHp < 0.35 && vyxCrestCheckCooldown(player, slot2 + '_fall', 600)) {
+      player.potionEffects.add('minecraft:slow_falling', 120, 0, false, true)
+    }
+  } else if (slot2 === 'sanguinemainframe' || slot2 === 'voidspellsinger') {
+    vyxCrestBuffCompanions(player, 0, -1, false)
+  } else if (slot2 === 'arcreactorsmith') {
+    if (vyxCrestIsOtherPlanet(player.level) || Number(player.y) > 160.0) {
+      player.potionEffects.add('minecraft:resistance', 45, 0, true, false)
+    }
+    if (vyxCrestIsHoldingTool(player)) {
+      player.potionEffects.add('minecraft:haste', 45, 0, true, false)
+    }
+  } else if (slot2 === 'starlitironlich') {
+    if (vyxCrestIsNightOpenSky(player)) {
+      player.potionEffects.add('minecraft:night_vision', 260, 0, true, false)
+      nightSPBonus = Math.max(nightSPBonus, 0.12)
+    }
+    vyxCrestBuffCompanions(player, 0, 0, false)
+  } else if (slot2 === 'spiritlineexpress') {
+    if (vyxCrestOnTrain(player) || vyxCrestHasNearbyTeammate(player)) {
+      player.potionEffects.add('minecraft:speed', 45, 0, true, false)
+      player.potionEffects.add('minecraft:haste', 45, 0, true, false)
+    }
+    if (vyxCrestIsOutdoors(player)) vyxCrestExtendRegen(player, 0)
+  } else if (slot2 === 'phantomcovenline') {
+    if (vyxCrestOnTrain(player)) {
+      player.potionEffects.add('minecraft:speed', 45, 0, true, false)
+    }
+  } else if (slot2 === 'covenskyfleet') {
+    if (!player.onGround()) vyxCrestExtendRegen(player, 0)
+  } else if (slot2 === 'orbitalexterminator') {
+    if (vyxCrestIsOtherPlanet(player.level)) {
+      player.potionEffects.add('minecraft:resistance', 45, 0, true, false)
+    }
+  } else if (slot2 === 'mythiclycan' || slot2 === 'bloodmoonpredator') {
+    if (vyxCrestIsNightOpenSky(player)) {
+      player.potionEffects.add('minecraft:strength', 45, 0, true, false)
+      player.potionEffects.add('minecraft:night_vision', 260, 0, true, false)
+    }
+  } else if (slot2 === 'dreadartillerist') {
+    if (vyxCrestIsSubmerged(player)) {
+      player.potionEffects.add('minecraft:water_breathing', 45, 0, true, false)
+    }
+  } else if (slot2 === 'eclipseharbinger' || slot2 === 'celestialoracle') {
+    if (vyxCrestIsNightOpenSky(player)) {
+      player.potionEffects.add('minecraft:night_vision', 260, 0, true, false)
+      nightSPBonus = Math.max(nightSPBonus, 0.12)
+    }
+  } else if (slot2 === 'demonberserker') {
+    var dbHp = Number(player.getMaxHealth()) > 0 ? Number(player.getHealth()) / Number(player.getMaxHealth()) : 1.0
+    if (player.level.isNight() || dbHp < 0.55) {
+      player.potionEffects.add('minecraft:strength', 45, 0, true, false)
+    }
+  } else if (slot2 === 'sanguinebotanist' || slot2 === 'blightedreaver') {
+    if (vyxCrestIsOutdoors(player)) vyxCrestExtendRegen(player, 0)
+  } else if (slot2 === 'familiararchon') {
+    vyxCrestBuffCompanions(player, 0, 0, false)
+  } else if (slot2 === 'riftbladetamer') {
+    var rbMount = player.getVehicle()
+    if (rbMount && rbMount.isLiving() && rbMount.isAlive()) {
+      rbMount.potionEffects.add('minecraft:resistance', 45, 0, true, false)
+      rbMount.potionEffects.add('minecraft:strength', 45, 0, true, false)
+    }
+    vyxCrestBuffCompanions(player, 0, 0, true)
+  } else if (slot2 === 'radiantwildhunter' || slot2 === 'safarifoundry') {
+    var rwMount = player.getVehicle()
+    if (rwMount && rwMount.isLiving() && rwMount.isAlive()) {
+      rwMount.potionEffects.add('minecraft:resistance', 45, 0, true, false)
+    }
+    vyxCrestBuffCompanions(player, -1, 0, true)
+  } else if (slot2 === 'tidalbotanist') {
+    if (vyxCrestIsWet(player)) {
+      player.potionEffects.add('minecraft:water_breathing', 45, 0, true, false)
+      player.potionEffects.add('minecraft:dolphins_grace', 45, 0, true, false)
+    }
+    if (vyxCrestIsOutdoors(player)) vyxCrestExtendRegen(player, 0)
+  } else if (slot2 === 'astralmonarch') {
+    var amFly = player.isFallFlying() || !!(player.abilities && player.abilities.flying)
+    if (amFly) vyxCrestExtendRegen(player, 0)
+  } else if (slot2 === 'solarforgewarden') {
+    if (vyxCrestIsOtherPlanet(player.level) || Number(player.y) > 160.0) {
+      player.potionEffects.add('minecraft:resistance', 45, 0, true, false)
+    }
+  } else if (slot2 === 'moonrailstalker') {
+    if (vyxCrestIsNightOpenSky(player)) {
+      player.potionEffects.add('minecraft:strength', 45, 0, true, false)
+      player.potionEffects.add('minecraft:night_vision', 260, 0, true, false)
+    }
+    if (vyxCrestOnTrain(player) || vyxCrestHasNearbyTeammate(player)) {
+      player.potionEffects.add('minecraft:speed', 45, 0, true, false)
+      player.potionEffects.add('minecraft:haste', 45, 0, true, false)
+    }
   }
 
   vyxCrestUpdateNightSpellPower(player, nightSPBonus)
@@ -1913,6 +2329,10 @@ function vyxShowBuffs(ctx) {
     player.tell(Text.yellow('[Slot 1 · ' + tag1 + '] ').append(mainDef.isParagon ? Text.lightPurple(mainDef.title) : Text.gold(mainDef.title)))
     player.tell(Text.aqua('  Always-On: ' + mainDef.bonusText))
     player.tell(Text.gray('  Trait: ' + mainDef.traitText))
+    if (!mainDef.isParagon && mainDef.mainPath) {
+      var pProg = vyxGetParagonProgress(player, mainDef.mainPath)
+      player.tell(Text.darkGray('  Paragon Ascension: ' + pProg.count + '/' + pProg.required + ' Pure Path Masters (any 2 of ' + pProg.total + ')'))
+    }
     player.tell(Text.darkGray('  Swap Cooldown: ' + s1Cd))
   } else {
     player.tell(Text.yellow('[Slot 1 · Main Path] ').append(Text.darkGray('Empty (right-click a Main or Paragon Emblem)')))

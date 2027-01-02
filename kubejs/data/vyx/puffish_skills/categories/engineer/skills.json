@@ -1,0 +1,170 @@
+{
+  "root": {
+    "x": 0,
+    "y": 0,
+    "definition": "eng_root",
+    "root": true
+  },
+  "n1": {
+    "x": 0,
+    "y": -64,
+    "definition": "eng_pick_speed",
+    "root": false
+  },
+  "n2": {
+    "x": 0,
+    "y": -128,
+    "definition": "eng_shovel_speed",
+    "root": false
+  },
+  "n3l": {
+    "x": -64,
+    "y": -192,
+    "definition": "eng_pick_speed",
+    "root": false
+  },
+  "n3r": {
+    "x": 64,
+    "y": -192,
+    "definition": "eng_break_speed",
+    "root": false
+  },
+  "n4l": {
+    "x": -96,
+    "y": -256,
+    "definition": "eng_fortune_minor",
+    "root": false
+  },
+  "n4r": {
+    "x": 96,
+    "y": -256,
+    "definition": "eng_shovel_speed",
+    "root": false
+  },
+  "n5": {
+    "x": 0,
+    "y": -256,
+    "definition": "eng_break_speed",
+    "root": false
+  },
+  "n6": {
+    "x": 0,
+    "y": -320,
+    "definition": "eng_fortune_minor",
+    "root": false
+  },
+  "n_cap": {
+    "x": 0,
+    "y": -384,
+    "definition": "eng_cap_excavation",
+    "root": false
+  },
+  "sw1": {
+    "x": -64,
+    "y": 48,
+    "definition": "eng_repair_cost",
+    "root": false
+  },
+  "sw2": {
+    "x": -128,
+    "y": 96,
+    "definition": "eng_xp_gain",
+    "root": false
+  },
+  "sw3l": {
+    "x": -208,
+    "y": 96,
+    "definition": "eng_repair_cost",
+    "root": false
+  },
+  "sw3r": {
+    "x": -144,
+    "y": 176,
+    "definition": "eng_break_speed",
+    "root": false
+  },
+  "sw4l": {
+    "x": -272,
+    "y": 144,
+    "definition": "eng_xp_gain",
+    "root": false
+  },
+  "sw4r": {
+    "x": -208,
+    "y": 224,
+    "definition": "eng_repair_cost",
+    "root": false
+  },
+  "sw5": {
+    "x": -224,
+    "y": 160,
+    "definition": "eng_xp_gain",
+    "root": false
+  },
+  "sw6": {
+    "x": -288,
+    "y": 208,
+    "definition": "eng_repair_cost",
+    "root": false
+  },
+  "sw_cap": {
+    "x": -352,
+    "y": 256,
+    "definition": "eng_cap_artifice",
+    "root": false
+  },
+  "se1": {
+    "x": 64,
+    "y": 48,
+    "definition": "eng_crossbow_vel",
+    "root": false
+  },
+  "se2": {
+    "x": 128,
+    "y": 96,
+    "definition": "eng_fall_red",
+    "root": false
+  },
+  "se3l": {
+    "x": 144,
+    "y": 176,
+    "definition": "eng_crossbow_vel",
+    "root": false
+  },
+  "se3r": {
+    "x": 208,
+    "y": 96,
+    "definition": "eng_stamina",
+    "root": false
+  },
+  "se4l": {
+    "x": 208,
+    "y": 224,
+    "definition": "eng_fall_red",
+    "root": false
+  },
+  "se4r": {
+    "x": 272,
+    "y": 144,
+    "definition": "eng_crossbow_vel",
+    "root": false
+  },
+  "se5": {
+    "x": 224,
+    "y": 160,
+    "definition": "eng_stamina",
+    "root": false
+  },
+  "se6": {
+    "x": 288,
+    "y": 208,
+    "definition": "eng_fall_red",
+    "root": false
+  },
+  "se_cap": {
+    "x": 352,
+    "y": 256,
+    "definition": "eng_cap_ballistics",
+    "root": false
+  }
+}

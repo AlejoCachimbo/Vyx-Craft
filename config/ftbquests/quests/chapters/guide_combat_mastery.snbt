@@ -6,7 +6,7 @@
 	autofocus_id: "4A8D4E6EC14FD71F"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 91
+	order_index: 49
 	quest_links: [
 		{
 			id: "7FB606D860E95837"
@@ -18,9 +18,18 @@
 			hide_dependency_lines: true
 		}
 		{
+			id: "51F8148E65A652FB"
+			linked_quest: "122801CA8839D92B"
+			x: 0.0d
+			y: 9.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
 			id: "6C55478CECDF79EA"
 			linked_quest: "5DFAED126FE382A5"
-			x: 0.0d
+			x: 2.5d
 			y: 9.5d
 			shape: "hexagon"
 			size: 1.3d
@@ -29,7 +38,7 @@
 		{
 			id: "4D03DE001582E2A6"
 			linked_quest: "283BECD3195AA87C"
-			x: 2.5d
+			x: 5.0d
 			y: 9.5d
 			shape: "hexagon"
 			size: 1.3d
@@ -38,7 +47,7 @@
 		{
 			id: "63BF9CE64E7B8E2F"
 			linked_quest: "36159BF5FAF4BD6A"
-			x: 5.0d
+			x: 7.5d
 			y: 9.5d
 			shape: "hexagon"
 			size: 1.3d
@@ -47,7 +56,7 @@
 		{
 			id: "64319340897018B3"
 			linked_quest: "1994D2162821315A"
-			x: 7.5d
+			x: 10.0d
 			y: 9.5d
 			shape: "hexagon"
 			size: 1.3d

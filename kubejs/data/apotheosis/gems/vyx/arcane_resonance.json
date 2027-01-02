@@ -1,0 +1,125 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "malum"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "lodestone"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "irons_spellbooks"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "spell_power"
+    }
+  ],
+  "type": "apotheosis:gem",
+  "unique": true,
+  "min_purity": "flawed",
+  "constraints": {
+    "dimensions": [
+      "deeperdarker:otherside",
+      "thaumaturge:outer_lands",
+      "eternal_starlight:starlight",
+      "minecraft:the_end"
+    ]
+  },
+  "weights": {
+    "ascent": {
+      "weight": 45,
+      "quality": 1.5
+    },
+    "summit": {
+      "weight": 50,
+      "quality": 2.0
+    },
+    "pinnacle": {
+      "weight": 50,
+      "quality": 2.0
+    }
+  },
+  "bonuses": [
+    {
+      "type": "apotheosis:multi_attribute",
+      "desc": "bonus.apotheosis:multi_attr.desc.and",
+      "gem_class": "apotheosis:melee_weapon",
+      "modifiers": [
+        {
+          "attribute": "malum:arcane_resonance",
+          "operation": "add_value",
+          "values": {
+            "flawed": 0.06,
+            "normal": 0.11,
+            "flawless": 0.17,
+            "perfect": 0.25
+          }
+        },
+        {
+          "attribute": "lodestone:magic_damage",
+          "operation": "add_value",
+          "values": {
+            "flawed": 1.0,
+            "normal": 2.0,
+            "flawless": 3.0,
+            "perfect": 4.5
+          }
+        }
+      ]
+    },
+    {
+      "type": "apotheosis:attribute",
+      "gem_class": "apotheosis:helmet",
+      "attribute": "irons_spellbooks:cooldown_reduction",
+      "operation": "add_value",
+      "values": {
+        "flawed": 0.03,
+        "normal": 0.06,
+        "flawless": 0.09,
+        "perfect": 0.14
+      }
+    },
+    {
+      "type": "apotheosis:multi_attribute",
+      "desc": "bonus.apotheosis:multi_attr.desc.and",
+      "gem_class": "apotheosis:chestplate",
+      "modifiers": [
+        {
+          "attribute": "malum:soul_ward_capacity",
+          "operation": "add_value",
+          "values": {
+            "flawed": 2.0,
+            "normal": 4.0,
+            "flawless": 6.0,
+            "perfect": 9.0
+          }
+        },
+        {
+          "attribute": "irons_spellbooks:spell_resist",
+          "operation": "add_value",
+          "values": {
+            "flawed": 0.04,
+            "normal": 0.07,
+            "flawless": 0.11,
+            "perfect": 0.16
+          }
+        }
+      ]
+    },
+    {
+      "type": "apotheosis:attribute",
+      "gem_class": "apotheosis:leggings",
+      "attribute": "spell_power:haste",
+      "operation": "add_multiplied_base",
+      "values": {
+        "flawed": 0.03,
+        "normal": 0.06,
+        "flawless": 0.1,
+        "perfect": 0.15
+      }
+    }
+  ]
+}

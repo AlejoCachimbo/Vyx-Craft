@@ -1,12 +1,12 @@
 {
 	id: "29CF4B52DC18D99B"
 	filename: "guide_divinerpg"
-	group: "1A105E2CDCA4BF61"
+	group: "186030DF3A070411"
 	icon: { id: "divinerpg:rupee_shickaxe" }
 	autofocus_id: "796658C75FB94085"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 96
+	order_index: 56
 	quest_links: [
 		{
 			id: "1FDD8939D278FD9D"
@@ -36,8 +36,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "3BBA0297FF661904"
-			linked_quest: "41F240C8DF3856C4"
+			id: "46AB084D38639EE7"
+			linked_quest: "508E3DBE14100F42"
 			x: 0.0d
 			y: 10.5d
 			shape: "hexagon"
@@ -45,8 +45,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "173DD64BD53CDAD6"
-			linked_quest: "647D08E94B78661B"
+			id: "6BA43E0D1826093B"
+			linked_quest: "5E4D5157D08A4145"
 			x: 2.5d
 			y: 10.5d
 			shape: "hexagon"
@@ -54,8 +54,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "6380A3D821239A18"
-			linked_quest: "736749CF1F00C74F"
+			id: "25C95B9126D7FE6E"
+			linked_quest: "444D7F3CD9FD4A8D"
 			x: 5.0d
 			y: 10.5d
 			shape: "hexagon"
@@ -63,9 +63,27 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "5F14AB54A5698595"
-			linked_quest: "1F9F5F4999A6228E"
+			id: "6C3607502B495F78"
+			linked_quest: "216E966ABDF3BD70"
 			x: 7.5d
+			y: 10.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "3856CF0C056CBAC5"
+			linked_quest: "2805A735E6FC0A95"
+			x: 10.0d
+			y: 10.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "7C4CC7B911CC24F3"
+			linked_quest: "2D360F487CF503B9"
+			x: 12.5d
 			y: 10.5d
 			shape: "hexagon"
 			size: 1.3d
@@ -74,7 +92,7 @@
 		{
 			id: "21D959D8AB0DFE7F"
 			linked_quest: "36159BF5FAF4BD6A"
-			x: 10.0d
+			x: 15.0d
 			y: 10.5d
 			shape: "hexagon"
 			size: 1.3d

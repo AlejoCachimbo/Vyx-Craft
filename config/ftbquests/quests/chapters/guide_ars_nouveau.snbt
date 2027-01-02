@@ -6,7 +6,7 @@
 	autofocus_id: "5BA2BB9A3FD1B776"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 73
+	order_index: 31
 	quest_links: [
 		{
 			id: "4C278BEFC6C1583C"
@@ -45,8 +45,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "7667C90DB655DFE4"
-			linked_quest: "318725191AFE1B44"
+			id: "77D48CE333122AF2"
+			linked_quest: "508E3DBE14100F42"
 			x: 7.5d
 			y: 8.0d
 			shape: "hexagon"
@@ -54,8 +54,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "529563957118A972"
-			linked_quest: "58511A2E3F4ECB62"
+			id: "4A3E455D6CEE7164"
+			linked_quest: "5E4D5157D08A4145"
 			x: 10.0d
 			y: 8.0d
 			shape: "hexagon"
@@ -63,8 +63,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "6BE72FCC1AABDBF5"
-			linked_quest: "5737F2D6244ADF11"
+			id: "46578C4E93350E4E"
+			linked_quest: "2F68071C00589754"
 			x: 12.5d
 			y: 8.0d
 			shape: "hexagon"
@@ -72,8 +72,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "5C42A73069A6AD96"
-			linked_quest: "2A3D7219BCC3336F"
+			id: "16CE4631F5B02D2A"
+			linked_quest: "67103909042379E0"
 			x: 15.0d
 			y: 8.0d
 			shape: "hexagon"
@@ -81,8 +81,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "1578BEB826655926"
-			linked_quest: "1BD39423C41B9749"
+			id: "7D0A1C51E2B8CF9E"
+			linked_quest: "216E966ABDF3BD70"
 			x: 17.5d
 			y: 8.0d
 			shape: "hexagon"
@@ -90,9 +90,27 @@
 			hide_dependency_lines: true
 		}
 		{
+			id: "501BBC3C3F94C04E"
+			linked_quest: "2D797929FD5933F2"
+			x: 0.0d
+			y: 10.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "3F9C14160321D3D2"
+			linked_quest: "122F5CE56938AD98"
+			x: 2.5d
+			y: 10.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
 			id: "14558375AF209BD7"
 			linked_quest: "283BECD3195AA87C"
-			x: 0.0d
+			x: 5.0d
 			y: 10.5d
 			shape: "hexagon"
 			size: 1.3d
@@ -101,7 +119,7 @@
 		{
 			id: "373E2B8F9877F068"
 			linked_quest: "627E068B1DCB891F"
-			x: 2.5d
+			x: 7.5d
 			y: 10.5d
 			shape: "hexagon"
 			size: 1.3d

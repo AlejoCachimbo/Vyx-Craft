@@ -1,0 +1,66 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "eternal_starlight"
+    }
+  ],
+  "type": "placebo:gear_set",
+  "helmets": [
+    {
+      "stack": {
+        "count": 1,
+        "id": "eternal_starlight:aethersent_hood"
+      },
+      "weight": 10
+    }
+  ],
+  "chestplates": [
+    {
+      "stack": {
+        "count": 1,
+        "id": "eternal_starlight:aethersent_cape"
+      },
+      "weight": 10
+    }
+  ],
+  "leggings": [
+    {
+      "stack": {
+        "count": 1,
+        "id": "eternal_starlight:aethersent_bottoms"
+      },
+      "weight": 10
+    }
+  ],
+  "boots": [
+    {
+      "stack": {
+        "count": 1,
+        "id": "eternal_starlight:aethersent_boots"
+      },
+      "weight": 10
+    }
+  ],
+  "mainhands": [
+    {
+      "stack": {
+        "count": 1,
+        "id": "eternal_starlight:golem_steel_greatsword"
+      },
+      "weight": 10
+    },
+    {
+      "stack": {
+        "count": 1,
+        "id": "eternal_starlight:crystal_greatsword"
+      },
+      "weight": 8
+    }
+  ],
+  "quality": 3.0,
+  "tags": [
+    "vyx_starlight_melee"
+  ],
+  "weight": 35
+}

@@ -1,0 +1,13 @@
+{
+  "unlocked_by_default": true,
+  "title": "Path of the Engineer",
+  "description": "Mastery of excavation, artificing, and pneumatic ballistics.",
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "vyx:emblem_engineer"
+    }
+  },
+  "background": "minecraft:textures/block/copper_block.png",
+  "spent_points_limit": 25
+}

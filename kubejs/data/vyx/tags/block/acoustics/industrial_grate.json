@@ -1,0 +1,89 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "immersiveengineering:alu_scaffolding_grate_top",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:alu_scaffolding_standard",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:alu_scaffolding_wooden_top",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:slab_alu_scaffolding_grate_top",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:slab_alu_scaffolding_standard",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:slab_alu_scaffolding_wooden_top",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:slab_steel_scaffolding_grate_top",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:slab_steel_scaffolding_standard",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:slab_steel_scaffolding_wooden_top",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:stairs_alu_scaffolding_grate_top",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:stairs_alu_scaffolding_standard",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:stairs_alu_scaffolding_wooden_top",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:stairs_steel_scaffolding_grate_top",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:stairs_steel_scaffolding_standard",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:stairs_steel_scaffolding_wooden_top",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:steel_scaffolding_grate_top",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:steel_scaffolding_standard",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:steel_scaffolding_wooden_top",
+      "required": false
+    },
+    {
+      "id": "create:metal_bracket",
+      "required": false
+    },
+    {
+      "id": "create:metal_girder",
+      "required": false
+    },
+    {
+      "id": "create:metal_girder_encased_shaft",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hybrid_aquatic"
+    }
+  ],
+  "entity": "hybrid_aquatic:great_white_shark",
+  "variants": [
+    "hybrid_aquatic:hammerhead_shark",
+    "hybrid_aquatic:bull_shark",
+    "hybrid_aquatic:frilled_shark",
+    "hybrid_aquatic:goblin_shark"
+  ],
+  "name_color": "#2C6E91",
+  "display": {
+    "scale": 0.45,
+    "y_offset": 0.1
+  },
+  "sim_cost": 384,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "vyx.hnn.trivia.hybrid_aquatic_deep_predator",
+  "fabricator_drops": [
+    {
+      "id": "hybrid_aquatic:raw_fish_steak",
+      "count": 16
+    },
+    {
+      "id": "hybrid_aquatic:raw_fish_meat",
+      "count": 16
+    },
+    {
+      "id": "minecraft:bone_meal",
+      "count": 16
+    }
+  ]
+}

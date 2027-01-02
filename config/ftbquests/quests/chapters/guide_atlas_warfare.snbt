@@ -1,0 +1,5418 @@
+{
+	id: "35306B5AC8F156A5"
+	filename: "guide_atlas_warfare"
+	group: "2B6D4814087BE130"
+	icon: { id: "vyx:crest_powertrooper" }
+	autofocus_id: "2805A735E6FC0A95"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	order_index: 12
+	quest_links: [
+		{
+			id: "749C795EA1BD34E9"
+			linked_quest: "27A888C397DF9193"
+			x: -11.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2267BC06A2C1F73C"
+			linked_quest: "6EF0751129B06811"
+			x: -2.5d
+			y: -30.2d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "5D53AA7028277EEB"
+			linked_quest: "568EB550C644460F"
+			x: -2.5d
+			y: -28.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "6F9EEEFEBED8BEFF"
+			linked_quest: "19DE74088F707059"
+			x: -2.5d
+			y: -25.8d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "79A5288C7F23C80A"
+			linked_quest: "19DE74088F707059"
+			x: 22.5d
+			y: -30.2d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "30175EC8E46B2FF9"
+			linked_quest: "44B45EEF46E26B6C"
+			x: 22.5d
+			y: -28.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "21382F21BEACF25D"
+			linked_quest: "14062B13B2B2A95D"
+			x: 22.5d
+			y: -25.8d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "7DDC45F3BDC9D622"
+			linked_quest: "359B3B437ECE1F94"
+			x: -2.5d
+			y: -16.2d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "600822407646B974"
+			linked_quest: "19DE74088F707059"
+			x: -2.5d
+			y: -14.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "30525451292D619B"
+			linked_quest: "7B47A696B550E5ED"
+			x: -2.5d
+			y: -11.8d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "157FD4B2EE7B941F"
+			linked_quest: "4DE40E6FE5772CB7"
+			x: 22.5d
+			y: -16.2d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2C2E55B66EF8E3E8"
+			linked_quest: "3480B5673A894E56"
+			x: 22.5d
+			y: -14.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "74788E482FD2E7E6"
+			linked_quest: "2AC21B1A82779FD8"
+			x: 22.5d
+			y: -11.8d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "7162B61BC856C85D"
+			linked_quest: "2AA571E5F1B2F6FE"
+			x: -2.5d
+			y: -2.2d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2190710A9897C330"
+			linked_quest: "2A7ED448133F6EF0"
+			x: -2.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "6D29CA78C9AE817E"
+			linked_quest: "2AC21B1A82779FD8"
+			x: -2.5d
+			y: 2.2d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "764BA7CEB1E4E0BC"
+			linked_quest: "6EF0751129B06811"
+			x: 22.5d
+			y: -2.2d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "298C124E0841523D"
+			linked_quest: "2AA571E5F1B2F6FE"
+			x: 22.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "5B840BAB8494161B"
+			linked_quest: "53BC4569F79D17B6"
+			x: 22.5d
+			y: 2.2d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "5475D596345C0775"
+			linked_quest: "4DE40E6FE5772CB7"
+			x: -2.5d
+			y: 11.8d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "5997D94C2A865CF9"
+			linked_quest: "19DE74088F707059"
+			x: -2.5d
+			y: 14.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "44E035DF322F9721"
+			linked_quest: "401A6F2EB56CF54F"
+			x: -2.5d
+			y: 16.2d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "12283082311CF827"
+			linked_quest: "2731F702D04A602D"
+			x: 22.5d
+			y: 11.8d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "3F0E5A88E9A20AFC"
+			linked_quest: "7B47A696B550E5ED"
+			x: 22.5d
+			y: 14.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "5ADFC1A3319B2F5F"
+			linked_quest: "18A90C8859855B6A"
+			x: 22.5d
+			y: 16.2d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "1FDCC59F38DB48D7"
+			linked_quest: "19DE74088F707059"
+			x: -2.5d
+			y: 25.8d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "15B025480AF0F408"
+			linked_quest: "3337B0D264067EB5"
+			x: -2.5d
+			y: 28.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "7D3B7DD06326F968"
+			linked_quest: "18A90C8859855B6A"
+			x: -2.5d
+			y: 30.2d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "73322BDB8C1B4E7F"
+			linked_quest: "718A481224A6A4B6"
+			x: 22.5d
+			y: 25.8d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "7E613478C63B2F9C"
+			linked_quest: "19DE74088F707059"
+			x: 22.5d
+			y: 28.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "4648A5FE4FB914C6"
+			linked_quest: "14062B13B2B2A95D"
+			x: 22.5d
+			y: 30.2d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "16A3C35C97D70189"
+			linked_quest: "473A445E61726DB9"
+			x: -8.0d
+			y: 3.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "53DEF4312AC1561E"
+			linked_quest: "6C2DEBA05A8627E4"
+			x: -10.5d
+			y: 3.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "1C0FD6997A0CE3D4"
+			linked_quest: "645D1FD8FE0E84D4"
+			x: -13.0d
+			y: 3.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "19AC16AB29A7C43B"
+			linked_quest: "1EE4ECF109925716"
+			x: -8.0d
+			y: 6.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "256FA919A63D1DF4"
+			linked_quest: "24EB9AA50AE8CA92"
+			x: -10.5d
+			y: 6.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "6C6F394C4ADABB5B"
+			linked_quest: "7755266026728F19"
+			x: -13.0d
+			y: 6.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "77DF603BA8471C88"
+			linked_quest: "75F654D184F46919"
+			x: -8.0d
+			y: 8.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "38ED25F74DAD58BD"
+			linked_quest: "38B77B4BC0E2D4B3"
+			x: -10.5d
+			y: 8.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2286871F3F3F6E9D"
+			linked_quest: "1F580C2320966BCF"
+			x: -13.0d
+			y: 8.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "13900D4AB5BB65B2"
+			linked_quest: "796658C75FB94085"
+			x: -8.0d
+			y: 11.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "47BE2F7B30B73DE3"
+			linked_quest: "36917625F891BE48"
+			x: -10.5d
+			y: 11.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "23B5BBE901533020"
+			linked_quest: "29A1A726E216BF1D"
+			x: -13.0d
+			y: 11.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "7B107270E99F6422"
+			linked_quest: "12996B4D346FEEC3"
+			x: -8.0d
+			y: 13.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "24AC566A98A3C4D5"
+			linked_quest: "18D131FC8DE46434"
+			x: -10.5d
+			y: 13.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "43F1B4BDD20773F9"
+			linked_quest: "22E6E82E534CE37D"
+			x: -13.0d
+			y: 13.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "4EFB9AC3D4ABF069"
+			linked_quest: "7FD7C7DB3F9650F8"
+			x: -8.0d
+			y: 16.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "26836D52B7F81D7D"
+			linked_quest: "2F81EA342E05A7E3"
+			x: -10.5d
+			y: 16.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "567201169C235A06"
+			linked_quest: "331F45DF540B1E45"
+			x: -13.0d
+			y: 16.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "1FD079F88B290213"
+			linked_quest: "26848BF2E0686D21"
+			x: -8.0d
+			y: 18.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+	]
+	quests: [
+		{
+			id: "2805A735E6FC0A95"
+			icon: { id: "vyx:crest_powertrooper" }
+			x: -8.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [ { type: "checkmark", id: "13F124BA3E99F613" } ]
+			rewards: [
+				{ type: "xp", xp: 25, id: "79A9A666B7C831B3" }
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 4
+					id: "4152620DA0611F84"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:torch", count: 1 }
+					count: 8
+					id: "2AC03D63825ED42F"
+				}
+			]
+			dependencies: [ "27A888C397DF9193" ]
+		}
+		{
+			id: "193FDFBF94161579"
+			icon: { id: "vyx:crest_powertrooper" }
+			x: 0.0d
+			y: -28.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [ { type: "checkmark", id: "54E9FDCDCF910471" } ]
+			rewards: [
+				{ type: "xp", xp: 60, id: "18AFA6223A4DE85A" }
+				{
+					type: "item"
+					item: { id: "pneumaticcraft:ingot_iron_compressed", count: 1 }
+					count: 8
+					id: "3C633896A3A28AD5"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:powder_charge", count: 1 }
+					count: 4
+					id: "149DE7DB96CE9973"
+				}
+			]
+			hide_dependency_lines: true
+			dependencies: [ "6EF0751129B06811", "568EB550C644460F", "19DE74088F707059" ]
+		}
+		{
+			id: "6657E0D5ADEE43CF"
+			icon: { id: "pneumaticcraft:pneumatic_helmet" }
+			x: 2.5d
+			y: -30.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "pneumaticcraft:pneumatic_helmet", count: 1 }
+					count: 1
+					id: "76FA35E1D0CC3316"
+				}
+				{
+					type: "item"
+					item: { id: "relics:relic_experience_bottle", count: 1 }
+					count: 4
+					id: "54A743002FD681EF"
+				}
+				{
+					type: "item"
+					item: { id: "hostilenetworks:deep_learner", count: 1 }
+					count: 1
+					id: "547B6BBD22D7E543"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 165, id: "7C65696676A2B945" }
+				{
+					type: "item"
+					item: { id: "pneumaticcraft:charging_station", count: 1 }
+					count: 1
+					id: "57D09DE77F3CD2A9"
+				}
+				{
+					type: "item"
+					item: { id: "pneumaticcraft:night_vision_upgrade", count: 1 }
+					count: 1
+					id: "7743492399462028"
+				}
+			]
+			dependencies: [ "193FDFBF94161579" ]
+		}
+		{
+			id: "269F5738F72F1D81"
+			icon: { id: "createbigcannons:autocannon_ammo_container" }
+			x: 2.5d
+			y: -28.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createbigcannons:autocannon_ammo_container", count: 1 }
+					count: 1
+					id: "16210B619E6BDCAF"
+				}
+				{
+					type: "item"
+					item: { id: "artifacts:power_glove", count: 1 }
+					count: 1
+					id: "585D9B47F27D7B63"
+				}
+				{
+					type: "item"
+					item: { id: "musketmod:musket_with_bayonet", count: 1 }
+					count: 1
+					id: "4EAE122D3BE70D66"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 170, id: "110E0FB683AFF97E" }
+				{
+					type: "item"
+					item: { id: "createbigcannons:flak_autocannon_round", count: 1 }
+					count: 8
+					id: "4131C348BFBB6571"
+				}
+				{
+					type: "item"
+					item: { id: "musketmod:cartridge", count: 1 }
+					count: 16
+					id: "48E01405F1079D4E"
+				}
+			]
+			dependencies: [ "193FDFBF94161579" ]
+		}
+		{
+			id: "1DA6E16D7C9FD447"
+			icon: { id: "create_radar:auto_yaw_controller" }
+			x: 2.5d
+			y: -25.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "appliedpneumatics:air_cell_shell", count: 1 }
+					count: 1
+					id: "48EF883350F398C0"
+				}
+				{
+					type: "item"
+					item: { id: "create_radar:auto_yaw_controller", count: 1 }
+					count: 1
+					id: "3763AB628B3377DB"
+				}
+				{
+					type: "item"
+					item: { id: "immersiveengineering:sheetmetal_steel", count: 1 }
+					count: 8
+					id: "4AC496189BFE5834"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 180, id: "692573C7D5B602E4" }
+				{
+					type: "item"
+					item: { id: "create_radar:data_link", count: 1 }
+					count: 2
+					id: "640233D676D0448D"
+				}
+				{
+					type: "item"
+					item: { id: "pneumaticcraft:volume_upgrade", count: 1 }
+					count: 2
+					id: "56DA5DBDF3CDCD3C"
+				}
+			]
+			dependencies: [ "193FDFBF94161579" ]
+		}
+		{
+			id: "4230E529F8827462"
+			icon: { id: "pneumaticcraft:printed_circuit_board" }
+			x: 5.0d
+			y: -30.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "pneumaticcraft:printed_circuit_board", count: 1 }
+					count: 3
+					id: "55D9B6676F7CFDF6"
+				}
+				{
+					type: "item"
+					item: { id: "ae2:logic_processor", count: 1 }
+					count: 2
+					id: "39B08B008698E89F"
+				}
+				{
+					type: "item"
+					item: { id: "pneumaticcraft:plastic", count: 1 }
+					count: 4
+					id: "3E9AC4E544BEA7FD"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 210, id: "1FCD2FB8593014D0" }
+				{
+					type: "item"
+					item: { id: "pneumaticcraft:armor_upgrade", count: 1 }
+					count: 2
+					id: "2CA657E3DD776D9A"
+				}
+				{
+					type: "item"
+					item: { id: "ae2:calculation_processor", count: 1 }
+					count: 4
+					id: "577EDF002432BB51"
+				}
+			]
+			dependencies: [ "6657E0D5ADEE43CF" ]
+		}
+		{
+			id: "2FD66515DE9B177C"
+			icon: { id: "createbigcannons:proximity_fuze" }
+			x: 5.0d
+			y: -28.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createbigcannons:proximity_fuze", count: 1 }
+					count: 4
+					id: "606C60D9BD5E830E"
+				}
+				{
+					type: "item"
+					item: { id: "jewelry:socket_mount", count: 1 }
+					count: 2
+					id: "3BD3F0CCF3159156"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:shrapnel_shell", count: 1 }
+					count: 2
+					id: "2D74C2E67846DBF6"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 215, id: "41A8982016D56EA5" }
+				{
+					type: "item"
+					item: { id: "jewelry:tanzanite", count: 1 }
+					count: 2
+					id: "1452EFBE6C1007CC"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:powder_charge", count: 1 }
+					count: 6
+					id: "3DE4494529D92002"
+				}
+			]
+			dependencies: [ "269F5738F72F1D81" ]
+		}
+		{
+			id: "39C3020A2A9BEC93"
+			icon: { id: "create_radar:fire_controller" }
+			x: 5.0d
+			y: -25.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "appliedpneumatics:me_pressure_interface_block", count: 1 }
+					count: 1
+					id: "76B56B2DB2B9E91F"
+				}
+				{
+					type: "item"
+					item: { id: "create_radar:fire_controller", count: 1 }
+					count: 1
+					id: "224A68F263EC18CB"
+				}
+				{
+					type: "item"
+					item: { id: "create_radar:data_link", count: 1 }
+					count: 2
+					id: "69C884226D574CD4"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 220, id: "7B7AC43CA3E2F7DD" }
+				{
+					type: "item"
+					item: { id: "pneumaticcraft:speed_upgrade", count: 1 }
+					count: 2
+					id: "2B5BAD396B32189B"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:packed_gunpowder", count: 1 }
+					count: 6
+					id: "4C60D105AB65686B"
+				}
+			]
+			dependencies: [ "1DA6E16D7C9FD447" ]
+		}
+		{
+			id: "6C61098C701B8AB1"
+			icon: { id: "vyx:keystone_pressure" }
+			x: 7.5d
+			y: -28.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:keystone_pressure", count: 1 }
+					count: 1
+					id: "6D9ADA1162C8E9F1"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 260, id: "733E3D89A5267FEC" }
+				{
+					type: "item"
+					item: { id: "pneumaticcraft:volume_upgrade", count: 1 }
+					count: 2
+					id: "3F772CCFB4699CE4"
+				}
+				{
+					type: "item"
+					item: { id: "relics:relic_experience_bottle", count: 1 }
+					count: 4
+					id: "172C2B4D9DCA259D"
+				}
+			]
+			min_required_dependencies: 2
+			dependencies: [ "4230E529F8827462", "2FD66515DE9B177C", "39C3020A2A9BEC93" ]
+		}
+		{
+			id: "58B4BE3DB200F55D"
+			icon: { id: "cataclysm:ancient_metal_ingot" }
+			x: 10.0d
+			y: -30.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "kill"
+					entity: "cataclysm:ancient_remnant"
+					value: 1
+					id: "7F5BE4744CEA742A"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 310, id: "17E4027EDDB0731C" }
+				{
+					type: "item"
+					item: { id: "pneumaticcraft:volume_upgrade", count: 1 }
+					count: 2
+					id: "18F4B07917AE322A"
+				}
+				{
+					type: "item"
+					item: { id: "relics:relic_experience_bottle", count: 1 }
+					count: 6
+					id: "4BFE47780EDE73CE"
+				}
+			]
+			dependencies: [ "6C61098C701B8AB1" ]
+		}
+		{
+			id: "1FFF904DCDA7380C"
+			icon: { id: "vyx:remembrance_cinderlord" }
+			x: 10.0d
+			y: -26.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:remembrance_cinderlord", count: 1 }
+					count: 1
+					id: "1E7562CDC9C1C24A"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 330, id: "54C492778CDB441E" }
+				{
+					type: "item"
+					item: { id: "createbigcannons:flak_autocannon_round", count: 1 }
+					count: 12
+					id: "33CA404F1DBB21D6"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 18
+					id: "3682507C1FE2A3F4"
+				}
+			]
+			dependencies: [ "6C61098C701B8AB1" ]
+		}
+		{
+			id: "52A8FC3AECA66149"
+			icon: { id: "vyx:crest_powertrooper" }
+			x: 12.5d
+			y: -28.0d
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:crest_powertrooper", count: 1 }
+					count: 1
+					id: "7B3E80BA38EF6A88"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 400, id: "447D596AF1B3E90E" }
+				{
+					type: "item"
+					item: { id: "appliedpneumatics:portable_air_cell_4k", count: 1 }
+					count: 1
+					id: "2AE70DC4FCC62887"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:shrapnel_shell", count: 1 }
+					count: 2
+					id: "4DE2477F6B542653"
+				}
+				{
+					type: "item"
+					item: { id: "pneumaticcraft:armor_upgrade", count: 1 }
+					count: 2
+					id: "44FC1DE1B08B0C24"
+				}
+			]
+			min_required_dependencies: 1
+			dependencies: [ "58B4BE3DB200F55D", "1FFF904DCDA7380C" ]
+		}
+		{
+			id: "25BB10E536063069"
+			icon: { id: "pneumaticcraft:minigun" }
+			x: 15.0d
+			y: -28.0d
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "pneumaticcraft:minigun", count: 1 }
+					count: 1
+					id: "39CED6589281D4D2"
+				}
+				{
+					type: "item"
+					item: { id: "pneumaticcraft:pneumatic_boots", count: 1 }
+					count: 1
+					id: "5114A44F6D970F52"
+				}
+				{
+					type: "item"
+					item: { id: "appliedpneumatics:portable_air_cell_4k", count: 1 }
+					count: 1
+					id: "6896627BAFC9DAD8"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 500, id: "38363505B1A139C3" }
+				{
+					type: "item"
+					item: { id: "minecraft:enchanted_golden_apple", count: 1 }
+					count: 2
+					id: "2440A46A93DBAC18"
+				}
+				{
+					type: "item"
+					item: { id: "relics:relic_experience_bottle", count: 1 }
+					count: 12
+					id: "18482643F12D6CD8"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 24
+					id: "5B12D57FD31DBBFE"
+				}
+			]
+			optional: true
+			dependencies: [ "52A8FC3AECA66149" ]
+		}
+		{
+			id: "7DDF0D2A8CC67DCF"
+			icon: { id: "vyx:crest_skyraider" }
+			x: 25.0d
+			y: -28.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [ { type: "checkmark", id: "27AAD850D5399170" } ]
+			rewards: [
+				{ type: "xp", xp: 60, id: "1FE130B89958343A" }
+				{
+					type: "item"
+					item: { id: "createbigcannons:powder_charge", count: 1 }
+					count: 4
+					id: "1E6A0A6493985524"
+				}
+				{
+					type: "item"
+					item: { id: "immersive_aircraft:enhanced_propeller", count: 1 }
+					count: 2
+					id: "4F06C0465D5FE7F8"
+				}
+			]
+			hide_dependency_lines: true
+			dependencies: [ "19DE74088F707059", "44B45EEF46E26B6C", "14062B13B2B2A95D" ]
+		}
+		{
+			id: "5058380A7AF30016"
+			icon: { id: "immersive_aircraft:warship" }
+			x: 27.5d
+			y: -30.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "immersive_aircraft:warship", count: 1 }
+					count: 1
+					id: "26D996FD7D388942"
+				}
+				{
+					type: "item"
+					item: { id: "immersive_aircraft:bomb_bay", count: 1 }
+					count: 1
+					id: "2A9B447743CE1FFB"
+				}
+				{
+					type: "item"
+					item: { id: "create_radar:sky_radar", count: 1 }
+					count: 1
+					id: "2F1EF817CC73DEB3"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 180, id: "211260FB932D8AA5" }
+				{
+					type: "item"
+					item: { id: "createbigcannons:flak_autocannon_round", count: 1 }
+					count: 12
+					id: "1D52A35630966C46"
+				}
+				{
+					type: "item"
+					item: { id: "immersive_aircraft:propeller", count: 1 }
+					count: 1
+					id: "5F7E09253AEB88F3"
+				}
+			]
+			dependencies: [ "7DDF0D2A8CC67DCF" ]
+		}
+		{
+			id: "7D736382887FF763"
+			icon: { id: "aeronautics:levitite" }
+			x: 27.5d
+			y: -28.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "aeronautics:levitite", count: 1 }
+					count: 2
+					id: "2BB58F43BDE64EE2"
+				}
+				{
+					type: "item"
+					item: { id: "create_radar:sonar_sensor", count: 1 }
+					count: 1
+					id: "1ECBAAC26762AF03"
+				}
+				{
+					type: "item"
+					item: { id: "aquamirae:shell_horn", count: 1 }
+					count: 1
+					id: "768EAC1C12289BB5"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 185, id: "568B3E6139606994" }
+				{
+					type: "item"
+					item: { id: "simulated:docking_connector", count: 1 }
+					count: 2
+					id: "6CC3E270F29FCDE6"
+				}
+				{
+					type: "item"
+					item: { id: "aquamirae:fin", count: 1 }
+					count: 4
+					id: "58E9F49EEFED1C81"
+				}
+			]
+			dependencies: [ "7DDF0D2A8CC67DCF" ]
+		}
+		{
+			id: "3E4FC9209253A40A"
+			icon: { id: "aquamirae:tempest_trident" }
+			x: 27.5d
+			y: -25.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "cbc_at:heavy_autocannon_ammo_box", count: 1 }
+					count: 1
+					id: "4D0785F5D35F0E43"
+				}
+				{
+					type: "item"
+					item: { id: "aquamirae:tempest_trident", count: 1 }
+					count: 1
+					id: "6A93CAE7991E5744"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:flak_autocannon_round", count: 1 }
+					count: 8
+					id: "15EA558CE8EAC5C8"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 195, id: "479C2B7CFD0F7759" }
+				{
+					type: "item"
+					item: { id: "cbc_at:ha_apds_item", count: 1 }
+					count: 8
+					id: "37415AD962CF9C1F"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:prismarine_shard", count: 1 }
+					count: 12
+					id: "4C7492EEF6ABB8B5"
+				}
+			]
+			dependencies: [ "7DDF0D2A8CC67DCF" ]
+		}
+		{
+			id: "1B99D71BC0AFABD4"
+			icon: { id: "createbigcannons:packed_gunpowder" }
+			x: 30.0d
+			y: -30.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createbigcannons:packed_gunpowder", count: 1 }
+					count: 6
+					id: "77A4E9E459895817"
+				}
+				{
+					type: "item"
+					item: { id: "aeronautics:gyroscopic_propeller_bearing", count: 1 }
+					count: 1
+					id: "7506A6AE341279A3"
+				}
+				{
+					type: "item"
+					item: { id: "immersive_aircraft:enhanced_propeller", count: 1 }
+					count: 2
+					id: "32A7BAFDCE6E9A5A"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 215, id: "6ABC5BE5C1B1BF95" }
+				{
+					type: "item"
+					item: { id: "createbigcannons:powder_charge", count: 1 }
+					count: 8
+					id: "115BB93C001069F0"
+				}
+				{
+					type: "item"
+					item: { id: "immersive_aircraft:industrial_gears", count: 1 }
+					count: 2
+					id: "5DD566845F21B7FD"
+				}
+			]
+			dependencies: [ "5058380A7AF30016" ]
+		}
+		{
+			id: "168E20E050A44CC0"
+			icon: { id: "create_submarine:underwater_mine" }
+			x: 30.0d
+			y: -28.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create_submarine:underwater_mine", count: 1 }
+					count: 2
+					id: "55502B96B3F11065"
+				}
+				{
+					type: "item"
+					item: { id: "create_high_seas:seaglide", count: 1 }
+					count: 1
+					id: "74AC114563099286"
+				}
+				{
+					type: "item"
+					item: { id: "create_submarine:diving_chestplate", count: 1 }
+					count: 1
+					id: "21436DE0999F09E1"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 220, id: "6372E61946FC7157" }
+				{
+					type: "item"
+					item: { id: "aquamirae:oxyhelium", count: 1 }
+					count: 2
+					id: "73856B13B80EF9A7"
+				}
+				{
+					type: "item"
+					item: { id: "create_submarine:phycological_membrane", count: 1 }
+					count: 4
+					id: "73756C17DBB75343"
+				}
+			]
+			dependencies: [ "7D736382887FF763" ]
+		}
+		{
+			id: "114B6FD9AA7EE7E8"
+			icon: { id: "createbigcannons:he_shell" }
+			x: 30.0d
+			y: -25.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createbigcannons:cannon_mount", count: 1 }
+					count: 1
+					id: "7D7597457EB086EB"
+				}
+				{
+					type: "item"
+					item: { id: "create_radar:monitor", count: 1 }
+					count: 1
+					id: "750F9CAA49873DEA"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:he_shell", count: 1 }
+					count: 2
+					id: "4A509C2EEC3B89E1"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 225, id: "399A996E14B7DE26" }
+				{
+					type: "item"
+					item: { id: "create_radar:data_link", count: 1 }
+					count: 2
+					id: "220BA1D4D604EE94"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:impact_fuze", count: 1 }
+					count: 4
+					id: "1A1125E0A3E445ED"
+				}
+			]
+			dependencies: [ "3E4FC9209253A40A" ]
+		}
+		{
+			id: "30B4A56C199A1CFA"
+			icon: { id: "vyx:keystone_skyforged" }
+			x: 32.5d
+			y: -28.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:keystone_skyforged", count: 1 }
+					count: 1
+					id: "3C527C68B8CEE78E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 265, id: "4415E8FBD968C164" }
+				{
+					type: "item"
+					item: { id: "aeronautics:levitite", count: 1 }
+					count: 2
+					id: "5DB5C94AAC6A60C5"
+				}
+				{
+					type: "item"
+					item: { id: "aquamirae:fin", count: 1 }
+					count: 6
+					id: "503060A750329F06"
+				}
+			]
+			min_required_dependencies: 2
+			dependencies: [ "1B99D71BC0AFABD4", "168E20E050A44CC0", "114B6FD9AA7EE7E8" ]
+		}
+		{
+			id: "2A671665C30250ED"
+			icon: { id: "block_factorys_bosses:kraken_tooth" }
+			x: 35.0d
+			y: -30.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "block_factorys_bosses:kraken_tooth", count: 1 }
+					count: 1
+					id: "1C28B823B0141481"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 300, id: "3B650C2CCC8355AF" }
+				{
+					type: "item"
+					item: { id: "aquamirae:fin", count: 1 }
+					count: 4
+					id: "1423E72BCEFAF6A0"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:steel_ingot", count: 1 }
+					count: 8
+					id: "149995D73F82747D"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 20
+					id: "56FC7204B2178F57"
+				}
+			]
+			dependencies: [ "30B4A56C199A1CFA" ]
+		}
+		{
+			id: "18AB6DFC58394BAD"
+			icon: { id: "vyx:remembrance_drowned_regent" }
+			x: 35.0d
+			y: -26.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:remembrance_drowned_regent", count: 1 }
+					count: 1
+					id: "66FC42F2C45B6F05"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 325, id: "4A5670960A3E324E" }
+				{
+					type: "item"
+					item: { id: "createbigcannons:shrapnel_shell", count: 1 }
+					count: 2
+					id: "4BCF00E77A5A2EA4"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:prismarine_crystals", count: 1 }
+					count: 16
+					id: "20912BDDFDEECA66"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 20
+					id: "548730E099A88F1F"
+				}
+			]
+			dependencies: [ "30B4A56C199A1CFA" ]
+		}
+		{
+			id: "5E8679065F622B70"
+			icon: { id: "vyx:crest_skyraider" }
+			x: 37.5d
+			y: -28.0d
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:crest_skyraider", count: 1 }
+					count: 1
+					id: "12955AA76E34A6E8"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 400, id: "25255BDF6E019A13" }
+				{
+					type: "item"
+					item: { id: "createbigcannons:shrapnel_shell", count: 1 }
+					count: 4
+					id: "513BF7A48D3AABA9"
+				}
+				{
+					type: "item"
+					item: { id: "aeronautics:levitite", count: 1 }
+					count: 2
+					id: "32989AE999BB568F"
+				}
+				{
+					type: "item"
+					item: { id: "aquamirae:abyssal_amethyst", count: 1 }
+					count: 2
+					id: "341C131560618328"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 24
+					id: "1A2159D29870EAEE"
+				}
+			]
+			min_required_dependencies: 1
+			dependencies: [ "2A671665C30250ED", "18AB6DFC58394BAD" ]
+		}
+		{
+			id: "273E90691AE1FA25"
+			icon: { id: "aquamirae:abyssal_heaume" }
+			x: 40.0d
+			y: -28.0d
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "aquamirae:abyssal_heaume", count: 1 }
+					count: 1
+					id: "6664EA5631B4DEA5"
+				}
+				{
+					type: "item"
+					item: { id: "createpropulsion:liquid_vector_thruster", count: 1 }
+					count: 1
+					id: "5A08B09AD9DC126A"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:quickfiring_mechanism", count: 1 }
+					count: 1
+					id: "2E449AE3B231A336"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 500, id: "6D46AF0B910BDDB4" }
+				{
+					type: "item"
+					item: { id: "minecraft:enchanted_golden_apple", count: 1 }
+					count: 2
+					id: "1324AB79EE345FBF"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:nethersteel_ingot", count: 1 }
+					count: 6
+					id: "3F802F54D7F30093"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 24
+					id: "6DE98A21F07DBD6E"
+				}
+			]
+			optional: true
+			dependencies: [ "5E8679065F622B70" ]
+		}
+		{
+			id: "6EA5241C90EC679B"
+			icon: { id: "vyx:crest_siegemaster" }
+			x: 0.0d
+			y: -14.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [ { type: "checkmark", id: "39276C9F118CD676" } ]
+			rewards: [
+				{ type: "xp", xp: 60, id: "72FF5357778B8C1B" }
+				{
+					type: "item"
+					item: { id: "create:redstone_link", count: 1 }
+					count: 4
+					id: "73D65E36A09A8F80"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:powder_charge", count: 1 }
+					count: 4
+					id: "44B81C3139DDCFC1"
+				}
+			]
+			hide_dependency_lines: true
+			dependencies: [ "359B3B437ECE1F94", "19DE74088F707059", "7B47A696B550E5ED" ]
+		}
+		{
+			id: "391217170877E37B"
+			icon: { id: "create:rotation_speed_controller" }
+			x: 2.5d
+			y: -16.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create:rotation_speed_controller", count: 1 }
+					count: 1
+					id: "237A6998AAA1CA3C"
+				}
+				{
+					type: "item"
+					item: { id: "create:sequenced_gearshift", count: 1 }
+					count: 1
+					id: "143D2790EB4CF0F0"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:proximity_fuze", count: 1 }
+					count: 4
+					id: "14AD8070086E26EB"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 180, id: "578F768F9D1F857A" }
+				{
+					type: "item"
+					item: { id: "create:linked_controller", count: 1 }
+					count: 1
+					id: "15CC5ACB962AA8F6"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:flak_autocannon_round", count: 1 }
+					count: 8
+					id: "4423F5E5CFDC58D6"
+				}
+			]
+			dependencies: [ "6EA5241C90EC679B" ]
+		}
+		{
+			id: "2460260730FF0172"
+			icon: { id: "create_radar:auto_yaw_controller" }
+			x: 2.5d
+			y: -14.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create_radar:auto_yaw_controller", count: 1 }
+					count: 1
+					id: "71FC67A254D4A196"
+				}
+				{
+					type: "item"
+					item: { id: "create_radar:auto_pitch_controller", count: 1 }
+					count: 1
+					id: "2819DEF0E47823EC"
+				}
+				{
+					type: "item"
+					item: { id: "immersiveengineering:turret_gun", count: 1 }
+					count: 1
+					id: "77A254F0AB23C259"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 190, id: "64E35FE0206AB30C" }
+				{
+					type: "item"
+					item: { id: "create_radar:data_link", count: 1 }
+					count: 2
+					id: "1F6CD9616F31A066"
+				}
+				{
+					type: "item"
+					item: { id: "immersiveengineering:bullet_armor_piercing", count: 1 }
+					count: 12
+					id: "3C4E6487CE4744DB"
+				}
+			]
+			dependencies: [ "6EA5241C90EC679B" ]
+		}
+		{
+			id: "657E8B64568A741D"
+			icon: { id: "create_connected:overstress_clutch" }
+			x: 2.5d
+			y: -11.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create_connected:overstress_clutch", count: 1 }
+					count: 1
+					id: "198C9E36FD59A8D8"
+				}
+				{
+					type: "item"
+					item: { id: "create:gantry_carriage", count: 1 }
+					count: 1
+					id: "5DA7483B05AC6BE5"
+				}
+				{
+					type: "item"
+					item: { id: "immersiveengineering:sheetmetal_steel", count: 1 }
+					count: 8
+					id: "614CEEBAF28A976A"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 185, id: "35B6E124856ED41A" }
+				{
+					type: "item"
+					item: { id: "immersiveengineering:razor_wire", count: 1 }
+					count: 4
+					id: "22D01FA84F7C0DB6"
+				}
+				{
+					type: "item"
+					item: { id: "create:gantry_shaft", count: 1 }
+					count: 8
+					id: "13FCCA94B00F4348"
+				}
+			]
+			dependencies: [ "6EA5241C90EC679B" ]
+		}
+		{
+			id: "60D0660927A3880F"
+			icon: { id: "createbigcannons:quickfiring_mechanism" }
+			x: 5.0d
+			y: -16.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createbigcannons:quickfiring_mechanism", count: 1 }
+					count: 1
+					id: "1D65769AA15D2BEA"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:cannon_loader", count: 1 }
+					count: 1
+					id: "7C0DF056B3A6080C"
+				}
+				{
+					type: "item"
+					item: { id: "create:precision_mechanism", count: 1 }
+					count: 2
+					id: "509025BFD01AB9F1"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 215, id: "480237FD610742CC" }
+				{
+					type: "item"
+					item: { id: "createbigcannons:big_cartridge_sheet", count: 1 }
+					count: 4
+					id: "63E860C866789A1F"
+				}
+				{
+					type: "item"
+					item: { id: "create:brass_ingot", count: 1 }
+					count: 8
+					id: "69E6768AFF19D581"
+				}
+			]
+			dependencies: [ "391217170877E37B" ]
+		}
+		{
+			id: "675CF8F1BBAF9F10"
+			icon: { id: "createbigcannons:nethersteel_ingot" }
+			x: 5.0d
+			y: -14.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createbigcannons:nethersteel_ingot", count: 1 }
+					count: 4
+					id: "112686E7F47CC534"
+				}
+				{
+					type: "item"
+					item: { id: "create:sturdy_sheet", count: 1 }
+					count: 4
+					id: "3E8011DD087ECA7F"
+				}
+				{
+					type: "item"
+					item: { id: "cataclysm:black_steel_ingot", count: 1 }
+					count: 2
+					id: "79E2F9DFFEBCBC48"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 225, id: "717EA3AE03570301" }
+				{
+					type: "item"
+					item: { id: "createbigcannons:packed_gunpowder", count: 1 }
+					count: 8
+					id: "2FB7C57BFE534F86"
+				}
+				{
+					type: "item"
+					item: { id: "cataclysm:black_steel_ingot", count: 1 }
+					count: 2
+					id: "323FF4A86DB83E19"
+				}
+			]
+			dependencies: [ "2460260730FF0172" ]
+		}
+		{
+			id: "6C299B464E5FA5AC"
+			icon: { id: "createbigcannons:ap_shell" }
+			x: 5.0d
+			y: -11.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create_radar:fire_controller", count: 1 }
+					count: 1
+					id: "4C856FB6B8575E8E"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:ap_shell", count: 1 }
+					count: 2
+					id: "1C4FF1808AC0C997"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:shrapnel_shell", count: 1 }
+					count: 2
+					id: "17EA6F6C4F7A92AE"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 220, id: "6299B7FF57689773" }
+				{
+					type: "item"
+					item: { id: "createbigcannons:impact_fuze", count: 1 }
+					count: 4
+					id: "22DDFF40D59421E3"
+				}
+				{
+					type: "item"
+					item: { id: "immersiveengineering:bullet_he", count: 1 }
+					count: 8
+					id: "5BA0EFF2095D8885"
+				}
+			]
+			dependencies: [ "657E8B64568A741D" ]
+		}
+		{
+			id: "7F72A9D741F760EE"
+			icon: { id: "vyx:keystone_ballistic" }
+			x: 7.5d
+			y: -14.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:keystone_ballistic", count: 1 }
+					count: 1
+					id: "77C10C6BD2319358"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 265, id: "5F2CD079C1E59C94" }
+				{
+					type: "item"
+					item: { id: "createbigcannons:powder_charge", count: 1 }
+					count: 8
+					id: "1CD8EFAE363FCE6C"
+				}
+				{
+					type: "item"
+					item: { id: "create:precision_mechanism", count: 1 }
+					count: 2
+					id: "16975D051330E0E4"
+				}
+			]
+			min_required_dependencies: 2
+			dependencies: [ "60D0660927A3880F", "675CF8F1BBAF9F10", "6C299B464E5FA5AC" ]
+		}
+		{
+			id: "6C778CD66F91705F"
+			icon: { id: "cataclysm:ancient_metal_ingot" }
+			x: 10.0d
+			y: -16.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "kill"
+					entity: "cataclysm:ancient_remnant"
+					value: 1
+					id: "5DED7B0CAD28B69A"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 310, id: "20F01FDF59EB4DA2" }
+				{
+					type: "item"
+					item: { id: "cataclysm:black_steel_ingot", count: 1 }
+					count: 4
+					id: "4E6D2ED963C12A12"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:steel_ingot", count: 1 }
+					count: 8
+					id: "401FFD3D4E2BD0AB"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 20
+					id: "5B35A16FED6090E9"
+				}
+			]
+			dependencies: [ "7F72A9D741F760EE" ]
+		}
+		{
+			id: "1E4110063E945864"
+			icon: { id: "cataclysm:witherite_ingot" }
+			x: 10.0d
+			y: -12.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "cataclysm:witherite_ingot", count: 1 }
+					count: 1
+					id: "20EF509709E18EF8"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 335, id: "1EF3731252876EFA" }
+				{
+					type: "item"
+					item: { id: "createbigcannons:nethersteel_ingot", count: 1 }
+					count: 4
+					id: "2355AB2604313421"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 3
+					id: "3B6EB5E348A65CDE"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 20
+					id: "58F9838537AE286B"
+				}
+			]
+			dependencies: [ "7F72A9D741F760EE" ]
+		}
+		{
+			id: "3842C5B512F51E01"
+			icon: { id: "vyx:crest_siegemaster" }
+			x: 12.5d
+			y: -14.0d
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:crest_siegemaster", count: 1 }
+					count: 1
+					id: "2FB05BD3769C6230"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 400, id: "464B5AD293EBA432" }
+				{
+					type: "item"
+					item: { id: "createbigcannons:shrapnel_shell", count: 1 }
+					count: 4
+					id: "7EE7C07D1A2EE67C"
+				}
+				{
+					type: "item"
+					item: { id: "immersiveengineering:bullet_he", count: 1 }
+					count: 8
+					id: "408F12D26F5A100C"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:gunpowder", count: 1 }
+					count: 24
+					id: "1790AEBF04C3BE41"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 24
+					id: "5C99996DF0AADF0A"
+				}
+			]
+			min_required_dependencies: 1
+			dependencies: [ "6C778CD66F91705F", "1E4110063E945864" ]
+		}
+		{
+			id: "6DD34C538D1D1498"
+			icon: { id: "immersiveengineering:railgun" }
+			x: 15.0d
+			y: -14.0d
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "immersiveengineering:railgun", count: 1 }
+					count: 1
+					id: "19F7ABBCAD448E83"
+				}
+				{
+					type: "item"
+					item: { id: "create_radar:radar_dish_block", count: 1 }
+					count: 4
+					id: "10614F19673225E8"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:he_shell", count: 1 }
+					count: 4
+					id: "6FE43CF8DE845D76"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 500, id: "535E43ED5E017C56" }
+				{
+					type: "item"
+					item: { id: "minecraft:enchanted_golden_apple", count: 1 }
+					count: 2
+					id: "124A77D43F9C8632"
+				}
+				{
+					type: "item"
+					item: { id: "immersiveengineering:plate_steel", count: 1 }
+					count: 12
+					id: "2618C786F2CE4DAE"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 24
+					id: "42BA421E84E15BD2"
+				}
+			]
+			optional: true
+			dependencies: [ "3842C5B512F51E01" ]
+		}
+		{
+			id: "762319C79E3719A6"
+			icon: { id: "vyx:crest_dragonsmith" }
+			x: 25.0d
+			y: -14.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [ { type: "checkmark", id: "58485D87F3B7915F" } ]
+			rewards: [
+				{ type: "xp", xp: 60, id: "1C66632348BE5EC9" }
+				{
+					type: "item"
+					item: { id: "immersiveengineering:ingot_steel", count: 1 }
+					count: 4
+					id: "483BA74350C8475C"
+				}
+				{
+					type: "item"
+					item: { id: "iceandfire:dragonbone", count: 1 }
+					count: 8
+					id: "2CA55CCB8CC97E88"
+				}
+			]
+			hide_dependency_lines: true
+			dependencies: [ "4DE40E6FE5772CB7", "3480B5673A894E56", "2AC21B1A82779FD8" ]
+		}
+		{
+			id: "32090F68ACEEC272"
+			icon: { id: "iceandfire:dragonforge_fire_input" }
+			x: 27.5d
+			y: -16.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "immersiveengineering:blastbrick_reinforced", count: 1 }
+					count: 9
+					id: "7591A81AA7C85E2A"
+				}
+				{
+					type: "item"
+					item: { id: "immersiveengineering:blastfurnace_preheater", count: 1 }
+					count: 1
+					id: "284088C4F5E045F4"
+				}
+				{
+					type: "item"
+					item: { id: "iceandfire:dragonforge_fire_input", count: 1 }
+					count: 1
+					id: "35FDE17C1554DC5A"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 185, id: "551CAF8405ED81F5" }
+				{
+					type: "item"
+					item: { id: "iceandfire:dragonforge_fire_brick", count: 1 }
+					count: 8
+					id: "2F6E4838BE1C241F"
+				}
+				{
+					type: "item"
+					item: { id: "immersiveengineering:plate_steel", count: 1 }
+					count: 4
+					id: "31E331AF1C2C7407"
+				}
+			]
+			dependencies: [ "762319C79E3719A6" ]
+		}
+		{
+			id: "26420E45212325AB"
+			icon: { id: "iceandfire:dragonsteel_fire_ingot" }
+			x: 27.5d
+			y: -14.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "iceandfire:dragonsteel_fire_ingot", count: 1 }
+					count: 2
+					id: "28FDA4B6B688C41D"
+				}
+				{
+					type: "item"
+					item: { id: "silentgear:crimson_steel_ingot", count: 1 }
+					count: 2
+					id: "46F5822169024FDD"
+				}
+				{
+					type: "item"
+					item: { id: "spartan_weaponry_unofficial:netherite_halberd", count: 1 }
+					count: 1
+					id: "69305669DB68C759"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 195, id: "291048FC17A65F09" }
+				{
+					type: "item"
+					item: { id: "silentgear:blazing_dust", count: 1 }
+					count: 8
+					id: "21B3ACCA1FCA68D2"
+				}
+				{
+					type: "item"
+					item: { id: "iceandfire:fire_dragon_blood", count: 1 }
+					count: 2
+					id: "3CD80E49EDF02E38"
+				}
+			]
+			dependencies: [ "762319C79E3719A6" ]
+		}
+		{
+			id: "15859572CD948F28"
+			icon: { id: "oritech:biosteel_ingot" }
+			x: 27.5d
+			y: -11.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "oritech:biosteel_ingot", count: 1 }
+					count: 4
+					id: "104689A4E072A338"
+				}
+				{
+					type: "item"
+					item: { id: "createdieselgenerators:burner", count: 1 }
+					count: 1
+					id: "13241C0F87E386EA"
+				}
+				{
+					type: "item"
+					item: { id: "iceandfire:ice_dragon_blood", count: 1 }
+					count: 1
+					id: "3D6356E7BDEFA1EF"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 185, id: "2448AA7E0CCCD23D" }
+				{
+					type: "item"
+					item: { id: "oritech:fluxite", count: 1 }
+					count: 4
+					id: "20FC18CBD3815CDD"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:draconium_ingot", count: 1 }
+					count: 4
+					id: "157F5B05F4A4A9BC"
+				}
+			]
+			dependencies: [ "762319C79E3719A6" ]
+		}
+		{
+			id: "6AE1C7561DBB03FD"
+			icon: { id: "iceandfire:dragonsteel_ice_ingot" }
+			x: 30.0d
+			y: -16.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "iceandfire:dragonsteel_ice_ingot", count: 1 }
+					count: 3
+					id: "187803BCECB5ED61"
+				}
+				{
+					type: "item"
+					item: { id: "immersiveengineering:plate_steel", count: 1 }
+					count: 4
+					id: "5D0F0A6FC20AC0E8"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:steel_ingot", count: 1 }
+					count: 4
+					id: "33BDC3863CFA264D"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 220, id: "1BC3F7CA334DC08A" }
+				{
+					type: "item"
+					item: { id: "iceandfire:ice_dragon_blood", count: 1 }
+					count: 2
+					id: "522F6824B95B6761"
+				}
+				{
+					type: "item"
+					item: { id: "immersiveengineering:component_steel", count: 1 }
+					count: 2
+					id: "6102EB295A9DBC8E"
+				}
+			]
+			dependencies: [ "32090F68ACEEC272" ]
+		}
+		{
+			id: "218E5B24A8BA18F0"
+			icon: { id: "silentgear:starlight_charger" }
+			x: 30.0d
+			y: -14.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "silentgear:material_grader", count: 1 }
+					count: 1
+					id: "1140DAB22992B8D8"
+				}
+				{
+					type: "item"
+					item: { id: "silentgear:starlight_charger", count: 1 }
+					count: 1
+					id: "5F3503ABE07DA6E8"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:draconium_core", count: 1 }
+					count: 2
+					id: "7B18601565A83DE4"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 225, id: "583F920AF6EC5596" }
+				{
+					type: "item"
+					item: { id: "silentgear:crimson_repair_kit", count: 1 }
+					count: 1
+					id: "799E08C9F69CE386"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:draconium_ingot", count: 1 }
+					count: 4
+					id: "2ADD1463AE1872C7"
+				}
+			]
+			dependencies: [ "26420E45212325AB" ]
+		}
+		{
+			id: "5AAFC4CB471BD850"
+			icon: { id: "iceandfire:dragonbone_sword_fire" }
+			x: 30.0d
+			y: -11.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "iceandfire:dragonbone_sword_fire", count: 1 }
+					count: 1
+					id: "511D9F2E4C7EA5EF"
+				}
+				{
+					type: "item"
+					item: { id: "simplyswords:runic_greataxe", count: 1 }
+					count: 1
+					id: "287724445E950EBB"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:duratium_ingot", count: 1 }
+					count: 2
+					id: "57640C72CA9CAF33"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 225, id: "16F180469160BB0E" }
+				{
+					type: "item"
+					item: { id: "silentgear:blaze_gold_ingot", count: 1 }
+					count: 4
+					id: "1AC55B9D52BA2224"
+				}
+				{
+					type: "item"
+					item: { id: "iceandfire:dragonbone", count: 1 }
+					count: 8
+					id: "378F7938EF8E9FC3"
+				}
+			]
+			dependencies: [ "15859572CD948F28" ]
+		}
+		{
+			id: "6DA4AA3577BD8B40"
+			icon: { id: "vyx:keystone_beast" }
+			x: 32.5d
+			y: -14.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:keystone_beast", count: 1 }
+					count: 1
+					id: "22CEC18E8E8BE6EE"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 265, id: "1E17D2F8DB6C25B6" }
+				{
+					type: "item"
+					item: { id: "iceandfire:fire_dragon_blood", count: 1 }
+					count: 2
+					id: "7330028BFDFC7788"
+				}
+				{
+					type: "item"
+					item: { id: "silentgear:crimson_steel_ingot", count: 1 }
+					count: 2
+					id: "3D610F540363F934"
+				}
+			]
+			min_required_dependencies: 2
+			dependencies: [ "6AE1C7561DBB03FD", "218E5B24A8BA18F0", "5AAFC4CB471BD850" ]
+		}
+		{
+			id: "4C74FC7E3AEF019F"
+			icon: { id: "block_factorys_bosses:dragon_skull" }
+			x: 35.0d
+			y: -16.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "block_factorys_bosses:dragon_skull", count: 1 }
+					count: 1
+					id: "2BAC8AF34A784C1D"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 310, id: "2BE6C0746AAEC145" }
+				{
+					type: "item"
+					item: { id: "iceandfire:fire_dragon_blood", count: 1 }
+					count: 2
+					id: "23C25EB1A12D41F6"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 20
+					id: "72A063557224BCE4"
+				}
+			]
+			dependencies: [ "6DA4AA3577BD8B40" ]
+		}
+		{
+			id: "50E373C0413F702A"
+			icon: { id: "cataclysm:ignitium_ingot" }
+			x: 35.0d
+			y: -12.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "cataclysm:ignitium_ingot", count: 1 }
+					count: 1
+					id: "625747FD16007131"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 340, id: "2C9ED0421B0D4FDD" }
+				{
+					type: "item"
+					item: { id: "iceandfire:dragonsteel_fire_ingot", count: 1 }
+					count: 2
+					id: "6AEFF6C4A404CA55"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 3
+					id: "4CBB13C6D11DFB32"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 22
+					id: "673ED562592F3483"
+				}
+			]
+			dependencies: [ "6DA4AA3577BD8B40" ]
+		}
+		{
+			id: "705646F7D5E6AECF"
+			icon: { id: "vyx:crest_dragonsmith" }
+			x: 37.5d
+			y: -14.0d
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:crest_dragonsmith", count: 1 }
+					count: 1
+					id: "290D25B71370D8D3"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 400, id: "72F8C399D3A217B2" }
+				{
+					type: "item"
+					item: { id: "iceandfire:dragonsteel_fire_ingot", count: 1 }
+					count: 2
+					id: "247F072A95623C1F"
+				}
+				{
+					type: "item"
+					item: { id: "immersiveengineering:plate_steel", count: 1 }
+					count: 4
+					id: "37A8DC886AFB27D2"
+				}
+				{
+					type: "item"
+					item: { id: "silentgear:blazing_dust", count: 1 }
+					count: 8
+					id: "4C793DE4FE8D6C0A"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 24
+					id: "6893B9BE91B754E8"
+				}
+			]
+			min_required_dependencies: 1
+			dependencies: [ "4C74FC7E3AEF019F", "50E373C0413F702A" ]
+		}
+		{
+			id: "7BC61DC86E6B2F24"
+			icon: { id: "iceandfire:dragonsteel_fire_chestplate" }
+			x: 40.0d
+			y: -14.0d
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "iceandfire:dragonsteel_fire_chestplate", count: 1 }
+					count: 1
+					id: "1881902CE37B26B5"
+				}
+				{
+					type: "item"
+					item: { id: "iceandfire:dragonsteel_fire_sword", count: 1 }
+					count: 1
+					id: "49FEE7283DEDA3AB"
+				}
+				{
+					type: "item"
+					item: { id: "silentgear:tyrian_steel_ingot", count: 1 }
+					count: 4
+					id: "6428BCF66ED6BF59"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 500, id: "2D1D212BF66CA2AB" }
+				{
+					type: "item"
+					item: { id: "minecraft:enchanted_golden_apple", count: 1 }
+					count: 2
+					id: "3391838EA53ECE3A"
+				}
+				{
+					type: "item"
+					item: { id: "iceandfire:dragonsteel_ice_ingot", count: 1 }
+					count: 2
+					id: "6E312A19FDD1E10B"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 24
+					id: "6A91BB2C594640D6"
+				}
+			]
+			optional: true
+			dependencies: [ "705646F7D5E6AECF" ]
+		}
+		{
+			id: "41F240C8DF3856C4"
+			icon: { id: "vyx:crest_radiantpaladin" }
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [ { type: "checkmark", id: "1D6FAE864B839741" } ]
+			rewards: [
+				{ type: "xp", xp: 60, id: "1BF95FFDBB6ADE43" }
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_dust", count: 1 }
+					count: 8
+					id: "7246BEB7B68F658A"
+				}
+				{
+					type: "item"
+					item: { id: "divinerpg:arlemite_ingot", count: 1 }
+					count: 4
+					id: "67E20666EC9BF106"
+				}
+			]
+			hide_dependency_lines: true
+			dependencies: [ "2AA571E5F1B2F6FE", "2A7ED448133F6EF0", "2AC21B1A82779FD8" ]
+		}
+		{
+			id: "49A0654CE20D2C8E"
+			icon: { id: "apothic_enchanting:endshelf" }
+			x: 2.5d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "divinerpg:arlemite_ingot", count: 1 }
+					count: 4
+					id: "3B50C2BDD3B049EB"
+				}
+				{
+					type: "item"
+					item: { id: "apothic_enchanting:endshelf", count: 1 }
+					count: 1
+					id: "1D32E13353569D6C"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:reforging_table", count: 1 }
+					count: 1
+					id: "2BFA7CC4CEDC9AEE"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 185, id: "6F272ED66A829486" }
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_dust", count: 1 }
+					count: 8
+					id: "50C338DD261A9A2A"
+				}
+				{
+					type: "item"
+					item: { id: "apothic_enchanting:deepshelf", count: 1 }
+					count: 4
+					id: "23E3D77460F886C4"
+				}
+			]
+			dependencies: [ "41F240C8DF3856C4" ]
+		}
+		{
+			id: "68604C4E638B8CD8"
+			icon: { id: "silentgear:tyrian_steel_ingot" }
+			x: 2.5d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "silentgear:tyrian_steel_ingot", count: 1 }
+					count: 2
+					id: "4935639BEB4B66DF"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:sigil_of_enhancement", count: 1 }
+					count: 1
+					id: "2BA3EC7FA9AEF2A4"
+				}
+				{
+					type: "item"
+					item: { id: "create_enchantment_industry:printer", count: 1 }
+					count: 1
+					id: "6432E5A08D54EBD2"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 190, id: "7064A90FDF75DEDF" }
+				{
+					type: "item"
+					item: {
+						id: "create_enchantment_industry:super_experience_nugget"
+						count: 1
+					}
+					count: 8
+					id: "11EF8BCDB406B5FD"
+				}
+				{
+					type: "item"
+					item: { id: "silentgear:azure_repair_kit", count: 1 }
+					count: 1
+					id: "22E7B08C7B7C1457"
+				}
+			]
+			dependencies: [ "41F240C8DF3856C4" ]
+		}
+		{
+			id: "3105051DA5093689"
+			icon: { id: "draconicevolution:draconium_core" }
+			x: 2.5d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "draconicevolution:draconium_core", count: 1 }
+					count: 2
+					id: "6AE01FDB73182B2C"
+				}
+				{
+					type: "item"
+					item: { id: "divinerpg:divine_shards", count: 1 }
+					count: 4
+					id: "25BCE36AA26E4588"
+				}
+				{
+					type: "item"
+					item: { id: "simplyswords:runic_claymore", count: 1 }
+					count: 1
+					id: "29359C9CE470C6E1"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 195, id: "591C69D9A5B59746" }
+				{
+					type: "item"
+					item: { id: "draconicevolution:draconium_ingot", count: 1 }
+					count: 4
+					id: "2724175F369EAAB9"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_dust", count: 1 }
+					count: 8
+					id: "3443EAA79906E5D6"
+				}
+			]
+			dependencies: [ "41F240C8DF3856C4" ]
+		}
+		{
+			id: "367251E277E38DFE"
+			icon: { id: "simplyswords:runic_tablet" }
+			x: 5.0d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "simplyswords:runic_tablet", count: 1 }
+					count: 2
+					id: "1B9FC73180AFE75E"
+				}
+				{
+					type: "item"
+					item: { id: "divinerpg:rupee_ingot", count: 1 }
+					count: 2
+					id: "72B55BBAA8D7586F"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_fused_slate", count: 1 }
+					count: 2
+					id: "4CAE31D670C8506B"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 220, id: "611E3CAFAF0A4265" }
+				{
+					type: "item"
+					item: { id: "apotheosis:sigil_of_rebirth", count: 1 }
+					count: 2
+					id: "794B9B502130D231"
+				}
+				{
+					type: "item"
+					item: { id: "divinerpg:rupee_ingot", count: 1 }
+					count: 2
+					id: "186A97AD2F6B1F96"
+				}
+			]
+			dependencies: [ "49A0654CE20D2C8E" ]
+		}
+		{
+			id: "1FC2DF4CCB4002EF"
+			icon: { id: "create_enchantment_industry:gem_cutter" }
+			x: 5.0d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create_enchantment_industry:gem_cutter", count: 1 }
+					count: 1
+					id: "6E1B1CA8E2788D67"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:sigil_of_socketing", count: 1 }
+					count: 2
+					id: "2C97F8E190B35D52"
+				}
+				{
+					type: "item"
+					item: { id: "silentgear:azure_electrum_ingot", count: 1 }
+					count: 2
+					id: "3174F4E556D9C97C"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 220, id: "32018B6C8A8CE1B4" }
+				{
+					type: "item"
+					item: { id: "apotheosis:gem_dust", count: 1 }
+					count: 12
+					id: "5FA6126789B97F92"
+				}
+				{
+					type: "item"
+					item: { id: "create_enchantment_industry:brass_bookshelf", count: 1 }
+					count: 2
+					id: "4CD20F2ACDDDDC65"
+				}
+			]
+			dependencies: [ "68604C4E638B8CD8" ]
+		}
+		{
+			id: "37989F1FB13713CD"
+			icon: { id: "divinerpg:eden_gem" }
+			x: 5.0d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "divinerpg:eden_gem", count: 1 }
+					count: 4
+					id: "5869F0B1D6E62055"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:module_core", count: 1 }
+					count: 2
+					id: "2AADA033B651E08F"
+				}
+				{
+					type: "item"
+					item: { id: "spartan_weaponry_unofficial:netherite_greatsword", count: 1 }
+					count: 1
+					id: "3FF1471321D3B0BF"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 225, id: "1FE99A3C1113F214" }
+				{
+					type: "item"
+					item: { id: "divinerpg:wildwood_gem", count: 1 }
+					count: 2
+					id: "727B9FA998EBD17B"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:draconium_ingot", count: 1 }
+					count: 6
+					id: "200AB6C143C878C8"
+				}
+			]
+			dependencies: [ "3105051DA5093689" ]
+		}
+		{
+			id: "7234EDAC5A3F6B40"
+			icon: { id: "vyx:keystone_divine" }
+			x: 7.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:keystone_divine", count: 1 }
+					count: 1
+					id: "33615F7E7662E0C1"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 265, id: "750AB537E9B77678" }
+				{
+					type: "item"
+					item: { id: "apotheosis:sigil_of_enhancement", count: 1 }
+					count: 1
+					id: "19006DC410D323F2"
+				}
+				{
+					type: "item"
+					item: { id: "divinerpg:divine_shards", count: 1 }
+					count: 6
+					id: "1E64870A90D7610A"
+				}
+			]
+			min_required_dependencies: 2
+			dependencies: [ "367251E277E38DFE", "1FC2DF4CCB4002EF", "37989F1FB13713CD" ]
+		}
+		{
+			id: "653FCD73CAA5C247"
+			icon: { id: "aether:gold_dungeon_key" }
+			x: 10.0d
+			y: -2.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "aether:gold_dungeon_key", count: 1 }
+					count: 1
+					id: "4DA7CB849A27D141"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 305, id: "284256713588A88B" }
+				{
+					type: "item"
+					item: { id: "aether:enchanted_gravitite", count: 1 }
+					count: 4
+					id: "66F2D4DF7B8D38DD"
+				}
+				{
+					type: "item"
+					item: { id: "divinerpg:divine_shards", count: 1 }
+					count: 4
+					id: "71D8B57FAD366569"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 20
+					id: "456CDDEC8F990DE8"
+				}
+			]
+			dependencies: [ "7234EDAC5A3F6B40" ]
+		}
+		{
+			id: "32842325DB97EDB2"
+			icon: { id: "aether:silver_dungeon_key" }
+			x: 10.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "aether:silver_dungeon_key", count: 1 }
+					count: 1
+					id: "7A4A1ED05BD54F23"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 315, id: "75C50E69CE833C75" }
+				{
+					type: "item"
+					item: { id: "apotheosis:sigil_of_socketing", count: 1 }
+					count: 2
+					id: "6E630E1E464D82C8"
+				}
+				{
+					type: "item"
+					item: { id: "aether:enchanted_gravitite", count: 1 }
+					count: 4
+					id: "71664573CBEAAD73"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 20
+					id: "40F78B62475D8599"
+				}
+			]
+			dependencies: [ "7234EDAC5A3F6B40" ]
+		}
+		{
+			id: "461F1CE72A93BA0D"
+			icon: { id: "vyx:crest_radiantpaladin" }
+			x: 12.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:crest_radiantpaladin", count: 1 }
+					count: 1
+					id: "7D8642DB1E520BA1"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 400, id: "232F9B6E29EFC5DE" }
+				{
+					type: "item"
+					item: { id: "apotheosis:sigil_of_enhancement", count: 1 }
+					count: 1
+					id: "2C15810500AAEA03"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:draconium_core", count: 1 }
+					count: 1
+					id: "3D9C1078335FFCEB"
+				}
+				{
+					type: "item"
+					item: { id: "divinerpg:rupee_ingot", count: 1 }
+					count: 2
+					id: "5B440501BF34BA17"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 24
+					id: "50FF473779D1EFE9"
+				}
+			]
+			min_required_dependencies: 1
+			dependencies: [ "653FCD73CAA5C247", "32842325DB97EDB2" ]
+		}
+		{
+			id: "44A083D40E6B929B"
+			icon: { id: "apothic_enchanting:ender_library" }
+			x: 15.0d
+			y: 0.0d
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "apothic_enchanting:ender_library", count: 1 }
+					count: 1
+					id: "474DA09B5EB2062D"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:wyvern_sword", count: 1 }
+					count: 1
+					id: "3ACF15DEB47E33F0"
+				}
+				{
+					type: "item"
+					item: { id: "divinerpg:halite_blade", count: 1 }
+					count: 1
+					id: "1EAF772581E5B983"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 500, id: "3CD2570E1F4D8684" }
+				{
+					type: "item"
+					item: { id: "minecraft:enchanted_golden_apple", count: 1 }
+					count: 2
+					id: "18560463BAB4DC19"
+				}
+				{
+					type: "item"
+					item: { id: "apotheosis:sigil_of_enhancement", count: 1 }
+					count: 2
+					id: "3D509E937C47F48F"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 24
+					id: "2D0EAE05A8B386D0"
+				}
+			]
+			optional: true
+			dependencies: [ "461F1CE72A93BA0D" ]
+		}
+		{
+			id: "647D08E94B78661B"
+			icon: { id: "vyx:crest_aegisvanguard" }
+			x: 25.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [ { type: "checkmark", id: "65622251C41FE9B0" } ]
+			rewards: [
+				{ type: "xp", xp: 60, id: "75C270539F585134" }
+				{
+					type: "item"
+					item: { id: "pneumaticcraft:ingot_iron_compressed", count: 1 }
+					count: 6
+					id: "19EFA62FDD320671"
+				}
+				{
+					type: "item"
+					item: { id: "werewolves:wolf_berries", count: 1 }
+					count: 8
+					id: "13750411564C6953"
+				}
+			]
+			hide_dependency_lines: true
+			dependencies: [ "6EF0751129B06811", "2AA571E5F1B2F6FE", "53BC4569F79D17B6" ]
+		}
+		{
+			id: "4269728B5BF199AA"
+			icon: { id: "pneumaticcraft:pneumatic_chestplate" }
+			x: 27.5d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "pneumaticcraft:pneumatic_chestplate", count: 1 }
+					count: 1
+					id: "564DC8D719117B47"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:draconium_core", count: 1 }
+					count: 2
+					id: "108A539208032FF8"
+				}
+				{
+					type: "item"
+					item: { id: "appliedpneumatics:me_pressure_interface_block", count: 1 }
+					count: 1
+					id: "1D344EC273B754DA"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 185, id: "2874D83753405E7A" }
+				{
+					type: "item"
+					item: { id: "pneumaticcraft:armor_upgrade", count: 1 }
+					count: 2
+					id: "36DE910813020B6C"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:draconium_ingot", count: 1 }
+					count: 4
+					id: "5687D33649AEF603"
+				}
+			]
+			dependencies: [ "647D08E94B78661B" ]
+		}
+		{
+			id: "1A4EF2F71EEAD486"
+			icon: { id: "werewolves:dark_pelt" }
+			x: 27.5d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "divinerpg:arlemite_ingot", count: 1 }
+					count: 4
+					id: "61E81F0E466FBC95"
+				}
+				{
+					type: "item"
+					item: { id: "werewolves:dark_pelt", count: 1 }
+					count: 4
+					id: "77774A72DA5C5136"
+				}
+				{
+					type: "item"
+					item: { id: "werewolves:white_pelt", count: 1 }
+					count: 2
+					id: "1F127F3D944A984E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 190, id: "47573EBAC5F64D18" }
+				{
+					type: "item"
+					item: { id: "werewolves:white_pelt_upgrade_smithing_template", count: 1 }
+					count: 1
+					id: "1969B8CBFF11A6DB"
+				}
+				{
+					type: "item"
+					item: { id: "divinerpg:rupee_ingot", count: 1 }
+					count: 2
+					id: "1846041ED443DB60"
+				}
+			]
+			dependencies: [ "647D08E94B78661B" ]
+		}
+		{
+			id: "3EC1EDA8975597E6"
+			icon: { id: "pneumaticcraft:printed_circuit_board" }
+			x: 27.5d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "pneumaticcraft:printed_circuit_board", count: 1 }
+					count: 2
+					id: "11CC9E247F3875A4"
+				}
+				{
+					type: "item"
+					item: { id: "ae2:wireless_receiver", count: 1 }
+					count: 1
+					id: "66FF12AD77A81855"
+				}
+				{
+					type: "item"
+					item: { id: "enderio:dark_steel_ingot", count: 1 }
+					count: 4
+					id: "26C784585751090D"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 185, id: "36BBFE5F34E1708A" }
+				{
+					type: "item"
+					item: { id: "ae2:logic_processor", count: 1 }
+					count: 4
+					id: "4829E438D4F3A684"
+				}
+				{
+					type: "item"
+					item: { id: "pneumaticcraft:speed_upgrade", count: 1 }
+					count: 2
+					id: "4BC64498481584E5"
+				}
+			]
+			dependencies: [ "647D08E94B78661B" ]
+		}
+		{
+			id: "70AEF1EC30B4FF35"
+			icon: { id: "enderio:end_steel_ingot" }
+			x: 30.0d
+			y: -2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "enderio:end_steel_ingot", count: 1 }
+					count: 3
+					id: "2B03C9F48537E49F"
+				}
+				{
+					type: "item"
+					item: { id: "divinerpg:shadow_bar", count: 1 }
+					count: 2
+					id: "32A8047CE23B0CE2"
+				}
+				{
+					type: "item"
+					item: { id: "pneumaticcraft:ingot_iron_compressed", count: 1 }
+					count: 4
+					id: "68F0B279AF519949"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 220, id: "11F9EAAB0E857E36" }
+				{
+					type: "item"
+					item: { id: "enderio:vibrant_alloy_ingot", count: 1 }
+					count: 4
+					id: "1E662E32B95691A5"
+				}
+				{
+					type: "item"
+					item: { id: "pneumaticcraft:capacitor", count: 1 }
+					count: 4
+					id: "5AAB1C06BE007875"
+				}
+			]
+			dependencies: [ "4269728B5BF199AA" ]
+		}
+		{
+			id: "54378C4699C2366A"
+			icon: { id: "werewolves:white_pelt_chestplate" }
+			x: 30.0d
+			y: 0.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "divinerpg:rupee_ingot", count: 1 }
+					count: 2
+					id: "55C92EFBEF5658A9"
+				}
+				{
+					type: "item"
+					item: { id: "werewolves:white_pelt_chestplate", count: 1 }
+					count: 1
+					id: "1C04DE635ACDB63A"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:module_core", count: 1 }
+					count: 2
+					id: "55DA1F1D7D670DBE"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 225, id: "30D714A49425B8BF" }
+				{
+					type: "item"
+					item: { id: "werewolves:werewolf_tooth", count: 1 }
+					count: 4
+					id: "3BD3048D1B766AA8"
+				}
+				{
+					type: "item"
+					item: { id: "divinerpg:divine_shards", count: 1 }
+					count: 4
+					id: "4364B12F8CB14A83"
+				}
+			]
+			dependencies: [ "1A4EF2F71EEAD486" ]
+		}
+		{
+			id: "757AC26FD625BE7B"
+			icon: { id: "pneumaticcraft:jet_boots_upgrade_1" }
+			x: 30.0d
+			y: 2.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "ae2:engineering_processor", count: 1 }
+					count: 2
+					id: "790ACBCF8A5567D2"
+				}
+				{
+					type: "item"
+					item: { id: "pneumaticcraft:jet_boots_upgrade_1", count: 1 }
+					count: 1
+					id: "763F91667A6B0F1C"
+				}
+				{
+					type: "item"
+					item: { id: "hostilenetworks:sim_chamber", count: 1 }
+					count: 1
+					id: "254075057F12375F"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 220, id: "7444C1104D0DF1EF" }
+				{
+					type: "item"
+					item: { id: "hostilenetworks:prediction_matrix", count: 1 }
+					count: 8
+					id: "5D8FE38828F30E2A"
+				}
+				{
+					type: "item"
+					item: { id: "pneumaticcraft:volume_upgrade", count: 1 }
+					count: 2
+					id: "486B02FFDF13BECD"
+				}
+			]
+			dependencies: [ "3EC1EDA8975597E6" ]
+		}
+		{
+			id: "7707900A0D3449C3"
+			icon: { id: "vyx:keystone_divine" }
+			x: 32.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:keystone_divine", count: 1 }
+					count: 1
+					id: "5EBC3C4C40A462FA"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 265, id: "558BA08F81F2D223" }
+				{
+					type: "item"
+					item: { id: "draconicevolution:draconium_ingot", count: 1 }
+					count: 6
+					id: "16B10E3F239B8E19"
+				}
+				{
+					type: "item"
+					item: { id: "pneumaticcraft:armor_upgrade", count: 1 }
+					count: 2
+					id: "5E995134C03526F1"
+				}
+			]
+			min_required_dependencies: 2
+			dependencies: [ "70AEF1EC30B4FF35", "54378C4699C2366A", "757AC26FD625BE7B" ]
+		}
+		{
+			id: "2F29FEBDFD3D4BC5"
+			icon: { id: "legendary_monsters:withered_bone" }
+			x: 35.0d
+			y: -2.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "legendary_monsters:withered_bone", count: 1 }
+					count: 1
+					id: "6C8A3EA1EE35FE5F"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 310, id: "5C6B15DA197A32E9" }
+				{
+					type: "item"
+					item: { id: "draconicevolution:draconium_ingot", count: 1 }
+					count: 4
+					id: "4CFA634D88318D43"
+				}
+				{
+					type: "item"
+					item: { id: "werewolves:white_pelt", count: 1 }
+					count: 2
+					id: "4489F022A4B58A8D"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 20
+					id: "603B47D2C5E215B7"
+				}
+			]
+			dependencies: [ "7707900A0D3449C3" ]
+		}
+		{
+			id: "7F95BCFAA9D57E9C"
+			icon: { id: "divinerpg:twilight_demon_crystal" }
+			x: 35.0d
+			y: 2.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "kill"
+					entity: "divinerpg:twilight_demon"
+					value: 1
+					id: "5007551DBB92ABA5"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 335, id: "2318E86A9D871E6E" }
+				{
+					type: "item"
+					item: { id: "divinerpg:rupee_ingot", count: 1 }
+					count: 4
+					id: "4AAE6AA4B5D3B477"
+				}
+				{
+					type: "item"
+					item: { id: "draconicevolution:draconium_core", count: 1 }
+					count: 1
+					id: "128F337A994A326B"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 22
+					id: "107EBD024C4D03D0"
+				}
+			]
+			dependencies: [ "7707900A0D3449C3" ]
+		}
+		{
+			id: "7FE2E890CF31FC79"
+			icon: { id: "vyx:crest_aegisvanguard" }
+			x: 37.5d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:crest_aegisvanguard", count: 1 }
+					count: 1
+					id: "478B2032323507E4"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 400, id: "442310D16941E410" }
+				{
+					type: "item"
+					item: { id: "pneumaticcraft:printed_circuit_board", count: 1 }
+					count: 2
+					id: "5777F4DBC2DA35FD"
+				}
+				{
+					type: "item"
+					item: { id: "ae2:engineering_processor", count: 1 }
+					count: 4
+					id: "5541DA07C5810D4F"
+				}
+				{
+					type: "item"
+					item: { id: "divinerpg:rupee_ingot", count: 1 }
+					count: 2
+					id: "5989123716A59638"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 24
+					id: "4CF9C5A3BEFFF7FB"
+				}
+			]
+			min_required_dependencies: 1
+			dependencies: [ "2F29FEBDFD3D4BC5", "7F95BCFAA9D57E9C" ]
+		}
+		{
+			id: "216EE450E268D64B"
+			icon: { id: "draconicevolution:wyvern_chestpiece" }
+			x: 40.0d
+			y: 0.0d
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "draconicevolution:wyvern_chestpiece", count: 1 }
+					count: 1
+					id: "317F9A9BB3A9E4E4"
+				}
+				{
+					type: "item"
+					item: { id: "pneumaticcraft:pneumatic_leggings", count: 1 }
+					count: 1
+					id: "52691942F56E8B80"
+				}
+				{
+					type: "item"
+					item: { id: "werewolves:white_pelt_boots", count: 1 }
+					count: 1
+					id: "733B974084C96B35"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 500, id: "10327143B0ACEB67" }
+				{
+					type: "item"
+					item: { id: "minecraft:enchanted_golden_apple", count: 1 }
+					count: 2
+					id: "6B6F951288D86387"
+				}
+				{
+					type: "item"
+					item: { id: "enderio:end_steel_ingot", count: 1 }
+					count: 6
+					id: "29B9FC5F88DEDA5C"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 24
+					id: "2A0A648844816FD1"
+				}
+			]
+			optional: true
+			dependencies: [ "7FE2E890CF31FC79" ]
+		}
+		{
+			id: "40F4DAE77E35072B"
+			icon: { id: "vyx:crest_arcanefoundry" }
+			x: 0.0d
+			y: 14.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [ { type: "checkmark", id: "3980688EF2759CC0" } ]
+			rewards: [
+				{ type: "xp", xp: 60, id: "61C4CB09ABDFD16F" }
+				{
+					type: "item"
+					item: { id: "immersiveengineering:plate_steel", count: 1 }
+					count: 4
+					id: "2692C462F37DF0EE"
+				}
+				{
+					type: "item"
+					item: { id: "thaumaturge:salis_mundus", count: 1 }
+					count: 4
+					id: "5C79D9B1E2A0313D"
+				}
+			]
+			hide_dependency_lines: true
+			dependencies: [ "4DE40E6FE5772CB7", "19DE74088F707059", "401A6F2EB56CF54F" ]
+		}
+		{
+			id: "77E6C0EE1B7BF8C4"
+			icon: { id: "immersiveengineering:component_steel" }
+			x: 2.5d
+			y: 11.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "immersiveengineering:component_steel", count: 1 }
+					count: 2
+					id: "55FB6C062554A138"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:cast_iron_ingot", count: 1 }
+					count: 6
+					id: "5D0F455641F15378"
+				}
+				{
+					type: "item"
+					item: { id: "createdieselgenerators:burner", count: 1 }
+					count: 1
+					id: "2A209E6F81FA18FE"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 175, id: "1C3A259AAEAAA28E" }
+				{
+					type: "item"
+					item: { id: "createbigcannons:powder_charge", count: 1 }
+					count: 4
+					id: "37BC0CF465CEB07C"
+				}
+				{
+					type: "item"
+					item: { id: "immersiveengineering:coal_coke", count: 1 }
+					count: 8
+					id: "25F2C8C74C4ED3C2"
+				}
+			]
+			dependencies: [ "40F4DAE77E35072B" ]
+		}
+		{
+			id: "4DE4A583F91B815D"
+			icon: { id: "thaumaturge:alumentum" }
+			x: 2.5d
+			y: 14.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createbigcannons:packed_gunpowder", count: 1 }
+					count: 4
+					id: "20F1596EECA86BB1"
+				}
+				{
+					type: "item"
+					item: { id: "thaumaturge:alumentum", count: 1 }
+					count: 4
+					id: "281E1A88FA3C74EC"
+				}
+				{
+					type: "item"
+					item: { id: "thaumaturge:goggles_revealing", count: 1 }
+					count: 1
+					id: "785F9845B3C1456D"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 180, id: "49381564B9F09DF8" }
+				{
+					type: "item"
+					item: { id: "thaumaturge:essentia_crystal", count: 1 }
+					count: 6
+					id: "2F8591D6D7043FB1"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:proximity_fuze", count: 1 }
+					count: 2
+					id: "542DBDF03E5CCF8B"
+				}
+			]
+			dependencies: [ "40F4DAE77E35072B" ]
+		}
+		{
+			id: "216577A0A73DB263"
+			icon: { id: "thaumaturge:smelter_thaumium" }
+			x: 2.5d
+			y: 16.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "immersiveengineering:plate_steel", count: 1 }
+					count: 4
+					id: "6CDFA84BC833251C"
+				}
+				{
+					type: "item"
+					item: { id: "thaumaturge:smelter_thaumium", count: 1 }
+					count: 1
+					id: "613ED86489B148E6"
+				}
+				{
+					type: "item"
+					item: { id: "thaumaturge:alembic", count: 1 }
+					count: 1
+					id: "274BB0A97FEF56D3"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 185, id: "14E74204E4EDC6DF" }
+				{
+					type: "item"
+					item: { id: "thaumaturge:plate_thaumium", count: 1 }
+					count: 2
+					id: "2F08BE782266B003"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:fluxite", count: 1 }
+					count: 4
+					id: "499FC8EF03D07BFB"
+				}
+			]
+			dependencies: [ "40F4DAE77E35072B" ]
+		}
+		{
+			id: "385674DAC67115BF"
+			icon: { id: "immersiveengineering:turret_gun" }
+			x: 5.0d
+			y: 11.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createbigcannons:nethersteel_ingot", count: 1 }
+					count: 4
+					id: "26777222C2DD82AA"
+				}
+				{
+					type: "item"
+					item: { id: "immersiveengineering:turret_gun", count: 1 }
+					count: 1
+					id: "1AE7AC95D4FA8117"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:biosteel_ingot", count: 1 }
+					count: 4
+					id: "75C235BFEEE6D4A5"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 215, id: "161C6DB3559ECB4D" }
+				{
+					type: "item"
+					item: { id: "immersiveengineering:bullet_he", count: 1 }
+					count: 12
+					id: "64C3F6B41265B0C8"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:flak_autocannon_round", count: 1 }
+					count: 8
+					id: "3DE4D79EAE849482"
+				}
+			]
+			dependencies: [ "77E6C0EE1B7BF8C4" ]
+		}
+		{
+			id: "5F0C42CA903BF20F"
+			icon: { id: "thaumaturge:ingot_void" }
+			x: 5.0d
+			y: 14.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "thaumaturge:ingot_void", count: 1 }
+					count: 3
+					id: "19AC19B8F6015EE5"
+				}
+				{
+					type: "item"
+					item: { id: "thaumaturge:ingot_thaumium", count: 1 }
+					count: 4
+					id: "678B805CACFB2949"
+				}
+				{
+					type: "item"
+					item: { id: "thaumaturge:salis_mundus", count: 1 }
+					count: 4
+					id: "7DD617F1E7103875"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 225, id: "5A046542351D5C43" }
+				{
+					type: "item"
+					item: { id: "thaumaturge:plate_void", count: 1 }
+					count: 2
+					id: "7024FBA56F703CB5"
+				}
+				{
+					type: "item"
+					item: { id: "thaumaturge:alumentum", count: 1 }
+					count: 4
+					id: "2B37EE162093B241"
+				}
+			]
+			dependencies: [ "4DE4A583F91B815D" ]
+		}
+		{
+			id: "38ED1869C73EBF1E"
+			icon: { id: "thaumaturge:vis_battery" }
+			x: 5.0d
+			y: 16.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create_radar:fire_controller", count: 1 }
+					count: 1
+					id: "12F107E71AEFFA16"
+				}
+				{
+					type: "item"
+					item: { id: "thaumaturge:vis_battery", count: 1 }
+					count: 1
+					id: "12AE526B4251B33A"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:duratium_ingot", count: 1 }
+					count: 2
+					id: "140B2321E184E32E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 220, id: "6AF9FDD99C2167F5" }
+				{
+					type: "item"
+					item: { id: "create_radar:data_link", count: 1 }
+					count: 2
+					id: "6CBF5ADC4D10CA66"
+				}
+				{
+					type: "item"
+					item: { id: "thaumaturge:vis_resonator", count: 1 }
+					count: 1
+					id: "487F9001A53FDB7C"
+				}
+			]
+			dependencies: [ "216577A0A73DB263" ]
+		}
+		{
+			id: "48E7511DD2FB76C6"
+			icon: { id: "vyx:keystone_ballistic" }
+			x: 7.5d
+			y: 14.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:keystone_ballistic", count: 1 }
+					count: 1
+					id: "7D959A1E5DD0BF7E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 265, id: "7AA2D2CD7078DC24" }
+				{
+					type: "item"
+					item: { id: "thaumaturge:ingot_void", count: 1 }
+					count: 2
+					id: "2A8FD7334199F64C"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:powder_charge", count: 1 }
+					count: 6
+					id: "12EBF1196E017B37"
+				}
+			]
+			min_required_dependencies: 2
+			dependencies: [ "385674DAC67115BF", "5F0C42CA903BF20F", "38ED1869C73EBF1E" ]
+		}
+		{
+			id: "212072D5AA03E9D1"
+			icon: { id: "bosses_of_mass_destruction:blazing_eye" }
+			x: 10.0d
+			y: 12.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "bosses_of_mass_destruction:blazing_eye", count: 1 }
+					count: 1
+					id: "1ABD9C95F85E5533"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 300, id: "12297368C375C254" }
+				{
+					type: "item"
+					item: { id: "thaumaturge:alumentum", count: 1 }
+					count: 6
+					id: "716A3C33EB52390E"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:duratium_ingot", count: 1 }
+					count: 2
+					id: "7ECE01C914190B39"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 18
+					id: "2206789F8C154424"
+				}
+			]
+			dependencies: [ "48E7511DD2FB76C6" ]
+		}
+		{
+			id: "2F35E123CB95B2E9"
+			icon: { id: "vyx:remembrance_outer_warden" }
+			x: 10.0d
+			y: 16.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:remembrance_outer_warden", count: 1 }
+					count: 1
+					id: "48A41A4A11FFC483"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 340, id: "296583917A8F08E5" }
+				{
+					type: "item"
+					item: { id: "thaumaturge:ingot_void", count: 1 }
+					count: 3
+					id: "10E9B278AD2AA170"
+				}
+				{
+					type: "item"
+					item: { id: "oritech:fluxite", count: 1 }
+					count: 6
+					id: "156AD09CFFB3ECA2"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 22
+					id: "39476DC66F70D44E"
+				}
+			]
+			dependencies: [ "48E7511DD2FB76C6" ]
+		}
+		{
+			id: "1CDCE652962BD68C"
+			icon: { id: "vyx:crest_arcanefoundry" }
+			x: 12.5d
+			y: 14.0d
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:crest_arcanefoundry", count: 1 }
+					count: 1
+					id: "2EC478EA09CB6DEE"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 400, id: "65F88419CC5F6EF2" }
+				{
+					type: "item"
+					item: { id: "thaumaturge:ingot_void", count: 1 }
+					count: 3
+					id: "578CA2C8F83915FB"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:he_shell", count: 1 }
+					count: 2
+					id: "39483DFCFA9D2145"
+				}
+				{
+					type: "item"
+					item: { id: "immersiveengineering:plate_steel", count: 1 }
+					count: 6
+					id: "7F926E7FE299B515"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 24
+					id: "4A9B756D80EE5882"
+				}
+			]
+			min_required_dependencies: 1
+			dependencies: [ "212072D5AA03E9D1", "2F35E123CB95B2E9" ]
+		}
+		{
+			id: "16BC36E9D7F27000"
+			icon: { id: "thaumaturge:void_chest" }
+			x: 15.0d
+			y: 14.0d
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "thaumaturge:void_chest", count: 1 }
+					count: 1
+					id: "6EECD91E98B2848E"
+				}
+				{
+					type: "item"
+					item: { id: "immersiveengineering:railgun", count: 1 }
+					count: 1
+					id: "4B4136FEC07195EF"
+				}
+				{
+					type: "item"
+					item: { id: "thaumaturge:infusion_matrix", count: 1 }
+					count: 1
+					id: "2D417240B15056FA"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 500, id: "2A5CB652AF0B882D" }
+				{
+					type: "item"
+					item: { id: "minecraft:enchanted_golden_apple", count: 1 }
+					count: 2
+					id: "7ECA74F16F4D2043"
+				}
+				{
+					type: "item"
+					item: { id: "thaumaturge:plate_void", count: 1 }
+					count: 4
+					id: "249683B0790694F6"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 24
+					id: "1CAA3494A423CE38"
+				}
+			]
+			optional: true
+			dependencies: [ "1CDCE652962BD68C" ]
+		}
+		{
+			id: "469991FE1C2EF01A"
+			icon: { id: "vyx:crest_orbitalexterminator" }
+			x: 25.0d
+			y: 14.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [ { type: "checkmark", id: "421673F3ACF4EB36" } ]
+			rewards: [
+				{ type: "xp", xp: 60, id: "5AA5164339792DA2" }
+				{
+					type: "item"
+					item: { id: "mekanism:alloy_infused", count: 1 }
+					count: 6
+					id: "7FBA31EF322C4C15"
+				}
+				{
+					type: "item"
+					item: { id: "deeperdarker:reinforced_echo_shard", count: 1 }
+					count: 2
+					id: "60045498A510AA14"
+				}
+			]
+			hide_dependency_lines: true
+			dependencies: [ "2731F702D04A602D", "7B47A696B550E5ED", "18A90C8859855B6A" ]
+		}
+		{
+			id: "306CC8BE0D91F47B"
+			icon: { id: "mekanism:free_runners" }
+			x: 27.5d
+			y: 11.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "mekanism:alloy_reinforced", count: 1 }
+					count: 4
+					id: "6212F8ED995F54D3"
+				}
+				{
+					type: "item"
+					item: { id: "cataclysm:black_steel_ingot", count: 1 }
+					count: 2
+					id: "235969C7E91D948F"
+				}
+				{
+					type: "item"
+					item: { id: "mekanism:free_runners", count: 1 }
+					count: 1
+					id: "3D3C8EA301C07720"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 180, id: "460BB91D1FC20EE6" }
+				{
+					type: "item"
+					item: { id: "mekanism:ingot_refined_obsidian", count: 1 }
+					count: 4
+					id: "12C2130915E00FAF"
+				}
+				{
+					type: "item"
+					item: { id: "cataclysm:black_steel_ingot", count: 1 }
+					count: 2
+					id: "3A76BE62B80A148D"
+				}
+			]
+			dependencies: [ "469991FE1C2EF01A" ]
+		}
+		{
+			id: "6380F6D7A5DD1857"
+			icon: { id: "undergarden:utherium_crystal" }
+			x: 27.5d
+			y: 14.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "undergarden:utherium_crystal", count: 1 }
+					count: 4
+					id: "14C3ACD72864DB72"
+				}
+				{
+					type: "item"
+					item: { id: "deeperdarker:reinforced_echo_shard", count: 1 }
+					count: 2
+					id: "5023D3E581944BEB"
+				}
+				{
+					type: "item"
+					item: { id: "twilightforest:fiery_ingot", count: 1 }
+					count: 4
+					id: "38879BC82F93A66E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 185, id: "2667F9DB47AAB2D6" }
+				{
+					type: "item"
+					item: { id: "undergarden:froststeel_ingot", count: 1 }
+					count: 4
+					id: "299AAB7207C5DADB"
+				}
+				{
+					type: "item"
+					item: { id: "twilightforest:steeleaf_ingot", count: 1 }
+					count: 4
+					id: "56F17998B446C7E7"
+				}
+			]
+			dependencies: [ "469991FE1C2EF01A" ]
+		}
+		{
+			id: "2C45CF56CE1B21F8"
+			icon: { id: "stellaris:desh_ingot" }
+			x: 27.5d
+			y: 16.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "stellaris:desh_ingot", count: 1 }
+					count: 4
+					id: "43DA4EF247483AAC"
+				}
+				{
+					type: "item"
+					item: { id: "ad_astra:oxygen_gear", count: 1 }
+					count: 1
+					id: "7685A70413F50C0B"
+				}
+				{
+					type: "item"
+					item: { id: "mekanism:steel_casing", count: 1 }
+					count: 2
+					id: "1E0D5EF02CEAE9B2"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 190, id: "5D6A56B301DE4E5A" }
+				{
+					type: "item"
+					item: { id: "ad_astra:oxygen_distributor", count: 1 }
+					count: 1
+					id: "229E07A7A36ED0AF"
+				}
+				{
+					type: "item"
+					item: { id: "stellaris:desh_ingot", count: 1 }
+					count: 2
+					id: "6253EACABEA9D32A"
+				}
+			]
+			dependencies: [ "469991FE1C2EF01A" ]
+		}
+		{
+			id: "74C6DB3BCE0DC07C"
+			icon: { id: "mekanism:alloy_atomic" }
+			x: 30.0d
+			y: 11.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "cataclysm:ancient_metal_ingot", count: 1 }
+					count: 3
+					id: "2D00B96AAE1BF678"
+				}
+				{
+					type: "item"
+					item: { id: "mekanism:alloy_atomic", count: 1 }
+					count: 2
+					id: "2062AF7C17E39C3F"
+				}
+				{
+					type: "item"
+					item: { id: "mekanism:elite_control_circuit", count: 1 }
+					count: 2
+					id: "7A253032A931A0CF"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 225, id: "5AB961526A0B4207" }
+				{
+					type: "item"
+					item: { id: "mekanism:ultimate_control_circuit", count: 1 }
+					count: 1
+					id: "74763ACF8D12F0B7"
+				}
+				{
+					type: "item"
+					item: { id: "cataclysm:ancient_metal_ingot", count: 1 }
+					count: 2
+					id: "442A5D0E23242AA9"
+				}
+			]
+			dependencies: [ "306CC8BE0D91F47B" ]
+		}
+		{
+			id: "2B780A42F924D339"
+			icon: { id: "deeperdarker:resonarium_plate" }
+			x: 30.0d
+			y: 14.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "deeperdarker:resonarium_plate", count: 1 }
+					count: 2
+					id: "3DFA3D574D736F80"
+				}
+				{
+					type: "item"
+					item: { id: "undergarden:forgotten_ingot", count: 1 }
+					count: 2
+					id: "3C64982556019D4F"
+				}
+				{
+					type: "item"
+					item: { id: "deeperdarker:soul_crystal", count: 1 }
+					count: 2
+					id: "62616681B3E244EF"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 220, id: "10A3C74481362D2A" }
+				{
+					type: "item"
+					item: { id: "undergarden:cloggrum_ingot", count: 1 }
+					count: 8
+					id: "521D0EC41DAC9A8B"
+				}
+				{
+					type: "item"
+					item: { id: "deeperdarker:warden_carapace", count: 1 }
+					count: 2
+					id: "448E95F197FD8038"
+				}
+			]
+			dependencies: [ "6380F6D7A5DD1857" ]
+		}
+		{
+			id: "54B0C824C43BCA24"
+			icon: { id: "stellaris:heavy_metal_ingot" }
+			x: 30.0d
+			y: 16.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "stellaris:heavy_metal_ingot", count: 1 }
+					count: 4
+					id: "26D056D4DA3F8A9A"
+				}
+				{
+					type: "item"
+					item: { id: "ad_astra:ostrum_ingot", count: 1 }
+					count: 2
+					id: "2CBA85CFADB3841D"
+				}
+				{
+					type: "item"
+					item: { id: "ad_astra:etrionic_capacitor", count: 1 }
+					count: 1
+					id: "1C10BC592C2A552E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 230, id: "7C4C25E654366A36" }
+				{
+					type: "item"
+					item: { id: "stellaris:rocket_engine", count: 1 }
+					count: 1
+					id: "3B313C2CE321E8AD"
+				}
+				{
+					type: "item"
+					item: { id: "ad_astra:calorite_ingot", count: 1 }
+					count: 2
+					id: "4668B60FF8CF5977"
+				}
+			]
+			dependencies: [ "2C45CF56CE1B21F8" ]
+		}
+		{
+			id: "1F7F44BB981B6085"
+			icon: { id: "vyx:keystone_starbound" }
+			x: 32.5d
+			y: 14.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:keystone_starbound", count: 1 }
+					count: 1
+					id: "3CB7E0E8837E01B8"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 270, id: "1D9F75E6066024EF" }
+				{
+					type: "item"
+					item: { id: "mekanism:alloy_atomic", count: 1 }
+					count: 2
+					id: "718C51CB3EFE53F4"
+				}
+				{
+					type: "item"
+					item: { id: "stellaris:desh_ingot", count: 1 }
+					count: 4
+					id: "1B425DD50E4EB5A7"
+				}
+			]
+			min_required_dependencies: 2
+			dependencies: [ "74C6DB3BCE0DC07C", "2B780A42F924D339", "54B0C824C43BCA24" ]
+		}
+		{
+			id: "171CBFE20C54D4F7"
+			icon: { id: "cataclysm:gauntlet_of_guard" }
+			x: 35.0d
+			y: 12.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "cataclysm:gauntlet_of_guard", count: 1 }
+					count: 1
+					id: "12266F4467EE2FC4"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 325, id: "6AFE8C6E116B3BDC" }
+				{
+					type: "item"
+					item: { id: "mekanism:alloy_atomic", count: 1 }
+					count: 3
+					id: "6927DEAAB6E8B988"
+				}
+				{
+					type: "item"
+					item: { id: "cataclysm:void_core", count: 1 }
+					count: 1
+					id: "5FDC4493A4AB3283"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 22
+					id: "361EA8E720278B36"
+				}
+			]
+			dependencies: [ "1F7F44BB981B6085" ]
+		}
+		{
+			id: "3FE5C15651AF7CCC"
+			icon: { id: "vyx:remembrance_mars_broodmother" }
+			x: 35.0d
+			y: 16.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:remembrance_mars_broodmother", count: 1 }
+					count: 1
+					id: "369E2C9516F73B07"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 350, id: "5B5ED7428FC27FD6" }
+				{
+					type: "item"
+					item: { id: "stellaris:corronium_ingot", count: 1 }
+					count: 4
+					id: "23FB455D264BDA1C"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 3
+					id: "143CC98981B11961"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 24
+					id: "7BA5CDF295C7AF45"
+				}
+			]
+			dependencies: [ "1F7F44BB981B6085" ]
+		}
+		{
+			id: "195081E01B8AF763"
+			icon: { id: "vyx:crest_orbitalexterminator" }
+			x: 37.5d
+			y: 14.0d
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:crest_orbitalexterminator", count: 1 }
+					count: 1
+					id: "73EF6598E5F01A82"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 400, id: "2B8171A05E67C572" }
+				{
+					type: "item"
+					item: { id: "mekanism:alloy_atomic", count: 1 }
+					count: 4
+					id: "7B1D5F4AA1C8D3BA"
+				}
+				{
+					type: "item"
+					item: { id: "stellaris:heavy_metal_ingot", count: 1 }
+					count: 4
+					id: "22EA815D91477035"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:golden_apple", count: 1 }
+					count: 3
+					id: "71200E9A65A5E441"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 24
+					id: "508EF5EE3A96F331"
+				}
+			]
+			min_required_dependencies: 1
+			dependencies: [ "171CBFE20C54D4F7", "3FE5C15651AF7CCC" ]
+		}
+		{
+			id: "5C8CD490D30FBEA8"
+			icon: { id: "ad_astra:jet_suit" }
+			x: 40.0d
+			y: 14.0d
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "ad_astra:jet_suit", count: 1 }
+					count: 1
+					id: "34A2CFA06FA40106"
+				}
+				{
+					type: "item"
+					item: { id: "mekanism:atomic_disassembler", count: 1 }
+					count: 1
+					id: "39C85EC5D59B9CA1"
+				}
+				{
+					type: "item"
+					item: { id: "deeperdarker:warden_chestplate", count: 1 }
+					count: 1
+					id: "17D21AC051E6A523"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 500, id: "5219F536759D683C" }
+				{
+					type: "item"
+					item: { id: "minecraft:enchanted_golden_apple", count: 1 }
+					count: 2
+					id: "1EA30DD794A169E0"
+				}
+				{
+					type: "item"
+					item: { id: "ad_astra:calorite_ingot", count: 1 }
+					count: 6
+					id: "62F342C376D35972"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 24
+					id: "6C2A3E9391362035"
+				}
+			]
+			optional: true
+			dependencies: [ "195081E01B8AF763" ]
+		}
+		{
+			id: "5ABA55AA279B2579"
+			icon: { id: "vyx:crest_planarbombardier" }
+			x: 0.0d
+			y: 28.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [ { type: "checkmark", id: "688BDBAFAE55B8F1" } ]
+			rewards: [
+				{ type: "xp", xp: 60, id: "24E20F10C1B3CC6A" }
+				{
+					type: "item"
+					item: { id: "waystones:warp_dust", count: 1 }
+					count: 6
+					id: "2FF2517269EB7159"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:powder_charge", count: 1 }
+					count: 4
+					id: "2434350B415CB82A"
+				}
+			]
+			hide_dependency_lines: true
+			dependencies: [ "19DE74088F707059", "3337B0D264067EB5", "18A90C8859855B6A" ]
+		}
+		{
+			id: "65057E7CC3EC70C6"
+			icon: { id: "waystones:waystone" }
+			x: 2.5d
+			y: 25.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "waystones:waystone", count: 1 }
+					count: 1
+					id: "511F3E83DF1F4276"
+				}
+				{
+					type: "item"
+					item: { id: "waystones:warp_dust", count: 1 }
+					count: 6
+					id: "613F6D2DE52C1010"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:powder_charge", count: 1 }
+					count: 4
+					id: "2BAF1684FEDA16BA"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 175, id: "6A72F47A9CA16CBD" }
+				{
+					type: "item"
+					item: { id: "waystones:bound_scroll", count: 1 }
+					count: 2
+					id: "78BD41D46E5352E3"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:impact_fuze", count: 1 }
+					count: 4
+					id: "166E72F8B17A270F"
+				}
+			]
+			dependencies: [ "5ABA55AA279B2579" ]
+		}
+		{
+			id: "5F90DD0F036531C0"
+			icon: { id: "enderscape:nebulite" }
+			x: 2.5d
+			y: 28.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "enderscape:nebulite", count: 1 }
+					count: 4
+					id: "7C1E3074C3A90C73"
+				}
+				{
+					type: "item"
+					item: { id: "forbidden_arcanus:aureal_bottle", count: 1 }
+					count: 2
+					id: "47EADD4F85589B03"
+				}
+				{
+					type: "item"
+					item: { id: "aether:enchanted_gravitite", count: 1 }
+					count: 4
+					id: "29A80D4B9C141ECB"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 185, id: "2B927EFB7E607307" }
+				{
+					type: "item"
+					item: { id: "aether:ambrosium_shard", count: 1 }
+					count: 12
+					id: "6F9C6AAF455AA36A"
+				}
+				{
+					type: "item"
+					item: { id: "forbidden_arcanus:mundabitur_dust", count: 1 }
+					count: 4
+					id: "171F047298E78D03"
+				}
+			]
+			dependencies: [ "5ABA55AA279B2579" ]
+		}
+		{
+			id: "40585A992461FC23"
+			icon: { id: "createbigcannons:cannon_mount" }
+			x: 2.5d
+			y: 30.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createbigcannons:cannon_mount", count: 1 }
+					count: 1
+					id: "2D693E3FCE5D58D1"
+				}
+				{
+					type: "item"
+					item: { id: "deep_aether:skyjade", count: 1 }
+					count: 4
+					id: "4A1F6B08B8DD26CF"
+				}
+				{
+					type: "item"
+					item: { id: "twilightforest:steeleaf_ingot", count: 1 }
+					count: 4
+					id: "1BAA3F14E85B4652"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 180, id: "5C9AA3A03AB1DE72" }
+				{
+					type: "item"
+					item: { id: "createbigcannons:flak_autocannon_round", count: 1 }
+					count: 8
+					id: "452D56DE35018BCF"
+				}
+				{
+					type: "item"
+					item: { id: "twilightforest:ironwood_ingot", count: 1 }
+					count: 6
+					id: "2C0A83F7A401910A"
+				}
+			]
+			dependencies: [ "5ABA55AA279B2579" ]
+		}
+		{
+			id: "55EF4405C0E6C123"
+			icon: { id: "create_radar:fire_controller" }
+			x: 5.0d
+			y: 25.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create_radar:fire_controller", count: 1 }
+					count: 3
+					id: "517CA2FAC729C62D"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:nethersteel_ingot", count: 1 }
+					count: 4
+					id: "5AAD6C678B1C6D78"
+				}
+				{
+					type: "item"
+					item: { id: "create:precision_mechanism", count: 1 }
+					count: 2
+					id: "1CFAD214D97D1174"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 220, id: "27CFB25C22AB4FDC" }
+				{
+					type: "item"
+					item: { id: "create_radar:data_link", count: 1 }
+					count: 4
+					id: "42F8B3FFC617D93E"
+				}
+				{
+					type: "item"
+					item: { id: "waystones:warp_dust", count: 1 }
+					count: 6
+					id: "1189235F1A92EEEE"
+				}
+			]
+			dependencies: [ "65057E7CC3EC70C6" ]
+		}
+		{
+			id: "3DE4E82CC035DBB1"
+			icon: { id: "waystones:warp_plate" }
+			x: 5.0d
+			y: 28.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create_radar:radar_bearing", count: 1 }
+					count: 1
+					id: "745A115E51C628CE"
+				}
+				{
+					type: "item"
+					item: { id: "waystones:warp_plate", count: 1 }
+					count: 2
+					id: "169DF0A0CB32507C"
+				}
+				{
+					type: "item"
+					item: { id: "enderscape:shadoline_ingot", count: 1 }
+					count: 4
+					id: "354A3EF7C4A91B58"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 220, id: "2D1E14F4F98AF834" }
+				{
+					type: "item"
+					item: { id: "create_radar:radar_plate_block", count: 1 }
+					count: 4
+					id: "6465C2FCEC8ACD41"
+				}
+				{
+					type: "item"
+					item: { id: "enderscape:nebulite", count: 1 }
+					count: 2
+					id: "407590508E7E9718"
+				}
+			]
+			dependencies: [ "5F90DD0F036531C0" ]
+		}
+		{
+			id: "577FAFD52A99B2A5"
+			icon: { id: "createbigcannons:he_shell" }
+			x: 5.0d
+			y: 30.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createbigcannons:he_shell", count: 1 }
+					count: 2
+					id: "2600B3F42C29988C"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:delayed_impact_fuze", count: 1 }
+					count: 4
+					id: "2A29D953E8265A6B"
+				}
+				{
+					type: "item"
+					item: { id: "undergarden:froststeel_ingot", count: 1 }
+					count: 4
+					id: "4B1CDE3D90923A9E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 215, id: "210D45649E4D0874" }
+				{
+					type: "item"
+					item: { id: "createbigcannons:packed_gunpowder", count: 1 }
+					count: 8
+					id: "170D65F8DB201671"
+				}
+				{
+					type: "item"
+					item: { id: "undergarden:cloggrum_ingot", count: 1 }
+					count: 6
+					id: "3C403DF5142960DB"
+				}
+			]
+			dependencies: [ "40585A992461FC23" ]
+		}
+		{
+			id: "166D48A52EE78E87"
+			icon: { id: "vyx:keystone_ballistic" }
+			x: 7.5d
+			y: 28.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:keystone_ballistic", count: 1 }
+					count: 1
+					id: "75D5FF4F7BDA1687"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 265, id: "3E545F6B2B29E5AE" }
+				{
+					type: "item"
+					item: { id: "waystones:warp_stone", count: 1 }
+					count: 1
+					id: "2CB575605DB1488F"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:shrapnel_shell", count: 1 }
+					count: 2
+					id: "52CEA6170EE92D6A"
+				}
+			]
+			min_required_dependencies: 2
+			dependencies: [ "55EF4405C0E6C123", "3DE4E82CC035DBB1", "577FAFD52A99B2A5" ]
+		}
+		{
+			id: "1882436A4B48EE6D"
+			icon: { id: "deep_aether:brass_dungeon_key" }
+			x: 10.0d
+			y: 26.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "deep_aether:brass_dungeon_key", count: 1 }
+					count: 1
+					id: "15C0783656A0E6F6"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 305, id: "2FBF08BF0A5E9C6A" }
+				{
+					type: "item"
+					item: { id: "deep_aether:skyjade", count: 1 }
+					count: 6
+					id: "1194CDF8AD2C7497"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:powder_charge", count: 1 }
+					count: 6
+					id: "244B9EAC1DEB9B73"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 20
+					id: "3EBA3311937F546F"
+				}
+			]
+			dependencies: [ "166D48A52EE78E87" ]
+		}
+		{
+			id: "68FD90B94BFB85C4"
+			icon: { id: "vyx:remembrance_void_herald" }
+			x: 10.0d
+			y: 30.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:remembrance_void_herald", count: 1 }
+					count: 1
+					id: "54E718A6B8F92A38"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 340, id: "4946544C5161C52F" }
+				{
+					type: "item"
+					item: { id: "enderscape:nebulite", count: 1 }
+					count: 4
+					id: "45A2490B065395E7"
+				}
+				{
+					type: "item"
+					item: { id: "waystones:warp_plate", count: 1 }
+					count: 2
+					id: "7CDDFD39C68DF3F7"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 22
+					id: "6618BA5670A7BDF8"
+				}
+			]
+			dependencies: [ "166D48A52EE78E87" ]
+		}
+		{
+			id: "28046608E2E22401"
+			icon: { id: "vyx:crest_planarbombardier" }
+			x: 12.5d
+			y: 28.0d
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:crest_planarbombardier", count: 1 }
+					count: 1
+					id: "7F71DE1B8872096B"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 400, id: "22980322E1CC07EA" }
+				{
+					type: "item"
+					item: { id: "createbigcannons:he_shell", count: 1 }
+					count: 4
+					id: "1FBCEF7B39C53388"
+				}
+				{
+					type: "item"
+					item: { id: "waystones:warp_plate", count: 1 }
+					count: 2
+					id: "4B56C7D4B371B214"
+				}
+				{
+					type: "item"
+					item: { id: "enderscape:nebulite", count: 1 }
+					count: 4
+					id: "5BD92A42525447BF"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 24
+					id: "7C1CBDE402FD6D49"
+				}
+			]
+			min_required_dependencies: 1
+			dependencies: [ "1882436A4B48EE6D", "68FD90B94BFB85C4" ]
+		}
+		{
+			id: "37185B20D01A765D"
+			icon: { id: "forbidden_arcanus:eternal_stella" }
+			x: 15.0d
+			y: 28.0d
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "forbidden_arcanus:eternal_stella", count: 1 }
+					count: 1
+					id: "565778D7EFCFB252"
+				}
+				{
+					type: "item"
+					item: { id: "enderscape:mirror", count: 1 }
+					count: 1
+					id: "295E466E1CB6B033"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:quickfiring_mechanism", count: 1 }
+					count: 1
+					id: "1D1153D9148E40EA"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 500, id: "45BC11503C2A7239" }
+				{
+					type: "item"
+					item: { id: "minecraft:enchanted_golden_apple", count: 1 }
+					count: 2
+					id: "1F42832B287DD1E7"
+				}
+				{
+					type: "item"
+					item: { id: "aether:enchanted_gravitite", count: 1 }
+					count: 6
+					id: "16916C2514A97F7E"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 24
+					id: "7CDE8F1B5467A696"
+				}
+			]
+			optional: true
+			dependencies: [ "28046608E2E22401" ]
+		}
+		{
+			id: "1565DC329E93AD34"
+			icon: { id: "vyx:crest_dreadartillerist" }
+			x: 25.0d
+			y: 28.0d
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [ { type: "checkmark", id: "12CE2CB23483301F" } ]
+			rewards: [
+				{ type: "xp", xp: 60, id: "291AE988AA67ED86" }
+				{
+					type: "item"
+					item: { id: "malum:wicked_spirit", count: 1 }
+					count: 6
+					id: "47B187E1F8CF0E89"
+				}
+				{
+					type: "item"
+					item: { id: "aquamirae:fin", count: 1 }
+					count: 4
+					id: "2C8E07D7C1D7C4F3"
+				}
+			]
+			hide_dependency_lines: true
+			dependencies: [ "718A481224A6A4B6", "19DE74088F707059", "14062B13B2B2A95D" ]
+		}
+		{
+			id: "17B89158569CCDC6"
+			icon: { id: "malum:soul_stained_steel_ingot" }
+			x: 27.5d
+			y: 25.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "malum:soul_stained_steel_ingot", count: 1 }
+					count: 4
+					id: "20323BF24ED4BFB9"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:cast_iron_ingot", count: 1 }
+					count: 6
+					id: "5F61E4DF59361D60"
+				}
+				{
+					type: "item"
+					item: { id: "malum:wicked_spirit", count: 1 }
+					count: 4
+					id: "5BBF0B1D0FE4D16C"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 175, id: "655E356B16C2B4D2" }
+				{
+					type: "item"
+					item: { id: "malum:hex_ash", count: 1 }
+					count: 6
+					id: "6F91ED377956341C"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:powder_charge", count: 1 }
+					count: 4
+					id: "795248BAA0B39055"
+				}
+			]
+			dependencies: [ "1565DC329E93AD34" ]
+		}
+		{
+			id: "52A8C12B718415F6"
+			icon: { id: "create_submarine:underwater_mine" }
+			x: 27.5d
+			y: 28.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "create_submarine:underwater_mine", count: 1 }
+					count: 2
+					id: "4450C48EF665F90E"
+				}
+				{
+					type: "item"
+					item: { id: "aquamirae:fin", count: 1 }
+					count: 4
+					id: "31E829E35AE6D4DA"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:packed_gunpowder", count: 1 }
+					count: 4
+					id: "77864F9288D790E2"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 185, id: "47CCC5488689D01D" }
+				{
+					type: "item"
+					item: { id: "aquamirae:sharp_bones", count: 1 }
+					count: 6
+					id: "1226D26F283D1548"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:flak_autocannon_round", count: 1 }
+					count: 8
+					id: "557911E85E7AA0EE"
+				}
+			]
+			dependencies: [ "1565DC329E93AD34" ]
+		}
+		{
+			id: "7EE457F6A292DEE2"
+			icon: { id: "aquamirae:ship_graveyard_echo" }
+			x: 27.5d
+			y: 30.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "malum:spirit_jar", count: 1 }
+					count: 2
+					id: "761644B5424A9582"
+				}
+				{
+					type: "item"
+					item: { id: "aquamirae:ship_graveyard_echo", count: 1 }
+					count: 2
+					id: "2E76B014C1D12F8A"
+				}
+				{
+					type: "item"
+					item: { id: "tombstone:essence_of_undeath", count: 1 }
+					count: 2
+					id: "11420B14F1C3F2D9"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 185, id: "2A779717097B982E" }
+				{
+					type: "item"
+					item: { id: "malum:arcane_spirit", count: 1 }
+					count: 6
+					id: "4BD9ACFCD39674A7"
+				}
+				{
+					type: "item"
+					item: { id: "tombstone:grave_dust", count: 1 }
+					count: 8
+					id: "11E757E572FD3A81"
+				}
+			]
+			dependencies: [ "1565DC329E93AD34" ]
+		}
+		{
+			id: "4291FA2D66E1ED6F"
+			icon: { id: "cataclysm:lacrima" }
+			x: 30.0d
+			y: 25.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "cataclysm:lacrima", count: 1 }
+					count: 3
+					id: "10654DE368F58A8A"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:nethersteel_ingot", count: 1 }
+					count: 4
+					id: "1F5FB4629CD71D2A"
+				}
+				{
+					type: "item"
+					item: { id: "aquamirae:abyssal_amethyst", count: 1 }
+					count: 2
+					id: "11F9B18083BBF1E9"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 225, id: "1C9C912D4C8378C7" }
+				{
+					type: "item"
+					item: { id: "malum:wicked_spirit", count: 1 }
+					count: 8
+					id: "1B2606E72A11627E"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:impact_fuze", count: 1 }
+					count: 4
+					id: "5A5891E0CAFFBE68"
+				}
+			]
+			dependencies: [ "17B89158569CCDC6" ]
+		}
+		{
+			id: "42D5512FA3BDF32C"
+			icon: { id: "createbigcannons:ap_shell" }
+			x: 30.0d
+			y: 28.0d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "createbigcannons:ap_shell", count: 1 }
+					count: 2
+					id: "1F289BA288095B5D"
+				}
+				{
+					type: "item"
+					item: { id: "create_radar:sonar_sensor", count: 1 }
+					count: 1
+					id: "2F18B39547D8D27B"
+				}
+				{
+					type: "item"
+					item: { id: "create_submarine:oxygene_diffuser", count: 1 }
+					count: 1
+					id: "54B5A44605C3616A"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 220, id: "4D485E2154BBFD02" }
+				{
+					type: "item"
+					item: { id: "aquamirae:oxyhelium", count: 1 }
+					count: 2
+					id: "753157A6F6B7044E"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:powder_charge", count: 1 }
+					count: 6
+					id: "5F0FD94D62F45778"
+				}
+			]
+			dependencies: [ "52A8C12B718415F6" ]
+		}
+		{
+			id: "18554B3FD9010113"
+			icon: { id: "malum:malignant_pewter_ingot" }
+			x: 30.0d
+			y: 30.5d
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "malum:malignant_pewter_ingot", count: 1 }
+					count: 2
+					id: "1234389CBE992E67"
+				}
+				{
+					type: "item"
+					item: { id: "malum:void_salts", count: 1 }
+					count: 4
+					id: "22AB349EB6055576"
+				}
+				{
+					type: "item"
+					item: { id: "aquamirae:terrible_blade", count: 1 }
+					count: 1
+					id: "371A9CC4E449596A"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 225, id: "375B55D7E6287D9B" }
+				{
+					type: "item"
+					item: { id: "malum:hallowed_gold_ingot", count: 1 }
+					count: 4
+					id: "4EE5963DD1596248"
+				}
+				{
+					type: "item"
+					item: { id: "aquamirae:fin", count: 1 }
+					count: 6
+					id: "2584B7EFA04214E1"
+				}
+			]
+			dependencies: [ "7EE457F6A292DEE2" ]
+		}
+		{
+			id: "7221606D12A19672"
+			icon: { id: "vyx:keystone_necrotic" }
+			x: 32.5d
+			y: 28.0d
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:keystone_necrotic", count: 1 }
+					count: 1
+					id: "272B695BC005E643"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 265, id: "4E25B9B1CE6C1746" }
+				{
+					type: "item"
+					item: { id: "malum:void_salts", count: 1 }
+					count: 4
+					id: "1D4B4CB0EC9A6846"
+				}
+				{
+					type: "item"
+					item: { id: "aquamirae:ship_graveyard_echo", count: 1 }
+					count: 2
+					id: "6B3384C1437B4F39"
+				}
+			]
+			min_required_dependencies: 2
+			dependencies: [ "4291FA2D66E1ED6F", "42D5512FA3BDF32C", "18554B3FD9010113" ]
+		}
+		{
+			id: "5B42DD10C60B243B"
+			icon: { id: "cataclysm:abyssal_egg" }
+			x: 35.0d
+			y: 26.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "cataclysm:abyssal_egg", count: 1 }
+					count: 1
+					id: "2C1270DC053BDC6E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 325, id: "5766C7C159A0C04C" }
+				{
+					type: "item"
+					item: { id: "malum:malignant_pewter_ingot", count: 1 }
+					count: 2
+					id: "73D99DA89E90393C"
+				}
+				{
+					type: "item"
+					item: { id: "aquamirae:fin", count: 1 }
+					count: 6
+					id: "3A587C31E0A73973"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 22
+					id: "1D87E083B553BE12"
+				}
+			]
+			dependencies: [ "7221606D12A19672" ]
+		}
+		{
+			id: "4F1109D0E55D8E5A"
+			icon: { id: "cataclysm:essence_of_the_storm" }
+			x: 35.0d
+			y: 30.0d
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "cataclysm:essence_of_the_storm", count: 1 }
+					count: 1
+					id: "2398072309E4263F"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 335, id: "3DB562177BA966FD" }
+				{
+					type: "item"
+					item: { id: "createbigcannons:nethersteel_ingot", count: 1 }
+					count: 4
+					id: "7C29FBC744846D11"
+				}
+				{
+					type: "item"
+					item: { id: "malum:eldritch_spirit", count: 1 }
+					count: 6
+					id: "3F7D59035DCBE5F8"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 22
+					id: "37205D6202BFD203"
+				}
+			]
+			dependencies: [ "7221606D12A19672" ]
+		}
+		{
+			id: "3932A5A29575D345"
+			icon: { id: "vyx:crest_dreadartillerist" }
+			x: 37.5d
+			y: 28.0d
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "vyx:crest_dreadartillerist", count: 1 }
+					count: 1
+					id: "75DEE1E3854A3C56"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 400, id: "456EA5E8340A3F5C" }
+				{
+					type: "item"
+					item: { id: "malum:malignant_pewter_ingot", count: 1 }
+					count: 3
+					id: "5A05209A7ADF1D78"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:ap_shell", count: 1 }
+					count: 2
+					id: "60C105C4B199462B"
+				}
+				{
+					type: "item"
+					item: { id: "aquamirae:ship_graveyard_echo", count: 1 }
+					count: 2
+					id: "2C1631BB28983AB7"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 24
+					id: "748486AAC680AC8D"
+				}
+			]
+			min_required_dependencies: 1
+			dependencies: [ "5B42DD10C60B243B", "4F1109D0E55D8E5A" ]
+		}
+		{
+			id: "471A6EE755B046EC"
+			icon: { id: "aquamirae:dreadwake" }
+			x: 40.0d
+			y: 28.0d
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					type: "item"
+					item: { id: "aquamirae:dreadwake", count: 1 }
+					count: 1
+					id: "3522CFDF853B13B4"
+				}
+				{
+					type: "item"
+					item: { id: "malum:malignant_stronghold_chestplate", count: 1 }
+					count: 1
+					id: "2C65508B2CDF1AC7"
+				}
+				{
+					type: "item"
+					item: { id: "createbigcannons:shrapnel_shell", count: 1 }
+					count: 4
+					id: "6D8A996325A3FE9E"
+				}
+			]
+			rewards: [
+				{ type: "xp", xp: 500, id: "52C4E70337BE307C" }
+				{
+					type: "item"
+					item: { id: "minecraft:enchanted_golden_apple", count: 1 }
+					count: 2
+					id: "50845BBA84060E79"
+				}
+				{
+					type: "item"
+					item: { id: "cataclysm:lacrima", count: 1 }
+					count: 4
+					id: "1CA8A15725E8AFE6"
+				}
+				{
+					type: "item"
+					item: { id: "minecraft:experience_bottle", count: 1 }
+					count: 24
+					id: "56108F3B6639A8F1"
+				}
+			]
+			optional: true
+			dependencies: [ "3932A5A29575D345" ]
+		}
+	]
+}

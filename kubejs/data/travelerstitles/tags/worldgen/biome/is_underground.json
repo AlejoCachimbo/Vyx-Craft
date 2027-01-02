@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "regions_unexplored:bioshroom_caves", "required": false },
+    { "id": "regions_unexplored:prismachasm", "required": false },
+    { "id": "regions_unexplored:redstone_caves", "required": false },
+    { "id": "regions_unexplored:redstone_abyss", "required": false },
+    { "id": "regions_unexplored:scorching_caves", "required": false },
+    { "id": "regions_unexplored:ancient_delta", "required": false },
+    { "id": "yungscavebiomes:frosted_caves", "required": false },
+    { "id": "yungscavebiomes:lost_caves", "required": false },
+    { "id": "thaumaturge:magical_forest_caves", "required": false },
+    { "id": "twilightforest:underground", "required": false },
+    { "id": "twilightforest:highlands_underground", "required": false },
+    { "id": "stellaris:moon_caves", "required": false },
+    { "id": "divinerpg:eden/dravite_caves", "required": false },
+    { "id": "divinerpg:iceika/chilly_cavern", "required": false },
+    { "id": "divinerpg:vethea/ember_caverns", "required": false }
+  ]
+}

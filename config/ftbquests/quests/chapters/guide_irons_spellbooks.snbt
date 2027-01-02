@@ -6,7 +6,7 @@
 	autofocus_id: "6F2B14F2E4CCEE1D"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 78
+	order_index: 36
 	quest_links: [
 		{
 			id: "734C7586D1399727"
@@ -36,8 +36,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "4435ED52783D96DD"
-			linked_quest: "17E9C0E9EA682562"
+			id: "10498F4AF19D1510"
+			linked_quest: "508E3DBE14100F42"
 			x: 5.0d
 			y: 8.0d
 			shape: "hexagon"
@@ -45,8 +45,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "6B327901F2795F8A"
-			linked_quest: "736749CF1F00C74F"
+			id: "1769DCB8B34A5147"
+			linked_quest: "5E4D5157D08A4145"
 			x: 7.5d
 			y: 8.0d
 			shape: "hexagon"
@@ -54,8 +54,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "2ECD89C3BF057128"
-			linked_quest: "7D8EB4766C34942C"
+			id: "7CD68E8262F0F83D"
+			linked_quest: "2F68071C00589754"
 			x: 10.0d
 			y: 8.0d
 			shape: "hexagon"
@@ -63,8 +63,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "63DA4B798A9F1C1B"
-			linked_quest: "5DFF78CE67303D7F"
+			id: "20FB6CA779310A60"
+			linked_quest: "67103909042379E0"
 			x: 12.5d
 			y: 8.0d
 			shape: "hexagon"
@@ -72,8 +72,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "4949BA9936AB17E9"
-			linked_quest: "1BD39423C41B9749"
+			id: "2EB02B0A551D5467"
+			linked_quest: "59726AB9651CA4B9"
 			x: 15.0d
 			y: 8.0d
 			shape: "hexagon"
@@ -81,8 +81,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "385C3471BA55462B"
-			linked_quest: "29608B835C45634B"
+			id: "288A1853818D92C4"
+			linked_quest: "216E966ABDF3BD70"
 			x: 17.5d
 			y: 8.0d
 			shape: "hexagon"
@@ -90,8 +90,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "2F37C894553FE934"
-			linked_quest: "3F9D82B68D9C1A45"
+			id: "2C9B158B90683A56"
+			linked_quest: "1D38BE73B57A8374"
 			x: 0.0d
 			y: 10.5d
 			shape: "hexagon"
@@ -99,9 +99,18 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "2C9B158B90683A56"
-			linked_quest: "1D38BE73B57A8374"
+			id: "385C3471BA55462B"
+			linked_quest: "29608B835C45634B"
 			x: 2.5d
+			y: 10.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "2F37C894553FE934"
+			linked_quest: "3F9D82B68D9C1A45"
+			x: 5.0d
 			y: 10.5d
 			shape: "hexagon"
 			size: 1.3d
@@ -110,7 +119,25 @@
 		{
 			id: "7942A0BA2C149195"
 			linked_quest: "257AB164D8AAF98E"
-			x: 5.0d
+			x: 7.5d
+			y: 10.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "6618FB4B7DF16CD9"
+			linked_quest: "1220EF6B38060360"
+			x: 10.0d
+			y: 10.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "275276F019BA00BA"
+			linked_quest: "122F5CE56938AD98"
+			x: 12.5d
 			y: 10.5d
 			shape: "hexagon"
 			size: 1.3d
@@ -119,7 +146,7 @@
 		{
 			id: "13EC660D034155E2"
 			linked_quest: "5DFAED126FE382A5"
-			x: 7.5d
+			x: 15.0d
 			y: 10.5d
 			shape: "hexagon"
 			size: 1.3d
@@ -128,7 +155,7 @@
 		{
 			id: "2B44B1230A45D81F"
 			linked_quest: "5DE3B5885240606D"
-			x: 10.0d
+			x: 17.5d
 			y: 10.5d
 			shape: "hexagon"
 			size: 1.3d

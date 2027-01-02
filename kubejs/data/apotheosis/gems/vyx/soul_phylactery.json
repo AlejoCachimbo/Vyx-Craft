@@ -1,0 +1,82 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "goety"
+    }
+  ],
+  "type": "apotheosis:gem",
+  "unique": true,
+  "min_purity": "flawed",
+  "constraints": {
+    "dimensions": [
+      "minecraft:overworld",
+      "minecraft:the_nether",
+      "undergarden:undergarden"
+    ]
+  },
+  "weights": {
+    "ascent": {
+      "weight": 45,
+      "quality": 1.5
+    },
+    "summit": {
+      "weight": 50,
+      "quality": 2.0
+    },
+    "pinnacle": {
+      "weight": 50,
+      "quality": 2.0
+    }
+  },
+  "bonuses": [
+    {
+      "type": "apotheosis:attribute",
+      "gem_class": "apotheosis:melee_weapon",
+      "attribute": "goety:spell_potency",
+      "operation": "add_value",
+      "values": {
+        "flawed": 0.05,
+        "normal": 0.1,
+        "flawless": 0.15,
+        "perfect": 0.22
+      }
+    },
+    {
+      "type": "apotheosis:attribute",
+      "gem_class": "apotheosis:helmet",
+      "attribute": "goety:soul_discount",
+      "operation": "add_value",
+      "values": {
+        "flawed": 0.04,
+        "normal": 0.08,
+        "flawless": 0.13,
+        "perfect": 0.2
+      }
+    },
+    {
+      "type": "apotheosis:attribute",
+      "gem_class": "apotheosis:chestplate",
+      "attribute": "goety:cooldown_discount",
+      "operation": "add_value",
+      "values": {
+        "flawed": 0.04,
+        "normal": 0.08,
+        "flawless": 0.12,
+        "perfect": 0.18
+      }
+    },
+    {
+      "type": "apotheosis:attribute",
+      "gem_class": "apotheosis:shield",
+      "attribute": "goety:necromancy_potency",
+      "operation": "add_value",
+      "values": {
+        "flawed": 0.06,
+        "normal": 0.12,
+        "flawless": 0.18,
+        "perfect": 0.25
+      }
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "vampirism"
+    }
+  ],
+  "entity": "vampirism:vampire",
+  "variants": [
+    "vampirism:advanced_vampire"
+  ],
+  "name_color": "#9E1B32",
+  "display": {
+    "scale": 0.9
+  },
+  "sim_cost": 512,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "vyx.hnn.trivia.vampirism_vampire",
+  "fabricator_drops": [
+    {
+      "id": "vampirism:vampire_fang",
+      "count": 8
+    },
+    {
+      "id": "vampirism:vampire_blood_bottle",
+      "count": 4
+    },
+    {
+      "id": "vampirism:blood_bottle",
+      "count": 2
+    }
+  ]
+}

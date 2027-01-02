@@ -445,6 +445,7 @@ function vyxRaiseAscParty(boss, playerCount) {
     var actualMax = Number(boss.getMaxHealth())
     if (actualMax > 0) {
       boss.setHealth(Math.min(actualMax, Math.max(1.0, actualMax * hpRatio)))
+      pd.putDouble('vyx_scaled_hp', actualMax)
     }
   }
 }
@@ -505,6 +506,10 @@ function vyxHasShieldAdds(bossUuidStr) {
     list.pop()
   }
   delete VYX_SHIELD_ADDS[bossUuidStr]
+  var ctrl = VYX_ACTIVE_BOSSES[bossUuidStr]
+  if (ctrl && ctrl.entity && ctrl.entity.persistentData) {
+    ctrl.entity.persistentData.putBoolean('vyx_asc_shielded', false)
+  }
   return false
 }
 
@@ -518,6 +523,10 @@ function vyxTrackShieldAdd(entity, pd) {
     if (String(list[i].uuid) === uuidStr) return // spawned fires again on every chunk load
   }
   list.push(entity)
+  var ctrl = VYX_ACTIVE_BOSSES[owner]
+  if (ctrl && ctrl.entity && ctrl.entity.persistentData) {
+    ctrl.entity.persistentData.putBoolean('vyx_asc_shielded', true)
+  }
 }
 
 // Ascendants that departed while their chunk was unloaded are still saved on disk.
@@ -571,6 +580,9 @@ function vyxSpawnAdd(boss, entityId, x, y, z, hp, isShield, isDecoy, customLabel
     }
     add.spawn()
     vyxStripL2Hostility(add)
+    if (isShield && boss && boss.persistentData) {
+      boss.persistentData.putBoolean('vyx_asc_shielded', true)
+    }
     return add
   } catch (e) {
     vyxAscLogOnce('spawn_add_' + entityId, e)
@@ -677,6 +689,52 @@ function vyxConsumeOneItem(player, itemId) {
   return false
 }
 
+// Lore taglines & themed title colors for cinematic Ascendant summon banners.
+var VYX_ASC_BANNERS = {
+  briar_king: { color: '#4FD17B', subtitle: 'A gnarled monarch whose roots drank the forest dry.' },
+  tempest_wyrm: { color: '#DCEEFF', subtitle: 'Born where the highest sky-currents tear clouds apart.' },
+  cinderlord: { color: '#FF6B35', subtitle: 'An unquenched warlord forged in a basalt caldera.' },
+  drowned_regent: { color: '#38BDF8', subtitle: 'Crowned in sunken coral, he claims every lost vessel.' },
+  rotking: { color: '#84CC16', subtitle: 'A festering sovereign whose spores outlive steel.' },
+  fallen_constellation: { color: '#60A5FA', subtitle: 'A severed star-chart that still remembers how to burn.' },
+  sanguine_sovereign: { color: '#E11D48', subtitle: 'Every drop spilled in ancient rituals answered his call.' },
+  outer_warden: { color: '#C084FC', subtitle: 'It watches the seams between worlds.' },
+  hollow_choir: { color: '#2DD4BF', subtitle: 'A thousand sculked voices harmonizing in silence.' },
+  void_herald: { color: '#A855F7', subtitle: 'Where Vesper steps, distance folds and light fades.' },
+  mars_broodmother: { color: '#F97316', subtitle: 'Apex matron of the rust canyons, hardened by vacuum.' },
+  venus_matriarch: { color: '#FACC15', subtitle: 'She bathes in acid rain and smelts intruders in fumes.' },
+  mercury_courier: { color: '#F1F5F9', subtitle: 'Faster than the solar terminator, leaving only ash.' },
+  jupiter_storm: { color: '#F472B6', subtitle: 'A centuries-old cyclone given hunger and a throne.' },
+  convergence: { color: '#FFD447', subtitle: 'All fourteen echoes braided into one impossible horizon.' },
+}
+
+function vyxShowAscendantIntroBanner(level, cfg, x, y, z) {
+  try {
+    var banner = VYX_ASC_BANNERS[cfg.id] || { color: '#FFD447', subtitle: 'An Ascendant awakens.' }
+    var server = level.server
+    if (!server) return
+    var dimId = String(level.dimension)
+    var sel = '@a[x=' + x.toFixed(1) + ',y=' + y.toFixed(1) + ',z=' + z.toFixed(1) + ',distance=..64]'
+    var titleJson = JSON.stringify({ text: cfg.name, color: banner.color, bold: true })
+    var subJson = JSON.stringify({ text: banner.subtitle, color: 'gray', italic: true })
+    server.runCommandSilent('execute in ' + dimId + ' run title ' + sel + ' times 15 65 20')
+    server.runCommandSilent('execute in ' + dimId + ' run title ' + sel + ' subtitle ' + subJson)
+    server.runCommandSilent('execute in ' + dimId + ' run title ' + sel + ' title ' + titleJson)
+  } catch (e) {
+    vyxAscLogOnce('intro_banner', e)
+  }
+}
+
+function vyxNotifyAscWaypoints(server) {
+  try {
+    if (server && global.VYX_WAYPOINT_SYNC && typeof global.VYX_WAYPOINT_SYNC.broadcastAscendants === 'function') {
+      global.VYX_WAYPOINT_SYNC.broadcastAscendants(server)
+    }
+  } catch (e) {
+    vyxAscLogOnce('waypoint_sync', e)
+  }
+}
+
 // =========================================================================
 // BOSS CREATION & CONTROLLER REGISTRATION
 // =========================================================================
@@ -694,10 +752,16 @@ function vyxConfigureAndSpawnAscendant(level, cfg, x, y, z, summoner) {
   var realMaxHp = Math.round(Number(cfg.hp) * partyMult * 10.0) / 10.0
 
   var pdata = entity.persistentData
+  var tierStat = (global.VYX_BOSS_TIER_STATS || {})[Math.min(5, Number(cfg.tier || 2))]
   pdata.putBoolean('vyx_scaled', true)
   pdata.putBoolean('vyx_dungeon_scaled', true)
   pdata.putBoolean('vyx_ascendant', true)
   pdata.putString('vyx_asc_id', cfg.id)
+  pdata.putInt('vyx_tier', Number(cfg.tier || 2))
+  pdata.putFloat('vyx_hit_cap', tierStat ? Number(tierStat.hitCap || 0) : 0.0)
+  pdata.putInt('vyx_asc_max_phase', cfg.phases ? cfg.phases.length : 3)
+  pdata.putBoolean('vyx_asc_shielded', false)
+  pdata.putDouble('vyx_scaled_hp', realMaxHp)
   pdata.putString('vyx_bar_key', 'bossbar.vyx.' + cfg.id)
   pdata.putString('vyx_bar_color', cfg.color)
   pdata.putDouble('vyx_bar_phase', 1.0)
@@ -770,6 +834,8 @@ function vyxConfigureAndSpawnAscendant(level, cfg, x, y, z, summoner) {
 
   vyxPlaySound(level, x, y, z, 'minecraft:entity.wither.spawn', 1.4, 0.85)
   vyxRingParticles(level, 'minecraft:end_rod', x, y + 0.5, z, 3.5, 32)
+  vyxShowAscendantIntroBanner(level, cfg, x, y, z)
+  vyxNotifyAscWaypoints(level.server)
   return entity
 }
 
@@ -780,6 +846,11 @@ function vyxRegisterController(entity, cfg) {
     return VYX_ACTIVE_BOSSES[uuidStr]
   }
   var pd = entity.persistentData
+  var tierStat = (global.VYX_BOSS_TIER_STATS || {})[Math.min(5, Number(cfg.tier || 2))]
+  if (!pd.contains('vyx_tier')) pd.putInt('vyx_tier', Number(cfg.tier || 2))
+  if (!pd.contains('vyx_hit_cap')) pd.putFloat('vyx_hit_cap', tierStat ? Number(tierStat.hitCap || 0) : 0.0)
+  if (!pd.contains('vyx_asc_max_phase')) pd.putInt('vyx_asc_max_phase', cfg.phases ? cfg.phases.length : 3)
+  if (!pd.contains('vyx_scaled_hp')) pd.putDouble('vyx_scaled_hp', Number(entity.getMaxHealth()))
   var phase = Math.max(1, Math.round(Number(pd.getDouble('vyx_bar_phase') || 1)))
   var ctrl = {
     uuid: uuidStr,
@@ -820,6 +891,7 @@ function vyxDepartBoss(ctrl) {
   vyxCleanupAdds(ctrl.uuid, level)
   delete VYX_ACTIVE_BOSSES[ctrl.uuid]
   delete VYX_SHIELD_ADDS[ctrl.uuid]
+  vyxNotifyAscWaypoints(level ? level.server : null)
 
   // Everyone left and the arena unloaded: hand the sigil straight to the summoner.
   if (vyxIsUnloaded(boss)) {
@@ -2263,6 +2335,7 @@ function vyxTryStartRitual(event, item, itemId, cfg) {
     sigilId: itemId,
     ticksLeft: 100,
   })
+  vyxNotifyAscWaypoints(level.server)
 }
 
 ServerEvents.unloaded(event => {
@@ -2367,10 +2440,26 @@ EntityEvents.death(event => {
     namesList.push(participants[pUuid])
     if (onlinePlayer && onlinePlayer.isAlive()) {
       vyxDeliverRewardToPlayer(onlinePlayer, cfg)
+      try {
+        if (global.VYX_SKILLS_HOOKS) {
+          var ascXp = 150 + Number(cfg.tier || 2) * 80
+          if (typeof global.VYX_SKILLS_HOOKS.grant === 'function') {
+            global.VYX_SKILLS_HOOKS.grant(onlinePlayer, 'warrior', ascXp, 'ascendant_kill')
+          } else if (typeof global.VYX_SKILLS_HOOKS.onAscendantKill === 'function') {
+            global.VYX_SKILLS_HOOKS.onAscendantKill(onlinePlayer, cfg, entity)
+          } else if (typeof global.VYX_SKILLS_HOOKS.onBossKill === 'function') {
+            global.VYX_SKILLS_HOOKS.onBossKill(onlinePlayer, entity, Number(cfg.tier || 3))
+          }
+        }
+      } catch (ske) {
+        vyxAscLogOnce('skills_hook_asc_kill', ske)
+      }
     } else {
       vyxQueuePendingReward(server, pUuid, cfg.id)
     }
   }
+
+  vyxNotifyAscWaypoints(server)
 
   var who = namesList.length > 0 ? namesList.join(', ') : 'the realm'
   server.tell(
@@ -2441,6 +2530,7 @@ ServerEvents.tick(event => {
       var summoner = vyxFindPlayerByUuid(rit.level.server, rit.summonerUuid)
       if (!summoner || !vyxConsumeOneItem(summoner, rit.sigilId)) {
         if (summoner) summoner.tell(Text.red('[Ascendant] ').append(Text.white('Ritual fizzled: sigil no longer in inventory.')))
+        vyxNotifyAscWaypoints(rit.level.server)
         continue
       }
       vyxConfigureAndSpawnAscendant(rit.level, rit.cfg, rit.x, rit.y, rit.z, summoner)
@@ -2607,6 +2697,7 @@ ServerEvents.tick(event => {
     if (nextPhase > ctrl.phase) {
       ctrl.phase = nextPhase
       boss.persistentData.putDouble('vyx_bar_phase', Number(nextPhase))
+      vyxNotifyAscWaypoints(level.server)
       vyxPlaySound(level, boss.x, boss.y, boss.z, 'minecraft:entity.wither.break_block', 1.3, 0.8 + nextPhase * 0.15)
       vyxRingParticles(level, 'minecraft:end_rod', boss.x, boss.y + 1.0, boss.z, 5.0, 32)
       var nearP = vyxGetNearbyPlayers(level, boss.x, boss.y, boss.z, 48, true)
@@ -2648,5 +2739,7 @@ if (global.VYX_ASC_HOOKS) {
   global.VYX_ASC_HOOKS.departBoss = vyxDepartBoss
   global.VYX_ASC_HOOKS.getController = function (uuidStr) { return VYX_ACTIVE_BOSSES[String(uuidStr)] || null }
   global.VYX_ASC_HOOKS.getActiveCount = vyxActiveBossCount
+  global.VYX_ASC_HOOKS.getActiveRituals = function () { return VYX_ACTIVE_RITUALS }
+  global.VYX_ASC_HOOKS.getActiveBosses = function () { return VYX_ACTIVE_BOSSES }
   global.VYX_ASC_HOOKS.flushPending = vyxFlushPendingRewards
 }

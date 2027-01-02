@@ -1,0 +1,70 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ad_astra"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "l2weaponry"
+    }
+  ],
+  "type": "placebo:gear_set",
+  "helmets": [
+    {
+      "stack": {
+        "count": 1,
+        "id": "ad_astra:jet_suit_helmet"
+      },
+      "weight": 10
+    }
+  ],
+  "chestplates": [
+    {
+      "stack": {
+        "count": 1,
+        "id": "ad_astra:jet_suit"
+      },
+      "weight": 10
+    }
+  ],
+  "leggings": [
+    {
+      "stack": {
+        "count": 1,
+        "id": "ad_astra:jet_suit_pants"
+      },
+      "weight": 10
+    }
+  ],
+  "boots": [
+    {
+      "stack": {
+        "count": 1,
+        "id": "ad_astra:jet_suit_boots"
+      },
+      "weight": 10
+    }
+  ],
+  "mainhands": [
+    {
+      "stack": {
+        "count": 1,
+        "id": "l2weaponry:shulkerate_spear"
+      },
+      "weight": 10
+    },
+    {
+      "stack": {
+        "count": 1,
+        "id": "cataclysm:black_steel_sword"
+      },
+      "weight": 8
+    }
+  ],
+  "quality": 3.5,
+  "tags": [
+    "vyx_space_melee"
+  ],
+  "weight": 35
+}

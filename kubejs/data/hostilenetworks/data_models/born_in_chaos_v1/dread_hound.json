@@ -1,0 +1,39 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "born_in_chaos_v1"
+    }
+  ],
+  "entity": "born_in_chaos_v1:dread_hound",
+  "variants": [
+    "born_in_chaos_v1:dire_hound_leader"
+  ],
+  "name_color": "#6B3A2A",
+  "display": {
+    "scale": 0.9
+  },
+  "sim_cost": 384,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "vyx.hnn.trivia.born_in_chaos_v1_dread_hound",
+  "fabricator_drops": [
+    {
+      "id": "born_in_chaos_v1:monster_skin",
+      "count": 12
+    },
+    {
+      "id": "born_in_chaos_v1:monster_flesh",
+      "count": 16
+    },
+    {
+      "id": "born_in_chaos_v1:gnawed_bones",
+      "count": 12
+    }
+  ]
+}

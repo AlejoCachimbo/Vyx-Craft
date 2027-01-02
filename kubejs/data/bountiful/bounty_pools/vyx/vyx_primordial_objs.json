@@ -1,0 +1,110 @@
+{
+  "content": {
+    "raw_fish_steak": {
+      "type": "item",
+      "content": "hybrid_aquatic:raw_fish_steak",
+      "amount": {
+        "min": 6,
+        "max": 18
+      },
+      "unitWorth": 340
+    },
+    "raw_crab": {
+      "type": "item",
+      "content": "hybrid_aquatic:raw_crab",
+      "amount": {
+        "min": 4,
+        "max": 14
+      },
+      "unitWorth": 420
+    },
+    "raw_shrimp": {
+      "type": "item",
+      "content": "hybrid_aquatic:raw_shrimp",
+      "amount": {
+        "min": 6,
+        "max": 18
+      },
+      "unitWorth": 320
+    },
+    "aquamirae_fin": {
+      "type": "item",
+      "content": "aquamirae:fin",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 580
+    },
+    "aquamirae_spinefish": {
+      "type": "item",
+      "content": "aquamirae:spinefish",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 500
+    },
+    "naturalist_fur": {
+      "type": "item",
+      "content": "naturalist:fur",
+      "amount": {
+        "min": 6,
+        "max": 18
+      },
+      "unitWorth": 360
+    },
+    "hexalia_salt": {
+      "type": "item",
+      "content": "hexalia:salt",
+      "amount": {
+        "min": 8,
+        "max": 24
+      },
+      "unitWorth": 240
+    },
+    "werewolves_pelt": {
+      "type": "item",
+      "content": "werewolves:pelt",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 560
+    },
+    "yeti_borscht": {
+      "type": "item",
+      "content": "twilightdelight:yeti_borscht",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 820,
+      "rarity": "UNCOMMON"
+    },
+    "hunt_shark": {
+      "type": "entity",
+      "content": "hybrid_aquatic:bull_shark",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 950,
+      "timeMult": 7.5,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.55
+    },
+    "hunt_anglerfish": {
+      "type": "entity",
+      "content": "aquamirae:anglerfish",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 1150,
+      "timeMult": 8.0,
+      "rarity": "RARE",
+      "weightMult": 0.45
+    }
+  }
+}

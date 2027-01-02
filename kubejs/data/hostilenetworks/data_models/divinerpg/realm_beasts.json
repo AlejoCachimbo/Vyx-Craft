@@ -1,0 +1,41 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "divinerpg"
+    }
+  ],
+  "entity": "divinerpg:cave_crawler",
+  "variants": [
+    "divinerpg:caveclops",
+    "divinerpg:crab",
+    "divinerpg:aequorea"
+  ],
+  "name_color": "#C9A227",
+  "display": {
+    "scale": 0.8
+  },
+  "sim_cost": 896,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "vyx.hnn.trivia.divinerpg_realm_beasts",
+  "fabricator_drops": [
+    {
+      "id": "divinerpg:realmite_ingot",
+      "count": 4
+    },
+    {
+      "id": "divinerpg:aqua_ball",
+      "count": 8
+    },
+    {
+      "id": "divinerpg:crab_claw",
+      "count": 6
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "undergarden"
+    }
+  ],
+  "type": "sanguine_networks:catalyst",
+  "catalyst": {
+    "item": "undergarden:utherium_crystal"
+  },
+  "multiplier": 3.0,
+  "uses": 50
+}

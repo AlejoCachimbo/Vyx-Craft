@@ -1,0 +1,8 @@
+name = "Vyx Client Bridge"
+filename = "vyx-client-bridge-1.0.0-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/AlejoCachimbo/Vyx-Craft/releases/download/v0.1.28/vyx-client-bridge-1.0.0-1.21.1.jar"
+hash-format = "sha512"
+hash = "b0068c289e6d19af140c28852c296d582909a1042c6744c3705f3b6d55842031d1993e788c93fcd95330585c2ae1d6531b54dc647b10b1ac82b732c7c344caf8"

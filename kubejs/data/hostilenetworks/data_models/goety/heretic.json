@@ -1,0 +1,40 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "goety"
+    }
+  ],
+  "entity": "goety:heretic",
+  "variants": [
+    "goety:cryologer",
+    "goety:conquillager"
+  ],
+  "name_color": "#A3320B",
+  "display": {
+    "scale": 0.85
+  },
+  "sim_cost": 640,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "vyx.hnn.trivia.goety_heretic",
+  "fabricator_drops": [
+    {
+      "id": "goety:savage_tooth",
+      "count": 6
+    },
+    {
+      "id": "minecraft:magma_cream",
+      "count": 8
+    },
+    {
+      "id": "minecraft:emerald",
+      "count": 6
+    }
+  ]
+}

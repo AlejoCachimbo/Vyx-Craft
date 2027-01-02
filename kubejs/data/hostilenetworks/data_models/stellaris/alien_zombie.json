@@ -1,0 +1,45 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "stellaris"
+    }
+  ],
+  "entity": "stellaris:alien_zombie",
+  "variants": [
+    "ad_astra:corrupted_lunarian",
+    "ad_astra:martian_raptor",
+    "ad_astra:pygro"
+  ],
+  "name_color": "#72EFDD",
+  "display": {
+    "scale": 0.85
+  },
+  "sim_cost": 2048,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:end_prediction",
+    "count": 1
+  },
+  "trivia": "vyx.hnn.trivia.stellaris_alien_zombie",
+  "fabricator_drops": [
+    {
+      "id": "stellaris:ice_shard",
+      "count": 16
+    },
+    {
+      "id": "stellaris:moon_fruit",
+      "count": 12
+    },
+    {
+      "id": "minecraft:glowstone_dust",
+      "count": 16
+    },
+    {
+      "id": "minecraft:bone",
+      "count": 24
+    }
+  ]
+}

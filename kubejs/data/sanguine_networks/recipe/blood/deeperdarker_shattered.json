@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "deeperdarker"
+    }
+  ],
+  "type": "sanguine_networks:blood",
+  "blood": [
+    0,
+    450,
+    900,
+    1500,
+    2700
+  ],
+  "energy": 2600,
+  "entity": "deeperdarker:shattered"
+}

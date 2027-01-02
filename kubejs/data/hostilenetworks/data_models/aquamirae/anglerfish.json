@@ -1,0 +1,50 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "aquamirae"
+    }
+  ],
+  "entity": "aquamirae:anglerfish",
+  "variants": [
+    "aquamirae:maw",
+    "aquamirae:eel",
+    "aquamirae:abyssal_scyphoid"
+  ],
+  "name_color": "#3CE8D8",
+  "display": {
+    "scale": 0.85,
+    "y_offset": 0.1
+  },
+  "sim_cost": 768,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "vyx.hnn.trivia.aquamirae_anglerfish",
+  "fabricator_drops": [
+    {
+      "id": "aquamirae:fin",
+      "count": 8
+    },
+    {
+      "id": "aquamirae:sharp_bones",
+      "count": 10
+    },
+    {
+      "id": "aquamirae:esca",
+      "count": 4
+    },
+    {
+      "id": "aquamirae:angler_fang",
+      "count": 4
+    },
+    {
+      "id": "aquamirae:jellyfish_jelly",
+      "count": 6
+    }
+  ]
+}

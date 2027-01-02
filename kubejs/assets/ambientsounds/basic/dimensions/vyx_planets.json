@@ -1,0 +1,30 @@
+{
+  "name": "vyx_planets",
+  "dimension-names": [
+    "ad_astra:mars",
+    "stellaris:mars",
+    "ad_astra:venus",
+    "stellaris:venus",
+    "stellaris:jupiter"
+  ],
+  "bad-dimension-names": [
+    "*orbit*"
+  ],
+  "rain": false,
+  "storm": false,
+  "biome-selector": {
+    "always": false
+  },
+  "regions": [
+    {
+      "name": "planetary_wind",
+      "volume": 0.35,
+      "bad-regions": [
+        "cave.ambience"
+      ],
+      "sound-collections": [
+        "wind"
+      ]
+    }
+  ]
+}

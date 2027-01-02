@@ -9,7 +9,7 @@ TREES = [
     {
         "slug": "ascendants",
         "title": "The Ascendants",
-        "group": "endgame",
+        "group": "core",
         "icon": "vyx:sigil_convergence",
         "quests": [
             # =================================================================

@@ -1,0 +1,3238 @@
+{
+  "_comment": "Declarative manifest for all 144 VYX_BOSSES (excludes VYX_NAMED_BOSSES). Processed by scripts/generate-l2hostility-bosses.py.",
+  "archetypes": {
+    "UNIVERSAL_BOSS": [
+      "l2hostility:split",
+      "l2hostility:undying",
+      "l2hostility:growth",
+      "l2hostility:ragnarok",
+      "l2hostility:invisible"
+    ],
+    "HIT_CAPPED_T3_PLUS": [
+      "l2hostility:regenerate",
+      "l2hostility:dementor",
+      "l2hostility:dispell",
+      "l2hostility:reflect"
+    ],
+    "MULTI_PHASE_OR_SHIELDED": [
+      "l2hostility:adaptive",
+      "l2hostility:regenerate",
+      "l2hostility:drain",
+      "l2hostility:reprint"
+    ],
+    "FLYING_OR_AERIAL": [
+      "l2hostility:teleport",
+      "l2hostility:repelling",
+      "l2hostility:pulling",
+      "l2hostility:gravity",
+      "l2hostility:levitation"
+    ],
+    "ARENA_OR_CONFINED": [
+      "l2hostility:teleport",
+      "l2hostility:arena",
+      "l2hostility:grenade",
+      "l2hostility:shulker"
+    ],
+    "SUMMON_HEAVY_OR_GROUP": [
+      "l2hostility:master",
+      "l2hostility:killer_aura",
+      "l2hostility:pulling"
+    ],
+    "UNARMORED_OR_HIGH_HITRATE": [
+      "l2hostility:corrosion",
+      "l2hostility:erosion",
+      "l2hostility:reflect",
+      "l2hostility:counter_strike"
+    ]
+  },
+  "tier_defaults": {
+    "T1_mini": {
+      "base": 6,
+      "min": 10,
+      "healthScale": 0.8,
+      "attackScale": 1.0,
+      "maxTraitCount": 2
+    },
+    "T1_major": {
+      "base": 12,
+      "min": 20,
+      "healthScale": 0.78,
+      "attackScale": 1.0,
+      "maxTraitCount": 2
+    },
+    "T2_mini": {
+      "base": 16,
+      "min": 35,
+      "healthScale": 0.75,
+      "attackScale": 0.9,
+      "maxTraitCount": 2
+    },
+    "T2_major": {
+      "base": 22,
+      "min": 45,
+      "healthScale": 0.72,
+      "attackScale": 0.95,
+      "maxTraitCount": 3
+    },
+    "T3_mini": {
+      "base": 25,
+      "min": 62,
+      "healthScale": 0.7,
+      "attackScale": 0.85,
+      "maxTraitCount": 3
+    },
+    "T3_major": {
+      "base": 32,
+      "min": 75,
+      "healthScale": 0.6,
+      "attackScale": 0.85,
+      "maxTraitCount": 3
+    },
+    "T4_mini": {
+      "base": 35,
+      "min": 90,
+      "healthScale": 0.65,
+      "attackScale": 0.85,
+      "maxTraitCount": 3
+    },
+    "T4_major": {
+      "base": 42,
+      "min": 105,
+      "healthScale": 0.55,
+      "attackScale": 0.8,
+      "maxTraitCount": 4
+    },
+    "T5_major": {
+      "base": 50,
+      "min": 135,
+      "healthScale": 0.5,
+      "attackScale": 0.8,
+      "maxTraitCount": 4
+    }
+  },
+  "bosses": {
+    "mowziesmobs:ferrous_wroughtnaut": {
+      "archetypes": [
+        "MULTI_PHASE_OR_SHIELDED",
+        "ARENA_OR_CONFINED"
+      ],
+      "traits": [
+        [
+          "tank",
+          1,
+          1
+        ],
+        [
+          "protection",
+          1,
+          1
+        ]
+      ]
+    },
+    "mowziesmobs:umvuthi": {
+      "archetypes": [
+        "SUMMON_HEAVY_OR_GROUP"
+      ],
+      "traits": [
+        [
+          "fiery",
+          1,
+          1
+        ],
+        [
+          "cursed",
+          1,
+          1
+        ]
+      ]
+    },
+    "mobs_of_mythology:automaton": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "traits": [
+        [
+          "tank",
+          1,
+          1
+        ],
+        [
+          "slowness",
+          1,
+          1
+        ]
+      ]
+    },
+    "bosses_of_mass_destruction:void_blossom": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "base": 10,
+      "min": 15,
+      "healthScale": 0.7,
+      "attackScale": 1.0,
+      "traits": [
+        [
+          "tank",
+          1,
+          1
+        ],
+        [
+          "poison",
+          1,
+          1
+        ]
+      ]
+    },
+    "block_factorys_bosses:pirate_captain": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "traits": [
+        [
+          "speedy",
+          1,
+          1
+        ],
+        [
+          "weakness",
+          1,
+          1
+        ]
+      ]
+    },
+    "block_factorys_bosses:yeti": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "traits": [
+        [
+          "freezing",
+          1,
+          1
+        ],
+        [
+          "tank",
+          1,
+          1
+        ]
+      ]
+    },
+    "twilightforest:naga": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "base": 10,
+      "min": 18,
+      "healthScale": 0.8,
+      "attackScale": 1.0,
+      "traits": [
+        [
+          "speedy",
+          1,
+          1
+        ],
+        [
+          "cursed",
+          1,
+          0
+        ]
+      ]
+    },
+    "twilightforest:lich": {
+      "archetypes": [
+        "MULTI_PHASE_OR_SHIELDED",
+        "ARENA_OR_CONFINED"
+      ],
+      "base": 14,
+      "min": 25,
+      "healthScale": 0.8,
+      "attackScale": 1.0,
+      "traits": [
+        [
+          "weakness",
+          1,
+          1
+        ],
+        [
+          "cursed",
+          1,
+          1
+        ]
+      ]
+    },
+    "twilightforest:minoshroom": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "base": 14,
+      "min": 25,
+      "healthScale": 0.8,
+      "attackScale": 1.0,
+      "traits": [
+        [
+          "tank",
+          1,
+          1
+        ],
+        [
+          "cursed",
+          1,
+          1
+        ]
+      ]
+    },
+    "aether:slider": {
+      "archetypes": [
+        "MULTI_PHASE_OR_SHIELDED",
+        "ARENA_OR_CONFINED"
+      ],
+      "traits": [
+        [
+          "tank",
+          1,
+          1
+        ],
+        [
+          "protection",
+          1,
+          1
+        ]
+      ]
+    },
+    "eternal_starlight:the_gatekeeper": {
+      "archetypes": [
+        "ARENA_OR_CONFINED",
+        "UNARMORED_OR_HIGH_HITRATE"
+      ],
+      "traits": [
+        [
+          "speedy",
+          1,
+          1
+        ],
+        [
+          "protection",
+          1,
+          1
+        ]
+      ]
+    },
+    "legendary_monsters:cloud_golem": {
+      "archetypes": [
+        "FLYING_OR_AERIAL"
+      ],
+      "traits": [
+        [
+          "tank",
+          1,
+          1
+        ],
+        [
+          "speedy",
+          1,
+          1
+        ]
+      ]
+    },
+    "legendary_monsters:skeletosaurus": {
+      "archetypes": [],
+      "traits": [
+        [
+          "tank",
+          1,
+          1
+        ],
+        [
+          "weakness",
+          1,
+          1
+        ]
+      ]
+    },
+    "legendary_monsters:dune_sentinel": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "traits": [
+        [
+          "protection",
+          1,
+          1
+        ],
+        [
+          "blindness",
+          1,
+          1
+        ]
+      ]
+    },
+    "mutantmonsters:mutant_zombie": {
+      "archetypes": [],
+      "traits": [
+        [
+          "tank",
+          1,
+          1
+        ]
+      ]
+    },
+    "mutantmonsters:mutant_creeper": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "traits": [
+        [
+          "speedy",
+          1,
+          1
+        ]
+      ]
+    },
+    "mutantmonsters:mutant_skeleton": {
+      "archetypes": [],
+      "traits": [
+        [
+          "weakness",
+          1,
+          1
+        ]
+      ]
+    },
+    "mobs_of_mythology:basilisk": {
+      "archetypes": [],
+      "traits": [
+        [
+          "poison",
+          1,
+          1
+        ]
+      ]
+    },
+    "born_in_chaos_v1:sir_pumpkinhead": {
+      "archetypes": [],
+      "traits": [
+        [
+          "fiery",
+          1,
+          1
+        ]
+      ]
+    },
+    "born_in_chaos_v1:missioner": {
+      "archetypes": [
+        "SUMMON_HEAVY_OR_GROUP"
+      ],
+      "traits": [
+        [
+          "cursed",
+          1,
+          1
+        ]
+      ]
+    },
+    "born_in_chaos_v1:mother_spider": {
+      "archetypes": [
+        "SUMMON_HEAVY_OR_GROUP"
+      ],
+      "traits": [
+        [
+          "poison",
+          1,
+          1
+        ]
+      ]
+    },
+    "thaumaturge:cultist_leader": {
+      "archetypes": [
+        "SUMMON_HEAVY_OR_GROUP"
+      ],
+      "traits": [
+        [
+          "protection",
+          1,
+          1
+        ]
+      ]
+    },
+    "iceandfire:cyclops": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "traits": [
+        [
+          "tank",
+          1,
+          1
+        ]
+      ]
+    },
+    "iceandfire:gorgon": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "traits": [
+        [
+          "slowness",
+          1,
+          1
+        ]
+      ]
+    },
+    "goety:brood_mother": {
+      "archetypes": [
+        "SUMMON_HEAVY_OR_GROUP"
+      ],
+      "traits": [
+        [
+          "poison",
+          1,
+          1
+        ]
+      ]
+    },
+    "goety:crone": {
+      "archetypes": [],
+      "traits": [
+        [
+          "weakness",
+          1,
+          1
+        ]
+      ]
+    },
+    "mowziesmobs:frostmaw": {
+      "archetypes": [],
+      "traits": [
+        [
+          "freezing",
+          2,
+          1
+        ],
+        [
+          "tank",
+          2,
+          1
+        ]
+      ]
+    },
+    "mowziesmobs:sculptor": {
+      "archetypes": [
+        "ARENA_OR_CONFINED",
+        "UNARMORED_OR_HIGH_HITRATE"
+      ],
+      "traits": [
+        [
+          "protection",
+          2,
+          1
+        ],
+        [
+          "speedy",
+          1,
+          1
+        ]
+      ]
+    },
+    "aquamirae:captain_cornelia": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "traits": [
+        [
+          "freezing",
+          2,
+          1
+        ],
+        [
+          "cursed",
+          1,
+          1
+        ]
+      ]
+    },
+    "aquamirae:maze_mother": {
+      "archetypes": [
+        "SUMMON_HEAVY_OR_GROUP"
+      ],
+      "traits": [
+        [
+          "tank",
+          2,
+          1
+        ],
+        [
+          "freezing",
+          1,
+          1
+        ]
+      ]
+    },
+    "bosses_of_mass_destruction:lich": {
+      "archetypes": [
+        "MULTI_PHASE_OR_SHIELDED",
+        "ARENA_OR_CONFINED"
+      ],
+      "base": 20,
+      "min": 40,
+      "healthScale": 0.75,
+      "attackScale": 1.0,
+      "traits": [
+        [
+          "tank",
+          2,
+          2
+        ],
+        [
+          "cursed",
+          1,
+          1
+        ],
+        [
+          "freezing",
+          2,
+          2
+        ]
+      ]
+    },
+    "block_factorys_bosses:sandworm": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "traits": [
+        [
+          "tank",
+          2,
+          1
+        ],
+        [
+          "slowness",
+          1,
+          1
+        ]
+      ]
+    },
+    "block_factorys_bosses:kraken": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "traits": [
+        [
+          "tank",
+          2,
+          1
+        ],
+        [
+          "blindness",
+          1,
+          1
+        ]
+      ]
+    },
+    "graveyard:lich": {
+      "archetypes": [
+        "MULTI_PHASE_OR_SHIELDED",
+        "SUMMON_HEAVY_OR_GROUP",
+        "ARENA_OR_CONFINED"
+      ],
+      "traits": [
+        [
+          "cursed",
+          2,
+          1
+        ],
+        [
+          "wither",
+          2,
+          1
+        ]
+      ]
+    },
+    "born_in_chaos_v1:lord_pumpkinhead": {
+      "archetypes": [
+        "MULTI_PHASE_OR_SHIELDED",
+        "SUMMON_HEAVY_OR_GROUP"
+      ],
+      "traits": [
+        [
+          "fiery",
+          2,
+          1
+        ],
+        [
+          "cursed",
+          1,
+          1
+        ]
+      ]
+    },
+    "born_in_chaos_v1:krampus": {
+      "archetypes": [
+        "UNARMORED_OR_HIGH_HITRATE"
+      ],
+      "traits": [
+        [
+          "freezing",
+          2,
+          1
+        ],
+        [
+          "speedy",
+          1,
+          1
+        ]
+      ]
+    },
+    "twilightforest:knight_phantom": {
+      "archetypes": [
+        "ARENA_OR_CONFINED",
+        "SUMMON_HEAVY_OR_GROUP"
+      ],
+      "base": 20,
+      "min": 40,
+      "healthScale": 0.8,
+      "attackScale": 1.0,
+      "traits": [
+        [
+          "reflect",
+          1,
+          0
+        ],
+        [
+          "cursed",
+          1,
+          1
+        ]
+      ]
+    },
+    "twilightforest:hydra": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "base": 22,
+      "min": 45,
+      "healthScale": 0.75,
+      "attackScale": 1.0,
+      "traits": [
+        [
+          "soul_burner",
+          1,
+          1
+        ],
+        [
+          "cursed",
+          1,
+          1
+        ]
+      ]
+    },
+    "twilightforest:ur_ghast": {
+      "archetypes": [
+        "FLYING_OR_AERIAL"
+      ],
+      "base": 22,
+      "min": 45,
+      "healthScale": 0.75,
+      "attackScale": 1.0,
+      "traits": [
+        [
+          "wither",
+          1,
+          1
+        ],
+        [
+          "cursed",
+          1,
+          1
+        ]
+      ]
+    },
+    "twilightforest:alpha_yeti": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "base": 20,
+      "min": 40,
+      "healthScale": 0.8,
+      "attackScale": 1.0,
+      "traits": [
+        [
+          "regenerate",
+          2,
+          1
+        ],
+        [
+          "cursed",
+          1,
+          1
+        ]
+      ]
+    },
+    "twilightforest:snow_queen": {
+      "archetypes": [
+        "FLYING_OR_AERIAL",
+        "ARENA_OR_CONFINED"
+      ],
+      "base": 24,
+      "min": 48,
+      "healthScale": 0.8,
+      "attackScale": 1.0,
+      "traits": [
+        [
+          "freezing",
+          1,
+          1
+        ],
+        [
+          "cursed",
+          1,
+          1
+        ]
+      ]
+    },
+    "aether:valkyrie_queen": {
+      "archetypes": [
+        "FLYING_OR_AERIAL",
+        "ARENA_OR_CONFINED"
+      ],
+      "traits": [
+        [
+          "speedy",
+          1,
+          1
+        ],
+        [
+          "protection",
+          2,
+          1
+        ]
+      ]
+    },
+    "aether:sun_spirit": {
+      "archetypes": [
+        "MULTI_PHASE_OR_SHIELDED",
+        "FLYING_OR_AERIAL",
+        "ARENA_OR_CONFINED"
+      ],
+      "traits": [
+        [
+          "fiery",
+          2,
+          1
+        ],
+        [
+          "soul_burner",
+          1,
+          1
+        ]
+      ]
+    },
+    "deep_aether:eots_controller": {
+      "archetypes": [
+        "MULTI_PHASE_OR_SHIELDED",
+        "FLYING_OR_AERIAL",
+        "ARENA_OR_CONFINED"
+      ],
+      "traits": [
+        [
+          "protection",
+          2,
+          1
+        ],
+        [
+          "blindness",
+          1,
+          1
+        ]
+      ]
+    },
+    "legendary_monsters:frostbitten_golem": {
+      "archetypes": [],
+      "traits": [
+        [
+          "freezing",
+          2,
+          1
+        ],
+        [
+          "tank",
+          2,
+          1
+        ]
+      ]
+    },
+    "legendary_monsters:overgrown_colossus": {
+      "archetypes": [],
+      "traits": [
+        [
+          "tank",
+          2,
+          1
+        ],
+        [
+          "poison",
+          2,
+          1
+        ]
+      ]
+    },
+    "legendary_monsters:ancient_guardian": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "traits": [
+        [
+          "protection",
+          2,
+          1
+        ],
+        [
+          "slowness",
+          2,
+          1
+        ]
+      ]
+    },
+    "legendary_monsters:posessed_paladin": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "traits": [
+        [
+          "protection",
+          2,
+          1
+        ],
+        [
+          "cursed",
+          1,
+          1
+        ]
+      ]
+    },
+    "legendary_monsters:warped_fungussus": {
+      "archetypes": [],
+      "traits": [
+        [
+          "poison",
+          2,
+          1
+        ],
+        [
+          "nausea",
+          1,
+          1
+        ]
+      ]
+    },
+    "cataclysm:netherite_monstrosity": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "base": 25,
+      "min": 50,
+      "healthScale": 0.5,
+      "attackScale": 0.8,
+      "traits": [
+        [
+          "tank",
+          2,
+          2
+        ],
+        [
+          "adaptive",
+          2,
+          2
+        ],
+        [
+          "slowness",
+          2,
+          2
+        ]
+      ],
+      "items": [
+        {
+          "chance": 1.0,
+          "entries": [
+            {
+              "stack": {
+                "components": {
+                  "minecraft:enchantments": {
+                    "levels": {
+                      "l2hostility:vanish": 1
+                    }
+                  }
+                },
+                "count": 1,
+                "id": "l2hostility:ring_of_divinity"
+              },
+              "weight": 100
+            }
+          ],
+          "level": 600,
+          "slot": "curios/ring"
+        },
+        {
+          "chance": 1.0,
+          "entries": [
+            {
+              "stack": {
+                "components": {
+                  "minecraft:enchantments": {
+                    "levels": {
+                      "l2hostility:vanish": 1
+                    }
+                  }
+                },
+                "count": 1,
+                "id": "l2hostility:imagine_breaker"
+              },
+              "weight": 100
+            }
+          ],
+          "level": 600,
+          "slot": "curios/hands"
+        }
+      ]
+    },
+    "irons_spellbooks:dead_king": {
+      "archetypes": [
+        "MULTI_PHASE_OR_SHIELDED",
+        "ARENA_OR_CONFINED"
+      ],
+      "traits": [
+        [
+          "cursed",
+          2,
+          1
+        ],
+        [
+          "wither",
+          2,
+          1
+        ]
+      ]
+    },
+    "illagerinvasion:invoker": {
+      "archetypes": [
+        "SUMMON_HEAVY_OR_GROUP",
+        "ARENA_OR_CONFINED"
+      ],
+      "traits": [
+        [
+          "cursed",
+          1,
+          1
+        ],
+        [
+          "weakness",
+          2,
+          1
+        ]
+      ]
+    },
+    "ars_nouveau:wilden_boss": {
+      "archetypes": [
+        "SUMMON_HEAVY_OR_GROUP"
+      ],
+      "traits": [
+        [
+          "speedy",
+          1,
+          1
+        ],
+        [
+          "tank",
+          2,
+          1
+        ]
+      ]
+    },
+    "species:cruncher": {
+      "archetypes": [],
+      "traits": [
+        [
+          "tank",
+          2,
+          1
+        ],
+        [
+          "slowness",
+          1,
+          1
+        ]
+      ]
+    },
+    "vampirism:vampire_baron": {
+      "archetypes": [
+        "UNARMORED_OR_HIGH_HITRATE"
+      ],
+      "traits": [
+        [
+          "drain",
+          1,
+          1
+        ],
+        [
+          "speedy",
+          1,
+          1
+        ]
+      ]
+    },
+    "werewolves:alpha_werewolf": {
+      "archetypes": [
+        "UNARMORED_OR_HIGH_HITRATE"
+      ],
+      "blacklist_allow": [
+        "l2hostility:counter_strike"
+      ],
+      "traits": [
+        [
+          "speedy",
+          1,
+          1
+        ],
+        [
+          "counter_strike",
+          1,
+          1
+        ]
+      ]
+    },
+    "goety:vizier": {
+      "archetypes": [
+        "MULTI_PHASE_OR_SHIELDED",
+        "FLYING_OR_AERIAL",
+        "SUMMON_HEAVY_OR_GROUP"
+      ],
+      "traits": [
+        [
+          "cursed",
+          2,
+          1
+        ],
+        [
+          "weakness",
+          1,
+          1
+        ]
+      ]
+    },
+    "divinerpg:ancient_entity": {
+      "archetypes": [],
+      "traits": [
+        [
+          "tank",
+          2,
+          1
+        ],
+        [
+          "slowness",
+          2,
+          1
+        ]
+      ]
+    },
+    "divinerpg:kitra": {
+      "archetypes": [],
+      "traits": [
+        [
+          "freezing",
+          2,
+          1
+        ],
+        [
+          "protection",
+          1,
+          1
+        ]
+      ]
+    },
+    "divinerpg:the_watcher": {
+      "archetypes": [
+        "FLYING_OR_AERIAL"
+      ],
+      "traits": [
+        [
+          "fiery",
+          2,
+          1
+        ],
+        [
+          "weakness",
+          1,
+          1
+        ]
+      ]
+    },
+    "divinerpg:king_of_scorchers": {
+      "archetypes": [],
+      "traits": [
+        [
+          "fiery",
+          2,
+          1
+        ],
+        [
+          "soul_burner",
+          1,
+          1
+        ]
+      ]
+    },
+    "thaumaturge:cultist_portal_greater": {
+      "archetypes": [
+        "SUMMON_HEAVY_OR_GROUP",
+        "ARENA_OR_CONFINED"
+      ],
+      "traits": [
+        [
+          "protection",
+          2,
+          1
+        ],
+        [
+          "cursed",
+          1,
+          1
+        ]
+      ]
+    },
+    "mutantmonsters:mutant_enderman": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "traits": [
+        [
+          "blindness",
+          1,
+          1
+        ],
+        [
+          "speedy",
+          1,
+          1
+        ]
+      ]
+    },
+    "friendsandfoes:wildfire": {
+      "archetypes": [
+        "MULTI_PHASE_OR_SHIELDED",
+        "FLYING_OR_AERIAL"
+      ],
+      "traits": [
+        [
+          "fiery",
+          2,
+          1
+        ],
+        [
+          "protection",
+          1,
+          1
+        ]
+      ]
+    },
+    "iceandfire:hydra": {
+      "archetypes": [
+        "MULTI_PHASE_OR_SHIELDED"
+      ],
+      "traits": [
+        [
+          "poison",
+          2,
+          1
+        ],
+        [
+          "tank",
+          1,
+          1
+        ]
+      ]
+    },
+    "cataclysm:amethyst_crab": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "base": 15,
+      "min": 35,
+      "healthScale": 0.7,
+      "attackScale": 0.8,
+      "traits": [
+        [
+          "adaptive",
+          1,
+          0
+        ],
+        [
+          "poison",
+          1,
+          0
+        ]
+      ]
+    },
+    "cataclysm:kobolediator": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "base": 20,
+      "min": 45,
+      "healthScale": 0.7,
+      "attackScale": 0.8,
+      "traits": [
+        [
+          "adaptive",
+          1,
+          0
+        ],
+        [
+          "dispell",
+          1,
+          0
+        ]
+      ]
+    },
+    "cataclysm:wadjet": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "base": 20,
+      "min": 45,
+      "healthScale": 0.7,
+      "attackScale": 0.8,
+      "traits": [
+        [
+          "protection",
+          2,
+          2
+        ],
+        [
+          "dementor",
+          1,
+          0
+        ]
+      ]
+    },
+    "cataclysm:coralssus": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "base": 18,
+      "min": 40,
+      "healthScale": 0.7,
+      "attackScale": 0.85,
+      "traits": [
+        [
+          "tank",
+          2,
+          1
+        ],
+        [
+          "slowness",
+          1,
+          1
+        ]
+      ]
+    },
+    "cataclysm:clawdian": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "base": 22,
+      "min": 50,
+      "healthScale": 0.7,
+      "attackScale": 0.8,
+      "traits": [
+        [
+          "drain",
+          1,
+          0
+        ],
+        [
+          "tank",
+          1,
+          1
+        ]
+      ]
+    },
+    "cataclysm:aptrgangr": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "base": 20,
+      "min": 45,
+      "healthScale": 0.7,
+      "attackScale": 0.8,
+      "traits": [
+        [
+          "protection",
+          2,
+          2
+        ],
+        [
+          "cursed",
+          2,
+          1
+        ],
+        [
+          "freezing",
+          1,
+          1
+        ]
+      ]
+    },
+    "hybrid_aquatic:karkinos": {
+      "archetypes": [],
+      "traits": [
+        [
+          "tank",
+          2,
+          1
+        ],
+        [
+          "slowness",
+          1,
+          1
+        ]
+      ]
+    },
+    "thaumaturge:taintacle_giant": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "traits": [
+        [
+          "poison",
+          2,
+          1
+        ],
+        [
+          "weakness",
+          1,
+          1
+        ]
+      ]
+    },
+    "goety:heresiarch": {
+      "archetypes": [
+        "SUMMON_HEAVY_OR_GROUP"
+      ],
+      "traits": [
+        [
+          "cursed",
+          1,
+          1
+        ],
+        [
+          "wither",
+          1,
+          1
+        ]
+      ]
+    },
+    "goety:skull_lord": {
+      "archetypes": [
+        "MULTI_PHASE_OR_SHIELDED",
+        "ARENA_OR_CONFINED"
+      ],
+      "traits": [
+        [
+          "cursed",
+          1,
+          1
+        ],
+        [
+          "protection",
+          1,
+          1
+        ]
+      ]
+    },
+    "goety:minister": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "traits": [
+        [
+          "weakness",
+          1,
+          1
+        ],
+        [
+          "cursed",
+          1,
+          1
+        ]
+      ]
+    },
+    "goety:hurricane": {
+      "archetypes": [
+        "FLYING_OR_AERIAL"
+      ],
+      "traits": [
+        [
+          "speedy",
+          1,
+          1
+        ],
+        [
+          "blindness",
+          1,
+          1
+        ]
+      ]
+    },
+    "goety:wight": {
+      "archetypes": [],
+      "traits": [
+        [
+          "wither",
+          1,
+          1
+        ],
+        [
+          "blindness",
+          1,
+          1
+        ]
+      ]
+    },
+    "goety:hostile_redstone_golem": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "traits": [
+        [
+          "tank",
+          2,
+          1
+        ],
+        [
+          "fiery",
+          1,
+          1
+        ]
+      ]
+    },
+    "undergarden:forgotten_guardian": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "traits": [
+        [
+          "tank",
+          2,
+          2
+        ],
+        [
+          "protection",
+          2,
+          2
+        ]
+      ]
+    },
+    "eternal_starlight:starlight_golem": {
+      "archetypes": [
+        "MULTI_PHASE_OR_SHIELDED",
+        "ARENA_OR_CONFINED"
+      ],
+      "traits": [
+        [
+          "tank",
+          2,
+          2
+        ],
+        [
+          "protection",
+          2,
+          1
+        ],
+        [
+          "fiery",
+          2,
+          1
+        ]
+      ]
+    },
+    "eternal_starlight:lunar_monstrosity": {
+      "archetypes": [
+        "MULTI_PHASE_OR_SHIELDED",
+        "ARENA_OR_CONFINED"
+      ],
+      "traits": [
+        [
+          "poison",
+          2,
+          2
+        ],
+        [
+          "tank",
+          2,
+          1
+        ],
+        [
+          "blindness",
+          1,
+          1
+        ]
+      ]
+    },
+    "eternal_starlight:permafrost": {
+      "archetypes": [
+        "FLYING_OR_AERIAL",
+        "ARENA_OR_CONFINED"
+      ],
+      "traits": [
+        [
+          "freezing",
+          2,
+          2
+        ],
+        [
+          "slowness",
+          2,
+          1
+        ]
+      ]
+    },
+    "eternal_starlight:solar_creeper": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "traits": [
+        [
+          "fiery",
+          2,
+          2
+        ],
+        [
+          "soul_burner",
+          2,
+          1
+        ]
+      ]
+    },
+    "bosses_of_mass_destruction:gauntlet": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "blacklist_allow": [
+        "l2hostility:reflect"
+      ],
+      "base": 30,
+      "min": 70,
+      "healthScale": 0.75,
+      "attackScale": 1.0,
+      "traits": [
+        [
+          "tank",
+          2,
+          2
+        ],
+        [
+          "reflect",
+          2,
+          2
+        ],
+        [
+          "soul_burner",
+          2,
+          2
+        ]
+      ]
+    },
+    "block_factorys_bosses:underworld_knight": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "traits": [
+        [
+          "fiery",
+          2,
+          2
+        ],
+        [
+          "tank",
+          2,
+          1
+        ],
+        [
+          "cursed",
+          1,
+          1
+        ]
+      ]
+    },
+    "block_factorys_bosses:infernal_dragon": {
+      "archetypes": [
+        "FLYING_OR_AERIAL"
+      ],
+      "traits": [
+        [
+          "fiery",
+          2,
+          2
+        ],
+        [
+          "soul_burner",
+          2,
+          1
+        ],
+        [
+          "tank",
+          2,
+          1
+        ]
+      ]
+    },
+    "darkdoppelganger:dark_doppelganger": {
+      "archetypes": [
+        "MULTI_PHASE_OR_SHIELDED",
+        "UNARMORED_OR_HIGH_HITRATE"
+      ],
+      "blacklist_allow": [
+        "l2hostility:counter_strike"
+      ],
+      "traits": [
+        [
+          "speedy",
+          2,
+          1
+        ],
+        [
+          "counter_strike",
+          2,
+          1
+        ],
+        [
+          "cursed",
+          2,
+          1
+        ]
+      ]
+    },
+    "legendary_monsters:withered_abomination": {
+      "archetypes": [],
+      "traits": [
+        [
+          "wither",
+          2,
+          2
+        ],
+        [
+          "tank",
+          2,
+          1
+        ],
+        [
+          "weakness",
+          2,
+          1
+        ]
+      ]
+    },
+    "legendary_monsters:lava_eater": {
+      "archetypes": [],
+      "traits": [
+        [
+          "fiery",
+          2,
+          2
+        ],
+        [
+          "tank",
+          2,
+          2
+        ]
+      ]
+    },
+    "legendary_monsters:shulker_mimic": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "traits": [
+        [
+          "protection",
+          2,
+          2
+        ],
+        [
+          "levitation",
+          1,
+          1
+        ]
+      ]
+    },
+    "cataclysm:ancient_remnant": {
+      "archetypes": [
+        "MULTI_PHASE_OR_SHIELDED",
+        "ARENA_OR_CONFINED"
+      ],
+      "base": 35,
+      "min": 75,
+      "healthScale": 0.5,
+      "attackScale": 0.8,
+      "traits": [
+        [
+          "tank",
+          2,
+          2
+        ],
+        [
+          "weakness",
+          2,
+          2
+        ],
+        [
+          "cursed",
+          1,
+          1
+        ],
+        [
+          "master",
+          0,
+          1
+        ]
+      ],
+      "asMaster": {
+        "maxTotalCount": 4,
+        "minions": [
+          {
+            "type": "cataclysm:koboleton",
+            "cooldown": 250,
+            "copyLevel": true,
+            "copyTrait": false,
+            "discardOnUnlink": true,
+            "linkDistance": 32.0,
+            "maxCount": 2,
+            "maxHealthPercentage": 0.8,
+            "minLevel": 0,
+            "protectMaster": false,
+            "spawnRange": 16
+          },
+          {
+            "type": "cataclysm:kobolediator",
+            "cooldown": 400,
+            "copyLevel": true,
+            "copyTrait": false,
+            "discardOnUnlink": true,
+            "linkDistance": 32.0,
+            "maxCount": 1,
+            "maxHealthPercentage": 0.6,
+            "minLevel": 300,
+            "protectMaster": true,
+            "spawnRange": 16
+          },
+          {
+            "type": "cataclysm:wadjet",
+            "cooldown": 400,
+            "copyLevel": true,
+            "copyTrait": false,
+            "discardOnUnlink": true,
+            "linkDistance": 32.0,
+            "maxCount": 1,
+            "maxHealthPercentage": 0.6,
+            "minLevel": 300,
+            "protectMaster": true,
+            "spawnRange": 16
+          }
+        ],
+        "spawnInterval": 80
+      },
+      "items": [
+        {
+          "chance": 1.0,
+          "entries": [
+            {
+              "stack": {
+                "components": {
+                  "minecraft:enchantments": {
+                    "levels": {
+                      "l2hostility:vanish": 1
+                    }
+                  }
+                },
+                "count": 1,
+                "id": "l2hostility:ring_of_divinity"
+              },
+              "weight": 100
+            }
+          ],
+          "level": 600,
+          "slot": "curios/ring"
+        }
+      ]
+    },
+    "cataclysm:maledictus": {
+      "archetypes": [
+        "MULTI_PHASE_OR_SHIELDED",
+        "ARENA_OR_CONFINED"
+      ],
+      "base": 35,
+      "min": 75,
+      "healthScale": 0.5,
+      "attackScale": 0.8,
+      "traits": [
+        [
+          "tank",
+          2,
+          2
+        ],
+        [
+          "freezing",
+          2,
+          2
+        ],
+        [
+          "cursed",
+          1,
+          1
+        ],
+        [
+          "master",
+          0,
+          1
+        ]
+      ],
+      "asMaster": {
+        "maxTotalCount": 8,
+        "minions": [
+          {
+            "type": "cataclysm:draugr",
+            "cooldown": 250,
+            "copyLevel": true,
+            "copyTrait": false,
+            "discardOnUnlink": true,
+            "linkDistance": 32.0,
+            "maxCount": 3,
+            "maxHealthPercentage": 0.9,
+            "minLevel": 0,
+            "protectMaster": false,
+            "spawnRange": 16
+          },
+          {
+            "type": "cataclysm:elite_draugr",
+            "cooldown": 400,
+            "copyLevel": true,
+            "copyTrait": false,
+            "discardOnUnlink": true,
+            "linkDistance": 32.0,
+            "maxCount": 2,
+            "maxHealthPercentage": 0.7,
+            "minLevel": 250,
+            "protectMaster": false,
+            "spawnRange": 16
+          },
+          {
+            "type": "cataclysm:royal_draugr",
+            "cooldown": 700,
+            "copyLevel": true,
+            "copyTrait": false,
+            "discardOnUnlink": true,
+            "linkDistance": 32.0,
+            "maxCount": 2,
+            "maxHealthPercentage": 0.5,
+            "minLevel": 300,
+            "protectMaster": false,
+            "spawnRange": 16
+          },
+          {
+            "type": "cataclysm:aptrgangr",
+            "cooldown": 100,
+            "copyLevel": true,
+            "copyTrait": false,
+            "discardOnUnlink": true,
+            "linkDistance": 32.0,
+            "maxCount": 1,
+            "maxHealthPercentage": 0.4,
+            "minLevel": 350,
+            "protectMaster": true,
+            "spawnRange": 16
+          }
+        ],
+        "spawnInterval": 80
+      },
+      "items": [
+        {
+          "chance": 1.0,
+          "entries": [
+            {
+              "stack": {
+                "components": {
+                  "minecraft:enchantments": {
+                    "levels": {
+                      "l2hostility:vanish": 1
+                    }
+                  }
+                },
+                "count": 1,
+                "id": "l2hostility:ring_of_divinity"
+              },
+              "weight": 100
+            }
+          ],
+          "level": 600,
+          "slot": "curios/ring"
+        }
+      ]
+    },
+    "cataclysm:the_leviathan": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "blacklist_allow": [
+        "l2hostility:reflect"
+      ],
+      "base": 35,
+      "min": 80,
+      "healthScale": 0.5,
+      "attackScale": 0.8,
+      "traits": [
+        [
+          "tank",
+          2,
+          2
+        ],
+        [
+          "reflect",
+          2,
+          2
+        ],
+        [
+          "freezing",
+          2,
+          2
+        ]
+      ],
+      "items": [
+        {
+          "chance": 1.0,
+          "entries": [
+            {
+              "stack": {
+                "components": {
+                  "minecraft:enchantments": {
+                    "levels": {
+                      "l2hostility:vanish": 1
+                    }
+                  }
+                },
+                "count": 1,
+                "id": "l2hostility:ring_of_divinity"
+              },
+              "weight": 100
+            }
+          ],
+          "level": 600,
+          "slot": "curios/ring"
+        }
+      ]
+    },
+    "cataclysm:scylla": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "base": 35,
+      "min": 80,
+      "healthScale": 0.5,
+      "attackScale": 0.8,
+      "traits": [
+        [
+          "tank",
+          2,
+          2
+        ],
+        [
+          "cursed",
+          1,
+          1
+        ],
+        [
+          "levitation",
+          2,
+          2
+        ]
+      ],
+      "items": [
+        {
+          "chance": 1.0,
+          "entries": [
+            {
+              "stack": {
+                "components": {
+                  "minecraft:enchantments": {
+                    "levels": {
+                      "l2hostility:vanish": 1
+                    }
+                  }
+                },
+                "count": 1,
+                "id": "l2hostility:ring_of_divinity"
+              },
+              "weight": 100
+            }
+          ],
+          "level": 600,
+          "slot": "curios/ring"
+        }
+      ]
+    },
+    "minecraft:wither": {
+      "archetypes": [
+        "MULTI_PHASE_OR_SHIELDED",
+        "FLYING_OR_AERIAL"
+      ],
+      "base": 35,
+      "min": 75,
+      "healthScale": 0.6,
+      "attackScale": 0.85,
+      "traits": [
+        [
+          "wither",
+          2,
+          2
+        ],
+        [
+          "cursed",
+          2,
+          1
+        ]
+      ]
+    },
+    "iceandfire:fire_dragon": {
+      "archetypes": [
+        "FLYING_OR_AERIAL"
+      ],
+      "traits": [
+        [
+          "fiery",
+          2,
+          2
+        ],
+        [
+          "tank",
+          2,
+          1
+        ]
+      ]
+    },
+    "iceandfire:ice_dragon": {
+      "archetypes": [
+        "FLYING_OR_AERIAL"
+      ],
+      "traits": [
+        [
+          "freezing",
+          2,
+          2
+        ],
+        [
+          "tank",
+          2,
+          1
+        ]
+      ]
+    },
+    "iceandfire:lightning_dragon": {
+      "archetypes": [
+        "FLYING_OR_AERIAL"
+      ],
+      "traits": [
+        [
+          "speedy",
+          2,
+          1
+        ],
+        [
+          "tank",
+          2,
+          1
+        ]
+      ]
+    },
+    "irons_spellbooks:fire_boss": {
+      "archetypes": [
+        "MULTI_PHASE_OR_SHIELDED",
+        "ARENA_OR_CONFINED"
+      ],
+      "traits": [
+        [
+          "fiery",
+          2,
+          2
+        ],
+        [
+          "soul_burner",
+          2,
+          2
+        ],
+        [
+          "tank",
+          2,
+          1
+        ]
+      ]
+    },
+    "neovitae:daemonium_doloris": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "traits": [
+        [
+          "cursed",
+          2,
+          1
+        ],
+        [
+          "wither",
+          2,
+          1
+        ],
+        [
+          "tank",
+          2,
+          1
+        ]
+      ]
+    },
+    "occultism:marid_unbound": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "traits": [
+        [
+          "freezing",
+          2,
+          1
+        ],
+        [
+          "protection",
+          2,
+          2
+        ]
+      ]
+    },
+    "goety:hostile_redstone_monstrosity": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "traits": [
+        [
+          "tank",
+          2,
+          2
+        ],
+        [
+          "fiery",
+          2,
+          1
+        ],
+        [
+          "slowness",
+          2,
+          1
+        ]
+      ]
+    },
+    "goety:apostle": {
+      "archetypes": [
+        "MULTI_PHASE_OR_SHIELDED",
+        "SUMMON_HEAVY_OR_GROUP"
+      ],
+      "traits": [
+        [
+          "soul_burner",
+          2,
+          2
+        ],
+        [
+          "cursed",
+          2,
+          1
+        ],
+        [
+          "tank",
+          2,
+          1
+        ]
+      ]
+    },
+    "divinerpg:sunstorm": {
+      "archetypes": [
+        "FLYING_OR_AERIAL"
+      ],
+      "traits": [
+        [
+          "fiery",
+          2,
+          2
+        ],
+        [
+          "soul_burner",
+          2,
+          1
+        ]
+      ]
+    },
+    "divinerpg:termasect": {
+      "archetypes": [
+        "FLYING_OR_AERIAL"
+      ],
+      "traits": [
+        [
+          "poison",
+          2,
+          2
+        ],
+        [
+          "speedy",
+          1,
+          1
+        ]
+      ]
+    },
+    "divinerpg:parasecta": {
+      "archetypes": [
+        "FLYING_OR_AERIAL",
+        "ARENA_OR_CONFINED"
+      ],
+      "traits": [
+        [
+          "cursed",
+          2,
+          1
+        ],
+        [
+          "weakness",
+          2,
+          1
+        ]
+      ]
+    },
+    "divinerpg:dramix": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "traits": [
+        [
+          "tank",
+          2,
+          2
+        ],
+        [
+          "blindness",
+          2,
+          1
+        ]
+      ]
+    },
+    "hybrid_aquatic:shell_beast": {
+      "archetypes": [],
+      "traits": [
+        [
+          "tank",
+          2,
+          1
+        ],
+        [
+          "protection",
+          2,
+          1
+        ]
+      ]
+    },
+    "cataclysm:the_prowler": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "traits": [
+        [
+          "tank",
+          2,
+          1
+        ],
+        [
+          "fiery",
+          2,
+          1
+        ]
+      ]
+    },
+    "cataclysm:ender_golem": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "base": 25,
+      "min": 65,
+      "healthScale": 0.7,
+      "attackScale": 0.8,
+      "traits": [
+        [
+          "tank",
+          2,
+          1
+        ],
+        [
+          "weakness",
+          2,
+          1
+        ]
+      ]
+    },
+    "goety:wither_necromancer": {
+      "archetypes": [
+        "SUMMON_HEAVY_OR_GROUP"
+      ],
+      "traits": [
+        [
+          "wither",
+          2,
+          1
+        ],
+        [
+          "cursed",
+          1,
+          1
+        ]
+      ]
+    },
+    "minecraft:warden": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "base": 42,
+      "min": 100,
+      "healthScale": 0.55,
+      "attackScale": 0.8,
+      "traits": [
+        [
+          "blindness",
+          2,
+          2
+        ],
+        [
+          "tank",
+          2,
+          2
+        ],
+        [
+          "weakness",
+          2,
+          2
+        ]
+      ]
+    },
+    "minecraft:ender_dragon": {
+      "archetypes": [
+        "MULTI_PHASE_OR_SHIELDED",
+        "FLYING_OR_AERIAL"
+      ],
+      "base": 45,
+      "min": 105,
+      "healthScale": 0.55,
+      "attackScale": 0.8,
+      "traits": [
+        [
+          "cursed",
+          2,
+          2
+        ],
+        [
+          "protection",
+          2,
+          2
+        ],
+        [
+          "tank",
+          2,
+          2
+        ]
+      ]
+    },
+    "bosses_of_mass_destruction:obsidilith": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "blacklist_allow": [
+        "l2hostility:reflect"
+      ],
+      "base": 40,
+      "min": 100,
+      "healthScale": 0.6,
+      "attackScale": 0.85,
+      "traits": [
+        [
+          "tank",
+          3,
+          2
+        ],
+        [
+          "reflect",
+          2,
+          2
+        ],
+        [
+          "weakness",
+          3,
+          2
+        ]
+      ]
+    },
+    "cataclysm:the_harbinger": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "base": 45,
+      "min": 105,
+      "healthScale": 0.5,
+      "attackScale": 0.8,
+      "traits": [
+        [
+          "tank",
+          3,
+          2
+        ],
+        [
+          "cursed",
+          1,
+          1
+        ],
+        [
+          "wither",
+          3,
+          2
+        ]
+      ],
+      "items": [
+        {
+          "chance": 1.0,
+          "entries": [
+            {
+              "stack": {
+                "components": {
+                  "minecraft:enchantments": {
+                    "levels": {
+                      "l2hostility:vanish": 1
+                    }
+                  }
+                },
+                "count": 1,
+                "id": "l2hostility:ring_of_divinity"
+              },
+              "weight": 100
+            }
+          ],
+          "level": 600,
+          "slot": "curios/ring"
+        }
+      ]
+    },
+    "legendary_monsters:the_obliterator": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "traits": [
+        [
+          "tank",
+          3,
+          2
+        ],
+        [
+          "soul_burner",
+          2,
+          2
+        ],
+        [
+          "weakness",
+          2,
+          2
+        ]
+      ]
+    },
+    "legendary_monsters:endersent": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "traits": [
+        [
+          "cursed",
+          2,
+          2
+        ],
+        [
+          "tank",
+          2,
+          2
+        ],
+        [
+          "blindness",
+          2,
+          1
+        ]
+      ]
+    },
+    "deeperdarker:stalker": {
+      "archetypes": [
+        "MULTI_PHASE_OR_SHIELDED",
+        "ARENA_OR_CONFINED"
+      ],
+      "traits": [
+        [
+          "blindness",
+          2,
+          2
+        ],
+        [
+          "weakness",
+          2,
+          2
+        ],
+        [
+          "tank",
+          3,
+          2
+        ]
+      ]
+    },
+    "thaumaturge:eldritch_warden": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "traits": [
+        [
+          "cursed",
+          2,
+          2
+        ],
+        [
+          "protection",
+          2,
+          2
+        ],
+        [
+          "wither",
+          2,
+          2
+        ]
+      ]
+    },
+    "thaumaturge:eldritch_hierophant": {
+      "archetypes": [
+        "ARENA_OR_CONFINED",
+        "SUMMON_HEAVY_OR_GROUP"
+      ],
+      "traits": [
+        [
+          "cursed",
+          2,
+          2
+        ],
+        [
+          "weakness",
+          2,
+          2
+        ],
+        [
+          "blindness",
+          2,
+          1
+        ]
+      ]
+    },
+    "thaumaturge:eldritch_golem": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "traits": [
+        [
+          "tank",
+          3,
+          2
+        ],
+        [
+          "protection",
+          2,
+          2
+        ],
+        [
+          "slowness",
+          2,
+          1
+        ]
+      ]
+    },
+    "goety:ender_keeper": {
+      "archetypes": [
+        "MULTI_PHASE_OR_SHIELDED",
+        "ARENA_OR_CONFINED"
+      ],
+      "traits": [
+        [
+          "cursed",
+          2,
+          2
+        ],
+        [
+          "tank",
+          3,
+          2
+        ],
+        [
+          "weakness",
+          2,
+          2
+        ]
+      ]
+    },
+    "divinerpg:ayeraco": {
+      "archetypes": [
+        "FLYING_OR_AERIAL",
+        "SUMMON_HEAVY_OR_GROUP"
+      ],
+      "traits": [
+        [
+          "protection",
+          2,
+          1
+        ],
+        [
+          "weakness",
+          2,
+          1
+        ]
+      ]
+    },
+    "divinerpg:eternal_archer": {
+      "archetypes": [],
+      "traits": [
+        [
+          "speedy",
+          2,
+          2
+        ],
+        [
+          "weakness",
+          2,
+          2
+        ],
+        [
+          "cursed",
+          2,
+          1
+        ]
+      ]
+    },
+    "divinerpg:experienced_cori": {
+      "archetypes": [
+        "FLYING_OR_AERIAL"
+      ],
+      "traits": [
+        [
+          "protection",
+          2,
+          2
+        ],
+        [
+          "blindness",
+          2,
+          1
+        ],
+        [
+          "tank",
+          2,
+          2
+        ]
+      ]
+    },
+    "divinerpg:reyvor": {
+      "archetypes": [],
+      "traits": [
+        [
+          "fiery",
+          2,
+          2
+        ],
+        [
+          "protection",
+          2,
+          2
+        ],
+        [
+          "tank",
+          2,
+          2
+        ]
+      ]
+    },
+    "divinerpg:densos": {
+      "archetypes": [],
+      "traits": [
+        [
+          "tank",
+          3,
+          2
+        ],
+        [
+          "weakness",
+          2,
+          2
+        ],
+        [
+          "cursed",
+          2,
+          1
+        ]
+      ]
+    },
+    "divinerpg:soul_fiend": {
+      "archetypes": [],
+      "traits": [
+        [
+          "soul_burner",
+          2,
+          2
+        ],
+        [
+          "cursed",
+          2,
+          2
+        ],
+        [
+          "wither",
+          2,
+          2
+        ]
+      ]
+    },
+    "divinerpg:karot": {
+      "archetypes": [
+        "SUMMON_HEAVY_OR_GROUP"
+      ],
+      "traits": [
+        [
+          "speedy",
+          2,
+          1
+        ],
+        [
+          "freezing",
+          2,
+          2
+        ],
+        [
+          "protection",
+          2,
+          2
+        ]
+      ]
+    },
+    "divinerpg:vamacheron": {
+      "archetypes": [],
+      "traits": [
+        [
+          "tank",
+          3,
+          2
+        ],
+        [
+          "cursed",
+          2,
+          2
+        ],
+        [
+          "weakness",
+          2,
+          2
+        ]
+      ]
+    },
+    "divinerpg:twilight_demon": {
+      "archetypes": [],
+      "traits": [
+        [
+          "cursed",
+          2,
+          2
+        ],
+        [
+          "soul_burner",
+          2,
+          2
+        ],
+        [
+          "protection",
+          2,
+          2
+        ]
+      ]
+    },
+    "occultism:possessed_warden": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "traits": [
+        [
+          "blindness",
+          2,
+          2
+        ],
+        [
+          "tank",
+          2,
+          2
+        ]
+      ]
+    },
+    "goety:endersent": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "traits": [
+        [
+          "cursed",
+          2,
+          1
+        ],
+        [
+          "tank",
+          2,
+          2
+        ]
+      ]
+    },
+    "cataclysm:ignis": {
+      "archetypes": [
+        "MULTI_PHASE_OR_SHIELDED",
+        "ARENA_OR_CONFINED"
+      ],
+      "base": 50,
+      "min": 130,
+      "healthScale": 0.5,
+      "attackScale": 0.8,
+      "traits": [
+        [
+          "tank",
+          3,
+          2
+        ],
+        [
+          "cursed",
+          1,
+          1
+        ],
+        [
+          "soul_burner",
+          3,
+          2
+        ],
+        [
+          "master",
+          0,
+          1
+        ]
+      ],
+      "asMaster": {
+        "maxTotalCount": 5,
+        "minions": [
+          {
+            "type": "minecraft:blaze",
+            "cooldown": 100,
+            "copyLevel": true,
+            "copyTrait": false,
+            "discardOnUnlink": true,
+            "linkDistance": 32.0,
+            "maxCount": 2,
+            "maxHealthPercentage": 0.9,
+            "minLevel": 0,
+            "protectMaster": false,
+            "spawnRange": 16
+          },
+          {
+            "type": "cataclysm:ignited_revenant",
+            "cooldown": 400,
+            "copyLevel": true,
+            "copyTrait": false,
+            "discardOnUnlink": true,
+            "linkDistance": 32.0,
+            "maxCount": 2,
+            "maxHealthPercentage": 0.67,
+            "minLevel": 300,
+            "protectMaster": true,
+            "spawnRange": 16
+          },
+          {
+            "type": "cataclysm:ignited_berserker",
+            "cooldown": 400,
+            "copyLevel": true,
+            "copyTrait": false,
+            "discardOnUnlink": true,
+            "linkDistance": 32.0,
+            "maxCount": 1,
+            "maxHealthPercentage": 0.33,
+            "minLevel": 400,
+            "protectMaster": true,
+            "spawnRange": 16
+          }
+        ],
+        "spawnInterval": 80
+      },
+      "items": [
+        {
+          "chance": 1.0,
+          "entries": [
+            {
+              "stack": {
+                "components": {
+                  "minecraft:enchantments": {
+                    "levels": {
+                      "l2complements:void_touch": 10,
+                      "l2hostility:vanish": 1
+                    }
+                  }
+                },
+                "count": 1,
+                "id": "cataclysm:the_incinerator"
+              },
+              "weight": 100
+            }
+          ],
+          "level": 600,
+          "slot": "equipment/mainhand"
+        },
+        {
+          "chance": 1.0,
+          "entries": [
+            {
+              "stack": {
+                "components": {
+                  "minecraft:enchantments": {
+                    "levels": {
+                      "l2hostility:vanish": 1
+                    }
+                  }
+                },
+                "count": 1,
+                "id": "l2hostility:ring_of_divinity"
+              },
+              "weight": 100
+            }
+          ],
+          "level": 600,
+          "slot": "curios/ring"
+        },
+        {
+          "chance": 1.0,
+          "entries": [
+            {
+              "stack": {
+                "components": {
+                  "minecraft:enchantments": {
+                    "levels": {
+                      "l2hostility:vanish": 1
+                    }
+                  }
+                },
+                "count": 1,
+                "id": "l2hostility:imagine_breaker"
+              },
+              "weight": 100
+            }
+          ],
+          "level": 600,
+          "slot": "curios/hands"
+        }
+      ]
+    },
+    "cataclysm:ender_guardian": {
+      "archetypes": [
+        "MULTI_PHASE_OR_SHIELDED",
+        "ARENA_OR_CONFINED"
+      ],
+      "base": 50,
+      "min": 135,
+      "healthScale": 0.5,
+      "attackScale": 0.8,
+      "traits": [
+        [
+          "tank",
+          3,
+          2
+        ],
+        [
+          "cursed",
+          2,
+          2
+        ],
+        [
+          "weakness",
+          3,
+          3
+        ]
+      ],
+      "items": [
+        {
+          "chance": 1.0,
+          "entries": [
+            {
+              "stack": {
+                "components": {
+                  "minecraft:enchantments": {
+                    "levels": {
+                      "l2hostility:vanish": 1
+                    }
+                  }
+                },
+                "count": 1,
+                "id": "l2hostility:ring_of_divinity"
+              },
+              "weight": 100
+            }
+          ],
+          "level": 600,
+          "slot": "curios/ring"
+        },
+        {
+          "chance": 1.0,
+          "entries": [
+            {
+              "stack": {
+                "components": {
+                  "minecraft:enchantments": {
+                    "levels": {
+                      "l2hostility:vanish": 1
+                    }
+                  }
+                },
+                "count": 1,
+                "id": "l2hostility:imagine_breaker"
+              },
+              "weight": 100
+            }
+          ],
+          "level": 600,
+          "slot": "curios/hands"
+        }
+      ]
+    },
+    "stellaris:cheese_boss": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "base": 50,
+      "min": 135,
+      "healthScale": 0.5,
+      "attackScale": 0.8,
+      "traits": [
+        [
+          "moonwalk",
+          2,
+          2
+        ],
+        [
+          "tank",
+          3,
+          2
+        ],
+        [
+          "slowness",
+          2,
+          2
+        ]
+      ]
+    },
+    "draconicevolution:draconic_guardian": {
+      "archetypes": [
+        "MULTI_PHASE_OR_SHIELDED",
+        "FLYING_OR_AERIAL"
+      ],
+      "base": 60,
+      "min": 150,
+      "healthScale": 0.35,
+      "attackScale": 0.8,
+      "maxTraitCount": 2,
+      "presetTraitsOnly": true,
+      "traits": [
+        [
+          "tank",
+          2,
+          2
+        ],
+        [
+          "soul_burner",
+          2,
+          2
+        ]
+      ]
+    },
+    "divinerpg:hive_queen": {
+      "archetypes": [
+        "SUMMON_HEAVY_OR_GROUP"
+      ],
+      "vethea_isolated": true,
+      "traits": []
+    },
+    "divinerpg:quadro": {
+      "archetypes": [
+        "UNARMORED_OR_HIGH_HITRATE"
+      ],
+      "vethea_isolated": true,
+      "traits": []
+    },
+    "divinerpg:karos": {
+      "archetypes": [
+        "ARENA_OR_CONFINED",
+        "UNARMORED_OR_HIGH_HITRATE"
+      ],
+      "vethea_isolated": true,
+      "traits": []
+    },
+    "divinerpg:raglok": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "vethea_isolated": true,
+      "traits": []
+    },
+    "divinerpg:wreck": {
+      "archetypes": [
+        "MULTI_PHASE_OR_SHIELDED",
+        "ARENA_OR_CONFINED"
+      ],
+      "vethea_isolated": true,
+      "traits": []
+    },
+    "divinerpg:lady_luna": {
+      "archetypes": [
+        "MULTI_PHASE_OR_SHIELDED",
+        "UNARMORED_OR_HIGH_HITRATE"
+      ],
+      "vethea_isolated": true,
+      "traits": []
+    }
+  },
+  "extra_entities": {
+    "cataclysm:ignited_berserker": {
+      "archetypes": [
+        "ARENA_OR_CONFINED"
+      ],
+      "base": 25,
+      "min": 60,
+      "healthScale": 0.7,
+      "attackScale": 0.8,
+      "maxTraitCount": 3,
+      "traits": [
+        [
+          "reflect",
+          1,
+          0
+        ],
+        [
+          "drain",
+          1,
+          0
+        ]
+      ]
+    }
+  }
+}

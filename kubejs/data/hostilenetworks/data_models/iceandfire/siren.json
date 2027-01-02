@@ -1,0 +1,37 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "iceandfire"
+    }
+  ],
+  "entity": "iceandfire:siren",
+  "variants": [],
+  "name_color": "#4ECDC4",
+  "display": {
+    "scale": 0.85
+  },
+  "sim_cost": 640,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "vyx.hnn.trivia.iceandfire_siren",
+  "fabricator_drops": [
+    {
+      "id": "iceandfire:shiny_scales",
+      "count": 8
+    },
+    {
+      "id": "iceandfire:siren_tear",
+      "count": 2
+    },
+    {
+      "id": "minecraft:prismarine_crystals",
+      "count": 12
+    }
+  ]
+}

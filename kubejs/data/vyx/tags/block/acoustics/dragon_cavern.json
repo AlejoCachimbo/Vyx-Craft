@@ -1,0 +1,121 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "iceandfire:chared_cobblestone",
+      "required": false
+    },
+    {
+      "id": "iceandfire:chared_stone",
+      "required": false
+    },
+    {
+      "id": "iceandfire:crackled_cobblestone",
+      "required": false
+    },
+    {
+      "id": "iceandfire:crackled_stone",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragon_bone_block",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonscale_amethyst",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonscale_black",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonscale_blue",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonscale_bronze",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonscale_copper",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonscale_electric",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonscale_gray",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonscale_green",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonscale_red",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonscale_sapphire",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonscale_silver",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonscale_white",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dread_stone",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dread_stone_bricks",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dread_stone_bricks_chiseled",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dread_stone_bricks_cracked",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dread_stone_bricks_mossy",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dread_stone_face",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dread_stone_slab",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dread_stone_slab_double",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dread_stone_stairs",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dread_stone_tile",
+      "required": false
+    },
+    {
+      "id": "iceandfire:frozen_cobblestone",
+      "required": false
+    },
+    {
+      "id": "iceandfire:frozen_stone",
+      "required": false
+    }
+  ]
+}

@@ -2,7 +2,20 @@
   "list": [
     {
       "attackScale": 1.0,
-      "blacklist": [],
+      "blacklist": [
+        "l2hostility:arena",
+        "l2hostility:grenade",
+        "l2hostility:growth",
+        "l2hostility:invisible",
+        "l2hostility:killer_aura",
+        "l2hostility:master",
+        "l2hostility:pulling",
+        "l2hostility:ragnarok",
+        "l2hostility:shulker",
+        "l2hostility:split",
+        "l2hostility:teleport",
+        "l2hostility:undying"
+      ],
       "difficulty": {
         "apply_chance": 1.0,
         "base": 20,
@@ -16,7 +29,7 @@
       "healthScale": 0.8,
       "items": [],
       "maxLevel": 0,
-      "maxTraitCount": -1,
+      "maxTraitCount": 3,
       "minSpawnLevel": 0,
       "presetTraitsOnly": false,
       "specialConditions": [],

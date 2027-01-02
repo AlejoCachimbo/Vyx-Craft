@@ -1,0 +1,253 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "aether:angelic_stone",
+      "required": false
+    },
+    {
+      "id": "aether:boss_doorway_angelic_stone",
+      "required": false
+    },
+    {
+      "id": "aether:boss_doorway_carved_stone",
+      "required": false
+    },
+    {
+      "id": "aether:boss_doorway_hellfire_stone",
+      "required": false
+    },
+    {
+      "id": "aether:boss_doorway_light_angelic_stone",
+      "required": false
+    },
+    {
+      "id": "aether:boss_doorway_light_hellfire_stone",
+      "required": false
+    },
+    {
+      "id": "aether:boss_doorway_sentry_stone",
+      "required": false
+    },
+    {
+      "id": "aether:carved_stone",
+      "required": false
+    },
+    {
+      "id": "aether:hellfire_stone",
+      "required": false
+    },
+    {
+      "id": "aether:holystone",
+      "required": false
+    },
+    {
+      "id": "aether:holystone_brick_slab",
+      "required": false
+    },
+    {
+      "id": "aether:holystone_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "aether:holystone_brick_wall",
+      "required": false
+    },
+    {
+      "id": "aether:holystone_bricks",
+      "required": false
+    },
+    {
+      "id": "aether:holystone_slab",
+      "required": false
+    },
+    {
+      "id": "aether:holystone_stairs",
+      "required": false
+    },
+    {
+      "id": "aether:holystone_wall",
+      "required": false
+    },
+    {
+      "id": "aether:icestone",
+      "required": false
+    },
+    {
+      "id": "aether:icestone_slab",
+      "required": false
+    },
+    {
+      "id": "aether:icestone_stairs",
+      "required": false
+    },
+    {
+      "id": "aether:icestone_wall",
+      "required": false
+    },
+    {
+      "id": "aether:light_angelic_stone",
+      "required": false
+    },
+    {
+      "id": "aether:light_hellfire_stone",
+      "required": false
+    },
+    {
+      "id": "aether:locked_angelic_stone",
+      "required": false
+    },
+    {
+      "id": "aether:locked_carved_stone",
+      "required": false
+    },
+    {
+      "id": "aether:locked_hellfire_stone",
+      "required": false
+    },
+    {
+      "id": "aether:locked_light_angelic_stone",
+      "required": false
+    },
+    {
+      "id": "aether:locked_light_hellfire_stone",
+      "required": false
+    },
+    {
+      "id": "aether:locked_sentry_stone",
+      "required": false
+    },
+    {
+      "id": "aether:mossy_holystone",
+      "required": false
+    },
+    {
+      "id": "aether:mossy_holystone_slab",
+      "required": false
+    },
+    {
+      "id": "aether:mossy_holystone_stairs",
+      "required": false
+    },
+    {
+      "id": "aether:mossy_holystone_wall",
+      "required": false
+    },
+    {
+      "id": "deep_aether:aseterite",
+      "required": false
+    },
+    {
+      "id": "deep_aether:aseterite_bricks",
+      "required": false
+    },
+    {
+      "id": "deep_aether:aseterite_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "deep_aether:aseterite_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "deep_aether:aseterite_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "deep_aether:aseterite_slab",
+      "required": false
+    },
+    {
+      "id": "deep_aether:aseterite_stairs",
+      "required": false
+    },
+    {
+      "id": "deep_aether:aseterite_wall",
+      "required": false
+    },
+    {
+      "id": "deep_aether:clorite",
+      "required": false
+    },
+    {
+      "id": "deep_aether:clorite_pillar",
+      "required": false
+    },
+    {
+      "id": "deep_aether:clorite_slab",
+      "required": false
+    },
+    {
+      "id": "deep_aether:clorite_stairs",
+      "required": false
+    },
+    {
+      "id": "deep_aether:clorite_wall",
+      "required": false
+    },
+    {
+      "id": "deep_aether:cobbled_aseterite",
+      "required": false
+    },
+    {
+      "id": "deep_aether:cobbled_aseterite_slab",
+      "required": false
+    },
+    {
+      "id": "deep_aether:cobbled_aseterite_stairs",
+      "required": false
+    },
+    {
+      "id": "deep_aether:cobbled_aseterite_wall",
+      "required": false
+    },
+    {
+      "id": "deep_aether:polished_aseterite",
+      "required": false
+    },
+    {
+      "id": "deep_aether:polished_aseterite_slab",
+      "required": false
+    },
+    {
+      "id": "deep_aether:polished_aseterite_stairs",
+      "required": false
+    },
+    {
+      "id": "deep_aether:polished_aseterite_wall",
+      "required": false
+    },
+    {
+      "id": "deep_aether:polished_clorite",
+      "required": false
+    },
+    {
+      "id": "deep_aether:polished_clorite_slab",
+      "required": false
+    },
+    {
+      "id": "deep_aether:polished_clorite_stairs",
+      "required": false
+    },
+    {
+      "id": "deep_aether:polished_clorite_wall",
+      "required": false
+    },
+    {
+      "id": "deep_aether:raw_clorite",
+      "required": false
+    },
+    {
+      "id": "deep_aether:raw_clorite_slab",
+      "required": false
+    },
+    {
+      "id": "deep_aether:raw_clorite_stairs",
+      "required": false
+    },
+    {
+      "id": "deep_aether:raw_clorite_wall",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "type": "apotheosis:gem",
+  "unique": true,
+  "min_purity": "normal",
+  "constraints": {
+    "dimensions": [
+      "ad_astra:moon",
+      "ad_astra:mars",
+      "ad_astra:venus",
+      "ad_astra:mercury",
+      "ad_astra:glacio",
+      "stellaris:moon",
+      "stellaris:mars",
+      "stellaris:venus",
+      "stellaris:mercury",
+      "stellaris:jupiter"
+    ]
+  },
+  "weights": {
+    "summit": {
+      "weight": 60,
+      "quality": 2.0
+    },
+    "pinnacle": {
+      "weight": 60,
+      "quality": 2.5
+    }
+  },
+  "bonuses": [
+    {
+      "type": "apotheosis:multi_attribute",
+      "desc": "bonus.apotheosis:multi_attr.desc.and",
+      "gem_class": {
+        "key": "weapons",
+        "types": [
+          "apotheosis:melee_weapon",
+          "apotheosis:bow",
+          "apotheosis:trident"
+        ]
+      },
+      "modifiers": [
+        {
+          "attribute": "apothic_attributes:prot_pierce",
+          "operation": "add_value",
+          "values": {
+            "normal": 1.5,
+            "flawless": 2.5,
+            "perfect": 4.0
+          }
+        },
+        {
+          "attribute": "apothic_attributes:current_hp_damage",
+          "operation": "add_value",
+          "values": {
+            "normal": 0.015,
+            "flawless": 0.025,
+            "perfect": 0.04
+          }
+        }
+      ]
+    },
+    {
+      "type": "apotheosis:multi_attribute",
+      "desc": "bonus.apotheosis:multi_attr.desc.and",
+      "gem_class": "apotheosis:boots",
+      "modifiers": [
+        {
+          "attribute": "minecraft:generic.gravity",
+          "operation": "add_multiplied_base",
+          "values": {
+            "normal": -0.1,
+            "flawless": -0.18,
+            "perfect": -0.25
+          }
+        },
+        {
+          "attribute": "minecraft:generic.fall_damage_multiplier",
+          "operation": "add_multiplied_base",
+          "values": {
+            "normal": -0.2,
+            "flawless": -0.35,
+            "perfect": -0.5
+          }
+        }
+      ]
+    },
+    {
+      "type": "apotheosis:attribute",
+      "gem_class": "apotheosis:chestplate",
+      "attribute": "apothic_attributes:dodge_chance",
+      "operation": "add_value",
+      "values": {
+        "normal": 0.04,
+        "flawless": 0.07,
+        "perfect": 0.11
+      }
+    }
+  ]
+}

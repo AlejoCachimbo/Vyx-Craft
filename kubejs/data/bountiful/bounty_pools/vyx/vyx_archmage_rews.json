@@ -1,0 +1,127 @@
+{
+  "content": {
+    "ars_exp_gem": {
+      "type": "item",
+      "content": "ars_nouveau:experience_gem",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 420,
+      "weightMult": 1.1
+    },
+    "ars_parchment": {
+      "type": "item",
+      "content": "ars_nouveau:blank_parchment",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 360,
+      "weightMult": 1.0,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "ars_nouveau:magebloom"
+        }
+      ]
+    },
+    "irons_uncommon_ink": {
+      "type": "item",
+      "content": "irons_spellbooks:uncommon_ink",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 950,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.9,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "irons_spellbooks:common_ink"
+        },
+        {
+          "type": "item",
+          "content": "irons_spellbooks:uncommon_ink"
+        }
+      ]
+    },
+    "irons_rare_ink": {
+      "type": "item",
+      "content": "irons_spellbooks:rare_ink",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 1800,
+      "rarity": "RARE",
+      "weightMult": 0.5,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "irons_spellbooks:uncommon_ink"
+        }
+      ]
+    },
+    "irons_blank_rune": {
+      "type": "item",
+      "content": "irons_spellbooks:blank_rune",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 1500,
+      "rarity": "RARE",
+      "weightMult": 0.6
+    },
+    "astral_parchment": {
+      "type": "item",
+      "content": "astralsorcery:parchment",
+      "amount": {
+        "min": 4,
+        "max": 10
+      },
+      "unitWorth": 480,
+      "weightMult": 0.9
+    },
+    "astral_marble": {
+      "type": "item",
+      "content": "astralsorcery:marble_raw",
+      "amount": {
+        "min": 12,
+        "max": 32
+      },
+      "unitWorth": 180,
+      "weightMult": 1.1
+    },
+    "thaum_crystal": {
+      "type": "item",
+      "content": "thaumaturge:essentia_crystal",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 750,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.8,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "thaumaturge:salis_mundus"
+        }
+      ]
+    },
+    "arcane_sheet": {
+      "type": "item",
+      "content": "create_wizardry:arcane_sheet",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 850,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.8
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "branch": "minecolonies:vyx_frontier",
+  "name": "Pressurized Conduits",
+  "subtitle": "Unlocks PneumaticCraft pressure tubes, IE copper wire coils, and deep-sea steel cable.",
+  "researchLevel": 4,
+  "icon": "pneumaticcraft:pressure_tube",
+  "costs": [
+    {
+      "item": "pneumaticcraft:pressure_tube",
+      "count": 16
+    },
+    {
+      "item": "immersiveengineering:wire_copper",
+      "count": 16
+    }
+  ],
+  "requirements": [
+    {
+      "type": "minecolonies:building",
+      "building": "minecolonies:mechanic",
+      "level": 4
+    }
+  ],
+  "effects": [
+    {
+      "id": "minecolonies:effects/vyx_pneumatics_unlock",
+      "level": 1
+    }
+  ],
+  "parentResearch": "minecolonies:vyx_frontier/vyx_kinetics"
+}

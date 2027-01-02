@@ -1,0 +1,30 @@
+{
+  "branch": "minecolonies:vyx_frontier",
+  "name": "Kinetic Assembly",
+  "subtitle": "Teaches the Mechanic standard Create shafts, gears, and drive belts.",
+  "researchLevel": 2,
+  "icon": "create:precision_mechanism",
+  "costs": [
+    {
+      "item": "create:cogwheel",
+      "count": 16
+    },
+    {
+      "item": "create:electron_tube",
+      "count": 8
+    }
+  ],
+  "requirements": [
+    {
+      "type": "minecolonies:building",
+      "building": "minecolonies:mechanic",
+      "level": 2
+    }
+  ],
+  "effects": [
+    {
+      "id": "minecolonies:effects/vyx_kinetics_unlock",
+      "level": 1
+    }
+  ]
+}

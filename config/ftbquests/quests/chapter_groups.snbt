@@ -1,19 +1,17 @@
 {
 	chapter_groups: [
-		{ id: "5BB6A61242A7C52C", title: "Campaign \\& Hunts" }
+		{ id: "5BB6A61242A7C52C", title: "Campaign \\& Boss Hunts" }
 		{ id: "2379D8933B29E154", title: "The Five Paths" }
-		{ id: "5B4E10FC88C842D4", title: "Apex • Pure Path Masters" }
-		{ id: "330499197C9E1389", title: "Apex • Magitech \\& Industry" }
-		{ id: "7F6E21F4ABA83194", title: "Apex • War, Steel \\& Ordnance" }
-		{ id: "2F5426CF732A5765", title: "Apex • Blood, Soul \\& Dark Arts" }
-		{ id: "4E98F8BC7E938368", title: "Apex • Beasts, Wilds \\& Primal" }
-		{ id: "1E372F7E38E48D43", title: "Apex • Arcana, Realms \\& Relics" }
-		{ id: "63F82C86E9599879", title: "Mods • Technology" }
-		{ id: "24A7FAE85B5CD178", title: "Mods • Vehicles \\& Create" }
-		{ id: "156BD10D14857930", title: "Mods • Magic" }
-		{ id: "22BDE764FFF8CC62", title: "Mods • Dark Arts" }
-		{ id: "145E2F7FE663A288", title: "Mods • Combat \\& Gear" }
-		{ id: "1A105E2CDCA4BF61", title: "Mods • Worlds \\& Life" }
-		{ id: "186030DF3A070411", title: "Mods • Endgame \\& Cosmos" }
+		{ id: "2B6D4814087BE130", title: "Apex • Cross-Path Atlases (80)" }
+		{ id: "24A7FAE85B5CD178", title: "Mods • Create \\& Vehicles" }
+		{ id: "63F82C86E9599879", title: "Mods • Technology \\& Automation" }
+		{ id: "156BD10D14857930", title: "Mods • Magic \\& Arcana" }
+		{ id: "22BDE764FFF8CC62", title: "Mods • Dark Arts \\& Nocturnal" }
+		{ id: "145E2F7FE663A288", title: "Mods • Combat, Gear \\& RPG" }
+		{ id: "186030DF3A070411", title: "Mods • Realms, Space \\& Endgame" }
+		{
+			id: "1A105E2CDCA4BF61"
+			title: "Mods • Colonies, Kitchen \\& World"
+		}
 	]
 }

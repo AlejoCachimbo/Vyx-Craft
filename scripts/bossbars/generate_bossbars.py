@@ -7,27 +7,58 @@ Run with:
   uv run --with pillow python3 scripts/bossbars/generate_bossbars.py
 """
 
+import argparse
 import io
 import json
+import os
 import random
+import shutil
 import zlib
 import sys
 import zipfile
 from pathlib import Path
-from PIL import Image, ImageDraw
+
+try:
+    from PIL import Image, ImageDraw
+except ModuleNotFoundError:
+    uv_bin = shutil.which("uv")
+    if uv_bin and not os.environ.get("VYX_BOSSBARS_REEXEC"):
+        os.environ["VYX_BOSSBARS_REEXEC"] = "1"
+        os.execv(uv_bin, [uv_bin, "run", "--with", "pillow", "python3", *sys.argv])
+    raise
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 REPO_ROOT = SCRIPT_DIR.parent.parent
 sys.path.insert(0, str(SCRIPT_DIR))
 
-from palettes import THEME_PALETTES, ASCENDANT_PALETTES
+from palettes import THEME_PALETTES, ASCENDANT_PALETTES, SURGE_PALETTES
 from sprites import FINIALS, EMBLEMS, PENDANTS
 
 TEX_OUT_DIR = REPO_ROOT / "kubejs" / "assets" / "vyx" / "textures" / "gui" / "bossbar"
 JSON_OUT_DIR = REPO_ROOT / "kubejs" / "assets" / "enhanced_boss_bars" / "enhanced_boss_bars" / "vyx"
-LANG_OUT_PATH = REPO_ROOT / "kubejs" / "assets" / "vyx" / "lang" / "en_us.json"
-SHEET_OUT_PATH = Path("/home/alejo/.cache/vyx-testserver/bossbars-sheet.png")
-MC_CLIENT_JAR = Path("/home/alejo/.cache/vyx-testserver/client/mc/versions/1.21.1/1.21.1.jar")
+LANG_OUT_PATH = REPO_ROOT / "kubejs" / "assets" / "vyx_bossbars" / "lang" / "en_us.json"
+
+
+def find_default_mc_jar() -> Path:
+    env_jar = os.environ.get("VYX_MC_JAR")
+    if env_jar and Path(env_jar).exists():
+        return Path(env_jar)
+    home = Path.home()
+    candidates = [
+        home / ".cache" / "vyx-testserver" / "client" / "mc" / "versions" / "1.21.1" / "1.21.1.jar",
+        home / ".local" / "share" / "PrismLauncher" / "libraries" / "com" / "mojang" / "minecraft" / "1.21.1" / "minecraft-1.21.1-client.jar",
+    ]
+    for p in candidates:
+        if p.exists():
+            return p
+    win_prism = Path("/mnt/c/Users")
+    if win_prism.exists():
+        for hit in win_prism.glob("*/AppData/Roaming/PrismLauncher/libraries/com/mojang/minecraft/1.21.1/minecraft-1.21.1-client.jar"):
+            return hit
+    return candidates[0]
+
+
+DEFAULT_SHEET_OUT = Path.home() / ".cache" / "vyx-testserver" / "bossbars-sheet.png"
 
 FRAME_W = 224
 FRAME_H = 29
@@ -72,6 +103,21 @@ ASCENDANTS = {
     "briar_king":           ("Oberyx, the Briar King",            "vine_thorn",    "fangs",   "vine",          "green",  "red"),
     "drowned_regent":       ("Thalassor, the Drowned Regent",     "tentacle_claw", "diamond", "crystalline",   "blue",   "green"),
     "convergence":          ("VYX, the Convergence",              "astral_ring",   "crest",   "runic",         "purple", "fire"),
+}
+
+# 11 World Surge & Blood Moon event bars: (display_name, finial, pendant, rail_style, bar_color)
+SURGES = {
+    "blood_moon":       ("Blood Moon",       "gothic_fang",   "fangs",   "runic",         "red"),
+    "colony_festival":  ("Colony Festival",  "wing_crest",    "crest",   "riveted",       "yellow"),
+    "infernal_tide":    ("Infernal Tide",    "horn_blade",    "fangs",   "cracked_magma", "fire"),
+    "fae_hunt":         ("Fae Hunt",         "vine_thorn",    "fangs",   "vine",          "green"),
+    "gale_front":       ("Gale Front",       "wing_crest",    "crest",   "runic",         "white"),
+    "rotfall":          ("Rotfall",          "vine_thorn",    "fangs",   "vine",          "green"),
+    "starfall":         ("Starfall",         "astral_ring",   "diamond", "crystalline",   "blue"),
+    "twilight_eclipse": ("Twilight Eclipse", "astral_ring",   "diamond", "runic",         "purple"),
+    "echo_storm":       ("Echo Storm",       "tentacle_claw", "diamond", "crystalline",   "blue"),
+    "void_rift":        ("Void Rift",        "crystal_spear", "diamond", "crystalline",   "purple"),
+    "solar_flare":      ("Solar Flare",      "wing_crest",    "crest",   "cracked_magma", "fire"),
 }
 
 # Mapping of every registry boss needing an EBB definition.
@@ -148,6 +194,62 @@ BOSS_DEFINITIONS = [
     ("ad_astra_mercury_boss",     "Super Mogler",                               "contains",    "ad_astra_more_structures", "magma",  "fire",   "Super Mogler"),
     ("ad_astra_venus_boss",       "Super Evoker",                               "contains",    "ad_astra_more_structures", "eldritch","purple","Super Evoker"),
     ("ad_astra_glacio_boss",      "Super Golem",                                "contains",    "ad_astra_more_structures", "ice",    "blue",   "Super Golem"),
+
+    # ---- Warden (non-native Vyx bar fix) ----
+    ("warden",                    "entity.minecraft.warden",                    "translation", "minecraft",              "sculk",     "blue",   "Warden"),
+
+    # ---- Missing native bosses: Twilight Forest (3 entries) ----
+    ("twilight_lich",             "entity.twilightforest.lich",                 "translation", "twilightforest",         "bone",      "yellow", "Twilight Lich"),
+    ("twilight_minoshroom",       "entity.twilightforest.minoshroom",           "translation", "twilightforest",         "thorn",     "red",    "Minoshroom"),
+    ("twilight_knight_phantom",   "entity.twilightforest.knight_phantom",       "translation", "twilightforest",         "holy_gold", "white",  "Knight Phantom"),
+
+    # ---- Missing native bosses: Mowzie / Iron's / Dark Doppelganger / Draconic (5 entries) ----
+    ("mowzie_sculptor",           "entity.mowziesmobs.sculptor",                "translation", "mowziesmobs",            "sand",      "yellow", "Tongbi, the Sculptor"),
+    ("irons_dead_king",           "entity.irons_spellbooks.dead_king",          "translation", "irons_spellbooks",       "bone",      "purple", "The Dead King"),
+    ("irons_fire_boss",           "entity.irons_spellbooks.fire_boss",          "translation", "irons_spellbooks",       "magma",     "fire",   "Echo of Tyros, First Flamebearer"),
+    ("dark_doppelganger",         "Dark Doppelganger",                          "contains",    "darkdoppelganger",       "void",      "purple", "Dark Doppelganger"),
+    ("draconic_guardian",         "entity.draconicevolution.draconic_guardian", "translation", "draconicevolution",      "cosmic",    "fire",   "Chaos Guardian"),
+
+    # ---- Missing native bosses: DivineRPG (23 entries) ----
+    ("divinerpg_ancient_entity",  "entity.divinerpg.ancient_entity",            "translation", "divinerpg",              "sand",      "yellow", "Ancient Entity"),
+    ("divinerpg_kitra",           "entity.divinerpg.kitra",                     "translation", "divinerpg",              "ice",       "blue",   "Kitra"),
+    ("divinerpg_the_watcher",     "entity.divinerpg.the_watcher",               "translation", "divinerpg",              "magma",     "red",    "The Watcher"),
+    ("divinerpg_king_of_scorchers","entity.divinerpg.king_of_scorchers",        "translation", "divinerpg",              "magma",     "fire",   "King of Scorchers"),
+    ("divinerpg_sunstorm",        "entity.divinerpg.sunstorm",                  "translation", "divinerpg",              "holy_gold", "yellow", "Sunstorm"),
+    ("divinerpg_termasect",       "entity.divinerpg.termasect",                 "translation", "divinerpg",              "sand",      "yellow", "Termasect"),
+    ("divinerpg_parasecta",       "entity.divinerpg.parasecta",                 "translation", "divinerpg",              "eldritch",  "purple", "Parasecta"),
+    ("divinerpg_dramix",          "entity.divinerpg.dramix",                    "translation", "divinerpg",              "eldritch",  "purple", "Dramix"),
+    ("divinerpg_ayeraco",         "entity.divinerpg.ayeraco",                   "translation", "divinerpg",              "cosmic",    "purple", "Ayeraco"),
+    ("divinerpg_eternal_archer",  "entity.divinerpg.eternal_archer",            "translation", "divinerpg",              "holy_gold", "yellow", "Eternal Archer"),
+    ("divinerpg_experienced_cori","entity.divinerpg.experienced_cori",          "translation", "divinerpg",              "cosmic",    "blue",   "Experienced Cori"),
+    ("divinerpg_reyvor",          "entity.divinerpg.reyvor",                    "translation", "divinerpg",              "thorn",     "green",  "Reyvor"),
+    ("divinerpg_densos",          "entity.divinerpg.densos",                    "translation", "divinerpg",              "holy_gold", "yellow", "Densos"),
+    ("divinerpg_soul_fiend",      "entity.divinerpg.soul_fiend",                "translation", "divinerpg",              "void",      "purple", "Soul Fiend"),
+    ("divinerpg_karot",           "entity.divinerpg.karot",                     "translation", "divinerpg",              "holy_gold", "white",  "Karot"),
+    ("divinerpg_vamacheron",      "entity.divinerpg.vamacheron",                "translation", "divinerpg",              "blood",     "red",    "Vamacheron"),
+    ("divinerpg_twilight_demon",  "entity.divinerpg.twilight_demon",            "translation", "divinerpg",              "void",      "purple", "Twilight Demon"),
+    ("divinerpg_hive_queen",      "entity.divinerpg.hive_queen",                "translation", "divinerpg",              "thorn",     "green",  "Hive Queen"),
+    ("divinerpg_quadro",          "entity.divinerpg.quadro",                    "translation", "divinerpg",              "eldritch",  "pink",   "Quadro"),
+    ("divinerpg_karos",           "entity.divinerpg.karos",                     "translation", "divinerpg",              "eldritch",  "purple", "Karos"),
+    ("divinerpg_raglok",          "entity.divinerpg.raglok",                    "translation", "divinerpg",              "eldritch",  "red",    "Raglok"),
+    ("divinerpg_wreck",           "entity.divinerpg.wreck",                     "translation", "divinerpg",              "void",      "purple", "Wreck"),
+    ("divinerpg_lady_luna",       "entity.divinerpg.lady_luna",                 "translation", "divinerpg",              "cosmic",    "pink",   "Lady Luna"),
+
+    # ---- Missing native bosses: Goety (14 entries) ----
+    ("goety_brood_mother",        "entity.goety.brood_mother",                  "translation", "goety",                  "thorn",     "green",  "Brood Mother"),
+    ("goety_crone",               "entity.goety.crone",                         "translation", "goety",                  "eldritch",  "purple", "Crone"),
+    ("goety_vizier",              "entity.goety.vizier",                        "translation", "goety",                  "blood",     "red",    "Vizier"),
+    ("goety_heresiarch",          "entity.goety.heresiarch",                    "translation", "goety",                  "eldritch",  "purple", "Heresiarch"),
+    ("goety_skull_lord",          "entity.goety.skull_lord",                    "translation", "goety",                  "bone",      "white",  "Skull Lord"),
+    ("goety_minister",            "entity.goety.minister",                      "translation", "goety",                  "blood",     "red",    "Minister"),
+    ("goety_hurricane",           "entity.goety.hurricane",                     "translation", "goety",                  "storm",     "blue",   "Hurricane"),
+    ("goety_wight",               "entity.goety.wight",                         "translation", "goety",                  "bone",      "blue",   "Wight"),
+    ("goety_redstone_golem",      "entity.goety.hostile_redstone_golem",        "translation", "goety",                  "machine",   "red",    "Redstone Golem"),
+    ("goety_redstone_monstrosity","entity.goety.hostile_redstone_monstrosity",  "translation", "goety",                  "machine",   "fire",   "Redstone Monstrosity"),
+    ("goety_apostle",             "entity.goety.apostle",                       "translation", "goety",                  "blood",     "fire",   "Apostle"),
+    ("goety_wither_necromancer",  "entity.goety.wither_necromancer",            "translation", "goety",                  "bone",      "purple", "Wither Necromancer"),
+    ("goety_ender_keeper",        "entity.goety.ender_keeper",                  "translation", "goety",                  "void",      "purple", "Ender Keeper"),
+    ("goety_endersent",           "entity.goety.endersent",                     "translation", "goety",                  "void",      "purple", "Endersent"),
 ]
 
 # Custom 182x5 health bar fill & dark desaturated background palettes.
@@ -580,7 +682,7 @@ def composite_preview(overlay_img, health_offset_y, color_name, fill_ratio=0.50)
     return canvas
 
 
-def build_contact_sheet(entries):
+def build_contact_sheet(entries, sheet_out_path: Path):
     """Render all named overlays at 3x on a half bright-sky / half dark-cave backdrop."""
     scale = 3
     cols = 2
@@ -627,9 +729,9 @@ def build_contact_sheet(entries):
         dy = cy + 14 + (ch - 14 - scaled.height) // 2
         sheet.alpha_composite(scaled, (dx, dy))
 
-    SHEET_OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
-    sheet.save(SHEET_OUT_PATH)
-    print(f"Saved contact sheet: {SHEET_OUT_PATH} ({sheet.size[0]}x{sheet.size[1]})")
+    sheet_out_path.parent.mkdir(parents=True, exist_ok=True)
+    sheet.save(sheet_out_path)
+    print(f"Saved contact sheet: {sheet_out_path} ({sheet.size[0]}x{sheet.size[1]})")
 
 
 def write_ebb_json(stem, data):
@@ -769,7 +871,13 @@ def validate_all():
 
 
 def main():
-    json_only = "--json-only" in sys.argv
+    parser = argparse.ArgumentParser(description="Generate Vyx-Craft boss bar overlays and Enhanced Boss Bars JSON definitions.")
+    parser.add_argument("--json-only", action="store_true", help="Only regenerate EBB JSON definitions without rewriting PNGs or lang files")
+    parser.add_argument("--mc-jar", type=Path, default=find_default_mc_jar(), help="Path to Minecraft 1.21.1 client JAR containing ascii.png")
+    parser.add_argument("--sheet-out", type=Path, default=DEFAULT_SHEET_OUT, help="Path for the 3x preview contact sheet")
+    args = parser.parse_args()
+
+    json_only = args.json_only
     JSON_OUT_DIR.mkdir(parents=True, exist_ok=True)
     if not json_only:
         TEX_OUT_DIR.mkdir(parents=True, exist_ok=True)
@@ -781,7 +889,7 @@ def main():
         for old in TEX_OUT_DIR.glob("*.png"):
             old.unlink()
 
-    font = MinecraftBitmapFont(MC_CLIENT_JAR)
+    font = MinecraftBitmapFont(args.mc_jar)
 
     # 0. Generate custom even-brightness 182x5 health bar fill & dark desaturated bg textures
     if not json_only:
@@ -809,10 +917,8 @@ def main():
         write_ebb_json(stem, make_boss_json(key, key_type, mod_id, tex_name, bar_color, ow, oh, hy))
         sheet_entries.append((f"{display_name} ({theme_name}, {ow}x{oh})", named_img, hy, bar_color, 0.55))
 
-    # 2. Generate 15 Ascendant boss overlays (P1 + P2), EBB JSONs, & lang file
-    lang_data = {}
+    # 2. Generate 15 Ascendant boss overlays (P1 + P2) & EBB JSONs
     for asc_id, (title, finial, pendant, rail_style, p1_col, p2_col) in ASCENDANTS.items():
-        lang_data[f"bossbar.vyx.{asc_id}"] = title
         pal1, pal2 = ASCENDANT_PALETTES[asc_id]
 
         base1 = render_base_frame(finial, f"asc_{asc_id}", pendant, rail_style, pal1, phase2=False)
@@ -849,23 +955,34 @@ def main():
         sheet_entries.append((f"Asc P1: {title} ({ow1}x{oh1})", img1, hy1, p1_col, 0.72))
         sheet_entries.append((f"Asc P2: {title} ({ow2}x{oh2})", img2, hy1, p2_col, 0.35))
 
+    # 3. Generate 11 World Surge & Blood Moon event overlays, EBB JSONs, & new lang keys
+    lang_data = {}
+    for surge_id, (title, finial, pendant, rail_style, bar_col) in SURGES.items():
+        lang_data[f"bossbar.vyx.surge.{surge_id}"] = f"{title} — %s"
+        pal = SURGE_PALETTES[surge_id]
+        base = render_base_frame(finial, f"surge_{surge_id}", pendant, rail_style, pal, phase2=False)
+        text_color = tint_near_white(pal["H"], blend=0.25)
+        named_img, ow, oh, hy = compose_named_overlay(base, font, title, text_color)
+        tex_name = f"surge_{surge_id}"
+        if not json_only:
+            named_img.save(TEX_OUT_DIR / f"{tex_name}.png")
+        write_ebb_json(f"surge_{surge_id}", make_boss_json(title, "contains", "kubejs", tex_name, bar_col, ow, oh, hy))
+        sheet_entries.append((f"Surge: {title} ({ow}x{oh})", named_img, hy, bar_col, 0.68))
+
     if json_only:
-        print(f"JSON-ONLY COMPLETE: wrote {len(BOSS_DEFINITIONS) + len(ASCENDANTS)} EBB JSON files to {JSON_OUT_DIR}")
+        print(f"JSON-ONLY COMPLETE: wrote {len(BOSS_DEFINITIONS) + len(ASCENDANTS) + len(SURGES)} EBB JSON files to {JSON_OUT_DIR}")
         return
 
-    # 3. Write lang file (ONLY bossbar.vyx.* keys)
-    # The same file holds other pack names (Silent Gear materials), so keep every key that is not ours.
-    if LANG_OUT_PATH.exists():
-        kept = json.loads(LANG_OUT_PATH.read_text(encoding="utf-8"))
-        lang_data = {k: v for k, v in kept.items() if not k.startswith("bossbar.vyx.")} | lang_data
+    # 4. Write new bossbar.vyx.surge.* lang keys to kubejs/assets/vyx_bossbars/lang/en_us.json
+    # (keeps kubejs/assets/vyx/lang/en_us.json untouched to avoid cross-worker conflicts)
     with open(LANG_OUT_PATH, "w", encoding="utf-8") as f:
-        json.dump(lang_data, f, indent=2)
+        json.dump(lang_data, f, indent=2, ensure_ascii=False)
         f.write("\n")
 
-    # 4. Build 3x split-background contact sheet
-    build_contact_sheet(sheet_entries)
+    # 5. Build 3x split-background contact sheet
+    build_contact_sheet(sheet_entries, args.sheet_out)
 
-    # 5. Validate everything
+    # 6. Validate everything
     validate_all()
 
 

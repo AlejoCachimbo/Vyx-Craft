@@ -1,0 +1,31 @@
+{
+  "branch": "minecolonies:vyx_frontier",
+  "name": "Runic Inks & Warp Dust",
+  "subtitle": "Unlocks uncommon arcane inks, waystone warp dust, and magic scrolls.",
+  "researchLevel": 4,
+  "icon": "irons_spellbooks:uncommon_ink",
+  "costs": [
+    {
+      "item": "irons_spellbooks:uncommon_ink",
+      "count": 16
+    },
+    {
+      "item": "ars_nouveau:magebloom_fiber",
+      "count": 8
+    }
+  ],
+  "requirements": [
+    {
+      "type": "minecolonies:building",
+      "building": "minecolonies:enchanter",
+      "level": 4
+    }
+  ],
+  "effects": [
+    {
+      "id": "minecolonies:effects/vyx_runic_inks_unlock",
+      "level": 1
+    }
+  ],
+  "parentResearch": "minecolonies:vyx_frontier/vyx_source_scribes"
+}

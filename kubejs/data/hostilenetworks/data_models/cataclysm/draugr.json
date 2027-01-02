@@ -1,0 +1,40 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "cataclysm"
+    }
+  ],
+  "entity": "cataclysm:draugr",
+  "variants": [
+    "cataclysm:elite_draugr",
+    "cataclysm:koboleton"
+  ],
+  "name_color": "#3D5A80",
+  "display": {
+    "scale": 0.85
+  },
+  "sim_cost": 1280,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:nether_prediction",
+    "count": 1
+  },
+  "trivia": "vyx.hnn.trivia.cataclysm_draugr",
+  "fabricator_drops": [
+    {
+      "id": "cataclysm:black_steel_nugget",
+      "count": 12
+    },
+    {
+      "id": "cataclysm:koboleton_bone",
+      "count": 12
+    },
+    {
+      "id": "cataclysm:dying_ember",
+      "count": 6
+    }
+  ]
+}

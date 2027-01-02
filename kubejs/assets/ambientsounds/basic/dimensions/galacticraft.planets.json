@@ -1,0 +1,27 @@
+{
+  "name": "galacticraft.planets",
+  "dimension-names": [
+    "mars",
+    "venus"
+  ],
+  "bad-dimension-names": [
+    "*orbit*"
+  ],
+  "rain": false,
+  "storm": false,
+  "biome-selector": {
+    "always": false
+  },
+  "regions": [
+    {
+      "name": "wind",
+      "volume": 0.35,
+      "bad-regions": [
+        "cave.ambience"
+      ],
+      "sound-collections": [
+        "wind"
+      ]
+    }
+  ]
+}

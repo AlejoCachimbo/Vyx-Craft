@@ -1,12 +1,12 @@
 {
 	id: "106FF904BF0B2A04"
 	filename: "guide_realms_t2"
-	group: "1A105E2CDCA4BF61"
+	group: "186030DF3A070411"
 	icon: { id: "vyx:twilight_key" }
 	autofocus_id: "331F45DF540B1E45"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 101
+	order_index: 58
 	quest_links: [
 		{
 			id: "6B919343D3B35F6F"
@@ -27,8 +27,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "2F06A93416F71902"
-			linked_quest: "1B18E1F90C09A6FA"
+			id: "77EC4F9D9FCC5475"
+			linked_quest: "216E966ABDF3BD70"
 			x: 2.5d
 			y: 8.0d
 			shape: "hexagon"
@@ -36,8 +36,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "43442518D77BDF46"
-			linked_quest: "1CA83857E906D89F"
+			id: "75FD719027F72146"
+			linked_quest: "2805A735E6FC0A95"
 			x: 5.0d
 			y: 8.0d
 			shape: "hexagon"
@@ -54,9 +54,18 @@
 			hide_dependency_lines: true
 		}
 		{
+			id: "3B7430AFBDC4F8B4"
+			linked_quest: "17AD05DE07FDCF7E"
+			x: 10.0d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
 			id: "128C870DE5F83A20"
 			linked_quest: "1994D2162821315A"
-			x: 10.0d
+			x: 12.5d
 			y: 8.0d
 			shape: "hexagon"
 			size: 1.3d

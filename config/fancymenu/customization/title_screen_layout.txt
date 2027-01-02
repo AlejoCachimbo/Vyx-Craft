@@ -15,8 +15,8 @@ menu_background {
   image_path = [source:local]/config/fancymenu/assets/vyx_bg.png
   slide = false
   repeat_texture = false
-  parallax = false
-  parallax_intensity = 0.02
+  parallax = true
+  parallax_intensity = 0.015
   invert_parallax = false
   background_type = image
 }
@@ -72,7 +72,7 @@ element {
 # --- Version & Mod Count Subtitle ---
 element {
   interactable = false
-  source = v0.1.27 · NeoForge 1.21.1 · 429 Mods
+  source = v0.1.28 · NeoForge {"placeholder":"mcversion"} · {"placeholder":"loadedmods"} Mods
   source_mode = direct
   shadow = true
   scale = 0.78
@@ -139,9 +139,9 @@ element {
   sticky_anchor = false
   anchor_point = mid-right
   x = -210
-  y = -82
+  y = -88
   width = 190
-  height = 166
+  height = 178
   stretch_x = false
   stretch_y = false
   stay_on_screen = true
@@ -169,7 +169,7 @@ element {
   sticky_anchor = false
   anchor_point = mid-right
   x = -210
-  y = -82
+  y = -88
   width = 190
   height = 2
   stretch_x = false
@@ -182,7 +182,7 @@ element {
 # --- Right Info Card: Pack Overview Copy ---
 element {
   interactable = false
-  source = **One questbook**%n%5 main paths, 30 specializations,%n%50 apexes.%n%42 hunt contracts, one page per big mod.%n%%n%**How to win**%n%Clear the Hunt Board contracts%n%and defeat the Chaos Guardian.%n%%n%**Playing with friends**%n%Share progress with FTB Teams.%n%Each player claims their own rewards.%n%%n%**Java 21 · 6–10 GB RAM (G1GC)**%n%Vyx Shaders (**Ctrl+O**) · DH **128** chunks.
+  source = **One questbook, every route**%n%5 main paths · 30 specs · 110 apexes%n%5 Paragons · 42 hunt contracts.%n%%n%**Endgame Trials**%n%15 Ascendants -> VYX, the Convergence%n%plus the Chaos Guardian.%n%%n%**Living Realms & Co-op**%n%Surges, Blood Moons & FTB Teams.%n%Each player claims their own rewards.%n%%n%**Java 21 · 6–10 GB RAM (G1GC)**%n%Vyx Shaders (**Ctrl+O**) · DH **128** chunks%n%RAM: **{"placeholder":"usedram"}** / **{"placeholder":"maxram"} MB**
   source_mode = direct
   shadow = true
   scale = 0.78
@@ -220,9 +220,118 @@ element {
   sticky_anchor = false
   anchor_point = mid-right
   x = -200
-  y = -72
+  y = -78
   width = 170
-  height = 150
+  height = 162
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  is_hidden = false
+  automated_button_clicks = 0
+}
+
+# --- Conditional Low-RAM Guard Banner (< 5800 MB allocated) ---
+element {
+  shape = rectangle
+  color = #2B1A08DD
+  element_type = shape
+  instance_identifier = vyx_ram_warn_bg
+  [loading_requirement:fancymenu_visibility_requirement_is_number][requirement_mode:if][req_id:low_ram_bg] = ["mode":"smaller-than","number":"{"placeholder":"maxram"}","compare_with":"5800"]$
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  fade_out_speed = 1.0
+  base_opacity = 1.0
+  auto_sizing = false
+  auto_sizing_base_screen_width = 0
+  auto_sizing_base_screen_height = 0
+  sticky_anchor = false
+  anchor_point = top-centered
+  x = -160
+  y = 8
+  width = 320
+  height = 22
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  is_hidden = false
+  automated_button_clicks = 0
+}
+
+element {
+  shape = rectangle
+  color = #F59E0BFF
+  element_type = shape
+  instance_identifier = vyx_ram_warn_accent
+  [loading_requirement:fancymenu_visibility_requirement_is_number][requirement_mode:if][req_id:low_ram_accent] = ["mode":"smaller-than","number":"{"placeholder":"maxram"}","compare_with":"5800"]$
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  fade_out_speed = 1.0
+  base_opacity = 1.0
+  auto_sizing = false
+  auto_sizing_base_screen_width = 0
+  auto_sizing_base_screen_height = 0
+  sticky_anchor = false
+  anchor_point = top-centered
+  x = -160
+  y = 8
+  width = 320
+  height = 2
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  is_hidden = false
+  automated_button_clicks = 0
+}
+
+element {
+  interactable = false
+  source = **Low RAM ({"placeholder":"maxram"} MB)** — Allocate **6–10 GB** in Prism for {"placeholder":"loadedmods"} mods & Distant Horizons
+  source_mode = direct
+  shadow = true
+  scale = 0.72
+  base_color = #FDE68AFF
+  text_border = 2
+  line_spacing = 2
+  enable_scrolling = false
+  auto_line_wrapping = true
+  remove_html_breaks = true
+  code_block_single_color = #737373FF
+  code_block_multi_color = #565656FF
+  headline_line_color = #A9A9A9FF
+  separation_line_color = #A9A9A9FF
+  hyperlink_color = #22D3EEFF
+  quote_color = #C8B6FFFF
+  quote_indent = 8.0
+  quote_italic = false
+  bullet_list_dot_color = #F59E0BFF
+  bullet_list_indent = 8.0
+  bullet_list_spacing = 3.0
+  parse_markdown = true
+  element_type = text_v2
+  instance_identifier = vyx_ram_warn_txt
+  [loading_requirement:fancymenu_visibility_requirement_is_number][requirement_mode:if][req_id:low_ram_txt] = ["mode":"smaller-than","number":"{"placeholder":"maxram"}","compare_with":"5800"]$
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  fade_out_speed = 1.0
+  base_opacity = 1.0
+  auto_sizing = false
+  auto_sizing_base_screen_width = 0
+  auto_sizing_base_screen_height = 0
+  sticky_anchor = false
+  anchor_point = top-centered
+  x = -154
+  y = 14
+  width = 308
+  height = 14
   stretch_x = false
   stretch_y = false
   stay_on_screen = true

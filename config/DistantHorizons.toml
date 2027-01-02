@@ -274,7 +274,7 @@ _version = 6
 					# 
 					# 0.0: No fog. 
 					# 1.0: Fully opaque fog.
-					heightFogMax = "1.0"
+					heightFogMax = "0.25"
 					#
 					# How should the height fog thickness should be calculated? 
 					# 
@@ -414,7 +414,7 @@ _version = 6
 				#
 				# At what Y value should cave culling start? 
 				# Lower this value if you get walls for areas with 0 light.
-				caveCullingHeight = 60
+				caveCullingHeight = 40
 				#
 				# If false all beacons near the camera won't be drawn to prevent vanilla overdraw. 
 				# If true all beacons will be rendered. 
@@ -503,7 +503,7 @@ _version = 6
 				# Note:
 				# Some DH settings will be disabled and/or changed to improve 
 				# visuals when DH rendering is disabled.
-				ignoredDimensionCsv = "thaumaturge:outer_lands,ae2:spatial_storage,irons_spellbooks:pocket_dimension,stellaris:earth_orbit,stellaris:mars_orbit,stellaris:mercury_orbit,stellaris:venus_orbit"
+				ignoredDimensionCsv = "thaumaturge:outer_lands,ae2:spatial_storage,irons_spellbooks:pocket_dimension,ars_nouveau:jar,neovitae:dungeon,divinerpg:arcana,divinerpg:vethea,create_abyss:abyss,stellaris:earth_orbit,stellaris:mars_orbit,stellaris:mercury_orbit,stellaris:venus_orbit,ad_astra:earth_orbit,ad_astra:moon_orbit,ad_astra:mars_orbit,ad_astra:mercury_orbit,ad_astra:venus_orbit,ad_astra:glacio_orbit"
 				#
 				# Requires a restart to change. 
 				#  

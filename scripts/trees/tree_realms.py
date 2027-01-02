@@ -16,7 +16,7 @@ TREES = [
     {
         "slug": "realms_t2",
         "title": "Tier 2 Realms • Twilight Forest & Aether",
-        "group": "realms",
+        "group": "endgame",
         "icon": "vyx:twilight_key",
         "quests": [
             # --- MAIN SPINE (y = 0.0): TWILIGHT FOREST PROGRESSION ---
@@ -727,7 +727,7 @@ TREES = [
     {
         "slug": "realms_t3",
         "title": "Tier 3 Realms • Undergarden & Eternal Starlight",
-        "group": "realms",
+        "group": "endgame",
         "icon": "undergarden:catalyst",
         "quests": [
             # --- MAIN SPINE (y = 0.0): UNDERGARDEN PROGRESSION ---
@@ -1399,7 +1399,7 @@ TREES = [
     {
         "slug": "realms_t4",
         "title": "Tier 4 Realms • Nether, Otherside, End & Cataclysm",
-        "group": "realms",
+        "group": "endgame",
         "icon": "deeperdarker:heart_of_the_deep",
         "quests": [
             # --- MAIN SPINE (y = 0.0): NETHER -> OTHERSIDE -> THE END ---

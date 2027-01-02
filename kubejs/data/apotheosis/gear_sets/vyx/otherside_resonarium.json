@@ -1,0 +1,66 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "deeperdarker"
+    }
+  ],
+  "type": "placebo:gear_set",
+  "helmets": [
+    {
+      "stack": {
+        "count": 1,
+        "id": "deeperdarker:resonarium_helmet"
+      },
+      "weight": 10
+    }
+  ],
+  "chestplates": [
+    {
+      "stack": {
+        "count": 1,
+        "id": "deeperdarker:resonarium_chestplate"
+      },
+      "weight": 10
+    }
+  ],
+  "leggings": [
+    {
+      "stack": {
+        "count": 1,
+        "id": "deeperdarker:resonarium_leggings"
+      },
+      "weight": 10
+    }
+  ],
+  "boots": [
+    {
+      "stack": {
+        "count": 1,
+        "id": "deeperdarker:resonarium_boots"
+      },
+      "weight": 10
+    }
+  ],
+  "mainhands": [
+    {
+      "stack": {
+        "count": 1,
+        "id": "deeperdarker:resonarium_sword"
+      },
+      "weight": 10
+    },
+    {
+      "stack": {
+        "count": 1,
+        "id": "deeperdarker:warden_sword"
+      },
+      "weight": 4
+    }
+  ],
+  "quality": 2.5,
+  "tags": [
+    "vyx_otherside_melee"
+  ],
+  "weight": 55
+}

@@ -1,0 +1,30 @@
+{
+  "branch": "minecolonies:vyx_frontier",
+  "name": "Industrial Alloys",
+  "subtitle": "Equips the Colony Blacksmith to forge Create, IE, and Silent Gear stocks.",
+  "researchLevel": 2,
+  "icon": "create:andesite_alloy",
+  "costs": [
+    {
+      "item": "create:andesite_alloy",
+      "count": 32
+    },
+    {
+      "item": "minecraft:copper_ingot",
+      "count": 16
+    }
+  ],
+  "requirements": [
+    {
+      "type": "minecolonies:building",
+      "building": "minecolonies:blacksmith",
+      "level": 2
+    }
+  ],
+  "effects": [
+    {
+      "id": "minecolonies:effects/vyx_alloys_unlock",
+      "level": 1
+    }
+  ]
+}

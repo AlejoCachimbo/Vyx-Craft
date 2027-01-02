@@ -1,0 +1,85 @@
+{
+  "type": "apotheosis:gem",
+  "unique": true,
+  "min_purity": "flawed",
+  "constraints": {
+    "dimensions": [
+      "minecraft:overworld",
+      "undergarden:undergarden"
+    ]
+  },
+  "weights": {
+    "frontier": {
+      "weight": 45,
+      "quality": 1.2
+    },
+    "ascent": {
+      "weight": 45,
+      "quality": 1.5
+    },
+    "summit": {
+      "weight": 50,
+      "quality": 2.0
+    },
+    "pinnacle": {
+      "weight": 50,
+      "quality": 2.0
+    }
+  },
+  "bonuses": [
+    {
+      "type": "apotheosis:attribute",
+      "gem_class": {
+        "key": "light_weapon",
+        "types": [
+          "apotheosis:melee_weapon",
+          "apotheosis:trident"
+        ]
+      },
+      "attribute": "apothic_attributes:cold_damage",
+      "operation": "add_value",
+      "values": {
+        "flawed": 1.5,
+        "normal": 3.0,
+        "flawless": 5.0,
+        "perfect": 7.5
+      }
+    },
+    {
+      "type": "apotheosis:attribute",
+      "gem_class": "apotheosis:helmet",
+      "attribute": "minecraft:generic.oxygen_bonus",
+      "operation": "add_value",
+      "values": {
+        "flawed": 1.5,
+        "normal": 3.0,
+        "flawless": 5.0,
+        "perfect": 8.0
+      }
+    },
+    {
+      "type": "apotheosis:attribute",
+      "gem_class": "apotheosis:boots",
+      "attribute": "neoforge:swim_speed",
+      "operation": "add_multiplied_base",
+      "values": {
+        "flawed": 0.15,
+        "normal": 0.28,
+        "flawless": 0.45,
+        "perfect": 0.65
+      }
+    },
+    {
+      "type": "apotheosis:attribute",
+      "gem_class": "apotheosis:breaker",
+      "attribute": "minecraft:player.submerged_mining_speed",
+      "operation": "add_value",
+      "values": {
+        "flawed": 0.2,
+        "normal": 0.4,
+        "flawless": 0.65,
+        "perfect": 1.0
+      }
+    }
+  ]
+}

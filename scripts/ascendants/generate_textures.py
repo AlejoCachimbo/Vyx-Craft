@@ -1,17 +1,24 @@
 #!/usr/bin/env python3
 """
-Vyx-Craft Ascendant Bosses 16x16 Pixel Art Texture Generator.
-Generates crisp, unblurred 16x16 PNGs for all 15 Sigils, 15 Remembrances,
+Vyx-Craft Ascendant Bosses 16x16 Pixel Art + LabPBR 1.3 Texture Generator.
+Generates crisp, unblurred 16x16 PNGs + LabPBR 1.3 _n.png (normal/AO/height) and
+_s.png (roughness/metal/SSS/emissive) maps for all 15 Sigils, 15 Remembrances,
 and 2 Convergence Synthesis Seals, plus a labeled contact sheet for inspection.
 """
+import math
 import os
+from pathlib import Path
 from PIL import Image, ImageDraw
 
-OUT_DIR = "/home/alejo/Vyx-Craft/kubejs/assets/vyx/textures/item"
-SHEET_PATH = "/home/alejo/.cache/vyx-testserver/ascendants-sheet.png"
+ROOT = Path(__file__).resolve().parents[2]
+OUT_DIR = str(ROOT / "kubejs/assets/vyx/textures/item")
+SHEET_PATH = str(Path.home() / ".cache/vyx-testserver/ascendants-sheet.png")
 
 os.makedirs(OUT_DIR, exist_ok=True)
 os.makedirs(os.path.dirname(SHEET_PATH), exist_ok=True)
+
+# Tier border metallic F0 codes (LabPBR 1.3): 230=steel, 231=gold, 237=silver/platinum, 234=copper/solar
+TIER_METAL_F0 = {2: 230, 3: 231, 4: 237, 5: 234, 6: 231}
 
 # Tier border palettes: (dark_outline, mid_metal, highlight)
 TIER_FRAMES = {
@@ -499,10 +506,60 @@ REMEMBRANCE_ART = {
     ],
 }
 
+def _clamp(v):
+    return max(0, min(255, int(round(v))))
+
+
+def _emit_labpbr(height_grid, mask_grid, spec_grid, strength=2.6):
+    n_img = Image.new("RGBA", (16, 16), (128, 128, 255, 255))
+    s_img = Image.new("RGBA", (16, 16), (0, 0, 0, 255))
+    npx = n_img.load()
+    spx = s_img.load()
+
+    def sample(x, y, fb):
+        if 0 <= x < 16 and 0 <= y < 16 and mask_grid[y][x]:
+            return height_grid[y][x]
+        return fb
+
+    for y in range(16):
+        for x in range(16):
+            if not mask_grid[y][x]:
+                npx[x, y] = (128, 128, 255, 255)
+                spx[x, y] = (0, 0, 0, 255)
+                continue
+            spx[x, y] = spec_grid[y][x]
+            hc = height_grid[y][x]
+            eb = hc * 0.42
+            gx = (sample(x+1, y-1, eb) + 2*sample(x+1, y, eb) + sample(x+1, y+1, eb)) - (sample(x-1, y-1, eb) + 2*sample(x-1, y, eb) + sample(x-1, y+1, eb))
+            gy = (sample(x-1, y+1, eb) + 2*sample(x, y+1, eb) + sample(x+1, y+1, eb)) - (sample(x-1, y-1, eb) + 2*sample(x, y-1, eb) + sample(x+1, y-1, eb))
+            nx, ny, nz = -gx * strength * 0.25, -gy * strength * 0.25, 1.0
+            inv = 1.0 / math.sqrt(nx * nx + ny * ny + nz * nz)
+            nx *= inv
+            ny *= inv
+            n_sum, n_cnt = 0.0, 0
+            for dx, dy in ((-1, 0), (1, 0), (0, -1), (0, 1)):
+                if 0 <= x+dx < 16 and 0 <= y+dy < 16 and mask_grid[y+dy][x+dx]:
+                    n_sum += height_grid[y+dy][x+dx]
+                    n_cnt += 1
+            diff = max(0.0, (n_sum / n_cnt - hc)) if n_cnt else 0.0
+            ao = _clamp(255.0 - diff * 210.0)
+            npx[x, y] = (
+                _clamp((nx * 0.5 + 0.5) * 255.0),
+                _clamp((ny * 0.5 + 0.5) * 255.0),
+                ao,
+                max(1, _clamp(hc * 254.0 + 1.0)),
+            )
+    return n_img, s_img
+
+
 def make_sigil(boss_id, tier, bg_dark, primary, accent, glow):
     img = Image.new("RGBA", (16, 16), (0, 0, 0, 0))
     px = img.load()
     d_out, m_met, h_met = TIER_FRAMES[tier]
+    f0 = TIER_METAL_F0.get(tier, 231)
+    mask = [[False] * 16 for _ in range(16)]
+    height = [[0.0] * 16 for _ in range(16)]
+    spec = [[(0, 0, 0, 255)] * 16 for _ in range(16)]
 
     # Octagonal / diamond-cut ornate seal frame (16x16)
     for y in range(16):
@@ -513,40 +570,73 @@ def make_sigil(boss_id, tier, bg_dark, primary, accent, glow):
             cheb = max(dx, dy)
             if cheb > 7.5 or dist > 11.5:
                 continue
-            # Outer dark outline
+            mask[y][x] = True
             if cheb >= 6.5 or dist >= 10.5:
                 px[x, y] = d_out
-            # Metallic rim
+                height[y][x] = 0.58
+                spec[y][x] = (100, f0, 0, 255)
             elif cheb >= 5.5 or dist >= 9.5:
-                # Top-left highlight, bottom-right mid-metal
-                px[x, y] = h_met if (x + y < 14) else m_met
+                is_hi = (x + y < 14)
+                px[x, y] = h_met if is_hi else m_met
+                height[y][x] = 0.94 if is_hi else 0.86
+                spec[y][x] = (232 if is_hi else 205, f0, 0, 140 if (tier == 6 and is_hi) else 255)
             else:
                 px[x, y] = bg_dark
+                height[y][x] = 0.34
+                spec[y][x] = (75, 14, 0, 255)
 
-    # Corner tier gems on the bezel corners so inner 10x10 glyph has clean breathing room
+    # Corner tier gems on the bezel corners
     for cx, cy in [(2, 2), (13, 2), (2, 13), (13, 13)]:
         px[cx, cy] = glow if tier >= 5 else accent
+        mask[cy][cx] = True
+        height[cy][cx] = 0.98
+        spec[cy][cx] = (242, 40, 95, 200 if tier >= 5 else 155)
 
     # Draw 10x10 inner glyph at offset (3, 3)
     glyph = SIGIL_GLYPHS[boss_id]
     cmap = {'P': primary, 'A': accent, 'G': glow}
+    smap = {
+        'P': (175, 28, 70, 255),
+        'A': (225, 38, 88, 135),
+        'G': (245, 40, 98, 210 if tier >= 5 else 185),
+    }
+    hmap = {'P': 0.70, 'A': 0.80, 'G': 0.92}
     for gy, row in enumerate(glyph):
         for gx, ch in enumerate(row):
             if ch in cmap:
-                px[gx + 3, gy + 3] = cmap[ch]
+                x, y = gx + 3, gy + 3
+                px[x, y] = cmap[ch]
+                mask[y][x] = True
+                height[y][x] = hmap[ch]
+                spec[y][x] = smap[ch]
 
-    return img
+    n_img, s_img = _emit_labpbr(height, mask, spec)
+    return img, n_img, s_img
 
-def make_remembrance(boss_id, bg_dark, primary, accent, glow):
+def make_remembrance(boss_id, tier, bg_dark, primary, accent, glow):
     img = Image.new("RGBA", (16, 16), (0, 0, 0, 0))
     px = img.load()
     art = REMEMBRANCE_ART[boss_id]
+    mask = [[False] * 16 for _ in range(16)]
+    height = [[0.0] * 16 for _ in range(16)]
+    spec = [[(0, 0, 0, 255)] * 16 for _ in range(16)]
     cmap = {'D': bg_dark, 'P': primary, 'A': accent, 'G': glow}
+    smap = {
+        'D': (90, 230, 0, 255),
+        'P': (185, 32, 78, 255),
+        'A': (228, 40, 92, 145),
+        'G': (246, 40, 100, 218 if tier >= 5 else 192),
+    }
+    hmap = {'D': 0.50, 'P': 0.72, 'A': 0.84, 'G': 0.96}
     for y, row in enumerate(art):
         for x, ch in enumerate(row):
             if ch in cmap:
                 px[x, y] = cmap[ch]
-    return img
+                mask[y][x] = True
+                height[y][x] = hmap[ch]
+                spec[y][x] = smap[ch]
+    n_img, s_img = _emit_labpbr(height, mask, spec)
+    return img, n_img, s_img
 
 def make_synthesis_seal(is_cosmos):
     img = Image.new("RGBA", (16, 16), (0, 0, 0, 0))
@@ -575,30 +665,51 @@ def make_synthesis_seal(is_cosmos):
         ".....DDDDDD.....",
         "................",
     ]
+    mask = [[False] * 16 for _ in range(16)]
+    height = [[0.0] * 16 for _ in range(16)]
+    spec = [[(0, 0, 0, 255)] * 16 for _ in range(16)]
     cmap = {'D': d, 'P': p, 'A': a, 'G': g}
+    smap = {
+        'D': (95, 231, 0, 255),
+        'P': (205, 36, 86, 130),
+        'A': (236, 231, 0, 155),
+        'G': (248, 40, 102, 220),
+    }
+    hmap = {'D': 0.54, 'P': 0.74, 'A': 0.90, 'G': 0.98}
     for y, row in enumerate(art):
         for x, ch in enumerate(row):
             if ch in cmap:
                 px[x, y] = cmap[ch]
-    return img
+                mask[y][x] = True
+                height[y][x] = hmap[ch]
+                spec[y][x] = smap[ch]
+    n_img, s_img = _emit_labpbr(height, mask, spec)
+    return img, n_img, s_img
 
 def main():
     saved = []
     for boss_id, tier, bg_dark, primary, accent, glow in BOSSES:
-        sig = make_sigil(boss_id, tier, bg_dark, primary, accent, glow)
-        sig_path = os.path.join(OUT_DIR, f"sigil_{boss_id}.png")
-        sig.save(sig_path)
+        sig, sig_n, sig_s = make_sigil(boss_id, tier, bg_dark, primary, accent, glow)
+        sig.save(os.path.join(OUT_DIR, f"sigil_{boss_id}.png"))
+        sig_n.save(os.path.join(OUT_DIR, f"sigil_{boss_id}_n.png"))
+        sig_s.save(os.path.join(OUT_DIR, f"sigil_{boss_id}_s.png"))
 
-        rem = make_remembrance(boss_id, bg_dark, primary, accent, glow)
-        rem_path = os.path.join(OUT_DIR, f"remembrance_{boss_id}.png")
-        rem.save(rem_path)
+        rem, rem_n, rem_s = make_remembrance(boss_id, tier, bg_dark, primary, accent, glow)
+        rem.save(os.path.join(OUT_DIR, f"remembrance_{boss_id}.png"))
+        rem_n.save(os.path.join(OUT_DIR, f"remembrance_{boss_id}_n.png"))
+        rem_s.save(os.path.join(OUT_DIR, f"remembrance_{boss_id}_s.png"))
 
         saved.append((boss_id, tier, sig, rem))
 
-    seal_realms = make_synthesis_seal(False)
+    seal_realms, sr_n, sr_s = make_synthesis_seal(False)
     seal_realms.save(os.path.join(OUT_DIR, "seal_of_realms.png"))
-    seal_cosmos = make_synthesis_seal(True)
+    sr_n.save(os.path.join(OUT_DIR, "seal_of_realms_n.png"))
+    sr_s.save(os.path.join(OUT_DIR, "seal_of_realms_s.png"))
+
+    seal_cosmos, sc_n, sc_s = make_synthesis_seal(True)
     seal_cosmos.save(os.path.join(OUT_DIR, "seal_of_cosmos.png"))
+    sc_n.save(os.path.join(OUT_DIR, "seal_of_cosmos_n.png"))
+    sc_s.save(os.path.join(OUT_DIR, "seal_of_cosmos_s.png"))
 
     # Build contact sheet: 4x scale (64x64 per icon) with crisp nearest-neighbor
     scale = 4
@@ -632,7 +743,7 @@ def main():
         draw.text((x0 + 6, y_bot + 4), label, fill=(220, 224, 235, 255))
 
     sheet.save(SHEET_PATH)
-    print(f"Generated {len(saved)*2 + 2} textures in {OUT_DIR}")
+    print(f"Generated {len(saved)*2 + 2} base + LabPBR triplets ({(len(saved)*2 + 2)*3} PNGs) in {OUT_DIR}")
     print(f"Contact sheet saved to {SHEET_PATH}")
 
 if __name__ == "__main__":

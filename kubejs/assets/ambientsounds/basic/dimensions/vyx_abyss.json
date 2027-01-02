@@ -1,0 +1,38 @@
+{
+  "name": "vyx_abyss",
+  "dimension-names": [
+    "create_abyss:abyss"
+  ],
+  "rain": false,
+  "storm": false,
+  "biome-selector": {
+    "always": false
+  },
+  "regions": [
+    {
+      "name": "abyss_trench",
+      "sounds": [
+        {
+          "name": "underwater-deep",
+          "category": "cave",
+          "files": [
+            "ambientsounds:water.underwater-deep"
+          ],
+          "volume": 0.45
+        },
+        {
+          "name": "abyss-whale",
+          "category": "animal",
+          "files": [
+            "ambientsounds:animals.whale"
+          ],
+          "pause": {
+            "min": 800,
+            "max": 2400
+          },
+          "volume": 0.4
+        }
+      ]
+    }
+  ]
+}

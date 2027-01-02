@@ -17,6 +17,7 @@ import hashlib
 import json
 import os
 from pathlib import Path
+import re
 import shutil
 import sys
 import time
@@ -38,12 +39,21 @@ DEFAULT_PRISM_MC = next(
 )
 STATE_FILE = ".vyx-sync-manifest.json"
 PIXLLI_PACK_IDS = [
+    "file/Vyx-Craft-Textures-16x-Terrain.zip",
+    "file/Vyx-Craft-Textures-16x-Building-Blocks.zip",
+    "file/Vyx-Craft-Textures-16x-Plants.zip",
+    "file/Vyx-Craft-Textures-16x-Machines.zip",
+    "file/Vyx-Craft-Textures-16x-Items.zip",
+    "file/Vyx-Craft-Textures-16x-Chests-Armor-Models.zip",
+]
+RETIRED_PIXLLI_PACK_IDS = {
+    "file/Vyx-Craft-Pixlli-Complete.zip",
     "file/Vyx-Craft-Pixlli-1-Essentials-Blocks.zip",
     "file/Vyx-Craft-Pixlli-2-Essentials-Tools-Items.zip",
     "file/Vyx-Craft-Pixlli-3-Addons-Blocks.zip",
     "file/Vyx-Craft-Pixlli-4-Addons-Tools-Items.zip",
     "file/Pixlli V58 [3D Foliage] 26.3-1.13 128x.zip",
-]
+}
 
 
 def file_hash(path: Path, algo: str) -> str:
@@ -126,10 +136,10 @@ def enable_pixlli_in_options(mc_dir: Path, dry_run: bool) -> bool:
                 packs = json.loads(raw)
             except Exception:
                 return False
-            old = "file/Vyx-Craft-Pixlli-Complete.zip"
-            if old in packs:
-                packs.remove(old)
-                changed = True
+            for old in list(RETIRED_PIXLLI_PACK_IDS):
+                if old in packs:
+                    packs.remove(old)
+                    changed = True
             for pid in PIXLLI_PACK_IDS:
                 if pid not in packs:
                     packs.append(pid)
@@ -141,6 +151,46 @@ def enable_pixlli_in_options(mc_dir: Path, dry_run: bool) -> bool:
     if changed and not dry_run:
         opt.write_text("".join(lines), encoding="utf-8")
     return changed
+
+
+def merge_dh_ignored_dimensions(mc_dir: Path, dry_run: bool) -> list[str]:
+    """Non-destructively append newly ignored pack dimensions into an existing DistantHorizons.toml."""
+    repo_dh = REPO_ROOT / "config" / "DistantHorizons.toml"
+    dst_dh = mc_dir / "config" / "DistantHorizons.toml"
+    if not repo_dh.exists() or not dst_dh.exists():
+        return []
+    try:
+        repo_cfg = tomllib.loads(repo_dh.read_text(encoding="utf-8"))
+        repo_csv = (
+            repo_cfg.get("client", {})
+            .get("advanced", {})
+            .get("graphics", {})
+            .get("experimental", {})
+            .get("ignoredDimensionCsv", "")
+        )
+    except Exception:
+        return []
+    repo_dims = [d.strip() for d in str(repo_csv).split(",") if d.strip()]
+    if not repo_dims:
+        return []
+
+    raw = dst_dh.read_text(encoding="utf-8", errors="replace")
+    pat = re.compile(r'^([ \t]*ignoredDimensionCsv[ \t]*=[ \t]*)"([^"]*)"([ \t]*\r?)$', re.MULTILINE)
+    m = pat.search(raw)
+    if not m:
+        return []
+
+    existing = [d.strip() for d in m.group(2).split(",") if d.strip()]
+    existing_set = set(existing)
+    added = [d for d in repo_dims if d not in existing_set]
+    if not added:
+        return []
+
+    merged_csv = ",".join(existing + added)
+    if not dry_run:
+        updated = raw[: m.start()] + f'{m.group(1)}"{merged_csv}"{m.group(3)}' + raw[m.end() :]
+        dst_dh.write_text(updated, encoding="utf-8")
+    return added
 
 
 def main() -> None:
@@ -235,6 +285,8 @@ def main() -> None:
             encoding="utf-8",
         )
 
+    dh_merged = merge_dh_ignored_dimensions(mc_dir, args.dry_run)
+
     pixlli_updated = False
     if args.enable_pixlli:
         pixlli_updated = enable_pixlli_in_options(mc_dir, args.dry_run)
@@ -254,8 +306,10 @@ def main() -> None:
         print(f"  Retired:    {len(removed)} removed")
         for item in removed:
             print(f"    - {item}")
+    if dh_merged:
+        print(f"  DistantHorizons.toml: merged {len(dh_merged)} newly ignored dimension(s): {', '.join(dh_merged)}")
     if args.enable_pixlli:
-        print(f"  options.txt Pixlli packs: {'enabled' if pixlli_updated else 'already enabled'}")
+        print(f"  options.txt texture packs: {'enabled' if pixlli_updated else 'already enabled'}")
     print("Done! Your saves/, servers.dat, screenshots/, and waypoints were untouched.")
 
 

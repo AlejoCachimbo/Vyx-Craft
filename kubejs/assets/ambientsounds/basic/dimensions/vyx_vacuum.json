@@ -1,0 +1,16 @@
+{
+  "name": "vyx_vacuum",
+  "dimension-names": [
+    "*orbit*",
+    "ad_astra:moon",
+    "stellaris:moon",
+    "ad_astra:mercury",
+    "stellaris:mercury"
+  ],
+  "mute": true,
+  "rain": false,
+  "storm": false,
+  "biome-selector": {
+    "always": false
+  }
+}

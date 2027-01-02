@@ -1,0 +1,14 @@
+{
+  "author": "Vyx",
+  "key": "entity.goety.apostle",
+  "type": "translation",
+  "mod_id": "goety",
+  "health_background_texture": "vyx:textures/gui/bossbar/bar_fire_bg.png",
+  "health_color_texture": "vyx:textures/gui/bossbar/bar_fire_fg.png",
+  "overlay_texture": "vyx:textures/gui/bossbar/boss_goety_apostle.png",
+  "health_bar_width": 182,
+  "health_bar_height": 5,
+  "health_offset_y": 14,
+  "overlay_width": 224,
+  "overlay_height": 40
+}

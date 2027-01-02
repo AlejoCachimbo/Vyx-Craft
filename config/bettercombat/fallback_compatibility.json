@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "blacklist_item_id_regex": "pickaxe|shovel|hoe|fishing_rod|wrench|screwdriver|hammer_blueprint|blade_part|sword_blade|katana_blade|dagger_blade|knife_blade|machete_blade|sickle_blade|shear_blades|trident_prongs",
+  "blacklist_item_id_regex": "pickaxe|shovel|hoe|fishing_rod|wrench|screwdriver|hammer_blueprint|blade_part|sword_blade|katana_blade|dagger_blade|knife_blade|machete_blade|sickle_blade|shear_blades|trident_prongs|_focus$|_wander$|_cannon$|_pendant$|_necklace|necklace_of_|_banner_|soul_of_|rite_anchor|upgrade_anchor|wand_cap|wand_rod|wand_base|staff_rod_|gunpart_|bannerpattern_|toolupgrade_|windmill_blade|sawblade|turbine_blade|jackhammer|shickaxe|paxel|blood_waxed_|immersiveengineering:hammer|astralsorcery:(architect|blink|exchange|grappling|illumination)_wand",
   "fallback_compatibility": [
     {
       "item_id_regex": "claymore|great_sword|greatsword|broadsword|bastard_sword|incinerator|soul_render",
@@ -11,7 +11,7 @@
       "weapon_attributes": "bettercombat:hammer"
     },
     {
-      "item_id_regex": "double_axe|doubleaxe|war_axe|waraxe|great_axe|greataxe|battle_axe|battleaxe|minotaur_axe|wrought_axe|chainsaw|shredder|paxel|mattock",
+      "item_id_regex": "double_axe|doubleaxe|war_axe|waraxe|great_axe|greataxe|battle_axe|battleaxe|minotaur_axe|wrought_axe|chainsaw|shredder|mattock",
       "weapon_attributes": "bettercombat:double_axe"
     },
     {
@@ -27,7 +27,7 @@
       "weapon_attributes": "bettercombat:glaive"
     },
     {
-      "item_id_regex": "spear|pike|javelin",
+      "item_id_regex": "spear|(?:^|[:_])pike(?:_|$)|javelin",
       "weapon_attributes": "bettercombat:spear"
     },
     {
@@ -59,7 +59,7 @@
       "weapon_attributes": "bettercombat:katana"
     },
     {
-      "item_id_regex": "rapier|estoc",
+      "item_id_regex": "rapier|(?:^|[:_])estoc(?:_|$)",
       "weapon_attributes": "bettercombat:rapier"
     },
     {
@@ -79,7 +79,7 @@
       "weapon_attributes": "bettercombat:staff"
     },
     {
-      "item_id_regex": "wand",
+      "item_id_regex": "(?:^|[:_])wand(?:_|$)",
       "weapon_attributes": "bettercombat:wand"
     },
     {
@@ -87,7 +87,7 @@
       "weapon_attributes": "bettercombat:mace"
     },
     {
-      "item_id_regex": "axe|cleaver|hatchet",
+      "item_id_regex": "(?:^|[:_])axe(?:_|$)|cleaver|hatchet",
       "weapon_attributes": "bettercombat:axe"
     },
     {

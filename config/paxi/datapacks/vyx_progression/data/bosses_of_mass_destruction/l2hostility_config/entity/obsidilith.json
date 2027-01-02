@@ -1,8 +1,21 @@
 {
   "list": [
     {
-      "attackScale": 1.0,
-      "blacklist": [],
+      "attackScale": 0.85,
+      "blacklist": [
+        "l2hostility:arena",
+        "l2hostility:dementor",
+        "l2hostility:dispell",
+        "l2hostility:grenade",
+        "l2hostility:growth",
+        "l2hostility:invisible",
+        "l2hostility:ragnarok",
+        "l2hostility:regenerate",
+        "l2hostility:shulker",
+        "l2hostility:split",
+        "l2hostility:teleport",
+        "l2hostility:undying"
+      ],
       "difficulty": {
         "apply_chance": 1.0,
         "base": 40,
@@ -13,10 +26,10 @@
         "variation": 0.0
       },
       "entities": "bosses_of_mass_destruction:obsidilith",
-      "healthScale": 0.8,
+      "healthScale": 0.6,
       "items": [],
       "maxLevel": 0,
-      "maxTraitCount": -1,
+      "maxTraitCount": 4,
       "minSpawnLevel": 0,
       "presetTraitsOnly": false,
       "specialConditions": [],
@@ -30,12 +43,12 @@
         {
           "cap": false,
           "free": 2,
-          "min": 3,
+          "min": 2,
           "trait": "l2hostility:reflect"
         },
         {
           "cap": false,
-          "free": 3,
+          "free": 2,
           "min": 3,
           "trait": "l2hostility:weakness"
         }

@@ -1,0 +1,40 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "werewolves"
+    }
+  ],
+  "entity": "werewolves:werewolf_beast",
+  "variants": [
+    "werewolves:werewolf_survivalist",
+    "werewolves:human_werewolf"
+  ],
+  "name_color": "#6D4C41",
+  "display": {
+    "scale": 0.8
+  },
+  "sim_cost": 640,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "vyx.hnn.trivia.werewolves_werewolf",
+  "fabricator_drops": [
+    {
+      "id": "werewolves:pelt",
+      "count": 8
+    },
+    {
+      "id": "werewolves:werewolf_tooth",
+      "count": 6
+    },
+    {
+      "id": "werewolves:liver",
+      "count": 6
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "unlocked_by_default": true,
+  "title": "Path of the Primordial",
+  "description": "Mastery of mounts, companion packs, deep-sea tridents, and harvest.",
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "vyx:emblem_primordial"
+    }
+  },
+  "background": "minecraft:textures/block/moss_block.png",
+  "spent_points_limit": 25
+}

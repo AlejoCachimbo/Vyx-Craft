@@ -64,12 +64,16 @@ const VYX_TOME_BOOKS = [
   'patchouli:guide_book[patchouli:book="pneumaticcraft:book"]',
   'patchouli:guide_book[patchouli:book="enderio:guide"]',
   'patchouli:guide_book[patchouli:book="goety:black_book"]',
+  'patchouli:guide_book[patchouli:book="goety:witches_brew"]',
   'patchouli:guide_book[patchouli:book="ad_astra:astrodux"]',
   'patchouli:guide_book[patchouli:book="divinerpg:divine"]',
+  'patchouli:guide_book[patchouli:book="twilightdelight:twilight_guide"]',
   'astralsorcery:tome',
   'hexerei:book_of_shadows',
   'hexalia:verdant_grimoire',
   'wildernature:field_guide',
+  'legendary_monsters:guide_book',
+  'stellaris:tablet',
 ]
 
 // Loose starter books auto-granted by mods on first join are already inside the Sovereign Pack.
@@ -91,6 +95,8 @@ const VYX_DUPLICATE_STARTER_IDS = {
   'silentgear:material_book': true,
   'silentgear:blueprint_package': true,
   'wildernature:field_guide': true,
+  'legendary_monsters:guide_book': true,
+  'stellaris:tablet': true,
   'neovitae:guide_book': true,
   'immersiveengineering:manual': true,
   'astralsorcery:tome': true,

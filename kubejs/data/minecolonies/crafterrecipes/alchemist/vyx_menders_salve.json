@@ -1,0 +1,23 @@
+{
+  "type": "recipe",
+  "crafter": "alchemist_crafting",
+  "inputs": [
+    {
+      "id": "hexalia:salt",
+      "count": 2
+    },
+    {
+      "id": "hexalia:mandrake"
+    },
+    {
+      "id": "minecraft:honey_bottle"
+    }
+  ],
+  "intermediate": "minecraft:air",
+  "min-building-level": 2,
+  "result": {
+    "id": "hexalia:menders_salve"
+  },
+  "show-tooltip": true,
+  "research-id": "minecolonies:effects/vyx_herbalism_unlock"
+}

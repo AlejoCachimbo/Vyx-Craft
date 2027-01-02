@@ -1,0 +1,89 @@
+{
+  "content": {
+    "sourceberry": {
+      "type": "item",
+      "content": "ars_nouveau:sourceberry_bush",
+      "amount": {
+        "min": 6,
+        "max": 20
+      },
+      "unitWorth": 280
+    },
+    "magebloom": {
+      "type": "item",
+      "content": "ars_nouveau:magebloom",
+      "amount": {
+        "min": 6,
+        "max": 18
+      },
+      "unitWorth": 360
+    },
+    "arcane_essence": {
+      "type": "item",
+      "content": "irons_spellbooks:arcane_essence",
+      "amount": {
+        "min": 6,
+        "max": 20
+      },
+      "unitWorth": 400
+    },
+    "common_ink": {
+      "type": "item",
+      "content": "irons_spellbooks:common_ink",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 550
+    },
+    "uncommon_ink": {
+      "type": "item",
+      "content": "irons_spellbooks:uncommon_ink",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 950,
+      "rarity": "UNCOMMON"
+    },
+    "salis_mundus": {
+      "type": "item",
+      "content": "thaumaturge:salis_mundus",
+      "amount": {
+        "min": 2,
+        "max": 8
+      },
+      "unitWorth": 650
+    },
+    "aquamarine": {
+      "type": "item",
+      "content": "astralsorcery:aquamarine",
+      "amount": {
+        "min": 4,
+        "max": 14
+      },
+      "unitWorth": 520
+    },
+    "hexerei_sage": {
+      "type": "item",
+      "content": "hexerei:sage",
+      "amount": {
+        "min": 6,
+        "max": 20
+      },
+      "unitWorth": 320
+    },
+    "hunt_wilden": {
+      "type": "entity",
+      "content": "ars_nouveau:wilden_hunter",
+      "amount": {
+        "min": 2,
+        "max": 5
+      },
+      "unitWorth": 900,
+      "timeMult": 7.0,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.5
+    }
+  }
+}

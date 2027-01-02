@@ -1,0 +1,50 @@
+{
+  "list": [
+    {
+      "attackScale": 0.95,
+      "blacklist": [
+        "l2hostility:gravity",
+        "l2hostility:growth",
+        "l2hostility:invisible",
+        "l2hostility:levitation",
+        "l2hostility:pulling",
+        "l2hostility:ragnarok",
+        "l2hostility:repelling",
+        "l2hostility:split",
+        "l2hostility:teleport",
+        "l2hostility:undying"
+      ],
+      "difficulty": {
+        "apply_chance": 1.0,
+        "base": 22,
+        "min": 45,
+        "scale": 0.0,
+        "suppression": 0.0,
+        "trait_chance": 1.0,
+        "variation": 0.0
+      },
+      "entities": "divinerpg:the_watcher",
+      "healthScale": 0.72,
+      "items": [],
+      "maxLevel": 0,
+      "maxTraitCount": 3,
+      "minSpawnLevel": 0,
+      "presetTraitsOnly": false,
+      "specialConditions": [],
+      "traits": [
+        {
+          "cap": false,
+          "free": 1,
+          "min": 2,
+          "trait": "l2hostility:fiery"
+        },
+        {
+          "cap": false,
+          "free": 1,
+          "min": 1,
+          "trait": "l2hostility:weakness"
+        }
+      ]
+    }
+  ]
+}

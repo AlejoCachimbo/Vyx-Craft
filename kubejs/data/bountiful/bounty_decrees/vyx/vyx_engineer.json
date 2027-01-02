@@ -1,0 +1,10 @@
+{
+  "objectives": [
+    "vyx_engineer_objs",
+    "_metal_objs"
+  ],
+  "rewards": [
+    "vyx_engineer_rews",
+    "vyx_utility_rews"
+  ]
+}

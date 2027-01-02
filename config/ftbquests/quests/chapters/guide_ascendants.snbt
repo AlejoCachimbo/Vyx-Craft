@@ -1,12 +1,12 @@
 {
 	id: "3ED639720152CBD1"
 	filename: "guide_ascendants"
-	group: "186030DF3A070411"
+	group: "5BB6A61242A7C52C"
 	icon: { id: "vyx:sigil_convergence" }
 	autofocus_id: "19C88FA818894CD1"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 105
+	order_index: 2
 	quest_links: [
 		{
 			id: "5FCE5420B5389C40"
@@ -18,9 +18,18 @@
 			hide_dependency_lines: true
 		}
 		{
+			id: "74591D283AFC7F6C"
+			linked_quest: "1CA83857E906D89F"
+			x: 0.0d
+			y: 7.5d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
 			id: "1C4A1EFA41A7DFAC"
 			linked_quest: "36159BF5FAF4BD6A"
-			x: 0.0d
+			x: 2.5d
 			y: 7.5d
 			shape: "hexagon"
 			size: 1.3d

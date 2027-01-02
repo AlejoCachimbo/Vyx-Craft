@@ -110,3 +110,18 @@ ASCENDANT_PALETTES = {
         make_pal("#14081c", "#471c61", "#8538a8", "#cc6ee0", "#ffd1ff", "#52f7ff", "#ffffff", "#c93899"),
     ),
 }
+
+# Dedicated palettes for the 11 World Surge & Blood Moon event bars
+SURGE_PALETTES = {
+    "blood_moon":       make_pal("#18060a", "#540c18", "#96182c", "#d63648", "#ff8a94", "#ff2640", "#ffe0e4", "#6e0916"),
+    "colony_festival":  make_pal("#1e1508", "#704c14", "#b88424", "#ebc24c", "#fff2ad", "#46d9ff", "#ecfcff", "#28769e"),
+    "infernal_tide":    make_pal("#190b08", "#4d1e14", "#8a3620", "#c95b34", "#f59d6c", "#ff741a", "#ffeb70", "#9c240a"),
+    "fae_hunt":         make_pal("#0e1710", "#24422a", "#3f7342", "#6ea858", "#b2db84", "#ffbd42", "#fff2b8", "#7a4c10"),
+    "gale_front":       make_pal("#0d1520", "#2d435c", "#547699", "#8eb4d6", "#dcf0ff", "#52e0ff", "#f0fdff", "#226c91"),
+    "rotfall":          make_pal("#10170c", "#324722", "#597d36", "#8eb554", "#cde38c", "#98ff38", "#ecffb8", "#3c7516"),
+    "starfall":         make_pal("#0a0c1e", "#1e2759", "#394b99", "#6982d4", "#bfd0ff", "#ffd44d", "#fff8c7", "#996a14"),
+    "twilight_eclipse": make_pal("#10081c", "#30164f", "#592b8c", "#8f52cc", "#cfa6ff", "#ff4794", "#ffd1e6", "#801549"),
+    "echo_storm":       make_pal("#061116", "#0e2d3b", "#184f61", "#2c8294", "#66c7d4", "#2ef2e0", "#c7fffa", "#0c636b"),
+    "void_rift":        make_pal("#0d0618", "#291247", "#4e2282", "#8344c4", "#c694fa", "#f048e8", "#ffc4fc", "#7a1478"),
+    "solar_flare":      make_pal("#1c0e06", "#66340c", "#b05f18", "#eb9c34", "#ffe382", "#fff05c", "#ffffff", "#a84c0a"),
+}

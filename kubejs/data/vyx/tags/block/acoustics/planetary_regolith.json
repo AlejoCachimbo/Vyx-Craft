@@ -1,0 +1,33 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "ad_astra:mars_sand",
+      "required": false
+    },
+    {
+      "id": "ad_astra:moon_sand",
+      "required": false
+    },
+    {
+      "id": "ad_astra:venus_sand",
+      "required": false
+    },
+    {
+      "id": "stellaris:mars_sand",
+      "required": false
+    },
+    {
+      "id": "stellaris:moon_sand",
+      "required": false
+    },
+    {
+      "id": "stellaris:venus_sand",
+      "required": false
+    },
+    {
+      "id": "iceandfire:ash",
+      "required": false
+    }
+  ]
+}

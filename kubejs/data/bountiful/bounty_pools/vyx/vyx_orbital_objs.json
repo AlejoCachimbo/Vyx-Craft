@@ -1,0 +1,81 @@
+{
+  "content": {
+    "ad_steel_plate": {
+      "type": "item",
+      "content": "ad_astra:steel_plate",
+      "amount": {
+        "min": 4,
+        "max": 16
+      },
+      "unitWorth": 620
+    },
+    "stellaris_ice_shard": {
+      "type": "item",
+      "content": "stellaris:ice_shard",
+      "amount": {
+        "min": 6,
+        "max": 18
+      },
+      "unitWorth": 480
+    },
+    "stellaris_moon_fruit": {
+      "type": "item",
+      "content": "stellaris:moon_fruit",
+      "amount": {
+        "min": 4,
+        "max": 14
+      },
+      "unitWorth": 520
+    },
+    "sub_ballast_tank": {
+      "type": "item",
+      "content": "create_submarine:ballast_tank",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 1100,
+      "rarity": "UNCOMMON"
+    },
+    "copper_sheet": {
+      "type": "item",
+      "content": "create:copper_sheet",
+      "amount": {
+        "min": 8,
+        "max": 24
+      },
+      "unitWorth": 340
+    },
+    "pnc_compressed_iron": {
+      "type": "item",
+      "content": "pneumaticcraft:ingot_iron_compressed",
+      "amount": {
+        "min": 4,
+        "max": 16
+      },
+      "unitWorth": 560
+    },
+    "ad_fuel_bucket": {
+      "type": "item",
+      "content": "ad_astra:fuel_bucket",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 1300,
+      "rarity": "UNCOMMON"
+    },
+    "hunt_alien_zombie": {
+      "type": "entity",
+      "content": "stellaris:alien_zombie",
+      "amount": {
+        "min": 2,
+        "max": 5
+      },
+      "unitWorth": 1150,
+      "timeMult": 8.0,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.5
+    }
+  }
+}

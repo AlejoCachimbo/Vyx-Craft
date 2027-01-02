@@ -1,0 +1,277 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "ad_astra:calorite_factory_block",
+      "required": false
+    },
+    {
+      "id": "ad_astra:calorite_panel",
+      "required": false
+    },
+    {
+      "id": "ad_astra:calorite_pillar",
+      "required": false
+    },
+    {
+      "id": "ad_astra:calorite_plateblock",
+      "required": false
+    },
+    {
+      "id": "ad_astra:calorite_plating",
+      "required": false
+    },
+    {
+      "id": "ad_astra:calorite_plating_slab",
+      "required": false
+    },
+    {
+      "id": "ad_astra:calorite_plating_stairs",
+      "required": false
+    },
+    {
+      "id": "ad_astra:desh_factory_block",
+      "required": false
+    },
+    {
+      "id": "ad_astra:desh_panel",
+      "required": false
+    },
+    {
+      "id": "ad_astra:desh_pillar",
+      "required": false
+    },
+    {
+      "id": "ad_astra:desh_plateblock",
+      "required": false
+    },
+    {
+      "id": "ad_astra:desh_plating",
+      "required": false
+    },
+    {
+      "id": "ad_astra:desh_plating_slab",
+      "required": false
+    },
+    {
+      "id": "ad_astra:desh_plating_stairs",
+      "required": false
+    },
+    {
+      "id": "ad_astra:etrium_factory_block",
+      "required": false
+    },
+    {
+      "id": "ad_astra:etrium_panel",
+      "required": false
+    },
+    {
+      "id": "ad_astra:etrium_plateblock",
+      "required": false
+    },
+    {
+      "id": "ad_astra:glacio_pillar",
+      "required": false
+    },
+    {
+      "id": "ad_astra:glowing_calorite_pillar",
+      "required": false
+    },
+    {
+      "id": "ad_astra:glowing_desh_pillar",
+      "required": false
+    },
+    {
+      "id": "ad_astra:glowing_iron_pillar",
+      "required": false
+    },
+    {
+      "id": "ad_astra:glowing_ostrum_pillar",
+      "required": false
+    },
+    {
+      "id": "ad_astra:glowing_steel_pillar",
+      "required": false
+    },
+    {
+      "id": "ad_astra:iron_factory_block",
+      "required": false
+    },
+    {
+      "id": "ad_astra:iron_panel",
+      "required": false
+    },
+    {
+      "id": "ad_astra:iron_pillar",
+      "required": false
+    },
+    {
+      "id": "ad_astra:iron_plateblock",
+      "required": false
+    },
+    {
+      "id": "ad_astra:iron_plating",
+      "required": false
+    },
+    {
+      "id": "ad_astra:iron_plating_slab",
+      "required": false
+    },
+    {
+      "id": "ad_astra:iron_plating_stairs",
+      "required": false
+    },
+    {
+      "id": "ad_astra:marked_iron_pillar",
+      "required": false
+    },
+    {
+      "id": "ad_astra:mars_pillar",
+      "required": false
+    },
+    {
+      "id": "ad_astra:mercury_pillar",
+      "required": false
+    },
+    {
+      "id": "ad_astra:moon_pillar",
+      "required": false
+    },
+    {
+      "id": "ad_astra:ostrum_factory_block",
+      "required": false
+    },
+    {
+      "id": "ad_astra:ostrum_panel",
+      "required": false
+    },
+    {
+      "id": "ad_astra:ostrum_pillar",
+      "required": false
+    },
+    {
+      "id": "ad_astra:ostrum_plateblock",
+      "required": false
+    },
+    {
+      "id": "ad_astra:ostrum_plating",
+      "required": false
+    },
+    {
+      "id": "ad_astra:ostrum_plating_slab",
+      "required": false
+    },
+    {
+      "id": "ad_astra:ostrum_plating_stairs",
+      "required": false
+    },
+    {
+      "id": "ad_astra:permafrost_pillar",
+      "required": false
+    },
+    {
+      "id": "ad_astra:solar_panel",
+      "required": false
+    },
+    {
+      "id": "ad_astra:steel_factory_block",
+      "required": false
+    },
+    {
+      "id": "ad_astra:steel_panel",
+      "required": false
+    },
+    {
+      "id": "ad_astra:steel_pillar",
+      "required": false
+    },
+    {
+      "id": "ad_astra:steel_plateblock",
+      "required": false
+    },
+    {
+      "id": "ad_astra:steel_plating",
+      "required": false
+    },
+    {
+      "id": "ad_astra:steel_plating_slab",
+      "required": false
+    },
+    {
+      "id": "ad_astra:steel_plating_stairs",
+      "required": false
+    },
+    {
+      "id": "ad_astra:venus_pillar",
+      "required": false
+    },
+    {
+      "id": "stellaris:desh_plating_block",
+      "required": false
+    },
+    {
+      "id": "stellaris:desh_plating_slab",
+      "required": false
+    },
+    {
+      "id": "stellaris:desh_plating_stairs",
+      "required": false
+    },
+    {
+      "id": "stellaris:heavy_metal_casing",
+      "required": false
+    },
+    {
+      "id": "stellaris:heavy_metal_plate",
+      "required": false
+    },
+    {
+      "id": "stellaris:iron_plating_block",
+      "required": false
+    },
+    {
+      "id": "stellaris:iron_plating_slab",
+      "required": false
+    },
+    {
+      "id": "stellaris:iron_plating_stairs",
+      "required": false
+    },
+    {
+      "id": "stellaris:raw_steel_block",
+      "required": false
+    },
+    {
+      "id": "stellaris:steel_block",
+      "required": false
+    },
+    {
+      "id": "stellaris:steel_plating_block",
+      "required": false
+    },
+    {
+      "id": "stellaris:steel_plating_slab",
+      "required": false
+    },
+    {
+      "id": "stellaris:steel_plating_stairs",
+      "required": false
+    },
+    {
+      "id": "stellaris:vertical_desh_plating_slab",
+      "required": false
+    },
+    {
+      "id": "stellaris:vertical_heavy_metal_plate_slab",
+      "required": false
+    },
+    {
+      "id": "stellaris:vertical_iron_plating_slab",
+      "required": false
+    },
+    {
+      "id": "stellaris:vertical_steel_plating_slab",
+      "required": false
+    }
+  ]
+}

@@ -67,6 +67,7 @@ CLIENT_ONLY_FILES = {
     "config/equipmentcompare.toml",
     "config/defaultoptions-common.toml",
     "config/sodiumdynamiclights-client.toml",
+    "config/travelerstitles-neoforge-1_21.toml",
 }
 
 
@@ -256,8 +257,17 @@ def main() -> None:
         url = meta["download"]["url"]
         expected = meta["download"].get("hash", "").lower()
         hfmt = meta["download"].get("hash-format", "").lower()
-        cached = cache_dir / fn
-        if not (cached.exists() and verify_declared(cached, expected, hfmt)):
+        companion_dists = sorted((REPO_ROOT / "scripts").glob(f"vyx-*/dist/{fn}"))
+        local_candidates = [
+            REPO_ROOT / os.path.dirname(rel) / fn,
+            REPO_ROOT / "dist" / fn,
+            *companion_dists,
+            REPO_ROOT / "archive" / fn,
+            cache_dir / fn,
+        ]
+        src = next((p for p in local_candidates if p.exists() and verify_declared(p, expected, hfmt)), None)
+        if src is None:
+            cached = cache_dir / fn
             tmp = cached.with_name(cached.name + ".part")
             download_to(url, tmp, timeout=300)
             if not verify_declared(tmp, expected, hfmt):
@@ -265,7 +275,8 @@ def main() -> None:
                 tmp.unlink(missing_ok=True)
                 raise RuntimeError(f"{hfmt.upper()} mismatch for {fn}: expected {expected}, got {got}")
             tmp.replace(cached)
-        hs = hashes_of(cached)
+            src = cached
+        hs = hashes_of(src)
         mods_out.append({"path": f"{os.path.dirname(rel)}/{fn}", "url": url, "sha1": hs["sha1"], "size": hs["size"]})
 
     mods_out.sort(key=lambda x: x["path"])

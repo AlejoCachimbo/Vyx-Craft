@@ -1,0 +1,13 @@
+{
+  "unlocked_by_default": true,
+  "title": "Path of the Warrior",
+  "description": "Mastery of weapon forms, armor sundering, and vanguard endurance.",
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "vyx:emblem_warrior"
+    }
+  },
+  "background": "minecraft:textures/block/deepslate_bricks.png",
+  "spent_points_limit": 25
+}

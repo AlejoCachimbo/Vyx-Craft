@@ -1,0 +1,16 @@
+{
+  "type": "recipe",
+  "crafter": "baker_smelting",
+  "inputs": [
+    {
+      "id": "aethersdelight:gingerbread_dough"
+    }
+  ],
+  "intermediate": "minecraft:furnace",
+  "min-building-level": 3,
+  "result": {
+    "id": "aethersdelight:gingerbread"
+  },
+  "show-tooltip": true,
+  "research-id": "minecolonies:effects/vyx_abyssal_feasts_unlock"
+}

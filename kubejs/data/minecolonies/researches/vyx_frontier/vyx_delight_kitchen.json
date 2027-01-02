@@ -1,0 +1,30 @@
+{
+  "branch": "minecolonies:vyx_frontier",
+  "name": "Frontier Gastronomy",
+  "subtitle": "Teaches the Colony Chef & Baker hearty Farmer's Delight and Vampire-safe hearth dishes.",
+  "researchLevel": 2,
+  "icon": "farmersdelight:roast_chicken",
+  "costs": [
+    {
+      "item": "farmersdelight:tomato",
+      "count": 32
+    },
+    {
+      "item": "farmersdelight:onion",
+      "count": 32
+    }
+  ],
+  "requirements": [
+    {
+      "type": "minecolonies:building",
+      "building": "minecolonies:kitchen",
+      "level": 2
+    }
+  ],
+  "effects": [
+    {
+      "id": "minecolonies:effects/vyx_delight_kitchen_unlock",
+      "level": 1
+    }
+  ]
+}

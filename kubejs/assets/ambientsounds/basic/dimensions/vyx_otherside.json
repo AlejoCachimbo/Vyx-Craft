@@ -1,0 +1,54 @@
+{
+  "name": "vyx_otherside",
+  "dimension-names": [
+    "deeperdarker:otherside"
+  ],
+  "rain": false,
+  "storm": false,
+  "biome-selector": {
+    "always": false
+  },
+  "regions": [
+    {
+      "name": "otherside_sculk",
+      "volume": 0.25,
+      "sound-collections": [
+        "suspense"
+      ],
+      "sounds": [
+        {
+          "name": "deep-dark",
+          "category": "cave",
+          "files": [
+            "ambientsounds:cave.deep-dark"
+          ],
+          "volume": 0.55
+        },
+        {
+          "name": "water-droplets",
+          "category": "cave",
+          "files": [
+            "ambientsounds:cave.cave-water5"
+          ],
+          "length": {
+            "min": 400,
+            "max": 700
+          },
+          "volume": 0.25
+        },
+        {
+          "name": "warden-echo",
+          "category": "animal",
+          "files": [
+            "ambientsounds:animals.warden"
+          ],
+          "pause": {
+            "min": 800,
+            "max": 2600
+          },
+          "volume": 0.3
+        }
+      ]
+    }
+  ]
+}

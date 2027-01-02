@@ -1,0 +1,116 @@
+{
+  "experience_per_level": {
+    "type": "expression",
+    "data": {
+      "expression": "min(level ^ 1.55 * 18 + 60, 1200)"
+    }
+  },
+  "level_limit": 25,
+  "sources": [
+    {
+      "type": "puffish_skills:kill_entity",
+      "data": {
+        "variables": {
+          "is_undead": {
+            "operations": [
+              {
+                "type": "get_killed_living_entity"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "entity_type": "#minecraft:undead"
+                }
+              },
+              {
+                "type": "switch",
+                "data": {
+                  "true": 10,
+                  "false": 3
+                }
+              }
+            ]
+          },
+          "hp": {
+            "operations": [
+              {
+                "type": "get_killed_living_entity"
+              },
+              {
+                "type": "get_max_health"
+              }
+            ]
+          }
+        },
+        "experience": "is_undead + min(hp / 15, 25)",
+        "anti_farming": {
+          "limit_per_chunk": 12,
+          "reset_after_seconds": 300
+        }
+      }
+    },
+    {
+      "type": "puffish_skills:heal",
+      "data": {
+        "variables": {
+          "healed": {
+            "operations": [
+              {
+                "type": "get_heal_amount"
+              }
+            ]
+          }
+        },
+        "experience": "min(healed * 1.2, 12)"
+      }
+    },
+    {
+      "type": "puffish_skills:craft_item",
+      "data": {
+        "variables": {
+          "is_d1": {
+            "operations": [
+              {
+                "type": "get_crafted_item_stack"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "item": "#vyx:dark_t1"
+                }
+              },
+              {
+                "type": "switch",
+                "data": {
+                  "true": 16,
+                  "false": 0
+                }
+              }
+            ]
+          },
+          "is_d2": {
+            "operations": [
+              {
+                "type": "get_crafted_item_stack"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "item": "#vyx:dark_t2"
+                }
+              },
+              {
+                "type": "switch",
+                "data": {
+                  "true": 32,
+                  "false": 0
+                }
+              }
+            ]
+          }
+        },
+        "experience": "is_d1 + is_d2"
+      }
+    }
+  ]
+}

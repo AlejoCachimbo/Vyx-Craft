@@ -333,3 +333,12 @@ ItemEvents.modification(event => {
     })
   })
 })
+
+global.VYX_COMBAT_BALANCE = {
+  TIER_DPS: VYX_TIER_DPS,
+  TIER_MAX_HIT: VYX_TIER_MAX_HIT,
+  NOT_LIFTED: VYX_NOT_LIFTED,
+  WEAPON_RULES: VYX_WEAPON_RULES,
+  ARMOR_SETS: VYX_ARMOR_SETS,
+  findWeaponRule: vyxFindWeaponRule,
+}

@@ -1,0 +1,9 @@
+{
+  "objectives": [
+    "vyx_occultist_objs"
+  ],
+  "rewards": [
+    "vyx_occultist_rews",
+    "vyx_utility_rews"
+  ]
+}

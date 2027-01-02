@@ -1,0 +1,9 @@
+{
+  "type": "emi:world_interaction",
+  "left": "item:vyx:twilight_key",
+  "right": [
+    "item:minecraft:water_bucket",
+    "fluid:minecraft:water"
+  ],
+  "output": "item:twilightforest:twilight_portal_miniature_structure"
+}

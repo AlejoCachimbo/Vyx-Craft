@@ -6,7 +6,7 @@
 	autofocus_id: "6CB1E0192DEBEEDF"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 80
+	order_index: 38
 	quest_links: [
 		{
 			id: "3FDABED5372C1945"
@@ -27,8 +27,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "7B27A7F725359B7D"
-			linked_quest: "29608B835C45634B"
+			id: "2105AF157C12237A"
+			linked_quest: "5E4D5157D08A4145"
 			x: 2.5d
 			y: 8.0d
 			shape: "hexagon"
@@ -45,9 +45,18 @@
 			hide_dependency_lines: true
 		}
 		{
+			id: "7B27A7F725359B7D"
+			linked_quest: "29608B835C45634B"
+			x: 7.5d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
 			id: "6BC1EBDE6ED08394"
 			linked_quest: "1504ECC47182EC53"
-			x: 7.5d
+			x: 10.0d
 			y: 8.0d
 			shape: "hexagon"
 			size: 1.3d

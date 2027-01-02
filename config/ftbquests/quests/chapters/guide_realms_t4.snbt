@@ -1,12 +1,12 @@
 {
 	id: "1CC01AB2BD53B50F"
 	filename: "guide_realms_t4"
-	group: "1A105E2CDCA4BF61"
+	group: "186030DF3A070411"
 	icon: { id: "deeperdarker:heart_of_the_deep" }
 	autofocus_id: "24EB9AA50AE8CA92"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 103
+	order_index: 60
 	quest_links: [
 		{
 			id: "7E2F5164EC63368F"
@@ -36,8 +36,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "79D04EFAAE9B4C95"
-			linked_quest: "7DDF0D2A8CC67DCF"
+			id: "5BCDF0BEBF9558C2"
+			linked_quest: "508E3DBE14100F42"
 			x: 5.0d
 			y: 8.0d
 			shape: "hexagon"
@@ -45,8 +45,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "24E9CF6FCFD5AC9F"
-			linked_quest: "6EA5241C90EC679B"
+			id: "3C9D0401484C66C4"
+			linked_quest: "5E4D5157D08A4145"
 			x: 7.5d
 			y: 8.0d
 			shape: "hexagon"
@@ -54,8 +54,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "2932D6B0291E8633"
-			linked_quest: "69F8C1D870D210EB"
+			id: "5F56578CE8F9ED06"
+			linked_quest: "444D7F3CD9FD4A8D"
 			x: 10.0d
 			y: 8.0d
 			shape: "hexagon"
@@ -63,8 +63,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "5F1A51282D139372"
-			linked_quest: "5DFF78CE67303D7F"
+			id: "2F016DD1EE7DCA0F"
+			linked_quest: "216E966ABDF3BD70"
 			x: 12.5d
 			y: 8.0d
 			shape: "hexagon"
@@ -72,8 +72,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "529C22BE73DA3F10"
-			linked_quest: "2A3D7219BCC3336F"
+			id: "55A3F37778096791"
+			linked_quest: "2805A735E6FC0A95"
 			x: 15.0d
 			y: 8.0d
 			shape: "hexagon"
@@ -81,8 +81,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "6A5509841F9EC8B0"
-			linked_quest: "39A98B8E216B36D3"
+			id: "2499E454B701F32A"
+			linked_quest: "1CA83857E906D89F"
 			x: 17.5d
 			y: 8.0d
 			shape: "hexagon"
@@ -90,18 +90,9 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "12A60912FEC001DA"
-			linked_quest: "716758D36A604862"
+			id: "7AC7B23B252FEFE6"
+			linked_quest: "17AD05DE07FDCF7E"
 			x: 0.0d
-			y: 10.5d
-			shape: "hexagon"
-			size: 1.3d
-			hide_dependency_lines: true
-		}
-		{
-			id: "2499E454B701F32A"
-			linked_quest: "1CA83857E906D89F"
-			x: 2.5d
 			y: 10.5d
 			shape: "hexagon"
 			size: 1.3d

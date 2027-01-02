@@ -202,5 +202,9 @@
     "drying_rack": true,
     "chiseled_bookshelf_spawner": true,
     "quest_ram_wool": true
+  },
+  "vyx": {
+    "boss_info": true,
+    "resonance": true
   }
 }

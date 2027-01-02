@@ -1,0 +1,94 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "twilightforest"
+    }
+  ],
+  "type": "placebo:gear_set",
+  "helmets": [
+    {
+      "stack": {
+        "count": 1,
+        "id": "twilightforest:fiery_helmet"
+      },
+      "weight": 10
+    },
+    {
+      "stack": {
+        "count": 1,
+        "id": "twilightforest:knightmetal_helmet"
+      },
+      "weight": 10
+    }
+  ],
+  "chestplates": [
+    {
+      "stack": {
+        "count": 1,
+        "id": "twilightforest:fiery_chestplate"
+      },
+      "weight": 10
+    },
+    {
+      "stack": {
+        "count": 1,
+        "id": "twilightforest:knightmetal_chestplate"
+      },
+      "weight": 10
+    }
+  ],
+  "leggings": [
+    {
+      "stack": {
+        "count": 1,
+        "id": "twilightforest:fiery_leggings"
+      },
+      "weight": 10
+    },
+    {
+      "stack": {
+        "count": 1,
+        "id": "twilightforest:knightmetal_leggings"
+      },
+      "weight": 10
+    }
+  ],
+  "boots": [
+    {
+      "stack": {
+        "count": 1,
+        "id": "twilightforest:fiery_boots"
+      },
+      "weight": 10
+    },
+    {
+      "stack": {
+        "count": 1,
+        "id": "twilightforest:knightmetal_boots"
+      },
+      "weight": 10
+    }
+  ],
+  "mainhands": [
+    {
+      "stack": {
+        "count": 1,
+        "id": "twilightforest:ice_bow"
+      },
+      "weight": 10
+    },
+    {
+      "stack": {
+        "count": 1,
+        "id": "twilightforest:ender_bow"
+      },
+      "weight": 6
+    }
+  ],
+  "quality": 2.5,
+  "tags": [
+    "vyx_twilight_apex_ranged"
+  ],
+  "weight": 50
+}

@@ -1,12 +1,12 @@
 {
 	id: "3D1A54A3C2FA5353"
 	filename: "guide_realms_t3"
-	group: "1A105E2CDCA4BF61"
+	group: "186030DF3A070411"
 	icon: { id: "undergarden:catalyst" }
 	autofocus_id: "7FD7C7DB3F9650F8"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 102
+	order_index: 59
 	quest_links: [
 		{
 			id: "35DA9E5590A31CFA"
@@ -27,8 +27,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "1F7FEC3C26ABC315"
-			linked_quest: "5CA70C1102758B91"
+			id: "7E252B894A8345DC"
+			linked_quest: "5E4D5157D08A4145"
 			x: 2.5d
 			y: 8.0d
 			shape: "hexagon"
@@ -36,8 +36,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "204457E479589F64"
-			linked_quest: "2D76F9FEC5A63EE6"
+			id: "7120CE9F582729C2"
+			linked_quest: "444D7F3CD9FD4A8D"
 			x: 5.0d
 			y: 8.0d
 			shape: "hexagon"
@@ -45,8 +45,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "57B33FC08A466584"
-			linked_quest: "1B18E1F90C09A6FA"
+			id: "6066F2F6BA332AB4"
+			linked_quest: "216E966ABDF3BD70"
 			x: 7.5d
 			y: 8.0d
 			shape: "hexagon"
@@ -54,8 +54,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "53F7EB4683F7BB67"
-			linked_quest: "1CA83857E906D89F"
+			id: "30F90067179F0F22"
+			linked_quest: "2805A735E6FC0A95"
 			x: 10.0d
 			y: 8.0d
 			shape: "hexagon"
@@ -66,6 +66,15 @@
 			id: "2114BF2EE8DC87C0"
 			linked_quest: "610D6D7FB960D030"
 			x: 12.5d
+			y: 8.0d
+			shape: "hexagon"
+			size: 1.3d
+			hide_dependency_lines: true
+		}
+		{
+			id: "307878360D7E15A4"
+			linked_quest: "17AD05DE07FDCF7E"
+			x: 15.0d
 			y: 8.0d
 			shape: "hexagon"
 			size: 1.3d

@@ -1,0 +1,86 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "werewolves"
+    }
+  ],
+  "type": "apotheosis:gem",
+  "unique": true,
+  "min_purity": "flawed",
+  "constraints": {
+    "dimensions": [
+      "minecraft:overworld",
+      "twilightforest:twilight_forest",
+      "undergarden:undergarden"
+    ]
+  },
+  "weights": {
+    "frontier": {
+      "weight": 45,
+      "quality": 1.2
+    },
+    "ascent": {
+      "weight": 45,
+      "quality": 1.5
+    },
+    "summit": {
+      "weight": 50,
+      "quality": 2.0
+    },
+    "pinnacle": {
+      "weight": 50,
+      "quality": 2.0
+    }
+  },
+  "bonuses": [
+    {
+      "type": "apotheosis:attribute",
+      "gem_class": "apotheosis:melee_weapon",
+      "attribute": "werewolves:bite_damage",
+      "operation": "add_value",
+      "values": {
+        "flawed": 1.0,
+        "normal": 2.0,
+        "flawless": 3.5,
+        "perfect": 5.0
+      }
+    },
+    {
+      "type": "apotheosis:attribute",
+      "gem_class": "apotheosis:boots",
+      "attribute": "minecraft:generic.movement_speed",
+      "operation": "add_multiplied_base",
+      "values": {
+        "flawed": 0.05,
+        "normal": 0.09,
+        "flawless": 0.14,
+        "perfect": 0.2
+      }
+    },
+    {
+      "type": "apotheosis:attribute",
+      "gem_class": "apotheosis:leggings",
+      "attribute": "werewolves:werewolf_form_time_gain",
+      "operation": "add_multiplied_base",
+      "values": {
+        "flawed": 0.1,
+        "normal": 0.18,
+        "flawless": 0.28,
+        "perfect": 0.4
+      }
+    },
+    {
+      "type": "apotheosis:attribute",
+      "gem_class": "apotheosis:chestplate",
+      "attribute": "apothic_attributes:overheal",
+      "operation": "add_value",
+      "values": {
+        "flawed": 0.06,
+        "normal": 0.11,
+        "flawless": 0.17,
+        "perfect": 0.25
+      }
+    }
+  ]
+}

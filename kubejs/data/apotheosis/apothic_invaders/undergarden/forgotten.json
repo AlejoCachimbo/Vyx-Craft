@@ -1,0 +1,245 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "undergarden"
+    }
+  ],
+  "type": "apotheosis:invader",
+  "basic_data": {
+    "bonus_loot": [
+      "apotheosis:entity/boss_drops",
+      "apotheosis:entity/rare_boss_drops"
+    ],
+    "constraints": {
+      "dimensions": [
+        "undergarden:undergarden"
+      ]
+    },
+    "name": "use_name_generation",
+    "valid_gear_sets": {
+      "haven": [
+        "#vyx_undergarden_melee"
+      ],
+      "frontier": [
+        "#vyx_undergarden_melee"
+      ],
+      "ascent": [
+        "#vyx_undergarden_melee"
+      ],
+      "summit": [
+        "#vyx_undergarden_melee"
+      ],
+      "pinnacle": [
+        "#vyx_undergarden_melee"
+      ]
+    },
+    "weights": {
+      "ascent": {
+        "weight": 85,
+        "quality": 1.0
+      },
+      "summit": {
+        "weight": 100,
+        "quality": 1.5
+      },
+      "pinnacle": {
+        "weight": 100,
+        "quality": 2.0
+      }
+    }
+  },
+  "entity": "undergarden:forgotten",
+  "size": {
+    "width": 0.9,
+    "height": 2.2
+  },
+  "stats": {
+    "apotheosis:rare": {
+      "attribute_modifiers": [
+        {
+          "attribute": "minecraft:generic.max_health",
+          "operation": "add_value",
+          "value": {
+            "min": 50.0,
+            "max": 100.0
+          }
+        },
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "operation": "add_multiplied_base",
+          "value": {
+            "min": 0.15,
+            "max": 0.25
+          }
+        },
+        {
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "add_multiplied_base",
+          "value": {
+            "min": 0.3,
+            "max": 0.55
+          }
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "operation": "add_value",
+          "value": 0.45
+        },
+        {
+          "attribute": "minecraft:generic.scale",
+          "operation": "add_multiplied_total",
+          "value": {
+            "min": -0.1,
+            "max": 0.2
+          }
+        },
+        {
+          "attribute": "minecraft:generic.armor",
+          "operation": "add_value",
+          "value": 4.0
+        },
+        {
+          "attribute": "minecraft:generic.armor_toughness",
+          "operation": "add_value",
+          "value": 6.0
+        }
+      ],
+      "effects": [
+        {
+          "amplifier": 1.0,
+          "effect": "minecraft:fire_resistance"
+        }
+      ],
+      "enchant_chance": 0.4,
+      "enchantment_levels": {
+        "primary": 25,
+        "secondary": 18
+      }
+    },
+    "apotheosis:epic": {
+      "attribute_modifiers": [
+        {
+          "attribute": "minecraft:generic.max_health",
+          "operation": "add_value",
+          "value": {
+            "min": 90.0,
+            "max": 160.0
+          }
+        },
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "operation": "add_multiplied_base",
+          "value": {
+            "min": 0.25,
+            "max": 0.4
+          }
+        },
+        {
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "add_multiplied_base",
+          "value": {
+            "min": 0.4,
+            "max": 0.7
+          }
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "operation": "add_value",
+          "value": 0.6
+        },
+        {
+          "attribute": "minecraft:generic.scale",
+          "operation": "add_multiplied_total",
+          "value": {
+            "min": -0.1,
+            "max": 0.2
+          }
+        },
+        {
+          "attribute": "minecraft:generic.armor",
+          "operation": "add_value",
+          "value": 6.0
+        },
+        {
+          "attribute": "minecraft:generic.armor_toughness",
+          "operation": "add_value",
+          "value": 12.0
+        }
+      ],
+      "effects": [
+        {
+          "amplifier": 1.0,
+          "effect": "minecraft:fire_resistance"
+        }
+      ],
+      "enchant_chance": 0.65,
+      "enchantment_levels": {
+        "primary": 35,
+        "secondary": 25
+      }
+    },
+    "apotheosis:mythic": {
+      "attribute_modifiers": [
+        {
+          "attribute": "minecraft:generic.max_health",
+          "operation": "add_value",
+          "value": {
+            "min": 125.0,
+            "max": 200.0
+          }
+        },
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "operation": "add_multiplied_base",
+          "value": {
+            "min": 0.3,
+            "max": 0.55
+          }
+        },
+        {
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "add_multiplied_base",
+          "value": {
+            "min": 0.7,
+            "max": 1.05
+          }
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "operation": "add_value",
+          "value": 0.8
+        },
+        {
+          "attribute": "minecraft:generic.scale",
+          "operation": "add_multiplied_total",
+          "value": {
+            "min": -0.1,
+            "max": 0.2
+          }
+        },
+        {
+          "attribute": "minecraft:generic.armor",
+          "operation": "add_value",
+          "value": 10.0
+        },
+        {
+          "attribute": "minecraft:generic.armor_toughness",
+          "operation": "add_value",
+          "value": 18.0
+        }
+      ],
+      "effects": [
+        {
+          "amplifier": 1.0,
+          "effect": "minecraft:fire_resistance"
+        }
+      ],
+      "enchant_chance": 0.8,
+      "enchantment_levels": {
+        "primary": 40,
+        "secondary": 30
+      }
+    }
+  }
+}

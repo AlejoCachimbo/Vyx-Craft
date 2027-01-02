@@ -85,10 +85,6 @@ ServerEvents.tags('fluid', event => {
   event.add('c:oil', ['stellaris:oil', 'ad_astra:oil', 'pneumaticcraft:oil', 'createdieselgenerators:crude_oil'])
   event.add('ad_astra:oil', ['stellaris:oil', 'pneumaticcraft:oil', 'createdieselgenerators:crude_oil'])
   event.add('stellaris:oil', ['stellaris:oil', 'ad_astra:oil', 'pneumaticcraft:oil', 'createdieselgenerators:crude_oil'])
-
-  // Unify Vampirism and Hexerei blood with EvilCraft / NeoVitae blood fluid tags
-  event.add('c:blood', ['vampirism:blood', 'hexerei:blood_fluid'])
-  event.add('neovitae:essentia_vitae', ['vampirism:blood', 'hexerei:blood_fluid'])
 })
 
 ServerEvents.recipes(event => {

@@ -1,0 +1,87 @@
+{
+  "content": {
+    "hunt_dread_hound": {
+      "type": "entity",
+      "content": "born_in_chaos_v1:dread_hound",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 750,
+      "timeMult": 6.5,
+      "weightMult": 0.8
+    },
+    "hunt_chaos_knight": {
+      "type": "entity",
+      "content": "born_in_chaos_v1:fallen_chaos_knight",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 1250,
+      "timeMult": 8.0,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.65
+    },
+    "hunt_stymphalian": {
+      "type": "entity",
+      "content": "iceandfire:stymphalian_bird",
+      "amount": {
+        "min": 2,
+        "max": 5
+      },
+      "unitWorth": 950,
+      "timeMult": 7.5,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.6
+    },
+    "hunt_tortured_soul": {
+      "type": "entity",
+      "content": "aquamirae:tortured_soul",
+      "amount": {
+        "min": 2,
+        "max": 5
+      },
+      "unitWorth": 950,
+      "timeMult": 7.5,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.55
+    },
+    "crimson_iron": {
+      "type": "item",
+      "content": "silentgear:crimson_iron_ingot",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 650
+    },
+    "gunpowder": {
+      "type": "item",
+      "content": "minecraft:gunpowder",
+      "amount": {
+        "min": 12,
+        "max": 32
+      },
+      "unitWorth": 220
+    },
+    "iron_sheet": {
+      "type": "item",
+      "content": "create:iron_sheet",
+      "amount": {
+        "min": 6,
+        "max": 20
+      },
+      "unitWorth": 400
+    },
+    "solid_shot": {
+      "type": "item",
+      "content": "createbigcannons:solid_shot",
+      "amount": {
+        "min": 2,
+        "max": 8
+      },
+      "unitWorth": 700
+    }
+  }
+}

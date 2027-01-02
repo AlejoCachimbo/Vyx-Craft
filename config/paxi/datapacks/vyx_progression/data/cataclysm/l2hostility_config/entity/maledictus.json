@@ -60,7 +60,24 @@
         "spawnInterval": 80
       },
       "attackScale": 0.8,
-      "blacklist": [],
+      "blacklist": [
+        "l2hostility:adaptive",
+        "l2hostility:arena",
+        "l2hostility:dementor",
+        "l2hostility:dispell",
+        "l2hostility:drain",
+        "l2hostility:grenade",
+        "l2hostility:growth",
+        "l2hostility:invisible",
+        "l2hostility:ragnarok",
+        "l2hostility:reflect",
+        "l2hostility:regenerate",
+        "l2hostility:reprint",
+        "l2hostility:shulker",
+        "l2hostility:split",
+        "l2hostility:teleport",
+        "l2hostility:undying"
+      ],
       "difficulty": {
         "apply_chance": 1.0,
         "base": 35,
@@ -96,7 +113,7 @@
         }
       ],
       "maxLevel": 0,
-      "maxTraitCount": -1,
+      "maxTraitCount": 3,
       "minSpawnLevel": 0,
       "presetTraitsOnly": false,
       "specialConditions": [],
@@ -109,15 +126,15 @@
         },
         {
           "cap": false,
-          "free": 1,
-          "min": 1,
-          "trait": "l2hostility:drain"
+          "free": 2,
+          "min": 2,
+          "trait": "l2hostility:freezing"
         },
         {
           "cap": false,
           "free": 1,
           "min": 1,
-          "trait": "l2hostility:dispell"
+          "trait": "l2hostility:cursed"
         },
         {
           "cap": false,

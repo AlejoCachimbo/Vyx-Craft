@@ -1,0 +1,31 @@
+{
+  "type": "apotheosis:attribute",
+  "attribute": "apothic_attributes:armor_pierce",
+  "categories": [
+    "apotheosis:bow",
+    "apotheosis:trident"
+  ],
+  "definition": {
+    "affix_type": "stat",
+    "exclusive_set": [],
+    "weights": {
+      "weight": 20,
+      "quality": 0.5
+    }
+  },
+  "operation": "add_value",
+  "values": {
+    "apotheosis:rare": {
+      "min": 1.5,
+      "max": 3.0
+    },
+    "apotheosis:epic": {
+      "min": 2.5,
+      "max": 4.5
+    },
+    "apotheosis:mythic": {
+      "min": 4.0,
+      "max": 6.0
+    }
+  }
+}

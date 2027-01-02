@@ -1,0 +1,45 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "eternal_starlight"
+    }
+  ],
+  "entity": "eternal_starlight:crystallized_moth",
+  "variants": [
+    "eternal_starlight:freeze",
+    "eternal_starlight:lonestar_skeleton"
+  ],
+  "name_color": "#64DFDF",
+  "display": {
+    "scale": 0.8,
+    "y_offset": 0.1
+  },
+  "sim_cost": 1024,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:twilight_prediction",
+    "count": 1
+  },
+  "trivia": "vyx.hnn.trivia.eternal_starlight_crystallized_moth",
+  "fabricator_drops": [
+    {
+      "id": "eternal_starlight:blue_starlight_crystal_shard",
+      "count": 8
+    },
+    {
+      "id": "eternal_starlight:red_starlight_crystal_shard",
+      "count": 8
+    },
+    {
+      "id": "eternal_starlight:shivering_gel",
+      "count": 8
+    },
+    {
+      "id": "eternal_starlight:frozen_tube",
+      "count": 4
+    }
+  ]
+}

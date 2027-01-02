@@ -1,0 +1,59 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:sculk",
+    "minecraft:sculk_catalyst",
+    "minecraft:sculk_sensor",
+    "minecraft:calibrated_sculk_sensor",
+    "minecraft:sculk_shrieker",
+    "minecraft:sculk_vein",
+    {
+      "id": "deeperdarker:blooming_moss_block",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:blooming_sculk_stone",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:porous_sculk_gleam",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:sculk_gleam",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:sculk_grime",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:sculk_grime_brick_slab",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:sculk_grime_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:sculk_grime_brick_wall",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:sculk_grime_bricks",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:sculk_jaw",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:sculk_tendrils",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:sculk_tendrils_plant",
+      "required": false
+    }
+  ]
+}

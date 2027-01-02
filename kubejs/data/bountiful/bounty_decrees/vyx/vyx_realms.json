@@ -1,0 +1,9 @@
+{
+  "objectives": [
+    "vyx_realms_objs"
+  ],
+  "rewards": [
+    "vyx_realms_rews",
+    "vyx_utility_rews"
+  ]
+}

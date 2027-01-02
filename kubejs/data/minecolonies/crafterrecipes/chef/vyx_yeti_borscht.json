@@ -1,0 +1,23 @@
+{
+  "type": "recipe",
+  "crafter": "chef_crafting",
+  "inputs": [
+    {
+      "id": "minecraft:beetroot",
+      "count": 2
+    },
+    {
+      "id": "twilightforest:raw_meef"
+    },
+    {
+      "id": "minecraft:bowl"
+    }
+  ],
+  "intermediate": "minecraft:air",
+  "min-building-level": 3,
+  "result": {
+    "id": "twilightdelight:yeti_borscht"
+  },
+  "show-tooltip": true,
+  "research-id": "minecolonies:effects/vyx_abyssal_feasts_unlock"
+}

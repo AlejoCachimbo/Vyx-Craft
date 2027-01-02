@@ -6,7 +6,7 @@
 	autofocus_id: "6BAC25EF610DCC89"
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
-	order_index: 63
+	order_index: 25
 	quest_links: [
 		{
 			id: "14FCBCAE6944A5A5"
@@ -18,8 +18,8 @@
 			hide_dependency_lines: true
 		}
 		{
-			id: "79CB0C2E038FACE3"
-			linked_quest: "1B08B8F7FFD04B90"
+			id: "5702B7750619F3E8"
+			linked_quest: "67103909042379E0"
 			x: 0.0d
 			y: 8.0d
 			shape: "hexagon"

@@ -1,0 +1,35 @@
+{
+  "list": [
+    {
+      "attackScale": 1.0,
+      "blacklist": [
+        "l2hostility:growth",
+        "l2hostility:invisible",
+        "l2hostility:killer_aura",
+        "l2hostility:master",
+        "l2hostility:pulling",
+        "l2hostility:ragnarok",
+        "l2hostility:split",
+        "l2hostility:undying"
+      ],
+      "difficulty": {
+        "apply_chance": 0.0,
+        "base": 0,
+        "min": 0,
+        "scale": 0.0,
+        "suppression": 0.0,
+        "trait_chance": 0.0,
+        "variation": 0.0
+      },
+      "entities": "divinerpg:hive_queen",
+      "healthScale": 1.0,
+      "items": [],
+      "maxLevel": 0,
+      "maxTraitCount": 0,
+      "minSpawnLevel": 0,
+      "presetTraitsOnly": true,
+      "specialConditions": [],
+      "traits": []
+    }
+  ]
+}

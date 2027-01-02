@@ -1,0 +1,21 @@
+{
+  "type": "recipe",
+  "crafter": "mechanic_crafting",
+  "inputs": [
+    {
+      "id": "immersiveengineering:wire_copper",
+      "count": 4
+    },
+    {
+      "id": "minecraft:stick"
+    }
+  ],
+  "intermediate": "minecraft:air",
+  "min-building-level": 3,
+  "result": {
+    "id": "immersiveengineering:wirecoil_copper",
+    "count": 4
+  },
+  "show-tooltip": true,
+  "research-id": "minecolonies:effects/vyx_pneumatics_unlock"
+}

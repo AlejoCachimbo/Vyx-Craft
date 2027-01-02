@@ -260,7 +260,15 @@ def main():
             hfmt = meta["download"].get("hash-format", "").lower()
             # Prefer a local file or cache only when it matches the metafile's declared hash:
             # a stale copy under the same filename must never mint wrong manifest hashes.
-            local_candidates = [dest_rel, os.path.join("archive", fn), os.path.join(cache_dir, fn)]
+            companion_dists = sorted(
+                str(p)
+                for p in (
+                    os.path.join("scripts", d, "dist", fn)
+                    for d in sorted(os.listdir("scripts"))
+                    if d.startswith("vyx-")
+                )
+            )
+            local_candidates = [dest_rel, os.path.join("dist", fn), *companion_dists, os.path.join("archive", fn), os.path.join(cache_dir, fn)]
             src_path = None
             s1 = s512 = None
             size = 0

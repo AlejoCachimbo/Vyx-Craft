@@ -1,0 +1,96 @@
+{
+  "content": {
+    "black_pearl": {
+      "type": "item",
+      "content": "hybrid_aquatic:black_pearl",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 1650,
+      "rarity": "RARE",
+      "weightMult": 0.5
+    },
+    "diving_weight": {
+      "type": "item",
+      "content": "hybrid_aquatic:diving_weight",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 620,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.9
+    },
+    "aquamirae_esca": {
+      "type": "item",
+      "content": "aquamirae:esca",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 780,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.8
+    },
+    "luminescent_bubble": {
+      "type": "item",
+      "content": "aquamirae:luminescent_bubble",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 720,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.8
+    },
+    "hexalia_menders_salve": {
+      "type": "item",
+      "content": "hexalia:menders_salve",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 900,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.75,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "hexalia:salt"
+        }
+      ]
+    },
+    "critters_silk": {
+      "type": "item",
+      "content": "crittersandcompanions:silk",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 420,
+      "weightMult": 1.0
+    },
+    "critters_pearl": {
+      "type": "item",
+      "content": "crittersandcompanions:pearl",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 750,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.8
+    },
+    "aether_pie_slice": {
+      "type": "item",
+      "content": "aethersdelight:white_apple_pie_slice",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 520,
+      "weightMult": 0.9
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "undergarden"
+    }
+  ],
+  "type": "placebo:gear_set",
+  "helmets": [
+    {
+      "stack": {
+        "count": 1,
+        "id": "undergarden:froststeel_helmet"
+      },
+      "weight": 10
+    }
+  ],
+  "chestplates": [
+    {
+      "stack": {
+        "count": 1,
+        "id": "undergarden:froststeel_chestplate"
+      },
+      "weight": 10
+    }
+  ],
+  "leggings": [
+    {
+      "stack": {
+        "count": 1,
+        "id": "undergarden:froststeel_leggings"
+      },
+      "weight": 10
+    }
+  ],
+  "boots": [
+    {
+      "stack": {
+        "count": 1,
+        "id": "undergarden:froststeel_boots"
+      },
+      "weight": 10
+    }
+  ],
+  "mainhands": [
+    {
+      "stack": {
+        "count": 1,
+        "id": "undergarden:froststeel_sword"
+      },
+      "weight": 10
+    },
+    {
+      "stack": {
+        "count": 1,
+        "id": "undergarden:utherium_sword"
+      },
+      "weight": 5
+    }
+  ],
+  "quality": 2.5,
+  "tags": [
+    "vyx_undergarden_melee"
+  ],
+  "weight": 40
+}

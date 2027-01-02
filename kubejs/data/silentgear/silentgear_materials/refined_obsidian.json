@@ -1,0 +1,124 @@
+{
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "metal",
+      "advanced"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "c:ingots/refined_obsidian"
+    },
+    "part_substitutes": {
+      "silentgear:rod": {
+        "tag": "c:rods/refined_obsidian"
+      }
+    }
+  },
+  "display": {
+    "color": "#FF665482",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "translate": "material.silentgear.refined_obsidian"
+    },
+    "name_prefix": ""
+  },
+  "properties": {
+    "silentgear:main": {
+      "armor": 22,
+      "armor/boots": 4,
+      "armor/chestplate": 8,
+      "armor/helmet": 4,
+      "armor/leggings": 6,
+      "armor_durability": 48,
+      "armor_toughness": 9,
+      "attack_damage": 5.75,
+      "attack_speed": -0.05,
+      "charging_value": 1.0,
+      "draw_speed": 0.0,
+      "durability": 2300,
+      "enchantment_value": 18,
+      "harvest_speed": 13.0,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "minecraft:incorrect_for_netherite_tool",
+        "level_hint": "4",
+        "name": "netherite"
+      },
+      "knockback_resistance": 1.0,
+      "magic_armor": 10,
+      "magic_damage": 4,
+      "projectile_accuracy": 1.15,
+      "projectile_speed": 1.0,
+      "ranged_damage": 2.88,
+      "rarity": 66,
+      "traits": [
+        {
+          "conditions": [
+            {
+              "type": "silentgear:material_ratio",
+              "ratio": 0.5
+            }
+          ],
+          "level": 2,
+          "trait": "silentgear:hard"
+        },
+        {
+          "conditions": [
+            {
+              "type": "silentgear:material_ratio",
+              "ratio": 0.5
+            }
+          ],
+          "level": 1,
+          "trait": "silentgear:sturdy"
+        }
+      ]
+    },
+    "silentgear:rod": {
+      "durability": {
+        "operation": "MULTIPLY_BASE",
+        "value": 0.12
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:hard"
+        },
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:sturdy"
+        }
+      ]
+    },
+    "silentgear:tip": {
+      "armor_durability": {
+        "operation": "ADD",
+        "value": 8
+      },
+      "durability": {
+        "operation": "ADD",
+        "value": 320
+      },
+      "harvest_speed": {
+        "operation": "ADD",
+        "value": 2
+      },
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "minecraft:incorrect_for_netherite_tool",
+        "level_hint": "4",
+        "name": "netherite"
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:hard"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "deeperdarker"
+    }
+  ],
+  "type": "apotheosis:gem",
+  "unique": true,
+  "min_purity": "flawed",
+  "constraints": {
+    "dimensions": [
+      "deeperdarker:otherside"
+    ]
+  },
+  "weights": {
+    "summit": {
+      "weight": 55,
+      "quality": 2.0
+    },
+    "pinnacle": {
+      "weight": 55,
+      "quality": 2.5
+    }
+  },
+  "bonuses": [
+    {
+      "type": "apotheosis:attribute",
+      "gem_class": {
+        "key": "weapons",
+        "types": [
+          "apotheosis:melee_weapon",
+          "apotheosis:bow",
+          "apotheosis:trident"
+        ]
+      },
+      "attribute": "apothic_attributes:armor_pierce",
+      "operation": "add_value",
+      "values": {
+        "flawed": 2.0,
+        "normal": 3.5,
+        "flawless": 5.5,
+        "perfect": 8.0
+      }
+    },
+    {
+      "type": "apotheosis:attribute",
+      "gem_class": "apotheosis:helmet",
+      "attribute": "apothic_attributes:healing_received",
+      "operation": "add_multiplied_base",
+      "values": {
+        "flawed": 0.08,
+        "normal": 0.14,
+        "flawless": 0.22,
+        "perfect": 0.3
+      }
+    },
+    {
+      "type": "apotheosis:attribute",
+      "gem_class": "apotheosis:leggings",
+      "attribute": "minecraft:player.sneaking_speed",
+      "operation": "add_value",
+      "values": {
+        "flawed": 0.15,
+        "normal": 0.25,
+        "flawless": 0.38,
+        "perfect": 0.5
+      }
+    },
+    {
+      "type": "apotheosis:damage_reduction",
+      "damage_type": "magic",
+      "gem_class": "apotheosis:chestplate",
+      "values": {
+        "flawed": 0.06,
+        "normal": 0.1,
+        "flawless": 0.15,
+        "perfect": 0.22
+      }
+    }
+  ]
+}

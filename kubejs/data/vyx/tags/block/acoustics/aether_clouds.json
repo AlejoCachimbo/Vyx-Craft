@@ -1,0 +1,33 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "aether:blue_aercloud",
+      "required": false
+    },
+    {
+      "id": "aether:cold_aercloud",
+      "required": false
+    },
+    {
+      "id": "aether:golden_aercloud",
+      "required": false
+    },
+    {
+      "id": "deep_aether:aercloud_grass_block",
+      "required": false
+    },
+    {
+      "id": "deep_aether:chromatic_aercloud",
+      "required": false
+    },
+    {
+      "id": "deep_aether:rain_aercloud",
+      "required": false
+    },
+    {
+      "id": "deep_aether:sterling_aercloud",
+      "required": false
+    }
+  ]
+}

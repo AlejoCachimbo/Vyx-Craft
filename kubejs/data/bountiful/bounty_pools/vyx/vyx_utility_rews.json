@@ -1,0 +1,121 @@
+{
+  "content": {
+    "vyx_warp_dust": {
+      "type": "item",
+      "content": "waystones:warp_dust",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 600,
+      "weightMult": 1.1,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "waystones:warp_dust"
+        },
+        {
+          "type": "item",
+          "content": "waystones:warp_scroll"
+        }
+      ]
+    },
+    "vyx_gem_dust": {
+      "type": "item",
+      "content": "apotheosis:gem_dust",
+      "amount": {
+        "min": 2,
+        "max": 5
+      },
+      "unitWorth": 750,
+      "rarity": "UNCOMMON",
+      "weightMult": 1.0
+    },
+    "vyx_exp_nugget": {
+      "type": "item",
+      "content": "create:experience_nugget",
+      "amount": {
+        "min": 8,
+        "max": 24
+      },
+      "unitWorth": 150,
+      "weightMult": 1.3
+    },
+    "vyx_exp_bottle": {
+      "type": "item",
+      "content": "minecraft:experience_bottle",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 350,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.9
+    },
+    "vyx_meal_chicken": {
+      "type": "item",
+      "content": "farmersdelight:roast_chicken",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 750,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.7
+    },
+    "vyx_meal_shepherds": {
+      "type": "item",
+      "content": "farmersdelight:shepherds_pie",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 800,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.7
+    },
+    "vyx_meal_fish_stew": {
+      "type": "item",
+      "content": "farmersdelight:fish_stew",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 650,
+      "weightMult": 0.8
+    },
+    "vyx_meal_lobster": {
+      "type": "item",
+      "content": "hybrid_aquatic:cooked_lobster_tail",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 850,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.6
+    },
+    "vyx_meal_starlight": {
+      "type": "item",
+      "content": "eternal_starlight_delight:starlight_soup",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 950,
+      "rarity": "RARE",
+      "weightMult": 0.5
+    },
+    "vyx_decree": {
+      "type": "item",
+      "content": "bountiful:decree",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 900,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.25
+    }
+  }
+}

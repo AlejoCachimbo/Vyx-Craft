@@ -1,0 +1,31 @@
+{
+  "branch": "minecolonies:vyx_frontier",
+  "name": "Occult Reagents",
+  "subtitle": "Unlocks Malum hex ash, purifying sacs, and Goety dark fabric production.",
+  "researchLevel": 4,
+  "icon": "goety:ectoplasm",
+  "costs": [
+    {
+      "item": "hexerei:dried_sage",
+      "count": 16
+    },
+    {
+      "item": "goety:ectoplasm",
+      "count": 8
+    }
+  ],
+  "requirements": [
+    {
+      "type": "minecolonies:building",
+      "building": "minecolonies:alchemist",
+      "level": 4
+    }
+  ],
+  "effects": [
+    {
+      "id": "minecolonies:effects/vyx_occult_brews_unlock",
+      "level": 1
+    }
+  ],
+  "parentResearch": "minecolonies:vyx_frontier/vyx_herbalism"
+}

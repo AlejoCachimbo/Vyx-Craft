@@ -1,0 +1,100 @@
+{
+  "content": {
+    "dark_gem": {
+      "type": "item",
+      "content": "evilcraft:dark_gem",
+      "amount": {
+        "min": 4,
+        "max": 14
+      },
+      "unitWorth": 520
+    },
+    "raw_soulstone": {
+      "type": "item",
+      "content": "malum:raw_soulstone",
+      "amount": {
+        "min": 6,
+        "max": 18
+      },
+      "unitWorth": 420
+    },
+    "hex_ash": {
+      "type": "item",
+      "content": "malum:hex_ash",
+      "amount": {
+        "min": 4,
+        "max": 14
+      },
+      "unitWorth": 480
+    },
+    "goety_ectoplasm": {
+      "type": "item",
+      "content": "goety:ectoplasm",
+      "amount": {
+        "min": 4,
+        "max": 14
+      },
+      "unitWorth": 500
+    },
+    "goety_dark_fabric": {
+      "type": "item",
+      "content": "goety:dark_fabric",
+      "amount": {
+        "min": 2,
+        "max": 8
+      },
+      "unitWorth": 720
+    },
+    "grave_dust": {
+      "type": "item",
+      "content": "tombstone:grave_dust",
+      "amount": {
+        "min": 6,
+        "max": 18
+      },
+      "unitWorth": 420
+    },
+    "vampire_fang": {
+      "type": "item",
+      "content": "vampirism:vampire_fang",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 550
+    },
+    "tabula_rasa": {
+      "type": "item",
+      "content": "neovitae:tabula_rasa",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 620
+    },
+    "hunt_vampire": {
+      "type": "entity",
+      "content": "vampirism:vampire",
+      "amount": {
+        "min": 2,
+        "max": 5
+      },
+      "unitWorth": 850,
+      "timeMult": 7.0,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.5
+    },
+    "hunt_necromancer": {
+      "type": "entity",
+      "content": "goety:cairn_necromancer",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 1100,
+      "timeMult": 8.0,
+      "rarity": "RARE",
+      "weightMult": 0.45
+    }
+  }
+}

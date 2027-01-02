@@ -4,7 +4,7 @@ TREES = [
     {
         "slug": "create_production",
         "title": "Create • Kinetic Industry & Trains",
-        "group": "engineering",
+        "group": "transport",
         "icon": "create:mechanical_crafter",
         "quests": [
             # =================================================================

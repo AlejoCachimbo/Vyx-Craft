@@ -1,0 +1,201 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "undergarden:chiseled_depthrock_bricks",
+      "required": false
+    },
+    {
+      "id": "undergarden:chiseled_shiverstone_bricks",
+      "required": false
+    },
+    {
+      "id": "undergarden:chiseled_tremblecrust_bricks",
+      "required": false
+    },
+    {
+      "id": "undergarden:cracked_depthrock_bricks",
+      "required": false
+    },
+    {
+      "id": "undergarden:cracked_shiverstone_bricks",
+      "required": false
+    },
+    {
+      "id": "undergarden:cracked_tremblecrust_bricks",
+      "required": false
+    },
+    {
+      "id": "undergarden:depthrock",
+      "required": false
+    },
+    {
+      "id": "undergarden:depthrock_brick_slab",
+      "required": false
+    },
+    {
+      "id": "undergarden:depthrock_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "undergarden:depthrock_brick_wall",
+      "required": false
+    },
+    {
+      "id": "undergarden:depthrock_bricks",
+      "required": false
+    },
+    {
+      "id": "undergarden:depthrock_slab",
+      "required": false
+    },
+    {
+      "id": "undergarden:depthrock_stairs",
+      "required": false
+    },
+    {
+      "id": "undergarden:depthrock_tile_slab",
+      "required": false
+    },
+    {
+      "id": "undergarden:depthrock_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "undergarden:depthrock_tiles",
+      "required": false
+    },
+    {
+      "id": "undergarden:depthrock_wall",
+      "required": false
+    },
+    {
+      "id": "undergarden:dreadrock",
+      "required": false
+    },
+    {
+      "id": "undergarden:dreadrock_brick_slab",
+      "required": false
+    },
+    {
+      "id": "undergarden:dreadrock_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "undergarden:dreadrock_brick_wall",
+      "required": false
+    },
+    {
+      "id": "undergarden:dreadrock_bricks",
+      "required": false
+    },
+    {
+      "id": "undergarden:dreadrock_slab",
+      "required": false
+    },
+    {
+      "id": "undergarden:dreadrock_stairs",
+      "required": false
+    },
+    {
+      "id": "undergarden:dreadrock_wall",
+      "required": false
+    },
+    {
+      "id": "undergarden:loose_tremblecrust",
+      "required": false
+    },
+    {
+      "id": "undergarden:polished_depthrock",
+      "required": false
+    },
+    {
+      "id": "undergarden:polished_depthrock_slab",
+      "required": false
+    },
+    {
+      "id": "undergarden:polished_depthrock_stairs",
+      "required": false
+    },
+    {
+      "id": "undergarden:polished_depthrock_wall",
+      "required": false
+    },
+    {
+      "id": "undergarden:sediment",
+      "required": false
+    },
+    {
+      "id": "undergarden:sediment_glass",
+      "required": false
+    },
+    {
+      "id": "undergarden:sediment_glass_pane",
+      "required": false
+    },
+    {
+      "id": "undergarden:shiverstone",
+      "required": false
+    },
+    {
+      "id": "undergarden:shiverstone_brick_slab",
+      "required": false
+    },
+    {
+      "id": "undergarden:shiverstone_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "undergarden:shiverstone_brick_wall",
+      "required": false
+    },
+    {
+      "id": "undergarden:shiverstone_bricks",
+      "required": false
+    },
+    {
+      "id": "undergarden:shiverstone_slab",
+      "required": false
+    },
+    {
+      "id": "undergarden:shiverstone_stairs",
+      "required": false
+    },
+    {
+      "id": "undergarden:shiverstone_wall",
+      "required": false
+    },
+    {
+      "id": "undergarden:tremblecrust",
+      "required": false
+    },
+    {
+      "id": "undergarden:tremblecrust_brick_slab",
+      "required": false
+    },
+    {
+      "id": "undergarden:tremblecrust_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "undergarden:tremblecrust_brick_wall",
+      "required": false
+    },
+    {
+      "id": "undergarden:tremblecrust_bricks",
+      "required": false
+    },
+    {
+      "id": "undergarden:tremblecrust_slab",
+      "required": false
+    },
+    {
+      "id": "undergarden:tremblecrust_stairs",
+      "required": false
+    },
+    {
+      "id": "undergarden:tremblecrust_wall",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "arc_root": {
+    "title": "Arcane Initiate",
+    "description": "+3% Magic Resistance",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "vyx:emblem_archmage"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_resistance",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "size": 1.2
+  },
+  "arc_mres_shred": {
+    "title": "Spell Piercing",
+    "description": "+4% Magic Resistance Shred",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "irons_spellbooks:arcane_essence"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_resistance_shred",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "arc_xp": {
+    "title": "Scholarly Insight",
+    "description": "+4% Experience Gain",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "ars_nouveau:experience_gem"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:experience",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "arc_cap_pierce": {
+    "title": "Aether Sunder",
+    "description": "+12% Magic Resistance Shred & +8% Experience",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "astralsorcery:aquamarine"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_resistance_shred",
+          "value": 0.12,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:experience",
+          "value": 0.08,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "size": 1.25
+  },
+  "arc_cdr": {
+    "title": "Temporal Cadence",
+    "description": "+2% Spell Cooldown Reduction",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "irons_spellbooks:uncommon_ink"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:cooldown_reduction",
+          "value": 0.02,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "arc_cast_time": {
+    "title": "Quickened Incantation",
+    "description": "+2% Cast Time Reduction",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "irons_spellbooks:common_ink"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:cast_time_reduction",
+          "value": 0.02,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "arc_ars_regen": {
+    "title": "Source Wellspring",
+    "description": "+0.8 Ars Mana Regen",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "ars_nouveau:source_gem"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+          "value": 0.8,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "arc_cap_flow": {
+    "title": "Grand Conduit",
+    "description": "+5% Cooldown Reduction, +5% Cast Speed & +2 Ars Mana Regen",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "irons_spellbooks:rare_ink"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:cooldown_reduction",
+          "value": 0.05,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:cast_time_reduction",
+          "value": 0.05,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+          "value": 2.0,
+          "operation": "addition"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "size": 1.25
+  },
+  "arc_mres": {
+    "title": "Runic Ward",
+    "description": "+4% Magic Resistance",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "irons_spellbooks:blank_rune"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_resistance",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "arc_consume": {
+    "title": "Alchemical Draughts",
+    "description": "+5% Consuming Speed",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "thaumaturge:salis_mundus"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:consuming_speed",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "arc_nat_regen": {
+    "title": "Aetheric Mending",
+    "description": "+4% Natural Regeneration",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "ars_nouveau:magebloom_fiber"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:natural_regeneration",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "arc_cap_aegis": {
+    "title": "Prismatic Aegis",
+    "description": "+12% Magic Resistance & +15% Consuming Speed",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "thaumaturge:essentia_crystal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_resistance",
+          "value": 0.12,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:consuming_speed",
+          "value": 0.15,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "size": 1.25
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "content": {
+    "ad_gas_tank": {
+      "type": "item",
+      "content": "ad_astra:gas_tank",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 1250,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.85,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "ad_astra:steel_plate"
+        }
+      ]
+    },
+    "ad_oxygen_bucket": {
+      "type": "item",
+      "content": "ad_astra:oxygen_bucket",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 1100,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.85
+    },
+    "stellaris_fuel_bucket": {
+      "type": "item",
+      "content": "stellaris:fuel_bucket",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 1350,
+      "rarity": "RARE",
+      "weightMult": 0.7,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "ad_astra:fuel_bucket"
+        }
+      ]
+    },
+    "pnc_pressure_gauge": {
+      "type": "item",
+      "content": "pneumaticcraft:pressure_gauge",
+      "amount": {
+        "min": 2,
+        "max": 5
+      },
+      "unitWorth": 720,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.95,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "pneumaticcraft:ingot_iron_compressed"
+        }
+      ]
+    },
+    "sub_pressure_goggles": {
+      "type": "item",
+      "content": "create_submarine:pressure_goggles",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1600,
+      "rarity": "RARE",
+      "weightMult": 0.55
+    },
+    "sub_membrane": {
+      "type": "item",
+      "content": "create_submarine:phycological_membrane",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 460,
+      "weightMult": 1.0
+    },
+    "cc_disk": {
+      "type": "item",
+      "content": "computercraft:disk",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 480,
+      "weightMult": 0.9
+    },
+    "cc_wireless_modem": {
+      "type": "item",
+      "content": "computercraft:wireless_modem_normal",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 1100,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.75
+    }
+  }
+}

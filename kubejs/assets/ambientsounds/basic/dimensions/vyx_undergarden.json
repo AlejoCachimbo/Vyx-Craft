@@ -1,0 +1,55 @@
+{
+  "name": "vyx_undergarden",
+  "dimension-names": [
+    "undergarden:undergarden"
+  ],
+  "rain": false,
+  "storm": false,
+  "biome-selector": {
+    "always": false
+  },
+  "regions": [
+    {
+      "name": "undergarden_depths",
+      "sounds": [
+        {
+          "name": "cave-water",
+          "category": "cave",
+          "files": [
+            "ambientsounds:cave.cave-water1",
+            "ambientsounds:cave.cave-water2",
+            "ambientsounds:cave.cave-water3",
+            "ambientsounds:cave.cave-water4",
+            "ambientsounds:cave.cave-water5"
+          ],
+          "length": {
+            "min": 400,
+            "max": 800
+          },
+          "transition": 200,
+          "volume": 0.35
+        },
+        {
+          "name": "underworld",
+          "category": "cave",
+          "files": [
+            "ambientsounds:cave.underworld"
+          ],
+          "volume": 0.25
+        },
+        {
+          "name": "mushroom-ambience",
+          "category": "animal",
+          "files": [
+            "ambientsounds:animals.special-mushroom-fields"
+          ],
+          "pause": {
+            "min": 600,
+            "max": 2000
+          },
+          "volume": 0.35
+        }
+      ]
+    }
+  ]
+}

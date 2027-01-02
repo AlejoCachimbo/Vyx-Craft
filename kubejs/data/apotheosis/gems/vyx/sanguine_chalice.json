@@ -1,0 +1,111 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "vampirism"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "neovitae"
+    }
+  ],
+  "type": "apotheosis:gem",
+  "unique": true,
+  "min_purity": "flawed",
+  "constraints": {
+    "dimensions": [
+      "minecraft:overworld",
+      "neovitae:dungeon",
+      "minecraft:the_nether"
+    ]
+  },
+  "weights": {
+    "frontier": {
+      "weight": 45,
+      "quality": 1.2
+    },
+    "ascent": {
+      "weight": 45,
+      "quality": 1.5
+    },
+    "summit": {
+      "weight": 50,
+      "quality": 2.0
+    },
+    "pinnacle": {
+      "weight": 50,
+      "quality": 2.0
+    }
+  },
+  "bonuses": [
+    {
+      "type": "apotheosis:multi_attribute",
+      "desc": "bonus.apotheosis:multi_attr.desc.and",
+      "gem_class": {
+        "key": "light_weapon",
+        "types": [
+          "apotheosis:melee_weapon",
+          "apotheosis:trident"
+        ]
+      },
+      "modifiers": [
+        {
+          "attribute": "neovitae:blood_siphon",
+          "operation": "add_value",
+          "values": {
+            "flawed": 0.04,
+            "normal": 0.07,
+            "flawless": 0.11,
+            "perfect": 0.15
+          }
+        },
+        {
+          "attribute": "apothic_attributes:life_steal",
+          "operation": "add_value",
+          "values": {
+            "flawed": 0.02,
+            "normal": 0.035,
+            "flawless": 0.05,
+            "perfect": 0.075
+          }
+        }
+      ]
+    },
+    {
+      "type": "apotheosis:attribute",
+      "gem_class": "apotheosis:helmet",
+      "attribute": "vampirism:sundamage",
+      "operation": "add_multiplied_base",
+      "values": {
+        "flawed": -0.1,
+        "normal": -0.18,
+        "flawless": -0.28,
+        "perfect": -0.4
+      }
+    },
+    {
+      "type": "apotheosis:attribute",
+      "gem_class": "apotheosis:chestplate",
+      "attribute": "vampirism:blood_exhaustion",
+      "operation": "add_multiplied_base",
+      "values": {
+        "flawed": -0.08,
+        "normal": -0.15,
+        "flawless": -0.22,
+        "perfect": -0.32
+      }
+    },
+    {
+      "type": "apotheosis:attribute",
+      "gem_class": "apotheosis:shield",
+      "attribute": "neovitae:blood_shield",
+      "operation": "add_value",
+      "values": {
+        "flawed": 0.05,
+        "normal": 0.1,
+        "flawless": 0.16,
+        "perfect": 0.24
+      }
+    }
+  ]
+}

@@ -1,0 +1,357 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "eternal_starlight:abysslate",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:blue_starlight_crystal_block",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:chiseled_grimstone",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:chiseled_polished_abysslate",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:chiseled_polished_thermabysslate",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:chiseled_toxite",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:chiseled_voidstone",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:cobbled_grimstone",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:cobbled_grimstone_slab",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:cobbled_grimstone_stairs",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:cobbled_grimstone_wall",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:cobbled_voidstone",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:cobbled_voidstone_slab",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:cobbled_voidstone_stairs",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:cobbled_voidstone_wall",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:cracked_grimstone_bricks",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:cracked_grimstone_tiles",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:cracked_voidstone_bricks",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:cracked_voidstone_tiles",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:glowing_grimstone",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:glowing_voidstone",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:grimstone",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:grimstone_brick_slab",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:grimstone_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:grimstone_brick_wall",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:grimstone_bricks",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:grimstone_slab",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:grimstone_stairs",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:grimstone_tile_slab",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:grimstone_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:grimstone_tile_wall",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:grimstone_tiles",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:grimstone_wall",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:polished_abysslate",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:polished_abysslate_brick_slab",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:polished_abysslate_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:polished_abysslate_brick_wall",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:polished_abysslate_bricks",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:polished_abysslate_slab",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:polished_abysslate_stairs",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:polished_abysslate_wall",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:polished_grimstone",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:polished_grimstone_slab",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:polished_grimstone_stairs",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:polished_grimstone_tile_slab",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:polished_grimstone_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:polished_grimstone_tile_wall",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:polished_grimstone_tiles",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:polished_grimstone_wall",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:polished_thermabysslate",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:polished_thermabysslate_brick_slab",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:polished_thermabysslate_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:polished_thermabysslate_brick_wall",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:polished_thermabysslate_bricks",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:polished_thermabysslate_slab",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:polished_thermabysslate_stairs",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:polished_thermabysslate_wall",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:polished_toxite",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:polished_toxite_slab",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:polished_toxite_stairs",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:polished_toxite_wall",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:polished_voidstone",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:polished_voidstone_slab",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:polished_voidstone_stairs",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:polished_voidstone_wall",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:red_starlight_crystal_block",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:thermabysslate",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:toxite",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:toxite_brick_slab",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:toxite_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:toxite_brick_wall",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:toxite_bricks",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:toxite_slab",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:toxite_stairs",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:toxite_wall",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:voidstone",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:voidstone_brick_slab",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:voidstone_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:voidstone_brick_wall",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:voidstone_bricks",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:voidstone_slab",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:voidstone_spike",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:voidstone_stairs",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:voidstone_tile_slab",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:voidstone_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:voidstone_tile_wall",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:voidstone_tiles",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:voidstone_wall",
+      "required": false
+    }
+  ]
+}

@@ -225,7 +225,8 @@ def main() -> None:
         hfmt = meta["download"].get("hash-format", "").lower()
         # A candidate is only trusted when it matches the metafile's declared hash:
         # a stale cache entry under the same filename must never mint a wrong manifest hash.
-        local_candidates = [REPO_ROOT / dest_rel, REPO_ROOT / "archive" / fn, cache_dir / fn]
+        companion_dists = sorted((REPO_ROOT / "scripts").glob(f"vyx-*/dist/{fn}"))
+        local_candidates = [REPO_ROOT / dest_rel, REPO_ROOT / "dist" / fn, *companion_dists, REPO_ROOT / "archive" / fn, cache_dir / fn]
         src = next((p for p in local_candidates if p.exists() and verify_declared(p, expected, hfmt)), None)
         if src is None:
             cached = cache_dir / fn

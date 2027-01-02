@@ -4,24 +4,28 @@ Open any of the **5 Main Paths** to see its **6 Specializations** as connected b
 
 Travel is baked directly across all 5 paths (trains, airships, rockets, waystones, and planar rifts). **MineColonies** sits on the Campaign Map as an optional baseline settlement line, and **Farmer's Delight + Campfire Feasts** are baseline utilities available to every playstyle.
 
-To win **Champions of Vyx-Craft**, complete the [15 Main Story Boss contracts across Tiers 1–5](PROGRESSION.md#main-story-bosses) and **The Chaos Guardian**. The Hunt Board’s **27 Optional Bosses** include The Ender Keeper and Lady Luna — they are also featured as trials inside the **50 Apex Specialization** trees. Clear all 42 contracts for the optional **Master Hunter** badge.
+To win **Champions of Vyx-Craft**, complete the [15 Main Story Boss contracts across Tiers 1–5](PROGRESSION.md#main-story-bosses) and **The Chaos Guardian**. The Hunt Board’s **27 Optional Bosses** include The Ender Keeper and Lady Luna — they are also featured as trials inside the **110 Apex Specialization** trees. Clear all 42 contracts for the optional **Master Hunter** badge.
 
 ---
 
 ## How Paths, Emblems, Paragons, Crests & Path Harmony Work
 
 - **Main Paths (5):** Broad pillars in the questbook — **The Engineer**, **The Archmage**, **The Occultist**, **The Warrior**, and **The Primordial**. Finishing one awards its Main Path Emblem (`vyx:emblem_engineer`, `vyx:emblem_archmage`, `vyx:emblem_occultist`, `vyx:emblem_warrior`, `vyx:emblem_primordial`).
-- **Specializations (30):** 6 branches per Main Path, each awarding its own Emblem (`vyx:emblem_<slug>`) and ending with a **Tier-3 Gateway Milestone**.
-- **Triple-Combined Apex Specializations (50):** Organized across **6 sidebar folders**:
-  - **Apex • Pure Path Masters (10)** — 2 Pure Masters per Main Path
-  - **Apex • Magitech & Industry (8)**
-  - **Apex • War, Steel & Ordnance (8)**
-  - **Apex • Blood, Soul & Dark Arts (8)**
-  - **Apex • Beasts, Wilds & Primal (8)**
-  - **Apex • Arcana, Realms & Relics (8)**
-  Every one of the 30 Specializations feeds into **exact 5 Apex Specializations** (1 Pure + 4 Cross-Path) with **zero pair overlap**. Each Apex requires **all 3 parent Tier-3 Gateways** — and in **FTB Teams co-op**, a 3-player party can split one Gateway each to unlock an Apex together! Craft its **Apex Crest** (`vyx:crest_<slug>`) and attune it into Slot 2.
+- **Specializations (30):** 6 Staged-Diamond multi-route branches per Main Path, each awarding its own Emblem (`vyx:emblem_<slug>`) and ending with a **Tier-3 Gateway Milestone** reachable via any single mod lane.
+- **Triple-Combined Apex Specializations (110):**
+  - **30 Pure Path Masters (6 per Main Path)** — placed directly on the Right Wing of their own Main Path page.
+  - **80 Cross-Path Hybrids** organized into **8 unified Cross-Path Atlases** (10 Apexes each):
+    - **Apex • Magitech & Forge (10)**
+    - **Apex • Engines, Rails & Sky (10)**
+    - **Apex • War, Steel & Ordnance (10)**
+    - **Apex • Blood, Blade & Shadow (10)** — headlined by **Blood Dragon**
+    - **Apex • Coven, Soul & Necromancy (10)**
+    - **Apex • Dragon, Beast & Tide (10)** — headlined by **Dragon Sorcerer**
+    - **Apex • Starlight, Rift & Runes (10)**
+    - **Apex • Realms, Relics & Convergence (10)**
+  Every one of the 30 Specializations feeds into **exact 11 Apex Specializations** (3 Pure + 8 Cross-Path) with **zero duplicate triples**. Each Apex requires **all 3 parent Tier-3 Gateways** — and in **FTB Teams co-op**, a 3-player party can split one Gateway each to unlock an Apex together! Craft its **Apex Crest** (`vyx:crest_<slug>`) via the classic 6-item recipe or the 3-Emblem Catalyst shortcut and attune it into Slot 2.
 - **2-Slot Active Buff System + Paragon Ascension + Path Harmony:**
-  - **Slot 1 — Main Path Emblem (or Paragon Emblem):** Equip 1 Main Path Emblem (`vyx:emblem_<main>`). Completing **both Pure Path Masters** of that Main Path ascends it into a **Paragon Emblem** (`vyx:paragon_<main>`) with massively upgraded stats and traits.
+  - **Slot 1 — Main Path Emblem (or Paragon Emblem):** Equip 1 Main Path Emblem (`vyx:emblem_<main>`). Completing **any 2 of the 6 Pure Path Masters** of that Main Path ascends it into a **Paragon Emblem** (`vyx:paragon_<main>`) with massively upgraded stats and traits (and completing all 6 earns the optional Supreme Path Master badge).
   - **Slot 2 — Specialization Emblem or Apex Crest:** Equip 1 Specialization Emblem (`vyx:emblem_<spec>`) **or** 1 Apex Crest (`vyx:crest_<apex>`).
   - **Path Harmony:** Matching Slot 2's parents to your Slot 1 Main Path grants **`+10%` Resonance** for 1–2 matching parents, or **`+20%` Resonance and `-1s` cooldown** for **3/3 Pure Mastery**.
   - **Controls:** Right-click an Emblem or Crest to attune it, **Shift+Right-Click** to clear a slot, and run **`/vyx buffs`** to inspect both active slots, Paragon status, and Path Harmony bonuses.
@@ -66,6 +70,6 @@ Start with **Werewolves**, **Ice & Fire**, **Aquamirae**, **Naturalist**, **Crit
 
 ## Next Steps
 
-- See **[Paths](PATHS.md)** for the auto-generated complete reference of all 5 Main Paths, 30 Specializations, 50 Apex Specializations across 6 folders, Paragon Emblems, exact stats, and all 12 Keystones.
+- See **[Paths](PATHS.md)** for the auto-generated complete reference of all 5 Main Paths, 30 Specializations, 110 Apex Specializations (30 Pure Masters inline + 80 Cross-Path Hybrids across 8 Atlases), Paragon Emblems, exact stats, and all 12 Keystones.
 - See **[Progression](PROGRESSION.md)** for how the five paths move through Tiers 1–5 and unlock every dimension.
 - Open the questbook (`J`) and check **Welcome to Vyx-Craft** to view the paths in game, and run **`/vyx buffs`** at any time to inspect your active 2-Slot loadout and Path Harmony.

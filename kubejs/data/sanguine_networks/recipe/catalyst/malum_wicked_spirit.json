@@ -1,0 +1,14 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "malum"
+    }
+  ],
+  "type": "sanguine_networks:catalyst",
+  "catalyst": {
+    "item": "malum:wicked_spirit"
+  },
+  "multiplier": 1.75,
+  "uses": 30
+}

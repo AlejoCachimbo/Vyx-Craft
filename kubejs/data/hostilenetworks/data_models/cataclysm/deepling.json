@@ -1,0 +1,42 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "cataclysm"
+    }
+  ],
+  "entity": "cataclysm:deepling",
+  "variants": [
+    "cataclysm:deepling_angler",
+    "cataclysm:deepling_brute",
+    "cataclysm:deepling_priest",
+    "cataclysm:deepling_warlock"
+  ],
+  "name_color": "#1D3557",
+  "display": {
+    "scale": 0.8
+  },
+  "sim_cost": 1280,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "vyx.hnn.trivia.cataclysm_deepling",
+  "fabricator_drops": [
+    {
+      "id": "cataclysm:crystallized_coral_fragments",
+      "count": 8
+    },
+    {
+      "id": "cataclysm:lacrima",
+      "count": 6
+    },
+    {
+      "id": "minecraft:nautilus_shell",
+      "count": 6
+    }
+  ]
+}

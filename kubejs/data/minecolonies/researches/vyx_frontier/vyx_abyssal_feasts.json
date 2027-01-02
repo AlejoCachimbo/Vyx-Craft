@@ -1,0 +1,31 @@
+{
+  "branch": "minecolonies:vyx_frontier",
+  "name": "Realm & Abyssal Banquets",
+  "subtitle": "Unlocks cross-realm Delight stews, seafood platters, and specialty bakery loaves.",
+  "researchLevel": 4,
+  "icon": "hybrid_aquatic:cooked_lobster_tail",
+  "costs": [
+    {
+      "item": "hybrid_aquatic:cooked_fish_steak",
+      "count": 16
+    },
+    {
+      "item": "aethersdelight:ginger",
+      "count": 16
+    }
+  ],
+  "requirements": [
+    {
+      "type": "minecolonies:building",
+      "building": "minecolonies:kitchen",
+      "level": 4
+    }
+  ],
+  "effects": [
+    {
+      "id": "minecolonies:effects/vyx_abyssal_feasts_unlock",
+      "level": 1
+    }
+  ],
+  "parentResearch": "minecolonies:vyx_frontier/vyx_delight_kitchen"
+}

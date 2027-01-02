@@ -1,0 +1,30 @@
+{
+  "branch": "minecolonies:vyx_frontier",
+  "name": "Source Scriptorium",
+  "subtitle": "Trains the Colony Enchanter in Ars parchments and common arcane inks.",
+  "researchLevel": 2,
+  "icon": "ars_nouveau:source_gem",
+  "costs": [
+    {
+      "item": "ars_nouveau:source_gem",
+      "count": 16
+    },
+    {
+      "item": "irons_spellbooks:arcane_essence",
+      "count": 16
+    }
+  ],
+  "requirements": [
+    {
+      "type": "minecolonies:building",
+      "building": "minecolonies:enchanter",
+      "level": 2
+    }
+  ],
+  "effects": [
+    {
+      "id": "minecolonies:effects/vyx_source_scribes_unlock",
+      "level": 1
+    }
+  ]
+}

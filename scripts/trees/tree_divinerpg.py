@@ -3,7 +3,7 @@
 TREES = [
     {
         "slug": "divinerpg",
-        "group": "realms",
+        "group": "endgame",
         "title": "DivineRPG • Realms, Altars & Bosses",
         "icon": "divinerpg:rupee_shickaxe",
         "links": [

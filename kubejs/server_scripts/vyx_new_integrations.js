@@ -1310,19 +1310,7 @@ ServerEvents.recipes(event => {
   // 3. CROSS-MOD INTEGRATION RECIPES (alternate routes at a similar cost to the original)
   // =========================================================================
 
-  // --- A. Vampirism Blood <-> NeoVitae & EvilCraft (4 recipes) ---
-  event.custom({
-    type: 'create:mixing',
-    ingredients: [{ type: 'neoforge:single', fluid: 'vampirism:blood', amount: 250 }],
-    results: [{ id: 'neovitae:essentia_vitae_source', amount: 250 }],
-  }).id('vyx:ni_vampirism_blood_to_neovitae')
-
-  event.custom({
-    type: 'create:mixing',
-    ingredients: [{ type: 'neoforge:single', fluid: 'neovitae:essentia_vitae_source', amount: 250 }],
-    results: [{ id: 'vampirism:blood', amount: 250 }],
-  }).id('vyx:ni_neovitae_blood_to_vampirism')
-
+  // --- A. Vampirism Blood <-> NeoVitae & EvilCraft (2 recipes; Create Mixing blood ring lives in vyx_blood_energy_compat.js) ---
   event.custom({
     type: 'evilcraft:blood_infuser',
     input_item: { item: 'vampirism:vampire_blood_bottle' },

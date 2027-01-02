@@ -1,0 +1,30 @@
+{
+  "branch": "minecolonies:vyx_frontier",
+  "name": "Frontier Herbalism",
+  "subtitle": "Equips the Colony Alchemist to cure sage, weave infused cloth, and compound salves.",
+  "researchLevel": 2,
+  "icon": "hexerei:sage",
+  "costs": [
+    {
+      "item": "hexalia:salt",
+      "count": 16
+    },
+    {
+      "item": "hexerei:sage",
+      "count": 16
+    }
+  ],
+  "requirements": [
+    {
+      "type": "minecolonies:building",
+      "building": "minecolonies:alchemist",
+      "level": 2
+    }
+  ],
+  "effects": [
+    {
+      "id": "minecolonies:effects/vyx_herbalism_unlock",
+      "level": 1
+    }
+  ]
+}

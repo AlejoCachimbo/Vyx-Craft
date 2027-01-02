@@ -1,0 +1,302 @@
+{
+  "definitions": [
+    {
+      "index": 3,
+      "priority": 100,
+      "startColor": "5_#8B5CF6_#FFD447_#22D3EE",
+      "endColor": "#3B1D6E",
+      "bgStartColor": "#F00D081C",
+      "bgEndColor": "#F0180E2E",
+      "selectors": [
+        "vyx:sigil_convergence",
+        "vyx:remembrance_convergence",
+        "vyx:seal_of_realms",
+        "vyx:seal_of_cosmos"
+      ]
+    },
+    {
+      "index": 1,
+      "priority": 95,
+      "startColor": "6_#FFD447_#FF6B1A_#FFE896",
+      "endColor": "#9E2A0B",
+      "bgStartColor": "#F01A0C08",
+      "bgEndColor": "#F0261108",
+      "selectors": [
+        "vyx:tier_5_catalyst",
+        "@draconicevolution+!epic",
+        "@draconicevolution+%Chaotic",
+        "@draconicevolution+%Draconic",
+        "mekanism:mekasuit_helmet",
+        "mekanism:mekasuit_bodyarmor",
+        "mekanism:mekasuit_pants",
+        "mekanism:mekasuit_boots",
+        "mekanism:meka_tool",
+        "mekanism:pellet_antimatter",
+        "cataclysm:the_incinerator",
+        "cataclysm:gauntlet_of_guard",
+        "cataclysm:gauntlet_of_bulwark",
+        "cataclysm:gauntlet_of_maelstrom",
+        "@ad_astra+%Calorite",
+        "@ad_astra+%Jet Suit",
+        "@stellaris+%Corronium",
+        "@stellaris+%Neptunium"
+      ]
+    },
+    {
+      "index": 2,
+      "priority": 90,
+      "startColor": "7_#FFF0A6_#E8BD48_#C494F5",
+      "endColor": "#8F5E12",
+      "bgStartColor": "#F0171108",
+      "bgEndColor": "#F01F160A",
+      "selectors": [
+        "$vyx:paragon_emblems",
+        "vyx:paragon_engineer",
+        "vyx:paragon_archmage",
+        "vyx:paragon_occultist",
+        "vyx:paragon_warrior",
+        "vyx:paragon_primordial"
+      ]
+    },
+    {
+      "index": 4,
+      "priority": 85,
+      "startColor": "#F2C034",
+      "endColor": "#A87016",
+      "bgStartColor": "#F017130B",
+      "bgEndColor": "#F01F190D",
+      "selectors": [
+        "$vyx:pure_apex_crests"
+      ]
+    },
+    {
+      "index": 5,
+      "priority": 84,
+      "startColor": "8_#A855F7_#22D3EE_#F59E0B",
+      "endColor": "#4C1D95",
+      "bgStartColor": "#F0100D1E",
+      "bgEndColor": "#F018122C",
+      "selectors": [
+        "$vyx:hybrid_apex_crests"
+      ]
+    },
+    {
+      "index": 6,
+      "priority": 80,
+      "startColor": "#FF8C42",
+      "endColor": "#B8292F",
+      "bgStartColor": "#F01C0C0C",
+      "bgEndColor": "#F0241010",
+      "selectors": [
+        "vyx:sigil_mars_broodmother",
+        "vyx:remembrance_mars_broodmother",
+        "vyx:sigil_venus_matriarch",
+        "vyx:remembrance_venus_matriarch",
+        "vyx:sigil_mercury_courier",
+        "vyx:remembrance_mercury_courier",
+        "vyx:sigil_jupiter_storm",
+        "vyx:remembrance_jupiter_storm"
+      ]
+    },
+    {
+      "index": 7,
+      "priority": 79,
+      "startColor": "#B45CFF",
+      "endColor": "#189AB4",
+      "bgStartColor": "#F0100A1F",
+      "bgEndColor": "#F0141428",
+      "selectors": [
+        "vyx:sigil_outer_warden",
+        "vyx:remembrance_outer_warden",
+        "vyx:sigil_hollow_choir",
+        "vyx:remembrance_hollow_choir",
+        "vyx:sigil_void_herald",
+        "vyx:remembrance_void_herald"
+      ]
+    },
+    {
+      "index": 8,
+      "priority": 78,
+      "startColor": "#60A5FA",
+      "endColor": "#2E7D32",
+      "bgStartColor": "#F00C1524",
+      "bgEndColor": "#F00F1E18",
+      "selectors": [
+        "vyx:sigil_rotking",
+        "vyx:remembrance_rotking",
+        "vyx:sigil_fallen_constellation",
+        "vyx:remembrance_fallen_constellation",
+        "vyx:sigil_sanguine_sovereign",
+        "vyx:remembrance_sanguine_sovereign"
+      ]
+    },
+    {
+      "index": 9,
+      "priority": 77,
+      "startColor": "#CBD5E1",
+      "endColor": "#64748B",
+      "bgStartColor": "#F012161E",
+      "bgEndColor": "#F0181E28",
+      "selectors": [
+        "vyx:sigil_briar_king",
+        "vyx:remembrance_briar_king",
+        "vyx:sigil_tempest_wyrm",
+        "vyx:remembrance_tempest_wyrm",
+        "vyx:sigil_cinderlord",
+        "vyx:remembrance_cinderlord",
+        "vyx:sigil_drowned_regent",
+        "vyx:remembrance_drowned_regent"
+      ]
+    },
+    {
+      "index": 10,
+      "priority": 70,
+      "startColor": "#F0BE60",
+      "endColor": "#22D3EE",
+      "bgStartColor": "#F014120C",
+      "bgEndColor": "#F00E1B20",
+      "selectors": [
+        "vyx:emblem_engineer"
+      ]
+    },
+    {
+      "index": 10,
+      "priority": 70,
+      "startColor": "#B09CFC",
+      "endColor": "#6468DC",
+      "bgStartColor": "#F0110E22",
+      "bgEndColor": "#F0161430",
+      "selectors": [
+        "vyx:emblem_archmage"
+      ]
+    },
+    {
+      "index": 10,
+      "priority": 70,
+      "startColor": "#E83546",
+      "endColor": "#660A18",
+      "bgStartColor": "#F01A080C",
+      "bgEndColor": "#F0240C12",
+      "selectors": [
+        "vyx:emblem_occultist"
+      ]
+    },
+    {
+      "index": 10,
+      "priority": 70,
+      "startColor": "#E8EEF6",
+      "endColor": "#FFD447",
+      "bgStartColor": "#F014161C",
+      "bgEndColor": "#F01E190C",
+      "selectors": [
+        "vyx:emblem_warrior"
+      ]
+    },
+    {
+      "index": 10,
+      "priority": 70,
+      "startColor": "#9AE478",
+      "endColor": "#266830",
+      "bgStartColor": "#F00C180E",
+      "bgEndColor": "#F0102014",
+      "selectors": [
+        "vyx:emblem_primordial"
+      ]
+    },
+    {
+      "index": 11,
+      "priority": 65,
+      "startColor": "#93C5FD",
+      "endColor": "#3B82F6",
+      "bgStartColor": "#F00D1422",
+      "bgEndColor": "#F0101B30",
+      "selectors": [
+        "$vyx:spec_emblems"
+      ]
+    },
+    {
+      "index": 12,
+      "priority": 62,
+      "startColor": "#2DD4BF",
+      "endColor": "#D97706",
+      "bgStartColor": "#F00E1B1A",
+      "bgEndColor": "#F01D140A",
+      "selectors": [
+        "$vyx:keystones"
+      ]
+    },
+    {
+      "index": 13,
+      "priority": 60,
+      "startColor": "#C084FC",
+      "endColor": "#581C87",
+      "bgStartColor": "#F0140A20",
+      "bgEndColor": "#F01B0E2E",
+      "selectors": [
+        "vyx:tier_4_catalyst"
+      ]
+    },
+    {
+      "index": 13,
+      "priority": 60,
+      "startColor": "#60A5FA",
+      "endColor": "#1E3A8A",
+      "bgStartColor": "#F00B1324",
+      "bgEndColor": "#F00F1B33",
+      "selectors": [
+        "vyx:tier_3_catalyst"
+      ]
+    },
+    {
+      "index": 13,
+      "priority": 60,
+      "startColor": "#FBBF24",
+      "endColor": "#B45309",
+      "bgStartColor": "#F01C1308",
+      "bgEndColor": "#F024180A",
+      "selectors": [
+        "vyx:tier_2_catalyst"
+      ]
+    },
+    {
+      "index": 13,
+      "priority": 60,
+      "startColor": "#D6A86E",
+      "endColor": "#785328",
+      "bgStartColor": "#F018120B",
+      "bgEndColor": "#F020180E",
+      "selectors": [
+        "vyx:tier_1_catalyst"
+      ]
+    },
+    {
+      "index": 13,
+      "priority": 60,
+      "startColor": "#5EEAD4",
+      "endColor": "#0F766E",
+      "bgStartColor": "#F00B1A19",
+      "bgEndColor": "#F00E2422",
+      "selectors": [
+        "vyx:twilight_key"
+      ]
+    },
+    {
+      "index": 14,
+      "priority": 55,
+      "startColor": "#A855F7",
+      "endColor": "#0E7490",
+      "bgStartColor": "#F0110B1E",
+      "bgEndColor": "#F00B1924",
+      "selectors": [
+        "@deeperdarker+%Warden",
+        "@thaumaturge+%Void",
+        "@thaumaturge+%Eldritch",
+        "@enderio+%End Steel",
+        "@eternal_starlight+%Aethersent",
+        "apotheosis:godforged_pearl",
+        "irons_spellbooks:eldritch_manuscript",
+        "^Mythic"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "content": {
+    "malum_wicked": {
+      "type": "item",
+      "content": "malum:wicked_spirit",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 460,
+      "weightMult": 1.0
+    },
+    "malum_arcane": {
+      "type": "item",
+      "content": "malum:arcane_spirit",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 460,
+      "weightMult": 1.0
+    },
+    "malum_blazing_quartz": {
+      "type": "item",
+      "content": "malum:blazing_quartz",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 520,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.9
+    },
+    "goety_jade": {
+      "type": "item",
+      "content": "goety:jade",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 850,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.8
+    },
+    "goety_magic_emerald": {
+      "type": "item",
+      "content": "goety:magic_emerald",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 1350,
+      "rarity": "RARE",
+      "weightMult": 0.55
+    },
+    "goety_empty_focus": {
+      "type": "item",
+      "content": "goety:empty_focus",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 1100,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.7
+    },
+    "evilcraft_blood": {
+      "type": "item",
+      "content": "evilcraft:condensed_blood",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 480,
+      "weightMult": 1.0,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "evilcraft:dark_gem"
+        }
+      ]
+    },
+    "tombstone_scroll": {
+      "type": "item",
+      "content": "tombstone:magic_scroll",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 900,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.8,
+      "forbids": [
+        {
+          "type": "item",
+          "content": "tombstone:grave_dust"
+        }
+      ]
+    },
+    "hexerei_fabric": {
+      "type": "item",
+      "content": "hexerei:infused_fabric",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 760,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.8
+    },
+    "vamp_garlic_soup": {
+      "type": "item",
+      "content": "vampiresdelight:garlic_soup",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 650,
+      "weightMult": 0.7
+    }
+  }
+}

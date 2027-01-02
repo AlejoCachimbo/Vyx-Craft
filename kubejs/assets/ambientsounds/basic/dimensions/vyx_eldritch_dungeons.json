@@ -1,0 +1,40 @@
+{
+  "name": "vyx_eldritch_dungeons",
+  "dimension-names": [
+    "thaumaturge:outer_lands",
+    "neovitae:dungeon",
+    "divinerpg:arcana",
+    "divinerpg:mortum",
+    "divinerpg:vethea"
+  ],
+  "rain": false,
+  "storm": false,
+  "biome-selector": {
+    "always": false
+  },
+  "regions": [
+    {
+      "name": "eldritch_dread",
+      "volume": 0.3,
+      "sound-collections": [
+        "suspense"
+      ],
+      "sounds": [
+        {
+          "name": "cave-deep",
+          "category": "cave",
+          "files": [
+            "ambientsounds:cave.cave-deep1",
+            "ambientsounds:cave.cave-deep2"
+          ],
+          "length": {
+            "min": 500,
+            "max": 900
+          },
+          "transition": 200,
+          "volume": 0.35
+        }
+      ]
+    }
+  ]
+}

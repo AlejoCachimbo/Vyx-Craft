@@ -15,7 +15,7 @@ SEED_ONCE = (
     "config/DistantHorizons.toml",
     "config/clientsort.json",
     "config/ftbchunks-client.snbt",
-    "config/sound_physics_remastered/*",
+    "config/sound_physics_remastered/soundphysics.properties",
     "config/xaero/*",
     "config/jade/*",
     "config/*-client.toml",

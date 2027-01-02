@@ -1,0 +1,88 @@
+{
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "metal",
+      "basic"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "item": "create:andesite_alloy"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FF8C928E",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "translate": "material.vyx.andesite_alloy"
+    },
+    "name_prefix": ""
+  },
+  "properties": {
+    "silentgear:main": {
+      "armor": 15,
+      "armor/boots": 2,
+      "armor/chestplate": 6,
+      "armor/helmet": 2,
+      "armor/leggings": 5,
+      "armor_durability": 16,
+      "magic_armor": 5,
+      "armor_toughness": 1,
+      "attack_damage": 2.25,
+      "attack_speed": 0.0,
+      "charging_value": 0.75,
+      "draw_speed": 0.0,
+      "durability": 310,
+      "enchantment_value": 11,
+      "harvest_speed": 5.5,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",
+        "level_hint": "2",
+        "name": "iron"
+      },
+      "magic_damage": 1,
+      "projectile_accuracy": 1.05,
+      "projectile_speed": 1.0,
+      "ranged_damage": 1.12,
+      "rarity": 22,
+      "traits": [
+        {
+          "conditions": [
+            {
+              "type": "silentgear:material_ratio",
+              "ratio": 0.5
+            }
+          ],
+          "level": 2,
+          "trait": "silentgear:malleable"
+        },
+        {
+          "conditions": [
+            {
+              "type": "silentgear:material_ratio",
+              "ratio": 0.5
+            }
+          ],
+          "level": 1,
+          "trait": "silentgear:sturdy"
+        }
+      ]
+    },
+    "silentgear:rod": {
+      "durability": {
+        "operation": "MULTIPLY_BASE",
+        "value": 0.08
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:malleable"
+        }
+      ]
+    }
+  }
+}

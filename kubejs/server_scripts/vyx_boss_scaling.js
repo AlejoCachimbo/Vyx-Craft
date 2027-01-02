@@ -100,6 +100,10 @@ function vyxClearBossScaling(entity) {
   pdata.putBoolean('vyx_party_locked', false)
   pdata.putDouble('vyx_party_mult', 1.0)
   pdata.putBoolean('vyx_boss_v2', false)
+  pdata.remove('vyx_tier')
+  pdata.remove('vyx_hit_cap')
+  pdata.remove('vyx_mini')
+  pdata.remove('vyx_scaled_hp')
 }
 
 function vyxSchedulePartyResetCheck(entity) {
@@ -192,6 +196,10 @@ function vyxApplyBossScaling(entity, preserveHpRatio) {
   }
 
   pdata.putBoolean('vyx_boss_v2', true)
+  pdata.putInt('vyx_tier', Number(target.tier || 1))
+  pdata.putFloat('vyx_hit_cap', Number(target.hitCap || 0))
+  pdata.putBoolean('vyx_mini', Boolean(target.mini))
+  if (newMax > 0) pdata.putDouble('vyx_scaled_hp', newMax)
   return true
 }
 

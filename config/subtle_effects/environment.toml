@@ -16,7 +16,14 @@ mushroomSporeBiomes = [
     "undergarden:indigo_mushroom_bog",
     "undergarden:ink_mushroom_bog",
     "undergarden:puff_mushroom_forest",
-    "undergarden:veil_mushroom_bog"
+    "undergarden:veil_mushroom_bog",
+    "regions_unexplored:mycotoxic_undergrowth",
+    "undergarden:smogstem_forest",
+    "undergarden:wigglewood_forest",
+    "undergarden:rogdorium_grove",
+    "divinerpg:wildwood",
+    "divinerpg:vethea/dream_grounds",
+    "divinerpg:vethea/hyrelands"
 ]
 pollenDensity = 0.75
 pollenBiomes = [
@@ -37,14 +44,35 @@ pollenBiomes = [
     "twilightforest:enchanted_forest",
     "twilightforest:firefly_forest",
     "aether:skyroot_meadow",
-    "aether:skyroot_grove"
+    "aether:skyroot_grove",
+    "aether:skyroot_forest",
+    "deep_aether:aerglow_forest",
+    "deep_aether:blue_aerglow_forest",
+    "deep_aether:mystic_aerglow_forest",
+    "deep_aether:golden_heights",
+    "deep_aether:aerlavender_fields",
+    "eternal_starlight:starlight_forest",
+    "eternal_starlight:scarlet_forest",
+    "thaumaturge:magical_forest",
+    "divinerpg:eden",
+    "divinerpg:eden/forest",
+    "divinerpg:eden/plains",
+    "regions_unexplored:glistering_meadow",
+    "regions_unexplored:autumnal_maple_forest",
+    "terralith:amethyst_rainforest",
+    "terralith:skylands_spring"
 ]
 sculkDustDensity = 0.25
 sculkDustBiomes = [
     "minecraft:deep_dark",
     "deeperdarker:echoing_forest",
     "deeperdarker:overcast_columns",
-    "deeperdarker:blooming_caverns"
+    "deeperdarker:blooming_caverns",
+    "deeperdarker:deeplands",
+    "thaumaturge:tainted_lands",
+    "thaumaturge:eldritch",
+    "eternal_starlight:dark_swamp",
+    "divinerpg:mortum"
 ]
 
 [geysers]
@@ -53,7 +81,15 @@ flameGeyserSpawnChance = 5
 flameGeyserSpawnableBlocks = [
     "minecraft:netherrack",
     "minecraft:blackstone",
-    "minecraft:soul_soil"
+    "minecraft:soul_soil",
+    "minecraft:magma_block",
+    "ad_astra:venus_stone",
+    "ad_astra:venus_sand",
+    "ad_astra:mercury_stone",
+    "stellaris:venus_stone",
+    "stellaris:venus_sand",
+    "stellaris:mercury_stone",
+    "regions_unexplored:volcanic_ash"
 ]
 flameGeyserSoundVolume = 0.5
 flameGeyserActiveTime = 300
@@ -62,7 +98,15 @@ smokeGeyserSpawnChance = 5
 smokeGeyserSpawnableBlocks = [
     "minecraft:netherrack",
     "minecraft:blackstone",
-    "minecraft:soul_soil"
+    "minecraft:soul_soil",
+    "minecraft:magma_block",
+    "ad_astra:venus_stone",
+    "ad_astra:venus_sand",
+    "ad_astra:mercury_stone",
+    "stellaris:venus_stone",
+    "stellaris:venus_sand",
+    "stellaris:mercury_stone",
+    "regions_unexplored:volcanic_ash"
 ]
 smokeGeyserSoundVolume = 0.2
 smokeGeyserActiveTime = 300
@@ -73,7 +117,10 @@ bubbleGeyserSpawnableBlocks = [
     "minecraft:red_sand",
     "minecraft:gravel",
     "minecraft:dirt",
-    "minecraft:clay"
+    "minecraft:clay",
+    "undergarden:sediment",
+    "deeperdarker:sculk_grime",
+    "eternal_starlight:abysslate"
 ]
 bubbleGeyserSoundVolume = 0.5
 bubbleGeyserActiveTime = 300
@@ -82,7 +129,34 @@ bubbleGeyserInactiveTime = 500
 [fireflies]
 firefliesEnabled = true
 dimensionBlocklist = [
-    "twilightforest:twilight_forest_type"
+    "twilightforest:twilight_forest_type",
+    "minecraft:the_nether",
+    "minecraft:the_end",
+    "deeperdarker:otherside",
+    "thaumaturge:outer_lands",
+    "neovitae:dungeon",
+    "divinerpg:mortum",
+    "divinerpg:arcana",
+    "ad_astra:moon",
+    "ad_astra:mars",
+    "ad_astra:venus",
+    "ad_astra:mercury",
+    "ad_astra:glacio",
+    "ad_astra:earth_orbit",
+    "ad_astra:moon_orbit",
+    "ad_astra:mars_orbit",
+    "ad_astra:venus_orbit",
+    "ad_astra:mercury_orbit",
+    "ad_astra:glacio_orbit",
+    "stellaris:moon",
+    "stellaris:mars",
+    "stellaris:venus",
+    "stellaris:mercury",
+    "stellaris:jupiter",
+    "stellaris:earth_orbit",
+    "stellaris:mars_orbit",
+    "stellaris:venus_orbit",
+    "stellaris:mercury_orbit"
 ]
 biomesBlocklist = [  ]
 biomesAllowlist = [
@@ -131,7 +205,14 @@ habitatBiomes = [
     "regions_unexplored:wisteria_grove",
     "regions_unexplored:magnolia_woodland",
     "minecraft:swamp",
-    "minecraft:mangrove_swamp"
+    "minecraft:mangrove_swamp",
+    "eternal_starlight:starlight_forest",
+    "eternal_starlight:torreya_forest",
+    "thaumaturge:magical_forest",
+    "divinerpg:eden",
+    "divinerpg:eden/forest",
+    "divinerpg:wildwood",
+    "regions_unexplored:hyacinth_deeps"
 ]
 habitatBiomeDensity = 5
 

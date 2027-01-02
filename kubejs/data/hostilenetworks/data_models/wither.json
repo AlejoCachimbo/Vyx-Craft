@@ -1,0 +1,28 @@
+{
+  "entity": "minecraft:wither",
+  "variants": [],
+  "name_color": "#343434",
+  "display": {
+    "y_offset": -0.33,
+    "scale": 0.5
+  },
+  "sim_cost": 8192,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:end_prediction",
+    "count": 1
+  },
+  "trivia": "hostilenetworks.trivia.wither",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:nether_star",
+      "count": 1
+    },
+    {
+      "id": "minecraft:wither_rose",
+      "count": 4
+    }
+  ]
+}

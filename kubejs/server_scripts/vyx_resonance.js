@@ -360,6 +360,10 @@ function vyxResTriggerReaction(reactionId, target, attacker, partner, triggerDmg
           var mobUuid = String(target.uuid)
           var expAt = nowTick + rx.armorTicks
           vyxResArmorExpiry.set(mobUuid, expAt)
+          if (target.persistentData) {
+            target.persistentData.putInt('vyx_res_shred_exp', expAt)
+            target.persistentData.putFloat('vyx_res_shred_amt', red)
+          }
           if (server) {
             server.scheduleInTicks(rx.armorTicks, function () {
               if (vyxResArmorExpiry.get(mobUuid) !== expAt) return
@@ -367,6 +371,10 @@ function vyxResTriggerReaction(reactionId, target, attacker, partner, triggerDmg
               if (target && target.isAlive()) {
                 var a = target.getAttribute('minecraft:generic.armor')
                 if (a) a['removeModifier(net.minecraft.resources.ResourceLocation)'](VYX_RES_ARMOR_MOD_ID)
+                if (target.persistentData) {
+                  target.persistentData.remove('vyx_res_shred_exp')
+                  target.persistentData.remove('vyx_res_shred_amt')
+                }
               }
             })
           }
@@ -479,6 +487,11 @@ EntityEvents.afterHurt(function (event) {
     var existing = vyxResMarks.get(mobUuid)
     if (existing && nowTick > existing.expiresAt) {
       vyxResMarks.delete(mobUuid)
+      if (target.persistentData) {
+        target.persistentData.remove('vyx_res_school')
+        target.persistentData.remove('vyx_res_exp')
+        target.persistentData.remove('vyx_res_pct')
+      }
       existing = null
     }
 
@@ -497,6 +510,12 @@ EntityEvents.afterHurt(function (event) {
               ? Math.max(1, cfg.COOLDOWN_TICKS - 20)
               : cfg.COOLDOWN_TICKS
             vyxResCooldowns.set(mobUuid, nowTick + rxCooldown)
+            if (target.persistentData) {
+              target.persistentData.remove('vyx_res_school')
+              target.persistentData.remove('vyx_res_exp')
+              target.persistentData.remove('vyx_res_pct')
+              target.persistentData.putInt('vyx_res_cd', nowTick + rxCooldown)
+            }
             var partner = null
             if (diffPlayer && target.level.server && typeof vyxFindPlayerByUuid === 'function') {
               partner = vyxFindPlayerByUuid(target.level.server, existing.playerUuid)
@@ -516,12 +535,21 @@ EntityEvents.afterHurt(function (event) {
     // Steel never leaves a mark; elemental schools set/refresh the mark.
     // No player object is stored: it pinned logged-out players in memory until the mob died.
     if (hit.school !== 'steel' && target.isAlive()) {
+      var markExp = nowTick + cfg.MARK_TTL_TICKS
       vyxResMarks.set(mobUuid, {
         school: hit.school,
         family: hit.family,
         playerUuid: attackerUuid,
-        expiresAt: nowTick + cfg.MARK_TTL_TICKS,
+        expiresAt: markExp,
       })
+      if (target.persistentData) {
+        var markHarmony = vyxResHarmonyLevel(attacker)
+        var markCrest = vyxResCrestMult(attacker, hit.school, '')
+        var resBonusPct = Math.round(((markCrest * vyxResHarmonyMult(markHarmony)) - 1.0) * 100)
+        target.persistentData.putString('vyx_res_school', hit.school)
+        target.persistentData.putInt('vyx_res_exp', markExp)
+        target.persistentData.putInt('vyx_res_pct', resBonusPct)
+      }
     }
   } catch (e) {
     vyxResErr('afterHurt', e)
@@ -535,4 +563,12 @@ EntityEvents.death(function (event) {
   vyxResMarks.delete(id)
   vyxResCooldowns.delete(id)
   vyxResArmorExpiry.delete(id)
+  if (entity.persistentData) {
+    entity.persistentData.remove('vyx_res_school')
+    entity.persistentData.remove('vyx_res_exp')
+    entity.persistentData.remove('vyx_res_pct')
+    entity.persistentData.remove('vyx_res_cd')
+    entity.persistentData.remove('vyx_res_shred_exp')
+    entity.persistentData.remove('vyx_res_shred_amt')
+  }
 })

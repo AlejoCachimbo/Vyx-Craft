@@ -1,0 +1,372 @@
+{
+  "values": {
+    "aether:the_aether": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "aether"
+        }
+      ],
+      "spawn_chances": {
+        "haven": 0.0,
+        "frontier": 0.022,
+        "ascent": 0.028,
+        "summit": 0.032,
+        "pinnacle": 0.035
+      },
+      "surface_type": "needs_surface"
+    },
+    "undergarden:undergarden": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "undergarden"
+        }
+      ],
+      "spawn_chances": {
+        "haven": 0.0,
+        "frontier": 0.0,
+        "ascent": 0.03,
+        "summit": 0.035,
+        "pinnacle": 0.04
+      },
+      "surface_type": "any"
+    },
+    "eternal_starlight:starlight": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "eternal_starlight"
+        }
+      ],
+      "spawn_chances": {
+        "haven": 0.0,
+        "frontier": 0.0,
+        "ascent": 0.028,
+        "summit": 0.034,
+        "pinnacle": 0.04
+      },
+      "surface_type": "needs_sky_or_same_vertical_slice"
+    },
+    "deeperdarker:otherside": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "deeperdarker"
+        }
+      ],
+      "spawn_chances": {
+        "haven": 0.0,
+        "frontier": 0.0,
+        "ascent": 0.0,
+        "summit": 0.035,
+        "pinnacle": 0.042
+      },
+      "surface_type": "any"
+    },
+    "neovitae:dungeon": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "neovitae"
+        }
+      ],
+      "spawn_chances": {
+        "haven": 0.0,
+        "frontier": 0.0,
+        "ascent": 0.022,
+        "summit": 0.028,
+        "pinnacle": 0.032
+      },
+      "surface_type": "any"
+    },
+    "thaumaturge:outer_lands": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "spawn_chances": {
+        "haven": 0.0,
+        "frontier": 0.0,
+        "ascent": 0.0,
+        "summit": 0.03,
+        "pinnacle": 0.038
+      },
+      "surface_type": "any"
+    },
+    "ad_astra:moon": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "ad_astra"
+        }
+      ],
+      "spawn_chances": {
+        "haven": 0.0,
+        "frontier": 0.0,
+        "ascent": 0.0,
+        "summit": 0.025,
+        "pinnacle": 0.038
+      },
+      "surface_type": "needs_surface"
+    },
+    "ad_astra:mars": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "ad_astra"
+        }
+      ],
+      "spawn_chances": {
+        "haven": 0.0,
+        "frontier": 0.0,
+        "ascent": 0.0,
+        "summit": 0.025,
+        "pinnacle": 0.04
+      },
+      "surface_type": "needs_surface"
+    },
+    "ad_astra:venus": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "ad_astra"
+        }
+      ],
+      "spawn_chances": {
+        "haven": 0.0,
+        "frontier": 0.0,
+        "ascent": 0.0,
+        "summit": 0.0,
+        "pinnacle": 0.042
+      },
+      "surface_type": "needs_surface"
+    },
+    "ad_astra:mercury": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "ad_astra"
+        }
+      ],
+      "spawn_chances": {
+        "haven": 0.0,
+        "frontier": 0.0,
+        "ascent": 0.0,
+        "summit": 0.0,
+        "pinnacle": 0.042
+      },
+      "surface_type": "needs_surface"
+    },
+    "ad_astra:glacio": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "ad_astra"
+        }
+      ],
+      "spawn_chances": {
+        "haven": 0.0,
+        "frontier": 0.0,
+        "ascent": 0.0,
+        "summit": 0.0,
+        "pinnacle": 0.045
+      },
+      "surface_type": "needs_surface"
+    },
+    "stellaris:moon": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "stellaris"
+        }
+      ],
+      "spawn_chances": {
+        "haven": 0.0,
+        "frontier": 0.0,
+        "ascent": 0.0,
+        "summit": 0.025,
+        "pinnacle": 0.038
+      },
+      "surface_type": "needs_surface"
+    },
+    "stellaris:mars": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "stellaris"
+        }
+      ],
+      "spawn_chances": {
+        "haven": 0.0,
+        "frontier": 0.0,
+        "ascent": 0.0,
+        "summit": 0.025,
+        "pinnacle": 0.04
+      },
+      "surface_type": "needs_surface"
+    },
+    "stellaris:venus": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "stellaris"
+        }
+      ],
+      "spawn_chances": {
+        "haven": 0.0,
+        "frontier": 0.0,
+        "ascent": 0.0,
+        "summit": 0.0,
+        "pinnacle": 0.042
+      },
+      "surface_type": "needs_surface"
+    },
+    "stellaris:mercury": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "stellaris"
+        }
+      ],
+      "spawn_chances": {
+        "haven": 0.0,
+        "frontier": 0.0,
+        "ascent": 0.0,
+        "summit": 0.0,
+        "pinnacle": 0.042
+      },
+      "surface_type": "needs_surface"
+    },
+    "stellaris:jupiter": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "stellaris"
+        }
+      ],
+      "spawn_chances": {
+        "haven": 0.0,
+        "frontier": 0.0,
+        "ascent": 0.0,
+        "summit": 0.0,
+        "pinnacle": 0.045
+      },
+      "surface_type": "needs_surface"
+    },
+    "divinerpg:iceika": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "divinerpg"
+        }
+      ],
+      "spawn_chances": {
+        "haven": 0.0,
+        "frontier": 0.018,
+        "ascent": 0.024,
+        "summit": 0.028,
+        "pinnacle": 0.032
+      },
+      "surface_type": "needs_surface"
+    },
+    "divinerpg:eden": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "divinerpg"
+        }
+      ],
+      "spawn_chances": {
+        "haven": 0.0,
+        "frontier": 0.0,
+        "ascent": 0.024,
+        "summit": 0.03,
+        "pinnacle": 0.035
+      },
+      "surface_type": "needs_surface"
+    },
+    "divinerpg:wildwood": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "divinerpg"
+        }
+      ],
+      "spawn_chances": {
+        "haven": 0.0,
+        "frontier": 0.0,
+        "ascent": 0.026,
+        "summit": 0.032,
+        "pinnacle": 0.036
+      },
+      "surface_type": "needs_surface"
+    },
+    "divinerpg:apalachia": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "divinerpg"
+        }
+      ],
+      "spawn_chances": {
+        "haven": 0.0,
+        "frontier": 0.0,
+        "ascent": 0.0,
+        "summit": 0.032,
+        "pinnacle": 0.038
+      },
+      "surface_type": "needs_surface"
+    },
+    "divinerpg:skythern": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "divinerpg"
+        }
+      ],
+      "spawn_chances": {
+        "haven": 0.0,
+        "frontier": 0.0,
+        "ascent": 0.0,
+        "summit": 0.034,
+        "pinnacle": 0.04
+      },
+      "surface_type": "needs_surface"
+    },
+    "divinerpg:mortum": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "divinerpg"
+        }
+      ],
+      "spawn_chances": {
+        "haven": 0.0,
+        "frontier": 0.0,
+        "ascent": 0.0,
+        "summit": 0.036,
+        "pinnacle": 0.042
+      },
+      "surface_type": "needs_surface"
+    },
+    "divinerpg:arcana": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "divinerpg"
+        }
+      ],
+      "spawn_chances": {
+        "haven": 0.0,
+        "frontier": 0.0,
+        "ascent": 0.024,
+        "summit": 0.03,
+        "pinnacle": 0.036
+      },
+      "surface_type": "any"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "unlocked_by_default": true,
+  "title": "Path of the Archmage",
+  "description": "Mastery of spell cadence, magic piercing, and alchemical wards.",
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "vyx:emblem_archmage"
+    }
+  },
+  "background": "minecraft:textures/block/amethyst_block.png",
+  "spent_points_limit": 25
+}

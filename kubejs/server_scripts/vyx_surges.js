@@ -17,7 +17,40 @@ var VyxSurgeFTBChunksAPI = null
 var VyxSurgeChunkDimPos = null
 var VyxSurgeColonyManager = null
 var VyxSurgeEnergyCap = null
+var VyxSurgeFluidCap = null
+var VyxSurgeFluidStack = null
+var VyxSurgeFluidExec = null
+var VyxSurgeRL = null
+var VyxSurgeBuiltInReg = null
+var VyxSurgeAccessories = null
+var VyxSurgeVampire = null
+var VyxSurgeDrinkCtx = null
+var VyxSurgeWerewolf = null
+var VyxSurgeAnimaHelper = null
+var VyxSurgeAnimaTicket = null
+var VyxSurgeArsCap = null
+var VyxSurgeIronsMagic = null
+var VyxSurgeSyncMana = null
+var VyxSurgePacketDist = null
+var VyxSurgeLogicalSide = null
+var VyxSurgeAstralMgr = null
+var VyxSurgeAstralHelper = null
+var VyxSurgeGearHelper = null
+var VyxSurgeBacktankUtil = null
+var VyxSurgeBacktankAirComp = null
+var VyxSurgeJavaInt = null
+var VyxSurgeSubDivingSuit = null
+var VyxSurgeAirCap = null
+var VyxSurgeArchFluidStack = null
+var VyxSurgeGoetySouls = null
+var VyxSurgeGoetyTotem = null
+var VyxSurgeThaumKnow = null
+var VyxSurgeThaumKnowType = null
+var VyxSurgeThaumCats = null
+var VyxSurgeIRelic = null
+var VyxSurgeFakePlayer = null
 var VyxSurgeLogged = {}
+var vyxSurgeKillCds = new Map() // playerUuid + '|' + key -> readyAtMs
 
 function vyxSurgeLogOnce(key, err) {
   if (VyxSurgeLogged[key]) return
@@ -25,6 +58,11 @@ function vyxSurgeLogOnce(key, err) {
   console.error('[Vyx Surges] ' + key + ': ' + err)
 }
 
+try {
+  VyxSurgeRL = Java.loadClass('net.minecraft.resources.ResourceLocation')
+  VyxSurgeBuiltInReg = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
+} catch (e) { vyxSurgeLogOnce('load_reg', e) }
+try { VyxSurgeFakePlayer = Java.loadClass('net.neoforged.neoforge.common.util.FakePlayer') } catch (e) { /* optional */ }
 try {
   VyxSurgeFTBChunksAPI = Java.loadClass('dev.ftb.mods.ftbchunks.api.FTBChunksAPI')
   VyxSurgeChunkDimPos = Java.loadClass('dev.ftb.mods.ftblibrary.math.ChunkDimPos')
@@ -43,6 +81,76 @@ try {
   VyxSurgeEnergyCap = capClass.ITEM
 } catch (e) {
   vyxSurgeLogOnce('load_fe_cap', e)
+}
+
+try {
+  VyxSurgeFluidCap = Java.loadClass('net.neoforged.neoforge.capabilities.Capabilities$FluidHandler').ITEM
+  VyxSurgeFluidStack = Java.loadClass('net.neoforged.neoforge.fluids.FluidStack')
+  VyxSurgeFluidExec = Java.loadClass('net.neoforged.neoforge.fluids.capability.IFluidHandler$FluidAction').EXECUTE
+} catch (e) { /* optional */ }
+try { VyxSurgeAccessories = Java.loadClass('io.wispforest.accessories.api.AccessoriesCapability') } catch (e) { /* optional */ }
+try {
+  VyxSurgeVampire = Java.loadClass('de.teamlapen.vampirism.entity.player.vampire.VampirePlayer')
+  VyxSurgeDrinkCtx = Java.loadClass('de.teamlapen.vampirism.entity.vampire.DrinkBloodContext')
+} catch (e) { /* optional */ }
+try { VyxSurgeWerewolf = Java.loadClass('de.teamlapen.werewolves.entities.player.werewolf.WerewolfPlayer') } catch (e) { /* optional */ }
+try {
+  VyxSurgeAnimaHelper = Java.loadClass('com.breakinblocks.neovitae.util.helper.AnimaHelper')
+  VyxSurgeAnimaTicket = Java.loadClass('com.breakinblocks.neovitae.api.soul.AnimaTicket')
+} catch (e) { /* optional */ }
+try { VyxSurgeArsCap = Java.loadClass('com.hollingsworth.arsnouveau.setup.registry.CapabilityRegistry') } catch (e) { /* optional */ }
+try {
+  VyxSurgeIronsMagic = Java.loadClass('io.redspace.ironsspellbooks.api.magic.MagicData')
+  VyxSurgeSyncMana = Java.loadClass('io.redspace.ironsspellbooks.network.SyncManaPacket')
+  VyxSurgePacketDist = Java.loadClass('net.neoforged.neoforge.network.PacketDistributor')
+} catch (e) { /* optional */ }
+try {
+  VyxSurgeLogicalSide = Java.loadClass('net.neoforged.fml.LogicalSide')
+  VyxSurgeAstralMgr = Java.loadClass('hellfirepvp.astralsorcery.common.research.ResearchManager')
+  VyxSurgeAstralHelper = Java.loadClass('hellfirepvp.astralsorcery.common.research.ResearchHelper')
+} catch (e) { /* optional */ }
+try { VyxSurgeGearHelper = Java.loadClass('net.silentchaos512.gear.util.GearHelper') } catch (e) { /* optional */ }
+try {
+  VyxSurgeBacktankUtil = Java.loadClass('com.simibubi.create.content.equipment.armor.BacktankUtil')
+  VyxSurgeBacktankAirComp = Java.loadClass('com.simibubi.create.AllDataComponents').BACKTANK_AIR
+  VyxSurgeJavaInt = Java.loadClass('java.lang.Integer')
+} catch (e) { /* optional */ }
+try { VyxSurgeSubDivingSuit = Java.loadClass('com.maxenonyme.createsubmarine.submarine.item.DivingSuitItem') } catch (e) { /* optional */ }
+try { VyxSurgeAirCap = Java.loadClass('me.desht.pneumaticcraft.api.PNCCapabilities').AIR_HANDLER_ITEM } catch (e) { /* optional */ }
+try { VyxSurgeArchFluidStack = Java.loadClass('dev.architectury.fluid.FluidStack') } catch (e) { /* optional */ }
+try {
+  VyxSurgeGoetySouls = Java.loadClass('com.Polarice3.Goety.utils.SEHelper')
+  VyxSurgeGoetyTotem = Java.loadClass('com.Polarice3.Goety.utils.TotemFinder')
+} catch (e) { /* optional */ }
+try {
+  VyxSurgeThaumKnow = Java.loadClass('com.leclowndu93150.thaumaturge.api.capability.KnowledgeAccess')
+  VyxSurgeThaumKnowType = Java.loadClass('com.leclowndu93150.thaumaturge.api.capability.KnowledgeType')
+  VyxSurgeThaumCats = Java.loadClass('com.leclowndu93150.thaumaturge.api.research.TTResearchCategories')
+} catch (e) { /* optional */ }
+try { VyxSurgeIRelic = Java.loadClass('it.hurts.sskirillss.relics.api.relics.IRelicItem') } catch (e) { /* optional */ }
+
+var VYX_SURGE_TITLE_COLORS = {
+  RED: '#EF4444',
+  YELLOW: '#FACC15',
+  GREEN: '#4ADE80',
+  WHITE: '#E0F2FE',
+  BLUE: '#60A5FA',
+  PURPLE: '#C084FC',
+  PINK: '#F472B6',
+}
+
+var VYX_SURGE_PARTICLES = {
+  blood_moon: ['minecraft:crimson_spore', 'minecraft:ash'],
+  colony_festival: ['minecraft:happy_villager', 'minecraft:wax_on'],
+  infernal_tide: ['minecraft:flame', 'minecraft:white_ash'],
+  fae_hunt: ['minecraft:glow', 'minecraft:spore_blossom_air'],
+  gale_front: ['minecraft:cloud', 'minecraft:small_gust'],
+  rotfall: ['minecraft:warped_spore', 'minecraft:spore_blossom_air'],
+  starfall: ['minecraft:end_rod', 'minecraft:firework'],
+  twilight_eclipse: ['minecraft:witch', 'minecraft:portal'],
+  echo_storm: ['minecraft:sculk_soul', 'minecraft:sculk_charge_pop'],
+  void_rift: ['minecraft:reverse_portal', 'minecraft:dragon_breath'],
+  solar_flare: ['minecraft:electric_spark', 'minecraft:scrape'],
 }
 
 var VYX_SURGE_COLOR_MAP = {
@@ -112,8 +220,9 @@ function vyxGetSurgeBonusDropsForDim(surge, dimId) {
 // RELOAD-SAFE BOSS BAR CLEANUP
 // =========================================================================
 function vyxSurgeRuntime() {
-  if (!global.VYX_SURGE_RUNTIME) return { bar: null, barPlayers: {}, surgeKey: '' }
+  if (!global.VYX_SURGE_RUNTIME) return { bar: null, barPlayers: {}, surgeKey: '', waveAnchors: [], lastMiniBossPos: null }
   if (!global.VYX_SURGE_RUNTIME.barPlayers) global.VYX_SURGE_RUNTIME.barPlayers = {}
+  if (!global.VYX_SURGE_RUNTIME.waveAnchors) global.VYX_SURGE_RUNTIME.waveAnchors = []
   return global.VYX_SURGE_RUNTIME
 }
 
@@ -130,6 +239,79 @@ function vyxClearSurgeBar() {
   }
   rt.barPlayers = {}
   rt.surgeKey = ''
+  rt.waveAnchors = []
+  rt.lastMiniBossPos = null
+}
+
+function vyxSurgeNotifyWaypoints(server) {
+  try {
+    var ws = global.VYX_WAYPOINT_SYNC
+    if (!ws) return
+    if (typeof ws.broadcastSurges === 'function') {
+      ws.broadcastSurges(server)
+    } else if (typeof ws.broadcast === 'function') {
+      ws.broadcast(server, 'surges')
+    }
+  } catch (e) {
+    vyxSurgeLogOnce('waypoint_sync', e)
+  }
+}
+
+function vyxSurgeNotifyAtmosphere(server, st, surge, targetPlayer) {
+  try {
+    var ah = global.VYX_ATMOSPHERE_HOOKS
+    if (!ah) return
+    var active = Boolean(st && st.active && surge)
+    var payload = {
+      surgeId: active ? String(st.surgeId || '') : '',
+      dim: active ? String(st.dim || '') : '',
+      active: active,
+      color: (active && surge.color) ? String(surge.color) : '',
+      tintRgb: (active && typeof surge.tintRgb === 'number') ? surge.tintRgb : 0,
+      fogDensity: (active && typeof surge.fogDensity === 'number') ? surge.fogDensity : 0.0,
+      bloodMoon: (active && st.surgeId === 'blood_moon') ? 1.0 : 0.0,
+    }
+    if (targetPlayer && typeof ah.sendToPlayer === 'function') {
+      ah.sendToPlayer(targetPlayer, payload)
+    } else if (typeof ah.broadcast === 'function') {
+      ah.broadcast(server, payload)
+    } else if (typeof ah.sync === 'function') {
+      ah.sync(server, payload)
+    }
+  } catch (e) {
+    vyxSurgeLogOnce('atmosphere_sync', e)
+  }
+}
+
+function vyxSurgeGrantSkillsXp(player, surge) {
+  if (!player || !surge) return
+  if (VyxSurgeFakePlayer && player instanceof VyxSurgeFakePlayer) return
+  try {
+    var fallbackPath = surge.peaceful ? 'primordial' : (surge.id === 'starfall' ? 'archmage' : 'warrior')
+    var xpAmt = 60 + Number(surge.tier || 1) * 35
+    if (global.VYX_SKILLS_HOOKS && typeof global.VYX_SKILLS_HOOKS.grant === 'function') {
+      global.VYX_SKILLS_HOOKS.grant(player, fallbackPath, xpAmt, 'dimensional_surge')
+    } else if (typeof global.vyxGrantSkillXp === 'function') {
+      global.vyxGrantSkillXp(player, fallbackPath, xpAmt, 'dimensional_surge')
+    }
+  } catch (e) {
+    vyxSurgeLogOnce('skills_hook', e)
+  }
+}
+
+function vyxSendSurgeTitle(server, player, titleText, titleColorHex, subtitleText, subtitleColorHex) {
+  if (!server || !player || vyxIsOptedOut(player)) return
+  if (VyxSurgeFakePlayer && player instanceof VyxSurgeFakePlayer) return
+  try {
+    var uname = String(player.username)
+    server.runCommandSilent('title ' + uname + ' times 15 60 20')
+    if (subtitleText) {
+      server.runCommandSilent('title ' + uname + ' subtitle ' + JSON.stringify({ text: String(subtitleText), color: subtitleColorHex || '#D1D5DB', italic: true }))
+    }
+    server.runCommandSilent('title ' + uname + ' title ' + JSON.stringify({ text: String(titleText), color: titleColorHex || '#FFD166', bold: true }))
+  } catch (e) {
+    vyxSurgeLogOnce('surge_title', e)
+  }
 }
 
 // Always clean up any stale bar left behind from before /reload
@@ -235,16 +417,20 @@ function vyxSaveState(server, st) {
     var tag = sp.getCompound('vyx_surges')
     tag.putBoolean('active', Boolean(st.active))
     tag.putString('surge_id', String(st.surgeId || ''))
+    tag.putString('surgeId', String(st.surgeId || ''))
     tag.putString('dim', String(st.dim || ''))
     tag.putInt('ticks_left', Math.max(0, Math.floor(st.ticksLeft || 0)))
+    tag.putInt('ticksLeft', Math.max(0, Math.floor(st.ticksLeft || 0)))
     tag.putInt('next_surge_ticks', Math.max(0, Math.floor(st.nextSurgeTicks || 0)))
     tag.putBoolean('warned_5m', Boolean(st.warned5m))
     tag.putBoolean('warned_final', Boolean(st.warnedFinal))
     tag.putInt('wave_num', Math.max(0, Math.floor(st.waveNum || 0)))
+    tag.putInt('waveNum', Math.max(0, Math.floor(st.waveNum || 0)))
     tag.putInt('next_wave_in', Math.max(0, Math.floor(st.nextWaveIn || 0)))
     tag.putString('rewarded', Object.keys(st.rewarded || {}).join(','))
     tag.putString('participants', Object.keys(st.participants || {}).join(','))
     tag.putString('miniboss_uuid', String(st.minibossUuid || ''))
+    tag.putString('minibossUuid', String(st.minibossUuid || ''))
     tag.putString('run_id', String(st.runId || ''))
     tag.putInt('last_night', Math.floor(st.lastNight))
     tag.putBoolean('blood_moon_due', Boolean(st.bloodMoonDue))
@@ -361,6 +547,9 @@ function vyxBuildSurgeHover(surge, dimId) {
     'Dimension: ' + vyxDimDisplayName(dimId),
     'Ambient: ' + (buffs.length > 0 ? buffs.join(', ') : 'None'),
   ]
+  if (surge.crossModLabel) {
+    lines.push('Cross-Mod: ' + surge.crossModLabel)
+  }
   if (surge.peaceful) {
     lines.push('Type: Peaceful Festival (no hostile waves)')
   } else {
@@ -387,14 +576,21 @@ function vyxAnnounceSurgeStart(server, surge, dimId) {
     vyxSurgeLogOnce('hover_event', he)
   }
 
+  var titleHex = VYX_SURGE_TITLE_COLORS[String(surge.color || 'RED').toUpperCase()] || '#FFD166'
+  var subText = surge.subtitle || ('Active in ' + vyxDimDisplayName(dimId))
   for (var i = 0; i < players.length; i++) {
     var p = players[i]
     try {
       p.tell(msg)
-      if (!vyxIsOptedOut(p) && surge.sound) {
-        server.runCommandSilent(
-          'execute as ' + String(p.username) + ' at @s run playsound ' + surge.sound + ' master @s ~ ~ ~ 0.8 1.0'
-        )
+      if (!vyxIsOptedOut(p)) {
+        if (surge.sound) {
+          server.runCommandSilent(
+            'execute as ' + String(p.username) + ' at @s run playsound ' + surge.sound + ' master @s ~ ~ ~ 0.8 1.0'
+          )
+        }
+        if (String(p.level.dimension) === String(dimId)) {
+          vyxSendSurgeTitle(server, p, surge.name, titleHex, subText, '#E5E7EB')
+        }
       }
     } catch (e) {
       vyxSurgeLogOnce('announce_start', e)
@@ -842,6 +1038,35 @@ function vyxSpawnWaveForAnchor(server, level, anchorX, anchorY, anchorZ, extraPl
     }
   }
 
+  if (spawnedIds.length > 0) {
+    var rt = vyxSurgeRuntime()
+    if (!rt.waveAnchors) rt.waveAnchors = []
+    var anchorId = 'wave_' + waveNum + '_' + Math.floor(anchorX) + '_' + Math.floor(anchorZ)
+    var nowMs = Date.now()
+    var replaced = false
+    for (var wa = 0; wa < rt.waveAnchors.length; wa++) {
+      if (rt.waveAnchors[wa].id === anchorId) {
+        rt.waveAnchors[wa].wave = waveNum
+        rt.waveAnchors[wa].expiresAt = nowMs + 180000
+        replaced = true
+        break
+      }
+    }
+    if (!replaced) {
+      if (rt.waveAnchors.length >= 16) rt.waveAnchors.shift()
+      rt.waveAnchors.push({
+        id: anchorId,
+        dim: dimId,
+        x: Math.floor(anchorX),
+        y: Math.floor(anchorY),
+        z: Math.floor(anchorZ),
+        wave: waveNum,
+        totalWaves: surge.waves,
+        expiresAt: nowMs + 180000,
+      })
+    }
+  }
+
   return {
     spawned: spawnedIds.length,
     mobs: spawnedIds,
@@ -889,9 +1114,16 @@ function vyxTrySpawnWaves(server, st, surge) {
       var label = nextWave >= surge.waves
         ? ('Final Wave (' + nextWave + '/' + surge.waves + ') — ' + bossLabel + ' has arrived!')
         : ('Wave ' + nextWave + '/' + surge.waves + ' approaches!')
+      var titleHex = VYX_SURGE_TITLE_COLORS[String(surge.color || 'RED').toUpperCase()] || '#EF4444'
       for (var k = 0; k < grp.length; k++) {
         try {
           grp[k].tell(Component.literal('[' + surge.name + '] ').gold().append(Component.literal(label).red()))
+          if (nextWave >= surge.waves) {
+            vyxSendSurgeTitle(server, grp[k], 'Final Wave!', titleHex, bossLabel + ' has arrived!', '#FCA5A5')
+          }
+          if (surge.id === 'blood_moon') {
+            server.runCommandSilent('execute as ' + String(grp[k].username) + ' at @s run playsound minecraft:entity.wolf.howl master @s ~ ~ ~ 0.65 0.85')
+          }
         } catch (e) { vyxSurgeLogOnce('wave_message', e) }
       }
     }
@@ -901,16 +1133,574 @@ function vyxTrySpawnWaves(server, st, surge) {
     st.waveNum = nextWave
     st.nextWaveIn = vyxSurgeCfg().minWaveIntervalTicks
     vyxSaveState(server, st)
+    vyxSurgeNotifyWaypoints(server)
   }
   return anySpawned
 }
 
 // =========================================================================
-// AMBIENT EFFECTS & FE CHARGING
+// AMBIENT EFFECTS, PARTICLES, FE CHARGING & LIVE CROSS-MOD SURGE HOOKS
 // =========================================================================
+var vyxSurgeCrossModSeq = 0
+
+function vyxSurgeCheckKillCd(player, key, cdMs) {
+  var k = String(player.uuid) + '|' + key
+  var now = Date.now()
+  var ready = vyxSurgeKillCds.get(k) || 0
+  if (now < ready) return false
+  if (vyxSurgeKillCds.size > 512) {
+    vyxSurgeKillCds.forEach(function (t, id) {
+      if (now >= t) vyxSurgeKillCds.delete(id)
+    })
+  }
+  vyxSurgeKillCds.set(k, now + cdMs)
+  return true
+}
+
+function vyxSurgePlayerHasMod(player, modSet) {
+  try {
+    var inv = player.inventory
+    if (inv) {
+      var sz = Number(inv.getContainerSize())
+      for (var i = 0; i < sz; i++) {
+        var st = inv.getItem(i)
+        if (!st || st.isEmpty()) continue
+        var sid = String(st.id)
+        var c = sid.indexOf(':')
+        if (c > 0 && modSet[sid.substring(0, c)]) return true
+      }
+    }
+  } catch (e) { vyxSurgeLogOnce('player_has_mod', e) }
+  return false
+}
+
+function vyxSurgeRemoveEffects(player, effectIds) {
+  if (!player || !VyxSurgeRL || !VyxSurgeBuiltInReg) return
+  for (var i = 0; i < effectIds.length; i++) {
+    try {
+      var rl = VyxSurgeRL.tryParse(effectIds[i])
+      if (!rl) continue
+      var holder = VyxSurgeBuiltInReg.MOB_EFFECT.getHolder(rl)
+      if (holder && holder.isPresent()) player.removeEffect(holder.get())
+    } catch (e) { vyxSurgeLogOnce('remove_eff_' + effectIds[i], e) }
+  }
+}
+
+function vyxEmitSurgeParticles(level, player, surge) {
+  var pIds = VYX_SURGE_PARTICLES[surge.id]
+  if (!pIds || pIds.length === 0 || !level || !player) return
+  try {
+    var px = Number(player.x)
+    var py = Number(player.y) + 2.5
+    var pz = Number(player.z)
+    var primary = pIds[0]
+    var secondary = pIds.length > 1 ? pIds[1] : null
+    level.spawnParticles(primary, true, px, py, pz, 8.0, 3.5, 8.0, 8, 0.02)
+    if (secondary) {
+      level.spawnParticles(secondary, true, px, py + 1.0, pz, 8.0, 3.0, 8.0, 4, 0.03)
+    }
+  } catch (e) {
+    vyxSurgeLogOnce('surge_particles_' + surge.id, e)
+  }
+}
+
+function vyxSurgeRefillOxygen(player, amountMb) {
+  if (!player || amountMb <= 0 || !VyxSurgeRL || !VyxSurgeBuiltInReg) return
+  try {
+    var aaO2 = VyxSurgeBuiltInReg.FLUID.get(VyxSurgeRL.fromNamespaceAndPath('ad_astra', 'oxygen'))
+    var stO2 = VyxSurgeBuiltInReg.FLUID.get(VyxSurgeRL.fromNamespaceAndPath('stellaris', 'oxygen'))
+    var remaining = amountMb
+    var fillOne = function (stack) {
+      if (remaining <= 0 || !stack || stack.isEmpty() || Number(stack.getCount()) !== 1) return
+      var sid = String(stack.id)
+      var isAA = sid.indexOf('ad_astra:') === 0
+      var isST = sid.indexOf('stellaris:') === 0
+      if (!isAA && !isST) return
+      if (sid.indexOf('space_suit') < 0 && sid.indexOf('jet_suit') < 0 && sid.indexOf('oxygen_tank') < 0) return
+      var fluid = isST ? stO2 : aaO2
+      if (!fluid) return
+      var filled = 0
+      if (VyxSurgeFluidCap && VyxSurgeFluidStack && VyxSurgeFluidExec) {
+        try {
+          var fcap = stack.getCapability(VyxSurgeFluidCap)
+          if (fcap) filled = Number(fcap.fill(new VyxSurgeFluidStack(fluid, remaining), VyxSurgeFluidExec))
+        } catch (ce) { vyxSurgeLogOnce('surge_o2_cap', ce) }
+      }
+      if (filled <= 0 && isST && VyxSurgeArchFluidStack) {
+        try {
+          var item = stack.getItem()
+          if (item && typeof item.getFluidTank === 'function') {
+            var tank = item.getFluidTank(stack)
+            if (tank) filled = Number(tank.fill(VyxSurgeArchFluidStack.create(fluid, remaining), false))
+          }
+        } catch (te) { vyxSurgeLogOnce('surge_o2_stellaris', te) }
+      }
+      if (filled > 0) remaining -= filled
+    }
+    var armor = player.armorSlots
+    if (armor) {
+      var ait = armor.iterator()
+      while (ait.hasNext() && remaining > 0) fillOne(ait.next())
+    }
+    var inv = player.inventory
+    if (inv) {
+      var sz = Number(inv.getContainerSize())
+      for (var i = 0; i < sz && remaining > 0; i++) fillOne(inv.getItem(i))
+    }
+  } catch (e) {
+    vyxSurgeLogOnce('surge_refill_o2', e)
+  }
+}
+
+function vyxSurgeRefillPncArmor(player, amountMl) {
+  if (!player || amountMl <= 0 || !VyxSurgeAirCap) return
+  try {
+    var armor = player.armorSlots
+    if (!armor) return
+    var ait = armor.iterator()
+    while (ait.hasNext()) {
+      var st = ait.next()
+      if (!st || st.isEmpty() || Number(st.getCount()) !== 1) continue
+      if (String(st.id).indexOf('pneumaticcraft:') !== 0) continue
+      var air = st.getCapability(VyxSurgeAirCap)
+      if (!air) continue
+      var room = Math.floor((Number(air.maxPressure()) - Number(air.getPressure())) * Number(air.getVolume()))
+      var add = Math.min(room, amountMl)
+      if (add > 0) air.addAir(add)
+    }
+  } catch (e) {
+    vyxSurgeLogOnce('surge_pnc_air', e)
+  }
+}
+
+function vyxSurgeRefillBacktanks(player, addSec) {
+  if (!player || addSec <= 0 || !VyxSurgeBacktankUtil || !VyxSurgeBacktankAirComp || !VyxSurgeJavaInt) return
+  try {
+    var stacks = []
+    var addU = function (st) {
+      if (!st || st.isEmpty()) return
+      for (var u = 0; u < stacks.length; u++) { if (stacks[u] === st) return }
+      stacks.push(st)
+    }
+    var worn = VyxSurgeBacktankUtil.getAllWithAir(player)
+    if (worn) {
+      for (var w = 0; w < worn.size(); w++) addU(worn.get(w))
+    }
+    if (VyxSurgeSubDivingSuit) {
+      var sub = VyxSurgeSubDivingSuit.carriedBacktanks(player)
+      if (sub) {
+        for (var s = 0; s < sub.size(); s++) addU(sub.get(s))
+      }
+    }
+    var budget = addSec
+    for (var i = 0; i < stacks.length && budget > 0; i++) {
+      var bt = stacks[i]
+      var maxA = Number(VyxSurgeBacktankUtil.maxAir(bt))
+      var curA = Number(VyxSurgeBacktankUtil.getAir(bt))
+      if (maxA > curA) {
+        var inc = Math.min(maxA - curA, budget)
+        bt.set(VyxSurgeBacktankAirComp, VyxSurgeJavaInt.valueOf(curA + inc))
+        budget -= inc
+      }
+    }
+  } catch (e) {
+    vyxSurgeLogOnce('surge_backtank_air', e)
+  }
+}
+
+function vyxApplyCrossModSurgeTick(server, st, surge, intervalTicks, tickSeq) {
+  var players = vyxGetOnlinePlayers(server)
+  var level = vyxGetLevelByDim(server, st.dim)
+  var isEvery10s = (tickSeq % 5 === 0)
+  var isEvery20s = (tickSeq % 10 === 0)
+  var isEvery4s = (tickSeq % 2 === 0)
+  var stepSec = Math.max(1, intervalTicks / 20)
+
+  // Colony Festival living colony buffs (every 10s, capped particles, zero griefing)
+  if (surge.colonyFestivalBuffs && isEvery10s && VyxSurgeColonyManager && level) {
+    try {
+      var mgr = VyxSurgeColonyManager.getInstance()
+      if (mgr) {
+        var optedOwners = {}
+        var hasOptedIn = false
+        for (var op = 0; op < players.length; op++) {
+          var pl = players[op]
+          if (!pl.isAlive() || pl.isSpectator() || vyxIsOptedOut(pl)) continue
+          if (String(pl.level.dimension) !== st.dim) continue
+          optedOwners[String(pl.uuid)] = pl
+          hasOptedIn = true
+        }
+        if (hasOptedIn) {
+          var cols = mgr.getAllColonies()
+          var particleBudget = 12
+          for (var ci = 0; ci < cols.size(); ci++) {
+            var col = cols.get(ci)
+            if (!col) continue
+            var colDim = col.getDimension()
+            if (!colDim || String(colDim.location()) !== st.dim) continue
+            var perms = col.getPermissions()
+            var ownerStr = (perms && perms.getOwner()) ? String(perms.getOwner()) : ''
+            var eligibleCol = Boolean(ownerStr && optedOwners[ownerStr])
+            if (!eligibleCol && perms) {
+              var oKeys = Object.keys(optedOwners)
+              for (var ok = 0; ok < oKeys.length; ok++) {
+                if (perms.isColonyMember(optedOwners[oKeys[ok]])) {
+                  eligibleCol = true
+                  break
+                }
+              }
+            }
+            if (!eligibleCol) continue
+            var cits = col.getCitizenManager().getCitizens()
+            for (var cj = 0; cj < cits.size(); cj++) {
+              var cit = cits.get(cj)
+              if (!cit) continue
+              cit.setSaturation(20.0)
+              var entOpt = cit.getEntity()
+              if (entOpt && entOpt.isPresent()) {
+                var ent = entOpt.get()
+                if (ent && ent.isAlive()) {
+                  ent.heal(2.0)
+                  ent.potionEffects.add('minecraft:speed', 240, 0, true, false)
+                  ent.potionEffects.add('minecraft:regeneration', 240, 0, true, false)
+                  var job = cit.getJob()
+                  if (job) {
+                    var jName = String(job.getClass().getSimpleName())
+                    if (jName.indexOf('Guard') >= 0 || jName.indexOf('Knight') >= 0 || jName.indexOf('Ranger') >= 0 || jName.indexOf('Druid') >= 0) {
+                      ent.potionEffects.add('minecraft:resistance', 240, 0, true, false)
+                      ent.potionEffects.add('minecraft:strength', 240, 0, true, false)
+                    }
+                  }
+                  if (particleBudget > 0 && Math.random() < 0.25) {
+                    level.spawnParticles('minecraft:happy_villager', true, Number(ent.x), Number(ent.y) + 1.4, Number(ent.z), 0.3, 0.3, 0.3, 2, 0.02)
+                    particleBudget--
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    } catch (ce) {
+      vyxSurgeLogOnce('colony_festival_tick', ce)
+    }
+  }
+
+  for (var i = 0; i < players.length; i++) {
+    var p = players[i]
+    if (!p.isAlive() || p.isSpectator() || vyxIsOptedOut(p)) continue
+    if (String(p.level.dimension) !== st.dim) continue
+    var isFake = Boolean(VyxSurgeFakePlayer && p instanceof VyxSurgeFakePlayer)
+
+    // Ambient environmental particles around opted-in players
+    if (level && !isFake) {
+      vyxEmitSurgeParticles(level, p, surge)
+    }
+
+    // Blood Moon: Vampire & Werewolf empowerment
+    if (surge.bloodMoonCrossMod && !isFake) {
+      if (VyxSurgeVampire && VyxSurgeDrinkCtx) {
+        try {
+          var vamp = VyxSurgeVampire.get(p)
+          if (vamp && Number(vamp.getLevel()) > 0) {
+            p.potionEffects.add('minecraft:strength', 100, 0, true, false)
+            if (isEvery10s) vamp.drinkBlood(1, 0.5, false, VyxSurgeDrinkCtx.none())
+          }
+        } catch (ve) { vyxSurgeLogOnce('bm_vamp_tick', ve) }
+      }
+      if (VyxSurgeWerewolf) {
+        try {
+          var ww = VyxSurgeWerewolf.get(p)
+          if (ww && Number(ww.getLevel()) > 0) {
+            p.potionEffects.add('minecraft:strength', 100, 0, true, false)
+            p.potionEffects.add('minecraft:jump_boost', 100, 0, true, false)
+          }
+        } catch (we) { vyxSurgeLogOnce('bm_ww_tick', we) }
+      }
+    }
+
+    // Starfall: Iron's Spellbooks passive mana + Astral open-sky Perk XP + Silent Gear open-sky repair
+    if (surge.starfallCrossMod && !isFake) {
+      if (surge.ironsManaPctPerSec && VyxSurgeIronsMagic) {
+        try {
+          var imd = VyxSurgeIronsMagic.getPlayerMagicData(p)
+          if (imd) {
+            var imaxAttr = p.getAttribute('irons_spellbooks:max_mana')
+            var imax = imaxAttr ? Number(imaxAttr.getValue()) : 100
+            var icur = Number(imd.getMana())
+            if (icur < imax) {
+              var iAdd = Math.min(imax - icur, Math.max(1, Math.round(imax * (surge.ironsManaPctPerSec / 100.0) * stepSec)))
+              imd.setMana(icur + iAdd)
+              if (VyxSurgePacketDist && VyxSurgeSyncMana) {
+                try { VyxSurgePacketDist.sendToPlayer(p, new VyxSurgeSyncMana(imd)) } catch (se) { vyxSurgeLogOnce('sf_irons_sync', se) }
+              }
+            }
+          }
+        } catch (ie) { vyxSurgeLogOnce('sf_irons_tick', ie) }
+      }
+      var seesSky = false
+      try { seesSky = Boolean(p.level && p.level.canSeeSky(p.blockPosition())) } catch (ske) { /* ignore */ }
+      if (seesSky && isEvery20s && VyxSurgeAstralMgr && VyxSurgeAstralHelper && VyxSurgeLogicalSide) {
+        try {
+          var aProg = VyxSurgeAstralMgr.getProgress(p, VyxSurgeLogicalSide.SERVER)
+          if (aProg && aProg.isValid() && aProg.isAttuned()) {
+            VyxSurgeAstralHelper.addPerkExp(p, 10.0)
+          }
+        } catch (ae) { vyxSurgeLogOnce('sf_astral_tick', ae) }
+      }
+      if (seesSky && isEvery10s && VyxSurgeGearHelper) {
+        try {
+          var repairSg = function (stck) {
+            if (!stck || stck.isEmpty() || !stck.isDamageableItem() || !stck.isDamaged()) return
+            if (!VyxSurgeGearHelper.isGear(stck)) return
+            var d = Number(stck.getDamageValue())
+            if (d > 0 && d < Number(stck.getMaxDamage()) - 1) stck.setDamageValue(d - 1)
+          }
+          repairSg(p.mainHandItem)
+          repairSg(p.offHandItem)
+          var sArmor = p.armorSlots
+          if (sArmor) {
+            var sait = sArmor.iterator()
+            while (sait.hasNext()) repairSg(sait.next())
+          }
+        } catch (sge) { vyxSurgeLogOnce('sf_sg_tick', sge) }
+      }
+    }
+
+    // Solar Flare: Spacesuit O2 photolysis & PneumaticCraft armor air trickle
+    if (surge.oxygenChargePerSec) {
+      vyxSurgeRefillOxygen(p, Math.round(surge.oxygenChargePerSec * stepSec))
+    }
+    if (surge.pncAirPerSec) {
+      vyxSurgeRefillPncArmor(p, Math.round(surge.pncAirPerSec * stepSec))
+    }
+
+    // Gale Front: Tailwind updraft refills Create Backtanks & Diving Suits
+    if (surge.backtankAirPerSec && isEvery4s) {
+      vyxSurgeRefillBacktanks(p, Math.max(15, Math.round(surge.backtankAirPerSec * stepSec * 2)))
+    }
+
+    // Rotfall: Hexerei/Hexalia carriers periodically cleanse Poison & Wither
+    if (surge.rotfallCrossMod && isEvery10s) {
+      if (vyxSurgePlayerHasMod(p, { hexerei: true, hexalia: true })) {
+        vyxSurgeRemoveEffects(p, ['minecraft:poison', 'minecraft:wither'])
+      }
+    }
+
+    // Fae Hunt: Hexerei/Hexalia herbalists recover saturation rapidly
+    if (surge.faeCrossMod && isEvery10s && !isFake) {
+      if (vyxSurgePlayerHasMod(p, { hexerei: true, hexalia: true })) {
+        try { p.getFoodData().eat(1, 0.5) } catch (fe) { vyxSurgeLogOnce('fae_food', fe) }
+      }
+    }
+  }
+}
+
+function vyxApplyCrossModSurgeKill(server, st, surge, entity, killer, isMiniBoss) {
+  if (!killer || vyxIsOptedOut(killer)) return
+  var isFake = Boolean(VyxSurgeFakePlayer && killer instanceof VyxSurgeFakePlayer)
+
+  // Blood Moon: Vampire blood, Werewolf progress (15s CD), EvilCraft blood, Neo Vitae LP
+  if (surge.bloodMoonCrossMod) {
+    if (!isFake && VyxSurgeVampire && VyxSurgeDrinkCtx) {
+      try {
+        var vamp = VyxSurgeVampire.get(killer)
+        if (vamp && Number(vamp.getLevel()) > 0) {
+          vamp.drinkBlood(isMiniBoss ? 5 : 2, 0.8, false, VyxSurgeDrinkCtx.none())
+        }
+      } catch (ve) { vyxSurgeLogOnce('bm_vamp_kill', ve) }
+    }
+    if (!isFake && VyxSurgeWerewolf && vyxSurgeCheckKillCd(killer, 'bm_ww', 15000)) {
+      try {
+        var ww = VyxSurgeWerewolf.get(killer)
+        if (ww && Number(ww.getLevel()) > 0 && Number(ww.getLevel()) < Number(ww.getMaxLevel())) {
+          var lh = ww.getLevelHandler()
+          if (lh && Number(lh.getNeededProgress()) > 0) {
+            lh.increaseProgress(isMiniBoss ? 2 : 1)
+            ww.syncLevelHandler()
+          }
+        }
+      } catch (we) { vyxSurgeLogOnce('bm_ww_kill', we) }
+    }
+    if (VyxSurgeFluidCap && VyxSurgeFluidStack && VyxSurgeFluidExec && VyxSurgeRL && VyxSurgeBuiltInReg) {
+      try {
+        var evilBlood = VyxSurgeBuiltInReg.FLUID.get(VyxSurgeRL.fromNamespaceAndPath('evilcraft', 'blood'))
+        if (evilBlood) {
+          var bBudget = isMiniBoss ? 400 : 150
+          var inv = killer.inventory
+          if (inv) {
+            var sz = Number(inv.getContainerSize())
+            for (var i = 0; i < sz && bBudget > 0; i++) {
+              var stck = inv.getItem(i)
+              if (!stck || stck.isEmpty() || String(stck.id).indexOf('evilcraft:') !== 0) continue
+              var fcap = stck.getCapability(VyxSurgeFluidCap)
+              if (fcap) {
+                var got = Number(fcap.fill(new VyxSurgeFluidStack(evilBlood, bBudget), VyxSurgeFluidExec))
+                if (got > 0) bBudget -= got
+              }
+            }
+          }
+        }
+      } catch (ee) { vyxSurgeLogOnce('bm_evil_kill', ee) }
+    }
+    if (VyxSurgeAnimaHelper && VyxSurgeAnimaTicket) {
+      try {
+        var anima = VyxSurgeAnimaHelper['getAnima(java.util.UUID)'](killer.uuid)
+        if (anima && (Number(anima.getCurrentEV()) > 0 || vyxSurgePlayerHasMod(killer, { neovitae: true }))) {
+          anima.add(VyxSurgeAnimaTicket.create(isMiniBoss ? 1500 : 200), 10000000)
+        }
+      } catch (ne) { vyxSurgeLogOnce('bm_nv_kill', ne) }
+    }
+  }
+
+  // Starfall: Astral Perk XP on kill (10s CD)
+  if (surge.astralPerkXpOnKill && !isFake && VyxSurgeAstralMgr && VyxSurgeAstralHelper && VyxSurgeLogicalSide) {
+    if (vyxSurgeCheckKillCd(killer, 'sf_astral', 10000)) {
+      try {
+        var aProg = VyxSurgeAstralMgr.getProgress(killer, VyxSurgeLogicalSide.SERVER)
+        if (aProg && aProg.isValid() && aProg.isAttuned()) {
+          VyxSurgeAstralHelper.addPerkExp(killer, isMiniBoss ? surge.astralPerkXpOnKill * 3 : surge.astralPerkXpOnKill)
+        }
+      } catch (ae) { vyxSurgeLogOnce('sf_astral_kill', ae) }
+    }
+  }
+
+  // Echo Storm: Goety Soul Energy + Thaumaturge Eldritch Obs (10s CD)
+  if (surge.echoStormCrossMod) {
+    if (VyxSurgeGoetySouls) {
+      try {
+        var tot = VyxSurgeGoetyTotem ? VyxSurgeGoetyTotem.FindTotem(killer) : null
+        if (VyxSurgeGoetySouls.getSEActive(killer) || (tot && !tot.isEmpty())) {
+          VyxSurgeGoetySouls.increaseSouls(killer, isMiniBoss ? 80 : 20)
+        }
+      } catch (ge) { vyxSurgeLogOnce('echo_goety_kill', ge) }
+    }
+    if (!isFake && VyxSurgeThaumKnow && VyxSurgeThaumKnowType && VyxSurgeThaumCats && vyxSurgeCheckKillCd(killer, 'echo_thaum', 10000)) {
+      if (vyxSurgePlayerHasMod(killer, { thaumaturge: true })) {
+        try {
+          var tk = VyxSurgeThaumKnow.of(killer)
+          if (tk && tk.addKnowledge(VyxSurgeThaumKnowType.OBSERVATION, VyxSurgeThaumCats.ELDRITCH, isMiniBoss ? 10 : 3)) {
+            try { tk.sync(killer) } catch (tse) { /* ignore */ }
+          }
+        } catch (te) { vyxSurgeLogOnce('echo_thaum_kill', te) }
+      }
+    }
+  }
+
+  // Void Rift: Equipped Relic XP (10s CD) + +15% Ars/Iron's Mana surge (10s CD)
+  if (surge.voidRiftCrossMod && vyxSurgeCheckKillCd(killer, 'void_rift', 10000)) {
+    if (VyxSurgeIRelic && VyxSurgeAccessories) {
+      try {
+        var opt = VyxSurgeAccessories.getOptionally(killer)
+        if (opt && opt.isPresent()) {
+          var eq = opt.get().getAllEquipped()
+          var rHits = 0
+          for (var rj = 0; rj < eq.size() && rHits < 4; rj++) {
+            var ref = eq.get(rj)
+            var rSt = ref ? ref.stack() : null
+            if (!rSt || rSt.isEmpty() || !(rSt.getItem() instanceof VyxSurgeIRelic)) continue
+            var rData = rSt.getItem().getRelicData(killer, rSt)
+            if (rData && rData.getLevelingData()) {
+              rData.getLevelingData().addExperience(isMiniBoss ? 30 : 10)
+              rHits++
+            }
+          }
+        }
+      } catch (re) { vyxSurgeLogOnce('void_relic_kill', re) }
+    }
+    if (VyxSurgeArsCap) {
+      try {
+        var ac = VyxSurgeArsCap.getMana(killer)
+        if (ac) {
+          var am = Number(ac.getMaxMana())
+          var addA = Math.min(Math.max(0, am - Number(ac.getCurrentMana())), Math.round(am * 0.15))
+          if (addA > 0) ac.addMana(addA)
+        }
+      } catch (ace) { vyxSurgeLogOnce('void_ars_kill', ace) }
+    }
+    if (!isFake && VyxSurgeIronsMagic) {
+      try {
+        var md = VyxSurgeIronsMagic.getPlayerMagicData(killer)
+        if (md) {
+          var maAttr = killer.getAttribute('irons_spellbooks:max_mana')
+          var im = maAttr ? Number(maAttr.getValue()) : 100
+          var addI = Math.min(Math.max(0, im - Number(md.getMana())), Math.round(im * 0.15))
+          if (addI > 0) {
+            md.setMana(Number(md.getMana()) + addI)
+            if (VyxSurgePacketDist && VyxSurgeSyncMana) {
+              try { VyxSurgePacketDist.sendToPlayer(killer, new VyxSurgeSyncMana(md)) } catch (ise) { /* ignore */ }
+            }
+          }
+        }
+      } catch (ice) { vyxSurgeLogOnce('void_irons_kill', ice) }
+    }
+  }
+
+  // Infernal Tide: Goety Soul Energy + Silent Gear repair on kill (10s CD)
+  if (surge.infernalCrossMod) {
+    if (VyxSurgeGoetySouls) {
+      try {
+        var itot = VyxSurgeGoetyTotem ? VyxSurgeGoetyTotem.FindTotem(killer) : null
+        if (VyxSurgeGoetySouls.getSEActive(killer) || (itot && !itot.isEmpty())) {
+          VyxSurgeGoetySouls.increaseSouls(killer, isMiniBoss ? 60 : 15)
+        }
+      } catch (ige) { vyxSurgeLogOnce('inf_goety_kill', ige) }
+    }
+    if (VyxSurgeGearHelper && vyxSurgeCheckKillCd(killer, 'inf_sg', 10000)) {
+      try {
+        var repInf = function (stck) {
+          if (!stck || stck.isEmpty() || !stck.isDamageableItem() || !stck.isDamaged()) return
+          if (!VyxSurgeGearHelper.isGear(stck)) return
+          var d = Number(stck.getDamageValue())
+          if (d > 0 && d < Number(stck.getMaxDamage()) - 1) stck.setDamageValue(Math.max(0, d - 5))
+        }
+        repInf(killer.mainHandItem)
+        var ia = killer.armorSlots
+        if (ia) {
+          var iait = ia.iterator()
+          while (iait.hasNext()) repInf(iait.next())
+        }
+      } catch (isge) { vyxSurgeLogOnce('inf_sg_kill', isge) }
+    }
+  }
+
+  // Twilight Eclipse: Astral Perk XP + Relic XP (10s CD)
+  if (surge.eclipseCrossMod && !isFake && vyxSurgeCheckKillCd(killer, 'tw_eclipse', 10000)) {
+    if (VyxSurgeAstralMgr && VyxSurgeAstralHelper && VyxSurgeLogicalSide) {
+      try {
+        var eProg = VyxSurgeAstralMgr.getProgress(killer, VyxSurgeLogicalSide.SERVER)
+        if (eProg && eProg.isValid() && eProg.isAttuned()) {
+          VyxSurgeAstralHelper.addPerkExp(killer, isMiniBoss ? 36 : 12)
+        }
+      } catch (eae) { vyxSurgeLogOnce('eclipse_astral_kill', eae) }
+    }
+    if (VyxSurgeIRelic && VyxSurgeAccessories) {
+      try {
+        var eOpt = VyxSurgeAccessories.getOptionally(killer)
+        if (eOpt && eOpt.isPresent()) {
+          var eEq = eOpt.get().getAllEquipped()
+          var eHits = 0
+          for (var ej = 0; ej < eEq.size() && eHits < 4; ej++) {
+            var eRef = eEq.get(ej)
+            var eSt = eRef ? eRef.stack() : null
+            if (!eSt || eSt.isEmpty() || !(eSt.getItem() instanceof VyxSurgeIRelic)) continue
+            var eData = eSt.getItem().getRelicData(killer, eSt)
+            if (eData && eData.getLevelingData()) {
+              eData.getLevelingData().addExperience(isMiniBoss ? 25 : 8)
+              eHits++
+            }
+          }
+        }
+      } catch (ere) { vyxSurgeLogOnce('eclipse_relic_kill', ere) }
+    }
+  }
+}
+
 function vyxApplyAmbientToPlayers(server, st, surge) {
   var players = vyxGetOnlinePlayers(server)
-  var chargeAmt = surge.feChargePerSec ? Math.floor(surge.feChargePerSec * (vyxSurgeCfg().tickInterval / 20)) : 0
+  var intervalTicks = vyxSurgeCfg().tickInterval
+  var chargeAmt = surge.feChargePerSec ? Math.floor(surge.feChargePerSec * (intervalTicks / 20)) : 0
+  vyxSurgeCrossModSeq++
 
   for (var i = 0; i < players.length; i++) {
     var p = players[i]
@@ -931,21 +1721,42 @@ function vyxApplyAmbientToPlayers(server, st, surge) {
       vyxChargePlayerInventoryFE(p, chargeAmt)
     }
   }
+
+  vyxApplyCrossModSurgeTick(server, st, surge, intervalTicks, vyxSurgeCrossModSeq)
 }
 
 function vyxChargePlayerInventoryFE(player, amount) {
   try {
-    var inv = player.inventory
-    var size = Number(inv.getContainerSize())
     var remaining = amount
-    for (var i = 0; i < size && remaining > 0; i++) {
-      var stack = inv.getItem(i)
-      if (!stack || stack.isEmpty()) continue
+    var tryCharge = function (stack) {
+      if (remaining <= 0 || !stack || stack.isEmpty()) return
       var cap = stack.getCapability(VyxSurgeEnergyCap)
       if (cap && cap.canReceive && cap.canReceive()) {
         var accepted = Number(cap.receiveEnergy(remaining, false))
         if (accepted > 0) remaining -= accepted
       }
+    }
+    var armor = player.armorSlots
+    if (armor) {
+      var ait = armor.iterator()
+      while (ait.hasNext() && remaining > 0) tryCharge(ait.next())
+    }
+    if (VyxSurgeAccessories && remaining > 0) {
+      try {
+        var opt = VyxSurgeAccessories.getOptionally(player)
+        if (opt && opt.isPresent()) {
+          var eq = opt.get().getAllEquipped()
+          for (var a = 0; a < eq.size() && remaining > 0; a++) {
+            var ref = eq.get(a)
+            if (ref) tryCharge(ref.stack())
+          }
+        }
+      } catch (ae) { vyxSurgeLogOnce('fe_charge_accessories', ae) }
+    }
+    var inv = player.inventory
+    var size = Number(inv.getContainerSize())
+    for (var i = 0; i < size && remaining > 0; i++) {
+      tryCharge(inv.getItem(i))
     }
   } catch (e) {
     vyxSurgeLogOnce('fe_charge', e)
@@ -1006,6 +1817,7 @@ function vyxDeliverCacheToPlayer(player, surge, st) {
     player.server.runCommandSilent(
       'execute as ' + String(player.username) + ' at @s run playsound minecraft:entity.player.levelup master @s ~ ~ ~ 0.8 1.2'
     )
+    vyxSurgeGrantSkillsXp(player, surge)
     return true
   } catch (e) {
     vyxSurgeLogOnce('deliver_cache_' + surge.id, e)
@@ -1064,9 +1876,19 @@ function vyxStartSurge(server, surgeId, forcedDim) {
   st.runId = String(Date.now())
 
   vyxSaveState(server, st)
+  if (surge.id === 'blood_moon') {
+    try {
+      var bmLvl = vyxGetLevelByDim(server, dim)
+      if (bmLvl && typeof bmLvl.setWeatherParameters === 'function') {
+        bmLvl.setWeatherParameters(6000, 0, false, false)
+      }
+    } catch (we) { vyxSurgeLogOnce('bm_clear_weather', we) }
+  }
   if (surge.blocksSleep) vyxWakeSleepers(server, dim)
   vyxAnnounceSurgeStart(server, surge, dim)
   vyxUpdateSurgeBar(server, st, surge)
+  vyxSurgeNotifyWaypoints(server)
+  vyxSurgeNotifyAtmosphere(server, st, surge, null)
   return { ok: true, id: surge.id, dim: dim }
 }
 
@@ -1094,6 +1916,9 @@ function vyxStopSurge(server, stoppedByOp) {
   st.minibossUuid = ''
   st.runId = ''
   vyxSaveState(server, st)
+
+  vyxSurgeNotifyWaypoints(server)
+  vyxSurgeNotifyAtmosphere(server, st, null, null)
 
   if (surge) {
     vyxAnnounceSurgeEnd(server, surge, dim, Boolean(stoppedByOp))
@@ -1266,8 +2091,38 @@ ServerEvents.tick(event => {
       return
     }
 
-    // Ambient effects & FE charging
+    // Ambient effects, particles, FE charging & cross-mod surge hooks
     vyxApplyAmbientToPlayers(server, st, surge)
+
+    // Prune expired wave anchors and track mini-boss movement (> 4 blocks) for Waypoint Sync
+    var rtTick = vyxSurgeRuntime()
+    var wpDirty = false
+    if (rtTick.waveAnchors && rtTick.waveAnchors.length > 0) {
+      var nowAnchorMs = Date.now()
+      var keptAnchors = []
+      for (var ak = 0; ak < rtTick.waveAnchors.length; ak++) {
+        if (nowAnchorMs < rtTick.waveAnchors[ak].expiresAt) keptAnchors.push(rtTick.waveAnchors[ak])
+        else wpDirty = true
+      }
+      if (wpDirty) rtTick.waveAnchors = keptAnchors
+    }
+    if (st.minibossUuid) {
+      try {
+        var mbLvl = vyxGetLevelByDim(server, st.dim)
+        var mbEnt = mbLvl ? mbLvl.getEntity(VyxSurgeUUID.fromString(st.minibossUuid)) : null
+        if (mbEnt && mbEnt.isAlive()) {
+          var mx = Math.floor(Number(mbEnt.x))
+          var my = Math.floor(Number(mbEnt.y))
+          var mz = Math.floor(Number(mbEnt.z))
+          var lastP = rtTick.lastMiniBossPos
+          if (!lastP || ((mx - lastP.x) * (mx - lastP.x) + (my - lastP.y) * (my - lastP.y) + (mz - lastP.z) * (mz - lastP.z)) > 16) {
+            rtTick.lastMiniBossPos = { x: mx, y: my, z: mz }
+            wpDirty = true
+          }
+        }
+      } catch (mbe) { vyxSurgeLogOnce('miniboss_pos_sync', mbe) }
+    }
+    if (wpDirty) vyxSurgeNotifyWaypoints(server)
 
     // Peaceful festival gift delivery after 2 minutes
     if (surge.peaceful && st.ticksLeft <= (vyxSurgeCfg().durationTicks - 2400)) {
@@ -1393,6 +2248,7 @@ EntityEvents.death(event => {
       var killer = event.source && event.source.player ? event.source.player : null
       if (killer && !vyxIsOptedOut(killer)) {
         st.participants[String(killer.uuid)] = true
+        vyxApplyCrossModSurgeKill(server, st, surge, entity, killer, true)
       }
       var online = vyxGetOnlinePlayers(server)
       for (var i = 0; i < online.length; i++) {
@@ -1415,17 +2271,24 @@ EntityEvents.death(event => {
         server.persistentData.putString('vyx_surge_pending_' + helped[h], surge.id + '|' + st.dim)
         st.rewarded[helped[h]] = true
       }
+      st.minibossUuid = ''
+      vyxSurgeRuntime().lastMiniBossPos = null
       vyxSaveState(server, st)
+      vyxSurgeNotifyWaypoints(server)
       return
     }
 
-    // 2. Hostile mob killed by player in surge dimension -> surge bonus drop. Spawner mobs pay nothing, so grinders cannot farm it.
+    // 2. Hostile mob killed by player in surge dimension -> surge bonus drop + cross-mod surge kill hooks.
+    // Spawner mobs pay nothing, so grinders cannot farm it.
     if (!(pd && pd.getBoolean('vyx_surge_mob'))) {
       if (!entity.isMonster()) return
       if (typeof entity.getSpawnType === 'function' && /SPAWNER/.test(String(entity.getSpawnType()))) return
     }
     var kp = event.source && event.source.player ? event.source.player : null
     if (!kp || vyxIsOptedOut(kp)) return
+
+    vyxApplyCrossModSurgeKill(server, st, surge, entity, kp, false)
+
     var bonusDrops = vyxGetSurgeBonusDropsForDim(surge, st.dim)
     if (!bonusDrops || bonusDrops.length === 0) return
 
@@ -1448,6 +2311,16 @@ PlayerEvents.loggedIn(event => {
   try {
     vyxRecordVisitedDim(event.player)
     vyxPayPendingCache(event.player)
+    var server = event.server || (event.player ? event.player.server : null)
+    if (server && event.player) {
+      var st = vyxLoadState(server)
+      var surge = st.active && global.VYX_SURGES ? global.VYX_SURGES[st.surgeId] : null
+      if (st.active && surge && !vyxIsOptedOut(event.player)) {
+        vyxSurgeNotifyAtmosphere(server, st, surge, event.player)
+      } else {
+        vyxSurgeNotifyAtmosphere(server, { active: false }, null, event.player)
+      }
+    }
   } catch (e) {
     vyxSurgeLogOnce('login', e)
   }
@@ -1521,6 +2394,8 @@ ServerEvents.commandRegistry(event => {
             try { rt.bar.removePlayer(rt.barPlayers[pUuid]) } catch (e) { vyxSurgeLogOnce('optout_bar_remove', e) }
             delete rt.barPlayers[pUuid]
           }
+          vyxSurgeNotifyWaypoints(ctx.source.server)
+          vyxSurgeNotifyAtmosphere(ctx.source.server, { active: false }, null, p)
           p.tell(Text.gold('[Dimensional Surge] ').append(Text.gray('Opted out. Use /vyxsurge on to re-enable.')))
           return 1
         })
@@ -1530,6 +2405,10 @@ ServerEvents.commandRegistry(event => {
           var p = ctx.source.player
           if (!p) return 0
           vyxSetOptOut(p, false)
+          var stOn = vyxLoadState(ctx.source.server)
+          var surgeOn = stOn.active && global.VYX_SURGES ? global.VYX_SURGES[stOn.surgeId] : null
+          vyxSurgeNotifyWaypoints(ctx.source.server)
+          if (stOn.active && surgeOn) vyxSurgeNotifyAtmosphere(ctx.source.server, stOn, surgeOn, p)
           p.tell(Text.gold('[Dimensional Surge] ').append(Text.green('Opted in!')))
           return 1
         })

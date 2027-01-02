@@ -3,7 +3,7 @@
 TREES = [
     {
         "slug": "crossmod_bridges",
-        "group": "engineering",
+        "group": "endgame",
         "title": "Grand Synthesis • Cross-Mod Bridges",
         "icon": "tesseract:tesseract",
         "quests": [

@@ -1,5 +1,6 @@
 // Vyx-Craft Cohesion Recipes & Tags (NeoForge 1.21.1 · KubeJS 7)
-// Connects loosely linked mods, gives all 35 Path Emblems real crafting uses,
+// Connects loosely linked mods, gives all 35 active Path Emblems (5 Main + 30 Spec)
+// real crafting uses (including 110 multi-route Emblem-catalyzed Apex Crest shortcuts),
 // integrates Mutant Monsters, Immersive Armors, unlinked Create add-ons,
 // cross-path two-way bridges, and mid/late Joint Projects.
 // Recipes and item tags only; all IDs verified against live catalog and mod jars.
@@ -41,62 +42,163 @@ ServerEvents.tags('item', function (event) {
 
 ServerEvents.recipes(function (event) {
   // =========================================================================
-  // 1. PATH EMBLEMS: CHEAPER CREST RECIPES (24) & SHARED PARTY CRAFTING (6)
+  // 1. PATH EMBLEMS: 110 MULTI-ROUTE CREST SHORTCUTS & SHARED PARTY CRAFTING (6)
   // =========================================================================
 
-  // 1a. Emblem-catalyzed Crest recipes (kept next to vyx_crest_recipes.js).
-  // Holding the first two parent path Emblems (kept on craft) cuts the Crest cost to two
-  // representative parent materials plus a Tier 2 Catalyst. The retired legacy crests
-  // (lichregent, railmagnate, hearthwitch) have no crest def and are skipped by the guard below.
-  var crestCatalystMaterials = {
-    technomancer: ['ae2:interface', 'ars_nouveau:rotating_spell_turret'],
-    spellwright: ['create:mechanical_arm', 'apotheosis:gem_fused_slate'],
-    soulmachinist: ['powah:ender_gate_hardened', 'goety:cursed_ingot'],
-    bloodengineer: ['immersiveengineering:fluid_pump', 'neovitae:rune_dislocation'],
-    siegemaster: ['create:rotation_speed_controller', 'createbigcannons:proximity_fuze'],
-    powertrooper: ['pneumaticcraft:armor_upgrade', 'silentgear:blaze_gold_ingot'],
-    thaumicwarrior: ['thaumaturge:plate_thaumium', 'silentgear:crimson_steel_ingot'],
-    warlock: ['irons_spellbooks:arcane_ingot', 'occultism:afrit_essence'],
-    moonseer: ['astralsorcery:resonating_gem', 'werewolves:dark_pelt'],
-    plaguewitch: ['hexerei:infused_fabric', 'goety:cursed_ingot'],
-    arcanearcher: ['ars_nouveau:magebloom_fiber', 'simplybows:upgrades/enchanted_bow_string'],
-    astralnavigator: ['astralsorcery:resonating_gem', 'immersive_aircraft:gyroscope'],
-    bloodknight: ['vampirism:blood_infused_iron_ingot', 'silentgear:crimson_steel_ingot'],
-    beastrider: ['werewolves:dark_pelt', 'iceandfire:fire_dragon_blood'],
-    gravehunter: ['malum:hallowed_gold_ingot', 'cataclysm:black_steel_ingot'],
-    voidpilgrim: ['occultism:spirit_attuned_gem', 'twilightforest:carminite'],
-    dragonsmith: ['immersiveengineering:plate_steel', 'iceandfire:dragonsteel_fire_ingot'],
-    rocketeer: ['mekanism:alloy_atomic', 'stellaris:heavy_metal_ingot'],
-    skyraider: ['create_radar:sky_radar', 'immersive_aircraft:bomb_bay'],
-    godslayer: ['cataclysm:ancient_metal_ingot', 'divinerpg:shadow_bar'],
-    treasurehunter: ['relics:relic_experience_bottle', 'twilightforest:steeleaf_ingot'],
-    // The normal recipes of these three need Tier 4 or space loot, so the Emblem route is their Tier 3 way in.
-    aegisvanguard: ['ae2:engineering_processor', 'draconicevolution:draconium_core'],
-    starforged: ['powah:crystal_blazing', 'iceandfire:dragonsteel_fire_ingot'],
-    chronoartificer: ['powah:ender_core', 'apothic_enchanting:ender_library'],
+  // 1a. Emblem-catalyzed Crest shortcut recipes for ALL 110 Apex Crests (kept next to vyx_crest_recipes.js).
+  // Holding all 3 parent Specialization Emblems (all 3 kept on craft) + 1 thematic Keystone or
+  // signature material + Tier 3 Catalyst (for all 30 Pure Path Masters) / Tier 2 Catalyst (for all
+  // 80 Cross-Path Hybrids) gives players who completed all 3 parent routes a clean multi-route
+  // alternative to the classic 6-item crest recipe.
+  // Every single one of the 110 Apexes has a mathematically unique 3-Emblem triple -> ZERO recipe
+  // collisions among all 110 shortcuts AND zero collisions with the classic recipes in vyx_crest_recipes.js.
+  // IDs end in _manual_only so Create's Mechanical Mixer skips them (it would consume kept Emblems).
+  var crestCatalystKey = {
+    // --- 30 Pure Path Masters (use vyx:tier_3_catalyst) ---
+    grandartificer:     'vyx:keystone_skyforged',
+    singularityarch:    'vyx:keystone_pressure',
+    titanfoundry:       'vyx:keystone_pressure',
+    omnigridadmiral:    'vyx:keystone_skyforged',
+    ironfreightmaster:  'vyx:keystone_ballistic',
+    stratospheresov:    'vyx:keystone_starbound',
+    grandmagister:      'vyx:keystone_spellsteel',
+    astralthaumaturge:  'vyx:keystone_thaumic',
+    spellforgesavant:   'vyx:keystone_celestial',
+    nexusarchon:        'vyx:keystone_celestial',
+    arcaneinquisitor:   'vyx:keystone_spellsteel',
+    celestialartificer: 'vyx:keystone_starbound',
+    bloodbinder:        'vyx:keystone_sanguine',
+    undyingsovereign:   'vyx:keystone_necrotic',
+    nightmaredemon:     'vyx:keystone_thaumic',
+    crimsonsoulwitch:   'vyx:keystone_coven',
+    sanguinepactlord:   'vyx:keystone_sanguine',
+    nightshadevampire:  'vyx:keystone_necrotic',
+    warmaster:          'vyx:keystone_ballistic',
+    godslayer:          'vyx:keystone_divine',
+    vanguardparagon:    'vyx:keystone_divine',
+    siegestalker:       'vyx:keystone_ballistic',
+    dreadnoughtknight:  'vyx:keystone_ballistic',
+    relicmarksman:      'vyx:keystone_divine',
+    beastrider:         'vyx:keystone_beast',
+    worldshaper:        'vyx:keystone_coven',
+    wyrmtidesovereign:  'vyx:keystone_beast',
+    moongrovealpha:     'vyx:keystone_beast',
+    primalleviathan:    'vyx:keystone_beast',
+    wildwoodpilgrim:    'vyx:keystone_coven',
+
+    // --- 80 Cross-Path Hybrids (use vyx:tier_2_catalyst) ---
+    // Atlas 1: Magitech & Forge (10)
+    technomancer:       'vyx:keystone_celestial',
+    spellwright:        'vyx:keystone_thaumic',
+    soulmachinist:      'vyx:keystone_necrotic',
+    bloodengineer:      'vyx:keystone_sanguine',
+    biomachinist:       'vyx:keystone_coven',
+    sanguinemainframe:  'vyx:keystone_sanguine',
+    arcreactorsmith:    'vyx:keystone_spellsteel',
+    crimsonreactor:     'vyx:keystone_thaumic',
+    clockworkenchanter: 'vyx:keystone_celestial',
+    solarforgewarden:   'vyx:keystone_coven',
+    // Atlas 2: Engines, Rails & Sky (10)
+    rocketeer:          'vyx:keystone_starbound',
+    riftrail:           'vyx:keystone_celestial',
+    ironcommando:       'vyx:keystone_ballistic',
+    frontierfleet:      'vyx:keystone_ballistic',
+    abyssalautomaton:   'vyx:keystone_pressure',
+    spiritlineexpress:  'vyx:keystone_coven',
+    phantomcovenline:   'vyx:keystone_necrotic',
+    crimsoncorsair:     'vyx:keystone_skyforged',
+    covenskyfleet:      'vyx:keystone_skyforged',
+    hellfirewartrain:   'vyx:keystone_ballistic',
+    // Atlas 3: War, Steel & Ordnance (10)
+    powertrooper:       'vyx:keystone_pressure',
+    skyraider:          'vyx:keystone_skyforged',
+    siegemaster:        'vyx:keystone_ballistic',
+    dragonsmith:        'vyx:keystone_beast',
+    radiantpaladin:     'vyx:keystone_divine',
+    aegisvanguard:      'vyx:keystone_divine',
+    arcanefoundry:      'vyx:keystone_ballistic',
+    orbitalexterminator:'vyx:keystone_starbound',
+    planarbombardier:   'vyx:keystone_ballistic',
+    dreadartillerist:   'vyx:keystone_necrotic',
+    // Atlas 4: Blood, Blade & Shadow (10)
+    blooddragon:        'vyx:keystone_sanguine',
+    sanguineoverlord:   'vyx:keystone_sanguine',
+    bloodknight:        'vyx:keystone_sanguine',
+    gravehunter:        'vyx:keystone_necrotic',
+    soulreaver:         'vyx:keystone_necrotic',
+    soulskinner:        'vyx:keystone_necrotic',
+    bloodmoonpredator:  'vyx:keystone_sanguine',
+    demonberserker:     'vyx:keystone_thaumic',
+    soulexecutioner:    'vyx:keystone_necrotic',
+    blightedreaver:     'vyx:keystone_coven',
+    // Atlas 5: Coven, Soul & Necromancy (10)
+    warlock:            'vyx:keystone_thaumic',
+    plaguewitch:        'vyx:keystone_coven',
+    abyssalsovereign:   'vyx:keystone_necrotic',
+    dreadmechanist:     'vyx:keystone_necrotic',
+    cursebreaker:       'vyx:keystone_coven',
+    dracolich:          'vyx:keystone_divine',
+    starlitironlich:    'vyx:keystone_starbound',
+    sanguinebotanist:   'vyx:keystone_sanguine',
+    familiararchon:     'vyx:keystone_thaumic',
+    voidspellsinger:    'vyx:keystone_thaumic',
+    // Atlas 6: Dragon, Beast & Tide (10)
+    dragonsorcerer:     'vyx:keystone_celestial',
+    moonseer:           'vyx:keystone_beast',
+    wildwarden:         'vyx:keystone_coven',
+    wyrmbinder:         'vyx:keystone_spellsteel',
+    tidecaller:         'vyx:keystone_spellsteel',
+    hexstalker:         'vyx:keystone_beast',
+    leviathanhunter:    'vyx:keystone_beast',
+    mythiclycan:        'vyx:keystone_beast',
+    radiantwildhunter:  'vyx:keystone_divine',
+    tidalbotanist:      'vyx:keystone_coven',
+    // Atlas 7: Starlight, Rift & Runes (10)
+    thaumicwarrior:     'vyx:keystone_spellsteel',
+    arcanearcher:       'vyx:keystone_spellsteel',
+    voidpilgrim:        'vyx:keystone_thaumic',
+    starforged:         'vyx:keystone_starbound',
+    runicmainframe:     'vyx:keystone_thaumic',
+    chronoartificer:    'vyx:keystone_pressure',
+    cyberspellblade:    'vyx:keystone_spellsteel',
+    arcanerelicshot:    'vyx:keystone_spellsteel',
+    eclipseharbinger:   'vyx:keystone_starbound',
+    celestialoracle:    'vyx:keystone_divine',
+    // Atlas 8: Realms, Relics & Convergence (10)
+    relictamer:         'vyx:keystone_skyforged',
+    treasurehunter:     'vyx:keystone_celestial',
+    astralnavigator:    'vyx:keystone_starbound',
+    dimensionalstalker: 'vyx:keystone_sanguine',
+    riftwyrmadmiral:    'vyx:keystone_skyforged',
+    ironrelichunter:    'vyx:keystone_pressure',
+    riftbladetamer:     'vyx:keystone_spellsteel',
+    astralmonarch:      'vyx:keystone_divine',
+    safarifoundry:      'vyx:keystone_beast',
+    moonrailstalker:    'vyx:keystone_beast',
   }
 
-  var crestSlugs = Object.keys(crestCatalystMaterials)
+  var crestSlugs = Object.keys(crestCatalystKey)
   for (var ci = 0; ci < crestSlugs.length; ci++) {
     var slug = crestSlugs[ci]
     var crestDef = global.VYX_CRESTS ? global.VYX_CRESTS[slug] : null
-    if (!crestDef || !crestDef.parents || crestDef.parents.length < 2) continue
+    if (!crestDef || !crestDef.parents || crestDef.parents.length < 3) continue
     var emblemA = 'vyx:emblem_' + crestDef.parents[0]
     var emblemB = 'vyx:emblem_' + crestDef.parents[1]
-    var mats = crestCatalystMaterials[slug]
+    var emblemC = 'vyx:emblem_' + crestDef.parents[2]
+    var tierCat = crestDef.isPure ? 'vyx:tier_3_catalyst' : 'vyx:tier_2_catalyst'
+    var keystone = crestCatalystKey[slug]
     event.shapeless('vyx:crest_' + slug, [
       emblemA,
       emblemB,
-      mats[0],
-      mats[1],
-      'vyx:tier_2_catalyst',
+      emblemC,
+      tierCat,
+      keystone,
     ])
       .keepIngredient(emblemA)
       .keepIngredient(emblemB)
+      .keepIngredient(emblemC)
       .id('vyx:cohesion/crest_' + slug + '_emblem_manual_only')
   }
-
-  // IDs end in _manual_only so Create's Mechanical Mixer skips them: it would use up the kept Emblems.
 
   // 1b. Shared-crafting recipes pooling two different main-path Emblems (both kept).
   // Every output costs real mid/late materials and cannot be recycled into more inputs.
@@ -114,18 +216,18 @@ ServerEvents.recipes(function (event) {
     .keepIngredient('vyx:emblem_archmage')
     .id('vyx:cohesion/shared_engineer_archmage_elite_circuit_manual_only')
 
-  // Engineer + Voyager -> 2x PneumaticCraft Finished PCB
+  // Engineer + Primordial -> 2x PneumaticCraft Finished PCB (Tier 2-3 bridge via Twilight Fiery Ingot)
   event.shapeless('2x pneumaticcraft:printed_circuit_board', [
     'vyx:emblem_engineer',
-    'vyx:emblem_voyager',
+    'vyx:emblem_primordial',
     'pneumaticcraft:empty_pcb',
-    '#c:ingots/desh',
+    'twilightforest:fiery_ingot',
     'enderio:conductive_alloy_ingot',
     'minecraft:redstone_block',
   ])
     .keepIngredient('vyx:emblem_engineer')
-    .keepIngredient('vyx:emblem_voyager')
-    .id('vyx:cohesion/shared_engineer_voyager_pcb_manual_only')
+    .keepIngredient('vyx:emblem_primordial')
+    .id('vyx:cohesion/shared_engineer_primordial_pcb_manual_only')
 
   // Engineer + Occultist -> 2x Powah Ender Core (preserves Twilight Forest Carminite gate)
   event.shapeless('2x powah:ender_core', [
@@ -153,18 +255,18 @@ ServerEvents.recipes(function (event) {
     .keepIngredient('vyx:emblem_occultist')
     .id('vyx:cohesion/shared_archmage_occultist_legendary_ink_manual_only')
 
-  // Warrior + Voyager -> 2x Draconic Evolution Draconium Core
+  // Warrior + Primordial -> 2x Draconic Evolution Draconium Core
   event.shapeless('2x draconicevolution:draconium_core', [
     'vyx:emblem_warrior',
-    'vyx:emblem_voyager',
+    'vyx:emblem_primordial',
     'draconicevolution:draconium_ingot',
     'iceandfire:dragonbone',
     'divinerpg:eden_gem',
     'minecraft:diamond',
   ])
     .keepIngredient('vyx:emblem_warrior')
-    .keepIngredient('vyx:emblem_voyager')
-    .id('vyx:cohesion/shared_warrior_voyager_draconium_core_manual_only')
+    .keepIngredient('vyx:emblem_primordial')
+    .id('vyx:cohesion/shared_warrior_primordial_draconium_core_manual_only')
 
   // Warrior + Occultist -> 2x Apotheosis Sigil of Socketing
   event.shapeless('2x apotheosis:sigil_of_socketing', [
@@ -467,7 +569,7 @@ ServerEvents.recipes(function (event) {
     result: { id: 'enderio:pulsating_alloy_ingot', count: 2 },
   }).id('vyx:cohesion/goety_to_eio_pulsating_alloy')
 
-  // --- 5b. Ender IO (Engineer) <-> Astral Sorcery (Archmage / Voyager) ---
+  // --- 5b. Ender IO (Engineer) <-> Astral Sorcery (Archmage / Primordial) ---
   event.custom({
     type: 'enderio:alloy_smelting',
     energy: 6400,
@@ -783,7 +885,7 @@ ServerEvents.recipes(function (event) {
     result: { count: 16, id: 'werewolves:crossbow_arrow_silver_bolt' },
   }).id('vyx:cohesion/hexerei_to_werewolves_silver_bolts')
 
-  // --- 5l. Werewolves (Occultist) <-> Astral Sorcery (Archmage / Voyager) ---
+  // --- 5l. Werewolves (Primordial) <-> Astral Sorcery (Archmage) ---
   event.custom({
     type: 'astralsorcery:infusion',
     accept_chalice_input: true,
@@ -828,7 +930,7 @@ ServerEvents.recipes(function (event) {
     result: { count: 1, id: 'vampirism:holy_water_bottle_enhanced' },
   }).id('vyx:cohesion/silentgear_to_vampirism_enhanced_holy_water')
 
-  // --- 5n. Astral Sorcery (Archmage / Voyager) <-> AE2 (Engineer) & Silent Gear (Warrior) ---
+  // --- 5n. Astral Sorcery (Archmage) <-> AE2 (Engineer) & Silent Gear (Warrior) ---
   event.custom({
     type: 'ae2:inscriber',
     mode: 'press',
@@ -905,7 +1007,7 @@ ServerEvents.recipes(function (event) {
     'immersiveengineering:coal_coke',
   ]).id('vyx:cohesion/joint_sanguine_artillery')
 
-  // Starlight reactor core (Engineer + Voyager; preserves Eternal Starlight gate)
+  // Starlight reactor core (Engineer + Primordial; preserves Eternal Starlight gate)
   event.shapeless('3x powah:crystal_niotic', [
     'mekanism:alloy_atomic',
     'eternal_starlight:aethersent_ingot',
@@ -961,7 +1063,7 @@ ServerEvents.recipes(function (event) {
     '4x relics:relic_experience_bottle',
   ]).id('vyx:cohesion/relic_seven_deadly_sins')
 
-  // Dimensional simulation array (Voyager + Engineer + Occultist; preserves Undergarden gate)
+  // Dimensional simulation array (Primordial + Engineer + Occultist; preserves Undergarden gate)
   event.shapeless('6x hostilenetworks:prediction_matrix', [
     'undergarden:cloggrum_ingot',
     'enderio:pulsating_crystal',

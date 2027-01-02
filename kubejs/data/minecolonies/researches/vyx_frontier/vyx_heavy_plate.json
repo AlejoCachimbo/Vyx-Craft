@@ -1,0 +1,31 @@
+{
+  "branch": "minecolonies:vyx_frontier",
+  "name": "Heavy Frontier Plating",
+  "subtitle": "Unlocks brass sheeting, compressed iron, and iron mechanical components.",
+  "researchLevel": 4,
+  "icon": "create:brass_sheet",
+  "costs": [
+    {
+      "tag": "c:ingots/steel",
+      "count": 32
+    },
+    {
+      "item": "create:brass_ingot",
+      "count": 16
+    }
+  ],
+  "requirements": [
+    {
+      "type": "minecolonies:building",
+      "building": "minecolonies:blacksmith",
+      "level": 4
+    }
+  ],
+  "effects": [
+    {
+      "id": "minecolonies:effects/vyx_heavy_plate_unlock",
+      "level": 1
+    }
+  ],
+  "parentResearch": "minecolonies:vyx_frontier/vyx_alloys"
+}

@@ -1,0 +1,14 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "vampirism"
+    }
+  ],
+  "type": "sanguine_networks:catalyst",
+  "catalyst": {
+    "item": "vampirism:vampire_blood_bottle"
+  },
+  "multiplier": 2.25,
+  "uses": 24
+}

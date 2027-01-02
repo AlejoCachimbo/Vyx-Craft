@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "create:shaft",
+    "create:cogwheel",
+    "create:large_cogwheel",
+    "create:belt_connector",
+    "create:electron_tube",
+    "create:precision_mechanism",
+    "pneumaticcraft:pressure_tube",
+    "pneumaticcraft:pressure_gauge",
+    "immersiveengineering:wire_copper",
+    "immersiveengineering:wirecoil_copper",
+    "create_submarine:steel_cable",
+    "create_submarine:ballast_tank"
+  ]
+}

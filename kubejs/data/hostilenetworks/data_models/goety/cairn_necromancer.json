@@ -1,0 +1,40 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "goety"
+    }
+  ],
+  "entity": "goety:cairn_necromancer",
+  "variants": [
+    "goety:border_wraith",
+    "goety:crypt_slime"
+  ],
+  "name_color": "#3EB489",
+  "display": {
+    "scale": 0.85
+  },
+  "sim_cost": 512,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "vyx.hnn.trivia.goety_cairn_necromancer",
+  "fabricator_drops": [
+    {
+      "id": "goety:ectoplasm",
+      "count": 12
+    },
+    {
+      "id": "goety:grave_dust",
+      "count": 8
+    },
+    {
+      "id": "minecraft:bone",
+      "count": 24
+    }
+  ]
+}
