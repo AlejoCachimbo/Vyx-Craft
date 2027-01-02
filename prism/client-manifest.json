@@ -1,6 +1,6 @@
 {
   "name": "Vyx Craft",
-  "version": "0.1.25",
+  "version": "0.1.26",
   "minecraft": "1.21.1",
   "neoforge": "21.1.269",
   "rawBase": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main",
@@ -2665,9 +2665,9 @@
     },
     {
       "path": "shaderpacks/Vyx-Shaders.zip",
-      "url": "https://github.com/AlejoCachimbo/Vyx-Shaders/releases/download/vyx-0.3.1/Vyx-Shaders-0.3.1.zip",
-      "sha1": "02d74473cabc911e4952a1efa4ddf0ab3b882f5b",
-      "size": 4787732
+      "url": "https://github.com/AlejoCachimbo/Vyx-Shaders/releases/download/vyx-0.3.2/Vyx-Shaders-0.3.2.zip",
+      "sha1": "f306421d0b6829058f20cbcdaf4a1afea3121b07",
+      "size": 4789358
     },
     {
       "path": "shaderpacks/photon_v1.4.zip",
@@ -2921,7 +2921,7 @@
     {
       "path": "config/fancymenu/customization/title_screen_layout.txt",
       "url": "https://raw.githubusercontent.com/AlejoCachimbo/Vyx-Craft/main/config/fancymenu/customization/title_screen_layout.txt",
-      "sha256": "66ce336f34ea1f27a54ca3f1c80356f7b221d743b6917503ab66bf84a8d57f59",
+      "sha256": "ddf08b7c601465e19d0fddff095f1d3a49f267bf08fed784631ca7888d3cf72f",
       "size": 9971
     },
     {
